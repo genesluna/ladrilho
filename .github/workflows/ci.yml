@@ -12,8 +12,13 @@ permissions:
 jobs:
   testes:
     runs-on: ubuntu-24.04
+    outputs:
+      cobertura: ${{ steps.patch.outputs.result_coverage || 'failure' }}
+      relatorio: ${{ steps.relatorio.outputs.md }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -21,7 +26,41 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
-      - run: pnpm test
+      - run: pnpm test:qg
+      - if: github.base_ref != 'dev'
+        run: pnpm test
+      # Num PR para a dev, as suítes rodam uma vez só, já medindo a cobertura para o quality gate.
+      - id: suites
+        if: github.base_ref == 'dev'
+        run: pnpm coverage
+      - id: patch
+        if: ${{ !cancelled() && github.base_ref == 'dev' }}
+        continue-on-error: true
+        env:
+          QG_COVERAGE_REUSE: '1'
+          QG_SUITES_OUTCOME: ${{ steps.suites.outcome }}
+          QG_TARGET: ${{ github.event.pull_request.base.sha }}
+        run: bash scripts/qg.sh coverage
+      - id: relatorio
+        if: ${{ !cancelled() && github.base_ref == 'dev' }}
+        run: |
+          {
+            echo 'md<<__QG__'
+            cat reports/report-coverage.md 2>/dev/null || echo 'A lane terminou antes de gerar o relatório. Veja os logs do job.'
+            echo '__QG__'
+          } >> "$GITHUB_OUTPUT"
+
+  # Só nos PRs para a dev: o que chega à main já passou por aqui.
+  gate:
+    needs: testes
+    if: ${{ !cancelled() && github.base_ref == 'dev' }}
+    permissions:
+      contents: read
+      pull-requests: write
+    uses: ./.github/workflows/quality-gate.yml
+    with:
+      cobertura: ${{ needs.testes.outputs.cobertura || 'failure' }}
+      relatorio: ${{ needs.testes.outputs.relatorio }}
 
   # Só a pedido, na main: do release.yml, quando sai uma versão, ou de alguém, em Actions.
   # A troca de versão encerra as partidas em andamento, que ficam só na memória.

@@ -9,11 +9,13 @@
   "scripts": {
     "check": "tsc -p .",
     "test": "vitest run",
+    "coverage": "vitest run --coverage --coverage.reporter=lcov --coverage.include=src/** --testTimeout=20000",
     "demo": "tsx src/demo.ts",
     "bench": "tsx src/bench.ts"
   },
   "devDependencies": {
     "@types/node": "22",
+    "@vitest/coverage-v8": "^5.1.2",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
