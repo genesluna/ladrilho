@@ -49,6 +49,9 @@ function audit(g: Layout) {
   const known = new Set(g.words.map((p) => `${p.dir} ${p.row},${p.col} ${p.entry.grid}`));
   const rows = sketch(g);
   const cols = rows[0].map((_, c) => rows.map((r) => r[c]));
+  // Na borda a dica dobra a esquina: duas letras seguidas deixariam uma sem dica, e duas dicas fogem do desenho de revista.
+  for (const [name, line] of [['linha', rows[0]], ['coluna', cols[0]]] as const)
+    expect(line.map((x) => (x === '#' ? '#' : 'L')).join(''), `primeira ${name} sem alternar dica e letra`).toMatch(/^#(L#)*L?$/);
   for (const [dir, lines] of [['A', rows], ['D', cols]] as const)
     lines.forEach((line, a) => {
       for (const m of line.join('').matchAll(/[A-Z]{2,}/g))
