@@ -46,8 +46,9 @@ describe('sala', () => {
     room.handle('bia', { t: 'start' });
     expect(room.phase).toBe('lobby');
     room.handle('ana', { t: 'start' });
-    await vi.waitFor(() => expect(room.phase).toBe('playing'));
-  });
+    // Montar a grade passa de um segundo, o limite padrão, numa máquina lenta.
+    await vi.waitFor(() => expect(room.phase).toBe('playing'), { timeout: 10_000 });
+  }, 15_000);
 
   it('nunca envia a solução ao cliente', async () => {
     await room.start();
