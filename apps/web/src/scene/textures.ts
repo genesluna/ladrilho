@@ -339,36 +339,13 @@ export function bakeSteel(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTa
       }`);
 }
 
-/** Bancada inteiriça, gasta pelo uso, com papel milimetrado, tiras de pH e pingos de reagente. Nada escrito: aqui nada pode parecer dica. */
+/** Bancada inteiriça, gasta pelo uso, com tiras de pH e pingos de reagente. */
 export function bakeBench(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
   return bake(gl, s.size, tones(s), /* glsl */ `
       varying vec2 vUv; uniform vec3 dark, mid, light;
       ${NOISE}
       ${DECOR}
-      const vec3 PEN = vec3(.05, .10, .36);
-      float seg(vec2 p, vec2 a, vec2 b) { vec2 d = b - a; return length(p - a - d * clamp(dot(p - a, d) / dot(d, d), 0., 1.)); }
       float box(vec2 p, vec2 r) { vec2 d = abs(p) - r; return length(max(d, 0.)) + min(max(d.x, d.y), 0.); }
-      float hexa(vec2 p, float r) { p = abs(p); return max(p.x * .866 + p.y * .5, p.y) - r; }
-      void ink(inout vec3 c, float off) { c = mix(c, PEN, smoothstep(.046, .022, abs(off)) * .95); }
-      void ring(inout vec3 c, vec2 p, float r) {
-        ink(c, hexa(p, r));
-        // Ligações duplas em lados alternados.
-        for (int k = 0; k < 3; k++) {
-          float a = float(k) * 2.0944 + .5236;
-          vec2 n = vec2(cos(a), sin(a)), t = vec2(-n.y, n.x);
-          ink(c, seg(p, n * r * .78 - t * r * .36, n * r * .78 + t * r * .36));
-        }
-      }
-      float rule(vec2 p, float every, float w) { vec2 g = abs(fract(p / every + .5) - .5) * every; return smoothstep(w + .008, w - .004, min(g.x, g.y)); }
-      bool sheet(inout vec3 c, vec2 p, vec2 r) {
-        c *= 1. - .30 * smoothstep(.22, -.05, box(p - CAST * 1.4, r));
-        if (box(p, r) > 0.) return false;
-        c = vec3(.70, .74, .70) * (.97 + .05 * pfbm(vUv * 9., vec2(9.)));
-        vec3 line = vec3(.20, .58, .62);
-        c = mix(c, line, rule(p, .2, .005) * .34);
-        c = mix(c, line, rule(p, 1., .012) * .62);
-        return true;
-      }
       void drop(inout vec3 c, vec2 at, float r, vec3 tint) {
         vec2 p = from(at, at.x);
         float a = atan(p.y, p.x), d = length(p) - r * (1. + .08 * sin(a * 3. + at.y) + .05 * sin(a * 5.));
@@ -394,26 +371,6 @@ export function bakeBench(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTa
         for (int k = 0; k < 3; k++) {
           vec2 p = from(k == 0 ? vec2(-7.6, 6.9) : k == 1 ? vec2(10.6, -6.6) : vec2(-1.8, -1.), 0.);
           c = mix(c, dark, smoothstep(.05, .02, abs(length(p) - .85)) * .75 * pnoise(vUv * 60., vec2(60.)));
-        }
-        vec2 l = from(vec2(-9.1, .5), .06);
-        if (sheet(c, l, vec2(2.5, 3.2))) {
-          vec2 w = l + vec2(0., .2);
-          if (w.x > -1.8 && w.x < 1.9) ink(c, (w.y - 1.5 * sin((w.x + 1.8) * 3.6) * exp(-.55 * (w.x + 1.8))) * .42);
-          ink(c, seg(w, vec2(-1.8, 0.), vec2(2., 0.)));
-          ink(c, seg(w, vec2(-1.8, -1.6), vec2(-1.8, 1.8)));
-        }
-        vec2 m = from(vec2(9.2, .4), -.09);
-        if (sheet(c, m, vec2(2.3, 2.6))) {
-          ring(c, m - vec2(-.3, .5), .52);
-          ring(c, m - vec2(.6, 1.02), .52);
-          ink(c, seg(m, vec2(-.9, .2), vec2(-1.4, -.1)));
-          vec2 o = m - vec2(.2, -1.2);
-          for (int k = 0; k < 3; k++) {
-            float a = float(k) * 1.0472;
-            vec2 q = mat2(cos(a), -sin(a), sin(a), cos(a)) * o;
-            ink(c, (length(q * vec2(1., 2.7)) - .85) * .5);
-          }
-          ink(c, length(o) - .05);
         }
         // Tiras de pH, do ácido ao básico.
         for (int k = 0; k < 4; k++) {
