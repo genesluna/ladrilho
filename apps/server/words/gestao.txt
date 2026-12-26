@@ -169,7 +169,7 @@ SMART|Meta esperta, em cinco letras inglesas|3
 SWOT|Forças, fraquezas e dois externos (sigla)|3
 FOFA|SWOT em bom português|3
 DRE|Demonstra o resultado do exercício (sigla)|3
-PIB|Agro, indústria e serviços somados (sigla)|1
+PIB|Agro, indústria e serviços pesam nele (sigla)|1
 IPO|Estreia na bolsa (sigla)|2
 IPCA|Termômetro oficial da inflação (sigla)|2
 Selic|Taxa que o Copom decide|1
