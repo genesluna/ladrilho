@@ -1,8 +1,9 @@
 import { emit, onFx, WAVE, type Fx } from './fx.ts';
+import { activeScenery, useStore } from './store.ts';
 
 /**
- * Efeitos sintetizados na hora: cerâmica, madeira e uma marimba. Sem arquivos para
- * baixar, e cada toque sai um pouco diferente do anterior, como peças de verdade.
+ * Efeitos sintetizados na hora: cerâmica, madeira e uma marimba. Só o lápis da
+ * revista é gravado. Cada toque sai um pouco diferente do anterior, como peças de verdade.
  */
 const KEY = 'ladrilho.som';
 const stored = JSON.parse(localStorage.getItem(KEY) ?? 'null') as { volume: number; muted: boolean } | null;
@@ -123,7 +124,7 @@ export const sound = {
     void (ctx as Routable | null)?.setSinkId?.(id).catch(() => {});
   },
   sample() {
-    cue(() => tile(0, 1));
+    cue(() => (onPaper() ? rub(0, 0.5, 'three') : tile(0, 1)));
   },
   press() {
     cue(() => knock(0, 0.12, 520));
@@ -175,8 +176,75 @@ function noise(at: number, freq: number, q: number, dur: number, gain: number, t
   s.start(at, Math.random() * 0.8, dur + 0.02);
 }
 
+/** Na revista não há peças: a letra é escrita no papel. */
+const onPaper = () => activeScenery(useStore.getState()) === 'revista';
+
+/**
+ * Lápis e borracha de verdade, gravados: imitados, soavam como papel rasgando. Vêm do pacote
+ * "Pencil Sounds" do OpenGameArt (CC0), num arquivo só, com o agudo atenuado. Cada trecho
+ * começa e acaba em segundos, entre um traço e outro da gravação.
+ */
+const STROKES = {
+  one: [[0.05, 0.13], [0.335, 0.42], [0.42, 0.505], [0.66, 0.765]],
+  two: [[0, 0.13], [0.05, 0.2], [0.2, 0.335], [0.335, 0.505], [0.66, 0.89]],
+  three: [[0, 0.2], [0.13, 0.335], [0.2, 0.42], [0.27, 0.505]],
+  /** Os traços mais fortes e graves fazem a caneta que repassa a letra confirmada. */
+  pen: [[0.91, 1.04], [1.035, 1.17]],
+  erase: [[1.2, 1.33], [1.37, 1.56], [1.56, 1.73]],
+} satisfies Record<string, [from: number, to: number][]>;
+type Stroke = keyof typeof STROKES;
+const takes = new Map<Stroke, AudioBuffer[]>();
+const last = new Map<Stroke, number>();
+
+/** Recorta o trecho, sem estalo nas pontas e com todos na mesma altura. */
+function cut(tape: AudioBuffer, from: number, to: number): AudioBuffer {
+  const rate = tape.sampleRate;
+  const wave = tape.getChannelData(0).slice(Math.round(from * rate), Math.round(to * rate));
+  const loud = Math.sqrt(wave.reduce((a, y) => a + y * y, 0) / wave.length) || 1;
+  const edge = 0.007 * rate;
+  const take = ctx!.createBuffer(1, wave.length, rate);
+  take.copyToChannel(wave.map((y, i) => ((y * 0.1) / loud) * Math.min(1, i / edge, (wave.length - 1 - i) / edge)), 0);
+  return take;
+}
+
+/** Baixa a gravação só quando a mesa vai para a revista; até chegar, escreve-se em silêncio. */
+let asked = false;
+async function fetchTape() {
+  if (asked || !onPaper()) return;
+  asked = true;
+  try {
+    const res = await fetch('/sounds/pencil.wav');
+    if (!res.ok) throw new Error(`${res.status}`);
+    const tape = await ctx!.decodeAudioData(await res.arrayBuffer());
+    for (const [kind, spans] of Object.entries(STROKES)) takes.set(kind as Stroke, spans.map(([a, b]) => cut(tape, a, b)));
+  } catch {
+    // Sem rede agora: tenta de novo daqui a pouco, sem insistir a cada mudança da mesa.
+    setTimeout(() => ((asked = false), void fetchTape()), 15_000);
+  }
+}
+
+function rub(delay: number, gain: number, kind: Stroke) {
+  const list = takes.get(kind);
+  if (!list) return;
+  // Nunca o mesmo trecho duas vezes seguidas.
+  const k = ((last.get(kind) ?? 0) + 1 + Math.floor(Math.random() * (list.length - 1))) % list.length;
+  last.set(kind, k);
+  const s = ctx!.createBufferSource();
+  s.buffer = list[k];
+  s.playbackRate.value = vary(0.97, 0.05);
+  s.connect(out(gain, 0));
+  s.start(ctx!.currentTime + delay);
+}
+
+/** Tantos traços quantos a letra pede. */
+function written(cell: number): Stroke {
+  const ch = useStore.getState().game?.cells[cell]?.ch || 'I';
+  return 'CIJOSU'.includes(ch) ? 'one' : 'ABEFHKMNRWZ'.includes(ch) ? 'three' : 'two';
+}
+
 /** Azulejo assentando na madeira: estalo vítreo, corpo cerâmico e o baque do tabuleiro. */
 function tile(delay: number, gain: number) {
+  if (onPaper()) return rub(delay, gain * 0.35, 'one');
   const t = ctx!.currentTime + delay;
   const g = out(gain);
   const p = vary(1);
@@ -225,9 +293,11 @@ build();
 function perform(fx: Fx) {
   switch (fx.t) {
     case 'place':
+      if (onPaper()) return rub(0, fx.mine ? 0.2 : 0.07, written(fx.cell));
       pencil(0, fx.mine ? 0.34 : 0.12);
       return tile(fx.mine ? 0.12 : 0.13, fx.mine ? 0.42 : 0.16);
     case 'erase': {
+      if (onPaper()) return rub(0, fx.mine ? 0.16 : 0.06, 'erase');
       const g = out(fx.mine ? 0.3 : 0.12);
       noise(ctx!.currentTime, 2400, 0.7, 0.06, 0.5, g, 'highpass');
       return tone(ctx!.currentTime, vary(880), 0.05, 0.25, g, 'sine', 1.6);
@@ -252,7 +322,9 @@ function perform(fx: Fx) {
       // Uma nota por letra, junto com a onda; termina sempre em repouso.
       fx.cells.forEach((_, k) => {
         marimba(0.12 + k * WAVE, note(k + (fx.color % 3)), gain);
-        tile(0.12 + k * WAVE + 0.42, gain * 0.3);
+        // A peça soa quando volta a pousar; a caneta, enquanto cobre o lápis.
+        if (onPaper()) rub(0.14 + k * WAVE, gain * 0.2, 'pen');
+        else tile(0.12 + k * WAVE + 0.42, gain * 0.3);
       });
       const end = 0.16 + fx.cells.length * WAVE;
       [5, 7, 10].forEach((n) => marimba(end, note(n), gain * 0.7, 1.3));
@@ -273,7 +345,7 @@ function perform(fx: Fx) {
       return;
     case 'hint': {
       [9, 7, 11].forEach((n, k) => marimba(k * 0.07, note(n), 0.22, 1));
-      return tile(0.2, 0.4);
+      return onPaper() ? rub(0.12, 0.2, 'pen') : tile(0.2, 0.4);
     }
     case 'help':
       marimba(0, note(7), 0.36, 0.9);
@@ -325,6 +397,7 @@ function perform(fx: Fx) {
   }
 }
 
+useStore.subscribe(() => void fetchTape());
 onFx((fx) => fx.t !== 'wake' && fx.t !== 'step' && cue(() => perform(fx)));
 
 // O dedo só conta como gesto ao levantar; o mouse, ao apertar. Vale o que vier primeiro.

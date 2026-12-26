@@ -19,16 +19,23 @@
   --bisque: #e6eae8;
   --line: #d3d9d8;
   --alert: #a8321a;
+  /* Do cenário: a cor média da mesa e a da sombra que os painéis fazem nela. */
+  --ground: #9a6a3c;
+  --cast: 45 22 8;
   --radius: 18px;
-  --shadow: 0 1px 0 #fff inset, 0 -2px 0 rgb(120 100 80 / 0.16) inset, 0 2px 5px rgb(45 22 8 / 0.28), 0 18px 38px -10px rgb(45 22 8 / 0.5);
+  --shadow: 0 1px 0 #fff inset, 0 -2px 0 rgb(120 100 80 / 0.16) inset, 0 2px 5px rgb(var(--cast) / 0.28), 0 18px 38px -10px rgb(var(--cast) / 0.5);
   --gap: 16px;
   font: 400 16px/1.4 'Figtree Variable', system-ui, sans-serif;
   color: var(--ink);
   accent-color: var(--cobalt);
 }
+:root[data-scenery='praia'] { --ground: #d3b07c; --cast: 62 42 20; }
+:root[data-scenery='boteco'] { --ground: #4a2a1b; --cast: 22 10 6; }
+:root[data-scenery='revista'] { --ground: #6d7a75; --cast: 28 34 32; }
+:root[data-scenery='biblioteca'] { --ground: #4a2214; --cast: 24 10 6; }
 * { box-sizing: border-box; margin: 0; }
 html, body, #root { height: 100%; overflow: hidden; overscroll-behavior: none; }
-body { background: #9a6a3c; -webkit-tap-highlight-color: transparent; }
+body { background: var(--ground); -webkit-tap-highlight-color: transparent; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; border: 0; background: none; touch-action: manipulation; }
 button:disabled { cursor: default; }
@@ -48,7 +55,7 @@ h2 { font-size: 1.12rem; line-height: 1.25; }
 #labels { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
 .nametag {
   position: absolute; left: 0; top: 0; padding: 1px 8px 2px; border-radius: 7px; font-size: 0.76rem; font-weight: 650;
-  color: #fff; background: var(--glaze); box-shadow: 0 2px 5px rgb(45 22 8 / 0.45); white-space: nowrap; transition: opacity 0.2s;
+  color: #fff; background: var(--glaze); box-shadow: 0 2px 5px rgb(var(--cast) / 0.45); white-space: nowrap; transition: opacity 0.2s;
 }
 .floater {
   position: absolute; font: 800 2.2rem 'Figtree Variable', sans-serif; color: #fff; -webkit-text-stroke: 7px var(--glaze); paint-order: stroke fill;
@@ -63,7 +70,7 @@ h2 { font-size: 1.12rem; line-height: 1.25; }
 @keyframes reveal { from { opacity: 0; } }
 @keyframes settle { from { opacity: 0; transform: translateY(14px); } }
 
-.peek { position: absolute; width: max-content; max-width: 280px; padding: 9px 14px 10px; border-radius: 12px; background: var(--ink); color: #fff; font-weight: 560; line-height: 1.3; translate: -50% calc(-100% - 18px); opacity: 0; transition: opacity 0.12s; box-shadow: 0 8px 20px rgb(45 22 8 / 0.5); }
+.peek { position: absolute; width: max-content; max-width: 280px; padding: 9px 14px 10px; border-radius: 12px; background: var(--ink); color: #fff; font-weight: 560; line-height: 1.3; translate: -50% calc(-100% - 18px); opacity: 0; transition: opacity 0.12s; box-shadow: 0 8px 20px rgb(var(--cast) / 0.5); }
 .peek.on { opacity: 1; }
 
 /* Interface */
@@ -91,7 +98,7 @@ h2 { font-size: 1.12rem; line-height: 1.25; }
 .icon-btn.solid { background: var(--cobalt); color: #fff; }
 .icon-btn.live { background: #dcebdc; color: #2c5a1f; }
 .icon-btn.off { background: #f6dfd8; color: var(--alert); }
-.icon-btn.raised { background: var(--porcelain); box-shadow: 0 3px 0 #c9c3ba, 0 6px 12px rgb(45 22 8 / 0.4); color: var(--ink); }
+.icon-btn.raised { background: var(--porcelain); box-shadow: 0 3px 0 #c9c3ba, 0 6px 12px rgb(var(--cast) / 0.4); color: var(--ink); }
 .icon-btn em { position: absolute; top: -5px; right: -5px; min-width: 21px; padding: 0 5px; border-radius: 11px; font: 700 0.76rem/21px 'Figtree Variable'; color: #fff; background: var(--alert); }
 .joined { display: inline-flex; gap: 4px; }
 @media (hover: hover) {
@@ -124,7 +131,7 @@ input::placeholder { color: #737c94; }
 .guests img { width: 38px; height: 38px; padding: 3px; border-radius: 11px; background: color-mix(in oklab, var(--glaze) 24%, #fff); box-shadow: 0 0 0 2px var(--glaze) inset; animation: pop 0.35s cubic-bezier(0.3, 1.7, 0.5, 1); }
 .home form { display: grid; gap: 20px; }
 .you { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; }
-.look-btn { position: relative; width: 92px; height: 92px; padding: 0; border-radius: 22px; background: color-mix(in oklab, var(--glaze) 24%, #fff); box-shadow: 0 0 0 3px var(--glaze) inset, 0 4px 0 color-mix(in oklab, var(--glaze) 80%, #000), 0 8px 14px -4px rgb(45 22 8 / 0.4); transition: transform 0.09s, box-shadow 0.09s; }
+.look-btn { position: relative; width: 92px; height: 92px; padding: 0; border-radius: 22px; background: color-mix(in oklab, var(--glaze) 24%, #fff); box-shadow: 0 0 0 3px var(--glaze) inset, 0 4px 0 color-mix(in oklab, var(--glaze) 80%, #000), 0 8px 14px -4px rgb(var(--cast) / 0.4); transition: transform 0.09s, box-shadow 0.09s; }
 .look-btn:active { transform: translateY(3px); box-shadow: 0 0 0 3px var(--glaze) inset, 0 1px 0 color-mix(in oklab, var(--glaze) 80%, #000); }
 .look-btn img { width: 70px; height: 70px; animation: pop 0.35s cubic-bezier(0.3, 1.7, 0.5, 1); }
 .look-btn em { position: absolute; left: 50%; bottom: -9px; translate: -50% 0; padding: 1px 9px 2px; border-radius: 9px; font: 650 0.78rem 'Figtree Variable'; color: #fff; background: var(--ink); }
@@ -142,7 +149,7 @@ input::placeholder { color: #737c94; }
 .glazes label { cursor: pointer; }
 .glazes label > span {
   display: block; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 32% 24%, rgb(255 255 255 / 0.5), transparent 34%), var(--glaze);
-  box-shadow: 0 -3px 0 rgb(0 0 0 / 0.18) inset, 0 3px 5px rgb(45 22 8 / 0.35); transition: box-shadow 0.2s;
+  box-shadow: 0 -3px 0 rgb(0 0 0 / 0.18) inset, 0 3px 5px rgb(var(--cast) / 0.35); transition: box-shadow 0.2s;
 }
 /* Cor que já tem dono na mesa. */
 .glazes label:has(:disabled) { cursor: default; }
@@ -182,7 +189,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 @keyframes bump { 40% { transform: scale(1.32); } }
 .avatar {
   display: grid; place-items: center; width: 42px; height: 42px; flex: none; border-radius: 12px;
-  background: color-mix(in oklab, var(--glaze) 26%, #fff); box-shadow: 0 0 0 2.5px var(--glaze) inset, 0 2px 3px rgb(45 22 8 / 0.25);
+  background: color-mix(in oklab, var(--glaze) 26%, #fff); box-shadow: 0 0 0 2.5px var(--glaze) inset, 0 2px 3px rgb(var(--cast) / 0.25);
   transition: box-shadow 0.12s, filter 0.3s;
 }
 .avatar img { width: 78%; height: 78%; object-fit: contain; }
@@ -200,6 +207,24 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .levels input:focus-visible + span { outline: 3px solid var(--cobalt); outline-offset: 3px; }
 .levels small { color: var(--ink-2); font-size: 0.88rem; }
 @media (hover: hover) { .levels input:not(:checked) + span:hover { color: var(--ink); background: rgb(255 255 255 / 0.6); } }
+.scenery { display: grid; gap: 8px; }
+.scenery > div { position: relative; }
+.scenery button, .scenery li { display: flex; align-items: center; gap: 11px; width: 100%; min-height: 46px; padding: 0 14px; border-radius: 12px; text-align: left; }
+.scenery button { padding-right: 44px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2350597a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9.5 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center / 20px; box-shadow: 0 0 0 1px var(--line) inset, 0 2px 0 var(--line); }
+.scenery b { flex: 1; font-weight: 620; }
+.scenery ul { position: absolute; z-index: 5; inset: calc(100% + 6px) 0 auto; padding: 5px; border-radius: 15px; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 14px 32px -8px rgb(var(--cast) / 0.5); outline: none; scroll-margin: 12px; animation: reveal 0.14s ease-out; }
+.scenery li { min-height: 44px; padding: 0 9px; border-radius: 10px; cursor: pointer; }
+.scenery li.at { background: var(--bisque); }
+.scenery li[aria-selected='true'] { color: var(--cobalt); }
+/* Tampo da mesa por fora, tabuleiro por dentro. */
+.swatch { flex: none; width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle, var(--board) 0 44%, var(--top) 47%); box-shadow: 0 0 0 1px rgb(0 0 0 / 0.12) inset; }
+.swatch[data-of='madeira'] { --top: #d09a5c; --board: #7a4425; }
+.swatch[data-of='praia'] { --top: #dcbd85; --board: #2b5a70; }
+.swatch[data-of='boteco'] { --top: #4a3122; --board: #8a2c42; }
+.swatch[data-of='revista'] { --top: #6d7a75; --board: #e8dfc6; }
+.swatch[data-of='biblioteca'] { --top: #5c2a18; --board: #1f5a3c; }
+.swatch[data-of='auto'] { background: conic-gradient(#d09a5c 0 20%, #2b5a70 0 40%, #8a2c42 0 60%, #e8dfc6 0 80%, #1f5a3c 0); }
+.scenery small { color: var(--ink-2); font-size: 0.88rem; }
 .themes { display: grid; gap: 12px; }
 .themes h3 { margin: 0 0 6px; font: 600 0.84rem 'Figtree Variable'; color: var(--ink-2); }
 .themes div > div { display: flex; flex-wrap: wrap; gap: 7px; }
@@ -295,7 +320,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .progress.dense i { border-radius: 0; }
 
 .pagenav { position: absolute; z-index: 1; left: 4px; top: 4px; display: flex; gap: 8px; pointer-events: auto; }
-.sheetlet { display: grid; gap: 4px; width: 50px; height: 66px; padding: 5px; border-radius: 9px; background: var(--porcelain); box-shadow: 0 3px 0 #c9c3ba, 0 6px 12px rgb(45 22 8 / 0.4); }
+.sheetlet { display: grid; gap: 4px; width: 50px; height: 66px; padding: 5px; border-radius: 9px; background: var(--porcelain); box-shadow: 0 3px 0 #c9c3ba, 0 6px 12px rgb(var(--cast) / 0.4); }
 .sheetlet.locked { place-items: center; color: var(--ink-2); opacity: 0.82; }
 .sheetlet button { position: relative; overflow: hidden; min-height: 0; padding: 0; border-radius: 5px; background: linear-gradient(0deg, #9db0e6 calc(var(--done) * 100%), var(--bisque) 0); box-shadow: 0 0 0 1px rgb(40 50 80 / 0.16) inset; transition: box-shadow 0.15s; }
 .sheetlet button[aria-current] { box-shadow: 0 0 0 2.5px var(--cobalt) inset; }
@@ -417,7 +442,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .pagenav .count { display: none; }
 /* No celular a grade ocupa tudo: páginas fechadas viram só a contagem. */
 .narrow .pagenav { align-items: flex-end; gap: 5px; }
-.narrow .pagenav .count { display: block; padding: 2px 9px 3px; border-radius: 9px; font-size: 0.84rem; font-weight: 650; background: var(--porcelain); box-shadow: 0 2px 0 #c9c3ba, 0 4px 8px rgb(45 22 8 / 0.35); }
+.narrow .pagenav .count { display: block; padding: 2px 9px 3px; border-radius: 9px; font-size: 0.84rem; font-weight: 650; background: var(--porcelain); box-shadow: 0 2px 0 #c9c3ba, 0 4px 8px rgb(var(--cast) / 0.35); }
 .narrow .sheetlet.locked, .narrow .lone .sheetlet { display: none; }
 .narrow .sheetlet { width: 40px; height: 52px; padding: 4px; }
 .narrow .sheetlet img { width: 13px; height: 13px; }
