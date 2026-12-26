@@ -94,7 +94,7 @@ Afinação|Costuma faltar no chuveiro|1
 Afinador|Visita o piano e discute com cada corda|1
 Afinar|Torcer a cravelha até acertar|1
 Solfejo|Cantar as notas pelo próprio nome|2
-Ouvido|O absoluto reconhece a nota sem ajuda|1
+Ouvido|O (?) absoluto reconhece a nota sem ajuda|1
 Absoluto|Ouvido que dispensa diapasão|1
 Harmônico|Som fantasma de quem só roça a corda|3
 Tessitura|Faixa em que a voz trabalha sem sofrer|3
@@ -141,7 +141,7 @@ Entoar|Pôr a melodia na voz|2
 # Orquestra e instrumentos
 Orquestra|Cem músicos obedecem a uma varinha|1
 Sinfônica|Orquestra das grandes, como a OSESP|1
-Filarmônica|A de Viena toca no Ano-Novo|2
+Filarmônica|A (?) de Viena toca no Ano-Novo|2
 Câmara|Música para poucos, em sala pequena|1
 Banda|Chico a viu passar|1
 Coreto|Palco redondo no meio da praça|1
@@ -356,7 +356,7 @@ Sabiá|Ave de Tom e Chico, vaiada em festival|2
 Wave|Onda de Jobim, em inglês|2
 Corcovado|Morro que Tom via da janela|2
 Ipanema|Por onde passa a garota mais cantada|1
-Garota|A de Ipanema tinha nome: Helô|1
+Garota|A (?) de Ipanema tinha nome: Helô|1
 Saudade|Uma bossa de 1958 mandou que ela chegasse|2
 Desafinado|Defesa bossa-novista de quem erra o tom|1
 Luiza|Valsa de Tom com nome de moça e um Z|2

@@ -43,7 +43,7 @@ Ação|Item da ata ou pedaço da empresa|1
 Lead|Contato que vendas quer aquecer|3
 Demo|Hora em que o que funcionava para de funcionar|2
 Time|Onze em campo, dez ou menos no Scrum|1
-Dono|O do produto cuida do backlog|2
+Dono|O (?) do produto cuida do backlog|2
 Tribo|Grupo de squads no modelo Spotify|2
 Squad|Esquadrão que trocou a farda pelo moletom|3
 Guilda|Corporação medieval ressuscitada pelo Spotify|2
@@ -190,11 +190,11 @@ BNDES|Banco federal do desenvolvimento (sigla)|1
 CVM|Xerife do mercado de capitais (sigla)|2
 Touro|Bicho do mercado em alta|2
 Urso|Bicho do mercado em baixa|2
-Bolsa|A de valores sobe, a de mão pesa|1
+Bolsa|A (?) de valores sobe, a de mão pesa|1
 Juro|Aluguel do dinheiro|1
 Lucro|O que sobra depois de tudo|1
 Ágio|O que se paga acima do valor|1
-Custo|O afundado não deveria pesar na decisão|2
+Custo|O (?) afundado não deveria pesar na decisão|2
 Renda|Fixa ou variável, na carteira|1
 Preço|Na etiqueta, sempre termina em 99|1
 Valor|O que se recebe, para Buffett|2
@@ -223,7 +223,7 @@ Mora|Atraso, no contrato|2
 Fundo|Junta o dinheiro de muitos, ou o do poço|1
 Ativo|O que a empresa tem|1
 Passivo|O que a empresa deve|1
-Dívida|A técnica também cobra juros|1
+Dívida|A (?) técnica também cobra juros|1
 Fiador|Amigo que assina e se arrepende|1
 Aval|Assinatura que garante a do outro|2
 Banco|Empresta guarda-chuva só com sol|2
@@ -260,11 +260,11 @@ Alinhar|Marcar reunião para concordar de novo|2
 Sinergia|Dois mais dois igual a cinco, em slides|2
 Mindset|Palavra de coach para jeito de pensar|2
 Entrega|O que conta, no fim da sprint|1
-Data|A de lançamento já foi anunciada|1
-Dia|O útil tem oito horas, na teoria|1
-Hora|A extra nem sempre aparece no banco|1
+Data|A (?) de lançamento já foi anunciada|1
+Dia|O (?) útil tem oito horas, na teoria|1
+Hora|A (?) extra nem sempre aparece no banco|1
 Mês|Fecha para alegria do financeiro|1
-Ano|O fiscal nem sempre começa em janeiro|1
+Ano|O (?) fiscal nem sempre começa em janeiro|1
 Semana|Unidade em que "só mais uma" se repete|1
 Sexta|Dia em que não se faz deploy|1
 Segunda|Dia com má fama no escritório|1
@@ -335,11 +335,11 @@ Estrela|Cresce e domina, na matriz BCG|2
 Abismo|Geoffrey Moore o viu antes do grande público|3
 Curva|Em "S", mostra o avanço do projeto|2
 Ponte|Leva a startup até a próxima rodada|2
-Escada|A corporativa não tem corrimão|2
-Teto|O de vidro barra mulheres na carreira|1
+Escada|A (?) corporativa não tem corrimão|2
+Teto|O (?) de vidro barra mulheres na carreira|1
 Piso|Salário mínimo da categoria|1
 Pilar|Todo programa de mudança tem três|2
-Base|A da pirâmide tem mais gente e menos bônus|1
+Base|A (?) da pirâmide tem mais gente e menos bônus|1
 Topo|Lugar solitário do organograma|1
 Cargo|Cresce no cartão de visita antes do salário|2
 Vaga|Pede cinco anos numa tecnologia de três|2
@@ -395,14 +395,14 @@ Poker|Jogo de cartas que estima tarefas|2
 Camiseta|Mede esforço em P, M e G|2
 Buffer|Folga no fim da corrente crítica|3
 Folga|Gordura do cronograma ou dia sem crachá|1
-Corrente|A crítica é de Goldratt|3
+Corrente|A (?) crítica é de Goldratt|3
 Caminho|O crítico não tem folga|2
 Crítico|Caminho que dita a data final|2
 Dependência|Tarefa que espera por outra equipe|2
 Bloqueio|Post-it vermelho no quadro|2
 Escalar|Levar o problema um andar acima|2
 Escalada|Subida do conflito até a diretoria|2
-Ritmo|O sustentável não pede hora extra|2
+Ritmo|O (?) sustentável não pede hora extra|2
 Cadência|Regularidade das entregas e do tambor|2
 Tambor|Marca o ritmo na teoria das restrições|1
 Restrição|O elo mais fraco, para Goldratt|3
@@ -420,10 +420,10 @@ Bolo|Reúne o setor inteiro em dois minutos|1
 Férias|Trinta dias com resposta automática|1
 Feriado|O que cai na quinta pede ponte|1
 Ponto|Marca a entrada ou encerra a frase|1
-Mesa|A de negociação não tem gavetas|1
+Mesa|A (?) de negociação não tem gavetas|1
 Cadeira|Giratória, some quando se vai ao banheiro|1
 Baia|Divisória do cavalo e do funcionário|2
-Sala|A de guerra não tem janelas|1
+Sala|A (?) de guerra não tem janelas|1
 Elevador|Cenário da conversa sobre o tempo|1
 Crachá|Abre a catraca e identifica no almoço|1
 Catraca|Conta quem entra na firma|1
@@ -495,7 +495,7 @@ Holacracia|Empresa sem chefes, com círculos|3
 Silo|Guarda grãos ou informação que não circula|1
 Feudo|Departamento com muralha|2
 Cultura|Come a estratégia no café da manhã|2
-Clima|O organizacional também tem trovoada|1
+Clima|O (?) organizacional também tem trovoada|1
 Valores|Quadro na parede que ninguém decorou|1
 Ética|Obra de Spinoza e pauta do compliance|1
 Compliance|Setor que manda devolver o brinde|2
@@ -505,11 +505,11 @@ Fraude|Contabilidade criativa que foi longe demais|1
 Enron|Gigante da energia que maquiava balanços|3
 Lehman|Banco que quebrou em 2008|3
 Subprime|Hipoteca arriscada da crise de 2008|2
-Bolha|A das tulipas estourou em 1637|2
+Bolha|A (?) das tulipas estourou em 1637|2
 Tulipa|Flor da primeira bolha famosa|2
 Crash|Quebra da bolsa em 1929|1
 Garagem|Berço da HP e da Apple|1
-Vale|O refeição alimenta, o do Silício investe|2
+Vale|O (?) refeição alimenta, o do Silício investe|2
 Pirâmide|Esquema em que a base paga o topo|1
 Barganha|Pechincha que se faz ou se acha|1
 Regatear|Pedir desconto na feira com método|1
@@ -562,7 +562,7 @@ Rubricar|Assinar curto em cada página|1
 Carona|Economista chama assim quem usa sem pagar|2
 Comuns|Pasto de todos, tragédia de Hardin|3
 Prisioneiro|Protagonista do dilema da teoria dos jogos|2
-Dilema|O do inovador é de Christensen|2
+Dilema|O (?) do inovador é de Christensen|2
 Christensen|Clayton da inovação disruptiva|3
 Disrupção|Inovação que derruba o líder por baixo|2
 Inovação|Setor com pufe colorido|2
@@ -611,7 +611,7 @@ Asana|App de tarefas com nome de postura de ioga|3
 Monday|App de trabalho com nome de segunda-feira|3
 Outlook|Agenda e e-mail da Microsoft|1
 Meet|Sala de vídeo do Google|1
-Elo|O mais fraco define a corrente|1
+Elo|O (?) mais fraco define a corrente|1
 Fim|Data que o cronograma promete|2
 Início|No Gantt, ponta esquerda da barra|1
 Meio|Parte do projeto em que ninguém dorme|2
@@ -621,7 +621,7 @@ Dado|Rola no tabuleiro e embasa a decisão|2
 Fato|O que resta depois de tirar a opinião|1
 Erro|Aprendizado, se não for o segundo igual|2
 Falha|Rápida, na cartilha da startup|2
-Lição|A aprendida fecha o projeto|2
+Lição|A (?) aprendida fecha o projeto|2
 Causa|A raiz se acha com cinco porquês|1
 Raiz|Causa que está embaixo das outras|1
 Porquê|Pergunte cinco vezes, ensina a Toyota|2
@@ -631,16 +631,16 @@ Titanic|Projeto que ignorou o aviso de risco|1
 Iceberg|Risco com nove décimos escondidos|1
 Freio|O que o financeiro puxa|2
 Trilho|O projeto sai dele quando descarrila|1
-Trem|O de entregas é do SAFe|3
+Trem|O (?) de entregas é do SAFe|3
 Mão|Sela o acordo com um aperto|1
 Braço|Falta quando a demanda aperta|2
-Voz|A do cliente aparece na pesquisa|1
+Voz|A (?) do cliente aparece na pesquisa|1
 Paz|O que se assina depois da guerra|1
 Guerra|Sala dela reúne o time na crise|1
 General|Patente de Sun Tzu|2
 Trégua|Pausa no conflito entre áreas|1
 Regra|O jogo tem, a exceção confirma|1
-Lei|A de Parkinson não passou no Congresso|2
+Lei|A (?) de Parkinson não passou no Congresso|2
 Norma|Texto da ABNT|1
 ISO|Organização dos certificados 9001 (sigla)|1
 ABNT|Espaçamento e margem do TCC (sigla)|1
@@ -717,7 +717,7 @@ Candidato|Concorre à vaga ou à eleição|1
 Carreira|Corrida que dura décadas|1
 Promoção|Cargo novo ou leve três, pague dois|1
 Atestado|Papel que justifica a gripe de segunda|1
-Aviso|O prévio dura trinta dias|1
+Aviso|O (?) prévio dura trinta dias|1
 Rescisão|Fim do contrato de trabalho|1
 Aposentado|Quem não precisa mais de crachá|1
 Scranton|Cidade da Dunder Mifflin|3
@@ -734,7 +734,7 @@ Soja|Grão que pesa na balança comercial|1
 Insumo|Entra na fábrica para virar produto|1
 Fábrica|Lá dentro nasceu o lean|2
 Oficina|Conserta carro ou junta post-its|1
-Balança|A comercial pesa exportações|2
+Balança|A (?) comercial pesa exportações|2
 Superávit|Sobra nas contas públicas|1
 Déficit|Falta nas contas públicas|1
 Nasdaq|Bolsa das empresas de tecnologia|2
@@ -755,7 +755,7 @@ Sintoma|Atraso, quando a causa é outra|2
 Autópsia|Exame do projeto que não sobreviveu|2
 Funeral|Cerimônia do projeto cancelado|2
 Zumbi|Projeto morto que ainda anda|1
-Elefante|O branco custa caro e não serve|1
+Elefante|O (?) branco custa caro e não serve|1
 Sapo|Engula o maior logo cedo, diz o guru|1
 Gato|Pastoreá-lo é liderar especialistas|2
 Galinha|Dá o ovo do café, mas não se compromete|2
@@ -763,12 +763,12 @@ Porco|Comprometido com o bacon na fábula do Scrum|2
 Formiga|Planejou o inverno|1
 Cigarra|Não fez reserva para o inverno|1
 Abelha|Operária com rainha|1
-Lobo|O de Wall Street foi DiCaprio|1
+Lobo|O (?) de Wall Street foi DiCaprio|1
 Tubarão|Investidor do programa de pitch|1
-Cisne|O negro é o evento raro de Taleb|2
+Cisne|O (?) negro é o evento raro de Taleb|2
 Taleb|Autor de "A lógica do cisne negro"|3
 Rinoceronte|Cinza, é o risco óbvio e ignorado|3
-Cavalo|O de Troia foi entrega sem inspeção|1
+Cavalo|O (?) de Troia foi entrega sem inspeção|1
 Troia|Aceitou a entrega sem inspecionar|1
 Babel|Torre que parou por falha de comunicação|1
 Pinguim|Trabalha de terno todo dia|2
@@ -786,7 +786,7 @@ Melancia|Projeto verde por fora e vermelho por dentro|1
 Cebola|Problema de muitas camadas|2
 Fatia|Pedaço de mercado ou de pizza|1
 Bola|Está com você, quando a pendência é sua|1
-Jogo|O de soma zero só tem um vencedor|1
+Jogo|O (?) de soma zero só tem um vencedor|1
 Aposta|Projeto novo, na versão honesta|2
 Trunfo|Carta guardada para o fim da negociação|1
 Baralho|Fibonacci mora no do planning|2
@@ -809,8 +809,8 @@ Urgência|Grita mais alto que a importância|2
 Pressa|Inimiga da perfeição|1
 Perfeição|O ótimo que atrasa o bom|2
 Bom|O ótimo é inimigo dele|1
-Ótimo|O de Pareto não melhora um sem piorar outro|2
-Limite|O do WIP evita começar demais|2
+Ótimo|No (?) de Pareto, um só ganha se outro perde|2
+Limite|O (?) do WIP evita começar demais|2
 Estoico|Sêneca, na estante do executivo|2
 Sêneca|Sem saber o porto, nenhum vento ajuda|2
 Vento|Sem rumo, nenhum é favorável|1
@@ -827,8 +827,8 @@ Hábito|Vinte e um dias, diz o mito|1
 Agrado|Brinde com logotipo|2
 Brinde|Caneca, ou tim-tim no fim do projeto|1
 Caneca|Prêmio de melhor chefe do mundo|1
-Festa|A da firma rende assunto até março|1
-Discurso|O do CEO passa do tempo|1
+Festa|A (?) da firma rende assunto até março|1
+Discurso|O (?) do CEO passa do tempo|1
 Aplauso|Bônus que não custa nada|1
 Sine die|Adiado sem data, em latim|2
 Pro rata|Proporcional, em latim|2
@@ -865,14 +865,14 @@ Alívio|O que se sente quando cancelam a reunião|1
 Antes|Quando o risco deveria ser levantado|1
 Apego|Mantém vivo o projeto que já morreu|2
 Aperto|De mão ou de cinto, conforme a verba|1
-Apoio|O moral não paga hora extra|2
+Apoio|O (?) moral não paga hora extra|2
 Aporte|Cheque do investidor à empresa|2
 Arcar|Ficar com a conta e as consequências|2
 Bancar|Pagar a conta ou fazer-se de valente|2
 Birra|Negociação da criança no mercado|1
 Briga|Reunião sem pauta e sem modos|1
 Cacife|O que falta a quem blefa alto|2
-Chão|O de fábrica é onde o gemba acontece|2
+Chão|O (?) de fábrica é onde o gemba acontece|2
 Chavão|"Pensar fora da caixa", por exemplo|1
 Ciente|Resposta seca ao memorando|1
 Começo|A parte mais otimista do projeto|1
@@ -901,7 +901,7 @@ Guichê|Janelinha que manda pegar outra senha|1
 Hábil|Assim é o tempo que basta, no juridiquês|3
 Impor|Decidir sem consultar o time|1
 Jogada|De mestre, depois que deu certo|1
-Junta|A comercial registra a empresa|2
+Junta|A (?) comercial registra a empresa|2
 Lábia|Talento do vendedor que não vai no CRM|2
 Lastro|Garantia por trás da moeda|2
 Mandar|Verbo do chefe, não do líder|1
@@ -938,23 +938,23 @@ Bomba|Estoura na mão do gerente novo|1
 Canal|O Slack tem um para cada assunto morto|2
 Choque|De gestão, promete o diretor novo|2
 Cúpula|Reunião de chefes de Estado|1
-Folha|A de pagamento pesa mais que papel|1
+Folha|A (?) de pagamento pesa mais que papel|1
 Força|Abre a FOFA, antes da oportunidade|2
 Frente|Quem abre várias não avança em nenhuma|2
 Ganho|Os dois lados o têm no bom acordo|2
 Grupo|Nele todos visualizam, ninguém responde|1
-Humor|O do chefe define o da reunião|1
+Humor|O (?) do chefe define o da reunião|1
 Ideia|Vale pouco sem execução|1
 Jargão|Dialeto do consultor|1
 Lanche|Atrai o time para a reunião das seis|1
 Legado|Herança que ninguém quer manter|1
-Linha|A do tempo vai do sonho ao atraso|2
+Linha|A (?) do tempo vai do sonho ao atraso|2
 Método|Cada consultoria vende o seu|1
 Moroso|Trâmite de repartição|2
 Obra|Projeto com tapume e atraso|1
-Ócio|O criativo é de Domenico De Masi|3
-Ônus|O da prova cabe a quem acusa|2
-Porta|A da chefia está sempre aberta, dizem|1
+Ócio|O (?) criativo é de Domenico De Masi|3
+Ônus|O (?) da prova cabe a quem acusa|2
+Porta|A (?) da chefia está sempre aberta, dizem|1
 Praxe|Faz-se assim porque sempre se fez|2
 Refém|Empresa de um só fornecedor|2
 Sonho|É grande no livro sobre Lemann e sócios|3

@@ -19,6 +19,9 @@ acostumado às cruzadas diretas de revista. A dica aparece dentro de uma casa pe
 - Correta. Na dúvida sobre um fato (data, autor, capital, símbolo), escolha outra dica.
 - Concorda com a resposta em gênero, número e classe: verbo pede verbo, sigla avisa `(sigla)`,
   inglês avisa `em inglês` quando não for termo corrente do ofício.
+- Quando a dica é uma frase com a resposta faltando, marque o lugar com `(?)`, como nas revistas: `O (?) de Aquiles era
+  fatal`, `O (?) negro derruba a certeza`. Nunca deixe o artigo solto ("O de Aquiles…"): ele parece letra ou símbolo.
+- Com a resposta na mão, a dica precisa ficar clara. Se ainda pede explicação, escreva outra.
 - Não contém a resposta, nem o mesmo radical.
 - Sem ofensa a grupos, sem baixaria, sem política partidária atual.
 - Varie a forma: não comece várias seguidas do mesmo jeito.

@@ -44,7 +44,7 @@ Nhoque|Bolinha que dá sorte no dia 29|1
 Sal|Ausência que todo mundo nota|1
 Alho|Afasta vampiro e namorado|1
 Óleo|Não se mistura com água|1
-Azeite|O bom é extravirgem|1
+Azeite|O bom (?) é extravirgem|1
 Ovo|Clara, gema e uma pergunta filosófica|1
 Gema|Amarelo do ovo ou pedra preciosa|1
 Clara|Parte do ovo que vira neve|1
@@ -166,7 +166,7 @@ Avelã|Noz do chocolate italiano|1
 Amêndoa|Coração do marzipã|1
 Pistache|Verde caro da moda|1
 Amendoim|Paçoca antes do pilão|1
-Castanha|A do Pará também é do Brasil|1
+Castanha|A (?) do Pará também é do Brasil|1
 Macadâmia|Noz australiana de casca duríssima|2
 Pinhão|Semente do inverno paranaense|1
 Linhaça|Semente do ômega vegetal|1
@@ -290,7 +290,7 @@ Ganso|Fornecedor de foie gras|1
 Coelho|Entrega ovos, mas vai à caçarola|1
 Cordeiro|Animal de Deus com hortelã|1
 Carneiro|Buchada dá trabalho a ele|1
-Cabrito|O bom não berra|1
+Cabrito|O bom (?) não berra|1
 Bode|Carne nordestina que expia culpas|1
 Javali|Porco de Obélix|1
 Rã|Tem gosto de frango, garante quem come|1
@@ -390,7 +390,7 @@ Hambúrguer|Alemão no nome, americano no pão|1
 Kafta|Carne árabe moldada no espeto|1
 Kebab|Espeto turco que virou sanduíche|1
 # Queijos
-Queijo|O suíço é cheio de argumentos furados|1
+Queijo|O (?) suíço é cheio de argumentos furados|1
 Brie|Queijo francês de casca branca, com geleia|1
 Gouda|Queijo holandês de cera amarela|2
 Edam|Queijo que, lido ao contrário, é "made"|3
@@ -521,7 +521,7 @@ Arancini|Bolinhas sicilianas de arroz|3
 Caprese|Salada com as cores da bandeira italiana|2
 Minestrone|Sopa italiana de tudo que há na horta|2
 Polpetta|Almôndega da nonna|2
-Vitello|O tonnato é frio e leva molho de atum|3
+Vitello|O (?) tonnato é frio e leva molho de atum|3
 Paella|Panela valenciana de arroz e açafrão|1
 Tapas|Porções que o espanhol não dá, serve|1
 Tortilla|Omelete de batata em Madri|2
@@ -987,11 +987,11 @@ Picante|Arde na boca e na conversa|1
 Insosso|Comida que esqueceu o tempero|1
 Crocante|Faz barulho ao morder|1
 Pitada|Medida de dois dedos|1
-Ponto|O do bife é a pergunta do garçom|1
+Ponto|O (?) do bife é a pergunta do garçom|1
 Neve|Clara bem batida|1
 Crosta|Casca dourada do pão e da Terra|1
 Molho|Conjunto de chaves ou cobertura do macarrão|1
-Tempero|O da avó não tem receita|1
+Tempero|O (?) da avó não tem receita|1
 Receita|Lista de bolo ou alívio do fisco|1
 Porção|Batata frita para a mesa toda|1
 Sobra|Janta de amanhã|1

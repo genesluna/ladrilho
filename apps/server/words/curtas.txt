@@ -52,11 +52,11 @@ ET|Queria telefonar para casa|1
 Om|Sílaba da meditação|2
 Lê|Percorre as páginas|1
 Vi|Avô do Vim|3
-Ar|O da graça é de quem aparece|2
+Ar|Quem aparece dá o (?) da graça|2
 Ás|Carta mais alta, ou craque|1
 Ué|Exclamação de quem estranhou|1
 Ana|A Karenina de Tolstói|1
-Asa|A de Ícaro era de cera|1
+Asa|A (?) de Ícaro era de cera|1
 Ave|Saudação romana que também voa|2
 Axé|Energia que virou gênero baiano|1
 Bit|Zero ou um|1
@@ -80,7 +80,7 @@ Ira|O pecado de Aquiles|2
 Íon|Átomo com carga|1
 KPI|Indicador-chave (sigla)|3
 Lar|Casa com afeto|1
-Lei|A de Murphy nunca falha|1
+Lei|A (?) de Murphy nunca falha|1
 Luz|Onda e partícula|1
 Log|Diário de bordo do servidor|2
 Mãe|A placa principal do computador|2
@@ -128,7 +128,7 @@ Paz|A que Tolstói pôs depois da guerra|1
 Pia|Batismal ou cheia de louça|1
 Rol|Lista antiga de roupas|2
 Sul|Lado oposto da agulha da bússola|1
-Voo|O da galinha é curto|1
+Voo|O (?) da galinha é curto|1
 Uno|Fiat que virou folclore|1
 Cós|Parte da calça onde passa o cinto|2
 Lua|Pink Floyd visitou o lado escuro|1
@@ -203,7 +203,7 @@ Sudo|Palavra mágica do terminal|3
 Swap|Troca, em inglês|2
 Tabu|Assunto proibido, ou jogo|1
 Teia|Rede da aranha|1
-Teor|O alcoólico vem no rótulo|1
+Teor|O (?) alcoólico vem no rótulo|1
 Thor|Filho de Odin com martelo|1
 Unix|Avô do Linux e do macOS|3
 Ursa|A Maior guia o navegante|1
@@ -224,26 +224,26 @@ Alce|Cervo de chifres largos|1
 Amém|Assim seja|1
 Anel|Um para a todos governar|1
 Ária|Solo da ópera|1
-Asno|O de Buridan morreu de dúvida|2
+Asno|O (?) de Buridan morreu de dúvida|2
 Atlas|Carregava o céu nos ombros|1
 Avós|Pais em segunda edição|1
 Bode|Expiatório de toda equipe|1
 Boia|Flutua, ou é marmita|1
 Cais|Pessoa dizia que é saudade de pedra|2
 Cera|Vela, ouvido e enrolação|1
-Cisne|O negro é imprevisível, diz Taleb|2
+Cisne|O (?) negro é imprevisível, diz Taleb|2
 Clã|Família escocesa|1
 Crer|Verbo de São Tomé, depois de ver|1
 Data|O formato dela divide nações|2
 Eixo|O x e o y|1
-Erro|O 404 é o mais famoso|1
+Erro|O (?) 404 é o mais famoso|1
 Foca|Repórter iniciante|2
 Fuso|A Bela Adormecida se espetou num|2
 Gume|O fio da faca|1
 Hino|O nosso começa às margens de um riacho|1
 Iate|Barco de quem não olha o preço|1
 Idem|O mesmo, em latim|1
-Lira|A de Orfeu amansava feras|1
+Lira|A (?) de Orfeu amansava feras|1
 Loja|Lugar de vender ou de maçons|1
 Mapa|Não é o território|2
 Nove|Prova que confere a conta|2
@@ -325,7 +325,7 @@ Abu|Dhabi vem logo depois|1
 Axl|O vocalista do Guns N' Roses|2
 Bah|Espanto de gaúcho|1
 Bar|Escritório do boêmio|1
-Baú|O de Silvio Santos era da felicidade|1
+Baú|O (?) de Silvio Santos era da felicidade|1
 Bem|Costuma vencer no fim do filme|1
 Bis|Pedido da plateia satisfeita|1
 Bip|Recado eletrônico dos anos 90|1
@@ -449,7 +449,7 @@ Lou|Reed do Velvet Underground|2
 LSD|Lucy no céu com diamantes|2
 Mac|Micro com maçã|1
 Mal|Dá flores em Baudelaire|2
-Mão|A do pianista vale seguro|1
+Mão|A (?) do pianista vale seguro|1
 Map|Aplica a função a cada item|3
 Mar|Moisés abriu um|1
 Mas|Conjunção que estraga o elogio|1
@@ -506,7 +506,7 @@ Pix|Cai na conta em segundos|1
 PNG|Imagem que aceita transparência (sigla)|2
 Poe|Autor de O Corvo|1
 Pop|Arte de Andy Warhol|1
-Pôr|O do sol rende aplausos no Arpoador|1
+Pôr|O (?) do sol rende aplausos no Arpoador|1
 Pós|Curso depois do curso|1
 Pró|O contrário do contra|1
 Pua|Furadeira do marceneiro antigo|3
@@ -577,7 +577,7 @@ Uso|Faz dupla com o costume|1
 USP|Universidade do Butantã (sigla)|1
 UTI|Tratamento intensivo (sigla)|1
 Vai|Grito que antecede Corinthians|1
-Vão|O do MASP é livre|1
+Vão|O (?) do MASP é livre|1
 Vau|Trecho raso do rio|2
 Vaz|Nome do meio de Camões|2
 Vem|Convite para se aproximar|1
@@ -612,11 +612,11 @@ Alar|Dar asas|2
 Alho|Afasta vampiros e pretendentes|1
 Aliá|Fêmea do elefante, na escola antiga|2
 Alto|Como fala quem não usa fone|1
-Alvo|O de Guilherme Tell era uma maçã|2
+Alvo|O (?) de Guilherme Tell era uma maçã|2
 Amar|Verbo intransitivo de Mário de Andrade|1
 Amor|Fogo que arde sem se ver|1
 Anão|O Soneca ou o Zangado|1
-Anjo|O torto mandou Drummond ser gauche|1
+Anjo|O (?) torto mandou Drummond ser gauche|1
 Anil|Azul do céu e do sabão da avó|1
 Ante|Preposição de quem está em frente|2
 Anta|Maior mamífero terrestre do Brasil|1
@@ -631,7 +631,7 @@ Asco|Sentimento diante da barata|1
 Atar|Dar o nó|1
 Ator|Paga as contas fingindo|1
 Atum|Peixe que mais conhece lata|1
-Auto|O da Compadecida é de Suassuna|1
+Auto|O (?) da Compadecida é de Suassuna|1
 Aval|Assinatura que compromete o amigo|1
 Avaro|Harpagão, na peça de Molière|1
 Babá|Mary Poppins, por profissão|1
@@ -640,15 +640,15 @@ Bali|Ilha indonésia de templos e surfistas|1
 Bamba|Mestre do samba|1
 Bebê|Chora sem abrir chamado|1
 Belo|Diz-se do horizonte mineiro|1
-Beco|O do Batman fica na Vila Madalena|1
+Beco|O (?) do Batman fica na Vila Madalena|1
 Beijo|Klimt pintou um todo dourado|1
 Bico|Trabalho extra do tucano|1
 Bife|Pode ser a cavalo|1
 Bile|Líquido verde do fígado|1
 Bispo|Só anda na diagonal|1
-Bobo|O da corte dizia verdades|1
+Bobo|O (?) da corte dizia verdades|1
 Boca|Vem antes de Juniors na Bombonera|1
-Bolo|O de aniversário apanha sopro|1
+Bolo|O (?) de aniversário apanha sopro|1
 Bola|Redonda que o craque chama de você|1
 Bolsa|Sobe, cai e combina com o sapato|1
 Bota|Calçado com o formato da Itália|1
@@ -663,7 +663,7 @@ Cano|Leva água, e quem fica esperando leva|1
 Capa|Superman usa, livro também|1
 Cara|O outro lado da coroa|1
 Caro|Adjetivo do remetente e da etiqueta|1
-Casa|A muito engraçada não tinha teto|1
+Casa|A (?) muito engraçada não tinha teto|1
 Caso|Sherlock resolve, amante tem|1
 Cego|O nó que ninguém desata|1
 Cela|Quarto de monge ou de preso|1
@@ -689,7 +689,7 @@ Cume|Onde o alpinista tira a foto|1
 Cura|Padre, ou o que se espera do remédio|1
 Dama|Peça que mais anda no xadrez|1
 Davi|Venceu Golias com uma funda|1
-Dedo|O podre escolhe mal|1
+Dedo|O (?) podre escolhe mal|1
 Dela|Que pertence àquela moça|1
 Dele|Que pertence àquele rapaz|1
 Dica|O que você está lendo agora|2
@@ -706,55 +706,55 @@ Doze|Apóstolos à mesa, sem o anfitrião|1
 Dual|Que tem duas faces|1
 Elza|Soares, a mulher do fim do mundo|1
 Emir|Governante do Catar|1
-Ente|O querido é da família|1
+Ente|O (?) querido é da família|1
 Épico|Como Os Lusíadas ou a saga no Jira|1
-Erva|A daninha não é convidada|1
+Erva|A (?) daninha não é convidada|1
 Esaú|Trocou a primogenitura por lentilhas|2
 Esmo|Atirar assim é não mirar|2
 Este|Pronome do que está à mão|1
 Euro|Aposentou o franco e a lira|1
 Exame|Aluno e paciente temem o resultado|1
 Face|Uma das seis do cubo|1
-Faca|A de dois gumes corta quem a empunha|1
-Fada|A do dente paga por unidade|1
+Faca|A (?) de dois gumes corta quem a empunha|1
+Fada|A (?) do dente paga por unidade|1
 Fala|O que o ator decora|1
 Fama|Quinze minutos dela, segundo Warhol|1
-Farol|O de Alexandria era maravilha|1
-Fase|A da Lua passa, a do jogo também|1
+Farol|O (?) de Alexandria era maravilha|1
+Fase|A (?) da Lua passa, a do jogo também|1
 Fato|Resiste a argumentos, dizem|1
-Fava|A contada é coisa certa|2
+Fava|A (?) contada é coisa certa|2
 Fera|A Bela gostou dela|1
-Fiel|O da balança fica no meio|2
+Fiel|O (?) da balança fica no meio|2
 Figo|Fruta cuja folha vestiu o Éden|1
 Fila|Primeiro a entrar, primeiro a sair|1
 Filó|Tecido fino do véu|2
-Fita|A de Möbius tem um lado só|1
-Flor|A de Lótus nasce na lama|1
+Fita|A (?) de Möbius tem um lado só|1
+Flor|A (?) de Lótus nasce na lama|1
 Foco|O que a notificação rouba|1
 Fofo|Adjetivo do bicho de pelúcia|1
 Fogo|Prometeu roubou dos deuses|1
 Fome|O melhor tempero, dizem|1
 Fora|Grito da torcida para o técnico|1
-Foro|O privilegiado muda o tribunal|1
+Foro|O (?) privilegiado muda o tribunal|1
 Foto|Vale mais que mil palavras|1
 Fraco|Queda por alguém, ou café ruim|1
 Fuga|Bach compôs várias, sem sair do lugar|1
 Funil|Larga entrada, estreita saída|1
 Fumo|Tabaco do cachimbo|1
 Gado|Conjunto de bois|1
-Galo|O de campina canta, o de Minas joga|1
+Galo|O (?) de campina canta, o de Minas joga|1
 Gama|Terceira letra dos gregos|1
 Gana|País africano com muita vontade|1
-Gato|O de Schrödinger está e não está|1
+Gato|O (?) de Schrödinger está e não está|1
 Gema|Pedra preciosa ou centro do ovo|1
 Gelo|Líquido em estado de greve|1
-Gene|O egoísta é de Richard Dawkins|1
+Gene|O (?) egoísta é de Richard Dawkins|1
 Giro|Volta da bailarina|1
 Golfe|Esporte de poucas tacadas|1
 Gole|Medida de quem só vai provar|1
 Goma|Deixa a camisa armada|1
 Gota|A que faltava para transbordar|1
-Grão|O de bico não é ave|1
+Grão|O (?) de bico não é ave|1
 Grau|Mede febre, ângulo e miopia|1
 Gripe|Derruba a equipe no inverno|1
 Gula|Pecado do rodízio|1
@@ -783,9 +783,9 @@ Judô|Arte marcial do ippon|1
 Júri|Doze homens e uma sentença|1
 Juro|Cresce enquanto o devedor dorme|1
 Kiwi|Fruta, pássaro ou neozelandês|1
-Lago|O dos Cisnes é de Tchaikovsky|1
+Lago|O (?) dos Cisnes é de Tchaikovsky|1
 Laço|Une a família e pega o boi|1
-Lado|O negro da força seduz|1
+Lado|O (?) negro da força seduz|1
 Lama|Líder tibetano com os pés no barro|1
 Lata|Virar uma dá em rua|2
 Lava|Rocha derretida, ou verbo da máquina|1
@@ -798,12 +798,12 @@ Lenda|O saci é uma|1
 Leme|Manda no rumo do barco|1
 Leste|Onde o dia começa|1
 Leve|Adjetivo insustentável do ser, em Kundera|1
-Liga|A da Justiça reúne heróis|1
+Liga|A (?) da Justiça reúne heróis|1
 Lima|Capital do Peru que dá suco|1
 Limo|Pedra que rola não cria|1
 Lixa|Áspera por profissão|1
 Lixo|O que um joga fora e outro recicla|1
-Lobo|O homem é o do homem|1
+Lobo|O homem é o (?) do homem|1
 Logo|Marca da empresa, daqui a pouco|1
 Lona|Teto do circo|1
 Loba|Amamentou Rômulo e Remo|1
@@ -816,7 +816,7 @@ Maia|Povo do calendário que assustou 2012|1
 Mala|Bagagem, ou pessoa difícil de carregar|1
 Mama|O que o bezerro faz|1
 Manga|Fruta ou pedaço da camisa|1
-Manto|O sagrado é da torcida|1
+Manto|O (?) sagrado é da torcida|1
 Mata|A Atlântica já foi bem maior|1
 Mate|Xeque final, ou chá do gaúcho|1
 Medo|O que se tinha de Virginia Woolf|2
@@ -826,8 +826,8 @@ Meta|Fica mais longe a cada trimestre|1
 Mico|Macaco que quem erra em público paga|1
 Mimo|Presente sem data|1
 Mina|Ouro, carvão ou campo do jogo antigo|1
-Mito|O da caverna é de Platão|1
-Moça|A do brinco de pérola é de Vermeer|1
+Mito|O (?) da caverna é de Platão|1
+Moça|A (?) do brinco de pérola é de Vermeer|1
 Moço|Como se chama o garçom sem saber o nome|1
 Mofo|Mora no armário úmido|1
 Mola|O segredo do pula-pula|1
@@ -836,7 +836,7 @@ Moto|Duas rodas e um capacete|1
 Muda|Planta jovem que não fala|1
 Mudo|Chaplin no começo da carreira|1
 Mula|Sem cabeça no folclore|1
-Muro|O de Berlim caiu em 1989|1
+Muro|O (?) de Berlim caiu em 1989|1
 Nabo|Raiz comprida da sopa|1
 Nada|O que se vê no escuro, e faz o peixe|1
 Nata|O melhor do leite e da sociedade|1
@@ -868,13 +868,13 @@ Pano|Cai no fim do espetáculo|1
 Papa|Mora no Vaticano, ou alimenta o bebê|1
 Pato|Quem perde paga, na brincadeira|1
 Pavê|Sobremesa da piada do tio|1
-Pavio|O curto explode logo|1
+Pavio|O (?) curto explode logo|1
 Pelo|O gato deixa no sofá preto|1
 Pera|Fruta com silhueta de lâmpada|1
 Peru|Convidado involuntário do Natal|1
 Peso|Massa vezes gravidade|1
 Pião|Gira no chão e na cabeça da criança|1
-Pico|O da Neblina é o mais alto do Brasil|1
+Pico|O (?) da Neblina é o mais alto do Brasil|1
 Pino|Trava da granada ou alvo do boliche|1
 Pipa|Voa presa por um fio|1
 Poça|Espelho que a chuva deixa na calçada|1
@@ -922,7 +922,7 @@ Sopa|Mafalda detesta|1
 Sorte|O trevo de quatro folhas promete|1
 Suco|A laranja sob pressão|1
 Suor|Noventa e nove por cento do gênio|1
-Taça|A do mundo é nossa|1
+Taça|A (?) do mundo é nossa|1
 Taco|Prato mexicano ou peça da sinuca|1
 Tatu|Mascote da Copa de 2014|1
 Táxi|Carro que cobra enquanto espera|1
@@ -930,7 +930,7 @@ Tear|Penélope desfazia nele à noite|1
 Tela|Quadro do pintor, janela do dev|1
 Tema|Assunto da redação ou cor do editor|1
 Teto|Michelangelo pintou o da Capela Sistina|1
-Time|O de Scrum não tem goleiro|1
+Time|O (?) de Scrum não tem goleiro|1
 Tipo|O TypeScript exige, o adolescente repete|2
 Toca|O coelho de Alice tem uma|1
 Topo|Lugar de quem chegou ao alto|1
@@ -941,9 +941,9 @@ Tupi|Or not? Eis a questão de Oswald|2
 Útil|Como o dia que não é feriado|1
 Vaca|Foi para o brejo|1
 Vaga|Onda do mar, ou sonho do desempregado|1
-Vaso|O ruim não quebra|1
+Vaso|O (?) ruim não quebra|1
 Vela|Move o barco e ilumina o apagão|1
-Vida|A de gato são sete|1
+Vida|O gato tem sete, diz o povo|1
 Vila|A Isabel é a de Noel Rosa|1
 Vime|Fibra do cesto de piquenique|1
 Vinil|Material do disco que voltou à moda|1
@@ -990,7 +990,7 @@ Tomo|Volume da enciclopédia|1
 Tiara|Coroa de quem não reina|1
 Usar|Tirar da caixa e botar para funcionar|1
 Unir|Verbo do cupido e da cola|1
-Urso|O polar mora no Ártico|1
+Urso|O (?) polar mora no Ártico|1
 Vovô|Pai do pai, com carinho|1
 Vibe|Energia do ambiente, hoje em dia|1
 Veto|Direito de cinco na ONU|1
@@ -1009,7 +1009,7 @@ Agora|O único tempo que existe, diz o monge|1
 Álibi|Prova de que se estava em outro lugar|1
 Altar|Destino da noiva|1
 Aluno|Quem vai à escola e ao recreio|1
-Amigo|O imaginário não esquece aniversário|1
+Amigo|O (?) imaginário não esquece aniversário|1
 Amora|Fruta que mancha a roupa|1
 Andar|Pavimento que se faz com os pés|1
 Anexo|O que o e-mail diz levar e esquece|1
@@ -1028,17 +1028,17 @@ Astro|Brilha no céu ou no cinema|1
 Atriz|Fernanda Montenegro, por exemplo|1
 Autor|Pirandello mostrou seis à procura dele|1
 Aveia|Mingau do café da manhã inglês|1
-Avião|O de Santos Dumont tinha número 14|1
+Avião|O (?) de Santos Dumont tinha número 14|1
 Aviso|Ninguém lê antes de clicar em OK|1
-Bacia|A das Almas é lugar de pechincha|2
-Bafo|O de onça assusta antes da mordida|1
+Bacia|A (?) das Almas é lugar de pechincha|2
+Bafo|O (?) de onça assusta antes da mordida|1
 Balão|Cinco semanas nele, com Júlio Verne|1
 Balde|Quem desiste chuta|1
 Balsa|Atravessa o rio com os carros em cima|1
 Banco|Guarda dinheiro, dados ou pombos|1
 Banho|Fez Arquimedes gritar eureca|1
 Barão|Título de Münchhausen, o mentiroso|1
-Barco|O bêbado é de Rimbaud|2
+Barco|O (?) bêbado é de Rimbaud|2
 Barro|Matéria-prima de Adão|1
 Beato|A um passo de virar santo|1
 Bento|Capitu olhava para ele de ressaca|2
@@ -1047,7 +1047,7 @@ Blusa|Esquecida na cadeira do escritório|1
 Bolha|De sabão, de sapato ou da internet|1
 Bomba|Relógio, chimarrão ou doce de padaria|1
 Boné|Aba para a frente, ou para trás|1
-Borda|A da pizza pode vir recheada|1
+Borda|A (?) da pizza pode vir recheada|1
 Botão|Fecha a camisa e abre a janela|1
 Bravo|Zangado que a plateia aplaude|1
 Breve|Curto, como a vida para Sêneca|1
@@ -1062,20 +1062,20 @@ Cacto|Sobrevive a quem esquece de regar|1
 Calar|Quem o faz consente|1
 Calma|Virtude de quem respira fundo|1
 Calor|Forno, verão ou abraço|1
-Canal|O do Panamá liga dois oceanos|1
-Canoa|A furada é cilada|1
+Canal|O (?) do Panamá liga dois oceanos|1
+Canoa|A (?) furada é cilada|1
 Canto|Lugar do sabiá e da parede|1
 Capim|Só chama atenção se for dourado|1
 Carma|O que vai e volta, para o budista|1
-Carne|A de sol dispensa geladeira|1
-Carta|A de Caminha contou a novidade|1
+Carne|A (?) de sol dispensa geladeira|1
+Carta|A (?) de Caminha contou a novidade|1
 Casal|Romeu e Julieta|1
 Cauda|O piano que ocupa a sala tem|1
 Causa|Vem antes do efeito|1
-Ceia|A última tinha treze à mesa|1
+Ceia|A última (?) tinha treze à mesa|1
 Certo|Deus escreve assim por linhas tortas|1
 Cesta|Vale dois ou três pontos|1
-Chave|A de fenda não abre porta|1
+Chave|A (?) de fenda não abre porta|1
 Chuva|Gene Kelly cantava nela|1
 Cifra|Partitura de quem toca violão na praia|1
 Cinco|Quantidade de anéis olímpicos|1
@@ -1100,16 +1100,16 @@ Credo|Exclamação que também é oração|1
 Creme|Protetor solar, ou recheio do sonho|1
 Crise|Perigo e oportunidade, no slide|1
 Curva|Reta que mudou de ideia|1
-Dança|A dos sete véus custou uma cabeça|1
+Dança|A (?) dos sete véus custou uma cabeça|1
 Débil|Fraco por natureza|1
-Delta|O do Parnaíba, ou a quarta grega|1
+Delta|O (?) do Parnaíba, ou a quarta grega|1
 Densa|Como neblina que fecha aeroporto|1
-Dente|O de leite rende moeda|1
+Dente|O (?) de leite rende moeda|1
 Deusa|Afrodite ou Atena|1
 Diabo|Mora nos detalhes|1
 Digno|Merecedor|1
 Dieta|Sempre começa na segunda-feira|1
-Disco|O voador nunca foi encontrado|1
+Disco|O (?) voador nunca foi encontrado|1
 Dobra|Origami é uma atrás da outra|1
 Dogma|Verdade que não aceita pergunta|1
 Drama|Exagero de quem perdeu o ônibus|1
@@ -1134,11 +1134,11 @@ Farsa|A história repetida, segundo Marx|1
 Fauna|Bichos de uma região|1
 Fauno|O labirinto dele é de Del Toro|1
 Favor|Pede-se por gentileza|1
-Febre|A do ouro levou gente à Califórnia|1
+Febre|A (?) do ouro levou gente à Califórnia|1
 Feira|Pastel, caldo de cana e verdura|1
 Feliz|Adjetivo do aniversário e do Natal|1
 Fenda|Rachadura, ou tipo de chave|1
-Festa|A no apê é do Latino|1
+Festa|A (?) no apê é do Latino|1
 Ficar|Verbo de Dom Pedro em janeiro|1
 Final|Jogo que decide a taça|1
 Firme|Como a mão do cirurgião|1
@@ -1162,19 +1162,19 @@ Gesto|Fala sem usar a voz|1
 Globo|Terrestre, ocular ou de ouro|1
 Gosto|Não se discute|1
 Grade|Curricular ou da janela|1
-Grama|A do vizinho é sempre mais verde|1
+Grama|A (?) do vizinho é sempre mais verde|1
 Greve|Braços cruzados em conjunto|1
 Grego|Língua de quem não se faz entender|1
-Grito|O de Munch não faz barulho|1
-Grupo|O da família tem bom dia com flor|1
+Grito|O (?) de Munch não faz barulho|1
+Grupo|O (?) da família tem bom dia com flor|1
 Harpa|Instrumento de anjo|1
 Herói|Hércules ou Homem-Aranha|1
 Hiato|Encontro de vogais que se separam|1
 Hiena|Ri sem motivo na savana|1
 Honra|Defendida em duelos|1
 Horta|Quintal que vira salada|1
-Hotel|O da Califórnia não deixa sair|1
-Humor|O britânico é seco|1
+Hotel|O (?) da Califórnia não deixa sair|1
+Humor|O (?) britânico é seco|1
 Ideal|O mundo de Platão|2
 Ideia|Lâmpada acesa sobre a cabeça|1
 Idade|Pergunta que não se faz|1
@@ -1190,7 +1190,7 @@ Julho|Férias de inverno|1
 Junho|Mês de fogueira e quentão|1
 Justo|Salomão, ou o jeans depois da ceia|1
 Labor|Trabalho com cara de latim|1
-Lábio|O de mel é de Iracema|1
+Lábio|O (?) de mel é de Iracema|1
 Lápis|Escreve e aceita ser apagado|1
 Largo|Praça que coube no nome do Machado|2
 Laser|Luz de sabre e de leitor|1
@@ -1200,10 +1200,10 @@ Leite|Não adianta chorar o derramado|1
 Lento|Como a tartaruga que venceu a lebre|1
 Letra|Médico tem uma ilegível|1
 Libra|Moeda inglesa no zodíaco|1
-Lição|A de casa o cachorro comeu|1
+Lição|A (?) de casa o cachorro comeu|1
 Limão|Se a vida lhe der um, faça suco|1
 Lince|Tem olhar afiado|1
-Linha|A do Equador é imaginária|1
+Linha|A (?) do Equador é imaginária|1
 Litro|Medida da caixinha de leite|1
 Livro|Sempre melhor que o filme|1
 Lousa|Quadro que já foi negro|1
@@ -1229,16 +1229,16 @@ Moeda|Decide o cara ou coroa|1
 Monge|O hábito não o faz|1
 Moral|Vem no fim da fábula|1
 Morar|Ter endereço fixo|1
-Morro|O dos Ventos Uivantes é de Brontë|1
+Morro|O (?) dos Ventos Uivantes é de Brontë|1
 Motor|Coração do carro|1
 Mundo|O Raimundo de Drummond rimava com ele|2
 Museu|O Louvre é um|1
 Naipe|Copas, ouros, paus ou espadas|1
-Nariz|O do palhaço é vermelho|1
+Nariz|O (?) do palhaço é vermelho|1
 Nasal|Como soa a vogal com til|1
 Natal|Capital potiguar de dezembro|1
 Navio|Fantasma na ópera de Wagner|1
-Nervo|O ciático reclama da cadeira|1
+Nervo|O (?) ciático reclama da cadeira|1
 Ninfa|Eco, para os gregos|1
 Nível|O pedreiro confere, o jogador passa|1
 Noite|São mil e uma, no plural|1
@@ -1255,7 +1255,7 @@ Padre|Ouve confissões e guarda segredo|1
 Palco|O mundo inteiro é um, disse Shakespeare|1
 Palma|Da mão ou do Festival de Cannes|1
 Panda|Urso em preto e branco|1
-Papel|O da impressora acaba na urgência|1
+Papel|O (?) da impressora acaba na urgência|1
 Parto|Dá à luz, ou vou embora|1
 Pasta|De dente, de arquivos ou de couro|1
 Pátio|Lugar do recreio|1
@@ -1273,11 +1273,11 @@ Pista|Detetive segue, avião percorre|1
 Pluma|Leveza de ave e de travesseiro|1
 Poeta|É um fingidor, segundo Pessoa|1
 Polvo|Oito braços e três corações|1
-Ponte|A do Rio que cai era do Faustão|1
+Ponte|A (?) do Rio que cai era do Faustão|1
 Porta|Um bom dia para ser arrombada|2
-Praia|A de Copacabana tem calçadão ondulado|1
+Praia|A (?) de Copacabana tem calçadão ondulado|1
 Prata|Metal de quem chegou em segundo|1
-Prato|O de Pavlov fazia o cão salivar|1
+Prato|O (?) de Pavlov fazia o cão salivar|1
 Prazo|Sempre termina antes do projeto|1
 Prosa|Conversa mineira sem versos|1
 Prova|Aluno faz, detetive procura|1
@@ -1286,11 +1286,11 @@ Pulso|Lugar do relógio|1
 Radar|Faz o motorista tirar o pé|1
 Rádio|Toca no carro e brilhou para Marie Curie|1
 Rampa|Escada para quem anda sobre rodas|1
-Razão|A do coração lhe escapa, segundo Pascal|1
+Razão|A (?) do coração lhe escapa, segundo Pascal|1
 Refém|Protagonista da Síndrome de Estocolmo|1
 Régua|Tem trinta centímetros na mochila|1
 Remar|Mover o barco no braço|1
-Renda|A de bilro não paga imposto|2
+Renda|A (?) de bilro não paga imposto|2
 Risco|Gerente de projetos anota em planilha|1
 Ritmo|O samba tem, o metrônomo impõe|1
 Rival|O Coringa, para o Batman|1
@@ -1301,13 +1301,13 @@ Sabor|O azedo do limão, por exemplo|1
 Salsa|Dança cubana que tempera|1
 Salto|Alto no sapato, triplo no atletismo|1
 Samba|Quem não gosta bom sujeito não é|1
-Santo|O de casa não faz milagre|1
+Santo|O (?) de casa não faz milagre|1
 Sarau|Festa de poesia em voz alta|1
-Selva|O leão manda na de Tarzan|1
+Selva|O leão manda na (?) de Tarzan|1
 Senha|Uma maiúscula, um número e um símbolo|1
 Sério|Quem não ri em serviço|1
 Sinal|Vermelho para, verde anda|1
-Sítio|O do Picapau Amarelo tem boneca falante|1
+Sítio|O (?) do Picapau Amarelo tem boneca falante|1
 Sonho|Freud interpreta, a padaria recheia|1
 Surdo|Beethoven no fim da vida, ou tambor|1
 Susto|Cura soluço, dizem|1
@@ -1318,11 +1318,11 @@ Tenor|A voz de Pavarotti|1
 Terra|Terceiro planeta a partir do Sol|1
 Tigre|Calvin tem um de pelúcia|1
 Tinta|O polvo solta, a impressora cobra caro|1
-Torre|A de Babel terminou em confusão|1
+Torre|A (?) de Babel terminou em confusão|1
 Traça|Come livros sem ler|1
 Troco|Quem paga com nota alta espera|1
 Trono|Cadeira disputada em Westeros|1
-Turma|A da Mônica mora no Limoeiro|1
+Turma|A (?) da Mônica mora no Limoeiro|1
 União|Dela se faz a força|1
 Urano|Planeta que gira deitado|1
 Valsa|Dança dos quinze anos|1
@@ -1414,7 +1414,7 @@ Agra|Só falta "Vi" para virar pílula azul|2
 Ahab|Perdeu a perna para Moby Dick|1
 Ahab|Marido de Jezabel, em inglês|3
 AI|Virou moda em todo produto (sigla em inglês)|1
-AI|O de número 5 fechou o Congresso (sigla)|2
+AI|O (?) de número 5 fechou o Congresso (sigla)|2
 Aí|Preguiça de três dedos|3
 Ai|Vem antes de "se eu te pego"|1
 Aia|Eça a fez trocar os bebês de berço|3
@@ -1429,7 +1429,7 @@ AL|Terra de Graciliano e de Djavan (sigla)|2
 Al|Gore de Uma Verdade Inconveniente|2
 Al|Capone, o gângster de Chicago|1
 Al|Pacino de O Poderoso Chefão|1
-Ala|A pediátrica fica no hospital|1
+Ala|A (?) pediátrica fica no hospital|1
 Ala|Grupo que briga dentro do partido|2
 Alar|Próprio das asas|2
 Alar|Puxar o cabo, a bordo|3
@@ -1500,7 +1500,7 @@ Ang|Lee de As Aventuras de Pi|1
 Ang|Lee de O Segredo de Brokeback Mountain|2
 Ang|Lee que filmou Jane Austen em 1995|3
 Ang|Taiwanês com dois Oscars de direção|2
-Angu|O do Gomes é clássico da noite carioca|3
+Angu|O (?) do Gomes é clássico da noite carioca|3
 Anis|Sabor do pastis e do ouzo|2
 Anis|Parente da erva-doce em bala e licor|1
 ANL|Aliança Nacional Libertadora (sigla)|2
@@ -1509,7 +1509,7 @@ ANL|Frente rival dos integralistas (sigla)|3
 ANL|Laboratório Nacional de Argonne (sigla)|3
 Anna|Karenina de Tolstói|1
 Anna|Wintour, editora de óculos escuros|2
-Ano|O bissexto ganha um dia|1
+Ano|O (?) bissexto ganha um dia|1
 Ano|Com a luz, vira medida de distância|2
 Ano|Em Vênus, é mais curto que o dia|2
 Anta|Animal do grupo rival da Antropofagia|3
@@ -1588,12 +1588,12 @@ Arno|Marca de liquidificador|1
 Arno|Penzias, que ouviu o eco do Big Bang|3
 Arns|Zilda, da Pastoral da Criança|2
 Arns|Cardeal do projeto Brasil: Nunca Mais|3
-Aro|O 29 é o preferido da mountain bike|2
+Aro|O (?) 29 é o preferido da mountain bike|2
 Aro|Reviro a terra com bois|2
 Aro|Meia-lua de metal do sutiã|1
 ARP|Sintetizador rival do Moog|3
 Arp|Sobrenome que Sophie Taeuber somou ao seu|3
-Art|A pop de Warhol e Lichtenstein|1
+Art|A pop (?) de Warhol e Lichtenstein|1
 Art|Spiegelman, autor de Maus|2
 Art|Garfunkel, parceiro de Paul Simon|2
 Ary|Toledo, contador de piadas|2
@@ -1679,7 +1679,7 @@ Bah|Resmungo de Scrooge antes de "humbug"|3
 Baht|Dinheiro de Phuket|2
 Baht|Vale cem satangs|3
 Balé|O Quebra-Nozes, por exemplo|1
-Balé|O do Bolshoi tem escola em Joinville|2
+Balé|O (?) do Bolshoi tem escola em Joinville|2
 Bali|Reduto asiático de nômades digitais|2
 Bão|Bom, para o mineiro|1
 Bao|Curta da Pixar sobre uma mãe e seu quitute|2
@@ -1715,7 +1715,7 @@ Bem|Apelido carinhoso depois de "meu"|1
 Bem|Casa, carro ou fazenda, no inventário|2
 Ben|Tio do Homem-Aranha|1
 Ben|Big que bate as horas em Londres|1
-Ben|O dos dez alienígenas no relógio|2
+Ben|Tem dez alienígenas no relógio|2
 Ben|Affleck, diretor de Argo|2
 Bene|Bem, em italiano|1
 Bene|Vem depois de nota, em latim|3
@@ -1816,7 +1816,7 @@ Brio|Vergonha na cara|1
 Brio|Con ..., vigor na partitura|3
 Brod|Max que salvou O Processo do fogo|2
 Brod|Levou os papéis de Kafka a Tel Aviv|3
-Bug|O do milênio não derrubou avião nenhum|1
+Bug|O (?) do milênio não derrubou avião nenhum|1
 Bug|Mariposa colada no diário do Mark II|2
 Bun|Pão do hambúrguer, em inglês|1
 Bun|Coque do hipster, depois de man|2
@@ -1848,7 +1848,7 @@ Cali|Apelido praiano do estado de Hollywood|2
 Call|Pagar para ver, no pôquer|2
 Call|Opção de compra na bolsa|2
 Cano|Na bota, vai do tornozelo para cima|2
-Cara|A de pau não cora|1
+Cara|A (?) de pau não cora|1
 Card|Retângulo arrastado até o Done|1
 Card|A lista de lutas do UFC|2
 Carl|Sagan que nos chamou de poeira de estrelas|2
@@ -1949,7 +1949,7 @@ Cila|Arrebatou seis homens de Ulisses|3
 Cila|Perigo do estreito de Messina|3
 Cine|Banda do hit Garota Radical|2
 Cine|Na fachada, vinha antes de Roxy ou Odeon|2
-Cio|O da terra foi cantado por Milton e Chico|2
+Cio|O (?) da terra foi cantado por Milton e Chico|2
 Cio|A castração acaba com ele|1
 CIPA|Eleito para ela não é demitido à toa (sigla)|2
 CIPA|Organiza a SIPAT todo ano (sigla)|2
@@ -2164,7 +2164,7 @@ Di|Prefixo que dobra o óxido|2
 Di|"De", em italiano|1
 Di|Vem antes de María, ponta argentino|2
 DI|Injeção que o framework dá na classe (sigla)|2
-Dia|O do Fico foi 9 de janeiro|2
+Dia|O (?) do Fico foi 9 de janeiro|2
 Dia|Em Vênus, dura mais que o ano|3
 Dia D|Abre O Resgate do Soldado Ryan|1
 Dia D|Sábado de posto cheio, na campanha de vacina|2
@@ -2196,7 +2196,7 @@ DNS|Guarda registros A, CNAME e MX (sigla)|2
 DNS|8.8.8.8, do Google (sigla)|2
 DNS|Atende na porta 53 (sigla)|3
 Dó|Nota que já se chamou ut|2
-Dó|O de peito consagra o tenor|2
+Dó|O (?) de peito consagra o tenor|2
 Do|Caminho marcial, em japonês|3
 Doc|Word salvo à moda antiga|1
 DOC|Transferência que o Pix aposentou (sigla)|1
@@ -2204,7 +2204,7 @@ Doc|Holliday, dentista do tiroteio no OK Corral|3
 DoD|Pentágono, em inglês (sigla)|2
 DoD|Par da DoR no Scrum (sigla)|3
 DoD|Modelo de rede em quatro camadas (sigla)|3
-Dolo|O eventual assume o risco|3
+Dolo|O (?) eventual assume o risco|3
 Dolo|Falta no homicídio culposo|2
 Dom|Vem antes de Casmurro e de Quixote|1
 Dom|Catedral, em alemão|3
@@ -2216,11 +2216,11 @@ Don|Norman de O Design do Dia a Dia|2
 Don|Juan, colecionador de conquistas|1
 Dong|Segunda metade da campainha|1
 Dong|Etnia chinesa das pontes cobertas|3
-Dono|O da bola decide quando acaba o jogo|1
+Dono|O (?) da bola decide quando acaba o jogo|1
 Dops|Virou Memorial da Resistência em SP (sigla)|3
 Dops|Fichava estudante e sindicalista (sigla)|2
 Dor|A dipirona manda embora|1
-Dor|A de cotovelo rendeu sambas a Lupicínio|2
+Dor|A (?) de cotovelo rendeu sambas a Lupicínio|2
 DoS|Ataque que afoga o servidor (sigla)|2
 Dos|Contração de "de" com "os"|1
 Dos|Dois, em espanhol|1
@@ -2374,7 +2374,7 @@ ER|Pronto-socorro de George Clooney (sigla)|2
 ER|Diagrama de tabelas e relações (sigla)|2
 Er|Ele, em alemão|2
 Er|Érbio do químico|3
-Era|A do Gelo tem um esquilo atrás da noz|1
+Era|A (?) do Gelo tem um esquilo atrás da noz|1
 Erê|Sucesso do Cidade Negra|2
 Erê|Ganha doce no dia de Cosme e Damião|2
 Erê|Palíndromo infantil do candomblé|2
@@ -2426,7 +2426,7 @@ ETL|Rotina do engenheiro de dados (sigla)|2
 Eto'o|Samuel, campeão da Champions por dois clubes|2
 Eto'o|De artilheiro a cartola em Camarões|3
 Etos|Pathos e logos completam o trio|2
-Etos|O científico, para Merton, tem quatro normas|3
+Etos|O (?) científico de Merton tem quatro normas|3
 Etta|Cantora de I'd Rather Go Blind|3
 Etta|Place, companheira de Sundance Kid|3
 Eu|Primeira pessoa do singular|1
@@ -2489,7 +2489,7 @@ FIA|Manda na Fórmula 1 (sigla)|2
 Fia|O que a aranha faz com a própria seda|2
 Fit|Carro compacto da Honda|1
 Fit|Vem depois de Cross no treino pesado|1
-Fit|O cultural preocupa o recrutador|2
+Fit|O (?) cultural preocupa o recrutador|2
 Fit|Método que treina o modelo no scikit-learn|3
 Fla|Extensão de animação da velha Macromedia|3
 Flã|Molde de cartão da antiga tipografia|3
@@ -2517,7 +2517,7 @@ For|"Para", em inglês|1
 For|Vem antes de Each no array|1
 For|Completa "seja como"|2
 Fora|Do ar ou da lei|2
-Foro|O romano está em ruínas|2
+Foro|O (?) romano está em ruínas|2
 Fox|Michael J. do DeLorean|1
 Fox|Primeiro nome do agente Mulder|2
 Fox|Compacto da Volkswagen|1
@@ -2665,7 +2665,7 @@ Hit|Artista de um só some no ano seguinte|2
 Hit|Rebatida válida no beisebol|3
 Hook|Capitão Gancho, no original|1
 Hook|Parte da música que gruda, no jargão do pop|2
-Hora|A da Estrela é de Clarice|2
+Hora|A (?) da Estrela é de Clarice|2
 HQ|Quartel-general, em inglês (sigla)|2
 HQ|Maus, Persépolis ou Watchmen (sigla)|1
 HQ|Angelo Agostini foi pioneiro dela aqui (sigla)|3
@@ -2779,7 +2779,7 @@ Iodo|Denuncia o amido ficando azul|2
 IOF|Incide sobre o cheque especial (sigla)|2
 IOF|Come o resgate feito antes de 30 dias (sigla)|2
 IOF|Tributo das operações financeiras (sigla)|1
-Íon|O de lítio move a bateria do celular|1
+Íon|O (?) de lítio move a bateria do celular|1
 Íon|Cloreto, por exemplo|2
 Iota|Nona letra do alfabeto grego|3
 Iota|Numera constantes em sequência no Go|3
@@ -2932,7 +2932,7 @@ Kir|Aperitivo rosado da Borgonha|2
 Kir|Bulychev, da ficção científica soviética|3
 Kit|Harington, o Jon Snow|2
 Kit|Vem antes de Kat no chocolate|1
-Kit|O de primeiros socorros tem gaze|1
+Kit|O (?) de primeiros socorros tem gaze|1
 Kopa|Troféu do melhor jovem na Bola de Ouro|2
 Kopa|Bola de Ouro de 1958|3
 KPI|Dashboard sem ele é só enfeite (sigla)|2
@@ -3088,7 +3088,7 @@ LOB|Campo gigante do banco de dados (sigla)|3
 LOB|Linha de negócio, em inglês (sigla)|3
 Lock|Cadeado, em inglês|1
 Lock|Arquivo que congela as versões do npm|2
-Log|O de mil, na base dez, é três|2
+Log|O (?) de mil, na base dez, é três|2
 Log|Tora, em inglês|2
 Log|Comando do git que lista os commits|1
 Lois|Griffin, mulher de Peter|1
@@ -3143,7 +3143,7 @@ Maar|Fotografou Guernica sendo pintada|3
 Maat|Sua pena pesa contra o coração do morto|2
 MAAT|Museu à beira do Tejo em Lisboa (sigla)|3
 Mac|Vem depois do Big, no balcão do lanche|1
-Mach|O 5 é o carro do Speed Racer|2
+Mach|O (?) 5 é o carro do Speed Racer|2
 Mach|Microkernel dentro do macOS|3
 Mãe|Só tem uma, garante o ditado|1
 Mãe|Dona do segundo domingo de maio|1
@@ -3151,15 +3151,15 @@ Mãe|Aronofsky a gritou com exclamação|3
 Maga|Lança feitiços no RPG|1
 Main|Completa "Exile on ... St.", dos Stones|3
 Main|Rio de Frankfurt|2
-Maio|O de 1968 teve barricadas em Paris|2
+Maio|O (?) de 1968 teve barricadas em Paris|2
 Mais|Sinal da soma|1
 Mais|Quem troca por "mas" perde ponto na redação|2
 Mal|Leva vantagem até a metade do filme|2
 Mal|Nietzsche quis ir além dele e do bem|2
-Mal|O de Alzheimer apaga a memória|1
+Mal|O (?) de Alzheimer apaga a memória|1
 Mala|Some na esteira do aeroporto|1
 Mali|Bamako é a capital|2
-MAM|O de Salvador fica no Solar do Unhão (sigla)|2
+MAM|O (?) baiano fica no Solar do Unhão (sigla)|2
 MAM|Museu que pegou fogo no Rio em 1978 (sigla)|3
 MAM|Fica sob a marquise do Ibirapuera (sigla)|2
 Mama|Outubro Rosa cuida dela|1
@@ -3177,7 +3177,7 @@ Mano|Parceiro, na gíria paulistana|1
 Map|Dicionário do Go e do C++|2
 Map|Mostra o caminho, em inglês|1
 Map|Par do reduce no Hadoop|2
-Map|O do Maroto, no Harry Potter original|3
+Map|O (?) do Maroto, no Harry Potter original|3
 Mar|Fica bonito quando quebra, para Caymmi|1
 Mary|Shelley, mãe de Frankenstein|1
 Mary|Poppins do guarda-chuva voador|1
@@ -3236,7 +3236,7 @@ Mem|Expulsou os franceses da Guanabara|2
 Mem|Barra da RAM no htop|3
 Menu|Hambúrguer de três risquinhos na tela|1
 Mês|Uma volta da Lua, mais ou menos|1
-Mês|O do cachorro louco é agosto|1
+Mês|O (?) do cachorro louco é agosto|1
 Mês|O salário costuma acabar antes dele|1
 Met|Ópera de Nova York, para os íntimos|2
 Met|Polícia de Londres, no apelido|3
@@ -3318,7 +3318,7 @@ Mói|Dá uma surra, em sentido figurado|2
 Mol|Dezoito gramas de água|3
 Mol|Festejado pelos químicos em 23 de outubro|3
 Mol|Unidade da quantidade de matéria|2
-Mola|A maluca desce a escada sozinha|1
+Mola|A (?) maluca desce a escada sozinha|1
 Momo|Recebe a chave da cidade|1
 Mona|Amiga, no pajubá|2
 Mona|Macaca, em espanhol|3
@@ -3492,7 +3492,7 @@ Nós|O escoteiro aprende vários|1
 Nous|Nós, em francês|1
 Nous|Mente que ordena o cosmo, em Anaxágoras|3
 Nova|Fase em que a lua some|1
-Nova|A bossa de João Gilberto|1
+Nova|A bossa (?) de João Gilberto|1
 Novo|O cinema de Glauber Rocha|2
 Noz|O soldadinho de Tchaikovsky a quebra|2
 NPM|Tirou o left-pad e quebrou o mundo|3
@@ -3537,7 +3537,7 @@ Oco|Lugar da coruja no tronco|1
 Oco|Som de melancia boa, na batidinha|2
 Oco|Como os homens de T. S. Eliot, no singular|3
 Ocre|Amarelo queimado da argila|1
-Ode|A da Nona de Beethoven é à alegria|1
+Ode|A (?) da Nona de Beethoven é à alegria|1
 Ode|Especialidade de Píndaro|3
 Oder|Ou, em alemão|2
 Oder|Rio que banha Wroclaw|3
@@ -3545,7 +3545,7 @@ Odie|Derrubado da mesa por um gato laranja|1
 Odie|Era de Lyman antes de ser de Jon|3
 Odor|Gás de cozinha ganha um, por segurança|2
 Odor|A água pura não tem|1
-Odre|O velho não serve ao vinho novo, diz a Bíblia|2
+Odre|O (?) velho não serve ao vinho novo|2
 Odre|Ulisses ganhou um cheio de ventos|3
 Oe|Vem depois do "Ma" de Silvio Santos|2
 Oe|Vogais vizinhas no poeta|2
@@ -3708,7 +3708,7 @@ Paca|À beça, na gíria de antigamente|2
 Pace|Venceu o GP do Brasil de 1975|3
 Pace|Paz, em italiano|2
 Paço|Imperial, na Praça XV|2
-Paço|O municipal abriga o prefeito|2
+Paço|O (?) municipal abriga o prefeito|2
 Pact|Varsóvia teve um, em inglês|2
 Pact|Faz contrato entre serviços virar teste|3
 Pacu|Primo vegetariano da piranha|2
@@ -3729,7 +3729,7 @@ Pan|Banco que foi do Silvio Santos|2
 Pano|Passá-lo é defender o indefensável|2
 Pape|Lygia neoconcreta do Livro da Criação|3
 Pape|Chefe do Vaticano, em francês|2
-Par|O de meias sai da máquina pela metade|1
+Par|O (?) de meias sai da máquina pela metade|1
 Pará|Estado do Círio de Nazaré|1
 Pará|Sobrenome de uma castanha|1
 Pari|Bairro paulistano vizinho do Brás|2
@@ -3742,7 +3742,7 @@ Pás|Ferramentas do coveiro|1
 Pás|Empurram o ar no ventilador|1
 Pass|Resultado verde do teste, em inglês|1
 Pass|Metade da senha, em inglês|2
-Patê|O de atum salva o lanche|1
+Patê|O (?) de atum salva o lanche|1
 Patê|Pasta que cobre o canapé|1
 Path|Caminho, em inglês|1
 Path|Elemento de traçado livre no SVG|3
@@ -3765,10 +3765,10 @@ PCI|Site que concurseiro visita todo dia (sigla)|2
 PDF|Formato criado pela Adobe (sigla)|1
 PDF|O boleto anexo costuma vir nele (sigla)|1
 PDF|Função de densidade, em inglês (sigla)|3
-Pé|O direito vai do piso ao teto|2
+Pé|O (?) direito vai do piso ao teto|2
 Pé|O saci só tem um|1
 Pé|Unidade de alface na horta|1
-Pé|O de moleque leva amendoim|1
+Pé|O (?) de moleque leva amendoim|1
 Peça|Cavalo ou bispo, no tabuleiro|1
 Peça|Prega-se no amigo em 1º de abril|2
 Pei|I. M., arquiteto sino-americano|2
@@ -4177,7 +4177,7 @@ Roux|Engrossa o bechamel|1
 Roux|Método rival do CFOP no cubo mágico|3
 Roxo|Cor de repolho, de ipê e de hematoma|1
 RPC|Afiliada da Globo no Paraná (sigla)|2
-RPC|O do Google ganhou um g (sigla)|3
+RPC|O (?) do Google ganhou um g (sigla)|3
 RPC|Falha nele deixou o Blaster entrar (sigla)|3
 RPC|XML e JSON têm o seu, com hífen (sigla)|3
 RPG|Lança-granadas de filme de guerra (sigla)|2
@@ -4313,7 +4313,7 @@ Seul|Terra do Gangnam Style|1
 Sexo|Masculino ou feminino, na ficha|1
 Sexo|Frágil só na mentira, para Erasmo Carlos|2
 SHA|Identifica o commit em 40 caracteres (sigla)|2
-SHA|O de 256 bits move o Bitcoin (sigla)|2
+SHA|O (?) de 256 bits move o Bitcoin (sigla)|2
 SHA|Sua versão 1 caiu em colisão em 2017 (sigla)|3
 Sha|... Na Na, banda retrô de Woodstock|3
 Si|Matéria-prima do chip (símbolo)|2
@@ -4337,7 +4337,7 @@ Sir|Vem antes de Duke em Stevie Wonder|3
 Siso|Falta a quem ri demais, no provérbio|2
 Sita|Passou pela prova do fogo para Rama|3
 SITA|Rede de comunicação da aviação (sigla)|3
-Site|O da firma vive em construção|1
+Site|O (?) da firma vive em construção|1
 Ska|Gênero de Madness e The Specials|2
 Ska|Faixa dos Paralamas em O Passo do Lui|3
 Ska|Guitarra no contratempo e naipe de metais|2
@@ -4395,13 +4395,13 @@ Soi|Ruazinha transversal de Bangkok|3
 Soi|Si, em francês|3
 Sói|Vem entre "como" e "acontecer"|2
 Sola|Gasta-se de tanto andar|1
-Sola|A do Louboutin é vermelha|2
+Sola|A (?) do Louboutin é vermelha|2
 Som|O botão mudo acaba com ele|1
 Som|Moeda do Quirguistão|3
 Song|Canção, em inglês|1
 Song|Kang-ho, o pai pobre de Parasita|3
 Sopa|Moleza, na gíria antiga|2
-Soro|O caseiro leva água, sal e açúcar|1
+Soro|O (?) caseiro leva água, sal e açúcar|1
 SOS|Pedido de socorro do navio|1
 SOS|Hit do Abba de 1975|2
 SOS|Placa do telefone na beira da estrada|2
@@ -4456,7 +4456,7 @@ Stan|Laurel, o Magro|2
 Stan|Fã obsessivo de Eminem|2
 Star|Vem antes de Wars e de Trek|1
 Stoa|Zenão ensinava à sombra dela|2
-Stoa|A de Átalo é museu em Atenas|3
+Stoa|A (?) de Átalo é museu em Atenas|3
 Stub|Toco, em inglês|3
 Stub|Esboço de artigo na Wikipédia inglesa|3
 Sua|Pinga na academia|1
@@ -4507,7 +4507,7 @@ Tang|Suco em pó que foi ao espaço|1
 Tang|Fica entre Wu e Clan no rap|2
 Tao|Terence, medalhista Fields|2
 Tao|Vem antes de Te Ching|1
-Tao|O da Física saiu da pena de Capra|2
+Tao|O (?) da Física saiu da pena de Capra|2
 Tar|Costuma vir logo antes do .gz|2
 Tar|Alaúde persa de braço longo|3
 Tara|Peso da embalagem vazia|2
@@ -4525,7 +4525,7 @@ Tau|Cruz adotada por são Francisco|2
 Tau|Proteína ligada ao Alzheimer|3
 Tau|Dobro do pi, para alguns matemáticos|3
 Tau|Primo pesado do elétron e do múon|3
-Taxa|A de rolha é cobrada de quem leva o vinho|1
+Taxa|A (?) de rolha é cobrada de quem leva o vinho|1
 Taz|Redemoinho de dentes dos Looney Tunes|1
 TAZ|Zona autônoma de Hakim Bey (sigla)|3
 Taz|Jornal alternativo de Berlim|3
@@ -4790,7 +4790,7 @@ Ural|Rio que deságua no Cáspio, como o Volga|2
 Urdu|Irmão do híndi em letra persa|2
 Urdu|Idioma dos gazais de Ghalib|3
 URL|Vai escondida no QR code (sigla)|1
-URL|A do bit.ly é bem curtinha (sigla)|1
+URL|A (?) do bit.ly é bem curtinha (sigla)|1
 URL|Não deve carregar senha nem token (sigla)|2
 URL|Leva protocolo, domínio e caminho (sigla)|2
 URV|Unidade real de valor (sigla)|2
@@ -4928,7 +4928,7 @@ WAN|Porta do roteador que vai ao provedor (sigla)|2
 Wan|James, diretor de Jogos Mortais|3
 Wan|Pálido, em inglês|3
 Web|Apareceu depois da internet|2
-Web|A de Charlotte salva o porquinho, em inglês|3
+Web|Charlotte's (?), livro da aranha e do porco|3
 Web|Teve versão 2.0 e promessa de 3|2
 Wes|Diretor de O Grande Hotel Budapeste|1
 Wes|Craven, diretor de Pânico|2
@@ -4957,7 +4957,7 @@ Xian|Ponta leste da Rota da Seda|2
 Xian|Antiga Chang'an|3
 Xis|Sanduíche gaúcho prensado|1
 Xis|Palavra que arranca sorriso na foto|1
-Xis|O da questão é o ponto-chave|1
+Xis|O (?) da questão é o ponto-chave|1
 Xis|Marca o tesouro no mapa|1
 XML|Perdeu para o JSON nas APIs (sigla)|1
 XML|Formato da nota fiscal eletrônica (sigla)|2
@@ -4997,7 +4997,7 @@ Zás|Interjeição do passe de mágica|2
 Zé|Pilintra de terno branco|2
 Zé|Do Caixão, de unhas compridas|1
 Zé|Gotinha da campanha de vacinação|1
-Zen|O do Python aparece com import this|2
+Zen|O (?) do Python aparece com import this|2
 Zen|Vai com a manutenção de motocicletas|3
 Zig|Linguagem de Andrew Kelley|3
 Zig|Hiena que persegue a sereia de Sharko|2
@@ -5069,16 +5069,16 @@ Banzé|Confusão barulhenta|2
 Baque|Barulho seco de queda|2
 Basta|Grito de quem se cansou|1
 Batom|Prova do crime no colarinho|1
-Bazar|O de Istambul tem milhares de lojas|2
+Bazar|O (?) de Istambul tem milhares de lojas|2
 Beber|Verbo que não combina com dirigir|1
 Bedel|Vigiava o corredor da escola|2
-Beira|A da estrada tem borracharia|1
+Beira|A (?) da estrada tem borracharia|1
 Belga|Nacionalidade de Tintim e de Poirot|2
 Berne|Larva que incomoda o gado|2
 Birra|Show no corredor do supermercado|1
 Bisca|Jogo de baralho, ou má pessoa|3
 Bocó|Bobo, no interior|1
-Bodas|As de prata pedem 25 anos|1
+Bodas|As (?) de prata pedem 25 anos|1
 Bofe|Pulmão de boi, no açougue|2
 Boiar|Não afundar, nem entender a piada|1
 Bolar|Inventar um plano|1
@@ -5162,7 +5162,7 @@ Facho|Luz que sai da lanterna|2
 Fácil|Falar é, fazer é que são elas|1
 Faina|Trabalho no convés|3
 Fardo|Pacote de latinhas, ou peso da vida|2
-Farra|A do boi é proibida|2
+Farra|A (?) do boi é proibida|2
 Farto|De saco cheio|1
 Fatal|Como a mulher do filme noir|2
 Fator|O Rh do sangue é um|2
@@ -5173,7 +5173,7 @@ Ferir|Machucar, com faca ou palavra|1
 Fiapo|A manga deixa entre os dentes|1
 Fiar|Vender e anotar na caderneta|2
 Ficha|O que custa a cair|1
-Filho|O pródigo voltou para casa|1
+Filho|O (?) pródigo voltou para casa|1
 Firma|Empresa, ou rabisco reconhecido|2
 Fixo|Telefone que virou enfeite de sala|1
 Flap|Parte da asa que baixa no pouso|2
@@ -5222,8 +5222,8 @@ Lida|A labuta diária do peão|1
 Lidar|Tratar com gente difícil|2
 Lido|Já saiu da pilha do criado-mudo|2
 Limar|Gastar a grade da cela aos poucos|2
-Local|O do crime a perícia isola|1
-Loira|A do banheiro assusta a escola|1
+Local|O (?) do crime a perícia isola|1
+Loira|A (?) do banheiro assusta a escola|1
 Longe|Onde Judas perdeu as botas|1
 Longo|Vestido de gala|2
 Lorde|Título de Byron|2
@@ -5269,7 +5269,7 @@ Pala|Aba do boné|2
 Pança|Sobrenome do escudeiro de Quixote|1
 Papo|Conversa fiada, ou bolsa do sapo|1
 Parar|Obedecer à placa vermelha|1
-Parte|A do leão é a maior|2
+Parte|A (?) do leão é a maior|2
 Pasto|Restaurante da vaca|1
 Pata|Mão do gato, pé do cavalo|1
 Patim|Bota com rodinhas|1
@@ -5294,7 +5294,7 @@ Podar|Cortar os galhos, ou as asas|1
 Polir|Dar brilho na prataria|1
 Polpa|Fruta congelada em saquinho|1
 Pomar|Quintal das laranjeiras|1
-Pomo|O da discórdia era de ouro|2
+Pomo|O (?) da discórdia era de ouro|2
 Porém|Mas, de gravata|1
 Porre|Véspera da ressaca|1
 Porte|Tamanho do cachorro, no anúncio|2
@@ -5307,7 +5307,7 @@ Prego|Leva martelada na cabeça|1
 Preso|Atrás das grades|1
 Pudor|Adão e Eva só o sentiram após o fruto|2
 Puído|Gasto, como cotovelo de paletó velho|3
-Pulo|O do gato, ele não ensina|1
+Pulo|O (?) do gato, ele não ensina|1
 Purê|Batata que perdeu a forma|1
 Puro|Café sem leite, uísque sem gelo|1
 Quina|Algoz do dedinho do pé|1
@@ -5325,13 +5325,13 @@ Renal|Como a cólica das pedras|2
 Rente|Bem curto, junto ao couro|2
 Reter|Segurar, como a malha fina|2
 Revés|Golpe do azar|2
-Reza|A da benzedeira tira quebranto|1
+Reza|A (?) da benzedeira tira quebranto|1
 Rezar|Pedir de joelhos|1
 Rifa|Bilhete que ajuda a formatura|1
 Rijo|Firme como músculo de atleta|2
 Rimar|Juntar amor com dor|2
 Risca|Divisão do cabelo penteado|2
-Rixa|A dos Montéquios com os Capuletos|2
+Rixa|A (?) dos Montéquios com os Capuletos|2
 Roçar|Limpar o mato com a foice|2
 Rodo|Empurra a água para o ralo|1
 Roer|O que se faz com as unhas na final|1
@@ -5349,7 +5349,7 @@ Rumor|Notícia sem fonte|1
 Sábio|Como o rei Salomão|1
 Sacar|Tirar dinheiro, ou começar o ponto|1
 Sadio|Sem um espirro sequer|1
-Saída|A de emergência tem luz verde|1
+Saída|A (?) de emergência tem luz verde|1
 Salvo|São, depois do susto|2
 Sarça|Ardia diante de Moisés|3
 Sarda|Pinta de ruivo|1
@@ -5371,10 +5371,10 @@ Sueco|Idioma de Ingmar Bergman|2
 Supor|Achar sem provas|2
 Surfe|Esporte de Gabriel Medina|1
 Surra|Derrota de 7 a 1|1
-Sutiã|O primeiro a gente nunca esquece|1
+Sutiã|O primeiro (?) a gente nunca esquece|1
 Talho|Corte de faca|2
 Tanto|Água mole em pedra dura bate assim|2
-Tapa|O de luva de pelica é elegante|2
+Tapa|O (?) de luva de pelica é elegante|2
 Tapar|Fazer com a peneira, contra o Sol|2
 Tecer|O que Penélope fazia de dia|2
 Temer|Sentir medo, com respeito|1
@@ -5400,7 +5400,7 @@ Trato|Combinado que não sai caro|2
 Treco|Coisa sem nome|1
 Três|Os porquinhos, ou os mosqueteiros|1
 Treva|Ausência total de luz|2
-Trevo|O de quatro folhas dá sorte|1
+Trevo|O (?) de quatro folhas dá sorte|1
 Tudo|O contrário de nada|1
 Tufo|Punhado de cabelo ou de capim|2
 Tuia|Pinheirinho de cerca viva|3
@@ -5428,7 +5428,7 @@ Virar|O que se faz com a página lida|1
 Visar|Ter como objetivo|2
 Visco|Planta do beijo de Natal|2
 Visor|Tela da calculadora|2
-Vista|A do mirante é linda; no caixa, sem juros|2
+Vista|A (?) do mirante é linda; no caixa, sem juros|2
 Viúvo|Perdeu a cara-metade|1
 Vivaz|Cheio de energia|2
 Vivo|Esperto, ou com pulso|1

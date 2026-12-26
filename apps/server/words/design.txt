@@ -49,7 +49,7 @@ Ray|A metade pintora do casal Eames|3
 Arp|Dadaísta que deixava o acaso compor a colagem|3
 Lis|Flor estilizada dos reis da França|2
 Aço|Curvado em tubo, virou cadeira de Breuer|2
-Vão|O do MASP tem mais de setenta metros|2
+Vão|O (?) do MASP tem mais de setenta metros|2
 Lã|Fibra que encolhe na máquina errada|1
 Cal|Branco barato das casas do interior|1
 RGB|Trio de luzes que soma branco (sigla)|2
@@ -76,7 +76,7 @@ Pó|Estado do toner antes do papel|2
 Tipo|Letra fundida em chumbo|2
 Fonte|Jorra água ou letras|1
 Corpo|Altura da letra, medida em pontos|2
-Caixa|A alta grita, a baixa conversa|2
+Caixa|A (?) alta grita, a baixa conversa|2
 Haste|Traço vertical que sustenta o "l"|2
 Bojo|Barriga do "b" e do "d"|2
 Cauda|O que o "Q" arrasta e o "O" não|2
@@ -136,7 +136,7 @@ Grampo|Une as folhas do fanzine|1
 Prelo|No dele está o livro prestes a sair|2
 Prensa|Gutenberg adaptou a de uvas|1
 Logo|Marca que o cliente quer sempre maior|1
-Marca|A de ferro em gado deu origem à do produto|2
+Marca|A (?) de ferro em gado deu origem à do produto|2
 Selo|Carimbo de qualidade ou de correio|1
 Slogan|Grito de guerra escocês que vende sabão|2
 Naming|Batismo pago de empresas|3
@@ -302,7 +302,7 @@ Pilar|Sustenta a laje ou o argumento|1
 Laje|Vira terraço, churrasqueira e puxadinho|1
 Arco|Romano ou ogival, precisa da pedra-chave|1
 Domo|Geodésico, na obra de Buckminster Fuller|2
-Cúpula|A de Florença é de Brunelleschi|2
+Cúpula|A (?) de Florença é de Brunelleschi|2
 Nave|Corpo da igreja, transporte do marciano|1
 Átrio|Pátio romano que virou saguão de hotel|2
 Loft|Fábrica que virou apartamento caro|2
@@ -310,7 +310,7 @@ Planta|Vista de cima da casa, sem regar|1
 Corte|Desenho que fatia o prédio|2
 Fachada|Rosto do prédio, ou só aparência|1
 Maquete|Cidade onde ninguém passa de dois centímetros|2
-Escada|A de Escher sobe para sempre|1
+Escada|A (?) de Escher sobe para sempre|1
 Rampa|Subida gentil com rodas|1
 Porta|Se precisa de placa, o design falhou|2
 Janela|Abertura na parede ou no Windows|1
@@ -518,11 +518,11 @@ Dedal|Capacete do dedo que costura|1
 Molde|Papel que antecede a tesoura|1
 Manequim|Modelo que nunca reclama da pose|1
 Desfile|Vinte minutos de passarela|1
-Costura|A alta é de Paris|1
+Costura|A alta (?) é de Paris|1
 Bainha|Fim da calça ou casa da espada|1
 Prega|Dobra fixa da saia escolar|2
 Pence|Pinça que ajusta o vestido ao corpo|3
-Gola|A de rolê era uniforme de Steve Jobs|1
+Gola|A (?) de rolê era uniforme de Steve Jobs|1
 Punho|Lugar da abotoadura|1
 Manga|Parte da camisa que nunca foi fruta|1
 Decote|Pode ser em "V" ou canoa|1
@@ -628,7 +628,7 @@ Tela|De algodão para o pintor, de LED para nós|1
 Lata|Embalagem que Warhol expôs em 32 sabores|2
 Rótulo|Roupa da garrafa|1
 Caixote|Móvel de feira que virou estante|1
-Garrafa|A da Coca se reconhece no escuro|1
+Garrafa|A (?) da Coca se reconhece no escuro|1
 Embalagem|Some no lixo depois de vender o produto|1
 Pregador|Prende roupa e foto no varal do estúdio|1
 Alfinete|De segurança, foi joia de punk|1
@@ -637,7 +637,7 @@ Totem|Sinalização vertical do shopping|2
 Outdoor|Cartaz de beira de estrada|1
 Letreiro|Hollywood tem um na montanha|1
 Seta|Sinal que todos seguem sem perguntar|1
-Mapa|O do metrô mente nas distâncias|1
+Mapa|O (?) do metrô mente nas distâncias|1
 Metrô|Harry Beck lhe desenhou o mapa|2
 Beck|Fez o mapa do metrô de Londres como circuito|3
 Johnston|Edward da letra do metrô de Londres|3
@@ -645,7 +645,7 @@ Suíço|Estilo de grade rígida e sem serifa|3
 Tschichold|Jan que redesenhou a Penguin|3
 Penguin|Livros de bolso com ave na capa|2
 Emigre|Revista digital de tipos dos anos 80|3
-Memória|A curta guarda uns sete itens|1
+Memória|A (?) curta guarda uns sete itens|1
 Atenção|Recurso que a notificação rouba|1
 Ordem|Lado B do caos|2
 Caos|Estado da área de trabalho do designer|1
@@ -660,7 +660,7 @@ Menos|É mais, no lema minimalista|1
 Mais|É igual a menos, no lema minimalista|2
 Musa|Inspirava antes do Pinterest|2
 Dom|Talento que dispensa horas de treino, dizem|2
-Olhar|O do designer se treina|2
+Olhar|O (?) do designer se treina|2
 Mão|Faz esboço antes do mouse|2
 Centro|Onde o iniciante põe tudo|2
 Topo|Lugar nobre da página|1
@@ -685,9 +685,9 @@ Reta|A menor distância, dizem|1
 Diagonal|Dá movimento à composição|1
 Paralela|Só encontra a irmã no infinito|2
 Textura|Aquilo que a tela não deixa sentir|2
-Padrão|O do calçadão de Copacabana é onda|2
+Padrão|O (?) do calçadão de Copacabana é onda|2
 Volume|O que a sombra dá ao círculo|2
-Peso|O da fonte vai de light a black|2
+Peso|O (?) da fonte vai de light a black|2
 Tensão|Quase toque entre duas formas|2
 Unidade|O que falta ao slide de cinco fontes|2
 Contorno|Linha que a criança tenta não ultrapassar|1
@@ -742,7 +742,7 @@ Mac|Computador da estreia dos ícones de Kare|2
 Art|Nouveau ou déco, em francês|2
 Kit|Conjunto de peças prontas da interface|1
 Sol|Luz grátis do fotógrafo na hora dourada|1
-Pão|O de Açúcar é cartão-postal do Rio|1
+Pão|O (?) de Açúcar é cartão-postal do Rio|1
 Ma|O vazio, na estética japonesa|3
 UX|Pesquisa antes da tela (sigla)|3
 UI|Botões, cores e telas (sigla)|3
@@ -887,19 +887,19 @@ Partenon|Templo de colunas dóricas em Atenas|1
 Dórico|Capitel mais simples dos três gregos|2
 Jônico|Capitel de duas volutas|2
 Coríntio|Capitel de folhas de acanto|2
-Casa|A da Cascata foi obra de Wright|2
-Torre|A de Tatlin nunca saiu da maquete|2
+Casa|A (?) da Cascata foi obra de Wright|2
+Torre|A (?) de Tatlin nunca saiu da maquete|2
 Tatlin|Vladimir da torre inclinada que não se ergueu|3
 Ponte|Liga margens, ou tela e código|1
 Muro|Tela gratuita do grafiteiro|1
 Parede|Tem ouvidos e, às vezes, papel|1
-Teto|O da Sistina deu torcicolo|1
+Teto|O (?) da Sistina deu torcicolo|1
 Piso|Taco, porcelanato ou salário mínimo|1
 Taco|Madeira do piso de apartamento antigo|1
-Jardim|O vertical sobe a fachada|1
-Calçada|A de Copacabana tem ondas|1
+Jardim|O (?) vertical sobe a fachada|1
+Calçada|A (?) de Copacabana tem ondas|1
 Praça|Banco, árvore e coreto|1
-Obra|A de arte e a do vizinho às sete da manhã|1
+Obra|A (?) de arte e a do vizinho às sete da manhã|1
 Andaime|Esqueleto provisório da fachada|1
 Gesso|Sanca do teto ou braço quebrado|1
 Taipa|Barro socado das casas coloniais|2
@@ -988,7 +988,7 @@ Ergo|Logo, na frase de Descartes|2
 Pé-direito|Altura entre o chão e o teto|1
 Mão-francesa|Suporte da prateleira|2
 Cadarço|Amarra o tênis e o tropeço|1
-Chinelo|O de tiras tem sola de grão de arroz|1
+Chinelo|O (?) de tiras tem sola de grão de arroz|1
 Berço|Cama com grade|1
 Beliche|Cama com segundo andar|1
 Cabide|Ombros de madeira do guarda-roupa|1
