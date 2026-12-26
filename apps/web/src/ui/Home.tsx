@@ -1,13 +1,15 @@
 import { ANIMALS, GLAZES, NAME_MAX, type Invitation } from '@ladrilho/shared';
 import { useEffect, useState } from 'react';
 import { join, resume } from '../game/net.ts';
-import { useStore } from '../game/store.ts';
+import { seatLeft, type Seat } from '../game/seat.ts';
+import { get, useStore } from '../game/store.ts';
+import { touch } from '../scene/view.ts';
 import { AudioControl } from './Controls.tsx';
 import { GlazePicker, LookButton, saveLook, type Look } from './Look.tsx';
 import { glazeVar, portrait } from './Players.tsx';
 import { RankingButton } from './Ranking.tsx';
 
-const invited = new URLSearchParams(location.search).get('mesa')?.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4) || null;
+const link = new URLSearchParams(location.search).get('mesa')?.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4) || null;
 
 export const profile = {
   name: localStorage.getItem('ladrilho.nome') ?? '',
@@ -17,7 +19,24 @@ export const profile = {
 if (!GLAZES[profile.color]) profile.color = 0;
 if (!ANIMALS[profile.avatar]) profile.avatar = 0;
 // Recarregar a página devolve a pessoa ao lugar dela.
-if (invited && profile.name) resume(profile, invited);
+const resumed = !!link && !!profile.name && resume(profile, link);
+
+const askTable = (code: string): Promise<Invitation | null> =>
+  fetch(`/api/mesa/${code}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((r: { table: Invitation | null }) => r.table);
+
+let looked = resumed;
+/** Quem fechou o jogo sem sair da mesa volta direto para ela; passado o tempo do lugar, ela aparece como convite. */
+async function comeBack(offer: (seat: Seat) => void) {
+  if (looked || !profile.name) return;
+  looked = true;
+  const seat = await seatLeft(touch.matches);
+  if (!seat) return;
+  // Um convite para outra mesa vale mais que a lembrança, a menos que essa mesa já tenha fechado.
+  if (link && link !== seat.code && (await askTable(link))) return;
+  if (!(await askTable(seat.code)) || get().conn !== 'idle') return;
+  if (seat.fresh) join(profile, seat.code, seat);
+  else offer(seat);
+}
 
 /** Como está a mesa do convite: `undefined` enquanto não se sabe, `null` se ela não existe mais. */
 function useInvitation(code: string | null) {
@@ -26,7 +45,7 @@ function useInvitation(code: string | null) {
     if (!code) return;
     let live = true;
     const ask = () =>
-      fetch(`/api/mesa/${code}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((r: { table: Invitation | null }) => live && setTable(r.table), () => {});
+      askTable(code).then((t) => live && setTable(t), () => {});
     void ask();
     const t = setInterval(ask, 4000);
     return () => {
@@ -60,7 +79,12 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
   const conn = useStore((s) => s.conn);
   const error = useStore((s) => s.error);
   const [name, setName] = useState(profile.name);
-  const [code, setCode] = useState(invited ?? '');
+  const [invited, setInvited] = useState(link);
+  const [code, setCode] = useState(link ?? '');
+  const [left, setLeft] = useState<Seat>();
+  useEffect(() => {
+    comeBack((seat) => (setLeft(seat), setInvited(seat.code), setCode(seat.code))).catch(() => {});
+  }, []);
   const [missing, setMissing] = useState<'name' | 'code' | null>(null);
   const busy = conn === 'connecting';
   const table = useInvitation(invited);
@@ -79,7 +103,7 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
     setMissing(null);
     localStorage.setItem('ladrilho.nome', name.trim());
     saveLook(look);
-    join({ name: name.trim(), ...look }, target);
+    join({ name: name.trim(), ...look }, target, left);
   };
 
   return (

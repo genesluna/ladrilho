@@ -2,7 +2,9 @@ import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { canRoute, hearMyself, listDevices, setAudio, startTest, stopTest, testLevel, useAudio } from '../game/audio.ts';
 import { leave } from '../game/net.ts';
 import { sound } from '../game/sound.ts';
+import { useStore } from '../game/store.ts';
 import { dismissNotice, joinVoice, leaveVoice, toggleMute, useVoice } from '../game/voice.ts';
+import { useBack } from './back.ts';
 import { Close, Exit, HangUp, Headset, Keys, Mic, MicOff, Muted, Tune, Volume } from './icons.tsx';
 
 export function VoiceControl({ compact }: { compact?: boolean }) {
@@ -136,20 +138,26 @@ function AudioDialog({ close }: { close: () => void }) {
   );
 }
 
+const askLeave = () => (document.getElementById('sair') as HTMLDialogElement | null)?.showModal();
+
 export function LeaveButton() {
-  const dialog = useRef<HTMLDialogElement>(null);
+  return <button className="icon-btn" onClick={askLeave} aria-label="Sair da mesa" title="Sair da mesa"><Exit /></button>;
+}
+
+/** Vale em qualquer tela da mesa: quem chama é o botão de sair ou o de voltar do celular. */
+export function LeaveDialog() {
+  const phase = useStore((s) => s.phase);
+  useBack(true, askLeave);
+  const close = () => (document.getElementById('sair') as HTMLDialogElement).close();
   return (
-    <>
-      <button className="icon-btn" onClick={() => dialog.current?.showModal()} aria-label="Sair da mesa" title="Sair da mesa"><Exit /></button>
-      <dialog ref={dialog} className="dialog" onClick={(e) => e.target === dialog.current && dialog.current?.close()}>
-        <h2>Sair da mesa?</h2>
-        <p>Seus pontos nesta partida se perdem. Quem ficou continua jogando.</p>
-        <div className="row end">
-          <button className="btn quiet" onClick={() => dialog.current?.close()}>Continuar jogando</button>
-          <button className="btn primary" onClick={() => { leaveVoice(); leave(); }}>Sair da mesa</button>
-        </div>
-      </dialog>
-    </>
+    <dialog id="sair" className="dialog" onClick={(e) => e.target === e.currentTarget && close()}>
+      <h2>Sair da mesa?</h2>
+      <p>{phase === 'playing' ? 'Seus pontos nesta partida se perdem. Quem ficou continua jogando.' : 'Seu lugar fica livre. Para voltar, use o convite ou o código da mesa.'}</p>
+      <div className="row end">
+        <button className="btn quiet" onClick={close}>{phase === 'playing' ? 'Continuar jogando' : 'Ficar na mesa'}</button>
+        <button className="btn primary" onClick={() => { leaveVoice(); leave(); }}>Sair da mesa</button>
+      </div>
+    </dialog>
   );
 }
 

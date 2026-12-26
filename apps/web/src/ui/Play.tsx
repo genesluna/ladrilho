@@ -4,6 +4,7 @@ import { arrow, askCheck, askHelp, cycle, erase, openGrid, openWord, reveal, tur
 import { activeGrid, activeWord, hasGuess, set, useStore } from '../game/store.ts';
 import { toggleMute } from '../game/voice.ts';
 import { toggleZoom } from '../scene/view.ts';
+import { useBack } from './back.ts';
 import { Chat } from './Chat.tsx';
 import { LeaveButton, ShortcutsButton, AudioControl, VoiceControl } from './Controls.tsx';
 import { Backspace, Chat as ChatIcon, Check, Close, Expand, Hand, Keys, KeysDown, Left, List, Lock, Reveal, Right } from './icons.tsx';
@@ -319,6 +320,7 @@ export function Play({ wide }: { wide: boolean }) {
     setTimeout(() => document.getElementById('chat-input')?.focus());
   });
   useEffect(() => setSheet(null), [wide]);
+  useBack(!!sheet, () => setSheet(null));
 
   if (wide)
     return (

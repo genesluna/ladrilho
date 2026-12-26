@@ -63,7 +63,7 @@ h2 { font-size: 1.12rem; line-height: 1.25; }
 
 /* Interface */
 .ui { position: fixed; inset: 0; pointer-events: none; }
-.ui .panel, .ui .vote, .ui .banner, .ui .toast, .ui .corner, .ui .keyboard, .ui .float-tools, .scrim { pointer-events: auto; }
+.ui .panel, .ui dialog, .ui .vote, .ui .banner, .ui .toast, .ui .corner, .ui .keyboard, .ui .float-tools, .scrim { pointer-events: auto; }
 .panel { background: var(--porcelain); border-radius: var(--radius); box-shadow: var(--shadow); animation: settle 0.45s cubic-bezier(0.2, 0.8, 0.3, 1) backwards; }
 .panel-head { display: flex; align-items: center; gap: 6px; }
 .panel-head > :first-child { flex: 1; min-width: 0; }

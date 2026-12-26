@@ -1,7 +1,7 @@
 import type { ClientMsg, ServerMsg } from '@ladrilho/shared';
+import { dropSeat, keepSeat, seatHere, type Seat } from './seat.ts';
 import { apply, get, set, stopReveal } from './store.ts';
 
-const TOKEN = 'ladrilho.token';
 const url = import.meta.env.VITE_WS_URL ?? `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`;
 
 let socket: WebSocket | null = null;
@@ -20,28 +20,24 @@ export function send(msg: ClientMsg) {
   if (socket?.readyState === WebSocket.OPEN) socket.send(JSON.stringify(msg));
 }
 
-interface Saved { token: string; code: string }
-// sessionStorage: cada aba é um jogador, e recarregar a página mantém o lugar.
-const saved = (): Saved | null => JSON.parse(sessionStorage.getItem(TOKEN) ?? 'null');
-
-export function join(who: typeof identity, code?: string) {
+export function join(who: typeof identity, code?: string, left?: Seat) {
   identity = who;
   retry = 0;
   set({ error: null });
-  const seat = saved();
+  const seat = left ?? seatHere();
   open(code, seat && seat.code === code ? seat.token : undefined);
 }
 
 /** Volta para a mesa em que esta aba estava antes de recarregar. */
 export function resume(who: typeof identity, code: string): boolean {
-  if (saved()?.code !== code) return false;
+  if (seatHere()?.code !== code) return false;
   join(who, code);
   return true;
 }
 
 export function leave() {
   send({ t: 'leave' });
-  sessionStorage.removeItem(TOKEN);
+  dropSeat();
   clearTimeout(timer);
   const old = socket;
   socket = null;
@@ -49,7 +45,6 @@ export function leave() {
   onReset();
   stopReveal();
   set({ conn: 'idle', me: '', code: '', players: [], chat: [], game: null, sel: null, phase: 'lobby', unread: 0, error: null, vote: null, reveal: null });
-  history.replaceState(null, '', location.pathname);
 }
 
 function open(code?: string, token?: string) {
@@ -67,12 +62,12 @@ function open(code?: string, token?: string) {
     if (msg.t === 'welcome') {
       retry = 0;
       onReset();
-      sessionStorage.setItem(TOKEN, JSON.stringify({ token: msg.token, code: msg.room.code } satisfies Saved));
-      history.replaceState(null, '', `?mesa=${msg.room.code}`);
+      keepSeat({ token: msg.token, code: msg.room.code });
+      history.replaceState(history.state, '', `?mesa=${msg.room.code}`);
     }
     apply(msg);
     if (msg.t === 'error' && msg.code !== 'deal') {
-      sessionStorage.removeItem(TOKEN);
+      dropSeat();
       socket = null;
       ws.close();
       stopReveal();
@@ -82,7 +77,7 @@ function open(code?: string, token?: string) {
   ws.onclose = (e) => {
     if (socket !== ws) return;
     socket = null;
-    const seat = saved();
+    const seat = seatHere();
     if (e.code === 4001) stopReveal();
     if (e.code === 4001) return set({ conn: 'idle', code: '', me: '', game: null, reveal: null, error: 'Esta mesa foi aberta em outra janela.' });
     if (!get().code || !seat) {
@@ -96,6 +91,6 @@ function open(code?: string, token?: string) {
 }
 
 window.addEventListener('online', () => {
-  const seat = saved();
+  const seat = seatHere();
   if (get().conn === 'lost' && seat) open(seat.code, seat.token);
 });
