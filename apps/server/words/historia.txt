@@ -1072,7 +1072,7 @@ Mosquete|Arma de D'Artagnan, em tese|2
 Arcabuz|Avô do mosquete|3
 Canhão|Derrubou as muralhas de Constantinopla|1
 Baioneta|Faca na ponta do fuzil|1
-Sabre|Lâmina curva da cavalaria|2
+Sabre|Lâmina curva da cavalaria|1
 Hussardo|Cavaleiro húngaro de jaqueta no ombro|3
 Cossaco|Cavaleiro da estepe ucraniana|2
 Granadeiro|Soldado alto de Napoleão|2

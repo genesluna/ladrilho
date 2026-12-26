@@ -132,7 +132,7 @@ Padroado|Punha o rei a nomear bispos|3
 Inquisição|Mandou visitador à Bahia em 1591|2
 Cristão-novo|Judeu batizado à força|1
 Sinagoga|A primeira das Américas foi no Recife|1
-Vieira|Padre que pregou aos peixes|1
+Vieira|Padre que pregou aos peixes|2
 Sermão|Arma do padre Vieira|1
 Antonil|Jesuíta de "Cultura e Opulência do Brasil"|3
 Fé|Faltava ao tupi, com lei e rei|2

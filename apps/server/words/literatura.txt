@@ -415,7 +415,7 @@ Safo|Poeta da ilha de Lesbos|2
 Ovídio|Autor das Metamorfoses|2
 Horácio|Mandou aproveitar o dia, em latim|2
 Catulo|Poeta de Lésbia, ou o da Paixão Cearense|3
-Ésquilo|Autor da Oresteia|2
+Ésquilo|Autor da Oresteia|3
 Sófocles|Grego que complicou a família de Édipo|2
 Eurípides|Grego que escreveu As Bacantes|2
 Lisístrata|Líder da greve das esposas gregas|3
@@ -990,7 +990,7 @@ Incunábulo|Livro impresso antes de 1501|3
 Códice|Aposentou o rolo|3
 Pergaminho|Pele que guardava texto|1
 Papiro|Planta do Nilo que virou papel|1
-Palimpsesto|Pergaminho raspado e reescrito|2
+Palimpsesto|Pergaminho raspado e reescrito|3
 Iluminura|Ornamento de manuscrito medieval|2
 Copista|Impressora humana do mosteiro|1
 Escriba|Funcionário das letras no Egito|1

@@ -26,7 +26,7 @@ Estalactite|Pende do teto da caverna, gota a gota|1
 Geodo|Sem graça por fora, cristalino por dentro|3
 Basalto|Rocha escura do derrame de lava|2
 Obsidiana|Vidro que o vulcão fabrica|2
-Magma|Lava antes de sair de casa|1
+Magma|Lava antes de sair de casa|2
 Gêiser|Chaleira natural de Yellowstone|2
 Fiorde|Braço de mar entre paredões noruegueses|1
 Delta|Foz em leque, ou a variação do matemático|1
@@ -639,7 +639,7 @@ Areia|Quartzo miúdo na sunga|1
 Argila|Barro do oleiro|1
 Barro|Suja a bota e vira telha|1
 Ardósia|Pedra da lousa e do piso|2
-Xisto|Rocha que se abre em folhas|3
+Xisto|Rocha que se abre em folhas|2
 Quartzito|Pedra de São Tomé das Letras|3
 Pedra-pomes|Rocha que boia e lixa calcanhar|1
 Ágata|Pedra em faixas, xará de Christie|2

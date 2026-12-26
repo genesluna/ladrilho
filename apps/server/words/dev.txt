@@ -453,7 +453,7 @@ Gzip|Aperta o arquivo do Unix|3
 Touch|Um toque cria o arquivo vazio|3
 Find|Procura arquivos por todo canto|3
 Xargs|Transforma entrada em argumentos|3
-Pipe|Cano que liga um comando a outro|2
+Pipe|Cachimbo em inglês, emenda no shell|2
 Cano|Leva água, ou a saída de um comando a outro|1
 Stdin|Por onde o programa escuta|3
 Stdout|Por onde o programa fala|3

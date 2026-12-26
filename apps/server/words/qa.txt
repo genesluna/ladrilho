@@ -300,7 +300,7 @@ Viés|Vê o que esperava ver|2
 Correlação|Não é causa, repita comigo|2
 Bayes|Reverendo que atualizava probabilidades|3
 Média|O rio tem meio metro de fundo, segundo ela|2
-Mediana|Valor do meio da fila|2
+Mediana|Centro da fila em ordem de altura|2
 Moda|O valor mais repetido e a roupa também|1
 Desvio|Afastamento da média ou da estrada|1
 Curva|A (?) normal tem forma de sino|1
@@ -876,7 +876,7 @@ Piscar|O que o cursor faz enquanto você pensa|1
 Poeira|Entope a ventoinha e revela pegadas|1
 Quieto|Defeito que falha sem deixar log|2
 Quina|Canto da mesa achado pelo dedinho|1
-Raso|Lado da piscina onde não se mergulha|1
+Raso|Assim é o teste que só vê a superfície|2
 Recuar|Voltar uma versão, com dignidade|2
 Refugo|Peça que o controle de qualidade descarta|2
 Revés|Golpe da sorte em quem não testou|2

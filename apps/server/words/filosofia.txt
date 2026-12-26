@@ -61,7 +61,7 @@ Forma|Par da matéria em Aristóteles|2
 Matéria|Pede uma forma, em Aristóteles|2
 Eidos|Forma platônica, em grego|3
 Jarro|O (?) de barro ilustra matéria e forma|2
-Barco|O (?) de Teseu trocou todas as tábuas|1
+Barco|Deixa o (?) correr, diz o estoico de boteco|1
 Teseu|Dono do navio que ainda é o mesmo?|2
 Tábua|Rasa em Locke, trocada em Teseu|1
 Navio|Cabe a pergunta: ainda é o de Teseu?|1
@@ -97,7 +97,7 @@ Tédio|O outro lado da dor, em Schopenhauer|2
 Vontade|Força cega do mundo de Schopenhauer|2
 Espinho|Impede o porco de Schopenhauer de se aquecer|3
 Porco|O espinho dele criou um dilema|2
-Descartes|Duvidou de tudo, menos de que duvidava|1
+Descartes|Duvidou de tudo, menos de que duvidava|2
 Cogito|Latim que garante a existência|2
 Ergo|Conjunção entre pensar e existir|2
 Sum|Conclusão latina de quem pensa|2
@@ -335,7 +335,7 @@ Máquina|O corpo, para Descartes|2
 Dennett|Explicou a consciência e irritou zumbis|3
 Chalmers|Batizou o problema difícil da consciência|3
 Hofstadter|Trançou Gödel, Escher e Bach|3
-Gödel|Provou que nem tudo se prova|2
+Gödel|Provou que nem tudo se prova|3
 Tarski|Definiu verdade com a neve branca|3
 Neve|É branca se e só se é branca|1
 Turing|Trocou "máquinas pensam?" por um teste|2
@@ -508,7 +508,7 @@ Platônico|Amor que fica só na ideia|1
 Aluno|Aristóteles, para Platão|1
 Mestre|Platão, para Aristóteles|1
 Amigo|De Platão, porém mais da verdade|2
-Lanterna|Diógenes a acendia de dia|1
+Lanterna|Diógenes a acendia de dia|2
 Homem|Diógenes o procurava de lanterna|1
 Tigela|Diógenes a jogou fora: bastavam as mãos|3
 Barril|Endereço de Diógenes na lenda|1
