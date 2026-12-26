@@ -1,5 +1,4 @@
-<img width="1917" height="956" alt="image" src="https://github.com/user-attachments/assets/cee5d1b4-cf8b-43c5-9f37-48f056322b8a" />
-
+https://github.com/user-attachments/assets/7c3baa43-c2c7-4cf7-9b20-89af93e5f3f9
 
 # Ladrilho
 
