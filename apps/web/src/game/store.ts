@@ -1,15 +1,19 @@
 import {
+  gridOf,
+  LEVEL_DEFAULT,
+  PAGES_DEFAULT,
   plain,
   wordCells,
   type ChatMsg,
   type Dir,
   type GameView,
+  type Level,
+  type PageKind,
   type Phase,
   type Player,
   type PuzzleView,
   type RoomView,
   type ServerMsg,
-  type Size,
   type ThemeId,
   type Verdict,
   type Vote,
@@ -45,6 +49,14 @@ export interface Selection {
   dir: Dir;
 }
 
+interface Reveal {
+  items: Verdict[];
+  at: number;
+  shown: boolean;
+  /** Muitas de uma vez: as certas passam em varredura, e só os erros param para serem lidos. */
+  quick: boolean;
+}
+
 interface State {
   conn: 'idle' | 'connecting' | 'open' | 'lost';
   error: string | null;
@@ -52,8 +64,9 @@ interface State {
   code: string;
   host: string;
   phase: Phase;
-  theme: ThemeId;
-  size: Size;
+  themes: ThemeId[];
+  pages: PageKind[];
+  level: Level;
   dealing: boolean;
   players: Player[];
   chat: ChatMsg[];
@@ -64,7 +77,7 @@ interface State {
   sel: Selection | null;
   vote: (Omit<Vote, 'ms'> & { until: number }) | null;
   /** Revelação em andamento: a mesa inteira assiste junta. */
-  reveal: { items: Verdict[]; at: number; shown: boolean } | null;
+  reveal: Reveal | null;
   ice: RTCIceServer[];
 }
 
@@ -75,8 +88,9 @@ export const useStore = create<State>(() => ({
   code: '',
   host: '',
   phase: 'lobby',
-  theme: 'mistura',
-  size: 'media',
+  themes: ['mistura'],
+  pages: PAGES_DEFAULT,
+  level: LEVEL_DEFAULT,
   dealing: false,
   players: [],
   chat: [],
@@ -103,7 +117,7 @@ function loadGame(view: GameView): Game {
   const cells: Record<number, Cell> = {};
   for (const c of view.cells) cells[c.i] = { ch: c.ch, locked: c.locked, color: c.color, pen: c.pen, words: [] };
   for (const w of view.puzzle.words)
-    for (const i of wordCells(w, view.puzzle.w)) cells[i].words.push(w.id);
+    for (const i of wordCells(w, view.puzzle.grids)) cells[i].words.push(w.id);
   pending.clear();
   return { id: ++games, puzzle: view.puzzle, cells, hints: view.hints, wrong: view.wrong, since: Date.now() - view.elapsed, took: null };
 }
@@ -115,7 +129,7 @@ export function patchCell(i: number, patch: Partial<Cell>) {
 }
 
 export function cellsOf(word: WordView): number[] {
-  return wordCells(word, get().game!.puzzle.w);
+  return wordCells(word, get().game!.puzzle.grids);
 }
 
 export function wordAt(game: Game, cell: number, dir: Dir): WordView | null {
@@ -125,6 +139,13 @@ export function wordAt(game: Game, cell: number, dir: Dir): WordView | null {
 
 export function activeWord(s: Pick<State, 'game' | 'sel'>): WordView | null {
   return s.game && s.sel ? wordAt(s.game, s.sel.cell, s.sel.dir) : null;
+}
+
+/** Grade em cena: a da palavra que está sendo revelada ou a do cursor. */
+export function activeGrid(s: Pick<State, 'game' | 'sel' | 'reveal'>): number {
+  if (!s.game) return 0;
+  const now = s.reveal?.items[s.reveal.at];
+  return now ? s.game.puzzle.words[now.word].on : s.sel ? gridOf(s.sel.cell, s.game.puzzle.grids) : 0;
 }
 
 export const player = (id: string | null) => get().players.find((p) => p.id === id);
@@ -137,10 +158,10 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const game = room.game && loadGame(room.game);
   if (game && room.phase === 'finished') game.took = room.game!.elapsed;
   // Quem só reconectou continua com o cursor onde estava.
-  const same = before.me === you && before.game && game && before.game.puzzle.w === game.puzzle.w && before.sel && game.cells[before.sel.cell];
+  const same = before.me === you && before.game && game && JSON.stringify(before.game.puzzle.words.map((w) => w.clue)) === JSON.stringify(game.puzzle.words.map((w) => w.clue)) && before.sel && game.cells[before.sel.cell];
   set({
     conn: 'open', error: null, me: you, code: room.code, host: room.host, phase: room.phase,
-    theme: room.theme, size: room.size, players: room.players, chat: room.chat, dealing: false,
+    themes: room.themes, pages: room.pages, level: room.level, players: room.players, chat: room.chat, dealing: false,
     unread: 0, ice, game: game && same ? { ...game, id: before.game!.id } : game,
     sel: same ? before.sel : game ? firstOpen(game) : null, reveal: null, vote: room.game ? localVote(room.game.vote) : null,
   });
@@ -148,15 +169,16 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
 
 function firstOpen(game: Game): Selection | null {
   const w = game.puzzle.words.find((x) => !x.answer);
-  return w ? { cell: w.row * game.puzzle.w + w.col, dir: w.dir } : null;
+  return w ? { cell: wordCells(w, game.puzzle.grids)[0], dir: w.dir } : null;
 }
 
 /** O que esperaria e estragaria a surpresa se aparecesse no meio da revelação. */
-const SPOILERS = new Set<ServerMsg['t']>(['cell', 'hint', 'game', 'lobby', 'finished', 'options', 'dealing', 'vote', 'verdict']);
+const SPOILERS = new Set<ServerMsg['t']>(['cell', 'hint', 'game', 'page', 'lobby', 'finished', 'options', 'dealing', 'vote', 'verdict']);
+const PAGE_PAUSE = 1400;
 let held: ServerMsg[] = [];
 let stage = 0;
 
-function stopReveal() {
+export function stopReveal() {
   clearTimeout(stage);
   held = [];
 }
@@ -165,30 +187,48 @@ function release() {
   set({ reveal: null });
   const queue = held;
   held = [];
-  queue.forEach(apply);
+  for (const msg of queue) {
+    if (msg.t !== 'player') apply(msg);
+    else {
+      // Só o placar esperou: cursor e presença já mudaram, e a pessoa pode até ter saído.
+      const { id, score, words, assists, misses } = msg.player;
+      set({ players: get().players.map((p) => (p.id === id ? { ...p, score, words, assists, misses } : p)) });
+    }
+  }
 }
 
 /** Mostra um resultado por vez: suspense, a palavra vira, e só então os pontos. */
-function runReveal(items: Verdict[]) {
-  const pace = Math.max(0.55, Math.min(1.35, 15 / items.length)) * 1000;
+function runReveal(all: Verdict[]) {
+  // As certas dividem um tempo fixo, sejam poucas ou a página inteira; quem para a mesa são os erros.
+  const quick = all.length > 10;
+  // Na varredura os erros ficam para o fim: não cortam o embalo e são a última coisa que a mesa lê.
+  const items = quick ? [...all.filter((v) => v.ok), ...all.filter((v) => !v.ok)] : all;
+  const pace = Math.max(60, Math.min(800, 4500 / items.length));
+  const pause = Math.max(350, Math.min(1000, 6000 / items.filter((v) => !v.ok).length));
   emit({ t: 'suspense' });
-  set({ reveal: { items, at: -1, shown: false }, vote: null });
+  set({ reveal: { items, at: -1, shown: false, quick }, vote: null });
   const step = (at: number) => {
     if (at >= items.length) {
-      stage = window.setTimeout(release, 900);
+      // Página completa merece um respiro antes de a próxima chegar.
+      const page = held.find((m) => m.t === 'verdict' || m.t === 'page')?.t === 'page';
+      if (page) {
+        emit({ t: 'page' });
+        set({ reveal: { items, at, shown: false, quick } });
+      }
+      stage = window.setTimeout(release, page ? PAGE_PAUSE : 500);
       return;
     }
-    set({ reveal: { items, at, shown: false } });
+    set({ reveal: { items, at, shown: false, quick } });
     stage = window.setTimeout(() => {
-      settle(items[at]);
-      set({ reveal: { items, at, shown: true } });
-      stage = window.setTimeout(() => step(at + 1), pace + (items[at].ok ? items[at].text.length * 35 : 300));
-    }, pace * 0.75);
+      settle(items[at], quick);
+      set({ reveal: { items, at, shown: true, quick } });
+      stage = window.setTimeout(() => step(at + 1), items[at].ok ? pace * 0.6 : pause);
+    }, pace * 0.4);
   };
-  stage = window.setTimeout(() => step(0), 1300);
+  stage = window.setTimeout(() => step(0), 700);
 }
 
-function settle(v: Verdict) {
+function settle(v: Verdict, quick: boolean) {
   const { game, players, me } = get();
   if (!game) return;
   const word = game.puzzle.words[v.word];
@@ -209,7 +249,7 @@ function settle(v: Verdict) {
     game: { ...game, cells, puzzle: { ...game.puzzle, words } },
     players: players.map((p) => ({ ...p, score: p.score + (v.gains.find((g) => g.id === p.id)?.points ?? 0) })),
   });
-  emit({ t: 'solve', cells: at, color: v.color, mine, points: v.gains.find((g) => g.id === v.by)?.points ?? 0 });
+  emit({ t: 'solve', cells: at, color: v.color, mine, quick, points: v.gains.find((g) => g.id === v.by)?.points ?? 0 });
 }
 
 export function apply(msg: ServerMsg) {
@@ -241,12 +281,22 @@ export function apply(msg: ServerMsg) {
     case 'host':
       return set({ host: msg.id });
     case 'options':
-      return set({ theme: msg.theme, size: msg.size });
+      return set({ themes: msg.themes, pages: msg.pages, level: msg.level });
     case 'dealing':
       return set({ dealing: msg.on });
     case 'game': {
       const game = loadGame(msg.game);
       return set({ game, phase: 'playing', dealing: false, sel: firstOpen(game), vote: null, error: null });
+    }
+    case 'page': {
+      // A mesma partida: as grades prontas ficam onde estão e a nova entra ao lado.
+      // O tempo recebido é de antes da revelação: vale o relógio que já estava correndo.
+      const next = loadGame(msg.game);
+      const game = { ...next, id: s.game?.id ?? next.id, since: s.game?.since ?? next.since };
+      // Quem ainda não escolheu casa na página nova já não está na antiga.
+      const { grids } = game.puzzle;
+      const here = (p: Player) => !!p.cursor && grids[gridOf(p.cursor.cell, grids)]?.page === grids.at(-1)!.page;
+      return set({ game, sel: firstOpen(game), vote: null, players: s.players.map((p) => (here(p) ? p : { ...p, cursor: null })) });
     }
     case 'lobby':
       return set({ phase: 'lobby', game: null, sel: null, vote: null });
@@ -258,7 +308,8 @@ export function apply(msg: ServerMsg) {
       if (mine && left > 0) pending.set(msg.cell, left - 1);
       if (left > (mine ? 1 : 0)) return;
       const cell = s.game?.cells[msg.cell];
-      if (!cell || cell.ch === msg.ch) return;
+      if (!cell) return;
+      if (cell.ch === msg.ch) return clearWrong(msg.cell);
       patchCell(msg.cell, { ch: msg.ch, pen: msg.ch ? (player(msg.by)?.color ?? null) : null });
       clearWrong(msg.cell);
       return emit({ t: msg.ch ? 'place' : 'erase', cell: msg.cell, mine: false });
@@ -282,7 +333,9 @@ export function apply(msg: ServerMsg) {
       return emit({ t: 'finish' });
     case 'help': {
       const who = player(msg.by);
-      if (s.game && who) emit({ t: 'help', cells: cellsOf(s.game.puzzle.words[msg.word]), color: who.color });
+      // Pode ser de uma página que esta tela ainda não abriu.
+      const word = s.game?.puzzle.words[msg.word];
+      if (word && who) emit({ t: 'help', cells: cellsOf(word), color: who.color });
       return;
     }
     case 'chat': {
@@ -303,5 +356,5 @@ export function clearWrong(cell: number) {
 /** Há palavra completa esperando conferência? */
 export function hasGuess(s: Pick<State, 'game'>): boolean {
   const g = s.game;
-  return !!g && g.puzzle.words.some((w) => !w.answer && !g.wrong.includes(w.id) && wordCells(w, g.puzzle.w).every((i) => g.cells[i].ch));
+  return !!g && g.puzzle.words.some((w) => !w.answer && !g.wrong.includes(w.id) && wordCells(w, g.puzzle.grids).every((i) => g.cells[i].ch));
 }

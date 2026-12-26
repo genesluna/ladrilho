@@ -2,7 +2,7 @@ import { useFrame, useThree } from '@react-three/fiber';
 import { useEffect, useMemo } from 'react';
 import * as THREE from 'three';
 import { draw, leafMask } from './textures.ts';
-import { calm, touch } from './view.ts';
+import { calm, touch, view } from './view.ts';
 
 /** Fim de tarde: sol pela janela, filtrado por folhas que balançam. */
 export function Light() {
@@ -67,6 +67,17 @@ export function Light() {
   }, [gl, scene, spot, mat, target]);
 
   useFrame((_, dt) => {
+    // A janela acompanha a grade em foco: a mesa pode ter várias páginas lado a lado.
+    const dx = view.ox + 1 - spot.target.position.x;
+    const dz = view.oz + 0.5 - spot.target.position.z;
+    if (Math.abs(dx) + Math.abs(dz) > 0.01) {
+      const k = calm.matches ? 1 : 1 - Math.exp(-Math.min(dt, 0.05) * 5);
+      for (const o of [spot, spot.target]) {
+        o.position.x += dx * k;
+        o.position.z += dz * k;
+      }
+      gl.shadowMap.needsUpdate = true;
+    }
     if (calm.matches) return;
     mat.uniforms.time.value += Math.min(dt, 0.1);
     draw(gl, mat, target);

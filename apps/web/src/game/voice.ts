@@ -1,10 +1,11 @@
 import type { VoiceState } from '@ladrilho/shared';
 import { create } from 'zustand';
+import { capture, listDevices, micProblem, route, useAudio } from './audio.ts';
 import { bindVoice, send } from './net.ts';
 import { get as room, player, useStore } from './store.ts';
 
 /**
- * Voz direta entre os navegadores (WebRTC em malha, até 6 pessoas). O servidor só
+ * Voz direta entre os navegadores (WebRTC em malha, até 8 pessoas). O servidor só
  * repassa a negociação. Em cada par, quem tem o menor id faz a oferta.
  */
 type Signal =
@@ -47,19 +48,11 @@ export async function joinVoice() {
   if (useVoice.getState().state !== 'off' || useVoice.getState().joining) return;
   useVoice.setState({ joining: true, notice: null });
   let notice: string | null = null;
-  if (!navigator.mediaDevices?.getUserMedia) {
-    notice = 'O navegador só libera o microfone em conexão segura (https). Você entrou só para ouvir.';
-  } else {
-    try {
-      mic = await navigator.mediaDevices.getUserMedia({
-        audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
-      });
-    } catch (err) {
-      notice =
-        (err as DOMException).name === 'NotFoundError'
-          ? 'Nenhum microfone encontrado. Você entrou só para ouvir.'
-          : 'Sem acesso ao microfone. Você entrou só para ouvir; libere nas permissões do navegador para falar.';
-    }
+  try {
+    mic = await capture();
+    void listDevices();
+  } catch (err) {
+    notice = `${micProblem(err)} Você entrou só para ouvir.`;
   }
   if (!room().me) return leaveVoice();
   ctx ??= new AudioContext();
@@ -92,6 +85,34 @@ export function toggleMute() {
   send({ t: 'voice', state: next });
 }
 
+/** Troca de microfone no meio da conversa, sem derrubar ninguém. */
+async function swapMic() {
+  const { state, listenOnly } = useVoice.getState();
+  if (state === 'off') return;
+  if (listenOnly || !mic) {
+    // Quem só ouvia não abriu canal de fala: precisa entrar de novo.
+    leaveVoice();
+    return joinVoice();
+  }
+  const old = mic;
+  try {
+    const next = await capture();
+    if (mic !== old) return next.getTracks().forEach((t) => t.stop());
+    mic = next;
+    const track = next.getAudioTracks()[0];
+    track.enabled = useVoice.getState().state === 'on';
+    micMeter = meter(next);
+    for (const { pc } of peers.values()) void pc.getSenders().find((s) => s.track?.kind === 'audio')?.replaceTrack(track);
+    old.getTracks().forEach((t) => t.stop());
+  } catch (err) {
+    useVoice.setState({ notice: `${micProblem(err)} Continua valendo o microfone anterior.` });
+  }
+}
+useAudio.subscribe((a, old) => {
+  if (a.mic !== old.mic || a.clean !== old.clean) void swapMic();
+  if (a.out !== old.out || a.voices !== old.voices) peers.forEach((p) => route(p.audio));
+});
+
 export const dismissNotice = () => useVoice.setState({ notice: null });
 
 /** Mantém uma conexão com cada pessoa que está na voz, e só com elas. */
@@ -110,6 +131,7 @@ function connect(id: string): Peer {
   const pc = new RTCPeerConnection({ iceServers: room().ice });
   const audio = new Audio();
   audio.autoplay = true;
+  route(audio);
   const peer: Peer = { pc, audio, queue: [] };
   peers.set(id, peer);
   pc.onicecandidate = (e) => signal(id, { kind: 'ice', candidate: e.candidate?.toJSON() ?? null });

@@ -1,16 +1,19 @@
-import { MAX_PLAYERS, SIZES, THEMES, type Size } from '@ladrilho/shared';
+import { LEVELS, MAX_PLAYERS, PAGES, PAGES_MAX, THEME_GROUPS, THEMES, tidyThemes, type PageKind, type ThemeId, type Level } from '@ladrilho/shared';
 import { useState } from 'react';
 import { send } from '../game/net.ts';
 import { sound } from '../game/sound.ts';
 import { player, useStore } from '../game/store.ts';
 import { touch } from '../scene/view.ts';
 import { Chat } from './Chat.tsx';
-import { LeaveButton, SoundControl, VoiceControl } from './Controls.tsx';
-import { Check, Copy } from './icons.tsx';
+import { LeaveButton, AudioControl, VoiceControl } from './Controls.tsx';
+import { Check, Close, Copy, Invite as InviteIcon, Plus } from './icons.tsx';
+import { LobbyLook } from './Look.tsx';
 import { PlayerList } from './Players.tsx';
 
-export function Invite() {
+/** O link da mesa: vale na espera, no meio da partida e no fim, enquanto houver lugar. */
+export function Invite({ compact }: { compact?: boolean }) {
   const code = useStore((s) => s.code);
+  const full = useStore((s) => s.players.length >= MAX_PLAYERS);
   const [done, setDone] = useState(false);
   const share = async () => {
     const url = `${location.origin}${location.pathname}?mesa=${code}`;
@@ -23,6 +26,13 @@ export function Invite() {
       // A pessoa fechou o compartilhamento, ou o navegador bloqueou a cópia: o código segue visível.
     }
   };
+  if (full) return null;
+  if (compact)
+    return (
+      <button className={`icon-btn${done ? ' live' : ''}`} onClick={() => void share()} aria-label={done ? 'Convite copiado' : 'Convidar para a mesa'} title={done ? 'Link copiado' : `Copiar o convite da mesa ${code}`}>
+        {done ? <Check /> : <InviteIcon />}
+      </button>
+    );
   return (
     <button className="btn quiet" onClick={() => void share()}>
       {done ? <Check /> : <Copy />} {done ? 'Convite copiado' : 'Copiar convite'}
@@ -30,47 +40,112 @@ export function Invite() {
   );
 }
 
+const GRID_WORDS = { inteira: 60, dividida: 56 };
+const summary = (pages: PageKind[]) => {
+  const grids = pages.reduce((n, k) => n + PAGES[k].grids, 0);
+  const words = pages.reduce((n, k) => n + GRID_WORDS[k], 0);
+  return `${pages.length} ${pages.length === 1 ? 'página' : 'páginas'}, ${grids} ${grids === 1 ? 'grade' : 'grades'}, umas ${words} palavras`;
+};
+
+/** Desenho da página: uma grade em pé ou duas deitadas. */
+function Leaf({ kind }: { kind: PageKind }) {
+  return <span className="leaf" aria-hidden="true">{Array.from({ length: PAGES[kind].grids }, (_, i) => <i key={i} />)}</span>;
+}
+
+function PagesField({ pages, change }: { pages: PageKind[]; change: (p: PageKind[]) => void }) {
+  return (
+    <fieldset className="pages">
+      <legend>Páginas da rodada</legend>
+      <ol>
+        {pages.map((kind, i) => (
+          <li key={i}>
+            <b>{i + 1}</b>
+            {(Object.keys(PAGES) as PageKind[]).map((k) => (
+              <label key={k}>
+                <input type="radio" name={`page-${i}`} checked={kind === k} onChange={() => change(pages.map((x, j) => (j === i ? k : x)))} />
+                <span><Leaf kind={k} /><span><b>{PAGES[k].label}</b><small>{PAGES[k].blurb}</small></span></span>
+              </label>
+            ))}
+            <button type="button" className="icon-btn" disabled={pages.length === 1} onClick={() => change(pages.filter((_, j) => j !== i))} aria-label={`Tirar a página ${i + 1}`} title="Tirar esta página"><Close size={18} /></button>
+          </li>
+        ))}
+      </ol>
+      <div className="row">
+        <button type="button" className="btn quiet" disabled={pages.length >= PAGES_MAX} onClick={() => change([...pages, pages.at(-1) === 'inteira' ? 'dividida' : 'inteira'])}><Plus size={18} /> Página</button>
+        <small>{summary(pages)}{pages.length > 1 && '. A seguinte abre quando a atual estiver completa'}</small>
+      </div>
+    </fieldset>
+  );
+}
+
+/** Quantos temas quiserem. Mistura vale por todos: marcá-la limpa os outros, e escolher um tema a desmarca. */
+function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeId[]) => void }) {
+  const toggle = (id: ThemeId) =>
+    change(tidyThemes(id === 'mistura' ? [] : themes.includes(id) ? themes.filter((t) => t !== id) : [...themes.filter((t) => t !== 'mistura'), id]));
+  const option = (t: (typeof THEMES)[number], full?: boolean) => (
+    <label key={t.id} className={full ? 'full' : ''} title={t.blurb}>
+      <input type="checkbox" checked={themes.includes(t.id)} onChange={() => toggle(t.id)} />
+      <span><b>{t.name}</b>{full && <small>{t.blurb}</small>}</span>
+    </label>
+  );
+  return (
+    <fieldset className="themes">
+      <legend>Temas</legend>
+      {option(THEMES[0], true)}
+      {THEME_GROUPS.map((g) => (
+        <div key={g.id} role="group" aria-label={g.name}>
+          <h3>{g.name}</h3>
+          <div>{THEMES.filter((t) => t.group === g.id).map((t) => option(t))}</div>
+        </div>
+      ))}
+    </fieldset>
+  );
+}
+
+function LevelField({ level, change }: { level: Level; change: (l: Level) => void }) {
+  return (
+    <fieldset className="levels">
+      <legend>Dificuldade</legend>
+      <div className="tabs">
+        {LEVELS.map((l) => (
+          <label key={l.id}>
+            <input type="radio" name="level" checked={l.id === level} onChange={() => change(l.id)} />
+            <span>{l.name}</span>
+          </label>
+        ))}
+      </div>
+      <small>{LEVELS.find((l) => l.id === level)!.blurb}</small>
+    </fieldset>
+  );
+}
+
 export function Setup() {
-  const theme = useStore((s) => s.theme);
-  const size = useStore((s) => s.size);
+  const themes = useStore((s) => s.themes);
+  const pages = useStore((s) => s.pages);
+  const level = useStore((s) => s.level);
   const isHost = useStore((s) => s.host === s.me);
   const dealing = useStore((s) => s.dealing);
   const error = useStore((s) => s.error);
   const again = useStore((s) => s.phase === 'finished');
   const host = useStore((s) => player(s.host)?.name);
-  const pick = (next: { theme?: typeof theme; size?: Size }) => {
+  const pick = (next: { themes?: ThemeId[]; pages?: PageKind[]; level?: Level }) => {
     sound.press();
-    send({ t: 'options', theme, size, ...next });
+    send({ t: 'options', themes, pages, level, ...next });
   };
   if (!isHost) {
-    const t = THEMES.find((x) => x.id === theme)!;
+    const names = themes.map((id) => THEMES.find((t) => t.id === id)!);
     return (
       <div className="setup">
-        <p className="chosen"><b>{t.name}</b> {t.blurb}. Grade {SIZES[size].label.toLowerCase()}, {SIZES[size].blurb}.</p>
+        <p className="chosen"><b>{names.map((t) => t.name).join(', ')}</b>{names.length === 1 && ` ${names[0].blurb}`}. Nível {LEVELS.find((l) => l.id === level)!.name.toLowerCase()}, {summary(pages)}.</p>
         <p className="waiting" role="status">{dealing ? 'Montando a grade…' : `Esperando ${host ?? 'alguém'} começar`}</p>
       </div>
     );
   }
   return (
     <div className="setup">
-      <fieldset className="themes">
-        <legend>Tema</legend>
-        {THEMES.map((t) => (
-          <label key={t.id}>
-            <input type="radio" name="theme" checked={theme === t.id} onChange={() => pick({ theme: t.id })} />
-            <span><b>{t.name}</b><small>{t.blurb}</small></span>
-          </label>
-        ))}
-      </fieldset>
-      <fieldset className="sizes">
-        <legend>Tamanho</legend>
-        {(Object.keys(SIZES) as Size[]).map((k) => (
-          <label key={k}>
-            <input type="radio" name="size" checked={size === k} onChange={() => pick({ size: k })} />
-            <span><b>{SIZES[k].label}</b><small>{SIZES[k].blurb}</small></span>
-          </label>
-        ))}
-      </fieldset>
+      <LevelField level={level} change={(next) => pick({ level: next })} />
+      <ThemesField themes={themes} change={(next) => pick({ themes: next })} />
+      <PagesField pages={pages} change={(next) => pick({ pages: next })} />
       {error && <p className="err" role="alert">{error}</p>}
       <button className="btn primary big" disabled={dealing} onClick={() => send({ t: 'start' })}>
         {dealing ? 'Montando a grade…' : again ? 'Jogar de novo' : 'Começar'}
@@ -86,16 +161,17 @@ export function Lobby() {
     <section className="panel side-panel lobby">
       <header className="panel-head">
         <h1>Mesa {code}</h1>
-        <SoundControl />
+        <AudioControl />
         <LeaveButton />
       </header>
       <div className="scroll">
         <div className="row">
           <Invite />
           <VoiceControl />
+          <AudioControl label="Microfone e fone" />
         </div>
         <h2>À mesa <small>{count} de {MAX_PLAYERS}</small></h2>
-        <PlayerList />
+        <PlayerList><LobbyLook /></PlayerList>
         <Setup />
         <details className="talk">
           <summary>Conversa</summary>

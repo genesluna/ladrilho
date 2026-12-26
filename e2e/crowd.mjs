@@ -1,0 +1,20 @@
+// Uso: node crowd.mjs <pasta> — mesa cheia (8 pessoas) no computador e no celular, e o ranking.
+import { chromium } from '@playwright/test';
+const out = process.argv[2];
+const b = await chromium.launch({ channel: 'chrome', args: ['--use-gl=angle', '--enable-gpu', '--ignore-gpu-blocklist'] });
+const errors = [];
+const open = async (o, url = 'http://localhost:5173/') => { const c = await b.newContext(o); const p = await c.newPage(); p.on('pageerror', (e) => errors.push(e.message)); p.on('console', (m) => m.type() === 'error' && errors.push(m.text())); await p.goto(url); return p; };
+const a = await open({ viewport: { width: 1440, height: 860 } });
+await a.fill('#name', 'Ana'); await a.waitForTimeout(2000); await a.screenshot({ path: `${out}/c1-home.png` });
+await a.click('[aria-label="Ranking histórico"]'); await a.waitForTimeout(900); await a.screenshot({ path: `${out}/c2-ranking.png` });
+await a.click('.topics >> text=Código'); await a.waitForTimeout(700); await a.screenshot({ path: `${out}/c2-ranking-dev.png` });
+await a.keyboard.press('Escape');
+await a.click('text=Abrir uma mesa'); await a.waitForSelector('text=Copiar convite');
+const code = new URL(a.url()).searchParams.get('mesa');
+for (const [i, n] of ['Bruno', 'Carla', 'Diego', 'Elisa', 'Fábio', 'Maximiliano'].entries()) { const w = new WebSocket('ws://localhost:3001/ws'); await new Promise((r) => (w.onopen = r)); w.send(JSON.stringify({ t: 'join', name: n, color: i, code })); }
+const p = await open({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true }, `http://localhost:5173/?mesa=${code}`);
+await p.fill('#name', 'Hugo'); await p.click('text=Entrar na mesa');
+await a.waitForTimeout(2500); await a.screenshot({ path: `${out}/c3-lobby.png` }); await p.screenshot({ path: `${out}/c3-lobby-phone.png` });
+await a.click('text=Longa'); await a.click('text=Começar'); await a.waitForSelector('.cluebar'); await a.waitForTimeout(3000);
+await a.screenshot({ path: `${out}/c4-game.png` }); await p.screenshot({ path: `${out}/c4-game-phone.png` });
+console.log('erros:', errors); await b.close(); process.exit(0);

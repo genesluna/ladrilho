@@ -3,6 +3,9 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { Room, type MatchRecord } from '../src/game/room.ts';
 import { readWords } from '../src/words/files.ts';
 
+const bank = readWords();
+const deal = { main: bank.dev, filler: Object.entries(bank).flatMap(([theme, list]) => (theme === 'dev' ? [] : list)) };
+
 let log: { to: string; msg: ServerMsg }[];
 let room: Room;
 let finished: MatchRecord[];
@@ -14,11 +17,12 @@ beforeEach(() => {
   finished = [];
   room = new Room('MESA', {
     send: (to, msg) => log.push({ to, msg: structuredClone(msg) }),
-    deal: async () => ({ main: readWords().dev, filler: readWords().curtas }),
+    deal: async () => deal,
     onFinished: (m) => finished.push(m),
   });
-  room.add('ana', 'Ana', 0);
-  room.add('bia', 'Bia', 0);
+  room.add('ana', 'Ana', 0, 5);
+  room.add('bia', 'Bia', 0, 5);
+  room.handle('ana', { t: 'options', themes: ['dev'], pages: ['dividida'], level: 2 });
 });
 
 const longest = () => room.solution().reduce((a, b) => (b.grid.length > a.grid.length ? b : a));
@@ -27,9 +31,17 @@ function type(who: string, cells: number[], word: string) {
   cells.forEach((cell, k) => room.handle(who, { t: 'set', cell, ch: word[k] }));
 }
 
+/** Preenche uma página inteira e espera a conferência automática. */
+function finishPage(page: number) {
+  vi.useFakeTimers();
+  for (const w of room.solution().filter((x) => x.page === page)) type('ana', w.cells, w.grid);
+  vi.advanceTimersByTime(6000);
+  vi.useRealTimers();
+}
+
 describe('sala', () => {
-  it('não repete cor e só o anfitrião começa', async () => {
-    expect(room.players.get('bia')!.color).not.toBe(0);
+  it('não repete cor nem bicho e só o anfitrião começa', async () => {
+    expect(room.players.get('bia')).toMatchObject({ color: 1, avatar: 6 });
     room.handle('bia', { t: 'start' });
     expect(room.phase).toBe('lobby');
     room.handle('ana', { t: 'start' });
@@ -115,17 +127,17 @@ describe('sala', () => {
     const free = room.view().game!.cells.filter((c) => !c.locked);
     free.slice(0, 5).forEach((c) => room.handle('bia', { t: 'hint', cell: c.i }));
     expect(room.view().game!.hints).toBe(0);
-    expect(got('ana', 'hint')).toHaveLength(3);
+    expect(got('ana', 'hint')).toHaveLength(4);
   });
 
   it('com a grade cheia, confere sozinha depois de uma pausa que qualquer mudança adia', async () => {
+    await room.start();
     vi.useFakeTimers();
     try {
-      await room.start();
       const all = room.solution();
       for (const w of all) type('bia', w.cells, w.grid);
       expect(got('ana', 'vote').at(-1)!.vote).toMatchObject({ full: true });
-      vi.advanceTimersByTime(4000);
+      vi.advanceTimersByTime(3000);
       room.handle('ana', { t: 'set', cell: all[0].cells[0], ch: '' });
       vi.advanceTimersByTime(10_000);
       expect(room.phase).toBe('playing');
@@ -140,6 +152,107 @@ describe('sala', () => {
     expect(room.view().game!.cells.every((c) => c.locked && c.color !== null)).toBe(true);
   });
 
+  it('monta a rodada com as páginas pedidas, sem repetir palavra entre as grades', async () => {
+    room.handle('bia', { t: 'options', themes: ['dev'], pages: ['inteira'], level: 2 }); // só o anfitrião escolhe
+    expect(room.pages).toEqual(['dividida']);
+    room.handle('ana', { t: 'options', themes: ['qa', 'dev', 'qa', 'nada'] as never, pages: ['dividida'], level: 2 });
+    expect(room.themes).toEqual(['dev', 'qa']);
+    room.handle('ana', { t: 'options', themes: ['dev', 'mistura'], pages: ['dividida'], level: 2 });
+    expect(room.themes).toEqual(['mistura']);
+    room.handle('ana', { t: 'options', themes: ['dev'], pages: ['inteira', 'dividida'], level: 2 });
+    await room.start();
+    finishPage(0);
+    const { grids, words } = room.view().game!.puzzle;
+    expect(grids.map((g) => [g.page, g.w, g.h, g.at])).toEqual([[0, 11, 15, 0], [1, 11, 7, 165], [1, 11, 7, 242]]);
+    expect(new Set(words.map((w) => w.on))).toEqual(new Set([0, 1, 2]));
+    const all = room.solution().map((w) => w.grid);
+    expect(new Set(all).size).toBe(all.length);
+    // As casas de grades diferentes nunca se misturam.
+    for (const w of room.solution()) expect(new Set(w.cells.map((i) => (i < 165 ? 0 : i < 242 ? 1 : 2))).size).toBe(1);
+  });
+
+  it('abre uma página por vez, só quando a atual está toda certa, e nada da próxima vaza antes', async () => {
+    room.handle('ana', { t: 'options', themes: ['dev'], pages: ['dividida', 'inteira'], level: 2 });
+    log = [];
+    await room.start();
+    const later = room.solution().filter((w) => w.page === 1);
+    const game = () => room.view().game!;
+    const hidden = () => {
+      const sent = JSON.stringify(log) + JSON.stringify(room.view());
+      for (const w of later) expect(sent).not.toContain(JSON.stringify(w.clue));
+      expect(game().puzzle.pages).toEqual(['dividida', 'inteira']);
+      expect(game().puzzle.grids.map((g) => g.page)).toEqual([0, 0]);
+      expect(game().cells.some((c) => later[0].cells.includes(c.i))).toBe(false);
+    };
+    hidden();
+    // Mexer na página fechada não faz nada.
+    const before = log.length;
+    room.handle('bia', { t: 'set', cell: later[0].cells[0], ch: 'A' });
+    room.handle('bia', { t: 'hint', cell: later[0].cells[0] });
+    room.handle('bia', { t: 'help', word: later[0].id });
+    expect(log).toHaveLength(before);
+    expect(game().hints).toBe(4);
+
+    // Página cheia com um erro: confere, mas não vira.
+    vi.useFakeTimers();
+    const first = room.solution().filter((w) => w.page === 0);
+    const slip = first[0].cells[0];
+    for (const w of first) type('bia', w.cells, w.grid);
+    room.handle('bia', { t: 'set', cell: slip, ch: first[0].grid[0] === 'X' ? 'Y' : 'X' });
+    vi.advanceTimersByTime(6000);
+    expect(got('ana', 'verdict').at(-1)!.items.some((i) => !i.ok)).toBe(true);
+    hidden();
+    room.handle('bia', { t: 'set', cell: slip, ch: first[0].grid[0] });
+    vi.advanceTimersByTime(6000);
+    vi.useRealTimers();
+
+    expect(got('ana', 'page')).toHaveLength(1);
+    expect(room.phase).toBe('playing');
+    expect(game().puzzle.grids.map((g) => g.page)).toEqual([0, 0, 1]);
+    expect(game().hints).toBe(7);
+    const sent = JSON.stringify(log);
+    for (const w of later) expect(sent).not.toContain(`"${w.grid}"`);
+    finishPage(1);
+    expect(room.phase).toBe('finished');
+    expect(finished).toHaveLength(1);
+  });
+
+  it('troca de bicho só fora da partida e sem roubar o de ninguém', async () => {
+    room.handle('bia', { t: 'look', color: 0, avatar: 5 });
+    expect(room.players.get('bia')).toMatchObject({ color: 1, avatar: 6 });
+    room.handle('bia', { t: 'look', color: 7, avatar: 99 });
+    expect(room.players.get('bia')).toMatchObject({ color: 7, avatar: 99 });
+    await room.start();
+    room.handle('bia', { t: 'look', color: 3, avatar: 1 });
+    expect(room.players.get('bia')).toMatchObject({ color: 7, avatar: 99 });
+  });
+
+  it('quem chega no meio da partida recebe a grade como está', async () => {
+    await room.start();
+    const w = longest();
+    type('ana', w.cells, w.grid);
+    room.add('caio', 'Caio');
+    room.handle('caio', { t: 'set', cell: w.cells[0], ch: 'Z' });
+    expect(got('ana', 'cell').at(-1)).toMatchObject({ cell: w.cells[0], ch: 'Z', by: 'caio' });
+  });
+
+  it('o nível vai para o sorteio e para o histórico, e só vale um que exista', async () => {
+    const asked: number[] = [];
+    const r = new Room('NIVE', { send: () => {}, deal: async (_t, level) => (asked.push(level), deal) });
+    r.add('ana', 'Ana');
+    r.handle('ana', { t: 'options', themes: ['dev'], pages: ['dividida'], level: 3 });
+    r.handle('ana', { t: 'options', themes: ['dev'], pages: ['dividida'], level: 9 as never });
+    expect(r.view().level).toBe(3);
+    await r.start();
+    expect(asked).toEqual([3]);
+  });
+
+  it('o convite diz de quem é a mesa e quem está nela, sem nada da partida', async () => {
+    await room.start();
+    room.setOnline('bia', false);
+    expect(room.invitation()).toEqual({ host: 'Ana', phase: 'playing', full: false, players: [{ name: 'Ana', color: 0, avatar: 5 }] });
+  });
+
   it('passa a vez de anfitrião quando ele cai', () => {
     room.setOnline('ana', false);
     expect(room.host).toBe('bia');
@@ -147,7 +260,7 @@ describe('sala', () => {
 
   it('resiste a mensagens malformadas', async () => {
     await room.start();
-    for (const bad of [{ t: 'set' }, { t: 'set', cell: 'x', ch: 5 }, { t: 'cursor', cell: -1, dir: 'Z' }, { t: 'help', word: '__proto__' }, { t: 'chat', text: {} }, { t: 'options', theme: 'x', size: 'toString' }, { t: '??' }])
+    for (const bad of [{ t: 'set' }, { t: 'set', cell: 'x', ch: 5 }, { t: 'cursor', cell: -1, dir: 'Z' }, { t: 'help', word: '__proto__' }, { t: 'chat', text: {} }, { t: 'options', themes: 'x', pages: ['toString'] }, { t: 'options', themes: ['dev'], pages: Array(9).fill('inteira') }, { t: 'options', themes: ['dev'], pages: ['toString'] }, { t: 'look', color: 'a', avatar: 1e9 }, { t: '??' }])
       expect(() => room.handle('ana', bad as never)).not.toThrow();
   });
 });

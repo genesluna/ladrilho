@@ -9,7 +9,8 @@
   "scripts": {
     "check": "tsc -p .",
     "test": "vitest run",
-    "demo": "tsx src/demo.ts"
+    "demo": "tsx src/demo.ts",
+    "bench": "tsx src/bench.ts"
   },
   "devDependencies": {
     "@types/node": "22",

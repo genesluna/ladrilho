@@ -104,7 +104,13 @@ export function glyphAtlas(gl: THREE.WebGLRenderer): THREE.Texture {
     const m = c.measureText(text);
     const x = ((i % ATLAS) + 0.5) * cell;
     const y = (Math.floor(i / ATLAS) + 0.5) * cell + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
+    // Sem o recorte, a serifa de uma letra larga aparece na peça da vizinha.
+    c.save();
+    c.beginPath();
+    c.rect((i % ATLAS) * cell + 3, Math.floor(i / ATLAS) * cell + 3, cell - 6, cell - 6);
+    c.clip();
     c.fillText(text, x, y);
+    c.restore();
   };
   for (let i = 0; i < 26; i++) put(i, String.fromCharCode(65 + i), `${cell * 0.92}px "Young Serif", serif`);
   for (let i = 0; i < 26; i++) put(HAND + i, String.fromCharCode(65 + i), `${cell * 1.02}px "Patrick Hand", cursive`);
@@ -115,9 +121,10 @@ export function glyphAtlas(gl: THREE.WebGLRenderer): THREE.Texture {
   return tex;
 }
 
+/** Cada casa de dica tem duas saídas: a da direita e a de baixo. `bent`: a seta dobra a esquina. */
 export interface ClueText {
-  across?: string;
-  down?: string;
+  right?: { text: string; bent: boolean };
+  down?: { text: string; bent: boolean };
 }
 
 const COLS = 8;
@@ -134,20 +141,20 @@ export function clueAtlas(gl: THREE.WebGLRenderer, clues: ClueText[]): { tex: TH
   c.fillStyle = c.strokeStyle = '#fff';
   c.textAlign = 'center';
   c.textBaseline = 'middle';
-  clues.forEach(({ across, down }, i) => {
+  clues.forEach(({ right, down }, i) => {
     c.save();
     c.translate((i % COLS) * cell, Math.floor(i / COLS) * cell);
-    if (across && down) {
-      write(c, across, 14, 12, 216, 108);
-      write(c, down, 18, 134, 220, 92);
+    if (right && down) {
+      write(c, right.text, 12, 10, 218, 110);
+      write(c, down.text, 14, 134, 228, 94);
       c.globalAlpha = 0.4;
       c.fillRect(20, 126, 216, 3);
       c.globalAlpha = 1;
-    } else if (across) write(c, across, 14, 16, 212, 224);
-    else if (down) write(c, down, 18, 14, 220, 212);
+    } else if (right) write(c, right.text, 12, 12, 218, 232);
+    else if (down) write(c, down.text, 14, 10, 228, 218);
     // Setas coladas na borda para onde a resposta segue.
-    if (across) arrow(c, 246, down ? 66 : 128, 0);
-    if (down) arrow(c, 128, 246, Math.PI / 2);
+    if (right) arrow(c, 248, down ? 66 : 128, right.bent, false);
+    if (down) arrow(c, 128, 248, down.bent, true);
     c.restore();
   });
   const tex = new THREE.CanvasTexture(canvas);
@@ -157,21 +164,34 @@ export function clueAtlas(gl: THREE.WebGLRenderer, clues: ClueText[]): { tex: TH
   return { tex, cols: COLS, rows };
 }
 
-function arrow(c: CanvasRenderingContext2D, x: number, y: number, turn: number) {
+function arrow(c: CanvasRenderingContext2D, x: number, y: number, bent: boolean, down: boolean) {
   c.save();
   c.translate(x, y);
-  c.rotate(turn);
+  // Desenha sempre a saída da direita; a de baixo é o espelho na diagonal.
+  if (down) c.transform(0, 1, 1, 0, 0, 0);
   c.beginPath();
-  c.moveTo(0, 0);
-  c.lineTo(-17, -13);
-  c.lineTo(-17, 13);
+  if (bent) {
+    c.lineWidth = 6;
+    c.moveTo(-22, -16);
+    c.lineTo(-8, -16);
+    c.lineTo(-8, 2);
+    c.stroke();
+    c.beginPath();
+    c.moveTo(-8, 18);
+    c.lineTo(-20, 0);
+    c.lineTo(4, 0);
+  } else {
+    c.moveTo(0, 0);
+    c.lineTo(-17, -13);
+    c.lineTo(-17, 13);
+  }
   c.fill();
   c.restore();
 }
 
 /** Maior corpo de letra em que o texto cabe na caixa; em último caso, reticências. */
 function write(c: CanvasRenderingContext2D, text: string, x: number, y: number, w: number, h: number) {
-  let size = 47;
+  let size = 52;
   let lines: string[] = [];
   for (; size >= 23; size -= 1.5) {
     c.font = `600 ${size}px "Barlow Condensed", sans-serif`;

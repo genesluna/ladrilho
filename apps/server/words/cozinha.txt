@@ -1,42 +1,1053 @@
-Umami|Quinto gosto, identificado por um químico japonês
-Açafrão|Estigmas de flor vendidos a preço de joia
-Alcaparra|Botão de flor em conserva
-Alcachofra|Flor que se desfolha à mesa até o coração
-Sommelier|Fala em notas de couro molhado sem corar
-Tanino|Substância do vinho que amarra a boca
-Roux|Manteiga e farinha no começo de muitos molhos
-Bechamel|Molho branco que leva nome de marquês
-Ceviche|Peixe que o limão "cozinha" sem fogo
-Carpaccio|Carne crua em fatias, xará de pintor veneziano
-Tucupi|Caldo amarelo da mandioca-brava, inofensivo só depois de fervido
-Jambu|Erva do Pará que adormece a boca
-Maniçoba|Prato paraense de folhas que fervem por dias
-Cupuaçu|Primo amazônico do cacau
-Pequi|Fruto do Cerrado que não se morde, sob pena de espinhos
-Vatapá|Creme baiano cuja receita Caymmi cantou
-Barreado|Carne paranaense cozida em panela vedada com goma
-Quibebe|Purê rústico de abóbora
-Rapadura|É doce, mas não é mole
-Garapa|Caldo de cana antes de virar destilado
-Levedura|Fungo que trabalha de graça para padeiros e cervejeiros
-Glúten|Rede elástica que a sova desenvolve no trigo
-Sova|Surra que faz bem à massa
-Merengue|Dança caribenha feita de claras
-Suflê|Sobe no forno e murcha com o atraso dos convidados
-Confit|Cozido lentamente na própria gordura
-Julienne|Corte em palitinhos com nome de moça francesa
-Flambar|Pôr fogo na comida de propósito
-Escaldar|Passar rapidamente pela água fervente
-Marinada|Banho demorado antes da grelha
-Trufa|Fungo farejado por cães, ou bombom que o imita
-Endívia|Folha amarga criada no escuro
-Cardamomo|Semente que perfuma o chai e o café árabe
-Cúrcuma|Raiz dourada do curry
-Wasabi|Arde no nariz e quase sempre é raiz-forte tingida
-Kimchi|Acelga coreana fermentada e apimentada
-Tahine|Pasta que o homus exige além do grão-de-bico
-Gergelim|O sésamo do "abre-te"
-Romã|Fruta que prendeu Perséfone ao mundo dos mortos
-Damasco|Fruta alaranjada e capital da Síria
-Cuscuz|No Magrebe é de sêmola; no Nordeste, de milho
-Nhoque|Bolinha de batata servida no dia 29 para dar sorte
+Umami|Quinto gosto, batizado por um japonês|1
+Açafrão|Estigmas de flor vendidos a preço de joia|1
+Alcaparra|Botão de flor em conserva|2
+Alcachofra|Flor que se desfolha à mesa até o coração|1
+Sommelier|Fala em notas de couro molhado sem corar|1
+Tanino|Substância do vinho que amarra a boca|1
+Roux|Manteiga e farinha no começo de muitos molhos|3
+Bechamel|Molho branco que leva nome de marquês|2
+Ceviche|Peixe que o limão "cozinha" sem fogo|1
+Carpaccio|Carne crua em fatias, xará de pintor veneziano|1
+Tucupi|Caldo da mandioca-brava, inofensivo se fervido|2
+Jambu|Erva do Pará que adormece a boca|2
+Maniçoba|Prato paraense de folhas que fervem por dias|2
+Cupuaçu|Primo amazônico do cacau|1
+Pequi|Fruto do Cerrado que não se morde|1
+Vatapá|Creme baiano cuja receita Caymmi cantou|1
+Barreado|Carne paranaense em panela vedada com goma|2
+Quibebe|Purê rústico de abóbora|2
+Rapadura|É doce, mas não é mole|1
+Garapa|Caldo de cana antes de virar destilado|1
+Levedura|Fungo que trabalha de graça para o padeiro|1
+Glúten|Rede elástica que a sova desenvolve no trigo|1
+Sova|Surra que faz bem à massa|1
+Merengue|Dança caribenha feita de claras|1
+Suflê|Sobe no forno e murcha com o atraso da visita|1
+Confit|Cozido lentamente na própria gordura|2
+Julienne|Corte em palitinhos com nome de moça francesa|2
+Flambar|Pôr fogo na comida de propósito|1
+Escaldar|Passar rapidamente pela água fervente|1
+Marinada|Banho demorado antes da grelha|1
+Trufa|Fungo farejado por cães, ou bombom que o imita|1
+Endívia|Folha amarga criada no escuro|2
+Cardamomo|Semente que perfuma o chai e o café árabe|2
+Cúrcuma|Raiz dourada do curry|1
+Wasabi|Costuma ser raiz-forte tingida de verde|1
+Kimchi|Acelga coreana fermentada e apimentada|1
+Tahine|Pasta que o homus exige além do grão-de-bico|2
+Gergelim|O sésamo do "abre-te"|1
+Romã|Fruta que prendeu Perséfone ao Hades|2
+Damasco|Fruta alaranjada e capital da Síria|1
+Cuscuz|No Magrebe é de sêmola; no Nordeste, de milho|1
+Nhoque|Bolinha que dá sorte no dia 29|1
+# Ingredientes
+Sal|Ausência que todo mundo nota|1
+Alho|Afasta vampiro e namorado|1
+Óleo|Não se mistura com água|1
+Azeite|O bom é extravirgem|1
+Ovo|Clara, gema e uma pergunta filosófica|1
+Gema|Amarelo do ovo ou pedra preciosa|1
+Clara|Parte do ovo que vira neve|1
+Casca|Banana tem, pão também|1
+Leite|Derramado, não adianta chorar|1
+Nata|Gordura que virou elite|2
+Creme|De leite, de barbear ou de la, em francês|1
+Soro|O que sobra do queijo e entra no whey|1
+Coalho|Queijo de praia no espeto|1
+Fubá|Alma do bolo de Minas|1
+Milho|Pipoca antes do susto|1
+Trigo|Separado do joio|1
+Aveia|Mingau dos escoceses|1
+Centeio|Cereal do apanhador de Salinger|2
+Cevada|Cerveja em estado de grão|1
+Malte|Grão germinado do uísque puro|1
+Arroz|De festa, está em todas|1
+Feijão|Cabe mais água quando chega visita|1
+Lentilha|Grão da sorte no réveillon|1
+Ervilha|Tirou o sono da princesa|1
+Grão|De bico ou de areia|1
+Soja|Vira leite, molho e carne de mentira|1
+Tofu|Queijo sem vaca|1
+Shoyu|Molho de soja que tempera e mancha|1
+Missô|Pasta de soja da sopa japonesa|2
+Nori|Alga que embrulha o sushi|2
+Alga|Verdura do mar|1
+Batata|Inglesa no nome, andina na origem|1
+Inhame|Tubérculo que vira danone caseiro|1
+Cará|Tubérculo parente do inhame|2
+Aipim|Mandioca para o carioca|1
+Macaxeira|Mandioca para o nordestino|1
+Mandioca|Raiz de três nomes conforme o estado|1
+Polvilho|Doce ou azedo no pão de queijo|1
+Tapioca|Crepe nordestino que dispensa trigo|1
+Beiju|Parente crocante da tapioca|2
+Goma|Polvilho hidratado, ou o que se masca|2
+Farinha|Do mesmo saco, em geral|1
+Farofa|Se o ventilador liga, acaba a festa|1
+Fécula|Amido da batata|2
+Amido|Engrossa o caldo|1
+Maisena|Marca de amarelo que engrossa mingau|1
+Levain|Fermento que exige ser alimentado|2
+Fermento|Faz crescer bolo e boato|1
+Açúcar|Mascavo, cristal ou de confeiteiro|1
+Mascavo|Açúcar que não passou pelo refino|1
+Mel|Trabalho de abelha|1
+Melado|Calda grossa da cana|1
+Glucose|Xarope que impede a calda de cristalizar|2
+Stevia|Doçura sem culpa nem calorias|2
+Adoçante|Gotinhas de quem corta calorias|1
+Canela|Em pau, em pó ou na mesa de centro|1
+Cravo|Brigou com a rosa e perfuma o doce|1
+Anis|Estrelado na especiaria|1
+Noz|Moscada no molho branco|1
+Nozes|Pedem quebrador na ceia de Natal|1
+Moscada|Noz para ralar no purê|1
+Baunilha|Vagem de orquídea, segundo o sorveteiro|1
+Páprica|Pimentão em pó, doce ou picante|1
+Pimenta|Nos olhos dos outros é refresco|1
+Malagueta|Pimenta pequena de fama grande|1
+Dedo-de-moça|Pimenta delicada só no nome|1
+Biquinho|Pimenta que não arde e manha de criança|1
+Jalapeño|Pimenta mexicana com til|1
+Habanero|Pimenta que faz o valente suar|2
+Caiena|Pimenta com nome de capital vizinha|2
+Tabasco|Estado mexicano em vidrinho ardido|2
+Curry|Mistura que o indiano chama de masala|1
+Masala|Mistura indiana de especiarias|2
+Cominho|Semente que divide o feijão do mineiro|2
+Coentro|Ame-o ou sinta gosto de sabão|1
+Salsa|Par da cebolinha ou dança cubana|1
+Cebola|Faz chorar quem a corta|1
+Cebolinha|Verde da salada que troca o erre pelo ele|1
+Orégano|A pizza não sai sem ele|1
+Louro|Folha do feijão e da coroa de César|1
+Tomilho|Erva miúda do assado francês|2
+Sálvia|Erva do nhoque na manteiga|2
+Alecrim|Dourado, nasceu no campo sem ser semeado|1
+Manjericão|Perfume verde da marguerita|1
+Hortelã|Folha do quibe e do mojito|1
+Endro|Erva do salmão nórdico, ou dill|3
+Dill|Endro, em inglês|3
+Estragão|Erva do molho béarnaise|3
+Cerefólio|Erva delicada das fines herbes|3
+Manjerona|Prima suave do orégano|2
+Funcho|Erva-doce de bulbo anisado|2
+Zimbro|Baga que dá alma ao gim|2
+Sumagre|Pó ácido e roxo da salada libanesa|3
+Zaatar|Mistura árabe da esfirra|2
+Gengibre|Raiz do quentão e do sushi|1
+Galanga|Prima tailandesa do gengibre|3
+Mostarda|Semente da parábola ou amarelo do hot dog|1
+Ketchup|Tomate doce do cachorro-quente|1
+Maionese|Emulsão que azeda em festa quente|1
+Aioli|Maionese que levou alho|2
+Pesto|Molho verde de Gênova|1
+Vinagre|Vinho que perdeu a hora|1
+Balsâmico|Vinagre escuro de Módena|1
+Acém|Corte dianteiro para panela|2
+Dendê|Óleo laranja do acarajé|1
+Banha|Gordura de porco da vovó|1
+Toucinho|Gordura que o gato da parlenda comeu|1
+Bacon|Barriga de porco que passou pela fumaça|1
+Torresmo|Pele que pipoca|1
+Pururuca|Couro estalando no leitão|1
+Manteiga|Derretida, chora em filme|1
+Margarina|Família feliz no comercial|1
+Ghee|Manteiga clarificada indiana|2
+Iogurte|Leite que azedou com charme|1
+Coalhada|Iogurte à moda árabe|1
+Kefir|Grãos que fermentam leite, dados por amigos|2
+Kombucha|Chá fermentado de disco gelatinoso|2
+Chantilly|Creme batido com nome de castelo|1
+Nutella|Avelã com cacau que divide famílias|1
+Cacau|Alimento dos deuses, segundo Lineu|1
+Chocolate|Amargo ou ao leite, na Páscoa|1
+Avelã|Noz do chocolate italiano|1
+Amêndoa|Coração do marzipã|1
+Pistache|Verde caro da moda|1
+Amendoim|Paçoca antes do pilão|1
+Castanha|A do Pará também é do Brasil|1
+Macadâmia|Noz australiana de casca duríssima|2
+Pinhão|Semente do inverno paranaense|1
+Linhaça|Semente do ômega vegetal|1
+Chia|Semente que vira gel no iogurte|1
+Quinoa|Grão andino que virou moda fitness|1
+Granola|Café da manhã de hippie|1
+Uva|Passa no arroz e na polêmica|1
+Passa|Uva enrugada que estraga o arroz de alguém|1
+# Frutas, verduras e legumes
+Limão|Azedo que salva a caipirinha|1
+Lima|Fruta cítrica doce ou capital do Peru|1
+Laranja|Fruta que empresta o nome à cor e ao CPF|1
+Tangerina|Mexerica, bergamota ou ponkan|1
+Bergamota|Mexerica do gaúcho|1
+Mexerica|Fruta que o elevador inteiro percebe|1
+Pera|A bela Helena vem com chocolate|2
+Maçã|Caiu na cabeça de Newton, dizem|1
+Banana|Amadurece toda de uma vez, na quinta-feira|1
+Mamão|Fruta com açúcar, na expressão|1
+Manga|Fruta que não se mistura com leite, diz a avó|1
+Kiwi|Fruta, ave e neozelandês|1
+Figo|Fruta cujo doce em calda é verde|1
+Goiaba|Vira cascão, ou par de queijo|1
+Jaca|Pé nela é exagero|1
+Caqui|Fruta que amarra a boca e cor de calça|1
+Coco|Verde na praia, ralado no bolo|1
+Açaí|Na tigela com granola, para horror do paraense|1
+Acerola|Mais vitamina C do que a laranja|1
+Cajá|Fruta amarela do suco nordestino|2
+Siriguela|Fruta de um caroço e pouca polpa|2
+Graviola|Fruta de espinho mole e polpa branca|2
+Pinha|Fruta-do-conde para o nordestino|2
+Atemoia|Filha da pinha com a cherimoia|3
+Maracujá|Acalma, dizem, e enruga por fora|1
+Abacate|Doce no Brasil, salgado no México|1
+Abacaxi|Fruta coroada ou problema dos grandes|1
+Ameixa|Seca, resolve o que está preso|1
+Cereja|Fica em cima do bolo|1
+Amora|Mancha a calçada e os dedos|1
+Morango|Fruta com as sementes do lado de fora|1
+Melão|Fruta que casa com presunto|1
+Melancia|Pendurada no pescoço, chama atenção|1
+Pêssego|Fruta de pele aveludada|1
+Nectarina|Pêssego que fez a barba|1
+Lichia|Fruta chinesa de casca áspera|1
+Pitaia|Fruta-dragão de sabor discreto|1
+Carambola|Fatiada, vira estrela|1
+Tâmara|Doce do deserto que quebra o jejum|1
+Mirtilo|Blueberry traduzida|1
+Cassis|Groselha-preta do kir|2
+Groselha|Xarope vermelho da infância|1
+Bacuri|Fruta paraense e criança pequena|2
+Murici|Fruta amarela que cheira a queijo|3
+Cambuci|Fruta em forma de disco voador|3
+Cagaita|Fruta do Cerrado que solta o intestino|3
+Nêspera|Ameixa-amarela do quintal|2
+Marmelo|Fruta que batizou o doce de lata|1
+Couve|Fatiada fininha ao lado da feijoada|1
+Alface|Base da salada de dieta|1
+Rúcula|Folha picante da pizza com tomate seco|1
+Agrião|Folha do xarope para tosse|1
+Acelga|Verdura do gyoza e da sopa|2
+Repolho|Verde ou roxo, vira chucrute|1
+Espinafre|Força do Popeye|1
+Almeirão|Folha amarga do pasto à mesa|2
+Radicchio|Chicória roxa do Vêneto|3
+Salsão|Aipo do suco detox|1
+Aipo|Salsão no caldo|1
+Brócolis|Arvorezinha que a criança recusa|1
+Aspargo|Verdura que deixa perfume no xixi|1
+Palmito|Recheio do empadão que derruba a árvore|1
+Quiabo|Baba, mas faz companhia ao frango|1
+Jiló|Amargo que divide a mesa mineira|1
+Berinjela|Emoji roxo e base do babaganuche|1
+Abobrinha|Bobagem dita em fatias|1
+Abóbora|Carruagem de Cinderela depois da meia-noite|1
+Moranga|Abóbora que serve de panela ao camarão|1
+Pepino|Problema que vira picles|1
+Tomate|Fruta tratada como legume|1
+Pimentão|Verde, amarelo e vermelho, como semáforo|1
+Cenoura|Fica bem em bolo com cobertura|1
+Beterraba|Tinge o arroz, a mão e a pia|1
+Rabanete|Raiz picante de casca rosa|1
+Nabo|Raiz que o japonês chama de daikon|1
+Chuchu|Legume sem gosto que virou picolé|1
+Vagem|Casa do feijão antes da seca|1
+Milho-verde|Pamonha antes do ralo|1
+Cogumelo|Aumentou o Mario|1
+Shitake|Cogumelo japonês de chapéu marrom|1
+Shimeji|Cogumelo em buquê, na manteiga com shoyu|1
+Funghi|Cogumelo seco do risoto|1
+Champignon|Cogumelo do estrogonofe|1
+Taioba|Folha que exige saber qual é a brava|2
+Ora-pro-nóbis|Folha que reza em latim|2
+Vinagreira|Folha do arroz de cuxá|3
+Caruru|Quiabo dos santos gêmeos em setembro|2
+Broto|Moço bonito de feijão|2
+Azeitona|Caroço traiçoeiro da empada|1
+Picles|Pepino que entrou em conserva|1
+Chucrute|Repolho alemão que azedou|1
+Cuxá|Arroz maranhense de vinagreira|2
+Salada|Prato que a dieta serve todo dia|1
+Sopa|Mafalda detesta|1
+Caldo|Dizem que o de galinha não faz mal|1
+Canja|Moleza que cura resfriado|1
+Chicória|Raiz torrada que já fingiu ser café|2
+# Carnes, peixes e frios
+Carne|Fraca, na desculpa de quem peca|1
+Boi|Dá do filé ao mocotó|1
+Vaca|Fornecedora que às vezes vai para o brejo|1
+Porco|Dele se aproveita até o guincho|1
+Leitão|Porquinho inteiro na bandeja|1
+Frango|Proteína fiel da marmita fitness|1
+Galinha|Ao molho pardo, em Minas|1
+Galeto|Frango jovem na brasa|1
+Pato|No tucupi ou com laranja|1
+Peru|Morre bêbado na véspera|1
+Chester|Ave misteriosa do Natal|1
+Codorna|Ave do ovinho de boteco|1
+Ganso|Fornecedor de foie gras|1
+Coelho|Entrega ovos, mas vai à caçarola|1
+Cordeiro|Animal de Deus com hortelã|1
+Carneiro|Buchada dá trabalho a ele|1
+Cabrito|O bom não berra|1
+Bode|Carne nordestina que expia culpas|1
+Javali|Porco de Obélix|1
+Rã|Tem gosto de frango, garante quem come|1
+Atum|Peixe de lata ou de sashimi|1
+Sardinha|Peixe que vive em lata e no metrô|1
+Salmão|Nada contra a corrente e nome de cor|1
+Bacalhau|Nunca se viu a cabeça dele|1
+Truta|Peixe de rio frio, com amêndoas|1
+Tilápia|Peixe mais criado do Brasil|1
+Pescada|Peixe já com nome de particípio|1
+Robalo|Peixe nobre dos mangues|2
+Linguado|Peixe achatado de dois olhos num lado só|1
+Pirarucu|Bacalhau da Amazônia|1
+Tambaqui|Peixe das costelas assadas em Manaus|2
+Tucunaré|Peixe com olho falso na cauda|2
+Surubim|Bagre pintado do moqueado|2
+Pacu|Peixe pantaneiro de dentes humanos|2
+Dourado|Peixe que é o rei do rio|2
+Anchova|Peixinho salgado da pizza|1
+Arenque|Peixe que o holandês engole pelo rabo|2
+Hadoque|Peixe quase xará do capitão do Tintim|2
+Enguia|Peixe em forma de cobra no unagi|2
+Cação|Tubarão disfarçado no cardápio|1
+Lula|Molusco em anéis fritos|1
+Polvo|Oito braços à galega|1
+Camarão|Quem dorme, a onda leva|1
+Lagosta|Crustáceo de fim de ano com champanhe|1
+Siri|Anda de lado e recheia a casquinha|1
+Caranguejo|Pede martelo e babador|1
+Ostra|Come-se viva, com limão|1
+Mexilhão|Apanha quando o mar bate na rocha|1
+Marisco|Nome genérico na casca|1
+Vôngole|Molusco que abre no espaguete|2
+Vieira|Concha de Santiago e molusco caro|2
+Sururu|Molusco alagoano, ou confusão|2
+Lagostim|Crustáceo de rio com pinças finas|2
+Escargot|Caracol que exige pinça|1
+Ova|Uma "pinoia", ou o ovo do peixe|1
+Caviar|Zeca só ouviu falar|1
+Massago|Ovas laranja do sushi|3
+Picanha|Corte com capa de gordura|1
+Fraldinha|Corte com nome de bebê|1
+Maminha|Corte macio da alcatra|1
+Alcatra|Corte de onde saem maminha e picanha|1
+Contrafilé|Corte vizinho do osso no T-bone|2
+Filé|Mignon, em geral|1
+Mignon|Filé francês pequenininho|1
+Cupim|Corcova do zebu ou praga do armário|1
+Costela|Origem de Eva e do churrasco de fogo de chão|1
+Patinho|Corte do bife magro, não a ave|1
+Coxão|Duro ou mole, na traseira|1
+Músculo|Corte forte para sopa|1
+Lagarto|Réptil recheado com cenoura|1
+Ossobuco|Canela de vitela com tutano|2
+Tutano|Recheio do osso|1
+Rabada|Cauda com agrião|1
+Mocotó|Pata de boi que vira geleia|1
+Bucho|Estômago da dobradinha|1
+Dobradinha|Bucho com feijão branco|1
+Tripa|Faz-se dela coração|1
+Sarapatel|Miúdos de porco em ensopado nordestino|2
+Moela|Músculo que faz as vezes de dente na ave|1
+Miúdos|Fígado, moela e coração da ave|1
+Fígado|Bife com cebola que apavora crianças|1
+Língua|Carne que prova a outra|1
+Rim|Miúdo que filtra|1
+Buchada|Estômago de bode costurado e recheado|1
+Asa|Parte do frango disputada no espeto|1
+Coxa|Vem com a sobrecoxa|1
+Peito|Parte seca do frango|1
+Osso|Fica para o cachorro ou o caldo|1
+Pernil|Coxa de porco do sanduíche de estádio|1
+Lombo|Costas do porco|1
+Bisteca|Costeleta à florentina|2
+Charque|Carne salgada do Sul|1
+Jabá|Carne-seca, ou suborno de rádio|1
+Carne de sol|Curada no sereno, apesar do nome|1
+Paio|Linguiça gorda da feijoada|1
+Linguiça|Amarra cachorro, em terra de fartura|1
+Chouriço|Embutido escuro de sangue|2
+Morcela|Embutido de sangue, em Portugal|2
+Salsicha|Melhor não saber como é feita|1
+Salame|Fatiado, vira "minguê" na brincadeira|1
+Mortadela|Exagero no pão do Mercadão|1
+Presunto|Par do queijo no misto|1
+Parma|Cidade italiana de presunto e queijo|1
+Copa|Embutido da nuca do porco|2
+Lardo|Toucinho curado em mármore na Toscana|3
+Pancetta|Bacon italiano sem fumaça|2
+Guanciale|Bochecha de porco da carbonara|3
+Patê|Fígado com educação francesa|1
+Foie gras|Fígado de ganso polêmico|1
+Rosbife|Assado inglês, malpassado no meio|1
+Bife|A cavalo, leva dois ovos|1
+Almôndega|Bola de carne ao sugo|1
+Hambúrguer|Alemão no nome, americano no pão|1
+Kafta|Carne árabe moldada no espeto|1
+Kebab|Espeto turco que virou sanduíche|1
+# Queijos
+Queijo|O suíço é cheio de argumentos furados|1
+Brie|Queijo francês de casca branca, com geleia|1
+Gouda|Queijo holandês de cera amarela|2
+Edam|Queijo que, lido ao contrário, é "made"|3
+Feta|Queijo da salada grega|2
+Grana|Padano na Itália, dinheiro no Brasil|2
+Prato|Queijo brasileiro que se põe à mesa vazio|1
+Minas|Queijo frescal de um estado inteiro|1
+Frescal|Queijo mineiro que não envelheceu|1
+Canastra|Queijo mineiro de serra famosa|1
+Serro|Queijo e cidade mineira|2
+Ricota|Queijo feito do soro, segredo da dieta|1
+Cottage|Queijo de casinha inglesa|2
+Burrata|Bolsa de muçarela com recheio cremoso|2
+Muçarela|Estica na pizza e na ortografia|1
+Provolone|Queijo pendurado que se come à milanesa|1
+Parmesão|Neva sobre o macarrão|1
+Pecorino|Queijo de ovelha da carbonara|2
+Gorgonzola|Azul da Lombardia|2
+Roquefort|Azul de ovelha amadurecido em caverna|1
+Stilton|Azul inglês do vinho do Porto|3
+Emmental|Suíço dos buracos grandes|2
+Gruyère|Suíço do fondue e do croque monsieur|2
+Comté|Queijo francês do Jura, em rodas enormes|3
+Reblochon|Queijo da tartiflette|3
+Raclette|Queijo derretido e raspado sobre batatas|2
+Fondue|Garfinhos compridos em panela comum|1
+Cheddar|Laranja do hambúrguer|1
+Asiago|Queijo do Vêneto com nome de planalto|3
+Taleggio|Queijo lombardo de casca lavada|3
+Mascarpone|Queijo cremoso do tiramisu|2
+Manchego|Queijo de ovelha da terra de Quixote|2
+Halloumi|Queijo cipriota que não derrete na grelha|3
+Camembert|Queijo que inspirou os relógios de Dalí|2
+Requeijão|Cremoso de copo que vira copo|1
+Catupiry|Marca mineira que recheia a borda da pizza|1
+Reino|Queijo de bola vermelha em lata|2
+Chèvre|Queijo de cabra, em francês|2
+Boursin|Queijo cremoso de alho e ervas|3
+Meia cura|Queijo mineiro no meio do caminho|2
+Mofo|Defeito no pão, virtude no roquefort|1
+# Pratos do Brasil
+Feijoada|Completa pede couve, laranja e soneca|1
+Moqueca|Capixaba ou baiana, eis a briga|1
+Acarajé|Bolinho que Iansã aprova|1
+Abará|Acarajé cozido na folha de bananeira|2
+Bobó|Creme de mandioca com camarão|1
+Xinxim|Galinha baiana de som repetido|2
+Efó|Folhas baianas com camarão e dendê|3
+Tacacá|Caldo paraense servido na cuia|2
+Caldeirada|Peixes e frutos do mar na mesma panela|1
+Moqueado|Assado em grelha de varas pelos indígenas|3
+Pirão|Farinha com caldo de peixe|1
+Angu|De caroço, dá confusão|1
+Polenta|Angu de sotaque italiano|1
+Tutu|Feijão mineiro engrossado, ou dinheiro|1
+Virado|À paulista, às segundas-feiras|2
+Baião de dois|Arroz e feijão que dançam juntos|1
+Mexido|Restos de ontem na frigideira|1
+Galinhada|Arroz goiano amarelo de açafrão-da-terra|1
+Arroz-doce|Sobremesa de grão branco com canela|1
+Carreteiro|Arroz de charque dos viajantes gaúchos|2
+Churrasco|Religião gaúcha de domingo|1
+Vaca atolada|Costela presa na mandioca|1
+Cozido|Panela de carnes e legumes, já sem o cru|1
+Escondidinho|Carne-seca que brinca sob o purê|1
+Picadinho|Carne miúda da boemia carioca|1
+Paçoca|Amendoim no pilão, ou carne-seca com farinha|1
+Leitoa|Fêmea pururucada da festa paulista|1
+Empada|Desmancha na boca e esconde a azeitona|1
+Empadão|Torta salgada que alimenta a visita toda|1
+Coxinha|Gota frita de frango desfiado|1
+Pastel|Vento frito da feira|1
+Esfirra|Aberta ou fechada, com limão|1
+Quibe|Bolinho árabe de trigo com ponta dupla|1
+Rissole|Meia-lua empanada da festinha|1
+Croquete|Cilindro frito de sobras nobres|1
+Bolinho|De chuva ou de bacalhau|1
+Pamonha|De Piracicaba, no alto-falante|1
+Curau|Creme de milho verde com canela|1
+Canjica|Milho branco com leite de coco|1
+Mungunzá|Canjica, para o nordestino|2
+Acaçá|Bolinho branco de milho na folha de bananeira|3
+Pão de queijo|Bola mineira de polvilho|1
+Tropeiro|Feijão que viajava no lombo da mula|1
+Misto|Quente de presunto e queijo|1
+Bauru|Sanduíche do Ponto Chic|1
+X-tudo|Sanduíche com incógnita que não exclui nada|1
+Marmita|Almoço que pega ônibus|1
+Quentinha|Marmita de alumínio|1
+Prato feito|Arroz, feijão, bife e nenhuma escolha|1
+Rodízio|Come-se até virar a plaquinha|1
+Ceia|Refeição da meia-noite ou obra de Leonardo|1
+Merenda|Lanche que toca o sinal|1
+Lanche|Pausa das quatro|1
+Farnel|Provisão de viajante|2
+Boia|Comida no campo, segurança na piscina|1
+Rancho|Refeição de quartel|2
+Larica|Fome que chega depois da fumaça|1
+# Pratos do mundo
+Pizza|Tudo acaba nela, em Brasília|1
+Lasanha|Prato predileto do Garfield|1
+Ravióli|Almofadinha de massa recheada|1
+Capeletti|Chapeuzinho italiano no caldo|2
+Tortellini|Massa que imita o umbigo de Vênus|2
+Espaguete|Fio que o faroeste italiano enrolou|1
+Penne|Massa cortada em bico de pena|1
+Farfalle|Massa em forma de borboleta|2
+Rigatoni|Tubo listrado de massa|2
+Fettuccine|Fita larga de Alfredo|2
+Linguine|Massa achatada que pede vôngole|2
+Talharim|Massa em tiras da cantina|1
+Orzo|Massa italiana que finge ser arroz|3
+Risoto|Arroz que exige mexer sem parar|1
+Arbóreo|Arroz do risoto|2
+Carbonara|Ovos, guanciale, pecorino e zero creme|1
+Bolonhesa|Molho de carne que a Itália chama de ragù|1
+Ragu|Molho de carne cozida por horas|2
+Sugo|Molho de tomate, em italiano|1
+Alfredo|Molho cremoso com nome de gente|2
+Putanesca|Molho de anchova, azeitona e má fama|2
+Marguerita|Pizza da rainha, nas cores da Itália|1
+Calzone|Pizza que se fechou|1
+Focaccia|Pão genovês com furinhos de dedo|2
+Bruschetta|Torrada de tomate que se pronuncia com K|1
+Antepasto|Abre a refeição italiana|1
+Caponata|Berinjela agridoce da Sicília|2
+Arancini|Bolinhas sicilianas de arroz|3
+Caprese|Salada com as cores da bandeira italiana|2
+Minestrone|Sopa italiana de tudo que há na horta|2
+Polpetta|Almôndega da nonna|2
+Vitello|O tonnato é frio e leva molho de atum|3
+Paella|Panela valenciana de arroz e açafrão|1
+Tapas|Porções que o espanhol não dá, serve|1
+Tortilla|Omelete de batata em Madri|2
+Gaspacho|Sopa fria andaluza de tomate|2
+Jamón|Presunto ibérico de bolota|2
+Crepe|Panqueca bretã de trigo ou moda|1
+Quiche|Torta aberta da Lorena|2
+Lorraine|Quiche de bacon e creme|2
+Omelete|Não se faz sem quebrar ovos|1
+Ratatouille|Legumes provençais do ratinho cozinheiro|1
+Cassoulet|Feijoada branca do Languedoc|3
+Estrogonofe|Russo que ganhou batata palha no Brasil|1
+Coq au vin|Galo francês que bebeu|2
+Bisque|Creme francês de crustáceos|3
+Consommé|Caldo tão claro que se vê o fundo|2
+Velouté|Molho-mãe aveludado|3
+Vichyssoise|Sopa fria de alho-poró e batata|3
+Croissant|Meia-lua de manteiga|1
+Brioche|O que Maria Antonieta não mandou comerem|2
+Baguete|Pão levado debaixo do braço parisiense|1
+Goulash|Ensopado húngaro de páprica|2
+Borscht|Sopa eslava de beterraba|2
+Blini|Panquequinha russa do caviar|3
+Pierogi|Pastel cozido polonês|3
+Schnitzel|Bife empanado de Viena|2
+Pretzel|Nó salgado alemão|1
+Strudel|Folhado austríaco de maçã|2
+Bratwurst|Salsicha alemã de grelha|2
+Haggis|Bucho de ovelha recitado por Burns|3
+Moussaka|Lasanha grega de berinjela|2
+Tzatziki|Iogurte grego com pepino|2
+Souvlaki|Espetinho grego|3
+Gyros|Churrasco grego que gira|3
+Pita|Pão árabe que vira bolso|1
+Homus|Pasta de grão-de-bico|1
+Falafel|Bolinho frito de grão-de-bico|1
+Tabule|Salada libanesa de trigo e salsinha|1
+Fatuche|Salada árabe com pão torrado|3
+Babaganuche|Pasta defumada de berinjela|2
+Charuto|Folha de uva recheada, sem fumaça|1
+Shawarma|Sanduíche árabe de carne na vertical|2
+Tajine|Panela marroquina de chapéu pontudo|2
+Harissa|Pasta de pimenta da Tunísia|3
+Injera|Pão-panqueca etíope de teff|3
+Teff|Cereal minúsculo da Etiópia|3
+Samosa|Pastel indiano triangular|2
+Naan|Pão indiano do forno tandoor|2
+Tandoori|Frango indiano do forno de barro|2
+Chapati|Pão indiano sem fermento|3
+Dal|Ensopado indiano de lentilha|3
+Raita|Iogurte indiano que apaga incêndio|3
+Chutney|Conserva agridoce de manga|2
+Biryani|Arroz indiano em camadas|3
+Paneer|Queijo fresco dos curries|3
+Lassi|Bebida indiana de iogurte|3
+Ramen|Sopa japonesa que Naruto devora|1
+Udon|Macarrão japonês grosso|2
+Sobá|Macarrão de Okinawa adotado em Campo Grande|2
+Sushi|Arroz temperado que o peixe acompanha|1
+Sashimi|Peixe cru sem arroz|1
+Temaki|Cone de alga|1
+Niguiri|Bolinho de arroz com peixe em cima|2
+Uramaki|Rolinho com o arroz do lado de fora|2
+Hot roll|Sushi que levou um banho de óleo|1
+Tempurá|Fritura que os portugueses levaram ao Japão|1
+Guioza|Pastelzinho japonês de frigideira|2
+Yakissoba|Macarrão de feira oriental|1
+Teriyaki|Molho japonês brilhante e doce|2
+Tonkatsu|Porco à milanesa em Tóquio|3
+Karê|Curry à japonesa|2
+Onigiri|Triângulo de arroz com alga|2
+Mochi|Bolinho de arroz socado|2
+Bentô|Marmita japonesa caprichada|2
+Dashi|Caldo-base japonês|3
+Katsuobushi|Peixe seco que dança sobre o prato|3
+Unagi|Enguia que Ross confundia com estado mental|3
+Omakase|Deixe a escolha com o sushiman|3
+Bibimbap|Tigela coreana para misturar|3
+Bulgogi|Churrasco coreano marinado|3
+Soju|Destilado coreano dos doramas|2
+Rolinho|Primavera chinês|1
+Wonton|Trouxinha chinesa na sopa|2
+Dim sum|Petiscos cantoneses no vapor|2
+Chop suey|Prato chinês nascido nos EUA, dizem|2
+Bao|Pãozinho chinês no vapor|2
+Pho|Sopa de macarrão de Hanói|2
+Pad thai|Macarrão de rua de Bangcoc|2
+Satay|Espetinho com molho de amendoim|3
+Rendang|Carne indonésia de coco e paciência|3
+Poke|Tigela havaiana de peixe cru|2
+Taco|Não se joga no México, come-se|1
+Burrito|Jumentinho mexicano enrolado|1
+Nacho|Triângulo de milho com queijo|1
+Guacamole|Abacate que não vira vitamina|1
+Quesadilla|Tortilha dobrada com queijo|2
+Chilli|Carne texana com feijão e ardência|2
+Mole|Molho mexicano de chocolate e pimenta|3
+Tamale|Pamonha mexicana|2
+Pozole|Sopa mexicana de milho|3
+Arepa|Pão de milho de Caracas e Bogotá|2
+Empanada|Pastel argentino de forno|1
+Chimichurri|Molho verde do churrasco portenho|1
+Parrilla|Grelha argentina|1
+Lomo|Vai saltado no prato peruano|2
+Brunch|Café que acordou para o almoço|1
+Waffle|Massa quadriculada belga|1
+Panqueca|Disco que se vira no ar|1
+Bagel|Rosca judaica de Nova York|2
+Chalá|Pão trançado do shabat|3
+Matzá|Pão sem fermento do Êxodo|3
+Gefilte|Bolinho de peixe da ceia judaica|3
+Hot dog|Salsicha no pão, au-au em inglês|1
+Bacalhoada|Peixe de Páscoa em camadas|1
+Alheira|Embutido português que enganou a Inquisição|3
+Francesinha|Sanduíche do Porto afogado em molho|2
+Açorda|Sopa de pão alentejana|3
+Caldo verde|Sopa portuguesa de couve|1
+Migas|Pão esfarelado do Alentejo|3
+# Doces e pães
+Doce|O que a gente promete cortar na segunda|1
+Bolo|De aniversário, ou encontro que não houve|1
+Torta|Sobremesa que não anda direito|1
+Pudim|Furinhos dividem os fãs|1
+Flã|Pudim que entrou na moda da caixinha|2
+Bala|Doce que não se dispara|1
+Pirulito|Que bate, bate, já bateu|1
+Brigadeiro|Patente mais doce da Aeronáutica|1
+Beijinho|Doce de coco com cravo na ponta|1
+Cajuzinho|Docinho de amendoim em forma de fruta|1
+Quindim|Gema, coco e amarelo brilhante|1
+Bem-casado|Lembrança de núpcias em papel crepom|1
+Olho de sogra|Ameixa recheada que vigia o genro|1
+Cocada|Doce de tabuleiro, branca ou queimada|1
+Goiabada|Julieta mineira do queijo|1
+Marmelada|Doce de lata ou jogo combinado|1
+Romeu|Queijo que ama a goiabada|1
+Pé de moleque|Doce de amendoim que calça ruas|1
+Maria-mole|Doce tremelicante coberto de coco|1
+Suspiro|Clara com açúcar, ou ar de apaixonado|1
+Sonho|Doce de padaria que se tem dormindo|1
+Bomba|Doce recheado que explode em calorias|1
+Éclair|Bomba francesa que é relâmpago|2
+Mil-folhas|Doce de camadas com exagero no nome|1
+Profiterole|Carolina com sorvete e calda|2
+Churro|Cilindro frito de carrinho|1
+Pavê|Vítima oficial da piada do tio|1
+Mousse|Espuma de chocolate ou maracujá|1
+Gelatina|Treme no prato e no hospital|1
+Sagu|Bolinhas gaúchas no vinho|1
+Ambrosia|Doce de ovos e manjar do Olimpo|2
+Manjar|Branco de coco com calda de ameixa|1
+Baba|De moça ou ao rum|2
+Papo de anjo|Gema em calda, conversa celestial|2
+Fios de ovos|Peruca dourada do peru de Natal|1
+Pastel de nata|Doce lisboeta de forno, com canela|1
+Toucinho do céu|Doce conventual que engana pelo nome|2
+Ganache|Chocolate com creme, no recheio|2
+Praliné|Amêndoa caramelizada e moída|2
+Marzipã|Pasta de amêndoas que imita frutinhas|2
+Nougat|Torrone à francesa|2
+Torrone|Doce de mel e amêndoas da Itália|2
+Macaron|Casquinha colorida cara de Paris|1
+Madeleine|Bolinho que acendeu a memória de Proust|2
+Cannoli|Deixe a arma, leve o doce|3
+Tiramisu|Puxa-me para cima, em italiano|2
+Panetone|Chega ao mercado em outubro|1
+Colomba|Panetone pascal em forma de pomba|2
+Gelato|Sorvete na terra de Dante|1
+Sorvete|Cai no chão sempre na primeira lambida|1
+Sorbet|Gelado sem leite|2
+Picolé|Gelado que termina em palito premiado|1
+Sacolé|Geladinho no saquinho carioca|2
+Affogato|Sorvete afogado em espresso|2
+Sundae|Taça de sorvete que lembra domingo|1
+Petit gâteau|Bolinho cujo erro de forno virou recheio|1
+Brownie|Bolo americano que não cresceu|1
+Cookie|Biscoito que o navegador também aceita|1
+Muffin|Bolinho que não admite cobertura|2
+Cupcake|Bolinho de copo com chapéu de creme|1
+Donut|Rosca do Homer|1
+Bolacha|Biscoito, dependendo do estado|1
+Wafer|Biscoito em camadas ou disco de silício|1
+Rocambole|Bolo enrolado como folhetim francês|1
+Cuca|Bolo alemão de farofa doce em SC|2
+Pão|Nosso de cada dia|1
+Pão-duro|Espátula que não desperdiça nada|2
+Francês|Pãozinho que Paris desconhece|2
+Broa|Pão de milho mineiro|1
+Rosca|Pão torcido ou anel do parafuso|1
+Bisnaga|Pão comprido ou tubo de pomada|1
+Ciabatta|Pão chinelo, em italiano|2
+Torrada|Cai sempre com a manteiga para baixo|1
+Rabanada|Pão de Natal com ovo e canela|1
+Miolo|Parte macia do pão e da cabeça|1
+Migalha|João e Maria marcaram o caminho com ela|1
+Hóstia|Pão sem fermento consagrado|1
+Massa|Cresce descansando|2
+Folhada|Massa dobrada com muita manteiga|2
+Podre|Massa de empada que não estragou|2
+Calda|Fecha o pudim por cima|1
+Caramelo|Açúcar que quase queimou|1
+Glacê|Cobertura branca de bolo antigo|2
+Fondant|Massa lisa de bolo decorado|2
+Geleia|Fruta que durou graças ao açúcar|1
+Compota|Fruta em calda no vidro|1
+Puxa-puxa|Bala que gruda no dente e se repete|2
+# Bebidas
+Café|Passado que ainda está quente|1
+Chá|Das cinco, em Londres|1
+Água|Com gás ou sem?|1
+Suco|Fruta que passou no espremedor|1
+Vinho|Tinto, branco ou de missa|1
+Tinto|Vinho que mancha a toalha|1
+Rosé|Vinho que ficou no meio do caminho|1
+Seco|Vinho sem açúcar, nada molhado|1
+Brut|Espumante de quase nenhum açúcar|2
+Cava|Espumante catalão|3
+Prosecco|Espumante do Vêneto|1
+Champanhe|Estoura à meia-noite|1
+Merlot|Uva humilhada em "Sideways"|2
+Malbec|Uva francesa que achou casa em Mendoza|1
+Syrah|Uva do Ródano, ou Shiraz australiana|2
+Tannat|Uva emblema do Uruguai|2
+Pinot|Noir na Borgonha|2
+Riesling|Uva branca da Alemanha|2
+Moscatel|Vinho doce de uva perfumada|2
+Chianti|Tinto toscano de Hannibal Lecter|2
+Porto|Vinho doce que sai de Gaia|1
+Jerez|Vinho andaluz que os ingleses chamam sherry|2
+Bordô|Cor do vinho de uma região francesa|1
+Safra|Ano que o rótulo exibe|1
+Rolha|Taxa de quem leva a própria garrafa|1
+Decanter|Garrafa em que o vinho respira|2
+Adega|Quarto climatizado das garrafas|1
+Enólogo|Faz o vinho que o outro descreve|1
+Uísque|Escocês puro ou com guaraná|1
+Bourbon|Uísque de milho do Kentucky|2
+Scotch|Uísque de kilt|2
+Rum|Destilado de pirata|1
+Gim|Aceitou a tônica e voltou à moda|1
+Tônica|Água amarga que salvou o gim|1
+Vodca|Aguinha russa, no diminutivo|1
+Tequila|Agave com sal e limão|1
+Mezcal|Primo defumado da tequila|2
+Cachaça|Água que passarinho não bebe|1
+Pinga|Cachaça que cai em gotas|1
+Caipirinha|Limão, açúcar, gelo e cachaça|1
+Batida|Coquetel de coco ou acidente de trânsito|1
+Licor|Digestivo doce de jenipapo|1
+Conhaque|Destilado de vinho que aquece drama francês|2
+Grapa|Destilado italiano do bagaço|2
+Pisco|Destilado que Peru e Chile disputam|2
+Absinto|Fada verde|2
+Saquê|Arroz fermentado em copinho quadrado|1
+Vermute|Metade amarga do negroni|2
+Campari|Vermelho amargo do negroni|2
+Aperol|Laranja do spritz|2
+Spritz|Drinque laranja de Veneza|2
+Negroni|Partes iguais de gim, vermute e Campari|2
+Dry martini|Batido, não mexido|2
+Mojito|Drinque cubano de hortelã|1
+Daiquiri|Drinque de rum que Hemingway tomava duplo|2
+Margarita|Drinque de borda salgada|1
+Sangria|Vinho com frutas picadas|1
+Bellini|Prosecco com pêssego do Harry's Bar|3
+Mimosa|Espumante com suco de laranja|2
+Kir|Vinho branco com cassis|3
+Coquetel|Mistura de bar ou festa com canapés|1
+Drinque|Vem com guarda-chuvinha|1
+Dose|Medida do uísque e da vacina|1
+Cerveja|Puro malte, diz o rótulo|1
+Chope|Cerveja que chega com colarinho|1
+IPA|Cerveja amarga que ia para a Índia (sigla)|2
+Lager|Cerveja de baixa fermentação|2
+Pilsen|Cerveja clara de cidade tcheca|1
+Stout|Cerveja escura à irlandesa|2
+Weiss|Cerveja de trigo bávara|2
+Lúpulo|Amargo da cerveja|1
+Colarinho|Espuma de dois dedos no copo|1
+Tulipa|Copo de chope ou flor holandesa|1
+Caneca|Copo de alça do dev|1
+Cidra|Champanhe de quem economiza na virada|1
+Quentão|Bebida junina de gengibre|1
+Aluá|Fermentado de casca de abacaxi|3
+Cauim|Bebida indígena de mandioca fermentada|3
+Cajuína|Teresina a serviu a Caetano|2
+Mate|Chá tostado da praia carioca|1
+Limonada|O que fazer quando a vida azeda|1
+Vitamina|Fruta com leite no liquidificador|1
+Smoothie|Vitamina que estudou fora|1
+Espresso|Café curto sob pressão|1
+Ristretto|Espresso ainda mais curto|2
+Lungo|Espresso esticado|3
+Latte|Café com leite que cobra em dólar|2
+Mocha|Café com chocolate, porto do Iêmen|2
+Macchiato|Espresso manchado de leite|2
+Cappuccino|Café com cor de hábito de frade|1
+Pingado|Café com leite no copo americano|1
+Média|Café com leite, sem calcular nada|2
+Barista|Desenha coração na espuma|1
+Arábica|Café fino, rival do robusta|1
+Robusta|Café forte de lavoura resistente|2
+Moka|Cafeteira italiana de fogão|2
+Borra|Fundo da xícara que prevê o futuro|1
+Coador|De pano, segura o pó|1
+Cafeína|Combustível de quem programa à noite|1
+Matcha|Pó verde da cerimônia japonesa|2
+Oolong|Chá entre o verde e o preto|3
+Chai|Chá indiano com especiarias|2
+Camomila|Florzinha que acalma|1
+Boldo|Chá amargo do dia seguinte|1
+Capim-santo|Chá com cheiro de limão e nome devoto|1
+Tisana|Infusão, em palavra de avó|2
+Infusão|Folha de molho em água quente|1
+Ayran|Iogurte salgado para beber na Turquia|3
+Tererê|Mate gelado de roda paraguaia|1
+Gelo|Água dura do uísque|1
+# Utensílios
+Faca|Tem fio, mas não costura|1
+Garfo|Bom de prato é bom dele|1
+Colher|Entre marido e mulher não se mete|1
+Concha|Serve feijão e guarda o som do mar|1
+Pá|Leva a pizza ao forno|1
+Panela|Velha é que faz comida boa|1
+Tampa|Toda panela encontra a sua|1
+Cabo|Parte da frigideira que se segura|1
+Alça|Por onde se pega a caneca|1
+Pires|Disco voador da xícara|1
+Xícara|Medida de receita com asa|1
+Copo|Meio cheio ou meio vazio|1
+Taça|Copo de pé que o campeão ergue|1
+Jarra|Suco para a mesa inteira|1
+Bule|Baixinho, de asa e bico|1
+Chaleira|Apita quando ferve|1
+Tacho|Panelão de cobre da goiabada|1
+Wok|Frigideira funda do chinês|1
+Grelha|Marca o bife com listras|1
+Brasa|Churrasco quer isso, não labareda|1
+Lenha|Alimenta o fogão mineiro|1
+Carvão|Compra-se em saco no domingo|1
+Fogão|Quatro bocas que não comem|1
+Forno|Preaquecido em toda receita|1
+Boca|Sai fogo dela no fogão|1
+Coifa|Aspira a fumaça da cozinha|1
+Exaustor|Leva embora o cheiro da fritura|1
+Geladeira|Porta aberta para pensar na vida|1
+Freezer|Guarda feijão em pote de sorvete|1
+Pote|De sorvete, contém feijão|1
+Pia|Montanha de louça mora nela|1
+Louça|Quem cozinha não deveria lavar|1
+Esponja|Verde e amarela da pia|1
+Bucha|Vegetal que lava prato|1
+Ralo|Buraco da pia, ou o contrário de grosso|1
+Ralador|Tira lascas do queijo e do dedo|1
+Peneira|Não tapa o sol, mas afina a farinha|1
+Escumadeira|Tira o frito do óleo sem levar óleo|1
+Espátula|Vira a panqueca|1
+Pegador|Pinça da salada e do macarrão|1
+Batedor|Fouet em bom português|2
+Fouet|Batedor de arame com nome francês|2
+Rolo|Estica a massa, ou confusão|1
+Tábua|Palco da faca|1
+Pilão|Soca paçoca e tempero|1
+Moedor|Transforma grão em pó|1
+Funil|Boca larga, saída estreita|1
+Abridor|Encrenca da lata|1
+Saca-rolhas|Abre vinho girando|1
+Mandolina|Fatia legumes e, com descuido, dedos|2
+Cutelo|Faca do açougueiro|1
+Chaira|Vara que assenta o fio da faca|3
+Fio|Corte da faca, ou de azeite|1
+Forma|Untada e enfarinhada|1
+Assadeira|Vai ao forno e volta quente|1
+Ramequim|Potinho do suflê e do crème brûlée|2
+Refratário|Vidro que aguenta forno|1
+Cumbuca|Onde macaco velho não mete a mão|1
+Gamela|Tigela de madeira|2
+Tigela|Copo largo da sopa|1
+Terrina|Sopeira ou patê de forma|2
+Sopeira|Rainha da mesa em noite fria|1
+Travessa|Prato grande ou rua pequena|1
+Bandeja|Leva café na cama|1
+Baixela|Prataria das visitas|2
+Talher|Garfo, faca ou colher|1
+Hashi|Dupla de pauzinhos|1
+Palito|Espeta o queijo e disfarça após o almoço|1
+Espeto|Em casa de ferreiro, de pau|1
+Guardanapo|Messi assinou com o Barça em um|2
+Toalha|Xadrez na cantina|1
+Avental|Uniforme de quem cozinha|1
+Luva|Pega a forma quente|1
+Touca|Prende o cabelo na cozinha industrial|1
+Dólmã|Jaqueta branca do chef|3
+Balança|Dá o peso exato da farinha|1
+Timer|Apita quando o bolo está pronto|1
+Air fryer|Fritadeira que nem frita|1
+Micro-ondas|Estoura pipoca e reaquece marmita|1
+Torradeira|Pão que salta|1
+Batedeira|Faz a massa do bolo e acorda o vizinho|1
+Mixer|Liquidificador de mão|1
+Maçarico|Doura o crème brûlée|1
+Sifão|Faz espuma ou evita cheiro na pia|2
+Garrafa|Náufrago manda carta nela|1
+Térmica|Mantém o café quente no escritório|1
+Cuscuzeira|Panela de vapor do café nordestino|1
+Caçarola|Panela funda de dois cabos|1
+Cocotte|Panela de ferro francesa, ou galinha|3
+Paneleira|Barro negro de Goiabeiras é obra dela|3
+Banho-maria|Calor indireto de uma alquimista|1
+# Verbos e técnicas
+Assar|Pôr no forno e esperar|1
+Fritar|Mergulhar em óleo quente|1
+Cozer|Usar a panela, não a agulha|1
+Cozinhar|Pôr em fogo, ou enrolar alguém|1
+Ferver|Chegar aos cem graus|1
+Dourar|Dar cor de ouro à cebola|1
+Selar|Fechar o bife na chapa, sem carta|1
+Untar|Passar manteiga na forma|1
+Sovar|Bater na massa por amor|1
+Picar|Cortar miudinho, ou atacar como abelha|1
+Ralar|Desfazer o queijo ou trabalhar muito|1
+Moer|Reduzir a pó|1
+Coar|Separar o café do pó|1
+Regar|Molhar o assado com o próprio caldo|1
+Pelar|Tirar a casca do tomate|1
+Fatiar|Cortar em lâminas|1
+Rechear|Pôr o melhor por dentro|1
+Empanar|Vestir de ovo e farinha|1
+Gratinar|Criar casquinha dourada no forno|1
+Refogar|Começar por cebola e alho|1
+Saltear|Fazer pular na frigideira|1
+Temperar|Pôr sal, alho e personalidade|1
+Salgar|Errar a mão no tempero|1
+Curar|Amadurecer queijo ou sarar|1
+Defumar|Dar gosto de fumaça|1
+Grelhar|Marcar com listras de ferro|1
+Marinar|Deixar de molho em vinho e alho|1
+Bater|Transformar clara em neve|1
+Mexer|Obrigação de quem faz risoto|1
+Provar|Molhar a colher antes de servir|1
+Servir|Encher o prato do outro|1
+Desossar|Deixar o frango sem esqueleto|1
+Reduzir|Apurar o molho até concentrar|1
+Emulsão|Casamento forçado de óleo e água|1
+Flor de sal|Cristais finos que o chef joga no fim|1
+Al dente|Macarrão que ainda resiste|1
+Sous-vide|Cozimento a vácuo em baixa temperatura|2
+Brunoise|Corte em cubinhos minúsculos|3
+Chiffonade|Corte da couve, com sotaque francês|3
+Maillard|Reação química que doura o bife|3
+Deglacear|Soltar o fundo da panela com vinho|3
+Braseado|Cozido lento depois de selado|2
+Vapor|Cozinha o brócolis sem mergulho|1
+Fervura|Água em cem graus, no nível do mar|1
+Fritura|Alegria da feira, tristeza do colesterol|1
+Refogado|Cheiro que avisa o prédio do almoço|1
+Assado|Peru pronto, ou bumbum de bebê|1
+Cru|Estado do sashimi|1
+Azedo|Gosto do limão|1
+Amargo|Gosto do jiló|1
+Salgado|Gosto do mar e da coxinha|1
+Picante|Arde na boca e na conversa|1
+Insosso|Comida que esqueceu o tempero|1
+Crocante|Faz barulho ao morder|1
+Pitada|Medida de dois dedos|1
+Ponto|O do bife é a pergunta do garçom|1
+Neve|Clara bem batida|1
+Crosta|Casca dourada do pão e da Terra|1
+Molho|Conjunto de chaves ou cobertura do macarrão|1
+Tempero|O da avó não tem receita|1
+Receita|Lista de bolo ou alívio do fisco|1
+Porção|Batata frita para a mesa toda|1
+Sobra|Janta de amanhã|1
+Resto|Sobra da divisão e do almoço|1
+Fome|É o melhor tempero|1
+Sede|Pede água, ou abriga a empresa|1
+Gula|Pecado capital de rodízio|1
+Dieta|Começa na segunda-feira|1
+Jejum|Fome com hora marcada|1
+Vegano|Dispensa até o mel|1
+Glutão|Come por três|1
+Gourmet|Adjetivo que dobra o preço|1
+# Mesa, chefs e restaurantes
+Chef|Grita "oui" quem o obedece|1
+Garçom|Reginaldo Rossi desabafou com ele|1
+Maître|Recebe na porta do restaurante fino|1
+Menu|Cardápio de restaurante ou de aplicativo|1
+Conta|Chega no fim e ninguém quer|1
+Gorjeta|Dez por cento facultativos|1
+Couvert|Pãozinho que não era de graça|1
+Entrada|Vem antes do prato principal|1
+Café da manhã|Refeição mais importante, dizem|1
+Almoço|Não existe grátis|1
+Janta|Refeição da noite, sem cerimônia|1
+Buffet|Fila com prato na mão|1
+Bistrô|Restaurante francês pequeno e nada barato|1
+Cantina|Restaurante de toalha xadrez|1
+Boteco|Reino do bolinho e do chope|1
+Padaria|Escritório informal do paulistano|1
+Açougue|Loja do patinho e do cupim|1
+Feira|Pastel, caldo de cana e xepa|1
+Xepa|Fim de feira com desconto|1
+Empório|Mercearia que ficou chique|1
+Petisco|Come-se antes, bebendo|1
+Tira-gosto|Porção de boteco que faz o contrário|1
+Canapé|Petisco de coquetel que some em uma mordida|1
+Brinde|Copos que se chocam, ou caneta grátis|1
+Banquete|Diálogo de Platão com muita comida|2
+Piquenique|Toalha na grama e formigas convidadas|1
+Estrela|Pneu a dá ao restaurante|1
+Michelin|Pneu que avalia restaurante|1
+Escoffier|Organizou a brigada da cozinha francesa|3
+Bocuse|Chef de Lyon que virou concurso|3
+Ramsay|Chef que xinga na TV|2
+Oliver|Jamie, o chef sem cerimônia|2
+Nigella|Lawson que assalta a geladeira à noite|2
+Julia|Child que ensinou manteiga aos americanos|2
+Atala|Chef que serviu formiga em São Paulo|2
+Paola|Carosella do MasterChef|2
+Jacquin|Francês do "tompero"|2
+Fogaça|Chef tatuado, ou pão de festa italiana|2
+Rita Lobo|Defende comida de verdade no "Panelinha"|2
+Ofélia|Pioneira da culinária na TV brasileira|3
+Palmirinha|Vovó das receitas e do boneco Guinho|2
+Dona Benta|Avó do Sítio que virou livro de receitas|1
+Bourdain|Anthony do "Cozinha Confidencial"|3
+Remy|Rato chef da Pixar|2
+Gusteau|Dizia que qualquer um pode cozinhar|3
+Adrià|Ferran das espumas do elBulli|3

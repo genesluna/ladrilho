@@ -1,47 +1,1152 @@
-Efêmero|Dura pouco, como promessa de segunda-feira
-Procrastinar|Fazer amanhã o que já era para ontem
-Prolixo|Quem usa vinte palavras onde cabiam duas
-Lacônico|Breve como um espartano
-Ubíquo|Está em toda parte
-Inócuo|Não faz mal, nem bem
-Perspicaz|Percebe o que aos outros passou batido
-Obsoleto|Destino de todo celular novo
-Perene|Não murcha com a estação
-Quimera|Monstro mitológico e sonho impossível
-Utopia|Lugar que não existe, segundo Thomas More
-Sofisma|Argumento de boa aparência e defeito de fábrica
-Falácia|Erro de raciocínio, como o do espantalho
-Dogma|Não se discute, acredita-se
-Epifania|Estalo revelador, marca de Clarice Lispector
-Nêmesis|Deusa da vingança e arqui-inimigo
-Hermético|Fechado como pote ou poema difícil
-Estoico|Aguenta sem reclamar, à moda de Sêneca
-Hedonista|Vive em nome do prazer
-Cético|Precisa ver para crer, e ainda pede a fonte
-Cínico|Discípulo de Diógenes, o do barril
-Misantropo|Não suporta a humanidade
-Altruísta|Pensa primeiro nos outros
-Ambíguo|Tem dois sentidos, e a culpa é de quem escreveu
-Palíndromo|"Socorram-me, subi no ônibus em Marrocos" é um
-Acrônimo|Radar e laser começaram assim
-Neologismo|Palavra recém-nascida, como "deployar"
-Anagrama|"Amor" para "Roma"
-Hiato|Separação de vogais, ou pausa de uma banda
-Trema|Caiu da linguiça com o Acordo Ortográfico
-Crase|Não foi feita para humilhar ninguém, segundo Gullar
-Etimologia|Genealogia das palavras
-Eufemismo|"Reestruturação", no lugar de demissão
-Pleonasmo|"Subir para cima" é um
-Vicissitude|Revés que a vida alterna com a sorte
-Anacrônico|Fora de seu tempo, como o relógio no Júlio César de Shakespeare
-Taciturno|De poucas palavras e cara fechada
-Loquaz|Fala pelos cotovelos
-Ínterim|Meio-tempo que muitos pronunciam errado
-Recôndito|Escondido no fundo, como certos requisitos
-Plausível|Pode ser verdade, mas ainda não foi provado
-Leniente|Juiz que perdoa fácil
-Algoz|Carrasco, em registro culto
-Panaceia|Remédio para todos os males
-Labirinto|Obra de Dédalo, ou parte do ouvido
-Ócio|Era criativo para Domenico De Masi
-Tergiversar|Dar voltas para não responder
+Efêmero|Dura pouco, como promessa de segunda-feira|1
+Procrastinar|Fazer amanhã o que já era para ontem|1
+Prolixo|Quem usa vinte palavras onde cabiam duas|1
+Lacônico|Breve como um espartano|2
+Ubíquo|Está em toda parte|2
+Inócuo|Não faz mal, nem bem|2
+Perspicaz|Percebe o que aos outros passou batido|1
+Obsoleto|Destino de todo celular novo|1
+Perene|Não murcha com a estação|2
+Quimera|Monstro mitológico e sonho impossível|2
+Utopia|Lugar que não existe, segundo Thomas More|1
+Sofisma|Argumento bonito com defeito de fábrica|2
+Falácia|Erro de raciocínio, como o do espantalho|1
+Dogma|Não se discute, acredita-se|1
+Epifania|Estalo revelador, marca de Clarice Lispector|2
+Nêmesis|Deusa da vingança e arqui-inimigo|2
+Hermético|Fechado como pote ou poema difícil|2
+Estoico|Aguenta sem reclamar, à moda de Sêneca|1
+Hedonista|Vive em nome do prazer|1
+Cético|Precisa ver para crer, e ainda pede a fonte|1
+Cínico|Discípulo de Diógenes, o do barril|2
+Misantropo|Não suporta a humanidade|1
+Altruísta|Pensa primeiro nos outros|1
+Ambíguo|Tem dois sentidos, para azar do leitor|1
+Palíndromo|"Socorram-me, subi no ônibus em Marrocos" é um|1
+Acrônimo|Radar e laser começaram assim|2
+Neologismo|Palavra recém-nascida, como "deployar"|1
+Anagrama|"Amor" para "Roma"|1
+Hiato|Separação de vogais, ou pausa de uma banda|1
+Trema|Caiu da linguiça com o Acordo Ortográfico|1
+Crase|Não foi feita para humilhar, disse Gullar|2
+Etimologia|Genealogia das palavras|1
+Eufemismo|"Reestruturação", no lugar de demissão|1
+Pleonasmo|"Subir para cima" é um|1
+Vicissitude|Revés que a vida alterna com a sorte|2
+Anacrônico|Fora do tempo, como relógio em Roma antiga|1
+Taciturno|De poucas palavras e cara fechada|2
+Loquaz|Fala pelos cotovelos|2
+Ínterim|Meio-tempo que muitos pronunciam errado|2
+Recôndito|Escondido no fundo, como certos requisitos|2
+Plausível|Pode ser verdade, mas ainda não foi provado|1
+Leniente|Juiz que perdoa fácil|2
+Algoz|Carrasco, em registro culto|2
+Panaceia|Remédio para todos os males|1
+Labirinto|Obra de Dédalo, ou parte do ouvido|1
+Ócio|Era criativo para Domenico De Masi|1
+Tergiversar|Dar voltas para não responder|2
+Asco|Nojo em quatro letras|1
+Tédio|Domingo à noite, em estado puro|1
+Alarde|Barulho para chamar atenção|1
+Afã|Pressa de quem quer muito|2
+Ágil|Lépido, antes de virar método|1
+Aio|Preceptor de criança nobre|3
+Aia|Dama de companhia, ou narradora de Atwood|2
+Alvo|Branco de poeta, mira de arqueiro|1
+Amo|Patrão de antigamente|1
+Ânsia|Sofreguidão, ou enjoo|1
+Apto|Pronto para a função|1
+Ardil|Armadilha de astuto|2
+Árduo|Difícil de dar suor|1
+Áureo|Feito de ouro, como certos tempos|1
+Avaro|Conta até os palitos|1
+Ávido|Sedento por mais|1
+Azo|Ocasião, motivo: dar a algo|3
+Báculo|Cajado de bispo|3
+Balda|Defeito habitual, mania|3
+Bardo|Poeta celta, ou apelido de Shakespeare|2
+Beato|Quase santo, ou carola|1
+Bile|Humor amargo do fígado|2
+Boçal|Grosseiro e ignorante|1
+Brado|Grito que o Ipiranga ouviu|1
+Breu|Escuridão que também encera o arco|2
+Brio|Amor-próprio que não aceita corpo mole|2
+Bruma|Névoa de poeta|1
+Cabal|Completo, como a prova irrefutável|2
+Cais|De onde partem navios e saudades|1
+Cálido|Quente, em registro poético|2
+Cariz|Aspecto, feição|3
+Casto|Puro, sem segundas intenções|1
+Cauto|Olha antes de atravessar|2
+Ceifa|Trabalho da foice|2
+Cerne|O miolo da questão|1
+Chiste|Gracejo que Freud levou a sério|2
+Cisma|Divisão na Igreja, ou ideia fixa|2
+Clã|Família em sentido amplo e escocês|1
+Coevo|Da mesma época|3
+Cônscio|Ciente do que faz|2
+Copla|Quadrinha espanhola|3
+Crasso|Erro grosseiro que lembra um romano|2
+Credo|Profissão de fé ou de susto|1
+Cunho|Marca que dá autenticidade|2
+Dândi|Oscar Wilde, no trajar|2
+Débil|Fraco das pernas|1
+Dédalo|Confusão de caminhos|3
+Delir|Apagar, desfazer: verbo raro|3
+Díspar|Desigual, que não combina|2
+Dolo|Intenção que agrava o crime|2
+Dúbio|De sentido incerto|2
+Ébrio|Bebeu além da conta|1
+Édito|Ordem judicial publicada|3
+Égide|Escudo de Zeus que virou proteção|2
+Eito|Ir a ele é seguir sem interrupção|3
+Elã|Impulso, entusiasmo|2
+Elo|Une uma argola a outra|1
+Enfado|Tédio com suspiro|2
+Ênfase|Força que o negrito tenta dar|1
+Ente|Aquilo que existe, querido ou não|2
+Érebo|Trevas da mitologia grega|3
+Ermo|Lugar sem viva alma|2
+Esmo|Falar a ele é falar sem rumo|2
+Estro|Inspiração do poeta|3
+Éter|Quinto elemento dos antigos|2
+Etos|Conjunto de costumes de um povo|3
+Exímio|Excelente no que faz|1
+Fado|Destino que se canta em Lisboa|1
+Fausto|Luxo que fez pacto com o diabo|2
+Fátuo|Vaidoso, ou fogo de cemitério|2
+Fel|Amargor em três letras|2
+Feérico|Digno de conto de fadas|2
+Fiasco|Vexame de origem italiana|1
+Finório|Espertalhão de fala mansa|3
+Fleuma|Calma britânica|2
+Fortuito|Ocorre por acaso|1
+Frugal|Come pouco e gasta menos|2
+Fugaz|Passa num instante|1
+Fulcro|Ponto de apoio da alavanca|3
+Fútil|Sem importância, como certos motivos|1
+Gáudio|Alegria intensa|2
+Gaiato|Travesso que entrou no navio|2
+Gana|Vontade grande, ou país africano|1
+Garbo|Elegância no porte|2
+Glosa|Comentário à margem do texto|2
+Gozo|Desfrute, usufruto|1
+Grei|Rebanho, povo|3
+Gris|Cinza com sotaque francês|2
+Hausto|Gole, trago|3
+Haurir|Beber até esgotar|3
+Hirto|Teso, duro de susto|3
+Híbrido|Metade um, metade outro|1
+Horda|Bando desordenado|1
+Hoste|Tropa inimiga|2
+Ícone|Imagem sagrada que virou botão|1
+Ignaro|Que não sabe nada|2
+Ilação|Conclusão tirada dos indícios|3
+Ileso|Saiu sem um arranhão|1
+Ímpar|Sem igual, ou não divisível por dois|1
+Ímpio|Sem fé nem piedade|2
+Imo|O mais íntimo, o fundo|3
+Inane|Vazio, sem substância|3
+Incauto|Presa fácil do golpista|2
+Inepto|Não leva jeito para a coisa|1
+Inerte|Parado como pedra|1
+Infame|Adjetivo do trocadilho|1
+Ingente|Enorme, desmedido|3
+Ínfimo|O menor dos menores|1
+Insólito|Fora do habitual|1
+Insosso|Faltou sal|1
+Ira|Pecado capital de Aquiles|1
+Irrisório|Tão pouco que dá riso|1
+Jactância|Mania de se gabar|2
+Jocoso|Que faz rir|2
+Jugo|Canga, domínio|2
+Júbilo|Alegria de sair aos gritos|1
+Labéu|Mancha na reputação|3
+Labor|Trabalho, em latim e em discurso|1
+Lábaro|Estandarte, no Hino Nacional|2
+Lábia|Conversa de vendedor|1
+Lapso|Falha de memória|1
+Lasso|Frouxo, cansado|3
+Lauto|Banquete farto merece este adjetivo|2
+Lavra|Autoria, ou trabalho na mina|2
+Ledo|Alegre, como o engano|2
+Lerdo|Sem pressa nem agilidade|1
+Leviano|Fala sem pensar no estrago|1
+Lhano|Franco, sem afetação|3
+Libelo|Escrito de acusação|2
+Lide|Luta, ou começo da notícia|2
+Lívido|Pálido de susto|2
+Loa|Elogio em verso|2
+Logro|Trapaça bem-sucedida|2
+Lúdico|Aprende-se brincando|1
+Lúgubre|Clima de velório|2
+Luto|Preto no Ocidente, branco no Japão antigo|1
+Maçante|Chato de dar sono|1
+Mácula|Mancha na honra ou na retina|2
+Magno|Alexandre, por epíteto|2
+Malta|Bando, ou ilha do falcão|2
+Manso|Touro que não dá trabalho|1
+Mote|Tema que a glosa desenvolve|2
+Mor|Maior, reduzido, junto de altar|2
+Módico|Preço que não assusta|2
+Mordaz|Crítica que tira pedaço|2
+Moroso|Lento, como certos processos|1
+Nababo|Vive na opulência|2
+Néscio|Ignorante, tolo|2
+Nexo|Ligação entre causa e efeito|1
+Nímio|Excessivo, demasiado|3
+Níveo|Branco como a neve|2
+Nódoa|Mancha difícil de sair|1
+Núbil|Em idade de casar|3
+Obus|Peça de artilharia|2
+Óbolo|Moeda do barqueiro Caronte|3
+Óbvio|Salta aos olhos|1
+Óbice|Obstáculo, em linguagem de parecer|2
+Ode|Exaltação em versos|1
+Odre|Saco de couro para vinho|2
+Ojeriza|Antipatia de estimação|2
+Onírico|Próprio do sonho|2
+Opimo|Fértil, abundante|3
+Opróbrio|Desonra pública|3
+Orla|Beira do mar ou da saia|1
+Paira|Fica no ar, como dúvida|1
+Parco|Escasso, econômico|2
+Paspalho|Bobo inofensivo|1
+Patente|Evidente, ou registro do inventor|1
+Pária|Excluído da sociedade|1
+Párvulo|Pequenino, criança|3
+Pejo|Vergonha, pudor|3
+Penhor|Garantia, no hino e na Caixa|2
+Perfídia|Traição com nome de bolero|2
+Pérfido|Trai sorrindo|2
+Pífio|Resultado de dar pena|2
+Plácido|Sereno como o Ipiranga do hino|1
+Pleito|Disputa eleitoral ou judicial|2
+Plebe|O povo de Roma|1
+Praxe|O costume que manda|1
+Prístino|Primitivo, original|3
+Probo|Honesto a toda prova|2
+Pródigo|Filho que gastou tudo|1
+Prole|A filharada|1
+Propínquo|Próximo, vizinho|3
+Pueril|Coisa de criança|1
+Pulcro|Belo, gentil|3
+Pundonor|Senso da própria dignidade|3
+Quiçá|Talvez, com elegância|1
+Quinhão|Parte que toca a cada um|2
+Quisto|Amado, se vier com bem|3
+Rapace|Ave de garra, ou ganancioso|3
+Refém|Vive à espera do resgate|1
+Réprobo|Condenado, malvado|3
+Rês|Boi no singular do matadouro|2
+Rito|Cerimônia com regras|1
+Ríspido|Áspero no trato|1
+Roaz|Que rói|3
+Roto|Rasgado que ri do esfarrapado|1
+Rude|Sem polimento|1
+Rubor|Vergonha estampada na cara|1
+Rútilo|Que brilha intensamente|3
+Sagaz|De raciocínio fino|2
+Sanha|Fúria, rancor|2
+Sáfaro|Terreno estéril|3
+Seara|Campo de trigo, ou área alheia|2
+Senda|Caminho estreito|2
+Sestro|Cacoete, ou lado esquerdo|3
+Sevo|Cruel, desumano|3
+Sina|Destino já traçado|1
+Sisudo|Não ri nem de piada boa|1
+Soez|Baixo, vulgar|3
+Sói|Costuma, no português do bacharel|3
+Soturno|Sombrio e calado|2
+Suma|Resumo de Tomás de Aquino|2
+Tácito|Combinado sem palavras|2
+Taful|Janota, jogador|3
+Tenaz|Não larga o osso|1
+Tênue|Fino como a linha divisória|1
+Tino|Juízo, bom senso|2
+Torpe|Vil, como certos motivos|2
+Tosco|Feito sem capricho|1
+Tredo|Traiçoeiro|3
+Trôpego|Anda cambaleando|2
+Truão|Bobo da corte|3
+Turvo|Água em que se pesca mal|1
+Ufano|Orgulhoso demais|2
+Úbere|Fértil, ou teta da vaca|2
+Umbral|Soleira da porta e do além|2
+Urdir|Tramar na surdina|2
+Usura|Juro que virou pecado|2
+Vão|Inútil, ou espaço entre o trem e a plataforma|1
+Vate|Poeta, profeta|3
+Vau|Trecho do rio que dá pé|3
+Vero|Real, na boca de italiano|2
+Verve|Vivacidade ao falar|2
+Vetusto|Muito antigo e respeitável|2
+Vezo|Mau costume|3
+Vil|Desprezível, como o metal|1
+Viço|Frescor de planta nova|2
+Volúvel|Muda de amor como de camisa|1
+Voraz|Devora livros ou pratos|1
+Xucro|Cavalo por domar|2
+Zelo|Cuidado que beira o ciúme|1
+Zoilo|Crítico invejoso|3
+Zombar|Rir às custas de alguém|1
+Abade|Chefe de mosteiro|1
+Abjeto|Desprezível, vil|2
+Abismo|Fundo que olha de volta, em Nietzsche|1
+Ablução|Lavagem ritual do corpo|2
+Abstêmio|Brinda com água|1
+Abstruso|Difícil de compreender|2
+Abulia|Falta de vontade em grau clínico|3
+Acaso|Coincidência sem autor|1
+Acerbo|Amargo, severo|2
+Acervo|Bens de um museu|1
+Acídia|Preguiça da alma, na lista medieval|3
+Acinte|Provocação de propósito|2
+Acme|Ponto mais alto, e marca do Coiote|2
+Acólito|Ajudante de padre, ou seguidor|2
+Acuidade|O oculista mede a visual|2
+Acúleo|Espinho da roseira, para o botânico|3
+Adágio|Ditado popular, ou andamento lento|2
+Adepto|Seguidor de uma ideia|1
+Adrede|De propósito|3
+Adunco|Curvo como nariz de bruxa|2
+Advérbio|Modifica o verbo e não varia|1
+Aedo|Cantor da Grécia antiga|3
+Afável|Trata bem até o vendedor insistente|1
+Aforismo|Frase curta com ambição de verdade|2
+Agouro|Mau presságio de coruja|1
+Agrura|Amargura da vida|2
+Ajaezar|Enfeitar o cavalo|3
+Alacre|Alegre e vivo|3
+Alarido|Gritaria generalizada|2
+Albor|Primeira luz da manhã|2
+Alcova|Quarto de segredos|2
+Aldraba|Argola que bate na porta|3
+Alento|Fôlego que anima|2
+Alfarrábio|Livro velho de sebo|2
+Alforje|Bolsa dupla de viajante|2
+Algaravia|Fala confusa e sem sentido|3
+Alhures|Em outro lugar|2
+Aljava|Estojo de flechas|2
+Almejar|Desejar com ardor|1
+Alquebrado|Curvado pelo cansaço|2
+Altivo|De cabeça erguida|1
+Aludir|Mencionar de passagem|2
+Alusão|Referência indireta|1
+Alvíssaras|Prêmio por boas notícias|3
+Alvitre|Sugestão, parecer|3
+Amargo|Gosto de quem perdeu|1
+Amealhar|Juntar moeda por moeda|2
+Ameno|Clima ou conversa agradável|1
+Amiúde|Com frequência|2
+Amorfo|Sem forma definida|1
+Anáfora|Repetição no início dos versos|3
+Anátema|Excomunhão, maldição|2
+Anelo|Desejo intenso|3
+Anódino|Inofensivo, sem graça|2
+Anseio|Desejo que aperta o peito|1
+Antanho|Os tempos de outrora|2
+Antítese|Figura que opõe amor e ódio|1
+Antônimo|Bom, em relação a mau|1
+Antro|Covil, de feras ou de perdição|1
+Anuir|Concordar com a cabeça|2
+Apatia|Falta de reação|1
+Apócope|Corte no fim: "grande" vira "grã"|3
+Apócrifo|Texto de autoria duvidosa|2
+Apogeu|O ponto mais alto da órbita ou da carreira|1
+Apólogo|Conversa da agulha com a linha, em Machado|3
+Aporia|Beco sem saída da razão|3
+Aposto|Explica o termo ao lado, entre vírgulas|1
+Aprazível|Lugar que agrada|1
+Aquilatar|Avaliar, como quem pesa ouro|2
+Aquém|Do lado de cá, abaixo do esperado|2
+Arauto|Mensageiro oficial do rei|2
+Arcaico|Muito antiquado|1
+Arcano|Mistério, ou carta de tarô|2
+Argúcia|Sutileza de raciocínio|2
+Arguto|De espírito fino|2
+Arisco|Gato que não aceita colo|1
+Arlequim|Rival de Pierrô por Colombina|1
+Aroma|O café anuncia-se por ele|1
+Arrimo|Muro ou parente que sustenta|2
+Arrivista|Quer subir a qualquer preço|2
+Arrebol|Vermelhidão do pôr do sol|2
+Arroubo|Êxtase, entusiasmo súbito|2
+Artífice|Quem faz com arte|2
+Asceta|Renuncia aos prazeres|2
+Ascese|Disciplina de monge|2
+Assaz|Bastante, à moda antiga|2
+Assecla|Seguidor de chefe suspeito|2
+Asseio|Higiene caprichada|1
+Assíduo|Não falta nunca|1
+Astuto|Raposa, nas fábulas|1
+Atávico|Herdado dos antepassados distantes|2
+Ateu|Não vê ninguém lá em cima|1
+Átimo|Instante mínimo|2
+Átono|Sem acento tônico|1
+Atroz|De crueldade extrema|1
+Audaz|A sorte o ajuda, diz o provérbio|1
+Augúrio|Presságio tirado do voo das aves|2
+Augusto|Majestoso como imperador|2
+Áulico|Cortesão, palaciano|3
+Aura|Halo que Benjamin viu sumir da arte|2
+Austero|Rígido, sem luxo|1
+Avante|Para a frente, em marcha|1
+Avatar|Encarnação de Vishnu, ou foto de perfil|1
+Avesso|O lado de dentro da roupa|1
+Azáfama|Correria de véspera|2
+Azedume|Mau humor com gosto de limão|1
+Azinhavre|Verde que cobre o cobre|3
+Bacante|Sacerdotisa do vinho|2
+Balbúrdia|Confusão barulhenta|1
+Banal|Comum demais|1
+Bárbaro|Estrangeiro, para o grego|2
+Barganha|Troca com pechincha|1
+Basbaque|Olha tudo de boca aberta|2
+Bastião|Fortaleza, ou defensor|2
+Bazófia|Vanglória de fanfarrão|2
+Belicoso|Sempre pronto para a guerra|1
+Beligerante|País em guerra|1
+Benesse|Vantagem, nem sempre merecida|2
+Benévolo|De boa vontade|1
+Bisonho|Inexperiente, acanhado|2
+Blandícia|Carinho, afago|3
+Blasé|Já viu de tudo e boceja|2
+Blasfêmia|Ofensa ao sagrado|1
+Bojudo|De barriga redonda, como a garrafa|2
+Bonança|Vem depois da tempestade|1
+Bonomia|Bondade simples|2
+Bravata|Ameaça de quem não cumpre|2
+Brandir|Agitar a espada no ar|2
+Brejeiro|Malicioso e gracioso|2
+Bucólico|Próprio da vida no campo|1
+Bulício|Agitação de muita gente|3
+Burlesco|Cômico e caricato|2
+Busílis|O xis da questão|2
+Cabotino|Vive de chamar atenção|2
+Cacófato|"Boca dela" esconde um|2
+Caduco|Perdeu o prazo ou o juízo|1
+Cadafalso|Palco do carrasco|2
+Calão|Gíria baixa|2
+Calhamaço|Livro que serve de peso de porta|1
+Calhorda|Sujeito desprezível|1
+Calidez|Qualidade do que aquece|2
+Calúnia|Acusação falsa de crime|1
+Candor|Inocência, pureza|2
+Canhestro|Desajeitado|2
+Canoro|Que canta bem, como certos pássaros|2
+Capcioso|Pergunta com armadilha|1
+Capitoso|Vinho que sobe à cabeça|3
+Carcoma|Inseto que rói a madeira|3
+Carola|Não sai da igreja|1
+Cataclismo|Desastre de grandes proporções|1
+Catadura|Cara de poucos amigos|3
+Caterva|Bando de gente ruim|3
+Cáustico|Sarcasmo que queima|2
+Cediço|Sabido por todos|3
+Celeuma|Polêmica barulhenta|2
+Célere|Rápido, em petição|2
+Celibato|Vida de solteiro por voto|1
+Cenho|Franze quando a testa se zanga|2
+Chacota|Gozação pública|1
+Charco|Água parada e lama|2
+Chusma|Grande quantidade de gente|3
+Cicio|Murmúrio de brisa|3
+Cioso|Zeloso do que é seu|2
+Circunflexo|Chapéu do você|1
+Circunspecto|Sério, que pesa cada gesto|2
+Clamor|Grito coletivo|1
+Clemência|Pedido do condenado|1
+Clichê|Frase batida como coração partido|1
+Coalhado|Cheio, como o mar de velas|2
+Coibir|Impedir, reprimir|2
+Colóquio|Conversa, ou evento acadêmico|2
+Comedido|Não passa da medida|1
+Compungido|Com pesar estampado no rosto|2
+Conciso|Diz tudo em pouco|1
+Concórdia|Paz entre os envolvidos|1
+Conluio|Acordo secreto contra alguém|2
+Conspícuo|Salta à vista|3
+Contenda|Briga, disputa|2
+Contumaz|Reincide por teimosia|2
+Convescote|Piquenique de antigamente|2
+Copioso|Abundante como choro|2
+Cordato|De bom senso, que não briga|2
+Corifeu|Regente do coro grego|3
+Corja|Bando de malfeitores|2
+Coruscar|Brilhar como relâmpago|3
+Crápula|Canalha de marca maior|1
+Crédulo|Acredita em corrente de mensagem|1
+Crepúsculo|Fim do dia, ou vampiros adolescentes|1
+Crível|Dá para acreditar|1
+Cruento|Banhado de sangue|2
+Cupidez|Ganância|2
+Cupincha|Camarada, comparsa|2
+Cúpula|Teto do Panteão, ou reunião de líderes|1
+Dádiva|Presente dos céus|1
+Danoso|Que causa prejuízo|1
+Decoro|Compostura exigida do parlamentar|1
+Defeso|Proibido, ou época sem pesca|2
+Deleite|Prazer que se saboreia|1
+Delgado|Fino como certo intestino|1
+Delírio|Febre que inventa coisas|1
+Demagogo|Promete o que o povo quer ouvir|1
+Demiurgo|Artesão do universo em Platão|3
+Denodo|Bravura, ousadia|3
+Desafeto|Inimigo com nome e sobrenome|2
+Desaire|Falta de elegância|3
+Desdém|Desprezo com nariz empinado|1
+Desídia|Preguiça que dá justa causa|3
+Desvario|Loucura passageira|2
+Desvelo|Cuidado extremo com alguém|2
+Diáfano|Véu que deixa passar a luz|2
+Dilação|Prorrogação de prazo|2
+Dileto|Preferido do coração|2
+Dirimir|Acabar de vez com a dúvida|2
+Discernir|Separar o joio do trigo|1
+Dissenso|O contrário de acordo|2
+Dístico|Estrofe de dois versos|2
+Ditame|Ordem que vem da consciência|2
+Dúctil|Metal que vira fio|2
+Dulçor|Qualidade do mel|2
+Ditongo|Duas vogais que não se largam|1
+Despautério|Disparate dos grandes|2
+Destemor|Coragem de herói|1
+Dirceu|Marília era a dele, em Gonzaga|2
+Desate|Desfecho, ou fim do nó|3
+Efígie|Rosto na moeda|2
+Egrégio|Adjetivo de tribunal|2
+Elegia|Lamento em versos|2
+Elidir|Suprimir a vogal|3
+Elisão|Faz "de água" virar "d'água"|2
+Eloquente|Fala tão bem que convence|1
+Elucidar|Tornar claro o mistério|1
+Embuste|Mentira bem armada|1
+Emérito|Professor aposentado com honras|1
+Empáfia|Orgulho vazio|2
+Empírico|Baseado na experiência|1
+Encômio|Elogio rasgado|3
+Engodo|Isca para enganar|2
+Enigma|A esfinge propôs um|1
+Enlevo|Encanto que tira o chão|2
+Entrave|Obstáculo ao andamento|1
+Épico|Grandioso, na gíria dos jovens|1
+Epígono|Imitador do mestre|3
+Epígrafe|Citação que abre o livro|2
+Epíteto|"O Grande", para Alexandre|2
+Epítome|Resumo, ou exemplo perfeito|3
+Equânime|Imparcial no julgar|2
+Erário|O cofre público|2
+Ermida|Capela em lugar afastado|2
+Errático|De rumo imprevisível|2
+Erudito|Leu tudo e cita a fonte|1
+Escárnio|Zombaria, ou cantiga medieval|2
+Escol|A nata da sociedade|3
+Escopo|Alvo, antes de virar termo de projeto|2
+Escroque|Vigarista elegante|2
+Escusa|Desculpa formal|2
+Escuso|Negócio suspeito|2
+Esdrúxulo|Extravagante, ou proparoxítono|2
+Esgar|Careta de desprezo|3
+Esmero|Capricho nos detalhes|2
+Espavento|Susto, ou ostentação|3
+Esplim|Melancolia à inglesa|3
+Espúrio|Ilegítimo, falsificado|2
+Esquálido|Sujo e macilento|2
+Esquivo|Foge do contato|1
+Estertor|Último respiro do moribundo|2
+Estigma|Marca que pesa na reputação|1
+Estio|Verão de poeta|2
+Estirpe|Linhagem de família|2
+Estorvo|O que atrapalha, romance de Chico|1
+Estulto|Tolo, insensato|3
+Etéreo|Leve como o ar das alturas|2
+Etílico|Coma de quem exagerou no bar|1
+Eufonia|Som agradável das palavras|2
+Euforia|Alegria da torcida campeã|1
+Êxodo|Saída em massa, com ou sem mar aberto|1
+Exíguo|Apartamento de vinte metros|2
+Exórdio|Início do discurso|3
+Expiar|Pagar a culpa, sem espreitar|2
+Expletivo|Palavra de realce, dispensável|3
+Êxtase|Arrebatamento de Santa Teresa|1
+Exultar|Pular de alegria|2
+Facécia|Dito engraçado|3
+Facínora|Criminoso cruel|2
+Factótum|Faz-tudo com nome latino|3
+Facúndia|Eloquência|3
+Famélico|Morto de fome|1
+Fanal|Farol, guia luminoso|3
+Fanfarrão|Conta vantagem que não tem|1
+Farândola|Dança provençal, bando de maltrapilhos|3
+Farnel|Marmita do viajante|2
+Fastio|Falta de apetite|2
+Fasto|Pompa, luxo|3
+Fatídico|Dia que ninguém esquece, pelo pior|1
+Fecundo|Autor de muitas obras|2
+Felino|Relativo a gatos|1
+Ferino|Comentário que machuca|2
+Férreo|Vontade feita de metal|1
+Fero|Selvagem, em verso|3
+Férula|Palmatória|3
+Fímbria|Franja, borda|3
+Finura|Sutileza, delicadeza|2
+Flébil|Choroso, lacrimoso|3
+Flanar|Passear sem rumo por Paris|2
+Florete|Espada de esgrima|2
+Fluido|Corre sem travar|1
+Fonema|Som que distingue "pata" de "bata"|1
+Fosco|Sem brilho|1
+Frêmito|Tremor de emoção|2
+Frenesi|Agitação de fã na grade|1
+Frívolo|Leve demais para ser levado a sério|1
+Fugidio|Que escapa facilmente|2
+Fulgor|Brilho intenso|1
+Fúlgido|Sol da liberdade em raios assim|2
+Fulo|Furioso da vida|1
+Funesto|Que traz morte ou desgraça|2
+Furor|Causa quem arrebata plateias|1
+Furtivo|Olhar às escondidas|1
+Fustigar|Açoitar, castigar com vara|2
+Galhardo|Elegante e valente|2
+Galhofa|Gracejo; Brás Cubas usou a pena dela|2
+Gárgula|Monstro de pedra que cospe chuva|1
+Garrido|Vistoso, enfeitado|3
+Garrulice|Mania de falar demais|3
+Gárrulo|Tagarela como passarinho|3
+Gentio|Não convertido, para o missionário|2
+Genuíno|De origem comprovada|1
+Gerúndio|Vamos estar explicando esta forma|1
+Glacial|Recepção de baixíssima temperatura|1
+Glabro|Sem pelos nem barba|3
+Glutão|Repete o prato três vezes|1
+Gólgota|Monte do Calvário|2
+Gongórico|Rebuscado à moda do poeta espanhol|3
+Gregário|Vive em bando|2
+Gládio|Espada curta romana|2
+Gnomo|Duende de jardim|1
+Gnose|Conhecimento espiritual|3
+Grandíloquo|De fala pomposa|3
+Gravame|Encargo pesado|3
+Grotesco|Bizarro como figura de gruta|1
+Guapo|Bonito, no Sul e na Espanha|2
+Guarida|Abrigo para o fugitivo|2
+Gume|O fio da faca|1
+Halo|Círculo de luz do santo|1
+Hálito|Denuncia o alho|1
+Haplologia|Fez "bondadoso" virar "bondoso"|3
+Haste|Segura a bandeira ou os óculos|1
+Hediondo|Crime que não admite fiança|1
+Heresia|Pecado diante da fogueira|1
+Hermeneuta|Intérprete de textos|2
+Hesitar|Parar na beira da decisão|1
+Hígido|Saudável|3
+Hilário|Muito engraçado|1
+Hipérbato|Figura de que o Hino Nacional abusou|2
+Hipérbole|Morrer de rir mil vezes|1
+Hipocrisia|Homenagem do vício à virtude|2
+Holismo|O todo acima das partes|2
+Homilia|Sermão do padre|1
+Homônimo|Manga da camisa e manga da feira|1
+Honra|Lavava-se com duelo|1
+Horto|Jardim de plantas, ou das Oliveiras|2
+Hostil|Ambiente que não quer você ali|1
+Húbris|Desmedida que perde o herói grego|3
+Idílico|Perfeito como férias no campo|2
+Idioma|O português é o nosso|1
+Idiota|Romance de Dostoiévski, com artigo|2
+Ignóbil|Sem nobreza alguma|2
+Ignoto|Desconhecido|2
+Iguaria|Prato fino|1
+Ilibado|Reputação sem mancha|2
+Imane|Desmedido, enorme|3
+Imberbe|Ainda sem barba|1
+Imbróglio|Confusão à italiana|2
+Imbuir|Impregnar de ideias|2
+Imolar|Oferecer em sacrifício|2
+Impávido|Colosso sem medo no hino|1
+Impasse|Ninguém cede, nada anda|1
+Ímpeto|Impulso súbito|1
+Impigem|Coceira na pele|3
+Implume|Filhote ainda sem penas|2
+Impoluto|Sem mancha moral|2
+Ímprobo|Desonesto, ou trabalho exaustivo|3
+Imune|Protegido da doença|1
+Inaudito|Nunca antes escutado|2
+Incólume|Escapou sem dano|2
+Incúria|Falta de cuidado|3
+Indelével|Tinta que não se apaga|1
+Índole|Boa ou má, vem de berço|1
+Indômito|Que não se deixa domar|2
+Inefável|Não cabe em palavras|2
+Inércia|O sofá em pleno domingo|1
+Inexorável|Não cede, como o tempo|2
+Infausto|Infeliz, de mau agouro|2
+Infenso|Contrário, hostil|3
+Inferir|Deduzir pelos indícios|1
+Ingênuo|Cai na mesma pegadinha|1
+Inglório|Esforço sem reconhecimento|2
+Iníquo|Injusto e perverso|2
+Insigne|Notável, ilustre|2
+Insípido|Água, segundo a escola|1
+Insone|Conta carneiros até amanhecer|1
+Instar|Pedir com insistência|2
+Ínsua|Ilhota de rio|3
+Inter|Entre, em latim|1
+Intrépido|Avança sem medo|1
+Inveja|Pecado do gramado vizinho|1
+Invés|Lado oposto: vem depois de "ao"|1
+Iracundo|De pavio curto|2
+Írrito|Sem efeito legal|3
+Isento|Livre de imposto ou de partido|1
+Istmo|Faixa de terra como a do Panamá|1
+Item|Também, em latim; linha da lista|2
+Jaça|Mancha na pedra preciosa|3
+Janota|Vestido com exagero|2
+Jargão|Economês, por exemplo|1
+Jazer|Estar aqui, na lápide|2
+Jeremiada|Lamento sem fim de profeta|3
+Jovial|Alegre como quem nasceu sob Júpiter|1
+Jus|Fazer isto é merecer|1
+Justeza|Precisão na escolha da palavra|2
+Juízo|Vem com o último dente|1
+Lacaio|Criado de libré|2
+Lacuna|Espaço em branco do formulário|1
+Ladino|Esperto, ou língua judaico-espanhola|2
+Lânguido|Sem forças, em pose romântica|2
+Lascívia|Luxúria com nome culto|2
+Látego|Chicote|3
+Laivo|Vestígio, traço leve|3
+Lampejo|Ideia que dura um clarão|1
+Largueza|Generosidade|2
+Latente|Existe, mas ainda não apareceu|2
+Láurea|Coroa do vencedor|2
+Lazer|Folga bem aproveitada|1
+Léxico|O vocabulário inteiro de uma língua|1
+Leal|Cão, por fama|1
+Lema|Frase do brasão|1
+Lenitivo|Alívio para a dor|2
+Letargo|Sono profundo|2
+Libação|Vinho oferecido aos deuses|2
+Liberto|Quem recebeu a carta de alforria|1
+Limbo|Nem céu nem inferno|1
+Lírico|Poeta do próprio sentimento|2
+Lisonja|Elogio interesseiro|2
+Litania|Ladainha|2
+Lítotes|Dizer "nada mau" e pensar "ótimo"|3
+Loquela|Fala, linguagem|3
+Lorota|Mentira de pescador|1
+Lucro|Alegria do acionista|1
+Ludibriar|Enganar, passar para trás|1
+Lumbre|Fogo, clarão|3
+Lume|Fogo que se traz a público|2
+Lustro|Período de cinco anos|2
+Macambúzio|Triste e calado num canto|2
+Madraço|Preguiçoso de carteirinha|3
+Magnânimo|Perdoa até o inimigo|1
+Mágoa|Fica depois da ofensa|1
+Malogro|Fracasso do plano|2
+Manancial|Fonte abundante|2
+Mancebo|Rapaz de antigamente, ou cabide|2
+Mandrião|Foge do trabalho|3
+Mansuetude|Qualidade de cordeiro|2
+Marasmo|Nada acontece nesta cidade|1
+Mágico|Tira coelho da cartola|1
+Matiz|Nuance de cor|1
+Matreiro|Raposa velha|2
+Mavioso|Canto doce e suave|2
+Mazela|Ferida ou problema crônico|2
+Medrar|Crescer, prosperar|2
+Melífluo|Fala que escorre como mel|2
+Mesquinho|Divide a conta até o centavo|1
+Mester|Ofício, arte|3
+Meta|Prefixo do que fala de si|2
+Mácron|Traço sobre a vogal longa|3
+Metonímia|Ler Machado e beber um copo|2
+Mimese|A arte imitando a vida|2
+Mirrado|Pequeno e seco|1
+Mito|História que explica o mundo|1
+Mixórdia|Mistura confusa|2
+Mofino|Infeliz, mesquinho|3
+Mofo|Cheiro de armário fechado|1
+Momo|Rei gordo de fevereiro|1
+Montaraz|Criado na serra, bravio|3
+Moral|Vem no fim da fábula|1
+Morfema|Menor pedaço com sentido|2
+Mórbido|Gosto por cemitérios|1
+Morgado|Herdeiro único das terras|3
+Motejo|Zombaria|3
+Mudez|Silêncio sem escolha|1
+Múnus|Encargo, função pública|3
+Mutismo|Silêncio teimoso|2
+Mútuo|Meu para você, seu para mim|1
+Nácar|Interior brilhante da concha|2
+Nefando|Indigno até de se dizer|3
+Nefasto|De consequências terríveis|1
+Nefelibata|Vive nas nuvens|3
+Negaça|Provocação, engano|3
+Nênia|Canto fúnebre|3
+Nimbo|Nuvem de chuva|2
+Nédio|Gordo e lustroso|3
+Nobre|Título ou gás que não se mistura|1
+Nobreza|Obriga, segundo os franceses|2
+Nocivo|Faz mal à saúde|1
+Nômade|Endereço incerto, tenda certa|1
+Notívago|Só funciona depois da meia-noite|1
+Nuança|Diferença sutil|1
+Núncio|Embaixador do papa|2
+Nugas|Ninharias|3
+Nupérrimo|Recentíssimo, para gramáticos|3
+Obcecado|Só pensa naquilo|1
+Oblíquo|Pronome como "me" ou olhar de Capitu|2
+Obséquio|Favor, por educação|1
+Obtuso|Ângulo aberto, mente fechada|1
+Ocaso|Fim do sol e das carreiras|2
+Ocioso|Sem nada para fazer|1
+Odor|Cheiro que o perfume disfarça|1
+Olvido|Esquecimento|2
+Olente|Perfumado, em poesia|3
+Opaco|Vidro que não deixa ver|1
+Opulento|Rico de transbordar|1
+Oráculo|Delfos tinha um, ambíguo|1
+Orbe|Globo, mundo|2
+Orago|Santo padroeiro da igreja|3
+Ósculo|Beijo em registro elevado|2
+Ostracismo|Exílio votado em Atenas|2
+Outrora|Antigamente|1
+Outorgar|Conceder por documento|2
+Pacato|Cidadão que não faz barulho|1
+Pachorra|Calma irritante|2
+Paladino|Cavaleiro defensor de causas|2
+Palavrório|Muita conversa, nenhum conteúdo|1
+Pálido|Quem viu fantasma|1
+Palerma|Tolo, bobo|1
+Pândega|Farra alegre|2
+Pândego|Farrista e engraçado|2
+Panegírico|Discurso de elogio|2
+Parvo|Tolo, em Gil Vicente|2
+Parônimo|"Cumprimento" para "comprimento"|2
+Patife|Sem-vergonha|1
+Pávido|Apavorado|2
+Paúra|Medo de sotaque italiano|2
+Pecha|Defeito que gruda na fama|2
+Pecúlio|Dinheiro juntado aos poucos|2
+Pedante|Corrige o português dos outros|1
+Pélago|Mar profundo|3
+Penúria|Miséria extrema|1
+Penumbra|Quase sombra|1
+Peremptório|"Não" sem apelação|2
+Perjuro|Quebrou o juramento|2
+Petiz|Criança pequena|2
+Píncaro|Ponto mais alto do monte|2
+Piegas|Sentimental demais|1
+Pilhéria|Piada, gracejo|2
+Pináculo|Ponto alto do templo|2
+Pirrônico|Duvida até de si mesmo|3
+Plangente|Sino ou violão que chora|2
+Platitude|Obviedade dita com pose|2
+Plaga|Região, terra distante|3
+Pletora|Excesso, superabundância|2
+Poltrão|Covarde|2
+Pompa|Vem com circunstância|2
+Porfia|Disputa insistente|3
+Portento|Prodígio, maravilha|2
+Pascácio|Simplório, tolo|3
+Premente|Urgente, que não espera|2
+Prenhe|Grávida, ou cheio de sentido|2
+Prenúncio|Nuvem escura, para a chuva|1
+Presságio|Aviso do que virá|1
+Presto|Rápido, na partitura|2
+Prodígio|Criança como Mozart|1
+Proêmio|Prefácio com nome grego|3
+Profícuo|Que rende bons frutos|2
+Prófugo|Fugitivo|3
+Prolepse|Antecipação da objeção|3
+Prosaico|Banal, sem poesia|2
+Prosápia|Linhagem, ou orgulho dela|3
+Prosopopeia|Figura que faz pedra falar|2
+Provecto|De idade avançada|3
+Prumo|Peso que garante a parede reta|1
+Pudico|Cora com qualquer decote|2
+Pugna|Combate|2
+Pujança|Força, vigor|2
+Pulha|Canalha|2
+Pusilânime|Sem coragem alguma|2
+Putativo|Suposto, como certo pai|3
+Quebranto|Efeito do mau-olhado|2
+Quérulo|Queixoso|3
+Quididade|A essência de uma coisa|3
+Quietude|Paz de biblioteca|1
+Quinau|Correção de erro dada a alguém|3
+Quilate|Pureza do ouro|1
+Quizila|Implicância, briga antiga|3
+Quórum|Gente mínima para votar|1
+Radioso|Que brilha de alegria|2
+Ralé|A camada mais desprezada|1
+Rancor|Mágoa guardada na geladeira|1
+Rapsodo|Recitador de Homero|3
+Recato|Modéstia, pudor|2
+Regalo|Presente, prazer|2
+Régio|Digno de rei|2
+Remanso|Trecho calmo do rio|2
+Remir|Resgatar, livrar da culpa|2
+Remoque|Dito picante|3
+Renitente|Teima em não ceder|2
+Repasto|Refeição farta|2
+Réplica|Resposta no debate, ou cópia|1
+Resiliente|Verga e não quebra|1
+Retórica|Arte de convencer falando|1
+Reles|Ordinário, sem valor|1
+Revel|Não apareceu para se defender|3
+Ribombar|Fazer como o trovão|2
+Rogo|Pedido humilde|2
+Rol|Lista da lavadeira|2
+Ronha|Manha, malícia|3
+Rubicundo|Vermelho nas bochechas|3
+Rufião|Brigão de taverna|2
+Rusga|Briguinha de casal|2
+Sáfico|Relativo à poeta de Lesbos|2
+Safo|Livrou-se da encrenca|2
+Salobro|Água quase salgada|2
+Sanar|Curar ou corrigir a falha|1
+Sandeu|Tolo, idiota|3
+Sândalo|Perfuma o machado que o fere|2
+Sandice|Tolice das grandes|2
+Sarau|Noite de poesia e música|1
+Sarcasmo|Ironia com dentes|1
+Sátrapa|Governador persa, ou déspota|3
+Sazão|Estação, época certa|3
+Sectário|Fanático pela própria seita|2
+Sedento|Precisa de água ou de vingança|1
+Sedição|Revolta contra a autoridade|2
+Senão|Pequeno defeito|2
+Senil|Próprio da velhice|1
+Sensato|Leva guarda-chuva|2
+Sequaz|Seguidor do bandido|2
+Sereno|Orvalho da noite, ou tranquilo|1
+Sibila|Profetisa antiga|2
+Sibilino|Enigmático como profecia|2
+Sílaba|Pedaço de palavra|1
+Símile|Comparação que mantém o "como"|3
+Simulacro|Cópia que finge ser real|2
+Sinédoque|Pedir o teto e querer a casa|3
+Sinestesia|Ouvir cores, ver sons|2
+Singelo|Simples e bonito|1
+Sinônimo|Lábaro, em relação a estandarte|1
+Sintaxe|O lugar de cada termo na frase|1
+Sinecura|Emprego que não dá trabalho|2
+Siso|Dente do juízo|1
+Soberba|Pecado de Lúcifer|1
+Sóbrio|O motorista da rodada|1
+Sôfrego|Come sem mastigar|2
+Soçobrar|Naufragar|2
+Solerte|Esperto, diligente|3
+Solecismo|Erro de sintaxe|3
+Solícito|Pronto para ajudar|1
+Sonso|Finge que não sabe|1
+Sorna|Preguiça, lentidão|3
+Sovina|Mão de vaca|1
+Suave|Como a noite de Fitzgerald|2
+Sucinto|Resumido, breve|1
+Súcia|Turma de má fama|3
+Sucumbir|Ceder à força ou à tentação|1
+Sufixo|Vem no fim da palavra|1
+Suntuoso|Palácio em cada detalhe|1
+Supérfluo|Primeiro corte do orçamento|1
+Súplica|Pedido de joelhos|1
+Sutil|Percebe-se, mas por pouco|1
+Tacanho|De visão curta e mão fechada|2
+Tanger|Tocar o sino ou o gado|2
+Tarja|Faixa preta do remédio|1
+Tautologia|Dizer o mesmo com outras palavras|2
+Teima|Insiste, mesmo sem razão|1
+Temerário|Arriscado além da conta|2
+Tenro|Macio como broto|2
+Tépido|Nem quente, nem frio|2
+Tertúlia|Reunião literária entre amigos|2
+Tese|Vem antes da antítese|1
+Tétrico|De dar calafrios|2
+Tez|Pele do rosto|2
+Tíbio|Morno, sem convicção|2
+Til|Onda sobre o não|1
+Títere|Boneco manipulado por fios|2
+Titubear|Vacilar na resposta|1
+Tônica|Sílaba forte, ou par do gim|1
+Topônimo|Pindamonhangaba é um|2
+Toada|Cantiga simples do sertão|2
+Tolo|Olha o dedo quando lhe apontam a lua|1
+Torpor|Dormência depois do almoço|2
+Torvo|De olhar terrível|3
+Tosar|Cortar o pelo da ovelha|1
+Traquejo|Prática que vem com o tempo|2
+Tresloucado|Fora do juízo|2
+Trêfego|Irrequieto e astuto|3
+Trivial|Arroz com feijão|1
+Trocadilho|Piada que pede desculpas|1
+Tropo|Figura de sentido, na retórica|3
+Tugúrio|Casebre, cabana|3
+Túmido|Inchado|3
+Tunante|Vadio trapaceiro|3
+Turba|Multidão em desordem|2
+Turíbulo|Balança o incenso na missa|2
+Ufanismo|Orgulho exagerado da pátria|1
+Ultraje|Ofensa grave, a rigor na banda|1
+Úmbrio|Natural da região de Assis|3
+Ungir|Untar com óleo sagrado|2
+Unção|Fervor, ou último sacramento|2
+Uníssono|Todos na mesma nota|1
+Urbe|A cidade, em latim aportuguesado|2
+Usual|De todo dia|1
+Utente|Quem faz uso, em Portugal|3
+Vacante|Cargo sem ocupante|2
+Vagar|Andar sem rumo|1
+Vaidade|Tudo é isso, diz o Eclesiastes|1
+Valhacouto|Esconderijo de bandidos|3
+Vândalo|Povo que saqueou Roma|1
+Vanglória|Orgulho sem motivo|2
+Vaticínio|Previsão de profeta|2
+Veleidade|Vontade passageira|2
+Vendeta|Vingança de família corsa|2
+Vênia|Licença pedida no tribunal|2
+Verborrágico|Fala sem parar|1
+Verdugo|Carrasco|2
+Vereda|Caminho estreito do grande sertão|1
+Vergel|Pomar, jardim|3
+Vernáculo|A língua da terra|2
+Verossímil|Parece verdade|1
+Vesgo|Cada olho para um lado|1
+Véspera|Dia 24, para o Natal|1
+Vetor|Tem direção e sentido, ou mosquito|2
+Vexame|Vergonha em público|1
+Viandante|Viajante a pé|2
+Viés|Tendência, ou corte em diagonal|1
+Vigília|Noite sem dormir de propósito|1
+Vilania|Ação de malvado|1
+Vilipêndio|Desprezo ofensivo|2
+Vindima|Colheita da uva|2
+Vírgula|Pausa que muda o sentido|1
+Viscoso|Grudento como lesma|1
+Visgo|Cola natural de prender pássaro|2
+Vítreo|Olhar sem vida, transparente|2
+Vitupério|Insulto violento|3
+Vizinho|Dono da grama mais verde|1
+Vocativo|Chama: "Ó, de casa!"|2
+Vogal|Cinco letras, mais sons|1
+Volição|Ato da vontade|3
+Volúpia|Prazer dos sentidos|2
+Vulgo|O povo, ou o apelido na polícia|2
+Vulto|Sombra que passa, ou figura histórica|2
+Xeque|Ameaça ao rei|1
+Xenofobia|Aversão ao estrangeiro|1
+Zéfiro|Vento suave do oeste|3
+Zênite|Ponto do céu sobre a cabeça|2
+Zanga|Raiva pequena|1
+Zeugma|Omite o verbo já dito|3
+Zumbir|Fazer como o mosquito às três da manhã|1
+Álibi|Prova de que estava em outro lugar|1
+Idem|O mesmo, em latim|1
+Ergo|Logo, no cogito de Descartes|2
+Cogito|Penso, no latim de Descartes|2
+Ibidem|Na mesma obra, em nota de rodapé|2
+Sic|Estava errado assim no original|2
+Vide|Veja, em latim|1
+Apud|Citado por outro, em latim|2
+Quid|O xis da questão, em latim|3
+Grátis|De favor, em latim e no cartaz|1
+Campus|Latim para o terreno da universidade|1
+Habitat|Onde vive a espécie, em latim|1
+Alter|Outro, antes de ego|1
+Ego|O eu de Freud, em latim|1
+Vox|Voz do povo, em latim|1
+Lato|Sensu amplo, no latim da pós|2
+Status|Posição social, em latim|1
+Bônus|Bom em latim, melhor no salário|1
+Ônus|Peso; o da prova é de quem acusa|1
+Persona|Máscara do ator romano|2
+Mea|Culpa de quem bate no peito|1
+Carpe|Aproveite, antes de diem|1
+Curriculum|Vitae de quem procura emprego|1
+Data|Vênia de advogado, dia de calendário|2
+Déficit|Falta, em latim de economista|1
+Superávit|Sobra, em latim de economista|1
+Réu|Ocupa o banco menos desejado|1
+Ônibus|"Para todos", em latim|2
+Agenda|"O que deve ser feito", em latim|1
+Pari|Anda junto com passu, em latim|2
+Verbete|Morador do dicionário|1
+Glossário|Dicionário no fim do livro|1
+Hífen|Separa e une guarda e chuva|1
+Cedilha|Rabicho do cê|1
+Aspas|Cercam a palavra alheia|1
+Sujeito|Quem pratica a ação, oculto ou não|1
+Verbo|No princípio era ele|1
+Predicado|O que se diz do sujeito|1
+Artigo|Pode ser definido, de lei ou de jornal|1
+Numeral|Dois, para o gramático|1
+Pronome|Está no lugar do substantivo|1
+Próclise|"Me dá um cigarro", de Oswald|2
+Ênclise|"Dá-me um cigarro", diz a gramática|2
+Mesóclise|Encaixa o pronome no meio do futuro|2
+Oxítona|"Café", pela última sílaba|1
+Dígrafo|Duas letras, um som só, como em "ninho"|2
+Coesão|Costura do texto|2
+Regência|Exige que se assista ao filme|2
+Radical|Raiz da palavra, ou esporte de risco|1
+Afixo|Prefixo ou sufixo|2
+Gíria|Envelhece mais rápido que a moda|1
+Bordão|Frase de humorista, ou cajado|1
+Jura|Promessa de amor|1
+Provérbio|Sabedoria popular em uma linha|1
+Ditado|Prova de ortografia da escola|1
+Verso|O outro lado da folha|1
+Aférese|Fez "está" virar "tá"|3
+Síncope|Perda de som no meio da palavra|3
+Assonância|Repetição de vogais no verso|2
+Aliteração|O rato roeu a roupa do rei|1
+Catacrese|Pé da mesa e braço da cadeira|2
+Solilóquio|Conversa consigo mesmo|2
+Mnemônico|Truque para lembrar|2
+Trava|Língua que tropeça em três tigres|1
+Sigla|ONU ou CPF|1
+Hieróglifo|Escrita que Champollion decifrou|1
+Runa|Letra viking|2
+Exegese|Interpretação minuciosa do texto|2
+Digressão|Desvio do assunto principal|2
+Errata|Pede desculpas pelos erros do livro|1
+Glifo|Desenho de cada letra|2
+Vocábulo|Unidade de dicionário|1
+Poliglota|Pede café em cinco línguas|1
+Lábil|Instável, que escorrega|3
+Lúcido|Pensa com clareza|1
+Tirano|Governa sem ouvir ninguém|1
+Leso|Abobalhado, no Norte e no Nordeste|3
+Arenga|Discurso longo e cansativo|2
+Arengar|Discursar até cansar|2
+Ralhar|Repreender em voz alta|2
+Enlear|Prender com laços|2
+Aviltar|Rebaixar, humilhar|2
+Arrostar|Encarar o perigo|3
+Olvidar|Esquecer, com elegância|2
+Encetar|Começar, dar início|2
+Anelar|Desejar muito, ou dedo da aliança|2
+Fruir|Desfrutar|2
+Aturdir|Atordoar|2
+Adular|Puxar o saco|1
+Lograr|Conseguir, ou passar a perna|2
+Esboroar|Desfazer em pó|3
+Espoliar|Tomar os bens de alguém|2
+Exortar|Animar com discurso|2
+Imiscuir|Meter-se onde não foi chamado|2
+Perscrutar|Examinar a fundo|2
+Pernoitar|Dormir fora de casa|1
+Rezingar|Resmungar de mau humor|3
+Escandir|Contar as sílabas do verso|2
+Asseverar|Afirmar com certeza|2
+Obliterar|Apagar por completo|2
+Obstar|Impedir, criar embaraço|2
+Oscilar|Fazer como o pêndulo|1
+Ulular|Uivar, como o óbvio de Nelson|2
+Vituperar|Insultar com violência|2
+Aquiescer|Concordar, consentir|2
+Amainar|Diminuir, como a tempestade|2
+Tolher|Impedir os movimentos|2

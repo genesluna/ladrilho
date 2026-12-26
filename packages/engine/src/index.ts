@@ -1,6 +1,6 @@
 /**
- * Motor de cruzadas diretas: monta a grade a partir de uma lista de palavras.
- * Não conhece servidor, tela nem banco de dados.
+ * Motor de cruzadas diretas no padrão brasileiro: um retângulo inteiro, em que toda
+ * casa é letra ou dica. Não conhece servidor, tela nem banco de dados.
  */
 
 export interface Entry {
@@ -10,6 +10,8 @@ export interface Entry {
   grid: string;
   clue: string;
   theme: string;
+  /** Quanto combina com o pedido, além do tema: entra na nota da grade. */
+  fit?: number;
 }
 
 export interface Placement {
@@ -24,331 +26,408 @@ export interface Layout {
   w: number;
   h: number;
   words: Placement[];
-  /** Fração das casas que tem letra ou dica. */
-  density: number;
 }
 
-/** Candidatas de uma partida: as do tema e as curtas, que fecham os vãos. */
+/** Candidatas de uma partida: as do tema têm preferência; as demais fecham a grade. */
 export interface Deal {
   main: Entry[];
   filler: Entry[];
 }
 
-const FREE = 0;
-/** Casa que não pode virar letra: leva dica ou encerra uma palavra. */
-const STOP = 1;
-const A = 0;
-const D = 1;
-
-interface Word {
-  entry: Entry;
-  main: boolean;
-  code: Uint8Array;
-}
-interface Spot {
-  word: Word;
-  dir: 0 | 1;
-  at: number;
-  score: number;
-  /** Palavras que se formam de graça no outro sentido. */
-  runs: { word: Word; at: number }[];
-}
-interface Placed {
-  word: Word;
-  dir: 0 | 1;
-  at: number;
-}
-interface Lexicon {
-  all: Word[];
-  byLetter: { word: Word; k: number }[][];
-  byGrid: Map<string, Word>;
-}
-
-function lexicon(deal: Deal, max: number): Lexicon {
-  const all: Word[] = [];
-  const byGrid = new Map<string, Word>();
-  const byLetter: Lexicon['byLetter'] = Array.from({ length: 91 }, () => []);
-  for (const [main, list] of [[true, deal.main], [false, deal.filler]] as const)
-    for (const entry of list) {
-      if (entry.grid.length < 2 || entry.grid.length > max || byGrid.has(entry.grid)) continue;
-      const word: Word = { entry, main, code: Uint8Array.from(entry.grid, (c) => c.charCodeAt(0)) };
-      all.push(word);
-      byGrid.set(entry.grid, word);
-      word.code.forEach((c, k) => byLetter[c].push({ word, k }));
-    }
-  return { all, byLetter, byGrid };
-}
-
-/**
- * Grade de cruzadas diretas. Cada palavra tem sua dica na casa imediatamente antes
- * da primeira letra; por geometria, uma casa de dica serve a no máximo duas palavras
- * (uma para a direita, outra para baixo). Palavras paralelas podem se encostar,
- * desde que toda sequência formada também esteja no léxico.
- */
-class Draft {
-  readonly grid: Uint8Array;
-  /** Bit 1: letra já tem palavra horizontal; bit 2: vertical. */
-  readonly used: Uint8Array;
-  readonly placed: Placed[] = [];
-  private readonly taken = new Set<Word>();
-  crossings = 0;
-
-  constructor(
-    readonly w: number,
-    readonly h: number,
-    private readonly lex: Lexicon,
-  ) {
-    this.grid = new Uint8Array(w * h);
-    this.used = new Uint8Array(w * h);
-  }
-
-  private inside(at: number, dir: 0 | 1, len: number) {
-    const c = at % this.w;
-    const r = (at / this.w) | 0;
-    return dir === A ? c >= 1 && c + len <= this.w : r >= 1 && r + len <= this.h;
-  }
-
-  try(word: Word, dir: 0 | 1, at: number, rnd: () => number): Spot | null {
-    const { grid, used, w } = this;
-    const n = word.code.length;
-    if (this.taken.has(word) || !this.inside(at, dir, n)) return null;
-    const step = dir === A ? 1 : w;
-    const side = dir === A ? w : 1;
-    const bit = dir === A ? 1 : 2;
-    if (grid[at - step] > STOP) return null;
-    const end = at + step * n;
-    const last = dir === A ? (at % w) + n === w : end >= grid.length;
-    if (!last && grid[end] > STOP) return null;
-
-    let hits = 0;
-    let fresh = 0;
-    let runs: Spot['runs'] | null = null;
-    for (let k = 0, i = at; k < n; k++, i += step) {
-      const g = grid[i];
-      if (g === word.code[k]) {
-        if (used[i] & bit) return null;
-        hits++;
-        continue;
-      }
-      if (g !== FREE) return null;
-      fresh++;
-      const run = this.run(i, side, word.code[k], dir);
-      if (run === false) return null;
-      if (run) {
-        if (run.word === word || runs?.some((r) => r.word === run.word)) return null;
-        (runs ??= []).push(run);
-      }
-    }
-    if (!fresh) return null;
-    const waste = (grid[at - step] === FREE ? 1 : 0) + (!last && grid[end] === FREE ? 1.4 : 0);
-    const score =
-      hits * 7 + (runs?.length ?? 0) * 12 + fresh * 0.9 + (word.main ? 9 : 0) + (n === 2 ? -6 : n > 3 ? 4 : 0) - waste * 2.5 + rnd() * 6;
-    return { word, dir, at, score, runs: runs ?? [] };
-  }
-
-  /** A sequência que surgiria no outro sentido: nenhuma, uma palavra válida, ou proibida. */
-  private run(i: number, side: number, code: number, dir: 0 | 1): { word: Word; at: number } | null | false {
-    const { grid, used, w } = this;
-    const col = i % w;
-    // Limites da linha (sentido horizontal) para não dar a volta na grade.
-    const lo = side === 1 ? i - col : col;
-    const hi = side === 1 ? i - col + w - 1 : grid.length - w + col;
-    let a = i;
-    let b = i;
-    while (a - side >= lo && grid[a - side] > STOP) a -= side;
-    while (b + side <= hi && grid[b + side] > STOP) b += side;
-    if (a === b) return null;
-    if (a - side < lo) return false; // sem casa para a dica
-    const bit = dir === A ? 2 : 1;
-    let text = '';
-    for (let j = a; j <= b; j += side) {
-      if (j !== i && used[j] & bit) return false;
-      text += String.fromCharCode(j === i ? code : grid[j]);
-    }
-    const word = this.lex.byGrid.get(text);
-    return word && !this.taken.has(word) ? { word, at: a } : false;
-  }
-
-  put(spot: Spot) {
-    this.write(spot.word, spot.dir, spot.at);
-    for (const r of spot.runs) this.write(r.word, spot.dir === A ? D : A, r.at);
-  }
-
-  write(word: Word, dir: 0 | 1, at: number) {
-    const step = dir === A ? 1 : this.w;
-    this.grid[at - step] = STOP;
-    word.code.forEach((c, k) => {
-      const i = at + step * k;
-      if (this.used[i]) this.crossings++;
-      this.grid[i] = c;
-      this.used[i] |= dir === A ? 1 : 2;
-    });
-    const end = at + step * word.code.length;
-    const last = dir === A ? (at % this.w) + word.code.length === this.w : end >= this.grid.length;
-    if (!last) this.grid[end] = STOP;
-    this.taken.add(word);
-    this.placed.push({ word, dir, at });
-  }
-
-  /** Melhor jogada que cruza alguma letra já posta. */
-  best(rnd: () => number): Spot | null {
-    let top: Spot | null = null;
-    for (let i = 0; i < this.grid.length; i++) {
-      const g = this.grid[i];
-      if (g <= STOP || this.used[i] === 3) continue;
-      const dir = this.used[i] & 1 ? D : A;
-      const step = dir === A ? 1 : this.w;
-      for (const { word, k } of this.lex.byLetter[g]) {
-        const spot = this.try(word, dir, i - k * step, rnd);
-        if (spot && (!top || spot.score > top.score)) top = spot;
-      }
-    }
-    return top;
-  }
-
-  fill(rnd: () => number): this {
-    for (let spot = this.best(rnd); spot; spot = this.best(rnd)) this.put(spot);
-    return this;
-  }
-
-  score(): number {
-    const n = this.placed.length;
-    const own = this.placed.filter((p) => p.word.main).length / n;
-    const tiny = this.placed.filter((p) => p.word.code.length === 2).length / n;
-    return this.density() * 100 + own * 30 - tiny * 30 + (this.crossings / this.placed.length) * 5;
-  }
-
-  /**
-   * Cópia sem as palavras que passam por um trecho da grade. O que sobra continua
-   * válido: sequências que ficariam sem dica também caem, e só o maior pedaço
-   * conectado permanece.
-   */
-  without(x0: number, y0: number, x1: number, y1: number): Draft | null {
-    const { w, h } = this;
-    const cells = (p: Placed) => Array.from(p.word.code, (_, k) => p.at + k * (p.dir === A ? 1 : w));
-    let keep = this.placed.filter((p) => !cells(p).some((i) => i % w >= x0 && i % w <= x1 && ((i / w) | 0) >= y0 && ((i / w) | 0) <= y1));
-    for (;;) {
-      const owner = new Map<number, Placed[]>();
-      for (const p of keep) for (const i of cells(p)) owner.set(i, [...(owner.get(i) ?? []), p]);
-      const loose = keep.find((p) =>
-        cells(p).some((i) => {
-          if (owner.get(i)!.length > 1) return false;
-          const side = p.dir === A ? w : 1;
-          const c = i % w;
-          return (
-            ((p.dir === A ? i - w >= 0 : c > 0) && owner.has(i - side)) || ((p.dir === A ? i + w < w * h : c < w - 1) && owner.has(i + side))
-          );
-        }),
-      );
-      if (loose) {
-        keep = keep.filter((p) => p !== loose);
-        continue;
-      }
-      const groups: Placed[][] = [];
-      const seen = new Set<Placed>();
-      for (const p of keep) {
-        if (seen.has(p)) continue;
-        const group = [p];
-        seen.add(p);
-        for (const q of group) for (const i of cells(q)) for (const o of owner.get(i)!) if (!seen.has(o)) seen.add(o), group.push(o);
-        groups.push(group);
-      }
-      const main = groups.sort((a, b) => b.length - a.length)[0];
-      if (!main) return null;
-      if (main.length < keep.length) {
-        keep = main;
-        continue;
-      }
-      const next = new Draft(w, h, this.lex);
-      for (const p of keep) next.write(p.word, p.dir, p.at);
-      return next;
-    }
-  }
-
-  /** Quanto da área virou jogo: letras e casas de dica. */
-  density(): number {
-    const live = new Set<number>();
-    this.grid.forEach((g, i) => g > STOP && live.add(i));
-    for (const p of this.placed) live.add(p.at - (p.dir === A ? 1 : this.w));
-    return live.size / this.grid.length;
-  }
-}
-
 export interface Options {
   w: number;
   h: number;
-  /** Grades começadas do zero; a melhor segue para o refinamento. */
-  attempts?: number;
-  /** Quantas vezes um trecho é desmontado e remontado em busca de mais densidade. */
-  refine?: number;
+  /** Grades parciais mantidas em paralelo: mais largura, grade melhor e mais lenta. */
+  beam?: number;
+  /** Uma tentativa fecha em cerca de dois terços das vezes; cada nova tentativa é um pouco mais larga. */
+  tries?: number;
+}
+
+/** Onde fica a dica de uma palavra: antes da primeira letra ou, na borda, dobrando a esquina. */
+export function clueSpot({ dir, row, col }: Pick<Placement, 'dir' | 'row' | 'col'>): { row: number; col: number } {
+  const left = dir === 'A' ? col > 0 : row === 0;
+  return left ? { row, col: col - 1 } : { row: row - 1, col };
+}
+
+// ---------- léxico ----------
+
+/** Árvore de prefixos em vetores planos. O nó 0 quer dizer "nenhuma sequência aberta"; o 1 é a raiz. */
+interface Lexicon {
+  words: { entry: Entry; main: boolean; value: number }[];
+  child: Int32Array;
+  mask: Int32Array;
+  depth: Uint8Array;
+  /** Palavra que termina no nó, ou -1. */
+  end: Int32Array;
+  /** Letras que faltam, no mínimo, para fechar alguma palavra. */
+  least: Uint8Array;
+  /** Folga de cada nó conforme o espaço que resta: log de quantas palavras ainda cabem. */
+  room: Float32Array;
+  span: number;
+}
+
+const ROOT = 1;
+/** Quanto uma palavra do tema vale a mais, na nota e na folga. Calibrado com `bench`. */
+const THEME_BONUS = 9;
+const THEME_WEIGHT = 30;
+/** Filhas de cada grade que seguem adiante. Com mais que isso, uma só família toma o feixe e todas morrem juntas. */
+const KIDS = 2;
+
+function lexicon(deal: Deal, span: number, rnd: () => number): Lexicon {
+  const words: Lexicon['words'] = [];
+  const seen = new Set<string>();
+  for (const [main, list] of [[true, deal.main], [false, deal.filler]] as const)
+    for (const entry of list) {
+      const n = entry.grid.length;
+      if (n < 2 || n > span || seen.has(entry.grid)) continue;
+      seen.add(entry.grid);
+      // Palavra longa e do tema vale mais; o sorteio faz cada partida puxar para um lado.
+      words.push({ entry, main, value: Math.min(n, 9) * 0.9 - (n === 2 ? 3 : n === 3 ? 0.8 : 0) + (main ? THEME_BONUS + n * 0.25 : 0) + (entry.fit ?? 0) + rnd() * 3 });
+    }
+  const size = words.reduce((s, x) => s + x.entry.grid.length, 2);
+  const child = new Int32Array(size * 26);
+  const mask = new Int32Array(size);
+  const depth = new Uint8Array(size);
+  const end = new Int32Array(size).fill(-1);
+  let nodes = 2;
+  words.forEach(({ entry }, id) => {
+    let n = ROOT;
+    for (let k = 0; k < entry.grid.length; k++) {
+      const c = entry.grid.charCodeAt(k) - 65;
+      if (!child[n * 26 + c]) {
+        child[n * 26 + c] = nodes;
+        mask[n] |= 1 << c;
+        depth[nodes] = depth[n] + 1;
+        nodes++;
+      }
+      n = child[n * 26 + c];
+    }
+    end[n] = id;
+  });
+  const least = new Uint8Array(size).fill(99);
+  const cols = span + 1;
+  const room = new Float32Array(size * cols);
+  // Filhos sempre têm número maior que o pai: de trás para a frente, basta uma passada.
+  for (let n = nodes - 1; n >= ROOT; n--) {
+    if (end[n] >= 0) {
+      least[n] = 0;
+      for (let k = 0; k < cols; k++) room[n * cols + k] += words[end[n]].main ? THEME_WEIGHT : 1;
+    }
+    for (let c = 0; c < 26; c++) {
+      const m = child[n * 26 + c];
+      if (!m) continue;
+      least[n] = Math.min(least[n], least[m] + 1);
+      for (let k = 1; k < cols; k++) room[n * cols + k] += room[m * cols + k - 1];
+    }
+  }
+  for (let i = 0; i < room.length; i++) room[i] = Math.log1p(room[i]);
+  return { words, child, mask, depth, end, least, room, span };
+}
+
+// ---------- busca ----------
+
+/** A sequência vertical desta coluna precisa passar de uma letra. */
+const MUST = 1;
+/** A casa de dica logo acima ainda não serve a ninguém. */
+const NEED = 2;
+const HASH = 26;
+
+/** Grades parciais em colunas de dados. Cada uma guarda só a fronteira; o resto se refaz pelos pais. */
+class Beam {
+  n = 0;
+  readonly v: Int32Array;
+  readonly f: Uint8Array;
+  readonly h: Int32Array;
+  readonly base: Float64Array;
+  readonly slack: Float64Array;
+  readonly hash: Int32Array;
+  readonly last: Int32Array;
+  constructor(readonly size: number, w: number) {
+    this.v = new Int32Array(size * w);
+    this.f = new Uint8Array(size * w);
+    this.h = new Int32Array(size);
+    this.base = new Float64Array(size);
+    this.slack = new Float64Array(size);
+    this.hash = new Int32Array(size);
+    this.last = new Int32Array(size);
+  }
+}
+
+const mix = (col: number, v: number, f: number) => {
+  let x = Math.imul(v * 8 + f + 1, 0x9e3779b1) ^ Math.imul(col + 11, 0x85ebca6b);
+  x = Math.imul(x ^ (x >>> 15), 0xc2b2ae35);
+  return x ^ (x >>> 13);
+};
+
+interface Child {
+  parent: number;
+  ch: number;
+  v: number;
+  h: number;
+  /** Marcas da coluna atual e das duas anteriores. */
+  f0: number;
+  f1: number;
+  f2: number;
+  base: number;
+  slack: number;
+  hash: number;
+  across: number;
+  down: number;
+  rank: number;
+}
+
+/**
+ * Busca em feixe, da esquerda para a direita e de cima para baixo. Em cada casa entra
+ * uma letra ou uma dica, e só sobrevive a grade em que toda sequência aberta ainda pode
+ * virar palavra. Garantias, por construção:
+ *  - toda sequência de duas ou mais letras é uma palavra do léxico, sem repetição;
+ *  - toda letra pertence a alguma palavra;
+ *  - toda casa de dica serve a uma ou duas palavras, uma por saída (direita e baixo).
+ * Na borda não há casa antes da palavra, e a dica dobra a esquina. Por isso, como nas
+ * revistas, a primeira linha alterna dica e letra (cada letra desce) e a primeira
+ * coluna também (cada letra segue para a direita). O canto é sempre dica.
+ * A cada casa devolve o controle, para o servidor atender outras mesas enquanto isso.
+ */
+function* search(deal: Deal, w: number, h: number, size: number, rnd: () => number): Generator<void, Layout | null> {
+  const lex = lexicon(deal, Math.max(w, h), rnd);
+  const { child, mask, depth, end, least, room, words } = lex;
+  const cols = lex.span + 1;
+  let now = new Beam(size, w);
+  let next = new Beam(size, w);
+  now.n = 1;
+  const parents: Int32Array[] = [];
+  const letters: Uint8Array[] = [];
+  // Palavras de cada grade, em lista encadeada partilhada entre irmãs.
+  const chain: number[] = [-1];
+  const link: number[] = [-1];
+  const has = (at: number, word: number) => {
+    for (let k = at; k > 0; k = link[k]) if (chain[k] === word) return true;
+    return false;
+  };
+
+  let pool: Child[] = [];
+  for (let cell = 0; cell < w * h; cell++) {
+    const r = (cell / w) | 0;
+    const c = cell % w;
+    const below = h - 1 - r;
+    const right = w - 1 - c;
+    pool = [];
+    for (let s = 0; s < now.n; s++) {
+      const at = s * w;
+      const v = now.v[at + c];
+      const f = now.f[at + c];
+      const hn = c ? now.h[s] : 0;
+      const hd = depth[hn];
+      const p1 = c > 0 ? now.f[at + c - 1] : 0;
+      const p2 = c > 1 ? now.f[at + c - 2] : 0;
+      const oldSlack = now.slack[s] - (v ? room[v * cols + below + 1] : 0) - (hn ? room[hn * cols + right + 1] : 0);
+
+      const push = (ch: number, nv: number, nh: number, f0: number, f1: number, f2: number, across: number, down: number, cost: number) => {
+        if (across >= 0 && (across === down || has(now.last[s], across))) return;
+        if (down >= 0 && has(now.last[s], down)) return;
+        // Olha uma casa à frente: ela ainda aceita dica ou letra?
+        if (right) {
+          const v1 = now.v[at + c + 1];
+          const g = now.f[at + c + 1];
+          const d1 = depth[v1];
+          const hash = (d1 >= 2 ? end[v1] >= 0 : !(d1 ? g & MUST : g & NEED)) && (depth[nh] < 2 ? !nh || (c > 0 && (depth[nv] >= 2 || below > 0)) : end[nh] >= 0);
+          const letter = !(r === 0 && nh) && (mask[v1 || ROOT] & mask[nh || ROOT]) !== 0;
+          if (!hash && !letter) return;
+        }
+        const base = now.base[s] + (across >= 0 ? words[across].value : 0) + (down >= 0 ? words[down].value : 0) - cost;
+        const slack = oldSlack + (nv && below ? room[nv * cols + below] : 0) + (nh && right ? room[nh * cols + right] : 0);
+        let hash = now.hash[s] ^ mix(c, v, f) ^ mix(c, nv, f0) ^ mix(97, now.h[s], 0) ^ mix(97, nh, 0);
+        if (c > 0) hash ^= mix(c - 1, now.v[at + c - 1], p1) ^ mix(c - 1, now.v[at + c - 1], f1);
+        if (c > 1) hash ^= mix(c - 2, now.v[at + c - 2], p2) ^ mix(c - 2, now.v[at + c - 2], f2);
+        pool.push({ parent: s, ch, v: nv, h: nh, f0, f1, f2, base, slack, hash, across, down, rank: base + slack * 0.75 + rnd() * 0.6 });
+      };
+
+      /** Fecha a horizontal cuja última letra está na coluna `e`; devolve as marcas novas de e e e-1, ou null. */
+      const single = (e: number, fe: number, fPrev: number, vNode: number): [number, number] | null => {
+        if (!e) return null;
+        if (depth[vNode] < 2) {
+          // Sozinha na horizontal: tem que virar palavra na vertical.
+          if (!below || least[vNode] > below) return null;
+          fe |= MUST;
+        }
+        if (r > 0) {
+          if (below < (e > 1 ? 2 : 1)) return null;
+          fPrev |= NEED;
+        }
+        return [fe, fPrev];
+      };
+
+      // Dica nesta casa.
+      dica: {
+        let down = -1;
+        const vd = depth[v];
+        if (vd >= 2) {
+          if ((down = end[v]) < 0) break dica;
+        } else if (vd === 1 ? f & MUST : f & NEED) break dica;
+        let across = -1;
+        let f1 = p1;
+        let f2 = p2;
+        if (hd >= 2) {
+          if ((across = end[hn]) < 0) break dica;
+        } else if (hd === 1) {
+          const out = single(c - 1, p1, p2, now.v[at + c - 1]);
+          if (!out) break dica;
+          [f1, f2] = out;
+        } else if (c) {
+          if (below < (c > 1 ? 2 : 1)) break dica;
+          f1 |= NEED;
+        }
+        if (!right && below < 2) break dica;
+        push(HASH, 0, 0, right ? 0 : NEED, f1, f2, across, down, 2.4);
+      }
+
+      // Letra nesta casa, respeitando a alternância das bordas.
+      if (!cell || (r === 0 && hd) || (c === 0 && v) || (f & NEED && c && !below)) continue;
+      let options = mask[v || ROOT] & mask[hn || ROOT];
+      while (options) {
+        const bit = options & -options;
+        options ^= bit;
+        const ch = 31 - Math.clz32(bit);
+        const nv = child[(v || ROOT) * 26 + ch];
+        const nh = child[(hn || ROOT) * 26 + ch];
+        const vd = depth[nv];
+        const nhd = depth[nh];
+        let f0 = 0;
+        let f1 = p1;
+        let f2 = p2;
+        if (vd === 1 && f & NEED && c) f0 |= MUST;
+        if ((vd >= 2 || f0 & MUST) && least[nv] > below) continue;
+        if ((nhd >= 2 || !c) && least[nh] > right) continue;
+        let across = -1;
+        if (!right) {
+          if (nhd >= 2) across = end[nh];
+          else {
+            const out = single(c, f0, f1, nv);
+            if (!out) continue;
+            [f0, f1] = out;
+          }
+        }
+        const down = !below && vd >= 2 ? end[nv] : -1;
+        push(ch, nv, right ? nh : 0, f0, f1, f2, across, down, 0);
+      }
+    }
+    if (!pool.length) return null;
+    pool.sort((a, b) => b.rank - a.rank);
+
+    // As melhores seguem, sem fronteiras repetidas e sem uma só família tomar o feixe.
+    const seen = new Set<number>();
+    const kids = new Uint8Array(now.n);
+    const from = new Int32Array(size);
+    const put = new Uint8Array(size);
+    let n = 0;
+    for (const x of pool) {
+      if (n === size) break;
+      if (seen.has(x.hash) || kids[x.parent] >= KIDS) continue;
+      seen.add(x.hash);
+      kids[x.parent]++;
+      const src = x.parent * w;
+      const dst = n * w;
+      next.v.set(now.v.subarray(src, src + w), dst);
+      next.f.set(now.f.subarray(src, src + w), dst);
+      next.v[dst + c] = x.v;
+      next.f[dst + c] = x.f0;
+      if (c > 0) next.f[dst + c - 1] = x.f1;
+      if (c > 1) next.f[dst + c - 2] = x.f2;
+      next.h[n] = x.h;
+      next.base[n] = x.base;
+      next.slack[n] = x.slack;
+      next.hash[n] = x.hash;
+      let last = now.last[x.parent];
+      for (const word of [x.across, x.down])
+        if (word >= 0) {
+          chain.push(word);
+          link.push(last);
+          last = chain.length - 1;
+        }
+      next.last[n] = last;
+      from[n] = x.parent;
+      put[n] = x.ch;
+      n++;
+    }
+    next.n = n;
+    parents.push(from);
+    letters.push(put);
+    [now, next] = [next, now];
+    yield;
+  }
+
+  const byGrid = new Map(words.map((x) => [x.entry.grid, x.entry]));
+  for (let s = 0; s < now.n; s++) {
+    const text = Array<string>(w * h);
+    for (let cell = w * h - 1, k = s; cell >= 0; k = parents[cell][k], cell--)
+      text[cell] = letters[cell][k] === HASH ? '#' : String.fromCharCode(65 + letters[cell][k]);
+    const layout = { w, h, words: read(text, w, h, byGrid) };
+    if (connected(layout)) return layout;
+  }
+  return null;
+}
+
+/** Lê as palavras de uma grade pronta, na ordem da leitura. */
+function read(text: string[], w: number, h: number, byGrid: Map<string, Entry>): Placement[] {
+  const out: Placement[] = [];
+  const scan = (dir: 'A' | 'D', lines: number, len: number, at: (a: number, b: number) => number) => {
+    for (let a = 0; a < lines; a++) {
+      const line = Array.from({ length: len }, (_, b) => text[at(a, b)]).join('');
+      for (const m of line.matchAll(/[A-Z]{2,}/g)) {
+        const i = at(a, m.index);
+        out.push({ entry: byGrid.get(m[0])!, dir, row: (i / w) | 0, col: i % w });
+      }
+    }
+  };
+  scan('A', h, w, (a, b) => a * w + b);
+  scan('D', w, h, (a, b) => b * w + a);
+  return out.sort((a, b) => a.row - b.row || a.col - b.col || (a.dir < b.dir ? -1 : 1));
+}
+
+/** Dá para ir de qualquer palavra a qualquer outra pelos cruzamentos? */
+function connected({ w, words }: Layout): boolean {
+  const owners = new Map<number, number[]>();
+  const cells = words.map(({ entry, dir, row, col }) => Array.from(entry.grid, (_, k) => row * w + col + k * (dir === 'A' ? 1 : w)));
+  cells.forEach((list, id) => list.forEach((i) => owners.set(i, [...(owners.get(i) ?? []), id])));
+  const seen = new Set([0]);
+  for (const id of seen) for (const i of cells[id]) for (const o of owners.get(i)!) seen.add(o);
+  return seen.size === words.length;
+}
+
+function* attempts(deal: Deal, { w, h, beam = 700, tries = 14 }: Options, rnd: () => number): Generator<void, Layout> {
+  for (let k = 0; k < tries; k++) {
+    const layout = yield* search(deal, w, h, Math.round(beam * 1.12 ** k), rnd);
+    if (layout) return layout;
+  }
+  throw new Error('Nenhuma grade possível com essas palavras');
 }
 
 export function generate(deal: Deal, opts: Options, rnd: () => number = Math.random): Layout {
-  const { w, h, attempts = 12, refine = 160 } = opts;
-  const lex = lexicon(deal, Math.max(w, h) - 1);
-  const openers = shuffle(lex.all.filter((x) => x.main && x.code.length >= 5 && x.code.length < w), rnd);
-  if (!openers.length) openers.push(...shuffle(lex.all.filter((x) => x.code.length < w), rnd));
-
-  let start: Draft | null = null;
-  for (let k = 0; k < attempts && openers.length; k++) {
-    const draft = new Draft(w, h, lex);
-    const first = draft.try(openers[k % openers.length], A, w * Math.floor(rnd() * Math.min(3, h)) + 1, rnd);
-    if (!first) continue;
-    draft.put(first);
-    draft.fill(rnd);
-    if (!start || draft.score() > start.score()) start = draft;
+  const run = attempts(deal, opts, rnd);
+  for (;;) {
+    const step = run.next();
+    if (step.done) return step.value;
   }
-  if (!start) throw new Error('Nenhuma grade possível com essas palavras');
-
-  let best: Draft = start;
-  let top = best.score();
-  for (let k = 0; k < refine; k++) {
-    const bw = 2 + Math.floor(rnd() * 3);
-    const bh = 2 + Math.floor(rnd() * 3);
-    const x = Math.floor(rnd() * (w - bw + 1));
-    const y = Math.floor(rnd() * (h - bh + 1));
-    const next: Draft | undefined = best.without(x, y, x + bw - 1, y + bh - 1)?.fill(rnd);
-    const score = next?.score() ?? 0;
-    if (next && score >= top) {
-      best = next;
-      top = score;
-    }
-  }
-  return layout(best);
 }
 
-/** Recorta bordas vazias e ordena as palavras pela leitura. */
-function layout(draft: Draft): Layout {
-  const { w } = draft;
-  const words = draft.placed
-    .map(({ word, dir, at }) => ({ entry: word.entry, dir: dir === A ? ('A' as const) : ('D' as const), row: (at / w) | 0, col: at % w }))
-    .sort((a, b) => a.row - b.row || a.col - b.col || (a.dir < b.dir ? -1 : 1));
-  const n = (p: Placement) => p.entry.grid.length - 1;
-  const r0 = Math.min(...words.map((p) => p.row - (p.dir === 'D' ? 1 : 0)));
-  const c0 = Math.min(...words.map((p) => p.col - (p.dir === 'A' ? 1 : 0)));
-  const r1 = Math.max(...words.map((p) => p.row + (p.dir === 'D' ? n(p) : 0)));
-  const c1 = Math.max(...words.map((p) => p.col + (p.dir === 'A' ? n(p) : 0)));
-  const out = { w: c1 - c0 + 1, h: r1 - r0 + 1, words: words.map((p) => ({ ...p, row: p.row - r0, col: p.col - c0 })) };
-  const live = sketch(out).flat().filter((c) => c !== ' ').length;
-  return { ...out, density: live / (out.w * out.h) };
+/** Igual a `generate`, mas cede a vez a cada poucos milissegundos para não travar o servidor. */
+export async function generateSoftly(deal: Deal, opts: Options, rnd: () => number = Math.random): Promise<Layout> {
+  const run = attempts(deal, opts, rnd);
+  for (;;) {
+    const step = run.next();
+    if (step.done) return step.value;
+    await new Promise((r) => setImmediate(r));
+  }
 }
 
-/** A grade em texto: letras, `#` para dica e espaço para casa vazia. */
-export function sketch({ w, h, words }: Pick<Layout, 'w' | 'h' | 'words'>): string[][] {
+/** A grade em texto: letras e `#` para dica. Um espaço seria uma casa vazia, que não deve existir. */
+export function sketch({ w, h, words }: Layout): string[][] {
   const rows = Array.from({ length: h }, () => Array<string>(w).fill(' '));
-  for (const { entry, dir, row, col } of words) {
-    const [dr, dc] = dir === 'D' ? [1, 0] : [0, 1];
-    rows[row - dr][col - dc] = '#';
-    [...entry.grid].forEach((c, k) => (rows[row + dr * k][col + dc * k] = c));
+  for (const p of words) {
+    const [dr, dc] = p.dir === 'D' ? [1, 0] : [0, 1];
+    const clue = clueSpot(p);
+    rows[clue.row][clue.col] = '#';
+    [...p.entry.grid].forEach((c, k) => (rows[p.row + dr * k][p.col + dc * k] = c));
   }
   return rows;
-}
-
-export function shuffle<T>(list: readonly T[], rnd: () => number): T[] {
-  const a = [...list];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(rnd() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
 }

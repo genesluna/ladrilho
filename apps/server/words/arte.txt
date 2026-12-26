@@ -1,45 +1,1111 @@
-Chiaroscuro|Drama de luz e sombra de Caravaggio
-Sfumato|Técnica que embaça os contornos da Mona Lisa
-Afresco|Pintura feita antes que o reboco seque
-Guernica|Cidade basca bombardeada na tela de Picasso
-Dadaísmo|Movimento que nasceu num cabaré e zombou da própria arte
-Duchamp|Assinou um mictório como R. Mutt
-Cubismo|Mostra todos os lados ao mesmo tempo
-Pontilhismo|Seurat fazia pixels antes dos pixels
-Haicai|Poema de dezessete sílabas
-Soneto|Dois quartetos e dois tercetos
-Oximoro|"Silêncio ensurdecedor" é um
-Metáfora|Comparação que dispensou o "como"
-Ironia|Diz o contrário e espera que você perceba
-Catarse|Purificação que Aristóteles via na tragédia
-Distopia|Gênero de 1984 e de O Conto da Aia
-Epílogo|O que vem quando já acabou
-Prólogo|O que vem antes de começar
-Quixote|Fidalgo que via gigantes em moinhos
-Rocinante|Montaria magra do cavaleiro da Mancha
-Ulisses|Levou dez anos para voltar a Ítaca, ou um dia em Dublin
-Penélope|Desfazia à noite o que tecia de dia
-Samsa|Gregor que acordou inseto
-Macondo|Aldeia dos cem anos de solidão
-Borges|Argentino que imaginou o paraíso como biblioteca
-Aleph|Ponto que contém todos os pontos, num porão de Buenos Aires
-Godot|Esperam por ele até hoje
-Hamlet|Príncipe de caveira e dúvida
-Iago|Sopra o ciúme no ouvido de Otelo
-Bartleby|Escrivão que preferia não fazer
-Frankenstein|Sobrenome do criador, não da criatura
-Contraponto|Arte de fazer melodias independentes conversarem
-Fuga|Forma musical em que um tema persegue outro
-Síncope|Acento fora do lugar no samba, ou desmaio
-Noturno|Peça para piano que Chopin não reservava à noite
-Bolero|Quinze minutos de crescendo de Ravel
-Theremin|Instrumento que se toca sem tocar
-Leitmotiv|Tema que anuncia o personagem em Wagner
-Metrônomo|Marca o compasso sem nunca se emocionar
-Rosebud|Última palavra do cidadão Kane
-Hitchcock|Fazia pontas nos próprios filmes de suspense
-Kubrick|Dirigiu uma odisseia, um hotel e uma laranja
-Kurosawa|Diretor dos sete samurais
-Plágio|Homenagem sem aspas
-Mecenas|Rico que paga a conta do artista
-Vernissage|Abertura de exposição em que pouco se olham os quadros
+Chiaroscuro|Drama de luz e sombra de Caravaggio|2
+Sfumato|Técnica que embaça os contornos da Mona Lisa|2
+Afresco|Pintura feita antes que o reboco seque|1
+Guernica|Cidade basca bombardeada na tela de Picasso|1
+Dadaísmo|Nasceu num cabaré e zombou da própria arte|2
+Duchamp|Assinou um mictório como R. Mutt|2
+Cubismo|Mostra todos os lados ao mesmo tempo|2
+Pontilhismo|Seurat fazia pixels antes dos pixels|2
+Haicai|Poema de dezessete sílabas|1
+Soneto|Dois quartetos e dois tercetos|1
+Oximoro|"Silêncio ensurdecedor" é um|2
+Metáfora|Comparação que dispensou o "como"|1
+Ironia|Diz o contrário e espera que você perceba|1
+Catarse|Purificação que Aristóteles via na tragédia|2
+Distopia|Gênero de 1984 e de O Conto da Aia|1
+Epílogo|O que vem quando já acabou|1
+Prólogo|O que vem antes de começar|1
+Quixote|Fidalgo que via gigantes em moinhos|1
+Rocinante|Montaria magra do cavaleiro da Mancha|2
+Ulisses|Levou dez anos para voltar a Ítaca|1
+Penélope|Desfazia à noite o que tecia de dia|1
+Samsa|Gregor que acordou inseto|2
+Macondo|Aldeia dos cem anos de solidão|2
+Borges|Argentino que via o paraíso como biblioteca|2
+Aleph|Ponto de Borges que contém todos os pontos|2
+Godot|Esperam por ele até hoje|1
+Hamlet|Príncipe de caveira e dúvida|1
+Iago|Sopra o ciúme no ouvido de Otelo|2
+Bartleby|Escrivão que preferia não fazer|3
+Frankenstein|Sobrenome do criador, não da criatura|1
+Contraponto|Melodias independentes que conversam|2
+Fuga|Forma musical em que um tema persegue outro|2
+Síncope|Acento fora do lugar no samba, ou desmaio|2
+Noturno|Peça que Chopin não reservava à madrugada|2
+Bolero|Quinze minutos de crescendo de Ravel|1
+Theremin|Instrumento que se toca sem tocar|3
+Leitmotiv|Tema que anuncia o personagem em Wagner|3
+Metrônomo|Marca o compasso sem nunca se emocionar|1
+Rosebud|Última palavra do cidadão Kane|3
+Hitchcock|Fazia pontas nos próprios filmes de suspense|1
+Kubrick|Dirigiu uma odisseia, um hotel e uma laranja|2
+Kurosawa|Diretor dos sete samurais|2
+Plágio|Homenagem sem aspas|2
+Mecenas|Rico que paga a conta do artista|1
+Vernissage|Abertura em que pouco se olham os quadros|2
+Ode|Poema de quem veio elogiar|2
+Lira|Instrumento de Orfeu, ou moeda aposentada|1
+Musa|São nove, e nenhuma cumpre prazo|1
+Ator|Vive de ser outra pessoa|1
+Atriz|Fernanda Montenegro, por ofício|1
+Ópera|Ali se morre cantando|1
+Ária|Hora do solo para o tenor|2
+Coro|Muita gente na mesma nota|1
+Solo|Momento em que a banda espera um só|1
+Dueto|Canção a duas vozes|1
+Trio|Elétrico em Salvador, de cordas em Viena|1
+Tela|Branca, assusta o pintor|1
+Óleo|Tinta que Van Eyck dominou|1
+Giz|Material de Degas e do professor|2
+Obra|Pode ser prima|1
+Poema|Tem pés, mas não anda|2
+Poeta|Finge a dor que deveras sente, diz Pessoa|1
+Verso|Linha de quem rima, ou costas da folha|1
+Rima|Une "amor" e "dor" há séculos|1
+Prosa|Texto que ignora a métrica|1
+Conto|Narrativa curta que Tchékhov dominava|1
+Saga|Família islandesa em muitos capítulos|2
+Épico|Gênero de Homero e de Camões|1
+Mito|Prometeu, por exemplo|1
+Lenda|História que a Iara e o Boitatá dividem|1
+Fábula|Ali o bicho fala e a moral vem no fim|1
+Drama|Gênero com lenço à mão|1
+Farsa|Comédia de Ariano Suassuna, ou embuste|2
+Cena|Pedaço de um ato|1
+Ato|O pano cai no fim dele|1
+Palco|Tábuas sagradas do teatro|1
+Plateia|Paga para ficar no escuro|1
+Camarim|Sala onde o elenco vira personagem|1
+Roteiro|O filme antes do filme|1
+Trama|Fios do tecido ou do romance|1
+Enredo|Samba que conta história na avenida|1
+Clímax|Ponto alto antes do desfecho|1
+Elipse|Corte que deixa o leitor completar|2
+Sátira|Riso com alvo certo|1
+Paródia|Imitação que pisca para o original|1
+Pastiche|Imitação de estilo, sem zombaria|2
+Crônica|Gênero de Rubem Braga|1
+Ensaio|Gênero de Montaigne, ou treino da banda|1
+Romance|Livro grosso ou caso de amor|1
+Novela|Vício das nove da noite|1
+Diário|Anne Frank escreveu um|1
+Epopeia|Os Lusíadas, por gênero|1
+Elegia|Poema de luto|2
+Écloga|Poema em que pastores conversam|3
+Idílio|Amor de poema pastoril|2
+Trova|Quatro versos ao pé da janela|2
+Cordel|Folheto pendurado num barbante|1
+Repente|Improviso de viola e desafio|1
+Refrão|Parte da música que todo mundo sabe|1
+Estrofe|Grupo de versos entre dois respiros|1
+Estribilho|O que volta em toda canção|2
+Métrica|Conta sílabas de verso ou cliques de site|2
+Redondilha|Verso de cinco ou sete sílabas|2
+Alexandrino|Verso de doze sílabas|2
+Decassílabo|Verso de Os Lusíadas|2
+Terceto|Trinca de versos de Dante|2
+Dante|Desceu ao Inferno com Virgílio de guia|1
+Virgílio|Autor da Eneida, guia no Inferno|2
+Beatriz|Guia de Dante no Paraíso|2
+Homero|Cego que cantou Troia, diz a tradição|1
+Ilíada|Conta a ira de Aquiles|1
+Odisseia|Volta para casa mais longa da literatura|1
+Eneida|Epopeia de um troiano que funda linhagem|2
+Eneias|Troiano que carregou o pai nas costas|2
+Dido|Rainha de Cartago abandonada|3
+Aquiles|Herói invulnerável até o calcanhar|1
+Heitor|Príncipe troiano, ou nome de Villa-Lobos|2
+Helena|Rosto que lançou mil navios|1
+Páris|Troiano que raptou a rainha de Esparta|1
+Troia|Cidade que aceitou presente de grego|1
+Ítaca|Destino da viagem no poema de Kaváfis|2
+Circe|Feiticeira que fez da tripulação uma vara|2
+Calipso|Ninfa que segurou Ulisses por sete anos|2
+Ciclope|Polifemo, de vista única|1
+Sereia|Canto perigoso para marinheiros|1
+Cila|Monstro diante de Caríbdis|3
+Orfeu|Músico que olhou para trás|2
+Eurídice|Perdida porque o marido se virou|2
+Édipo|Decifrou a esfinge e não se decifrou|1
+Esfinge|Devora quem não acerta o enigma|1
+Jocasta|Mãe e esposa na peça de Sófocles|2
+Antígona|Enterrou o irmão contra a lei de Creonte|2
+Creonte|Tio de Antígona, rei de Tebas|3
+Tebas|Cidade grega do rei Édipo|2
+Electra|Irmã de Orestes, à espera de vingança|2
+Orestes|Matou a mãe para vingar o pai|2
+Medeia|Feiticeira de Eurípides, vingou-se de Jasão|2
+Jasão|Líder dos argonautas|2
+Argo|Navio do velocino de ouro|2
+Ícaro|Voou alto demais, e Bruegel mal mostrou|1
+Dédalo|Projetista do labirinto de Creta|2
+Ariadne|Deu o fio a Teseu|2
+Teseu|Matou o Minotauro|1
+Minotauro|Morador do labirinto|1
+Narciso|Apaixonou-se pelo próprio reflexo|1
+Eco|Ninfa que só repetia|2
+Medusa|Penteado de cobras pintado por Caravaggio|1
+Perseu|Cellini o esculpiu com a cabeça da Medusa|2
+Pégaso|Cavalo com asas|1
+Sátiro|Metade homem, metade bode, todo festa|2
+Fauno|Teve a tarde musicada por Debussy|2
+Ninfa|Divindade de bosques e fontes|1
+Apolo|Deus da lira e chefe das musas|1
+Eros|Flecheiro que os romanos chamavam Cupido|1
+Vênus|Botticelli a fez nascer numa concha|1
+Baco|Deus do vinho pintado por Caravaggio|1
+Hermes|Mensageiro de sandálias aladas|1
+Zeus|Virou touro, cisne e chuva de ouro|1
+Hera|Esposa ciumenta do Olimpo|1
+Leda|Seduzida por um cisne|2
+Europa|Princesa levada por um touro|2
+Dafne|Virou loureiro para fugir de Apolo|2
+Psique|Amada de Eros que acendeu a lâmpada|2
+Pandora|Abriu o que não devia|1
+Sísifo|Camus o imaginou feliz, rolando a pedra|1
+Tântalo|Fruta e água fugiam dele|3
+Prometeu|Roubou o fogo e pagou com o fígado|1
+Atlas|Titã que carrega o céu|1
+Clio|Musa da história|3
+Tália|Musa da comédia|3
+Erato|Musa da poesia lírica|3
+Urânia|Musa da astronomia|3
+Calíope|Musa da poesia épica|3
+Euterpe|Musa da música|3
+Terpsícore|Musa da dança|3
+Melpômene|Musa da tragédia|3
+Midas|Rei do toque que valia ouro|1
+Pigmalião|Escultor que se apaixonou pela estátua|2
+Galateia|Estátua que ganhou vida|3
+Adônis|Belo disputado por deusas|2
+Tor|Deus do martelo, em português|1
+Odin|Trocou um olho por sabedoria|2
+Loki|Trapaceiro nórdico|1
+Valquíria|Cavalga na ópera de Wagner|2
+Iracema|Virgem dos lábios de mel|1
+Peri|Goitacá apaixonado por Ceci|2
+Ceci|Amada do índio de O Guarani|2
+Capitu|Olhos de cigana oblíqua e dissimulada|1
+Bentinho|Casmurro quando jovem|1
+Escobar|Amigo sob suspeita em Dom Casmurro|2
+Brás|Defunto-autor de sobrenome Cubas|1
+Virgília|Amante de Brás Cubas|2
+Quincas|Borba, do Humanitismo|2
+Rubião|Herdeiro do filósofo Quincas Borba|3
+Bacamarte|Simão, o alienista|2
+Sofia|Tentação de Rubião|3
+Machado|Bruxo do Cosme Velho|1
+Alencar|Pai de Iracema e de Ceci|1
+Assis|Sobrenome do autor de Quincas Borba|1
+Lucíola|Cortesã de José de Alencar|2
+Aurélia|Comprou o marido em Senhora|3
+Senhora|Romance em que o marido é comprado|2
+Baleia|Cachorra que comove em Vidas Secas|1
+Fabiano|Vaqueiro de Vidas Secas|2
+Graciliano|Autor de São Bernardo|2
+Riobaldo|Jagunço que narra Grande Sertão|2
+Diadorim|Neblina de Riobaldo|2
+Rosa|Guimarães que reinventou o sertão|1
+Sagarana|Estreia de Guimarães Rosa|2
+Macabéa|Datilógrafa alagoana de Clarice|2
+Clarice|Autora de A Hora da Estrela|1
+Lispector|Fez uma barata virar metafísica|1
+Gabriela|Tem cravo e canela|1
+Nacib|Sírio de Ilhéus que contratou Gabriela|2
+Tieta|A do agreste, de Jorge Amado|1
+Vadinho|Marido morto de Dona Flor|2
+Teodoro|Segundo marido de Dona Flor|3
+Flor|Dona de dois maridos|1
+Amado|Baiano de Capitães da Areia|1
+Emília|Boneca de pano com muita opinião|1
+Narizinho|Dona da boneca Emília|1
+Pedrinho|Neto caçador do Sítio|1
+Visconde|Sábio feito de sabugo|1
+Cuca|Jacaré de cabeleira no Sítio|1
+Saci|Gorro vermelho e uma perna só|1
+Lobato|Criador do Sítio do Picapau Amarelo|1
+Macunaíma|Herói sem nenhum caráter|1
+Policarpo|Quaresma, patriota triste|1
+Isaías|Escrivão Caminha de Lima Barreto|3
+Drummond|Tinha uma pedra no meio do caminho|1
+Bandeira|Poeta que ia embora para Pasárgada|1
+Pasárgada|Lá sou amigo do rei|1
+Quintana|Eles passarão, ele passarinho|2
+Cecília|Meireles do Romanceiro da Inconfidência|2
+Vinicius|Poeta que virou parceiro de Tom|1
+Leminski|Curitibano do Catatau e dos haicais|2
+Gullar|Autor do Poema Sujo|2
+Severino|Retirante de João Cabral|1
+Cabral|João que escreveu a vida severina|1
+Auto|O da Compadecida, por gênero|2
+Chicó|Só sabe que foi assim|1
+Suassuna|Pai de João Grilo|1
+Oswald|Autor do Manifesto Antropófago|2
+Andrade|Mário, Oswald e Drummond|1
+Tarsila|Pintou o Abaporu|1
+Abaporu|Pé enorme de Tarsila|1
+Anita|Malfatti que irritou Lobato|2
+Portinari|Pintou Guerra e Paz para a ONU|1
+Volpi|Pintor das bandeirinhas|2
+Lygia|Clark dos Bichos dobráveis|2
+Oiticica|Criador dos Parangolés|2
+Parangolé|Capa de Oiticica feita para dançar|2
+Aleijadinho|Escultor dos profetas de Congonhas|1
+Profeta|Pedra-sabão em Congonhas, doze vezes|1
+Debret|Francês que retratou o Brasil de D. João|2
+Di|Cavalcanti, entre íntimos|2
+Kobra|Muralista dos painéis coloridos|2
+Hilda|Hilst da Casa do Sol|2
+Adélia|Poeta mineira de Bagagem|2
+Cora|Doceira e poeta de Goiás|2
+Coralina|Poeta da casa velha da ponte|2
+Euclides|Escreveu Os Sertões após Canudos|1
+Canudos|Guerra narrada em Os Sertões|1
+Raquel|Por ela Jacó serviu, no soneto de Camões|2
+Torto|Arado de Itamar Vieira Junior|2
+Itamar|Autor de Torto Arado|2
+Carolina|Escreveu Quarto de Despejo|2
+Conceição|Evaristo da escrevivência|2
+Moacyr|Scliar do centauro no jardim|3
+Nelson|Rodrigues das tragédias cariocas|1
+Noel|Rosa do Feitiço da Vila|2
+Rachel|Escreveu O Quinze ainda jovem|2
+Otelo|Mouro de Veneza, ou Grande ator brasileiro|1
+Lear|Rei que dividiu o reino entre as filhas|2
+Romeu|Morreu por um recado que não chegou|1
+Julieta|Tinha varanda e família difícil|1
+Ofélia|Afogada em flores por Millais|2
+Macbeth|Escocês que ouviu três bruxas|2
+Banquo|Fantasma que estraga o jantar de Macbeth|3
+Próspero|Mago da ilha em A Tempestade|3
+Ariel|Espírito do ar, ou sereia da Disney|2
+Caliban|O selvagem de A Tempestade|3
+Shylock|Queria uma libra de carne|3
+Pórcia|Advogada disfarçada de O Mercador de Veneza|3
+Puck|Duende do Sonho de uma Noite de Verão|3
+Falstaff|Gorducho fanfarrão de Shakespeare|3
+Yorick|Dono do crânio que Hamlet segura|3
+Verona|Cidade de Capuletos e Montecchios|1
+Elsinore|Castelo assombrado de Hamlet|3
+Molière|Passou mal em cena no Doente Imaginário|2
+Tartufo|Falso devoto de Molière|2
+Racine|Autor de Fedra|3
+Fedra|Apaixonou-se pelo enteado|3
+Cyrano|Nariz enorme, versos maiores ainda|2
+Roxane|Amada por trás dos versos de Cyrano|3
+Hugo|Autor de Os Miseráveis|1
+Valjean|Preso por roubar um pão|2
+Javert|Inspetor que não largava Valjean|3
+Cosette|Menina da vassoura em Os Miseráveis|2
+Quasímodo|Corcunda que tocava os sinos|1
+Esmeralda|Cigana de Notre-Dame|1
+Dantès|Conde de Monte Cristo antes da fortuna|2
+Dumas|Pai dos três mosqueteiros|1
+Athos|O mais velho dos mosqueteiros|2
+Porthos|O mais forte dos mosqueteiros|2
+Aramis|Mosqueteiro com vocação para padre|2
+Emma|Bovary, leitora de romances demais|2
+Bovary|Flaubert disse que era ele|2
+Flaubert|Perdia dias atrás da palavra exata|2
+Stendhal|Dá nome ao desmaio diante da arte|3
+Balzac|Autor da Comédia Humana, movido a café|2
+Zola|Escreveu "Eu acuso"|2
+Germinal|Romance de Zola nas minas|2
+Proust|Molhou a madeleine e lembrou de tudo|2
+Swann|Seu caminho abre a obra de Proust|3
+Camus|Autor de O Estrangeiro e de A Peste|1
+Meursault|O estrangeiro de Camus|3
+Sartre|O inferno são os outros, escreveu|1
+Beauvoir|Não se nasce mulher, escreveu|2
+Verne|Deu a volta ao mundo sem sair da mesa|2
+Nemo|Capitão do Náutilus, ou peixe perdido|1
+Fogg|Apostou uma volta ao mundo em 80 dias|2
+Rimbaud|Largou a poesia por volta dos vinte|3
+Baudelaire|Plantou As Flores do Mal|2
+Verlaine|Poeta que atirou em Rimbaud|3
+Cândido|Otimista de Voltaire|2
+Pangloss|Via o melhor dos mundos possíveis|3
+Voltaire|Autor de Cândido|2
+Kafka|Processou Josef K. sem dizer o motivo|1
+Milena|Destinatária das cartas de Kafka|3
+Goethe|Pai de Werther e de Fausto|2
+Werther|Jovem sofredor de casaco azul|2
+Fausto|Vendeu a alma em troca de saber|1
+Mann|Autor de A Montanha Mágica|2
+Hesse|Autor de Sidarta e Demian|2
+Sidarta|Romance de Hesse sobre um buscador|2
+Demian|Romance de Hesse, amigo de Sinclair|2
+Brecht|Pôs distanciamento no teatro épico|2
+Rilke|Escreveu cartas a um jovem poeta|2
+Tolstói|Autor de Guerra e Paz|1
+Karenina|Ana que se perdeu na estação de trem|2
+Dostoiévski|Autor de Crime e Castigo|1
+Raskólnikov|Estudante do machado em Crime e Castigo|2
+Sônia|Ampara Raskólnikov na Sibéria|3
+Karamázov|Irmãos do último romance de Dostoiévski|2
+Gógol|Autor de O Nariz e O Capote|2
+Capote|Agasalho de Gógol, ou autor de A Sangue Frio|2
+Púchkin|Poeta russo morto em duelo|3
+Oneguin|Eugênio de Púchkin|3
+Tchékhov|Dono da arma que precisa disparar|2
+Gaivota|Ave que dá título a peça de Tchékhov|2
+Lolita|Romance de Nabokov|1
+Nabokov|Escritor que colecionava borboletas|2
+Bulgákov|Autor de O Mestre e Margarida|3
+Ibsen|Autor de Casa de Bonecas|2
+Nora|Bateu a porta em Casa de Bonecas|3
+Cervantes|Perdeu o uso da mão esquerda em Lepanto|2
+Sancho|Escudeiro que preferia comer a duelar|1
+Dulcineia|Amada que só Quixote via|1
+Lorca|Poeta das Bodas de Sangue|2
+Yerma|Peça de Lorca sobre a esterilidade|3
+Neruda|Vinte poemas de amor e uma canção|2
+Cortázar|Autor de O Jogo da Amarelinha|2
+Amarelinha|Jogo que Cortázar pôs em romance|2
+Llosa|Vargas de A Festa do Bode|2
+Rulfo|Autor de Pedro Páramo|3
+Páramo|Pedro procurado em Comala|3
+Úrsula|Matriarca dos Buendía|2
+Buendía|Família de cem anos de solidão|2
+Aureliano|Coronel que fazia peixinhos de ouro|2
+Gabo|Apelido do pai de Macondo|2
+Mafalda|Menina argentina que odeia sopa|1
+Quino|Pai de Mafalda|2
+Camões|Salvou o manuscrito a nado, diz a lenda|1
+Adamastor|Gigante do Cabo em Os Lusíadas|2
+Inês|É tarde para ela, a de Castro|1
+Pessoa|Um só poeta, muitos nomes|1
+Caeiro|Heterônimo que guardava rebanhos|2
+Reis|Ricardo das odes, heterônimo|2
+Campos|Álvaro da Tabacaria|2
+Bernardo|Soares do Livro do Desassossego|2
+Eça|Queirós de Os Maias|1
+Maias|Família do romance de Eça|1
+Luísa|Prima do Primo Basílio|2
+Basílio|Primo sedutor de Eça|1
+Amaro|Padre do crime de Eça|2
+Saramago|Nobel que economizava pontos|1
+Blimunda|Vê por dentro no Memorial do Convento|3
+Convento|O de Mafra tem um memorial de Saramago|2
+Florbela|Espanca dos sonetos portugueses|2
+Bocage|Poeta português de fama picante|2
+Mia|Couto de Terra Sonâmbula|2
+Pepetela|Angolano de Mayombe|3
+Dickens|Autor de Oliver Twist|1
+Oliver|Twist que pediu mais mingau|2
+Scrooge|Avarento visitado por três fantasmas|2
+Austen|Autora de Orgulho e Preconceito|1
+Darcy|O orgulho, ou o preconceito, de Austen|2
+Elizabeth|A Bennet que recusou Darcy|2
+Brontë|Sobrenome de três irmãs escritoras|2
+Heathcliff|Amargurado do Morro dos Ventos Uivantes|3
+Eyre|Jane, governanta de Thornfield|2
+Woolf|Queria um teto todo seu|2
+Orlando|Vive séculos e muda de sexo em Woolf|3
+Dalloway|Foi ela mesma comprar as flores|3
+Joyce|Escreveu um dia inteiro em Dublin|2
+Bloom|Leopold que perambula por Dublin|2
+Dublin|Cidade de um só dia em Joyce|2
+Wilde|Pôs um retrato para envelhecer|2
+Dorian|Gray que não envelhecia|2
+Gray|Dorian do retrato no sótão|2
+Beckett|Fez dois homens esperarem no palco|2
+Shaw|Autor da peça que virou My Fair Lady|3
+Orwell|Vigiou 1984 desde 1949|1
+Winston|Smith que escreveu um diário em 1984|2
+Huxley|Admirável autor de mundo novo|2
+Drácula|Conde que dorme de dia|1
+Stoker|Pai de Drácula|2
+Shelley|Mary que criou o monstro no verão|2
+Jekyll|Médico cuja outra metade é Hyde|2
+Hyde|O lado ruim do doutor|2
+Stevenson|Desenhou o mapa da Ilha do Tesouro|2
+Crusoé|Náufrago que conheceu Sexta-Feira|1
+Gulliver|Gigante em Lilliput, anão em Brobdingnag|1
+Swift|Autor de Gulliver, ou cantora de estádios|1
+Holmes|Morador do 221B da Baker Street|1
+Watson|Médico que narra o detetive|1
+Moriarty|O Napoleão do crime|2
+Doyle|Tentou matar Holmes e não conseguiu|2
+Agatha|Rainha do crime de papel|1
+Poirot|Belga de bigode e massa cinzenta|1
+Marple|Velhinha que resolve crimes|2
+Poe|Ouviu um corvo dizer "nunca mais"|1
+Corvo|Ave que repetia "nunca mais"|1
+Usher|Família cuja casa caiu, em Poe|3
+Ahab|Capitão obcecado por uma baleia|2
+Moby|Primeiro nome da baleia branca|1
+Ismael|Pede que assim o chamem em Moby Dick|3
+Melville|Autor de Moby Dick|2
+Whitman|Poeta das Folhas de Relva|2
+Dickinson|Poeta reclusa de Amherst|3
+Twain|Pai de Tom Sawyer|2
+Sawyer|Tom que vendeu a pintura da cerca|2
+Gatsby|Dava festas para ser visto por Daisy|2
+Daisy|Luz verde de Gatsby|2
+Hemingway|Autor de O Velho e o Mar|1
+Santiago|Velho pescador de Hemingway|2
+Faulkner|Autor de O Som e a Fúria|3
+Steinbeck|Autor de As Vinhas da Ira|3
+Plath|Poeta de A Redoma de Vidro|3
+Salinger|Autor de O Apanhador no Campo de Centeio|2
+Holden|Adolescente de Salinger|3
+Atticus|Advogado de O Sol é para Todos|3
+Morrison|Toni de Amada, ou Jim dos Doors|2
+Atwood|Autora de O Conto da Aia|2
+Offred|A aia de Atwood|3
+Bradbury|Autor de Fahrenheit 451|2
+Asimov|Ditou três leis aos robôs|2
+Duna|Romance de areia, vermes e especiaria|1
+Paul|Atreides de Duna, ou beatle canhoto|2
+Tolkien|Filólogo que inventou elfos|1
+Frodo|Levou o anel para devolver ao fogo|1
+Bilbo|Tio de Frodo que achou o anel|2
+Gandalf|Mago que barrou a passagem do Balrog|2
+Gollum|Perdeu o seu precioso|1
+Sam|Jardineiro fiel de Frodo|2
+Aragorn|Rei disfarçado de Passolargo|2
+Legolas|Elfo de pontaria perfeita|2
+Mordor|Lá se forjou e se destruiu o anel|2
+Nárnia|País atrás do guarda-roupa|1
+Aslam|Leão de Nárnia|2
+Alice|Seguiu um coelho atrasado|1
+Carroll|Matemático que inventou Alice|2
+Coelho|Animal atrasado de Alice|1
+Dodô|Ave extinta que organiza corrida em Alice|2
+Peter|Pan que não quis crescer|1
+Wendy|Costurou a sombra de Peter Pan|2
+Gancho|Capitão com medo de crocodilo|1
+Pinóquio|Nariz que denunciava|1
+Gepeto|Marceneiro que virou pai|1
+Harry|Bruxo que dormia sob a escada|1
+Hermione|A mais estudiosa de Hogwarts|1
+Rony|Ruivo da turma de Hogwarts|1
+Snape|Professor de poções|2
+Dobby|Elfo que ganhou uma meia|2
+Hogwarts|Escola que manda cartas por coruja|1
+Matilda|Leitora precoce de Roald Dahl|2
+Wonka|Dono da fantástica fábrica de chocolate|1
+Katniss|Arqueira dos Jogos Vorazes|2
+Monet|Pintou nenúfares até quase não enxergar|1
+Manet|Escandalizou com um piquenique|2
+Degas|Pintor das bailarinas|1
+Renoir|Pai pintor e filho cineasta|2
+Cézanne|Pintou uma montanha dezenas de vezes|2
+Seurat|Pai do pontilhismo|2
+Gauguin|Trocou Paris pelo Taiti|2
+Gogh|Vendeu quase nada, hoje vale milhões|1
+Theo|Irmão que sustentava Van Gogh|2
+Lautrec|Desenhava os cartazes do Moulin Rouge|2
+Munch|Pintou o grito que todos ouvem|2
+Grito|Quadro que virou emoji de pavor|1
+Klimt|Pintou O Beijo com folhas de ouro|2
+Beijo|Klimt pintou, Rodin esculpiu|1
+Schiele|Austríaco dos corpos retorcidos|3
+Picasso|Teve fase azul e fase rosa|1
+Braque|Parceiro de Picasso no cubismo|3
+Miró|Catalão de estrelas e manchas|2
+Dalí|Derreteu relógios e encerou o bigode|1
+Gala|Musa de Dalí, ou festa de gravata|2
+Magritte|Avisou que aquilo não era um cachimbo|2
+Cachimbo|Objeto que Magritte negou|1
+Ernst|Surrealista Max, das colagens|3
+Matisse|Recortou papel quando não podia pintar|2
+Chagall|Fazia noivos voarem sobre a aldeia|2
+Klee|Levou a linha para passear|3
+Kandinsky|Pintava como quem ouve música|2
+Mondrian|Vermelho, azul, amarelo e linhas retas|2
+Malevich|Pintou um quadrado negro|3
+Rothko|Campos de cor que fazem chorar|3
+Pollock|Deixava a tinta pingar na tela|2
+Warhol|Fez arte com lata de sopa|1
+Hopper|Pintor da lanchonete insone|3
+Banksy|Triturou a própria obra no leilão|1
+Basquiat|Grafiteiro das coroas de três pontas|3
+Haring|Bonequinhos dançantes do metrô|3
+Frida|Pintou a própria dor, de sobrancelha unida|1
+Kahlo|Sobrenome da Casa Azul|2
+Diego|Rivera dos murais mexicanos|2
+Rivera|Muralista marido de Frida|2
+Botero|Colombiano das formas volumosas|2
+Goya|Pintou Saturno devorando o filho|2
+Saturno|Devora o filho no quadro de Goya|2
+Velázquez|Pintou-se dentro de As Meninas|2
+El Greco|Cretense que alongou santos em Toledo|2
+Rubens|Flamengo das carnes generosas|2
+Rembrandt|Fez a ronda da noite e muitos autorretratos|2
+Vermeer|Mestre da moça com brinco de pérola|2
+Pérola|Brinco da moça de Vermeer|1
+Bosch|Pintor do Jardim das Delícias|2
+Bruegel|Pintou camponeses e a Torre de Babel|3
+Dürer|Gravou um rinoceronte sem nunca ver um|3
+Holbein|Escondeu uma caveira em Os Embaixadores|3
+Van Eyck|Pintou o casal Arnolfini|3
+Giotto|Afrescou a capela em Pádua|3
+Rafael|Reuniu filósofos na Escola de Atenas|2
+Leonardo|Escrevia ao contrário e pintou La Gioconda|1
+Gioconda|Outro nome da Mona Lisa|1
+Mona|Lisa do Louvre|1
+Lisa|Sorri no Louvre, ou toca sax em Springfield|1
+Louvre|Museu com pirâmide na porta|1
+Prado|Museu de As Meninas|2
+Uffizi|Museu florentino do Nascimento de Vênus|3
+Tate|Galeria de Londres numa antiga usina|3
+MoMA|Museu nova-iorquino da Noite Estrelada|2
+MASP|Museu suspenso na Paulista (sigla)|1
+Bardi|Lina que suspendeu um museu|2
+Inhotim|Museu e jardim em Brumadinho|2
+Orsay|Museu parisiense numa antiga estação|2
+Donatello|Escultor, ou tartaruga de bandana roxa|2
+Davi|Gigante de mármore em Florença|1
+Pietà|Mãe com o filho morto, em mármore|2
+Moisés|Estátua a quem Michelangelo mandou falar|2
+Bernini|Esculpiu o êxtase de Santa Teresa|2
+Rodin|Autor de O Pensador|1
+Camille|Claudel, escultora aluna de Rodin|2
+Calder|Inventor do móbile|3
+Móbile|Escultura que balança sobre o berço|1
+Brancusi|Romeno da Coluna sem Fim|3
+Busto|Estátua que para no peito|1
+Estátua|Vigia a praça e atrai pombos|1
+Torso|Escultura sem cabeça nem braços|1
+Mármore|Matéria-prima do Davi|1
+Bronze|Metal de O Pensador e do terceiro lugar|1
+Cinzel|Ferramenta que tira o que sobra|1
+Argila|Barro na mão do ceramista|1
+Totem|Escultura vertical de povos do Pacífico|1
+Vitral|Janela que conta a Bíblia em cores|1
+Mosaico|Imagem em cacos|1
+Azulejo|Portinari o usou na Pampulha|1
+Gravura|Arte de tirar cópias numeradas|2
+Litografia|Gravura em pedra|2
+Xilogravura|Estampa a capa do cordel|2
+Buril|Ponta de aço do gravador|3
+Aquarela|Tinta e água, ou canção de Toquinho|1
+Guache|Tinta opaca de aula de artes|1
+Pastel|Giz macio de Degas, ou lanche de feira|1
+Têmpera|Tinta com gema de ovo|2
+Nanquim|Tinta preta dos quadrinistas|1
+Carvão|Rabisca o esboço ou acende o churrasco|1
+Sépia|Marrom de foto antiga|2
+Ocre|Cor das cavernas de Lascaux|2
+Anil|Azul da bandeira e da lavadeira|2
+Carmim|Vermelho extraído da cochonilha|2
+Paleta|Onde o pintor mistura as cores|1
+Pincel|Van Gogh usava carregado|1
+Cavalete|Quadrúpede de três pernas do pintor|1
+Ateliê|Oficina do artista|1
+Moldura|Cerca do quadro|1
+Díptico|Pintura em duas folhas|2
+Tríptico|Pintura em três painéis|1
+Retrato|Pose para a eternidade|1
+Selfie|Autorretrato com braço esticado|1
+Paisagem|Gênero em que Constable só via campo|1
+Marinha|Pintura de mar e barcos|2
+Nu|Modelo sem figurino|1
+Esboço|Rascunho do pintor|1
+Croqui|Desenho rápido de moda ou arquitetura|1
+Colagem|Arte de tesoura e papel|1
+Grafite|Arte de muro, ou miolo do lápis|1
+Estêncil|Molde vazado de Banksy|2
+Fauvismo|Movimento das feras coloridas|2
+Barroco|Curvas, ouro e dramaticidade|1
+Rococó|Barroco com excesso de confeito|2
+Gótico|Estilo de catedral e de adolescente|1
+Pop|Arte de Warhol, música de Madonna|1
+Arte|É longa, e a vida é breve|1
+Art|A déco e a nouveau|2
+Déco|Estilo do Cristo Redentor e do Chrysler|2
+Nouveau|Estilo francês de linhas de planta|2
+Tropicália|Obra de Oiticica que batizou movimento|2
+Bienal|Mostra de arte com dois anos de espera|1
+Curador|Escolhe o que vai para a parede|1
+Crítico|Personagem de Ratatouille chamado Ego|2
+Museu|Endereço das musas|1
+Acervo|O museu mostra só uma parte dele|1
+Leilão|Onde um quadro é vendido a marteladas|1
+Bach|Pai da tocata, da fuga e de vinte filhos|1
+Mozart|Compôs a Flauta Mágica no último ano de vida|1
+Salieri|Vilão injustiçado de Amadeus|2
+Beethoven|Compôs a Nona já surdo|1
+Haydn|Fez uma sinfonia de susto|3
+Handel|Compôs o Aleluia do Messias|2
+Vivaldi|Padre ruivo das Quatro Estações|1
+Chopin|Coração em Varsóvia, corpo em Paris|2
+Liszt|Virtuose húngaro que fazia fãs desmaiarem|2
+Brahms|Compôs a canção de ninar mais famosa|2
+Wagner|Precisou de quatro óperas para um anel|2
+Verdi|Autor de Aida e de La Traviata|2
+Aida|Princesa etíope de Verdi|2
+Rigoletto|Bobo da corte de Verdi|2
+Traviata|Violetta, a transviada de Verdi|2
+Puccini|Autor de Tosca e La Bohème|2
+Tosca|Atira-se do castelo no fim da ópera|3
+Turandot|Princesa dos três enigmas de Puccini|3
+Mimì|Tem a mãozinha gelada em La Bohème|3
+Carmen|Cigana de Bizet, que canta o amor rebelde|1
+Bizet|Morreu sem saber do sucesso de Carmen|2
+Rossini|Compositor do Barbeiro de Sevilha|2
+Fígaro|Barbeiro que canta o próprio nome|1
+Papageno|Passarinheiro da Flauta Mágica|3
+Norma|Sacerdotisa de Bellini, ou regra da ABNT|1
+Ravel|Autor de um bolero hipnótico|1
+Debussy|Compositor de Clair de Lune|2
+Satie|Autor das Gymnopédies|3
+Mahler|Compositor que Visconti levou a Veneza|3
+Stravinsky|Sua Sagração causou tumulto em Paris|2
+Tchaikovsky|Pôs canhões de verdade numa abertura|2
+Dvořák|Compôs a Sinfonia do Novo Mundo|3
+Grieg|Musicou o salão do rei da montanha|3
+Holst|Compôs Os Planetas|3
+Cage|Compositor de quatro minutos de silêncio|3
+Glass|Philip do minimalismo musical|3
+Lobos|Villa das Bachianas|1
+Bachianas|Villa-Lobos à moda do mestre alemão|2
+Gomes|Carlos que pôs O Guarani na ópera|2
+Guarani|Ópera de Carlos Gomes, abre a Voz do Brasil|1
+Piano|Tem 88 teclas e um som suave no nome|1
+Violino|Paganini tocava como se possuído|1
+Viola|Caipira de dez cordas|1
+Violão|Seis cordas da bossa nova|1
+Cello|Yo-Yo Ma toca sentado|2
+Harpa|Instrumento de anjo|1
+Flauta|Encantou ratos em Hamelin|1
+Oboé|Dá o lá para a orquestra afinar|2
+Fagote|Grave das madeiras, avô de Pedro e o Lobo|2
+Trompa|Metal enrolado que veio da caça|2
+Tuba|O mais grave dos metais|1
+Sax|Invento do belga Adolphe|2
+Gaita|De boca no blues, de fole na Escócia|1
+Cravo|Teclado que belisca as cordas|2
+Órgão|Instrumento que ocupa a igreja|1
+Banjo|Cordas do bluegrass|2
+Baixo|Ninguém nota até ele parar|2
+Cuíca|Tambor que chora no samba|1
+Surdo|Tambor grave, coração da bateria|1
+Agogô|Duas campânulas de metal|1
+Berimbau|Arco que comanda a roda|1
+Pandeiro|Jackson o levava no nome|1
+Tamborim|Pequeno da bateria, tocado com baqueta|1
+Zabumba|Tambor do forró|1
+Sanfona|Abre e fecha no colo de Gonzaga|1
+Acordeão|Gaita, para o gaúcho|1
+Cavaco|Pequeno de quatro cordas do pagode|1
+Bandolim|Instrumento de Jacob|2
+Alaúde|Cordas de trovador medieval|2
+Cítara|Ravi Shankar a ensinou a um beatle|2
+Rabeca|Prima rústica do violino|2
+Triângulo|Tem três lados e tilinta no baião|1
+Gongo|Bate no fim do round|1
+Sino|Quasímodo ficou surdo com ele|1
+Teclado|Digita acordes ou e-mails|1
+Moog|Sintetizador com nome do inventor|3
+Bateria|Neil Peart cercava-se dela|1
+Arco|Fricciona o violino, ou curva da ponte|1
+Batuta|Varinha sem magia do maestro|1
+Maestro|O único músico que não faz som|1
+Tenor|Pavarotti, pela voz|1
+Soprano|Voz de Callas, ou Tony da máfia|1
+Barítono|Entre o tenor e o que fala grosso|1
+Contralto|A mais grave das vozes femininas|1
+Diva|Callas, com todas as exigências|1
+Callas|Diva greco-americana da ópera|2
+Timbre|Distingue o piano da flauta na mesma nota|1
+Ritmo|O coração tem um|1
+Melodia|O que se assobia da canção|1
+Harmonia|Quesito de escola de samba|2
+Acorde|Três notas juntas, ou ordem de despertador|1
+Escala|Subir de dó a dó|1
+Nota|Musical, fiscal ou de prova|1
+Clave|Desenho no começo da pauta|1
+Pauta|Cinco linhas para notas, uma para reunião|1
+Sustenido|Jogo da velha da partitura|1
+Bemol|Meio tom abaixo|1
+Colcheia|Vale meia semínima|2
+Fermata|Segura a nota até o maestro cansar|3
+Tom|Maior, menor ou Jobim|1
+Rondó|Volta sempre ao tema|2
+Sonata|Peça de Beethoven ao luar|1
+Sinfonia|Schubert deixou uma inacabada|1
+Concerto|Sem conserto se o solista falta|1
+Suíte|Quebra-Nozes, ou quarto com banheiro|1
+Réquiem|Missa que Mozart não terminou|1
+Cantata|Bach dedicou uma ao café|2
+Oratório|Ópera sem cenário, de tema sacro|2
+Prelúdio|Vem antes da fuga|2
+Tocata|Vem com fuga em ré menor|2
+Valsa|Dança em três tempos|1
+Tango|Pensamento triste que se dança|1
+Samba|Agoniza mas não morre|1
+Choro|Pixinguinha tocava sem lágrimas|1
+Baião|Luiz Gonzaga ensinou como se dança|1
+Frevo|Dança de sombrinha|1
+Forró|Arrasta o pé no São João|1
+Xote|Ritmo que pede rosto colado|1
+Maxixe|Dança escandalosa, ou legume do cozido|1
+Lundu|Avô africano do samba|2
+Fado|Amália o cantava de xale preto|1
+Blues|Doze compassos de tristeza|1
+Jazz|Se precisa perguntar, nunca vai saber|2
+Soul|Alma de Aretha|2
+Funk|Groove de James Brown, baile carioca|1
+Reggae|Ritmo jamaicano de Bob Marley|1
+Ska|Pai jamaicano do reggae|2
+Rap|Ritmo e poesia em três letras|1
+Rock|Gênero de topete e guitarra|1
+Punk|Três acordes e um alfinete|1
+Metal|Rock pesado, ou família do trompete|1
+Grunge|Seattle de camisa xadrez|2
+Disco|Febre de sábado à noite|1
+Bossa|Nova de João Gilberto|1
+Jobim|Tom que virou aeroporto|1
+Elis|Pimentinha da música brasileira|1
+Regina|Segundo nome de Elis|1
+Buarque|Sobrenome de quem viu a banda passar|1
+Caetano|Foi sem lenço, sem documento|1
+Gil|Baiano que mandou aquele abraço|1
+Gal|A Costa da Tropicália|1
+Bethânia|Irmã de Caetano|1
+Mutantes|Banda de Rita Lee, Arnaldo e Sérgio|1
+Rita|Lee, a padroeira da ovelha negra|1
+Raul|Metamorfose ambulante|1
+Seixas|Sobrenome do Maluco Beleza|1
+Tim|Maia do Vale Tudo|1
+Djavan|Autor de Oceano e Flor de Lis|1
+Milton|Voz da Travessia|1
+Lô|Borges do Clube da Esquina|2
+Travessia|Canção que lançou Milton Nascimento|1
+Alcione|Marrom do samba|1
+Cartola|Sambista de As Rosas não Falam|1
+Adoniran|Perdeu o Trem das Onze|1
+Pixinguinha|Autor de Carinhoso|1
+Carinhoso|Choro em que o coração bate feliz|1
+Gonzaga|Rei do Baião|1
+Dominguinhos|Sanfoneiro herdeiro de Gonzaga|1
+Dorival|Caymmi, cantor do mar da Bahia|1
+Caymmi|Perguntou o que é que a baiana tem|1
+Miranda|Carmen das frutas na cabeça|1
+Cássia|Eller do Acústico|1
+Cazuza|Exagerado do Barão Vermelho|1
+Renato|Russo da Legião|1
+Legião|Banda de Faroeste Caboclo|1
+Titãs|Banda de Cabeça Dinossauro|1
+Paralamas|Banda de Herbert, Bi e Barone|1
+Skank|Banda mineira de Garota Nacional|1
+Sepultura|Metal mineiro que conquistou o mundo|1
+Racionais|Grupo de Sobrevivendo no Inferno|2
+Emicida|Rapper de AmarElo|2
+Anitta|Funkeira de Envolver|1
+Beatles|Quarteto da faixa de pedestres|1
+Lennon|Imaginou um mundo sem fronteiras|1
+Ringo|Baterista de anéis e bom humor|1
+George|O beatle quieto|2
+Yoko|Artista Ono, viúva de Lennon|1
+Yesterday|Canção que nasceu como "ovos mexidos"|2
+Stones|Pedras que rolam desde 1962|1
+Jagger|Vocalista de lábios famosos|1
+Queen|Banda da rapsódia boêmia|1
+Freddie|Mercury de Wembley|1
+Bowie|Camaleão que caiu na Terra|2
+Ziggy|Alter ego marciano de Bowie|3
+Floyd|Banda Pink do prisma|1
+Prisma|Capa do lado escuro da lua|2
+Hendrix|Pôs fogo na guitarra|1
+Joplin|Janis que pedia um Mercedes|2
+Dylan|Nobel de voz fanhosa|1
+Elvis|Rei do rebolado de Memphis|1
+Sinatra|Fez tudo do jeito dele|2
+Ella|Fitzgerald, rainha do scat|2
+Nina|Simone, voz de Feeling Good|2
+Simone|Beauvoir da filosofia ou Nina do jazz|2
+Billie|Holiday do jazz ou Eilish do pop|2
+Miles|Trompetista de Kind of Blue|2
+Coltrane|Saxofonista de A Love Supreme|3
+Aretha|Soletrou respeito em inglês|2
+Prince|Artista da chuva roxa|2
+Michael|Andou na lua de sapato preto|2
+Thriller|Disco com dança de zumbis|1
+Madonna|Virgem e material, nos anos 80|1
+Cher|Acreditou na vida após o amor|2
+Abba|Suecos que venceram com Waterloo|1
+Bono|Vocalista do U2|1
+Nirvana|Banda do bebê na piscina|1
+Kurt|Cobain do Nirvana|1
+Björk|Islandesa do vestido de cisne|2
+Adele|Britânica que batiza discos com a idade|1
+Beyoncé|Fez limonada em disco|2
+Shakira|Seus quadris não mentem|1
+Piaf|Não se arrependia de nada|2
+Gardel|Rei do tango, morto em Medellín|2
+Piazzolla|Bandoneón que renovou o tango|2
+Balé|Arte na ponta dos pés|1
+Sapatilha|Calçado de ponta|1
+Plié|Dobra de joelhos na barra|3
+Tutu|Saia da bailarina, ou feijão mineiro|1
+Valsar|Girar em três por quatro|1
+Bolshoi|Balé de Moscou com escola em Joinville|1
+Nureyev|Bailarino que desertou em Paris|3
+Pina|Bausch da dança-teatro|2
+Isadora|Duncan, traída pela echarpe|3
+Deborah|Colker que põe bailarinos na roda|2
+Cisne|Ave do lago de Tchaikovsky|1
+Odette|Moça presa no corpo de cisne|3
+Giselle|Balé da camponesa que morre de amor|2
+Capoeira|Luta que se disfarça de dança|1
+Jongo|Dança de roda, avô do samba|2
+Catira|Dança de palmas e botas|2
+Ciranda|Roda de Lia de Itamaracá|1
+Fandango|Dança gaúcha e paranaense|2
+Flamenco|Dança de palmas, saia e castanhola|1
+Cancã|Pernas para o alto no cabaré|2
+Cabaré|Casa de Liza Minnelli no cinema|2
+Mímica|Marceau falava assim|1
+Clown|Palhaço em inglês|1
+Pierrô|Palhaço triste que ama Colombina|1
+Colombina|Disputada por Pierrô e Arlequim|1
+Circo|Lona que muda de cidade|1
+Bufão|Cômico grosseiro do teatro|2
+Máscara|Rosto do teatro grego|1
+Fantoche|Boneco de luva|1
+Marionete|Vive presa por fios|1
+Mamulengo|Boneco popular de Pernambuco|2
+Kabuki|Teatro japonês de maquiagem forte|2
+Nô|Teatro japonês de máscara e silêncio|2
+Monólogo|Conversa de um ator só|1
+Aparte|Fala que só a plateia ouve|2
+Deixa|Sinal para o ator entrar|2
+Ponto|Sopra o texto ao ator esquecido|2
+Coxia|Esconderijo ao lado do palco|2
+Ribalta|Luzes de Chaplin|2
+Cenário|Mobília da ficção|1
+Figurino|Roupa do personagem|1
+Elenco|Escalação do filme|1
+Estreia|Noite de nervos no teatro|1
+Bis|A plateia pede no fim|1
+Vaia|Aplauso ao contrário|1
+Boal|Criador do Teatro do Oprimido|2
+Zé|Celso do Oficina|2
+Cinema|Sala escura com pipoca|1
+Filme|Película que virou arquivo|1
+Curta|Metragem de poucos minutos|1
+Longa|Metragem que passa de uma hora|1
+Close|Gloria Swanson estava pronta para o seu|3
+Corte|Grito que encerra a tomada|1
+Tomada|Filma-se de novo, ou liga-se o abajur|1
+Claquete|Bate antes da ação|1
+Dublê|Cai no lugar do galã|1
+Trailer|Conta o filme em dois minutos|1
+Spoiler|Conta o fim sem pedir licença|1
+Noir|Detetive, fumaça e persianas|2
+Western|Gênero de John Ford|2
+Faroeste|Duelo ao meio-dia|1
+Sétima|A arte do cinema|1
+Oscar|Estatueta careca de Hollywood|1
+Cannes|Festival da Palma|1
+Palma|Prêmio de ouro em Cannes|1
+Urso|Prêmio dourado de Berlim|2
+Kikito|Prêmio de Gramado|2
+Gramado|Serra gaúcha que premia filmes|1
+Emmy|Oscar da televisão|1
+Grammy|Prêmio da música em forma de vitrola|1
+Jabuti|Prêmio literário de casco|1
+Nobel|Tolstói nunca ganhou, Dylan sim|1
+Lumière|Irmãos que filmaram a chegada do trem|2
+Méliès|Acertou um foguete no olho da Lua|3
+Chaplin|Vagabundo de bengala e coco|1
+Carlitos|Nome brasileiro do vagabundo de Chaplin|1
+Garoto|Órfão criado por Carlitos|2
+Keaton|Buster, o que nunca ria|3
+Eisenstein|Filmou a escadaria de Odessa|2
+Lang|Diretor de Metrópolis|3
+Metrópolis|Cidade vertical do filme de Fritz Lang|2
+Nosferatu|Vampiro careca de Murnau|2
+Murnau|Dirigiu Nosferatu|3
+Welles|Assustou pelo rádio e filmou Kane|2
+Kane|Cidadão do trenó|2
+Bogart|Sempre teve Paris|2
+Ilsa|Rick a deixa partir em Casablanca|3
+Casablanca|Filme do piano de Sam|2
+Bergman|Pôs um cavaleiro para jogar com a Morte|2
+Fellini|Diretor de A Doce Vida|2
+Fontana|Banheira de Anita Ekberg em Roma|2
+Antonioni|Diretor de Blow-Up|3
+Pasolini|Cineasta e poeta de Teorema|3
+Visconti|Conde que filmou O Leopardo|3
+Leone|Diretor dos bangue-bangues italianos|2
+Morricone|Assobiou para os faroestes de Leone|2
+Buñuel|Cortou um olho em Um Cão Andaluz|2
+Almodóvar|Espanhol de cores fortes e mães|2
+Godard|Ficou acossado na Nouvelle Vague|2
+Truffaut|Dirigiu Os Incompreendidos|2
+Varda|Agnès que filmou catadores|3
+Tati|Pai do Senhor Hulot|3
+Amélie|Parisiense que quebra o crème brûlée|2
+Tarkovski|Diretor de Solaris e Stalker|3
+Solaris|Planeta oceano de Lem|3
+Ozu|Câmera na altura do tatame|3
+Miyazaki|Mestre da viagem de Chihiro|2
+Totoro|Vizinho peludo da floresta|2
+Akira|Moto vermelha em Neo-Tóquio|2
+Rashomon|Um crime, quatro versões|3
+Godzilla|Lagarto que pisa em Tóquio|1
+Parasita|Família coreana no porão alheio|1
+Oldboy|Quinze anos preso sem saber por quê|2
+Scorsese|Diretor de Taxi Driver|2
+Coppola|Filmou os Corleone|2
+Corleone|Faz ofertas irrecusáveis|1
+Vito|O primeiro poderoso chefão|2
+Brando|Marlon de voz de algodão|2
+Pacino|Ator de Scarface|2
+Niro|De quem o espelho ouvia "falou comigo?"|2
+Spielberg|Trouxe o tubarão e o extraterrestre|1
+Tubarão|Duas notas anunciam sua chegada|1
+Lucas|Criador da galáxia muito, muito distante|1
+Yoda|Verde mestre que inverte frases|1
+Vader|Pai de Luke|1
+Luke|Soube tarde quem era o pai|1
+Leia|Princesa rebelde de coques|1
+Jedi|Cavaleiro de sabre de luz|1
+Tarantino|Diretor que enche a tela de sangue|1
+Nolan|Embaralhou o tempo em Amnésia|2
+Lynch|Dirigiu Veludo Azul|2
+Burton|Diretor de Edward Mãos de Tesoura|1
+Wes|Anderson da simetria e tons pastel|2
+Allen|Woody que filmou Manhattan|2
+Coen|Irmãos de Fargo|2
+Fargo|Neve, crime e sotaque dos Coen|2
+Alien|No espaço ninguém ouve você gritar|1
+Ripley|Sobrevivente da Nostromo|2
+Matrix|Pílula azul ou vermelha?|1
+Neo|O escolhido de pílula vermelha|1
+Trinity|Parceira de Neo|2
+Rick|Dono do café, ou caçador de androides|2
+Deckard|Caçador de replicantes|3
+Psicose|Filme do chuveiro|1
+Bates|Dono do motel de Psicose|2
+Vertigo|Um Corpo que Cai, no original|2
+Ghibli|Estúdio de Totoro|2
+Glauber|Uma câmera na mão, uma ideia na cabeça|2
+Rocha|Sobrenome do diretor de Terra em Transe|2
+Central|Estação de Walter Salles|1
+Salles|Diretor de Ainda Estou Aqui|1
+Dora|Escreve cartas em Central do Brasil|2
+Josué|Menino que procura o pai em Central do Brasil|2
+Bacurau|Vilarejo que some do mapa|2
+Coutinho|Documentarista de Edifício Master|3
+Mazzaropi|Jeca do cinema nacional|2
+Chanchada|Comédia da Atlântida|2
+Oscarito|Parceiro de Grande Otelo|2
+Trapalhões|Didi, Dedé, Mussum e Zacarias|1
+Mussum|Cacildis, era um trapalhão|1
+Didi|Trapalhão cearense|1
+Odete|Roitman: quem a matou?|1
+Nazaré|Vilã de escada e meme|2
+Viúva|Porcina, a que foi sem nunca ter sido|2
+Carminha|Vilã de Avenida Brasil|1
+Gibi|Revista em quadrinhos|1
+Mangá|Quadrinho que se lê de trás para a frente|1
+Anime|Desenho japonês|1
+Charge|Desenho que cutuca a notícia|1
+Cartum|Humor desenhado, sem data|1
+Tirinha|Três quadros e uma piada|1
+Balão|Guarda a fala nos quadrinhos|1
+Mônica|Dentuça do vestido vermelho|1
+Cebolinha|Tloca as letlas|1
+Cascão|Não chega perto d'água|1
+Magali|Comilona do Limoeiro|1
+Bidu|Cachorro azul de Franjinha|1
+Horácio|Dinossauro filósofo de Mauricio|2
+Mauricio|Pai da Mônica|1
+Ziraldo|Pôs uma panela na cabeça do menino|1
+Maluquinho|Menino de panela na cabeça|1
+Henfil|Criador da Graúna|2
+Graúna|Ave de Henfil, negra como cabelo de Iracema|2
+Laerte|Cartunista dos Piratas do Tietê|2
+Angeli|Criador da Rê Bordosa|3
+Tintim|Repórter de topete, dono de Milu|1
+Milu|Cachorro branco de Tintim|2
+Hergé|Pai de Tintim|2
+Asterix|Gaulês da poção mágica|1
+Obelix|Caiu no caldeirão quando pequeno|1
+Snoopy|Dorme em cima da casinha|1
+Charlie|Brown que nunca chuta a bola|2
+Calvin|Garoto do tigre de pelúcia|2
+Haroldo|Tigre de Calvin|2
+Garfield|Odeia segunda e ama lasanha|1
+Popeye|Marinheiro movido a espinafre|1
+Batman|Órfão rico que virou morcego|1
+Robin|Ajudante de Batman ou de Sherwood|1
+Coringa|Carta sem naipe, vilão sem juízo|1
+Gotham|Cidade que chama morcego no céu|1
+Superman|Repórter que se esconde atrás dos óculos|1
+Lois|Lane que não reconhece óculos|2
+Hulk|Verde de raiva|1
+Thor|Vingador do martelo, na Marvel|1
+Stark|Homem de Ferro, ou família de Winterfell|2
+Wolverine|Mutante de garras de adamantium|1
+Magneto|Vilão que atrai metais|2
+Groot|Árvore de uma frase só|2
+Thanos|Estalou os dedos e metade sumiu|1
+Watchmen|Quem vigia estes vigilantes?|3
+Sandman|Senhor dos sonhos de Neil Gaiman|2
+Maus|Holocausto com ratos e gatos|2
+Persépolis|Infância iraniana de Marjane Satrapi|2
+Naruto|Ninja loiro que quer ser hokage|1
+Goku|Macaco de cabelo espetado e kamehameha|1
+Seiya|Cavaleiro de Pégaso|2
+Pikachu|Rato elétrico amarelo|1
+Mickey|Rato de luvas brancas|1
+Pateta|Amigo atrapalhado do Mickey|1
+Donald|Pato sem calças|1
+Patinhas|Nada em moedas|1
+Dumbo|Elefante que voa com as orelhas|1
+Bambi|Perdeu a mãe e traumatizou gerações|1
+Simba|Hamlet da savana|1
+Mufasa|Pai de Simba|1
+Scar|Tio traiçoeiro de Simba|2
+Elsa|Rainha que deixou o gelo rolar|1
+Olaf|Boneco de neve que sonha com o verão|1
+Mulan|Foi à guerra no lugar do pai|1
+Moana|Devolveu o coração de Te Fiti|1
+Shrek|Ogro com camadas de cebola|1
+Fiona|Princesa que vira ogra à noite|1
+Woody|Caubói de Toy Story|1
+Buzz|Ao infinito e além|1
+Remy|Rato chef de Ratatouille|2
+Coco|Animação da Pixar sobre o Dia dos Mortos|2
+Homer|Pai de Bart|1
+Bart|Escreve no quadro-negro toda abertura|1
+Marge|Cabelo azul de Springfield|1
+Moe|Atende trotes no bar dos Simpsons|2
+Chaves|Menino do barril|1
+Quico|Bochechudo da vila de Chaves|1
+Chiquinha|Sardenta esperta da vila|1
+Seu|Madruga, devedor de catorze meses|1
+Friends|Seis amigos e um sofá laranja|1
+Joey|Não divide comida em Friends|2
+Chandler|Ninguém sabe em que trabalha em Friends|2
+Ross|Paleontólogo que estava dando um tempo|2
+Phoebe|Canta sobre um gato fedido|2
+Seinfeld|Série sobre nada|2
+Kramer|Vizinho que entra sem bater em Seinfeld|3
+Lost|Ilha, escotilha e muitas perguntas|1
+House|Médico manco: nunca é lúpus|1
+Dexter|Serial killer que só mata culpados|2
+Walter|Professor de química que virou Heisenberg|2
+Saul|Advogado para quem se deve ligar|2
+Arya|Stark com lista de vingança|2
+Jon|Snow que não sabe nada|2
+Tyrion|Lannister que bebe e sabe das coisas|2
+Eleven|Come waffles e move objetos|2
+Spock|Orelhas pontudas e lógica|1
+Kirk|Capitão da Enterprise|2
+Mulder|Agente que quer acreditar|2
+Scully|Parceira cética de Mulder|2
+Sheldon|Tem lugar marcado no sofá|2
+Succession|Filhos disputam o império do pai|2
+Dalek|Inimigo de Doctor Who que extermina|3
+Sitcom|Comédia de sofá e risadas gravadas|2
+Piloto|Primeiro episódio de uma série|1
+Vilão|Explica o plano antes de executar|1
+Herói|Aquiles, Ulisses ou Batman|1

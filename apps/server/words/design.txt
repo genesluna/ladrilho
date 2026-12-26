@@ -1,42 +1,1010 @@
-Kerning|Ajuste entre duas letras que, malfeito, tira o sono
-Serifa|Pezinho que a Helvetica dispensa
-Helvetica|Tipo suíço que ganhou documentário próprio
-Gestalt|Escola que vê o todo antes das partes
-Grade|Estrutura invisível venerada por Müller-Brockmann
-Contraste|O que falta ao cinza-claro sobre branco
-Paleta|Do pintor ou do produto, limita as cores para dar sentido
-Matiz|O nome da cor, antes de saturação e brilho
-Saturação|Quando zera, sobra o cinza
-Affordance|Qualidade da maçaneta que pede para ser girada
-Wireframe|Esqueleto de tela que o cliente toma por produto feio
-Protótipo|Finge ser produto para errar barato
-Persona|Usuário fictício com foto de banco de imagens
-Empatia|Primeira etapa do design thinking, última a chegar na reunião
-Figma|Onde quarenta cursores discutem um botão
-Vetor|Escala sem perder a forma
-Pixel|Quadradinho mínimo, motivo das maiores discussões
-Bauhaus|Escola alemã cuja cadeira ainda está na sala de espera
-Minimalismo|Menos é mais, inclusive no orçamento do texto
-Hierarquia|Faz o olho saber por onde começar
-Ícone|O disquete sobrevive como um
-Disquete|Extinto na vida real, eterno no botão de salvar
-Hambúrguer|Três tracinhos que escondem o menu
-Carrossel|Banner giratório que quase ninguém vê além do primeiro
-Modal|Janela que sequestra a tela até você responder
-Tooltip|Balãozinho que socorre o ícone incompreensível
-Onboarding|Boas-vindas que o usuário pula
-Acessível|Produto que o leitor de tela também entende
-Briefing|Documento curto de onde nasce a longa discussão
-Mockup|Maquete de aparência fiel e funcionamento nenhum
-Fitts|Sua lei diz que alvo grande e próximo é mais fácil de acertar
-Norman|Batiza as portas que confundem quem empurra
-Rams|Dieter dos dez princípios do bom design
-Entrelinha|Respiro vertical do texto, onde também mora o não dito
-Itálico|Letra inclinada de nascimento veneziano
-Ligadura|União tipográfica de "f" e "i"
-Moodboard|Colagem que tenta explicar uma sensação
-Iteração|Volta que não é retrocesso
-Feedback|Presente que chega como "dá para deixar mais moderno?"
-Proximidade|Princípio que faz o vizinho parecer parente
-Responsivo|Layout que cabe no relógio e na televisão
-Microcopy|Texto miúdo do botão que decide a conversão
+Kerning|Ajuste entre letras que, malfeito, tira o sono|3
+Serifa|Pezinho que a Helvetica dispensa|2
+Helvetica|Tipo suíço que ganhou documentário próprio|2
+Gestalt|Escola que vê o todo antes das partes|2
+Grade|Estrutura invisível que o leitor nunca vê|2
+Contraste|O que falta ao cinza-claro sobre branco|1
+Paleta|Do pintor ou do produto, põe limite nas cores|2
+Matiz|O nome da cor, antes de saturação e brilho|2
+Saturação|Quando zera, sobra o cinza|2
+Affordance|Qualidade da maçaneta que pede para ser girada|3
+Wireframe|Esqueleto de tela que o cliente acha feio|3
+Protótipo|Finge ser produto para errar barato|2
+Persona|Usuário fictício com foto de banco de imagens|2
+Empatia|Primeira etapa do design thinking|2
+Figma|Onde quarenta cursores discutem um botão|3
+Vetor|Escala sem perder a forma|2
+Pixel|Quadradinho mínimo das maiores discussões|1
+Bauhaus|Escola alemã de cadeiras tubulares|2
+Minimalismo|Menos é mais, inclusive no orçamento do texto|1
+Hierarquia|Faz o olho saber por onde começar|2
+Ícone|O disquete sobrevive como um|2
+Disquete|Morto na vida real, vivo no botão de salvar|1
+Hambúrguer|Três tracinhos que escondem o menu|2
+Carrossel|Banner giratório que ninguém vê até o fim|2
+Modal|Janela que sequestra a tela até você responder|3
+Tooltip|Balãozinho que socorre o ícone incompreensível|3
+Onboarding|Boas-vindas que o usuário pula|3
+Acessível|Produto que o leitor de tela também entende|2
+Briefing|Documento curto de onde nasce longa discussão|2
+Mockup|Maquete de aparência fiel que não funciona|3
+Fitts|Sua lei prefere alvos grandes e próximos|3
+Norman|Batiza as portas que confundem quem empurra|3
+Rams|Dieter dos dez princípios do bom design|3
+Entrelinha|Respiro do texto, onde mora o não dito|2
+Itálico|Letra inclinada de nascimento veneziano|1
+Ligadura|União tipográfica de "f" e "i"|2
+Moodboard|Colagem que tenta explicar uma sensação|3
+Iteração|Volta que não é retrocesso|2
+Feedback|"Dá para deixar mais moderno?", por exemplo|2
+Proximidade|Princípio que faz o vizinho parecer parente|2
+Responsivo|Layout que cabe no relógio e na televisão|2
+Microcopy|Texto miúdo do botão que decide a conversão|3
+Cor|Goethe contestou Newton por causa dela|3
+Ulm|Cidade da escola que herdou a Bauhaus|3
+Ive|Jony por trás do iPhone|3
+Rei|Kawakubo da Comme des Garçons|3
+Pei|Pôs uma pirâmide de vidro no Louvre|3
+Ray|A metade pintora do casal Eames|3
+Arp|Dadaísta que deixava o acaso compor a colagem|3
+Lis|Flor estilizada dos reis da França|2
+Aço|Curvado em tubo, virou cadeira de Breuer|2
+Vão|O do MASP tem mais de setenta metros|2
+Lã|Fibra que encolhe na máquina errada|1
+Cal|Branco barato das casas do interior|1
+RGB|Trio de luzes que soma branco (sigla)|2
+SVG|Imagem que cresce sem serrilhar (sigla)|3
+PNG|Formato que aceita fundo transparente (sigla)|2
+GIF|Figurinha em looping de pronúncia polêmica|1
+JPG|Perde qualidade a cada vez que se salva|2
+DPI|Pontos por polegada (sigla)|3
+HSL|Matiz, saturação e luminosidade (sigla)|3
+AI|Extensão do arquivo de Illustrator|3
+MAM|Museu de Reidy no aterro do Rio (sigla)|3
+Pop|Arte que elevou a lata de sopa|2
+Op|Arte que faz o olho tremer|3
+Cós|Parte da calça onde mora o botão|2
+Fio|Traço fino que separa colunas do jornal|2
+Aba|Muitas abertas, memória esgotada|2
+Uso|O que gasta o objeto e prova o design|2
+Giz|Risca o molde do alfaiate|1
+Fit|Caimento da roupa, no jargão das lojas|2
+Nu|Exercício clássico da aula de desenho|2
+Tag|Assinatura de grafiteiro, ou marcação em HTML|2
+Til|Onda que nasala o "a"|1
+Pó|Estado do toner antes do papel|2
+Tipo|Letra fundida em chumbo|2
+Fonte|Jorra água ou letras|1
+Corpo|Altura da letra, medida em pontos|2
+Caixa|A alta grita, a baixa conversa|2
+Haste|Traço vertical que sustenta o "l"|2
+Bojo|Barriga do "b" e do "d"|2
+Cauda|O que o "Q" arrasta e o "O" não|2
+Barra|Traço do "H", ou a que rola a página|2
+Ápice|Ponta de cima do "A"|2
+Viúva|Linha solitária no alto da coluna|3
+Órfã|Linha abandonada ao pé da página|3
+Glifo|Desenho de cada caractere, maia ou digital|2
+Recuo|Entrada discreta do parágrafo|1
+Bold|Negrito, para quem fala inglês|1
+Paica|Doze pontos tipográficos|3
+Ponto|Unidade do corpo de letra, 72 por polegada|2
+Lorem|Latim de mentira que ocupa o layout|2
+Ipsum|Parceiro inseparável do lorem|2
+Arial|Prima da Helvetica que veio no Windows|2
+Times|Fonte de jornal londrino e de monografia|2
+Futura|Fonte geométrica que foi à Lua|3
+Bodoni|Tipo italiano de contraste dramático|3
+Didot|Família francesa das capas de moda|3
+Impact|Fonte dos memes em caixa alta|3
+Gotham|Fonte com nome da cidade do Batman|3
+Roboto|Fonte padrão do Android, com nome de máquina|2
+Lato|Fonte polonesa cujo nome é verão|3
+Inter|Fonte de interface, xará de time de Milão|3
+Caslon|Tipo de William, gravador inglês|3
+Optima|Fonte de Zapf entre a sans e a serifada|3
+Zapf|Hermann da Palatino e dos dingbats|3
+Avenir|Fonte de Frutiger que é futuro em francês|3
+Gill|Eric que assina uma sans britânica|3
+Aspas|Vêm em par e carregam a fala alheia|1
+Hífen|Tracinho que a reforma ortográfica embaralhou|1
+Arroba|Pesava quinze quilos antes de virar e-mail|2
+Cícero|Orador romano que virou medida tipográfica|2
+Boneco|Livro de mentira para testar o de verdade|3
+Lauda|Página de texto para efeito de pagamento|2
+Orelha|Dobra do livro lida no lugar dele|2
+Capa|Por ela se julga o livro, apesar do conselho|1
+Offset|Impressão que passa pela borracha|3
+Clichê|Chapa de impressão que virou lugar-comum|2
+CMYK|Quatro tintas da gráfica (sigla)|2
+Ciano|Azul da gráfica|2
+Preto|O "K" da impressão em quatro cores|2
+Verniz|Brilho que se aplica no fim, ou na educação|2
+Faca|Corta o papel no formato da embalagem|2
+Vinco|Marca que ensina o papel a dobrar|2
+Dobra|Abaixo dela, o conteúdo que ninguém rola|2
+Flyer|Panfleto que fala inglês e vai à festa|2
+Cartaz|Gritava na parede antes do outdoor|1
+Zine|Revista de xerox, grampo e atitude|2
+Couché|Papel brilhante das revistas|2
+Kraft|Papel pardo do pacote e da loja moderninha|2
+Toner|Pozinho que acaba no dia da entrega|1
+Tinta|Cartucho dela custa quase uma impressora|1
+Relevo|Imprime sem tinta, para ler com o dedo|2
+Refile|Corte final das aparas na gráfica|3
+Grampo|Une as folhas do fanzine|1
+Prelo|No dele está o livro prestes a sair|2
+Prensa|Gutenberg adaptou a de uvas|1
+Logo|Marca que o cliente quer sempre maior|1
+Marca|A de ferro em gado deu origem à do produto|2
+Selo|Carimbo de qualidade ou de correio|1
+Slogan|Grito de guerra escocês que vende sabão|2
+Naming|Batismo pago de empresas|3
+Grid|A malha do layout, em inglês|2
+Layout|Arranjo da página ou do escritório|1
+Margem|O que a página deixa em branco nas bordas|1
+Coluna|Jornal tem várias, templo grego também|1
+Módulo|Peça que se repete e se encaixa|2
+Eixo|Linha imaginária da simetria|1
+Foco|Contorno que o teclado segue de campo em campo|2
+Fundo|Rubin mostrou que ele pode virar figura|2
+Figura|O que salta do fundo, segundo a Gestalt|2
+Forma|Segue a função, na frase de Sullivan|2
+Função|Vem antes da forma, para os modernos|2
+Linha|Ponto que saiu para passear, segundo Klee|2
+Plano|Kandinsky o juntou a ponto e linha|3
+Ritmo|Repetição com intenção, na música e na página|1
+Escala|O mapa tem, a maquete também|1
+Áurea|Proporção de 1,618|2
+Pantone|Leque de cores que mora na gaveta da gráfica|2
+Respiro|Espaço vazio que o cliente quer preencher|2
+Vazio|Para o Japão é "ma", para o cliente é sobra|2
+Rascunho|Primeira versão, com direito a rasura|1
+Croqui|Desenho rápido de arquiteto e estilista|1
+Esboço|Desenho que ainda pede desculpas|2
+Traço|Dá para reconhecer o ilustrador por ele|2
+Lápis|Tem 6B para sombra e 6H para precisão|1
+Borracha|Apaga o erro e deixa a prova na mesa|1
+Régua|Nela a reta não depende da mão|1
+Pincel|Ferramenta de Van Gogh e do Photoshop|1
+Caneta|Ferramenta de curvas que assusta o iniciante|2
+Esfuminho|Rolinho que borra o grafite com método|3
+Nanquim|Tinta preta batizada por cidade chinesa|2
+Guache|Aquarela opaca de criança e ilustrador|2
+Zoom|Duzentos por cento para achar o pixel torto|1
+Camada|O Photoshop as empilha, o bolo também|1
+Layer|A camada, no menu em inglês|2
+Alfa|Canal da transparência|3
+Filtro|Embeleza a foto e coa o café|1
+Máscara|Esconde sem apagar, na camada e no baile|1
+Degradê|Cor que muda de ideia no caminho|2
+Âncora|Ponto que segura a curva de Bézier|2
+Bézier|Engenheiro da Renault por trás das curvas|3
+Curva|A reta de Niemeyer|2
+Nó|Ponto do vetor, ou da gravata|2
+Azul|Klein registrou uma fórmula só dele|2
+Rosa|Schiaparelli tinha um choque desta cor|3
+Roxo|Cor da Quaresma e do açaí|1
+Verde|Cor do botão de confirmar|1
+Amarelo|Cor do táxi de Nova York e do post-it|1
+Laranja|Fruta que deu nome à cor|1
+Marrom|Laranja escuro que não se assume|2
+Bege|Cor do computador de escritório dos anos 90|1
+Cinza|Cinquenta tons dela viraram best-seller|1
+Branco|Soma das luzes, ausência das tintas|1
+Anil|Azul das lavadeiras e da calça jeans|2
+Ocre|Pigmento de terra das cavernas|2
+Sépia|Tinta de molusco, tom de foto antiga|2
+Nude|Tom de pele que demorou a incluir outras peles|2
+Neon|Gás do letreiro que piscava no bar|1
+Índigo|Tinge o jeans e divide o arco-íris|2
+Magenta|Cor que não existe no arco-íris|2
+Carmim|Vermelho extraído de cochonilha|2
+Siena|Cidade italiana que virou tom de terra|2
+Terracota|Barro cozido, cor de telha e de vaso|1
+Malva|Cor da primeira anilina de Perkin|3
+Ébano|Madeira escura do piano e do violino|1
+Marfim|Tecla branca de antigamente|1
+Grafite|Miolo do lápis, arte do muro|1
+Fúcsia|Rosa berrante com nome de flor|2
+Pastel|Cor suave, ou fritura de feira|1
+Fosco|Acabamento sem brilho, ao gosto do designer|1
+Croma|Intensidade da cor no sistema de Munsell|3
+Munsell|Albert que organizou as cores em árvore|3
+Itten|Professor da Bauhaus que pôs cores em roda|3
+Klee|Pintor da Bauhaus que tocava violino|3
+Albers|Homenageou o quadrado por décadas|3
+Gropius|Primeiro diretor da Bauhaus|3
+Mies|Arquiteto do "menos é mais"|3
+Breuer|Marcel da cadeira Wassily|3
+Weimar|Primeira sede da Bauhaus|3
+Dessau|Cidade do prédio famoso da Bauhaus|3
+Behrens|Peter que deu identidade à AEG|3
+Loos|Tratou ornamento quase como crime|3
+Sullivan|Disse que a forma segue a função|3
+Wright|Frank Lloyd da casa sobre a cascata|3
+Aalto|Finlandês do vaso ondulado|3
+Eames|Casal da poltrona de compensado e couro|3
+Panton|Dinamarquês da cadeira de plástico em "S"|3
+Jacobsen|Arne das cadeiras Ovo e Formiga|3
+Thonet|Vergou madeira a vapor e mobiliou cafés|3
+Starck|Philippe do espremedor que parece aranha|3
+Rietveld|Dono da cadeira vermelha e azul|3
+Bertoia|Harry da cadeira de arame|3
+Noguchi|Isamu das luminárias de papel Akari|3
+Sottsass|Ettore, fundador do grupo Memphis|3
+Memphis|Grupo de Milão, xará da terra de Elvis|3
+Saarinen|Eero da mesa e da cadeira Tulipa|3
+Munari|Bruno de "Das coisas nascem coisas"|3
+Papanek|Victor de "Design para o mundo real"|3
+Loewy|Raymond da carteira do Lucky Strike|3
+Rand|Paul do logotipo da IBM|3
+Bass|Saul das aberturas de Hitchcock|3
+Kare|Susan dos ícones do primeiro Mac|3
+Glaser|Milton que pôs um coração em Nova York|3
+Scher|Paula do logotipo do Citi|3
+Carson|David da revista Ray Gun|3
+Brody|Neville da revista The Face|3
+Licko|Zuzana da revista Emigre|3
+Lupton|Ellen de "Pensar com tipos"|3
+Vignelli|Massimo do mapa do metrô de Nova York|3
+Tufte|Inimigo do lixo nos gráficos|3
+Krug|Steve de "Não me faça pensar"|3
+Nielsen|Jakob das dez heurísticas|3
+Cooper|Alan que popularizou as personas|3
+Morris|William dos papéis de parede floridos|3
+Mucha|Tcheco dos cartazes de Sarah Bernhardt|3
+Lautrec|Cartazista do Moulin Rouge|2
+Cassandre|Cartazista do transatlântico Normandie|3
+Lissitzky|Russo da cunha vermelha|3
+Rodchenko|Construtivista das fotos em diagonal|3
+Mondrian|Vestiu as retas e as cores primárias|2
+Stijl|O estilo, em holandês, com "De" na frente|3
+Dada|Movimento que assinou um mictório|2
+Kitsch|Pinguim de geladeira em alemão|2
+Decô|Estilo do Cristo Redentor e do Chrysler|2
+Nouveau|A art das curvas vegetais de 1900|2
+Barroco|Estilo que tem horror ao espaço vazio|2
+Gótico|Estilo de catedral, letra ou maquiagem|1
+Punk|Estética do alfinete e do recorte|2
+Brutalismo|Estilo que deixa o concreto à mostra|2
+Retrô|Novo que finge ser velho|2
+Vintage|Velho que voltou a ser caro|2
+Moderno|Adjetivo que nenhum briefing explica|2
+Clean|Limpo em inglês, vago em qualquer briefing|2
+Wollner|Alexandre, pioneiro do design no Brasil|3
+Lina|Bo Bardi do MASP e da cadeira Bowl|2
+Costa|Lucio do Plano Piloto|2
+Niemeyer|Curvou o concreto de Brasília|1
+Artigas|Vilanova do prédio da FAU|3
+Reidy|Affonso do MAM carioca|3
+Marx|Burle que pintava com jardins|2
+Athos|Bulcão dos azulejos de Brasília|3
+Aloísio|Magalhães das notas do cruzeiro|3
+Mole|Poltrona gorducha de Sergio Rodrigues|3
+Campana|Irmãos da poltrona Favela|3
+Tenreiro|Joaquim, mestre do móvel moderno no Brasil|3
+Cobogó|Bloco vazado que nasceu no Recife|2
+Orelhão|Cabine telefônica de Chu Ming Silveira|1
+Gaudí|Catalão da Sagrada Família|2
+Gehry|Frank do Guggenheim de Bilbao|3
+Hadid|Zaha das curvas impossíveis|3
+Piano|Renzo do Centro Pompidou|3
+Foster|Norman do Reichstag de cúpula de vidro|3
+Nouvel|Jean do Louvre de Abu Dhabi|3
+Ando|Tadao do concreto com cruz de luz|3
+Corbusier|Chamou a casa de máquina de morar|3
+Modulor|Homem-medida de Le Corbusier|3
+Pilotis|Colunas que soltam o prédio do chão|2
+Brise|Quebra-sol das fachadas modernas|2
+Viga|Peça horizontal que Niemeyer esticava|2
+Pilar|Sustenta a laje ou o argumento|1
+Laje|Vira terraço, churrasqueira e puxadinho|1
+Arco|Romano ou ogival, precisa da pedra-chave|1
+Domo|Geodésico, na obra de Buckminster Fuller|2
+Cúpula|A de Florença é de Brunelleschi|2
+Nave|Corpo da igreja, transporte do marciano|1
+Átrio|Pátio romano que virou saguão de hotel|2
+Loft|Fábrica que virou apartamento caro|2
+Planta|Vista de cima da casa, sem regar|1
+Corte|Desenho que fatia o prédio|2
+Fachada|Rosto do prédio, ou só aparência|1
+Maquete|Cidade onde ninguém passa de dois centímetros|2
+Escada|A de Escher sobe para sempre|1
+Rampa|Subida gentil com rodas|1
+Porta|Se precisa de placa, o design falhou|2
+Janela|Abertura na parede ou no Windows|1
+Telha|Moldada na coxa, diz a lenda|1
+Tijolo|Pesa um quilo mais meio dele, na charada|2
+Azulejo|Quadrado de fachada portuguesa|1
+Ladrilho|Peça de chão com desenho hidráulico|1
+Mosaico|Pixels de pedra dos romanos|1
+Vitral|Janela que pinta a luz da igreja|1
+Concreto|Material de Brasília, ou poesia dos Campos|1
+Vidro|Areia que ficou transparente|1
+Couro|Material de bolsa que já pastou|1
+Juta|Fibra do saco de café|2
+Vime|Fibra da cesta de piquenique|2
+Palha|Trança do chapéu e do assento da cadeira|1
+Seda|Tecido que começa numa lagarta|1
+Linho|Amassa com elegância|1
+Algodão|Camiseta antes da fiação|1
+Jeans|Calça de mineiro que virou uniforme|1
+Denim|Tecido que veio de Nîmes|2
+Veludo|Tecido que tem lado certo do carinho|2
+Feltro|Material de chapéu e de mesa de sinuca|1
+Renda|Tecido de furos, ou o que o leão quer|1
+Crepe|Tecido enrugado, ou panqueca francesa|1
+Tule|Tecido do véu e do tutu|2
+Lycra|Elasticidade com marca registrada|1
+Náilon|Fez fila de mulheres atrás de meias|2
+Resina|Matéria-prima da impressora 3D de líquido|2
+Acrílico|Plástico transparente do display de balcão|1
+Baquelite|Plástico do telefone preto da vovó|2
+Fórmica|Laminado da mesa de cozinha da infância|2
+Pinho|Madeira clara do móvel de montar|2
+Teca|Madeira de deque e de barco|2
+Ipê|Árvore amarela que dá tábua de ferro|1
+Imbuia|Madeira escura de guarda-roupa antigo|2
+Cortiça|Mural de recados que já foi casca|1
+Bambu|Andaime de Hong Kong|2
+Latão|Liga dourada da torneira na moda|2
+Cromo|Metal do brilho dos carros dos anos 50|2
+Barro|Matéria-prima de Vitalino|2
+Argila|Sujeira nobre do torno|2
+Porcelana|Segredo que a China guardou por séculos|2
+Cerâmica|Nasce mole no torno, endurece no forno|1
+Biscuit|Massinha da lembrancinha de casamento|2
+Púrpura|Cor que os fenícios tiravam de um molusco|2
+Botão|Fecha a camisa e envia o formulário|1
+Menu|Lista de pratos ou de comandos|1
+Link|Texto azul sublinhado, nos bons tempos|1
+Campo|Retângulo que recebe texto ou futebol|1
+Toggle|Interruptor de luz das configurações|3
+Slider|Controle deslizante, em inglês|3
+Badge|Bolinha vermelha que conta pendências|3
+Toast|Aviso que pula embaixo e some, como torrada|3
+Chip|Filtro em forma de pílula, ou batata|2
+Card|Retângulo que tomou conta das interfaces|2
+Header|Topo da página, em inglês|2
+Footer|Onde a página esconde o "fale conosco"|2
+Rodapé|Nota do livro, acabamento da parede|1
+Banner|Anúncio que o olho aprendeu a ignorar|1
+Hero|Imagem enorme do topo, épica só no nome|3
+Avatar|Seu rosto no sistema, ou filme azul|1
+Emoji|Carinha japonesa que resume o e-mail|1
+Cursor|Seta que pisca ou vira ampulheta|1
+Scroll|Movimento do dedo no feed sem fim|2
+Swipe|Gesto que decide encontros em aplicativo|2
+Toque|Clique sem mouse|1
+Gesto|Pinça para dar zoom, por exemplo|1
+Hover|Estado do botão que o celular não conhece|3
+Clique|Som do mouse e moeda da publicidade|2
+Lupa|Ícone da busca e do detetive|1
+Sino|Ícone das notificações|1
+Lixeira|Ícone de onde ainda dá para voltar|1
+Coração|Substituiu a estrela no Twitter|2
+Migalha|Trilha de João e Maria no topo do site|2
+Spinner|Bolinha giratória que pede paciência|3
+Captcha|Pede que você prove ser humano com semáforos|1
+Login|Porta do sistema|1
+Senha|Campo que responde com bolinhas|1
+Alerta|Aviso que, em excesso, ninguém lê|1
+Popup|Janela que apareceu e motivou bloqueadores|2
+Cookie|Biscoito cujo aviso cobre meia tela|1
+Splash|Tela que aparece enquanto o app acorda|3
+Widget|Miniatura de aplicativo na tela inicial|2
+Tema|Claro ou escuro, nas configurações|1
+Escuro|Modo que o dev liga primeiro|1
+Tecla|QWERTY é um arranjo delas|1
+Atalho|Ctrl+Z, por exemplo|1
+Token|Nome da decisão de cor no design system|3
+Mobile|Vem first na estratégia responsiva|2
+Tablet|Médio demais para o bolso e para a mesa|2
+Fluxo|Sequência de telas, ou estado de graça|2
+Jornada|Mapa das dores do usuário, ou oito horas|2
+Tarefa|O que o usuário tenta fazer no teste|2
+Teste|Cinco usuários bastam, dizia Nielsen|2
+Hick|Sua lei culpa o excesso de opções|3
+Miller|George do sete, mais ou menos dois|3
+Tesler|Pai do copiar e colar|3
+Kano|Modelo que separa o básico do encantador|3
+Halo|Efeito em que o bonito parece competente|2
+Viés|Atalho torto da mente, ou fita de costura|2
+Nudge|Empurrãozinho dos economistas|3
+Atrito|O que o UX lima do caminho da compra|2
+Dor|O que o designer procura no usuário|2
+Funil|Entra muita visita, sai pouca venda|2
+Insight|Eureca com nome de consultoria|2
+Pesquisa|Cinco conversas antes da primeira tela|2
+Enquete|Pergunta rápida de respostas prontas|1
+Hipótese|Aposta que o protótipo põe à prova|2
+Canvas|Quadro de post-its do modelo de negócio|3
+Ideação|Fase em que nenhuma sugestão é ruim|2
+Diamante|Duplo no processo do Design Council|3
+Usuário|Culpado de tudo, segundo o suporte|2
+Cliente|Tem sempre razão e pressa|1
+Usável|Fácil de aprender e difícil de errar|2
+Útil|Metade do design, sem o bonito|2
+Belo|Kant o queria sem interesse|2
+Feio|Umberto Eco lhe dedicou uma história|2
+Olho|Órgão que a Gestalt tentou entender|1
+Visão|Sentido do designer, slide do diretor|1
+Retina|Tela da Apple e tela do olho|1
+Cone|Célula que enxerga cores|2
+Íris|Parte colorida do olho|1
+Pupila|Dilata no escuro e diante do que agrada|1
+Fóvea|Pontinho da retina onde tudo é nítido|3
+Daltônico|Precisa de mais que vermelho e verde|1
+Ilusão|Müller-Lyer criou uma com duas setas|2
+Rubin|Dinamarquês do vaso que é dois rostos|3
+Necker|Cubo que troca de frente sozinho|3
+Moiré|Ondas que nascem de duas malhas sobrepostas|3
+Escher|Desenhou mãos que se desenham|2
+Fechamento|Princípio do panda incompleto da WWF|3
+Semelhança|Faz o olho agrupar os iguais|2
+Simetria|Borboletas e o Taj Mahal têm|1
+Pregnância|Lei da boa forma na Gestalt|3
+Köhler|Wolfgang da Gestalt e dos chimpanzés|3
+Arnheim|Rudolf de "Arte e percepção visual"|3
+Neurath|Otto dos pictogramas Isotype|3
+Aicher|Otl dos bonequinhos de Munique 72|3
+Signo|Unidade da semiótica ou do horóscopo|2
+Símbolo|A pomba, para a paz|1
+Peirce|Separou ícone, índice e símbolo|3
+Barthes|Leu mitos no bife e no Citroën|3
+Flusser|Filósofo da caixa preta da fotografia|3
+Pictograma|Boneco da porta do banheiro|2
+Pareidolia|Ver rosto em tomada|3
+Foto|Escrita da luz, abreviada|1
+Lente|Olho de peixe é uma|1
+Filme|Rolo de 36 poses|1
+Flash|Luz rápida que fecha os olhos da família|1
+ISO|Sensibilidade da câmera, ou norma|2
+Raw|Foto crua, em inglês|2
+Diafragma|Abre na câmera e soluça na barriga|2
+Obturador|Cortina que abre por frações de segundo|2
+Tripé|Firmeza de três pernas|1
+Macro|Foto do olho da formiga|2
+Bokeh|Desfoque bonito, em japonês|3
+Leica|Câmera alemã de Cartier-Bresson|3
+Kodak|Inventou a câmera digital e ficou no filme|2
+Polaroid|Foto que se sacode, contra a recomendação|1
+Selfie|Retrato de braço esticado|1
+Retrato|Foto em pé, na impressora|2
+Paisagem|Foto deitada, na impressora|2
+Grão|Textura do filme de ISO alto|2
+Sombra|No Material Design, diz a altura do botão|2
+Contraluz|Transforma gente em recorte|2
+Silhueta|Só o contorno, sem o recheio|1
+Negativo|Espaço da seta escondida na FedEx|2
+Revelar|Fazer a foto surgir no banho químico|1
+Salgado|Sebastião de Serra Pelada em preto e branco|2
+Bresson|Cartier do instante decisivo|3
+Nadar|Retratista de Baudelaire, de nome aquático|3
+Atget|Fotografou as ruas vazias da velha Paris|3
+Avedon|Richard da moda com elefantes|3
+Lange|Dorothea da "Mãe migrante"|3
+Arbus|Diane das gêmeas idênticas|3
+Maier|Babá que fotografava em segredo|3
+Niépce|Autor da foto mais antiga que restou|3
+Daguerre|Fixou imagens em placas prateadas|3
+Muybridge|Provou que o cavalo galopa no ar|3
+Estúdio|Lugar de fundo infinito|2
+Ângulo|Reto, agudo ou o melhor do seu rosto|1
+Plongée|Câmera que olha de cima, em francês|3
+Pose|O que se faz ao ouvir "xis"|1
+Close|Plano fechado no rosto|1
+Terços|Regra que tira o assunto do centro|2
+Moldura|Às vezes custa mais que o quadro|1
+Colagem|Obra de tesoura que Braque levou à tela|2
+Montagem|Junta fotos, filmes ou móveis com manual|2
+Retoque|Correção que apaga a olheira|1
+Recorte|Tesoura no papel, ponto de vista na pesquisa|2
+Moda|Volta a cada vinte anos|1
+Saia|Subiu com Mary Quant|2
+Terno|Roupa de três peças que hoje tem duas|1
+Gravata|Nó borboleta ou Windsor|1
+Blazer|Paletó que dispensa a calça igual|2
+Bolsa|Cabe o mundo, menos a chave quando se procura|1
+Salto|Agulha sob o calcanhar|1
+Tênis|Esporte que calçou o mundo|1
+Boina|Chapéu de pintor de caricatura|1
+Laço|Nó que se desfaz com um puxão|1
+Zíper|Fecho de dentes que emperra atrasado|1
+Velcro|Fecho inspirado em carrapicho|1
+Agulha|Ponta do tricô, da vitrola e do palheiro|1
+Dedal|Capacete do dedo que costura|1
+Molde|Papel que antecede a tesoura|1
+Manequim|Modelo que nunca reclama da pose|1
+Desfile|Vinte minutos de passarela|1
+Costura|A alta é de Paris|1
+Bainha|Fim da calça ou casa da espada|1
+Prega|Dobra fixa da saia escolar|2
+Pence|Pinça que ajusta o vestido ao corpo|3
+Gola|A de rolê era uniforme de Steve Jobs|1
+Punho|Lugar da abotoadura|1
+Manga|Parte da camisa que nunca foi fruta|1
+Decote|Pode ser em "V" ou canoa|1
+Bolso|Falta no vestido, reclamam elas|1
+Forro|Lado de dentro do casaco|1
+Estampa|Floral, de onça ou de camiseta de banda|1
+Xadrez|Padrão de lenhador, jogo de rei|1
+Listra|Vertical emagrece, reza a lenda|1
+Poá|Bolinha de vestido dos anos 50|2
+Paetê|Brilho costurado de carnaval|2
+Crochê|Trabalho de uma agulha só|1
+Tricô|Trabalho de duas agulhas|1
+Macramê|Nós que seguram a samambaia|2
+Bordado|Desenho de linha sobre pano|1
+Tear|Jacquard o programou com cartões|2
+Trama|Fio horizontal do tecido, enredo do livro|2
+Urdume|Fios esticados à espera da trama|3
+Chanel|Coco do pretinho básico|2
+Dior|Christian do New Look de 1947|2
+Prada|Marca que o diabo veste|1
+Gucci|Marca do mocassim e do duplo "G"|2
+Fendi|Casa romana da bolsa Baguette|3
+Armani|Giorgio do paletó sem estrutura|2
+Versace|Grife com cabeça de Medusa|2
+Hermès|Casa da bolsa Birkin, xará do deus veloz|3
+Birkin|Jane que virou bolsa de lista de espera|3
+Vogue|Revista de Anna Wintour, dança de Madonna|2
+Quant|Mary da minissaia|3
+Westwood|Vivienne que vestiu os Sex Pistols|3
+McQueen|Alexander dos sapatos-tatu|3
+Balenciaga|Cristóbal que virou tênis de sola enorme|3
+Zuzu|Angel dos anjos bordados em protesto|2
+Dener|Costureiro das primeiras-damas dos anos 60|3
+Tubinho|Vestido reto de Audrey Hepburn|2
+Biquíni|Traje com nome de atol de testes nucleares|1
+Espartilho|Apertava a cintura e tirava o fôlego|1
+Smoking|Traje a rigor que Saint Laurent deu à mulher|2
+Sári|Metros de tecido drapeado da Índia|2
+Quimono|Roupa japonesa que veste judoca|1
+Obi|Faixa do quimono|2
+Kilt|Saia de gaiteiro|1
+Tartan|Xadrez de clã escocês|2
+Turbante|Metros de tecido na cabeça de Carmen|2
+Luva|Diz-se do que serve perfeitamente|1
+Meia|Some uma de cada par na lavagem|1
+Colete|Peça sem mangas do terno e do fotógrafo|1
+Colar|Verbo e joia de pescoço|1
+Anel|Um para todos dominar|1
+Brinco|De pérola, no quadro de Vermeer|1
+Look|Visual do dia, em inglês|1
+Brechó|Loja em que o velho vira achado|1
+Grife|Garra, em francês, que assina a roupa|2
+Alfaiate|No conto, matou sete de uma vez|2
+Estilista|Assina o vestido e desfila no fim|1
+Cadeira|Todo arquiteto famoso acaba desenhando uma|2
+Mesa|Tem pés e não anda, na charada|1
+Sofá|Móvel onde o fim de semana acontece|1
+Abajur|Quebra-luz da cabeceira|1
+Lustre|Cristal pendurado no teto da ópera|1
+Banco|Móvel de praça e casa de dinheiro|1
+Rede|Móvel de dormir que nasceu indígena|1
+Poltrona|Trono da sala de estar|1
+Estante|Fundo oficial da videochamada|2
+Gaveta|Lugar dos projetos que não saíram|2
+Baú|Móvel de pirata e de recordações|1
+Armário|Passagem para Nárnia|1
+Biombo|Parede dobrável do Japão|2
+Tapete|Voa nas Mil e Uma Noites|1
+Cortina|Abre o espetáculo e escurece o quarto|1
+Vaso|Fica entre dois perfis na ilusão de Rubin|2
+Bule|O impossível de Carelman tem a alça no bico|3
+Taça|Ganha o campeão ou o vinho|1
+Copo|Meio cheio ou meio vazio|1
+Garfo|Falta na mesa do restaurante japonês|1
+Moka|Cafeteira oitavada de Bialetti|3
+Vespa|Motoneta italiana com ferrão no nome|2
+Fusca|Besouro de quatro rodas|1
+Lego|Dói mais quando se pisa descalço|1
+Rubik|Húngaro do cubo colorido|2
+iPod|Mil músicas no bolso, na frase de Jobs|1
+Walkman|Levou a fita cassete para passear|1
+Mouse|Rato de Engelbart|1
+Relógio|Mole, nos quadros de Dalí|1
+Rádio|O T3 da Braun lembra o primeiro iPod|2
+Braun|Marca alemã dos aparelhos de Rams|3
+Olivetti|Marca da máquina de escrever Valentine|3
+Alessi|Marca do espremedor Juicy Salif|3
+Swatch|Relógio suíço de plástico colorido|2
+Ikea|Loja sueca que terceiriza a montagem|2
+Muji|Marca japonesa que se vende sem marca|3
+Dyson|Aspirador que levou 5.127 protótipos|2
+Bic|Esferográfica de corpo transparente|1
+Clipe|Assistente do Word em forma de arame|2
+Post-it|Cola fraca que deu certo por engano|2
+Estilete|Bisturi do maquetista|2
+Tesoura|Perde para a pedra|1
+Cola|Gruda o papel e salva a prova|1
+Compasso|Tem uma perna fixa e outra que gira|1
+Esquadro|Triângulo do desenhista|1
+Cavalete|Tem três pernas e segura o quadro|1
+Prancheta|Mesa inclinada do arquiteto|1
+Tela|De algodão para o pintor, de LED para nós|1
+Lata|Embalagem que Warhol expôs em 32 sabores|2
+Rótulo|Roupa da garrafa|1
+Caixote|Móvel de feira que virou estante|1
+Garrafa|A da Coca se reconhece no escuro|1
+Embalagem|Some no lixo depois de vender o produto|1
+Pregador|Prende roupa e foto no varal do estúdio|1
+Alfinete|De segurança, foi joia de punk|1
+Placa|Aponta o caminho, se alguém projetou bem|1
+Totem|Sinalização vertical do shopping|2
+Outdoor|Cartaz de beira de estrada|1
+Letreiro|Hollywood tem um na montanha|1
+Seta|Sinal que todos seguem sem perguntar|1
+Mapa|O do metrô mente nas distâncias|1
+Metrô|Harry Beck lhe desenhou o mapa|2
+Beck|Fez o mapa do metrô de Londres como circuito|3
+Johnston|Edward da letra do metrô de Londres|3
+Suíço|Estilo de grade rígida e sem serifa|3
+Tschichold|Jan que redesenhou a Penguin|3
+Penguin|Livros de bolso com ave na capa|2
+Emigre|Revista digital de tipos dos anos 80|3
+Memória|A curta guarda uns sete itens|1
+Atenção|Recurso que a notificação rouba|1
+Ordem|Lado B do caos|2
+Caos|Estado da área de trabalho do designer|1
+Ideia|Lâmpada acesa sobre a cabeça|1
+Gosto|Não se discute, mas o cliente insiste|1
+Estilo|O homem é ele próprio, disse Buffon|2
+Autor|Barthes decretou sua morte|2
+Plágio|Inspiração sem crédito|1
+Cópia|A segunda via de tudo|1
+Detalhe|Deus mora nele, dizia o ditado de Mies|2
+Menos|É mais, no lema minimalista|1
+Mais|É igual a menos, no lema minimalista|2
+Musa|Inspirava antes do Pinterest|2
+Dom|Talento que dispensa horas de treino, dizem|2
+Olhar|O do designer se treina|2
+Mão|Faz esboço antes do mouse|2
+Centro|Onde o iniciante põe tudo|2
+Topo|Lugar nobre da página|1
+Base|Embaixo da pirâmide e da maquiagem|1
+Canto|Arredondado no botão, lírico no teatro|2
+Borda|Fina no design, recheada na pizza|1
+Raio|Metade do diâmetro, ou o que arredonda o botão|1
+Área|Base vezes altura|1
+Ponta|Fim do lápis|1
+Círculo|Perfeito, só o de Giotto|2
+Quadrado|Forma do feed original do Instagram|1
+Triângulo|Forma do play|1
+Cubo|Rubik o vestiu com seis cores|1
+Esfera|Forma da bola, menos no futebol americano|1
+Oval|Redondo que se esticou|1
+Elipse|Círculo visto de lado, ou palavra omitida|2
+Hexágono|Forma que as abelhas escolheram|1
+Losango|Amarelo na bandeira|1
+Estrela|Uma a cinco, na avaliação|1
+Espiral|Encadernação da apostila|1
+Reta|A menor distância, dizem|1
+Diagonal|Dá movimento à composição|1
+Paralela|Só encontra a irmã no infinito|2
+Textura|Aquilo que a tela não deixa sentir|2
+Padrão|O do calçadão de Copacabana é onda|2
+Volume|O que a sombra dá ao círculo|2
+Peso|O da fonte vai de light a black|2
+Tensão|Quase toque entre duas formas|2
+Unidade|O que falta ao slide de cinco fontes|2
+Contorno|Linha que a criança tenta não ultrapassar|1
+Perfil|Rosto de lado ou página da rede|1
+Nuance|Diferença que o cliente não nota e aprova|2
+Brilho|Luminosidade da tela na madrugada|1
+Harmonia|Acordo entre cores ou entre notas|1
+Análoga|Cor vizinha na roda|3
+Tríade|Três cores equidistantes na roda|2
+Primária|Cor que não nasce de mistura|1
+Quente|Vermelho é, azul não|1
+Fria|Cor que recua no quadro|2
+Opaco|Contrário de transparente|1
+Vibrar|O que o vermelho faz sobre o azul|2
+Criar|Verbo do primeiro dia da Bíblia|2
+Ornar|Enfeitar, para horror de Loos|2
+Alinhar|Pôr na mesma linha, objetos ou ideias|1
+Esboçar|Pensar com o lápis|2
+Iterar|Fazer de novo, só que melhor|2
+Testar|Descobrir que ninguém achou o botão|2
+Simples|Difícil de fazer e fácil de usar|2
+Óbvio|Só depois que alguém desenha|2
+IBM|Empresa das oito listras de Paul Rand|2
+MTV|Canal cujo logo mudava a cada vinheta|2
+NASA|Alterna os logotipos minhoca e almôndega|2
+BMW|Marca azul e branca da Baviera|1
+Nike|Marca do swoosh de 35 dólares|1
+Apple|Marca da mordida|1
+Puma|Marca do felino que salta na caixa de tênis|1
+Audi|Marca das quatro argolas|1
+Adidas|Marca de três listras|1
+Lacoste|Grife do jacaré no peito|1
+Shell|Posto que tem concha como marca|1
+Sereia|Figura do copo da Starbucks|1
+Maçã|Newton, Eva e Jobs têm a sua|1
+Panda|Bicho em preto e branco da WWF|1
+Donner|Hans das vinhetas prateadas da Globo|3
+Oca|Prédio branco de Niemeyer no Ibirapuera|2
+Asa|Sul ou Norte, no avião de Lucio Costa|2
+Cru|Concreto assim é brutalista|2
+Ovo|Cadeira de Arne Jacobsen|3
+Set|Cenário montado para a foto|2
+Hex|Código de cor com cerquinha|3
+CTA|Botão que implora pelo clique (sigla)|3
+CAD|Projeto na tela, não na prancheta (sigla)|3
+PSD|Arquivo com 200 camadas sem nome (sigla)|3
+PDF|Vai para a gráfica com o sufixo final_v7|1
+CSS|Folha de estilo que odeia centralizar (sigla)|3
+LED|Luz que aposentou a lâmpada quente (sigla)|1
+NFT|Macaco digital que já valeu milhões|2
+Mac|Computador da estreia dos ícones de Kare|2
+Art|Nouveau ou déco, em francês|2
+Kit|Conjunto de peças prontas da interface|1
+Sol|Luz grátis do fotógrafo na hora dourada|1
+Pão|O de Açúcar é cartão-postal do Rio|1
+Ma|O vazio, na estética japonesa|3
+UX|Pesquisa antes da tela (sigla)|3
+UI|Botões, cores e telas (sigla)|3
+TV|Tela que já foi móvel de madeira|1
+Adobe|Tijolo de barro ou dona do Photoshop|1
+Canva|Onde o cliente faz sozinho em cinco minutos|2
+Corel|Dona do Draw das gráficas brasileiras|2
+Sketch|App de interfaces que o Figma destronou|3
+Miro|Quadro branco infinito de reunião remota|3
+Paint|Editor de quem nunca abriu o Photoshop|1
+Quark|Diagramador vencido pelo InDesign|3
+Blender|Programa livre de 3D, liquidificador em inglês|3
+Rhino|Modelador 3D com nome de rinoceronte|3
+Maya|Programa de animação com nome de povo|3
+Wacom|Marca da mesa digitalizadora|3
+Behance|Portfólio on-line da Adobe|3
+Pinterest|Mural de referências sem fim|2
+Photoshop|Virou verbo de retocar celebridade|1
+Flat|Design sem sombra nem relevo|3
+Aqua|Visual de balas molhadas do primeiro Mac OS X|3
+Metrópolis|Cidade retrofuturista de Fritz Lang|2
+Neumorfismo|Botões que parecem inflados no fundo|3
+Skeumorfismo|Agenda digital com costura de couro|3
+Interface|Fronteira entre a pessoa e a máquina|1
+Interação|Conversa entre gesto e resposta|2
+Ergonomia|Estudo que evita a dor nas costas|1
+Semiótica|Estudo dos signos, sem horóscopo|2
+Heurística|Regra prática de avaliação da tela|2
+Usabilidade|Nielsen a mede com cinco pessoas|2
+Legibilidade|Falta à letra de médico|1
+Infográfico|Desenho que explica dados|1
+Obsolescência|Programada, faz a lâmpada morrer cedo|1
+Pizza|Gráfico que Tufte não come|2
+Legenda|Explica as cores do mapa|1
+Playfair|William que inventou o gráfico de pizza|3
+Minard|Mapeou a derrota de Napoleão na neve|3
+Bertin|Jacques da "Semiologia gráfica"|3
+Sankey|Diagrama de fluxos de larguras diferentes|3
+Dashboard|Painel que era do carro antes do software|2
+Storyboard|Quadrinhos que antecedem o filme|2
+Papel|Aceita tudo, até projeto ruim|1
+Folha|A A4 mede 297 milímetros de altura|1
+Resma|Quinhentas folhas|2
+Envelope|Ícone do e-mail que já teve selo|1
+Carimbo|Tinta de repartição|1
+Etiqueta|Pinica na nuca ou ensina bons modos|1
+Crachá|Identidade pendurada no pescoço|1
+Cardápio|Layout que faz pedir o prato mais caro|1
+Livro|Objeto que dispensa bateria e manual|1
+Revista|Publicação que esperava no dentista|1
+Jornal|Embrulhava peixe no dia seguinte|1
+Editorial|Ensaio de moda ou opinião do jornal|2
+Sumário|Lista de capítulos do começo do livro|1
+Manchete|Letra enorme da primeira página|1
+Título|O que se lê antes de desistir do texto|1
+Gibi|Revista em quadrinhos|1
+Balão|Guarda a fala no quadrinho|1
+Quadro|Van Gogh vendeu pouquíssimos|1
+Letra|Tem espinha, olho, orelha e perna|2
+Alfabeto|A coleção de 26 do tipógrafo|1
+Maiúscula|Letra que morava na gaveta de cima|2
+Minúscula|A única opção no estilo de e. e. cummings|2
+Caligrafia|Aula que inspirou as fontes do Mac|2
+Lettering|Palavra desenhada, não digitada|3
+Mural|Pintura de parede de Kobra|1
+Kobra|Eduardo dos murais coloridos gigantes|3
+Banksy|Artista cujo quadro se picotou no leilão|2
+Estêncil|Molde vazado de Banksy|2
+Adesivo|Cobre a tampa do notebook do dev|1
+Versalete|Maiúscula com altura de minúscula|3
+Capitular|Letra enorme que abre o texto|3
+Medianiz|Margem interna, junto à costura do livro|3
+Cedilha|Ganchinho pendurado no "c"|1
+Travessão|Abre o diálogo e, hoje, denuncia a IA|1
+Asterisco|Estrelinha que esconde a pegadinha|1
+Ampersand|O "e" comercial, em inglês|3
+Vírgula|Pausa que mata ou salva réu|1
+Trema|Dois pontinhos aposentados em 2009|1
+Crase|Fusão que assusta diante de "a"|1
+Colchete|Parêntese quadrado, ou fecho de sutiã|1
+Aldo|Manúcio, impressor de livros de bolso|3
+Linotipo|Máquina que fundia uma linha por vez|3
+Gutenberg|Ourives de Mainz que imprimiu a Bíblia|1
+Fraktur|Letra gótica dos velhos jornais alemães|3
+Palatino|Fonte de Zapf e colina de Roma|3
+Garamond|Claude francês sempre em catálogo|3
+Baskerville|Tipo com sobrenome de cão de Sherlock|3
+Frutiger|Adrian da Univers|3
+Univers|Família suíça que trocou nomes por números|3
+Verdana|Fonte larga feita para telas ruins|3
+Georgia|Serifada de Matthew Carter, xará de estado|3
+Courier|Fonte dos roteiros de cinema|3
+Calibri|Aposentou a Times no Word de 2007|2
+Papyrus|Fonte do letreiro de "Avatar"|3
+Wingdings|Fonte que só fala por símbolos|3
+Comic Sans|Fonte mais zombada do escritório|2
+Trajan|Fonte de cartaz épico, tirada de coluna romana|3
+Rockwell|Serifa quadrada, xará de ilustrador|3
+Slab|Serifa grossa de cartaz de faroeste|3
+Sans|Sem, em francês e nas fontes sem pezinho|2
+Script|Fonte que imita letra de mão|2
+Tracking|Espaço entre letras, aplicado em bloco|3
+Leading|A entrelinha, no tempo do chumbo inglês|3
+Pangrama|Frase da raposa marrom e do cão preguiçoso|3
+Justificado|Texto reto dos dois lados e cheio de buracos|2
+Tiragem|Número de exemplares impressos|1
+Gramatura|Peso do papel por metro quadrado|2
+Sangria|Sobra que a guilhotina leva|3
+Retícula|Pontinhos que Lichtenstein ampliou|3
+Fotolito|Filme transparente da velha gráfica|3
+Serigrafia|Técnica das Marilyns de Warhol|2
+Warhol|Fez da lata de sopa um retrato|2
+Lombada|Costas do livro, susto do motorista|2
+Colofão|Nota final com a fonte e o papel do livro|3
+Brochura|Livro sem capa dura|2
+Folder|Impresso dobrado, ou pasta em inglês|2
+Panfleto|Papel de esquina que vai do bolso ao lixo|1
+Catálogo|Mostruário impresso da loja|1
+Portfólio|Currículo que se mostra em imagens|1
+Kahn|Perguntou ao tijolo o que ele queria ser|3
+Siza|Português da Fundação Iberê Camargo|3
+Utzon|Dinamarquês da Ópera de Sydney|3
+Lelé|Arquiteto dos hospitais Sarah|3
+Meier|Richard dos museus sempre brancos|3
+Barragán|Luis dos muros cor-de-rosa do México|3
+Calatrava|Santiago do Museu do Amanhã|3
+Koolhaas|Rem de "Nova York delirante"|3
+Zumthor|Suíço das termas de Vals|3
+Palladio|Andrea das villas do Vêneto|3
+Bernini|Autor das colunas da praça São Pedro|3
+Vitrúvio|Romano do homem no círculo e no quadrado|3
+Venturi|Respondeu a Mies que menos é um tédio|3
+Eiffel|Engenheiro da torre que Paris odiou|1
+Pisa|Torre famosa por um erro de fundação|1
+Louvre|Palácio que virou museu com pirâmide|1
+Copan|Edifício em "S" do centro de São Paulo|2
+MASP|Caixa vermelha suspensa na Paulista|1
+Pampulha|Lagoa mineira com igreja de Niemeyer|2
+Alvorada|Palácio cujas colunas viraram símbolo|2
+Inhotim|Museu a céu aberto de Brumadinho|2
+Partenon|Templo de colunas dóricas em Atenas|1
+Dórico|Capitel mais simples dos três gregos|2
+Jônico|Capitel de duas volutas|2
+Coríntio|Capitel de folhas de acanto|2
+Casa|A da Cascata foi obra de Wright|2
+Torre|A de Tatlin nunca saiu da maquete|2
+Tatlin|Vladimir da torre inclinada que não se ergueu|3
+Ponte|Liga margens, ou tela e código|1
+Muro|Tela gratuita do grafiteiro|1
+Parede|Tem ouvidos e, às vezes, papel|1
+Teto|O da Sistina deu torcicolo|1
+Piso|Taco, porcelanato ou salário mínimo|1
+Taco|Madeira do piso de apartamento antigo|1
+Jardim|O vertical sobe a fachada|1
+Calçada|A de Copacabana tem ondas|1
+Praça|Banco, árvore e coreto|1
+Obra|A de arte e a do vizinho às sete da manhã|1
+Andaime|Esqueleto provisório da fachada|1
+Gesso|Sanca do teto ou braço quebrado|1
+Taipa|Barro socado das casas coloniais|2
+Tenda|Teto de circo e de beduíno|1
+Iglu|Casa de blocos em que se mora no gelo|1
+Palafita|Casa de pernas na beira do rio|1
+Claraboia|Janela no teto|1
+Vitrine|Museu do que está à venda|1
+Mezanino|Meio andar entre dois inteiros|1
+Sacada|Varanda pequena ou ideia esperta|1
+Sótão|Andar dos fantasmas e das caixas|1
+Hall|Entrada do prédio, em inglês|1
+Tatame|Mede o quarto japonês|2
+Origami|Dobradura que vira tsuru|1
+Kintsugi|Remendo de ouro na louça quebrada|3
+Wabi-sabi|Beleza japonesa do imperfeito|3
+Ikebana|Arranjo de flores com vazio calculado|2
+Bonsai|Árvore em escala de maquete|1
+Zen|Jardim de areia riscada a ancinho|2
+Penrose|Triângulo impossível de matemático|3
+Kandinsky|Pintor de "Do espiritual na arte"|3
+Malevich|Pintou um quadrado preto e parou ali|3
+Lygia|Clark dos bichos de dobradiça|3
+Oiticica|Hélio dos parangolés|3
+Parangolé|Capa de vestir arte, de Oiticica|3
+Volpi|Pintor das bandeirinhas|2
+Cruz|Símbolo suíço, branco no vermelho|1
+Heráldica|Arte dos brasões|2
+Brasão|Logotipo de família nobre|2
+Bandeira|Logotipo de país|1
+Moeda|Tem cara, coroa e projeto gráfico|1
+Cédula|Design que a gente troca por pão|1
+Rolex|Relógio da coroa de cinco pontas|2
+Tupperware|Pote cuja tampa sempre some|1
+Moleskine|Caderneta de elástico do criativo|2
+Caderno|Bloco pautado ou pontilhado|1
+Agenda|Caderno que janeiro usa e março abandona|1
+Giz de cera|Lápis gorducho da pré-escola|1
+Aquarela|Pintura de água e música de Toquinho|1
+Óleo|Tinta que demora semanas para secar|1
+Têmpera|Tinta com gema de ovo|2
+Afresco|Pintura que entra no reboco úmido|2
+Gravura|Imagem que nasce em série|2
+Xilogravura|Matriz de madeira do cordel|1
+Litografia|Impressão a partir da pedra|2
+Buril|Ferramenta do gravador de metal|3
+Goiva|Ferramenta que cava a madeira da matriz|3
+Rolo|Pinta a parede e estica a massa|1
+Spray|Lata do grafiteiro|1
+Esmalte|Pinta a unha e reveste a panela|1
+Verso|O outro lado da folha|1
+Frente|O lado do cartaz que se vê|1
+Avesso|Lado de dentro da roupa|1
+Retalho|Sobra que vira colcha|1
+Bico de pena|Desenho fino de tinta e paciência|2
+Molhado|Estado do aviso de tinta fresca|1
+Seco|Estado da tinta que já se pode tocar|1
+Liso|Papel sem pauta|1
+Fino|Traço de nanquim 0.1|1
+Largo|Contrário de estreito e de condensado|1
+Raro|O que sobrevive a duas revisões do cliente|2
+Novo|O que toda embalagem promete ser|1
+Leve|Peso 300 da fonte|2
+Eterno|O que todo logotipo quer parecer|2
+Lento|Transição de dois segundos|1
+Easing|Aceleração suave da animação|3
+Loop|Animação que não acaba|2
+Quadro-chave|Marco da animação na linha do tempo|3
+Pixar|Estúdio da luminária saltitante|1
+Luxo|Luminária mascote da Pixar|3
+Disney|Criou o rato antes do mouse|1
+Tron|Filme de linhas de neon dentro do computador|3
+Bond|James das aberturas de Maurice Binder|2
+Kubrick|Diretor fã de simetria e de Futura|2
+Wes|Anderson dos quadros simétricos em tom pastel|2
+Hitchcock|Contratou Saul Bass para dar vertigem|2
+Ghibli|Estúdio de Totoro|2
+Alt|Texto que descreve a imagem para quem não vê|3
+Aria|Prefixo dos atributos de acessibilidade|3
+Braille|Alfabeto de seis pontos em relevo|1
+Libras|Língua que se faz com as mãos|1
+Tátil|Piso de bolinhas da calçada|1
+Inclusivo|Design que não deixa ninguém do lado de fora|1
+Universal|Design que serve a todos sem adaptação|2
+Ergo|Logo, na frase de Descartes|2
+Pé-direito|Altura entre o chão e o teto|1
+Mão-francesa|Suporte da prateleira|2
+Cadarço|Amarra o tênis e o tropeço|1
+Chinelo|O de tiras tem sola de grão de arroz|1
+Berço|Cama com grade|1
+Beliche|Cama com segundo andar|1
+Cabide|Ombros de madeira do guarda-roupa|1
+Guarda-chuva|Abre no temporal e some no ônibus|1
+Lâmpada|Ideia no quadrinho, clichê no logotipo|1
+Vela|Luz que se apaga com desejo|1
+Maçaneta|Diz sem palavras como abrir|1
+Tomada|Rosto de três furos, só no Brasil|1
+Volante|Roda que dirige as outras|1
+Farol|Olho do carro|1
+Curinga|Peça flexível do guarda-roupa ou do baralho|2
+Rosto|Lado da folha onde se lê primeiro|2
+Pena|Escrevia antes da Bic|1
+Lixa|Papel áspero do marceneiro|1
+Nesga|Triângulo de pano que alarga a saia|3
+Rasgo|Defeito que encarece a calça|2
+Ripa|Madeira fina que voltou nos painéis|1
+Urna|Tecla verde, bipe e design brasileiro|1
+Zelo|Cuidado com o que ninguém vai notar|2

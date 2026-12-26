@@ -1,40 +1,851 @@
-Sprint|Corrida curta que se repete até virar maratona
-Backlog|Lista que cresce mesmo quando se trabalha
-Kanban|Cartão japonês que limita o trabalho em andamento
-Scrum|Saiu do rúgbi para as salas de reunião
-Retrospectiva|Reunião que olha para trás para tropeçar menos adiante
-Escopo|Cresce em silêncio quando ninguém diz não
-Prazo|Douglas Adams adorava o zunido que ele faz ao passar
-Estimativa|Palpite que o cliente anota como promessa
-Burndown|Gráfico que deveria descer
-Épico|História grande demais para uma iteração, ou para Homero
-Gargalo|Limita a garrafa e a vazão da equipe
-Stakeholder|Parte interessada que aparece na véspera
-Gantt|Engenheiro das barras que atrasam juntas
-Marco|Ponto de controle do cronograma, xará de Polo
-Risco|Só vira problema quando acontece
-Mitigar|Abrandar antes que vire incêndio
-Parkinson|Sua lei diz que o trabalho se expande até ocupar todo o tempo
-Brooks|Avisou que pôr gente em projeto atrasado o atrasa mais
-Conway|Sua lei faz o sistema copiar o organograma
-Pareto|Italiano dos oitenta e vinte
-Goodhart|Sua lei arruína toda métrica que vira meta
-Fibonacci|Sequência de coelhos adotada pelo planning poker
-Velocidade|Média de pontos que não serve para comparar times
-Daily|Quinze minutos em pé que duram quarenta sentados
-Impedimento|No futebol, anula o gol; na equipe, trava a tarefa
-Contingência|Plano B com verba
-Requisito|Estava claro, até alguém perguntar
-Ata|Memória da reunião que ninguém relê
-Pauta|Sem ela, a reunião vira conversa
-Roadmap|Mapa de um futuro sujeito a alterações
-Kickoff|Pontapé inicial com apresentação de slides
-Orçamento|Costuma acabar antes do projeto
-Consenso|Acordo em que ninguém sai feliz, mas todos saem
-Delegar|Passar a tarefa sem largar a responsabilidade
-Resiliência|Voltar à forma depois da pressão, na física e no RH
-Autonomia|Promete-se ao time e mede-se no carro elétrico
-Cronograma|Obra de ficção ordenada por datas
-Priorizar|Dizer não com método
-Pivotar|Mudar de rumo sem admitir o erro
-Métrica|O que não a tem, dizem, não se gerencia
+Sprint|Corrida curta que se repete até virar maratona|2
+Backlog|Lista que cresce mesmo quando se trabalha|3
+Kanban|Cartão japonês que limita o que está em curso|2
+Scrum|Saiu do rúgbi para as salas de reunião|2
+Retrospectiva|Olha para trás para tropeçar menos adiante|1
+Escopo|Cresce em silêncio quando ninguém diz não|2
+Prazo|Douglas Adams adorava o zunido dele ao passar|2
+Estimativa|Palpite que o cliente anota como promessa|1
+Burndown|Gráfico que deveria descer|3
+Épico|História grande demais, da sprint a Homero|2
+Gargalo|Limita a garrafa e a vazão da equipe|1
+Stakeholder|Parte interessada que aparece na véspera|3
+Gantt|Engenheiro das barras que atrasam juntas|3
+Marco|Ponto de controle do cronograma, xará de Polo|2
+Risco|Só vira problema quando acontece|2
+Mitigar|Abrandar antes que vire incêndio|2
+Parkinson|Sua lei estica o trabalho até ocupar o tempo|3
+Brooks|Avisou: mais gente no atraso, mais atraso|3
+Conway|Sua lei faz o sistema copiar o organograma|3
+Pareto|Italiano dos oitenta e vinte|2
+Goodhart|Sua lei arruína toda métrica que vira meta|3
+Fibonacci|Sua sequência de coelhos foi parar no poker|2
+Velocidade|Média de pontos que não serve para comparar|2
+Daily|Dura quinze minutos em pé, quarenta sentada|3
+Impedimento|Anula o gol e trava a tarefa|1
+Contingência|Plano B com verba|2
+Requisito|Estava claro, até alguém perguntar|2
+Ata|Memória da reunião que ninguém relê|1
+Pauta|Sem ela, a reunião vira conversa|1
+Roadmap|Mapa de um futuro sujeito a alterações|2
+Kickoff|Pontapé inicial com apresentação de slides|2
+Orçamento|Costuma acabar antes do projeto|1
+Consenso|Ninguém sai feliz, mas todos concordam|1
+Delegar|Passar a tarefa sem largar a responsabilidade|1
+Resiliência|Voltar à forma depois da pressão|1
+Autonomia|Promete-se ao time e mede-se no carro elétrico|2
+Cronograma|Obra de ficção ordenada por datas|1
+Priorizar|Dizer não com método|2
+Pivotar|Mudar de rumo sem admitir o erro|2
+Métrica|O que não a tem, dizem, não se gerencia|2
+Meta|Ponto de chegada que muda no trimestre|1
+Ação|Item da ata ou pedaço da empresa|1
+Lead|Contato que vendas quer aquecer|3
+Demo|Hora em que o que funcionava para de funcionar|2
+Time|Onze em campo, dez ou menos no Scrum|1
+Dono|O do produto cuida do backlog|2
+Tribo|Grupo de squads no modelo Spotify|2
+Squad|Esquadrão que trocou a farda pelo moletom|3
+Guilda|Corporação medieval ressuscitada pelo Spotify|2
+Líder|Vai na frente e assume a culpa|1
+Chefe|Manda, mas nem sempre lidera|1
+Papel|O que cada um faz, ou onde se assina|1
+Post-it|Decora a parede da sala de planejamento|1
+Quadro|Parede de colunas a fazer, fazendo e feito|1
+Cartão|Anda da esquerda para a direita no quadro|2
+Coluna|Divisão do quadro onde a tarefa estaciona|1
+Feito|Estado que exige definição em comum|2
+Pronto|Mentira de quem falta só testar|2
+Fila|Lugar onde as tarefas esperam, segundo Little|1
+Little|Sua lei relaciona fila, vazão e espera|3
+Vazão|Entregas por semana|2
+Ciclo|Tempo entre pegar a tarefa e entregá-la|2
+WIP|Trabalho em andamento, para limitar (sigla)|3
+Lean|Enxuto, em inglês e na Toyota|2
+Toyota|Montadora que ensinou a parar a linha|2
+Ohno|Taiichi, pai do sistema Toyota|3
+Kaizen|Melhoria contínua, em japonês|3
+Muda|Desperdício em japonês, planta em português|3
+Andon|Corda que para a linha de montagem|3
+Gemba|O chão de fábrica, em japonês|3
+Jidoka|Automação com toque humano, na Toyota|3
+Seis Sigma|Método de faixas pretas e poucos defeitos|2
+Sigma|Letra grega do desvio-padrão|2
+PDCA|Ciclo de planejar, fazer, checar e agir|3
+Deming|Ensinou qualidade aos japoneses|3
+Juran|Trilogia da qualidade leva seu nome|3
+Ishikawa|Pôs as causas em espinha de peixe|3
+Drucker|Pai da administração moderna|3
+Taylor|Cronometrou o operário com a pá|2
+Ford|Aceitava qualquer cor, desde que fosse preta|1
+Fayol|Francês do prever, organizar e controlar|3
+Mayo|Elton das experiências de Hawthorne|3
+Maslow|Psicólogo da pirâmide das necessidades|2
+Porter|Michael das cinco forças|3
+Kotler|Philip dos quatro pês|3
+Mintzberg|Desenhou as configurações da organização|3
+Senge|Peter da quinta disciplina|3
+Goldratt|Autor de "A meta", caçador de gargalos|3
+Ries|Eric da startup enxuta|3
+Blank|Steve, que mandou sair do prédio|3
+Grove|Andy dos objetivos da Intel|3
+Doerr|Levou os OKRs ao Google|3
+Welch|Jack que cortava os dez por cento de baixo|3
+Beck|Kent da programação extrema|3
+Cohn|Mike das histórias e das estimativas|3
+Lencioni|Patrick das cinco disfunções do time|3
+Tuckman|Viu o time se formar, brigar e só então render|3
+Covey|Sete hábitos levam sua assinatura|3
+Allen|David do método GTD|3
+Cirillo|Francesco do tomate cronometrado|3
+Pomodoro|Tomate de 25 minutos|2
+Hawthorne|Efeito de render mais por ser observado|3
+Hofstadter|Sua lei conta com ela mesma e ainda atrasa|3
+Peter|Princípio que promove até a incompetência|3
+Dilbert|Tirinha do escritório e do chefe de topete|2
+Murphy|O que pode dar errado fica por conta dele|2
+Price|Deu metade da obra à raiz quadrada do time|3
+Dunbar|Número de cerca de 150 amigos possíveis|3
+Eisenhower|General da matriz de urgente e importante|2
+Moore|Gordon que dobrou os transistores|3
+Amdahl|Limitou o ganho de paralelizar|3
+Occam|Frade da navalha|2
+Hanlon|Navalha que troca maldade por burrice|3
+Smith|Adam da mão invisível|2
+Keynes|Lembrou que a longo prazo morreremos todos|2
+Marx|Deu ao capital três volumes|1
+Ricardo|David das vantagens comparativas|3
+Malthus|Temia mais bocas do que pão|2
+Schumpeter|Batizou a destruição criativa|3
+Nash|Seu equilíbrio rendeu Nobel e filme|2
+Kahneman|Psicólogo do rápido e devagar|3
+Thaler|Economista do empurrãozinho|3
+Friedman|Dizia que não existe almoço grátis|3
+Hayek|Austríaco de "O caminho da servidão"|3
+Laffer|Desenhou uma curva de impostos no guardanapo|3
+Phillips|Curva de inflação e desemprego|3
+Veblen|Bem que vende mais por ser caro|3
+Giffen|Bem pobre que vende mais quando sobe|3
+Engel|Viu a comida pesar mais no bolso do pobre|3
+Gini|Mede desigualdade, de zero a um|2
+Okun|Ligou o desemprego ao PIB|3
+Gresham|Dono da lei em que moeda ruim expulsa a boa|3
+Ponzi|Pirâmide financeira com sobrenome italiano|2
+Bezos|Regra das duas pizzas por equipe|2
+Jobs|Steve demitido da própria empresa|1
+Musk|Dono de foguete, carro e rede social|1
+Gates|Largou Harvard para vender janelas|1
+Buffett|Oráculo de Omaha|2
+Sun Tzu|General que virou guru corporativo|2
+Maquiavel|Melhor ser temido que amado, aconselhou|1
+Pirro|Rei da vitória que custa mais que a derrota|2
+Sísifo|Empurra o backlog morro acima para sempre|2
+Hércules|Entregou doze trabalhos no prazo do rei|1
+Ulisses|Levou dez anos a mais no cronograma de volta|2
+Noé|Entregou a arca antes da chuva|1
+RH|Setor que chama demissão de transição (sigla)|1
+CEO|Presidente que fala inglês (sigla)|1
+CFO|Guardião do cofre na diretoria (sigla)|3
+CTO|Diretor que já soube programar (sigla)|3
+PMO|Escritório que cuida dos projetos (sigla)|3
+PMI|Instituto do guia PMBOK (sigla)|3
+OKR|Objetivo com resultado mensurável (sigla)|3
+KPI|Número que o painel vigia (sigla)|3
+SLA|Prazo de atendimento em contrato (sigla)|3
+NDA|Contrato de bico calado (sigla)|3
+RFP|Convite a fornecedores para propor (sigla)|3
+MVP|Mínimo no produto, máximo no basquete (sigla)|2
+POC|Teste que acaba indo para produção (sigla)|3
+ROI|Rei francês, retorno em finanças (sigla)|2
+CAC|Quanto custa conquistar um cliente (sigla)|3
+LTV|Quanto o cliente vale na vida toda (sigla)|3
+MRR|Receita que volta todo mês (sigla)|3
+NPS|De zero a dez, você nos indicaria? (sigla)|3
+SaaS|Aluguel de software (sigla)|3
+EAP|Árvore de entregas do projeto (sigla)|3
+PERT|Estimativa de três pontos (sigla)|3
+RACI|Matriz de quem faz e quem responde (sigla)|3
+SMART|Meta esperta, em cinco letras inglesas|3
+SWOT|Forças, fraquezas e dois externos (sigla)|3
+FOFA|SWOT em bom português|3
+DRE|Demonstra o resultado do exercício (sigla)|3
+PIB|Soma das riquezas do país (sigla)|1
+IPO|Estreia na bolsa (sigla)|2
+IPCA|Termômetro oficial da inflação (sigla)|2
+Selic|Taxa que o Copom decide|1
+Copom|Comitê que mexe nos juros|1
+CDI|Taxa entre bancos que mede sua aplicação|2
+CDB|Empréstimo que você faz ao banco (sigla)|2
+FGTS|Fundo do trabalhador (sigla)|1
+CLT|Vale-refeição, férias e carteira (sigla)|1
+PJ|Empresa de uma pessoa só, na prática (sigla)|1
+MEI|Microempresa de um só (sigla)|1
+CNPJ|CPF da empresa (sigla)|1
+IR|Morde o salário em forma de leão (sigla)|1
+ISS|Imposto municipal, ou estação espacial|2
+IOF|Imposto escondido no câmbio (sigla)|2
+Pix|Aposentou o "TED cai amanhã"|1
+FMI|Empresta a países e manda a conta (sigla)|1
+BNDES|Banco federal do desenvolvimento (sigla)|1
+CVM|Xerife do mercado de capitais (sigla)|2
+Touro|Bicho do mercado em alta|2
+Urso|Bicho do mercado em baixa|2
+Bolsa|A de valores sobe, a de mão pesa|1
+Juro|Aluguel do dinheiro|1
+Lucro|O que sobra depois de tudo|1
+Ágio|O que se paga acima do valor|1
+Custo|O afundado não deveria pesar na decisão|2
+Renda|Fixa ou variável, na carteira|1
+Preço|Na etiqueta, sempre termina em 99|1
+Valor|O que se recebe, para Buffett|2
+Venda|Fecha negócio ou cobre os olhos|1
+Troca|Comércio antes da moeda|1
+Cota|Pedaço de consórcio|1
+Cofre|Porquinho de adulto|1
+Caixa|O fluxo dele mata mais que prejuízo|2
+Conta|Chega no fim do jantar|1
+Saldo|O que resta na conta|1
+Débito|Sai da conta na hora|1
+Crédito|Confiança com limite no cartão|1
+Boleto|Prova de que a vida adulta começou|1
+Fatura|Surpresa mensal do cartão|1
+Recibo|Papel que prova que foi pago|1
+Cheque|Folha que podia voltar sem fundos|1
+Real|Moeda que nasceu em 1994|1
+Dólar|Moeda apelidada de verdinha|1
+Euro|Moeda de Lisboa e Berlim|1
+Libra|Moeda inglesa ou signo|1
+Iene|Moeda dos cartões do kanban|3
+Ouro|Lastro que Nixon aposentou|2
+Taxa|Letra miúda do banco|2
+Multa|Preço do atraso previsto em contrato|1
+Mora|Atraso, no contrato|2
+Fundo|Junta o dinheiro de muitos, ou o do poço|1
+Ativo|O que a empresa tem|1
+Passivo|O que a empresa deve|1
+Dívida|A técnica também cobra juros|1
+Fiador|Amigo que assina e se arrepende|1
+Aval|Assinatura que garante a do outro|2
+Banco|Empresta guarda-chuva só com sol|2
+Agiota|Banco sem gerente nem lei|1
+Sócio|Divide o lucro e, a contragosto, o prejuízo|1
+Anjo|Investidor de asas e cheque|1
+Rodada|Captação de startup ou cerveja da mesa|2
+Seed|Semente, na primeira captação|3
+Unicórnio|Bicho lendário de um bilhão de dólares|1
+Startup|Garagem com investidor|1
+Pitch|Ideia vendida em um elevador|2
+Deck|Slides do investidor ou madeira da piscina|3
+Slide|Muitos deles escondem falta de ideia|1
+Planilha|O verdadeiro ERP de toda empresa|2
+Excel|Sistema crítico que ninguém admite|1
+Jira|Lá o ticket nasce, vive e é reaberto|3
+Trello|Quadro de cartões da Atlassian|3
+Slack|Folga, em inglês, que virou mensageiro|3
+Zoom|Reunião em quadradinhos|1
+Teams|Chat corporativo da Microsoft|1
+Notion|Wiki que cada um organiza de um jeito|3
+E-mail|O que aquela reunião poderia ter sido|1
+Anexo|Esquecido no primeiro envio|1
+Assunto|Campo que chega com "RES: RES: ENC:"|1
+Agenda|Mostra que não há horário livre até maio|1
+Convite|Bloqueia a agenda alheia|1
+Call|Reunião que ficou chique|1
+Mudo|"Você está no...", refrão da pandemia|1
+Câmera|Fechada na reunião das oito|1
+Reunião|Forma prática de adiar decisões|1
+Atraso|Primeiro se nega, depois se replaneja|2
+Adiar|Resolver amanhã, com cerimônia|1
+Alinhar|Marcar reunião para concordar de novo|2
+Sinergia|Dois mais dois igual a cinco, em slides|2
+Mindset|Palavra de coach para jeito de pensar|2
+Entrega|O que conta, no fim da sprint|1
+Data|A de lançamento já foi anunciada|1
+Dia|O útil tem oito horas, na teoria|1
+Hora|A extra nem sempre aparece no banco|1
+Mês|Fecha para alegria do financeiro|1
+Ano|O fiscal nem sempre começa em janeiro|1
+Semana|Unidade em que "só mais uma" se repete|1
+Sexta|Dia em que não se faz deploy|1
+Segunda|Dia com má fama no escritório|1
+Véspera|Dia em que o risco se revela|2
+Ontem|Prazo favorito do cliente|1
+Amanhã|Dia em que a tarefa fica pronta|1
+Já|Prazo de duas letras|1
+ASAP|O mais rápido possível, em inglês (sigla)|2
+Urgente|Etiqueta colada em tudo|1
+Bombeiro|Função não oficial do gerente|2
+Herói|Salva o projeto que ele mesmo atrasou|2
+Crise|Oportunidade, diz quem não está nela|1
+Pânico|Metodologia da última semana|2
+Estresse|Dor de cabeça com crachá|1
+Burnout|Quando o incêndio é em quem trabalha|2
+Turnover|Porta giratória do RH|3
+Bônus|Cenoura de fim de ano|1
+Salário|Os romanos o ligavam ao sal|1
+Aumento|Pedido que exige coragem e planilha|1
+Demissão|Reunião marcada para dali a cinco minutos|1
+Layoff|Corte em massa com e-mail carinhoso|2
+Contrato|Só se relê quando dá briga|1
+Cláusula|Item do contrato, pétrea na Constituição|1
+Acordo|Melhor um mau do que uma boa briga|1
+BATNA|Plano B do negociador de Harvard (sigla)|3
+Âncora|Primeiro número dito na negociação|2
+Blefe|Aposta alta com cartas baixas|1
+Oferta|Encontra a demanda no meio do gráfico|1
+Demanda|Sobe quando o preço cai|1
+Proposta|Irrecusável, a do Poderoso Chefão|1
+Impasse|Ninguém cede e o café esfria|1
+Mediador|Terceiro que não toma partido|1
+Árbitro|Decide o litígio ou o pênalti|1
+Greve|Braços cruzados em assembleia|1
+Sindicato|Negocia em nome da categoria|1
+Fusão|Casamento de empresas ou de átomos|1
+Cisão|Divórcio de empresas|2
+Holding|Empresa que tem empresas|2
+Truste|Rockefeller montou um de petróleo|2
+Cartel|Concorrentes que combinam o preço|1
+Dumping|Vender barato para quebrar o rival|2
+Monopólio|Um só vende, no mercado e no tabuleiro|1
+Oligopólio|Poucos vendem, muitos pagam|1
+Franquia|Loja clonada, ou a parte que o seguro não paga|1
+Filial|Empresa fora de casa|1
+Matriz|Sede da empresa ou tabela da álgebra|1
+Sede|Onde a empresa mora, ou falta de água|1
+Nicho|Mercado pequeno em que cabe um santo|2
+Rival|O Fla, para o Flu|1
+Fosso|Defesa do castelo e da empresa de Buffett|2
+Visão|Frase inspiradora na parede da recepção|2
+Missão|Razão de ser da empresa, impossível no cinema|1
+Tática|Estratégia de curto alcance|1
+Plano|O inimigo é o primeiro a desmenti-lo|2
+Rumo|O que se perde sem estratégia|1
+Norte|Estrela da métrica principal|2
+Rota|Caminho recalculado|1
+Radar|Gráfico em teia da avaliação|2
+Bússola|Aponta o norte e não a saída|1
+Peão|Peça sacrificada que sonha com a coroa|1
+Dama|Peça mais poderosa do tabuleiro|1
+Xeque|Aviso de que o rei corre perigo|1
+Oceano|Azul, na estratégia sem concorrentes|2
+Vaca|Leiteira, na matriz BCG|2
+BCG|Matriz da vaca, do cão e da estrela (sigla)|3
+Cão|Produto sem futuro na matriz BCG|2
+Estrela|Cresce e domina, na matriz BCG|2
+Abismo|Geoffrey Moore o viu antes do grande público|3
+Curva|Em "S", mostra o avanço do projeto|2
+Ponte|Leva a startup até a próxima rodada|2
+Escada|A corporativa não tem corrimão|2
+Teto|O de vidro barra mulheres na carreira|1
+Piso|Salário mínimo da categoria|1
+Pilar|Todo programa de mudança tem três|2
+Base|A da pirâmide tem mais gente e menos bônus|1
+Topo|Lugar solitário do organograma|1
+Cargo|Cresce no cartão de visita antes do salário|2
+Vaga|Pede cinco anos numa tecnologia de três|2
+Júnior|Tem três anos de experiência, no anúncio|1
+Pleno|Entre o júnior e o sênior|1
+Sênior|Responde "depende" com segurança|2
+Trainee|Estagiário formado com plano de carreira|1
+Estágio|Café, planilha e aprendizado|1
+Mentor|Amigo de Ulisses que virou conselheiro|2
+Coach|Treinador de futebol ou de executivo|1
+Guru|Vende o livro e a palestra|1
+Talento|Moeda antiga que hoje se tenta reter|2
+Equipe|Mais que a soma das agendas|1
+Pares|Um dos ângulos da avaliação 360|2
+Gestor|Agenda cheia, código parado|2
+Gerente|Pergunta se vai dar tempo|2
+Diretor|Tem sala no andar com tapete|1
+Conselho|Órgão que cobra o CEO, ou palpite grátis|1
+Assessor|Sussurra no ouvido do chefe|1
+Analista|Investiga dados ou divãs|1
+Consultor|Pede seu relógio para dizer as horas|2
+Auditor|Procura o recibo que falta|1
+Fiscal|Confere a obra ou a prova|1
+Cliente|Muda de ideia depois da homologação|2
+Usuário|Aparece no começo da história, com "como"|2
+Persona|"Como", no início da história de usuário|3
+História|Como fulano, quero algo, para um motivo|2
+Tarefa|Menor que a história, maior que o tempo|2
+Ticket|Número que transforma pedido em fila|2
+Bug|Item do backlog que ninguém pediu|2
+Spike|Investigação com tempo contado|3
+Release|Dia de festa e de plantão|3
+Beta|Versão em que o cliente testa de graça|1
+Piloto|Projeto pequeno que abre caminho|1
+Lote|Quanto menor, mais rápido flui|2
+Pilha|O último a entrar é o primeiro a sair|2
+Lista|Compras, tarefas ou convidados|1
+Item|Linha da lista|1
+Etapa|Trecho do processo ou do Tour de France|1
+Fase|O portão separa uma da outra|2
+Portão|Decide se o projeto passa de fase|2
+Cascata|Modelo em que a água não sobe|2
+Ágil|Manifesto assinado numa estação de esqui|2
+Snowbird|Estação de esqui do Manifesto Ágil|3
+Manifesto|Os ágeis e os comunistas têm um|1
+Agilidade|Qualidade que virou certificação|2
+Cerimônia|Reunião do Scrum com nome de casamento|2
+Planning|Reunião que abre a sprint|3
+Review|Reunião de mostrar o que ficou pronto|2
+Refinar|Detalhar o backlog ou o petróleo|2
+Pontuar|Dar 3, 5 ou 8 à história|2
+Poker|Jogo de cartas que estima tarefas|2
+Camiseta|Mede esforço em P, M e G|2
+Buffer|Folga no fim da corrente crítica|3
+Folga|Gordura do cronograma ou dia sem crachá|1
+Corrente|A crítica é de Goldratt|3
+Caminho|O crítico não tem folga|2
+Crítico|Caminho que dita a data final|2
+Dependência|Tarefa que espera por outra equipe|2
+Bloqueio|Post-it vermelho no quadro|2
+Escalar|Levar o problema um andar acima|2
+Escalada|Subida do conflito até a diretoria|2
+Ritmo|O sustentável não pede hora extra|2
+Cadência|Regularidade das entregas e do tambor|2
+Tambor|Marca o ritmo na teoria das restrições|1
+Restrição|O elo mais fraco, para Goldratt|3
+Eficiência|Fazer certo as coisas, para Drucker|2
+Eficácia|Fazer as coisas certas, para Drucker|2
+Qualidade|Lado do triângulo que cede em silêncio|2
+Triângulo|Prazo, custo e escopo|1
+Café|Combustível da reunião das oito|1
+Copa|Cozinha da firma ou torneio de seleções|1
+Pausa|Cinco minutos do método do tomate|1
+Almoço|Não existe grátis, avisa o economista|1
+Marmita|Almoço de casa na geladeira coletiva|1
+Geladeira|Onde some o iogurte do colega|1
+Bolo|Reúne o setor inteiro em dois minutos|1
+Férias|Trinta dias com resposta automática|1
+Feriado|O que cai na quinta pede ponte|1
+Ponto|Marca a entrada ou encerra a frase|1
+Mesa|A de negociação não tem gavetas|1
+Cadeira|Giratória, some quando se vai ao banheiro|1
+Baia|Divisória do cavalo e do funcionário|2
+Sala|A de guerra não tem janelas|1
+Elevador|Cenário da conversa sobre o tempo|1
+Crachá|Abre a catraca e identifica no almoço|1
+Catraca|Conta quem entra na firma|1
+Impressora|Sente o cheiro da pressa e trava|1
+Grampeador|O vermelho é a paixão de Milton no cinema|3
+Carimbo|Som da burocracia|1
+Pasta|Guarda papéis ou recebe molho|1
+Arquivo|Gaveta de metal com o passado|1
+Memorando|Avô do e-mail interno|1
+Relatório|Cem páginas para uma conclusão|1
+Protocolo|Número que o atendente manda anotar|1
+Burocracia|Weber a elogiou, Kafka nem tanto|1
+Weber|Sociólogo da burocracia ideal|3
+Kafka|Autor do pior departamento jurídico da ficção|2
+Ofício|Carta de repartição, ou profissão|1
+Edital|Regra do jogo da licitação|1
+Licitação|Concurso para vender ao governo|1
+Pregão|Leilão ao contrário do governo|2
+Leilão|Vence quem levanta a placa por último|1
+Lance|Oferta no leilão ou jogada bonita|1
+Martelo|Bate para encerrar o leilão|1
+Inflação|Encolhe o salário sem mexer no número|1
+Deflação|Queda geral dos preços|1
+Recessão|Dois trimestres seguidos no vermelho|1
+Câmbio|Marcha do carro e preço do dólar|1
+Tarifa|Imposto de fronteira ou preço do ônibus|1
+Imposto|Certo como a morte, disse Franklin|1
+Tributo|Imposto de César, homenagem do cover|1
+Isenção|Imposto que não veio|1
+Subsídio|Empurrão do governo no preço|1
+Tesouro|Emite títulos ou espera no fundo do mar|1
+Título|Papel de dívida ou taça de campeão|1
+Debênture|Título de dívida emitido por empresa|2
+Derivativo|Contrato que vive do preço de outra coisa|2
+Opção|Direito de comprar, sem obrigação|2
+Hedge|Cerca viva que protege do câmbio|3
+Margem|Lucro da ponta ou beira do rio|1
+Markup|O que se soma ao custo para ter preço|3
+Desconto|Na Black Friday, metade do dobro|1
+Prejuízo|Lucro com sinal trocado|1
+Receita|Entra no caixa ou sai do forno|1
+Despesa|Corte favorito em ano de crise|1
+Balanço|Retrato financeiro, ou brinquedo de praça|1
+Balancete|Prévia mensal do contador|2
+Contador|Fecha o mês, mas não narra histórias|1
+Dividendo|Fatia do lucro que cai na conta do acionista|1
+Patrimônio|Ativo menos passivo|2
+Liquidez|Facilidade de virar dinheiro|1
+Falência|Fim da empresa por falta de fundos|1
+Calote|Dívida que não volta|1
+Penhora|Garantia que o juiz toma|2
+Hipoteca|Dívida garantida pela casa|1
+Leasing|Aluguel com direito a compra|2
+Seguro|Aposta que se torce para perder|2
+Apólice|Documento do seguro|1
+Sinistro|O acidente, na língua da seguradora|1
+Poupança|Aplicação da caderneta|1
+Carteira|Guarda notas, ações ou assinaturas do patrão|1
+Portfólio|Conjunto de projetos da empresa|2
+Programa|Grupo de projetos com o mesmo fim|2
+Projeto|Tem começo, meio e, às vezes, fim|1
+Produto|Projeto que não tem data de término|2
+Processo|Vive em fluxograma ou no fórum|1
+Fluxograma|Losangos que perguntam sim ou não|1
+Organograma|Caixinhas que dizem quem manda em quem|1
+Matricial|Estrutura em que se tem dois chefes|2
+Hierarquia|Escada invisível do organograma|1
+Holacracia|Empresa sem chefes, com círculos|3
+Silo|Guarda grãos ou informação que não circula|1
+Feudo|Departamento com muralha|2
+Cultura|Come a estratégia no café da manhã|2
+Clima|O organizacional também tem trovoada|1
+Valores|Quadro na parede que ninguém decorou|1
+Ética|Obra de Spinoza e pauta do compliance|1
+Compliance|Setor que manda devolver o brinde|2
+Propina|Gorjeta que dá cadeia|1
+Suborno|Presente com segundas intenções|1
+Fraude|Contabilidade criativa que foi longe demais|1
+Enron|Gigante da energia que maquiava balanços|3
+Lehman|Banco que quebrou em 2008|3
+Subprime|Hipoteca arriscada da crise de 2008|2
+Bolha|A das tulipas estourou em 1637|2
+Tulipa|Flor da primeira bolha famosa|2
+Crash|Quebra da bolsa em 1929|1
+Garagem|Berço da HP e da Apple|1
+Vale|O refeição alimenta, o do Silício investe|2
+Pirâmide|Esquema em que a base paga o topo|1
+Barganha|Pechincha que se faz ou se acha|1
+Regatear|Pedir desconto na feira com método|1
+Pechincha|Preço que faz comprar sem precisar|1
+Ceder|Abrir mão para fechar negócio|1
+Exigir|Pedir sem o "por favor"|1
+Trocar|Dar algo para receber algo|1
+Vender|Convencer até o "onde eu assino?"|1
+Comprar|Verbo do botão mais caro do site|1
+Pagar|Verbo da segunda quinzena|1
+Dever|Obrigação, ou estar no vermelho|1
+Gastar|Verbo que o financeiro detesta|1
+Lucrar|Fechar no azul com folga|1
+Falir|Fechar as portas por falta de caixa|1
+Fundir|Unir empresas ou derreter metal|1
+Liderar|Ir na frente sem deixar ninguém atrás|1
+Decidir|Matar as outras opções|2
+Planejar|Errar antes, no papel|2
+Medir|Primeiro passo para gerenciar, dizem|1
+Estimar|Chutar com casas decimais|2
+Entregar|Fazer chegar, a pizza ou o projeto|1
+Cobrar|Perguntar "e aí, alguma novidade?"|1
+Agendar|Achar buraco em cinco calendários|1
+Remarcar|Destino do um a um com o chefe|2
+Cancelar|O melhor que pode acontecer à reunião|2
+Votar|Levantar a mão ou o dedo na urna|1
+Vetar|Barrar com autoridade|1
+Propor|Pôr a ideia na mesa ou o anel no dedo|1
+Opinar|Dar palpite, com crachá|1
+Debater|Discutir com mediador|1
+Ouvir|Metade esquecida da conversa|2
+Confiar|Delegar sem pedir relatório de hora em hora|2
+Motivar|Dar razão para levantar na segunda|1
+Demitir|Dispensar com caixa de papelão|1
+Contratar|Abrir a porta depois de seis entrevistas|1
+Promover|Dar cargo novo ou fazer propaganda|1
+Treinar|Investir em quem pode ir embora|2
+Inovar|Verbo de todo discurso de posse|1
+Focar|Dizer não a mil coisas, para Jobs|2
+Terceirizar|Pagar para o problema ser de outro|1
+Automatizar|Gastar dez horas para poupar dez minutos|2
+Otimizar|Melhorar antes de medir, erro comum|2
+Simplificar|Tirar passos do processo|1
+Documentar|Tarefa que fica para a próxima sprint|2
+Homologar|Dar o carimbo de aprovado|1
+Aprovar|Dar o sinal verde|1
+Reprovar|Dar o sinal vermelho|1
+Assinar|Pôr o nome ou pagar todo mês|1
+Rubricar|Assinar curto em cada página|1
+Carona|Economista chama assim quem usa sem pagar|2
+Comuns|Pasto de todos, tragédia de Hardin|3
+Prisioneiro|Protagonista do dilema da teoria dos jogos|2
+Dilema|O do inovador é de Christensen|2
+Christensen|Clayton da inovação disruptiva|3
+Disrupção|Inovação que derruba o líder por baixo|2
+Inovação|Setor com pufe colorido|2
+Pufe|Assento obrigatório da startup|2
+Pingue-pongue|Mesa da startup que ninguém ousa usar|2
+Moletom|Terno do Vale do Silício|2
+Coworking|Escritório dividido com desconhecidos|1
+Remoto|Trabalho de camisa social e bermuda|1
+Híbrido|Três dias em casa, dois no trânsito|1
+Presencial|Modelo que voltou por e-mail do CEO|1
+Trânsito|Motivo oficial do atraso|1
+Home office|Trabalho com gato no teclado|1
+Expediente|Horário que a mensagem das 22h ignora|1
+Plantão|Celular ligado no domingo|1
+Jornada|Oito horas na carteira assinada|1
+Hora extra|Trabalho de lua e pizza|1
+Pizza|Jantar oficial da virada de sistema|1
+PO|Dono do backlog (sigla)|3
+SM|Cuida do processo no Scrum (sigla)|3
+GP|Gerente de projeto, ou corrida (sigla)|3
+XP|Programação extrema, ou corretora (sigla)|3
+TI|Setor que manda reiniciar (sigla)|1
+BI|Painéis para decidir com dados (sigla)|3
+COO|Diretor de operações (sigla)|3
+CIO|Chefe da TI (sigla)|3
+CMO|Diretor de marketing (sigla)|3
+CRM|Memória dos clientes, ou registro de médico|2
+ERP|Sistema que integra a empresa e a paciência|3
+CPM|Método do caminho crítico (sigla)|3
+TOC|Teoria das restrições, ou mania (sigla)|2
+DoD|Definição de pronto (sigla)|3
+TIR|Taxa interna de retorno (sigla)|3
+VPL|Traz o futuro a valor de hoje (sigla)|3
+SAC|Atende o cliente com musiquinha (sigla)|1
+EPI|Capacete e luva, por exemplo (sigla)|1
+CIPA|Comissão contra acidentes (sigla)|2
+OPEP|Clube do petróleo (sigla)|1
+BRICS|Bloco com nome de tijolos em inglês|1
+SAP|Gigante alemã dos ERPs|3
+SAFe|Framework ágil que põe times em trens|3
+OODA|Ciclo de decisão do piloto Boyd (sigla)|3
+RICE|Arroz que prioriza backlog (sigla)|3
+MoSCoW|Priorização que soa como capital russa|3
+Cynefin|Modelo galês do complicado e do complexo|3
+Asana|App de tarefas com nome de postura de ioga|3
+Monday|App de trabalho com nome de segunda-feira|3
+Outlook|Agenda e e-mail da Microsoft|1
+Meet|Sala de vídeo do Google|1
+Elo|O mais fraco define a corrente|1
+Fim|Data que o cronograma promete|2
+Início|No Gantt, ponta esquerda da barra|1
+Meio|Parte do projeto em que ninguém dorme|2
+Cedo|Hora de quem ajuda Deus, no ditado|1
+Tarde|Hora em que se descobre o requisito|2
+Dado|Rola no tabuleiro e embasa a decisão|2
+Fato|O que resta depois de tirar a opinião|1
+Erro|Aprendizado, se não for o segundo igual|2
+Falha|Rápida, na cartilha da startup|2
+Lição|A aprendida fecha o projeto|2
+Causa|A raiz se acha com cinco porquês|1
+Raiz|Causa que está embaixo das outras|1
+Porquê|Pergunte cinco vezes, ensina a Toyota|2
+Leme|Pequena peça que vira o navio|1
+Porto|Seguro, é a meta do navio em crise|1
+Titanic|Projeto que ignorou o aviso de risco|1
+Iceberg|Risco com nove décimos escondidos|1
+Freio|O que o financeiro puxa|2
+Trilho|O projeto sai dele quando descarrila|1
+Trem|O de entregas é do SAFe|3
+Mão|Sela o acordo com um aperto|1
+Braço|Falta quando a demanda aperta|2
+Voz|A do cliente aparece na pesquisa|1
+Paz|O que se assina depois da guerra|1
+Guerra|Sala dela reúne o time na crise|1
+General|Patente de Sun Tzu|2
+Trégua|Pausa no conflito entre áreas|1
+Regra|O jogo tem, a exceção confirma|1
+Lei|A de Parkinson não passou no Congresso|2
+Norma|Texto da ABNT|1
+ISO|Organização dos certificados 9001 (sigla)|1
+ABNT|Espaçamento e margem do TCC (sigla)|1
+Prêmio|Sai no sorteio ou no fim do ano|1
+Troféu|Taça de funcionário do mês|1
+Pódio|Tem três degraus e um hino|1
+Placar|Diz quem está ganhando|1
+Gol|Objetivo em campo e em inglês|1
+Passe|Delegação em campo|2
+Capitão|Usa braçadeira ou comanda o navio|1
+Reserva|Dinheiro da emergência ou atleta do banco|1
+Maratona|O que projeto longo é, em vez de sprint|1
+Fôlego|Falta na terceira virada seguida|1
+Sucesso|Tem muitos pais, o fracasso é órfão|1
+Fracasso|Órfão que startup celebra em palestra|1
+Sorte|Preparo que encontra oportunidade|2
+Azar|Risco sem plano|2
+Ego|Ocupa a cabeceira da reunião|2
+Medo|Mata a sugestão antes da reunião|2
+Calma|O que se pede a quem já perdeu|1
+Paciência|Virtude ou jogo do Windows no expediente|1
+Garra|Vontade de vencer com unhas|1
+Moral|O time perde a sua depois da derrota|1
+Poder|Corrompe, dizia lorde Acton|1
+Fama|Chega antes do currículo|2
+Fofoca|Informação que circula na copa|1
+Boato|Notícia sem ata|1
+Segredo|O que o NDA protege|1
+Elogio|Em público, enquanto a bronca é a sós|1
+Crítica|Construtiva, quando a gente é que faz|1
+Bronca|Feedback em volume alto|1
+Silêncio|Resposta para "alguma dúvida?"|1
+Escuta|Ativa no bom líder, ilegal no espião|1
+Depende|Resposta padrão do consultor|2
+Talvez|Não educado|2
+Não|Resposta que salva o escopo|1
+Sim|Palavra que enche a agenda|1
+Quórum|Mínimo de presentes para valer|1
+Maioria|Metade mais um|1
+Empate|Chama o voto de minerva|1
+Voto|Pontinho adesivo na ideia favorita|2
+Veto|Poder de barrar no Conselho de Segurança|1
+Cenário|Otimista, pessimista ou de teatro|1
+Premissa|O que se supõe verdade no plano|2
+Hipótese|Chute que o experimento confere|1
+Variável|Parte do salário que depende da meta|2
+Média|Engana quem tem um pé no forno e outro no gelo|2
+Mediana|Valor do meio, imune ao bilionário|2
+Desvio|Distância do plano ou da estrada|1
+Tendência|Linha que o otimista prolonga|2
+Previsão|Tarefa do meteorologista e do comercial|1
+Delphi|Estimativa de especialistas anônimos|3
+Delfos|Cidade do oráculo que previa sem prazo|2
+Baseline|Foto do plano aprovado, para medir desvios|3
+Aceite|Sim formal do cliente|2
+Deadline|Linha mortal da prisão que virou prazo|2
+Workshop|Oficina com post-its e coffee break|1
+Quebra-gelo|Navio polar ou dinâmica constrangedora|1
+Dinâmica|Brincadeira obrigatória do RH|2
+Happy hour|Reunião com chope|1
+Vaquinha|Rateio do presente do colega|1
+Rateio|Divisão da conta por igual|1
+Networking|Conhecer gente com cartão na mão|1
+Proativo|Adjetivo obrigatório do currículo|1
+Holístico|Abordagem do todo, no jargão|2
+Escalável|Cresce sem quebrar, no pitch|2
+Robusto|Sistema forte ou café de menos fama|2
+Paradigma|Kuhn o quebrou antes dos consultores|2
+LinkedIn|Rede em que todos estão gratos|2
+Currículo|Vida em duas páginas|1
+Entrevista|"Onde você se vê em cinco anos?"|1
+Headhunter|Caçador de cabeças, em inglês|2
+Candidato|Concorre à vaga ou à eleição|1
+Carreira|Corrida que dura décadas|1
+Promoção|Cargo novo ou leve três, pague dois|1
+Atestado|Papel que justifica a gripe de segunda|1
+Aviso|O prévio dura trinta dias|1
+Rescisão|Fim do contrato de trabalho|1
+Aposentado|Quem não precisa mais de crachá|1
+Scranton|Cidade da Dunder Mifflin|3
+Ruptura|Série em que o crachá apaga a memória|3
+Escassez|Problema que deu origem à economia|2
+Mercado|Tem humor próprio, segundo o noticiário|1
+Feira|Mercado de barraca e pastel|1
+Varejo|Venda de um em um|1
+Atacado|Venda de caixa fechada|1
+Estoque|O just in time quer o menor possível|1
+Frete|Grátis, já veio embutido no preço|1
+Safra|Colheita do ano ou turma de estagiários|1
+Soja|Grão que pesa na balança comercial|1
+Insumo|Entra na fábrica para virar produto|1
+Fábrica|Lá dentro nasceu o lean|2
+Oficina|Conserta carro ou junta post-its|1
+Balança|A comercial pesa exportações|2
+Superávit|Sobra nas contas públicas|1
+Déficit|Falta nas contas públicas|1
+Nasdaq|Bolsa das empresas de tecnologia|2
+Ibovespa|Índice da bolsa brasileira|1
+Dow|Parceiro de Jones em Wall Street|3
+Davos|Cidade suíça do fórum dos bilionários|2
+Mercosul|Bloco do Brasil com os vizinhos|1
+Bitcoin|Moeda de criador anônimo|1
+Satoshi|Nakamoto que ninguém viu|3
+Cruzado|Plano de 1986 dos fiscais do Sarney|2
+Cruzeiro|Moeda antiga, navio e time|1
+Tostão|Moedinha que jogou a Copa de 70|2
+Vintém|Moeda de cobre que não se tem|2
+Mina|Lugar de ouro e de carvão|1
+Cobaia|Primeiro usuário do processo novo|1
+Remédio|Plano de ação para a doença do projeto|2
+Sintoma|Atraso, quando a causa é outra|2
+Autópsia|Exame do projeto que não sobreviveu|2
+Funeral|Cerimônia do projeto cancelado|2
+Zumbi|Projeto morto que ainda anda|1
+Elefante|O branco custa caro e não serve|1
+Sapo|Engula o maior logo cedo, diz o guru|1
+Gato|Pastoreá-lo é liderar especialistas|2
+Galinha|Dá o ovo do café, mas não se compromete|2
+Porco|Comprometido com o bacon na fábula do Scrum|2
+Formiga|Planejou o inverno|1
+Cigarra|Não fez reserva para o inverno|1
+Abelha|Operária com rainha|1
+Lobo|O de Wall Street foi DiCaprio|1
+Tubarão|Investidor do programa de pitch|1
+Cisne|O negro é o evento raro de Taleb|2
+Taleb|Autor de "A lógica do cisne negro"|3
+Rinoceronte|Cinza, é o risco óbvio e ignorado|3
+Cavalo|O de Troia foi entrega sem inspeção|1
+Troia|Aceitou a entrega sem inspecionar|1
+Babel|Torre que parou por falha de comunicação|1
+Pinguim|Trabalha de terno todo dia|2
+Cobra|Dava recompensa, e a criaram, em Délhi|3
+Incentivo|Muda o comportamento, nem sempre como se quis|2
+Cenoura|Incentivo oposto ao chicote|1
+Chicote|Gestão à moda antiga|1
+Bastão|Passa de mão em mão no revezamento|1
+Rédea|Curta no chefe controlador|1
+Lupa|Ferramenta do microgerente|1
+Farol|Verde, amarelo ou vermelho no status|1
+Semáforo|Relatório de status em três cores|1
+Verde|Status por fora de projeto melancia|2
+Melancia|Projeto verde por fora e vermelho por dentro|1
+Cebola|Problema de muitas camadas|2
+Fatia|Pedaço de mercado ou de pizza|1
+Bola|Está com você, quando a pendência é sua|1
+Jogo|O de soma zero só tem um vencedor|1
+Aposta|Projeto novo, na versão honesta|2
+Trunfo|Carta guardada para o fim da negociação|1
+Baralho|Fibonacci mora no do planning|2
+Dominó|Efeito de um atraso sobre os outros|1
+Efeito|Consequência que vem depois da causa|1
+Ordem|Vem antes do progresso|1
+Progresso|Barra que para em 99%|1
+Avanço|Porcentagem otimista do relatório|2
+Recuo|Volta tática|2
+Parada|Projeto sem verba|2
+Retomada|Volta do projeto engavetado|1
+Gaveta|Destino do plano que não teve verba|1
+Verba|Acaba em dezembro e ressuscita em janeiro|1
+Corte|O que se anuncia depois do prejuízo|1
+Alvo|Meta do arqueiro|1
+Foco|O que falta a quem tem dez prioridades|1
+Impacto|Cruza com o esforço na matriz|2
+Esforço|O que o story point tenta medir|2
+Urgência|Grita mais alto que a importância|2
+Pressa|Inimiga da perfeição|1
+Perfeição|O ótimo que atrasa o bom|2
+Bom|O ótimo é inimigo dele|1
+Ótimo|O de Pareto não melhora um sem piorar outro|2
+Limite|O do WIP evita começar demais|2
+Estoico|Sêneca, na estante do executivo|2
+Sêneca|Sem saber o porto, nenhum vento ajuda|2
+Vento|Sem rumo, nenhum é favorável|1
+Barco|Estamos todos no mesmo, diz o RH|1
+Remo|Todos puxam juntos, no cartaz motivacional|1
+Montanha|Maomé foi até ela para destravar o impasse|1
+Cume|Meta do alpinista e do slide final|1
+Sherpa|Carrega a bagagem do vencedor|2
+Atalho|Economiza hoje e cobra depois|1
+Gambiarra|Solução provisória que completa dez anos|1
+Improviso|Plano feito durante a execução|1
+Rotina|O que o plano vira quando dá certo|2
+Hábito|Vinte e um dias, diz o mito|1
+Agrado|Brinde com logotipo|2
+Brinde|Caneca, ou tim-tim no fim do projeto|1
+Caneca|Prêmio de melhor chefe do mundo|1
+Festa|A da firma rende assunto até março|1
+Discurso|O do CEO passa do tempo|1
+Aplauso|Bônus que não custa nada|1
+Sine die|Adiado sem data, em latim|2
+Pro rata|Proporcional, em latim|2
+Ad hoc|Feito para o caso, em latim|2
+Status quo|O que o consultor promete desafiar|2
+Pro bono|Trabalho de graça, em latim|1
+Per capita|Por cabeça, na conta da renda|1
+Tácito|Acordo que ninguém escreveu|1
+Verbal|Contrato que o vento leva|1
+Sigilo|O que o contrato pede e a copa quebra|1
+Prova|O que se junta antes do processo|2
+Réu|Quem responde ao processo|1
+Foro|Cidade escolhida no fim do contrato|2
+Anuência|Concordância que cabe num ofício|2
+Alçada|Limite do que se pode aprovar|2
+Posse|Dia de discurso e de caneta nova|1
+Gestão|Troca de quatro em quatro anos na prefeitura|2
+Mandato|Prazo de validade do síndico|1
+Síndico|Gestor sem salário de projeto sem fim|1
+Assembleia|Reunião de condomínio com nome solene|1

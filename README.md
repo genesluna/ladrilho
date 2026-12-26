@@ -1,0 +1,123 @@
+# Ladrilho
+
+Cruzadas diretas, no padrão das revistas brasileiras, para resolver em grupo: até 8 pessoas na mesma
+mesa, com voz e chat. Quem abre a mesa escolhe a dificuldade, os temas e as páginas da rodada e manda o convite. As páginas
+abrem uma por vez: a próxima só chega quando a atual está completa. Todo
+mundo escreve a lápis na mesma grade, e ninguém sabe se acertou até a mesa pedir a conferência.
+
+## Desenvolvimento
+
+Precisa de Node 22.12 ou mais novo. O pnpm vem pelo corepack.
+
+```sh
+corepack enable
+pnpm install
+pnpm dev
+```
+
+Abra <http://localhost:5173>. O servidor fica na porta 3001, e o Vite repassa `/ws` e `/api` para ele.
+Não é preciso instalar banco: sem `DATABASE_URL`, o servidor usa um Postgres embutido em
+`apps/server/.data` (apague a pasta para recomeçar do zero).
+
+Para jogar com mais gente na mesma máquina, abra o convite em outras abas: cada aba é um jogador.
+Não use "duplicar aba", que copia a sessão e toma o lugar da original.
+
+## Testes
+
+```sh
+pnpm check                                # tipos
+pnpm test                                 # motor, regras da mesa, palavras, cliente
+pnpm --filter @ladrilho/server words      # confere as dicas; aceita nomes de temas
+```
+
+Em `e2e/` há roteiros de Playwright que abrem o jogo no Chrome instalado e fotografam as telas.
+Com `pnpm dev` rodando: `cd e2e && node shots.mjs <pasta que já existe>`.
+
+## Produção com Docker
+
+```sh
+cp .env.example .env      # defina POSTGRES_PASSWORD
+docker compose up -d --build
+```
+
+O jogo fica em <http://localhost:3001>, só para a própria máquina (`APP_BIND` muda isso). As migrações
+e a carga das palavras rodam sozinhas quando o servidor sobe. As variáveis estão explicadas em
+[.env.example](.env.example).
+
+As mesas vivem na memória do processo. Por isso, **rode uma única instância** e saiba que atualizar ou
+reiniciar o servidor encerra as partidas em andamento. O ranking e as palavras ficam no Postgres.
+
+Sem o compose, a imagem só precisa de `DATABASE_URL`. Ela escuta na porta 3001 e responde em `/health`.
+
+### HTTPS
+
+Fora do `localhost`, o navegador só libera o microfone em HTTPS. O perfil `https` sobe um Caddy, que
+cuida do certificado:
+
+1. aponte o DNS do domínio para o servidor;
+2. libere as portas 80 e 443 (TCP) e 443 (UDP) no firewall da máquina e no do provedor;
+3. defina `DOMAIN` no `.env` e rode `docker compose --profile https up -d`.
+
+Se já houver um proxy na frente, ele precisa repassar WebSocket em `/ws`.
+
+### Voz e TURN
+
+A voz vai direto de um navegador para o outro (WebRTC); o servidor só apresenta as pessoas. Em redes
+corporativas e em parte das redes móveis essa conexão direta é bloqueada, e aí é preciso um TURN, que
+retransmite o áudio. Com o [coturn](https://github.com/coturn/coturn), numa máquina com IP público:
+
+```sh
+docker run -d --name turn --restart unless-stopped --network host coturn/coturn \
+  -n --lt-cred-mech --fingerprint --no-cli --realm=ladrilho \
+  --user=ladrilho:UMA_CREDENCIAL_SO_PARA_ISSO \
+  --external-ip=IP_PUBLICO --min-port=49160 --max-port=49200
+```
+
+Libere 3478 (TCP e UDP) e 49160 a 49200 (UDP), e preencha `TURN_URL`, `TURN_USERNAME` e
+`TURN_CREDENTIAL` no `.env`. A credencial chega ao navegador de quem entra numa mesa: não reaproveite
+outra senha.
+
+### Publicar a imagem para arm64
+
+```sh
+docker buildx build --platform linux/arm64 -t registro.exemplo.com/ladrilho:1.0 --push .
+```
+
+Para servir também a amd64, use `--platform linux/arm64,linux/amd64`. No servidor, defina
+`APP_IMAGE=registro.exemplo.com/ladrilho:1.0` no `.env` e rode:
+
+```sh
+docker compose pull && docker compose up -d --no-build
+```
+
+Se usa o perfil `https`, inclua `--profile https` nos dois comandos.
+
+### Backup do Postgres
+
+No servidor, na pasta do projeto:
+
+```sh
+# salvar
+docker compose exec -T db pg_dump -U ladrilho -Fc ladrilho > ladrilho-$(date +%F).dump
+
+# restaurar: substitui os dados atuais
+docker compose stop app
+docker compose exec -T db pg_restore -U ladrilho -d ladrilho --clean --if-exists --single-transaction < ladrilho-AAAA-MM-DD.dump
+docker compose start app
+```
+
+`docker compose down` preserva os dados; `docker compose down -v` apaga o banco.
+
+## Estrutura
+
+| Pasta | O que é |
+| --- | --- |
+| `apps/web` | Cliente: Vite, React e three.js |
+| `apps/server` | Servidor NestJS: WebSocket, regras da sala, Postgres; em produção também entrega o cliente |
+| `apps/server/words` | Banco de palavras, um arquivo por tema ([guia](apps/server/words/GUIA.md)) |
+| `packages/engine` | Gerador das grades, sem dependências |
+| `packages/shared` | Protocolo e constantes comuns ao cliente e ao servidor |
+| `e2e` | Roteiros de Playwright |
+| `deploy` | Configuração do Caddy |
+
+Vai mexer no código? Leia [AGENTS.md](AGENTS.md).

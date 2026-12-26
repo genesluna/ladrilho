@@ -7,7 +7,9 @@
     "dev": "tsx watch --clear-screen=false src/main.ts",
     "build": "esbuild src/main.ts --bundle --platform=node --format=esm --target=node22 --packages=external --alias:@ladrilho/shared=../../packages/shared/src/index.ts --alias:@ladrilho/engine=../../packages/engine/src/index.ts --outfile=dist/main.js",
     "check": "tsc -p .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "words": "tsx src/words/check.ts",
+    "levels": "tsx src/words/levels.ts"
   },
   "dependencies": {
     "@nestjs/common": "^12.7.6",

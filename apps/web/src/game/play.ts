@@ -1,10 +1,10 @@
-import type { Dir, WordView } from '@ladrilho/shared';
+import { gridOf, type Dir, type WordView } from '@ladrilho/shared';
 import { emit } from './fx.ts';
 import { send } from './net.ts';
 import { activeWord, cellsOf, clearWrong, get, markPending, patchCell, player, set, wordAt, type Selection } from './store.ts';
 
 /** Letras travadas que o cursor acabou de pular: se a pessoa as digitar, são engolidas. */
-let skipped: string[] = [];
+let skipped: { ch: string; cell: number }[] = [];
 
 /** Durante a revelação ninguém escreve: a mesa está assistindo. */
 const open = () => get().phase === 'playing' && !get().reveal;
@@ -39,12 +39,7 @@ export function type(ch: string) {
   const { game, sel } = get();
   const word = activeWord(get());
   if (!game || !sel || !word || !open()) return;
-  if (skipped[0] === ch) {
-    const cells = cellsOf(word);
-    emit({ t: 'nudge', cell: cells[Math.max(0, cells.indexOf(sel.cell) - skipped.length)] });
-    skipped.shift();
-    return;
-  }
+  if (skipped[0]?.ch === ch) return emit({ t: 'nudge', cell: skipped.shift()!.cell });
   skipped = [];
   const cell = game.cells[sel.cell];
   if (cell.locked) emit({ t: 'nudge', cell: sel.cell });
@@ -57,15 +52,15 @@ export function type(ch: string) {
   }
   const cells = cellsOf(word);
   let k = cells.indexOf(sel.cell) + 1;
-  const jumped: string[] = [];
-  while (k < cells.length && game.cells[cells[k]].locked) jumped.push(game.cells[cells[k++]].ch);
+  const jumped: typeof skipped = [];
+  while (k < cells.length && game.cells[cells[k]].locked) jumped.push({ ch: game.cells[cells[k]].ch, cell: cells[k++] });
   if (k < cells.length) {
     move({ cell: cells[k], dir: sel.dir });
-    skipped = jumped;
   } else {
     const gap = cells.find((i) => !get().game!.cells[i].ch);
     if (gap !== undefined) move({ cell: gap, dir: sel.dir });
   }
+  skipped = jumped;
 }
 
 export function erase() {
@@ -98,11 +93,11 @@ export function arrow(dx: number, dy: number) {
   const dir: Dir = dx ? 'A' : 'D';
   // Como nas cruzadas clássicas: primeiro vira a direção, depois anda.
   if (dir !== sel.dir && wordAt(game, sel.cell, dir)) return move({ cell: sel.cell, dir });
-  const { w, h } = game.puzzle;
-  let c = (sel.cell % w) + dx;
-  let r = Math.floor(sel.cell / w) + dy;
+  const { w, h, at } = game.puzzle.grids[gridOf(sel.cell, game.puzzle.grids)];
+  let c = ((sel.cell - at) % w) + dx;
+  let r = Math.floor((sel.cell - at) / w) + dy;
   for (; c >= 0 && c < w && r >= 0 && r < h; c += dx, r += dy)
-    if (game.cells[r * w + c]) return move({ cell: r * w + c, dir: wordAt(game, r * w + c, dir) ? dir : flip(dir) });
+    if (game.cells[at + r * w + c]) return move({ cell: at + r * w + c, dir: wordAt(game, at + r * w + c, dir) ? dir : flip(dir) });
 }
 
 export function turn() {
@@ -110,11 +105,17 @@ export function turn() {
   if (sel) select(sel.cell, flip(sel.dir));
 }
 
-/** Próxima palavra em aberto, na ordem das listas: horizontais e depois verticais. */
+/** Muda de grade: vai para a primeira palavra em aberto dela. */
+export function openGrid(on: number) {
+  const words = get().game?.puzzle.words.filter((w) => w.on === on);
+  if (words?.length) openWord(words.find((w) => !w.answer) ?? words[0]);
+}
+
+/** Próxima palavra em aberto, na ordem das listas: grade a grade, horizontais e depois verticais. */
 export function cycle(step: 1 | -1) {
   const { game } = get();
   if (!game) return;
-  const list = [...game.puzzle.words].sort((a, b) => (a.dir === b.dir ? a.id - b.id : a.dir < b.dir ? -1 : 1));
+  const list = [...game.puzzle.words].sort((a, b) => a.on - b.on || (a.dir === b.dir ? a.id - b.id : a.dir < b.dir ? -1 : 1));
   const now = activeWord(get());
   const at = now ? list.findIndex((w) => w.id === now.id) : -1;
   for (let k = 1; k <= list.length; k++) {

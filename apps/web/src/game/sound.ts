@@ -9,6 +9,8 @@ const stored = JSON.parse(localStorage.getItem(KEY) ?? 'null') as { volume: numb
 let prefs = stored ?? { volume: 0.7, muted: false };
 const watchers = new Set<() => void>();
 
+type Routable = AudioContext & { setSinkId?: (id: string) => Promise<void> };
+let device = '';
 let ctx: AudioContext | null = null;
 let master: GainNode;
 let room: GainNode;
@@ -19,6 +21,7 @@ function boot(): AudioContext | null {
   // Navegadores só liberam áudio depois do primeiro gesto.
   if (!navigator.userActivation?.hasBeenActive && navigator.userActivation) return null;
   ctx = new AudioContext({ latencyHint: 'interactive' });
+  if (device) void (ctx as Routable).setSinkId?.(device).catch(() => {});
   const limiter = ctx.createDynamicsCompressor();
   limiter.threshold.value = -10;
   limiter.ratio.value = 6;
@@ -61,6 +64,11 @@ export const sound = {
   watch(w: () => void) {
     watchers.add(w);
     return () => void watchers.delete(w);
+  },
+  /** Manda os sons para o aparelho escolhido, onde o navegador deixa. */
+  route(id: string) {
+    device = id;
+    void (ctx as Routable | null)?.setSinkId?.(id).catch(() => {});
   },
   sample() {
     tile(0, 1);
@@ -170,6 +178,11 @@ onFx((fx) => {
       return tile(0, 0.16);
     case 'solve': {
       const gain = fx.mine ? 0.42 : 0.28;
+      // Na varredura, uma nota por palavra: as ondas inteiras se atropelariam.
+      if (fx.quick) {
+        marimba(0, note(fx.cells[0] % 11), gain * 0.8);
+        return tile(0.05, gain * 0.4);
+      }
       // Uma nota por letra, junto com a onda; termina sempre em repouso.
       fx.cells.forEach((_, k) => {
         marimba(0.12 + k * WAVE, note(k + (fx.color % 3)), gain);
@@ -190,7 +203,7 @@ onFx((fx) => {
       return marimba(0.13, note(7), 0.3, 0.8);
     case 'suspense':
       // Dedos tamborilando na mesa, cada vez mais rápido.
-      for (let k = 0, t = 0; k < 12; k++, t += 0.17 * 0.9 ** k) knock(t, 0.12 + k * 0.022, 150 + k * 5);
+      for (let k = 0, t = 0; k < 12; k++, t += 0.1 * 0.9 ** k) knock(t, 0.12 + k * 0.022, 150 + k * 5);
       return;
     case 'hint': {
       [9, 7, 11].forEach((n, k) => marimba(k * 0.07, note(n), 0.22, 1));
@@ -212,6 +225,14 @@ onFx((fx) => {
     case 'message':
       noise(ctx!.currentTime, 1800, 2, 0.02, 0.4, out(0.3));
       return tone(ctx!.currentTime, 740, 0.12, 0.35, out(0.3), 'sine', 1.25);
+    case 'page': {
+      // Arpejo curto e a folha virando: é festa, mas a rodada continua.
+      [0, 4, 7, 9, 12].forEach((n, k) => marimba(0.1 + k * 0.085, note(n), 0.32, 1));
+      const t = ctx!.currentTime + 1.5;
+      noise(t, 1500, 0.8, 0.26, 0.5, out(0.34));
+      noise(t + 0.2, 3100, 0.7, 0.2, 0.5, out(0.24), 'highpass');
+      return knock(2.55, 0.4, 130);
+    }
     case 'finish': {
       const start = 1.1;
       [0, 2, 4, 5, 7, 9, 10, 12, 14, 15].forEach((n, k) => marimba(start + k * 0.09, note(n), 0.34, 1.2));

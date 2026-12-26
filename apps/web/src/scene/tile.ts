@@ -18,6 +18,7 @@ export const glaze = (i: number) => new THREE.Color(GLAZES[i]?.hex ?? '#17368f')
 const GLYPH = /* glsl */ `
   uniform sampler2D uGlyphs;
   float glyph(float id, vec2 uv) {
+    id = floor(id + .5);
     if (id < 0. || uv.x < 0. || uv.y < 0. || uv.x > 1. || uv.y > 1.) return 0.;
     vec2 cell = vec2(mod(id, ${ATLAS}.), floor(id / ${ATLAS}.));
     vec2 d = vec2(1. / ${ATLAS}.);
@@ -26,7 +27,7 @@ const GLYPH = /* glsl */ `
 
 /** Azulejo esmaltado: letra pintada e o esmalte que escorre do centro. */
 export function tileMaterial(glyphs: THREE.Texture) {
-  const m = new THREE.MeshStandardMaterial({ roughness: 0.2, metalness: 0 });
+  const m = new THREE.MeshStandardMaterial({ roughness: 0.3, metalness: 0 });
   m.onBeforeCompile = (s) => {
     s.uniforms.uGlyphs = { value: glyphs };
     s.uniforms.uInk = { value: INK };
@@ -56,7 +57,7 @@ export function tileMaterial(glyphs: THREE.Texture) {
         body = mix(body, clay, raw);
         body = mix(body, vec3(.60, .20, .12), vFace.z * raw * .5);
         float reach = length(vLocal) * 1.5 + .06 * sin(vLocal.x * 21. + vSeed * 9.) * sin(vLocal.y * 17.);
-        float wet = smoothstep(-.06, .06, vGlaze.a * 1.2 - reach);
+        float wet = smoothstep(-.06, .06, vGlaze.a * 1.2 - reach) * step(.001, vGlaze.a);
         vec3 pigment = vGlaze.rgb * (.94 + .12 * vSeed);
         pigment = mix(pigment, pigment * 1.35 + .03, smoothstep(.8, 1., rim) * .5);
         body = mix(body, pigment, wet);
@@ -66,7 +67,7 @@ export function tileMaterial(glyphs: THREE.Texture) {
         // O grafite falha nos poros do barro.
         float rough = raw * (1. - wet);
         paint = mix(paint, vPen.rgb * .55, rough);
-        ink *= 1. - rough * .5 * step(.72, grain(vLocal * 60. + 7.));
+        ink *= 1. - rough * .22 * grain(vLocal * 120. + 7.);
         body = mix(body, paint, ink * top);
         diffuseColor.rgb = body;`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
@@ -90,9 +91,9 @@ export function wellMaterial() {
   return m;
 }
 
-/** Peça de dica: porcelana lisa com texto azul; a metade ativa se tinge com a cor do jogador. */
+/** Peça de dica: porcelana fosca, sem reflexo sobre o texto azul; a metade ativa se tinge com a cor do jogador. */
 export function clueMaterial(tex: THREE.Texture, cols: number, rows: number) {
-  const m = new THREE.MeshStandardMaterial({ roughness: 0.3 });
+  const m = new THREE.MeshStandardMaterial({ roughness: 0.95, envMapIntensity: 0.4 });
   m.onBeforeCompile = (s) => {
     s.uniforms.uText = { value: tex };
     s.uniforms.uSize = { value: new THREE.Vector2(cols, rows) };
@@ -109,7 +110,8 @@ export function clueMaterial(tex: THREE.Texture, cols: number, rows: number) {
         varying vec4 vClue, vAcross, vDown; varying vec2 vDone; varying vec2 vLocal; varying float vTop;`)
       .replace('#include <color_fragment>', `
         vec2 uv = vLocal / ${CLUE.toFixed(3)} + .5;
-        vec2 cell = vec2(mod(vClue.x, uSize.x), floor(vClue.x / uSize.x));
+        float id = floor(vClue.x + .5);
+        vec2 cell = vec2(mod(id, uSize.x), floor(id / uSize.x));
         vec2 at = (cell + clamp(uv, .002, .998)) / uSize;
         float text = textureGrad(uText, at, dFdx(uv) / uSize, dFdy(uv) / uSize).r * smoothstep(.6, .95, vTop);
         // vClue.y: 0 só horizontal, 1 só vertical, 2 as duas (a de cima é a horizontal).
@@ -118,8 +120,8 @@ export function clueMaterial(tex: THREE.Texture, cols: number, rows: number) {
         float done = mix(vDone.x, vDone.y, low);
         vec3 body = mix(vec3(.74, .77, .75), vec3(.80, .79, .74), vClue.z);
         body = mix(body, hot.rgb, hot.a);
-        vec3 ink = mix(uInk * .8, vec3(.97), smoothstep(.35, .7, hot.a));
-        diffuseColor.rgb = mix(body, ink, text * mix(1., .38, done * (1. - hot.a)));`);
+        vec3 ink = mix(uInk * .45, vec3(.97), smoothstep(.35, .7, hot.a));
+        diffuseColor.rgb = mix(body, ink, text * mix(1., .55, done * (1. - hot.a)));`);
   };
   return m;
 }

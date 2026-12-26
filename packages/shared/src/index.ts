@@ -2,7 +2,7 @@
 
 export type Dir = 'A' | 'D'; // A = horizontal, D = vertical
 export type VoiceState = 'off' | 'on' | 'muted';
-export type Size = 'curta' | 'media' | 'longa';
+export type PageKind = 'inteira' | 'dividida';
 export type Phase = 'lobby' | 'playing' | 'finished';
 
 export const MAX_PLAYERS = 8;
@@ -21,29 +21,81 @@ export const GLAZES = [
   { name: 'Ardósia', hex: '#56636f' },
 ] as const;
 
-/** Medidas da grade, já contando as casas de dica. */
-export const SIZES: Record<Size, { label: string; blurb: string; w: number; h: number; hints: number }> = {
-  curta: { label: 'Curta', blurb: 'umas 20 palavras', w: 10, h: 8, hints: 2 },
-  media: { label: 'Média', blurb: 'umas 30 palavras', w: 13, h: 10, hints: 3 },
-  longa: { label: 'Longa', blurb: 'umas 45 palavras', w: 16, h: 12, hints: 4 },
+/** Os bichos que cada pessoa pode ser. O índice trafega na rede e dá nome à figura em `avatars/`: só acrescente ao fim. */
+export const ANIMALS = [
+  'Raposa', 'Preguiça', 'Coruja', 'Polvo', 'Pinguim', 'Panda', 'Ouriço', 'Lontra', 'Guaxinim', 'Lhama', 'Coala',
+  'Sapo', 'Flamingo', 'Tubarão', 'Leão', 'Tigre', 'Lobo', 'Urso', 'Urso-polar', 'Gato', 'Gato preto', 'Cachorro',
+  'Macaco', 'Gorila', 'Orangotango', 'Mico', 'Cavalo', 'Zebra', 'Burro', 'Alce', 'Cervo', 'Bisão', 'Vaca', 'Búfalo',
+  'Porco', 'Javali', 'Carneiro', 'Cabra', 'Dromedário', 'Girafa', 'Elefante', 'Mamute', 'Rinoceronte', 'Hipopótamo',
+  'Leopardo', 'Camundongo', 'Rato', 'Hamster', 'Coelho', 'Esquilo', 'Castor', 'Morcego', 'Gambá', 'Canguru', 'Texugo',
+  'Peru', 'Galinha', 'Galo', 'Pintinho', 'Passarinho', 'Pomba', 'Águia', 'Pato', 'Cisne', 'Dodô', 'Pavão', 'Papagaio',
+  'Ganso', 'Corvo', 'Jacaré', 'Tartaruga', 'Lagarto', 'Cobra', 'Dragão', 'Braquiossauro', 'Tiranossauro', 'Baleia',
+  'Golfinho', 'Foca', 'Peixe', 'Peixe-palhaço', 'Baiacu', 'Água-viva', 'Caranguejo', 'Lagosta', 'Camarão', 'Lula',
+  'Caracol', 'Borboleta', 'Lagarta', 'Formiga', 'Abelha', 'Besouro', 'Joaninha', 'Grilo', 'Aranha', 'Escorpião',
+  'Mosquito', 'Unicórnio', 'Caramelo',
+] as const;
+
+/** Uma rodada tem de 1 a PAGES_MAX páginas; cada página traz uma grade em pé ou duas deitadas. */
+export const PAGES_MAX = 4;
+export const PAGES: Record<PageKind, { label: string; blurb: string; grids: number; w: number; h: number; hints: number }> = {
+  inteira: { label: 'Inteira', blurb: 'uma grade em pé', grids: 1, w: 11, h: 15, hints: 3 },
+  dividida: { label: 'Dividida', blurb: 'duas grades deitadas', grids: 2, w: 11, h: 7, hints: 2 },
 };
+/** A rodada de costume: uma página inteira e uma dividida. */
+export const PAGES_DEFAULT: PageKind[] = ['inteira', 'dividida'];
+
+/** Dificuldade da rodada: muda as palavras e as dicas sorteadas, não as regras. */
+export const LEVELS = [
+  { id: 1, name: 'Leve', blurb: 'Palavras conhecidas e dicas que vão direto ao ponto' },
+  { id: 2, name: 'Médio', blurb: 'De tudo um pouco, com dicas de duplo sentido' },
+  { id: 3, name: 'Difícil', blurb: 'Referências raras e dicas que dão voltas' },
+] as const;
+export type Level = (typeof LEVELS)[number]['id'];
+export const LEVEL_DEFAULT: Level = 2;
+
+/** Famílias em que a sala e o ranking agrupam os temas. */
+export const THEME_GROUPS = [
+  { id: 'saberes', name: 'Saberes' },
+  { id: 'artes', name: 'Artes e letras' },
+  { id: 'mundo', name: 'Mundo e gente' },
+  { id: 'oficio', name: 'Do ofício' },
+] as const;
 
 export const THEMES = [
-  { id: 'mistura', name: 'Mistura', blurb: 'De tudo, com uma pitada do ofício' },
-  { id: 'dev', name: 'Código', blurb: 'De ponteiros a gambiarras' },
-  { id: 'qa', name: 'Qualidade', blurb: 'Testes, bugs e paradoxos' },
-  { id: 'design', name: 'Design', blurb: 'Tipos, telas e escolas' },
-  { id: 'gestao', name: 'Projetos', blurb: 'Leis, ritos e prazos' },
-  { id: 'palavras', name: 'Léxico', blurb: 'Vocabulário para esnobar' },
-  { id: 'arte', name: 'Arte', blurb: 'Livros, telas e música' },
-  { id: 'brasil', name: 'Brasil', blurb: 'Letras, lugares e gente' },
-  { id: 'ciencia', name: 'Ciência', blurb: 'Do quark ao quasar' },
-  { id: 'natureza', name: 'Natureza', blurb: 'Bichos raros e rochas' },
-  { id: 'cozinha', name: 'Cozinha', blurb: 'Técnicas e ingredientes' },
+  { id: 'mistura', name: 'Mistura', group: null, blurb: 'De tudo, com uma pitada do ofício' },
+  { id: 'filosofia', name: 'Filosofia', group: 'saberes', blurb: 'De Tales aos existencialistas' },
+  { id: 'ciencia', name: 'Ciência', group: 'saberes', blurb: 'Do quark ao quasar' },
+  { id: 'historiabr', name: 'História do Brasil', group: 'saberes', blurb: 'Capitanias, revoltas e repúblicas' },
+  { id: 'historia', name: 'História Geral', group: 'saberes', blurb: 'Impérios, batalhas e tratados' },
+  { id: 'geografia', name: 'Geografia', group: 'saberes', blurb: 'Rios, capitais e relevos' },
+  { id: 'natureza', name: 'Natureza', group: 'saberes', blurb: 'Bichos raros e rochas' },
+  { id: 'arte', name: 'Artes', group: 'artes', blurb: 'Telas, palcos e fachadas' },
+  { id: 'musica', name: 'Música', group: 'artes', blurb: 'Da partitura ao vinil' },
+  { id: 'literatura', name: 'Literatura', group: 'artes', blurb: 'Autores, tramas e personagens' },
+  { id: 'cinema', name: 'Cinema', group: 'artes', blurb: 'Cenas, sets e diretores' },
+  { id: 'palavras', name: 'Léxico', group: 'artes', blurb: 'Vocabulário para esnobar' },
+  { id: 'brasil', name: 'Brasil', group: 'mundo', blurb: 'Festas, falas e costumes' },
+  { id: 'cozinha', name: 'Cozinha', group: 'mundo', blurb: 'Técnicas e ingredientes' },
+  { id: 'esportes', name: 'Esportes', group: 'mundo', blurb: 'Da várzea ao tatame' },
+  { id: 'dev', name: 'Código', group: 'oficio', blurb: 'De ponteiros a gambiarras' },
+  { id: 'qa', name: 'Qualidade', group: 'oficio', blurb: 'Testes, bugs e paradoxos' },
+  { id: 'design', name: 'Design', group: 'oficio', blurb: 'Tipos, telas e escolas' },
+  { id: 'gestao', name: 'Projetos', group: 'oficio', blurb: 'Leis, ritos e prazos' },
 ] as const;
 /** Temas do ofício: aparecem dosados na Mistura. */
-export const CRAFT_THEMES: readonly string[] = ['dev', 'qa', 'design', 'gestao'];
+export const CRAFT_THEMES: readonly string[] = THEMES.filter((t) => t.group === 'oficio').map((t) => t.id);
 export type ThemeId = (typeof THEMES)[number]['id'];
+
+/** Temas da rodada em ordem fixa e sem repetição; vazio ou com Mistura, vale só a Mistura. */
+export function tidyThemes(ids: readonly unknown[]): ThemeId[] {
+  const out = THEMES.filter((t) => ids.includes(t.id)).map((t) => t.id);
+  return !out.length || out.includes('mistura') ? ['mistura'] : out;
+}
+
+export function themeLabel(ids: readonly ThemeId[]): string {
+  const names = ids.map((id) => THEMES.find((t) => t.id === id)?.name ?? id);
+  return names.length > 2 ? `${names[0]} e mais ${names.length - 1}` : names.join(' e ');
+}
 
 export interface WordView {
   id: number;
@@ -51,16 +103,29 @@ export interface WordView {
   row: number;
   col: number;
   len: number;
+  /** Índice da grade em que está. */
+  on: number;
   clue: string;
   /** Preenchidos só depois que a conferência confirma a palavra. */
   answer?: string;
   color?: number;
 }
 
-export interface PuzzleView {
+export interface GridView {
   w: number;
   h: number;
-  theme: ThemeId;
+  /** Página a que pertence, a partir de 0. */
+  page: number;
+  /** Número da primeira casa: as casas são contadas em sequência por toda a rodada. */
+  at: number;
+}
+
+export interface PuzzleView {
+  /** Todas as páginas da rodada, inclusive as que ainda vão abrir. */
+  pages: PageKind[];
+  /** Só as grades e as palavras das páginas já abertas: a próxima vem quando a atual fecha. */
+  grids: GridView[];
+  themes: ThemeId[];
   words: WordView[];
 }
 
@@ -79,6 +144,7 @@ export interface Player {
   id: string;
   name: string;
   color: number;
+  avatar: number;
   score: number;
   words: number;
   assists: number;
@@ -136,17 +202,29 @@ export interface RoomView {
   code: string;
   host: string;
   phase: Phase;
-  theme: ThemeId;
-  size: Size;
+  themes: ThemeId[];
+  pages: PageKind[];
+  level: Level;
   players: Player[];
   chat: ChatMsg[];
   game: GameView | null;
 }
 
+/** O que o convite mostra antes de a pessoa entrar. */
+export interface Invitation {
+  host: string;
+  phase: Phase;
+  full: boolean;
+  /** Quem está na mesa agora. */
+  players: Pick<Player, 'name' | 'color' | 'avatar'>[];
+}
+
 export type ClientMsg =
-  | { t: 'join'; code?: string; name: string; color: number; token?: string }
+  | { t: 'join'; code?: string; name: string; color: number; avatar: number; token?: string }
   | { t: 'leave' }
-  | { t: 'options'; theme: ThemeId; size: Size }
+  /** Trocar de bicho ou de cor, fora da partida. */
+  | { t: 'look'; color: number; avatar: number }
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level }
   | { t: 'start' }
   | { t: 'lobby' }
   | { t: 'cursor'; cell: number; dir: Dir }
@@ -164,9 +242,11 @@ export type ServerMsg =
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
-  | { t: 'options'; theme: ThemeId; size: Size }
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level }
   | { t: 'dealing'; on: boolean }
   | { t: 'game'; game: GameView }
+  /** A página atual fechou: a mesma partida, com a próxima página aberta. */
+  | { t: 'page'; game: GameView }
   | { t: 'lobby' }
   | { t: 'cursor'; id: string; cell: number; dir: Dir }
   | { t: 'cell'; cell: number; ch: string; by: string }
@@ -182,6 +262,7 @@ export type ServerMsg =
 export interface RankRow {
   name: string;
   color: number;
+  avatar: number;
   matches: number;
   wins: number;
   points: number;
@@ -189,9 +270,19 @@ export interface RankRow {
   misses: number;
 }
 
-/** Casa que guarda a dica: logo antes da primeira letra. */
-export function clueCell(w: Pick<WordView, 'row' | 'col' | 'dir'>, width: number): number {
-  return w.row * width + w.col - (w.dir === 'A' ? 1 : width);
+type Spot = Pick<WordView, 'row' | 'col' | 'dir' | 'on'>;
+type Grids = readonly Pick<GridView, 'w' | 'h' | 'at'>[];
+
+/** Casa que guarda a dica: logo antes da primeira letra ou, na borda, dobrando a esquina. */
+export function clueCell(w: Spot, grids: Grids): number {
+  const g = grids[w.on];
+  const start = g.at + w.row * g.w + w.col;
+  return clueBends(w) === (w.dir === 'A') ? start - g.w : start - 1;
+}
+
+/** Na primeira coluna a horizontal é anunciada de cima; na primeira linha a vertical é anunciada da esquerda. */
+export function clueBends(w: Spot): boolean {
+  return w.dir === 'A' ? w.col === 0 : w.row === 0;
 }
 
 /** Tira acentos e cedilha: na grade, "AÇAÍ" vira "ACAI". */
@@ -199,8 +290,13 @@ export function plain(s: string): string {
   return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z]/g, '');
 }
 
-export function wordCells(w: Pick<WordView, 'row' | 'col' | 'dir' | 'len'>, width: number): number[] {
-  const step = w.dir === 'A' ? 1 : width;
-  const start = w.row * width + w.col;
-  return Array.from({ length: w.len }, (_, k) => start + k * step);
+export function wordCells(w: Spot & Pick<WordView, 'len'>, grids: Grids): number[] {
+  const g = grids[w.on];
+  const start = g.at + w.row * g.w + w.col;
+  return Array.from({ length: w.len }, (_, k) => start + k * (w.dir === 'A' ? 1 : g.w));
+}
+
+/** Em que grade está uma casa. */
+export function gridOf(cell: number, grids: Grids): number {
+  return grids.findIndex((g) => cell >= g.at && cell < g.at + g.w * g.h);
 }

@@ -3,9 +3,9 @@ import { useEffect, useRef } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { get, useStore } from '../game/store.ts';
-import { board, tap } from './Boards.tsx';
+import { cellSpot, pick, tap } from './Boards.tsx';
 import { BOARD_H } from './tile.ts';
-import { calm, clampView, view } from './view.ts';
+import { calm, clampView, MAX_ZOOM, view } from './view.ts';
 
 const FOV = 26;
 const TAN = Math.tan(THREE.MathUtils.degToRad(FOV / 2));
@@ -24,10 +24,10 @@ export function Rig() {
     const goal = {
       hw: view.hw / view.zoom,
       hh: view.hh / view.zoom,
-      cx: view.cx,
-      cz: view.cz,
-      // Com espaço sobrando, as xícaras entram no quadro.
-      top: view.zoom < 1.05 && (roomy || !playing) ? 2.1 : 0,
+      cx: view.ox + view.cx,
+      cz: view.oz + view.cz,
+      // Com espaço sobrando, os bichos entram no quadro.
+      top: view.zoom < 1.05 && (roomy || !playing) ? 1.7 : 0,
       elev: playing ? 1.16 : 0.9,
       sx: stage.x + stage.w / 2,
       sy: stage.y + stage.h / 2,
@@ -42,8 +42,11 @@ export function Rig() {
     const aspect = size.width / size.height;
     const hx = Math.max(0.1, stage.w / size.width);
     const hy = Math.max(0.1, stage.h / size.height);
-    const dist = frame(camera, n, aspect, hx, hy);
-    view.fitPx = (size.height / 2 / (dist * TAN)) / view.zoom;
+    // Mede com o tabuleiro inteiro e parado: se dependesse da câmera em movimento, o zoom
+    // automático perseguiria a si mesmo e nunca assentaria.
+    const whole = frame(camera, { ...goal, hw: view.hw, hh: view.hh, top: roomy || !playing ? 1.7 : 0, px: 0, py: 0 }, aspect, hx, hy);
+    view.fitPx = size.height / 2 / (whole * TAN);
+    frame(camera, n, aspect, hx, hy);
 
     if (camera.fov !== FOV) camera.fov = FOV;
     camera.aspect = aspect;
@@ -111,6 +114,17 @@ function gestures(dom: HTMLElement, camera: THREE.Camera) {
   let dragging = false;
   let spread = 0;
   const px = () => view.fitPx * view.zoom;
+  /** Aproxima em volta dos dedos (ou do mouse): o que está embaixo deles fica no lugar. */
+  const zoomAt = (x: number, y: number, factor: number) => {
+    const { stage } = view;
+    const before = 1 / px();
+    view.zoom = Math.min(MAX_ZOOM, Math.max(1, view.zoom * factor));
+    view.manual = true;
+    const shift = before - 1 / px();
+    view.cx += (x - stage.x - stage.w / 2) * shift;
+    view.cz += (y - stage.y - stage.h / 2) * shift;
+    clampView();
+  };
 
   const world = (e: PointerEvent) => {
     const r = dom.getBoundingClientRect();
@@ -124,8 +138,9 @@ function gestures(dom: HTMLElement, camera: THREE.Camera) {
   const peek = (e: PointerEvent) => {
     const { game, phase } = get();
     const over = e.pointerType === 'mouse' && e.target === dom && game && phase === 'playing' && world(e);
-    const id = over ? (board.current?.clueUnder(over.x, over.z) ?? null) : null;
-    dom.style.cursor = id !== null || (over && board.current?.at(over.x, over.z) != null) ? 'pointer' : '';
+    const found = over ? pick(over.x, over.z) : null;
+    const id = found?.clue ?? null;
+    dom.style.cursor = found ? 'pointer' : '';
     card.classList.toggle('on', id !== null);
     if (id === null) return;
     const w = game!.puzzle.words[id];
@@ -156,10 +171,7 @@ function gestures(dom: HTMLElement, camera: THREE.Camera) {
     if (active.size === 2) {
       const [a, b] = [...active.values()];
       const d = Math.hypot(a.x - b.x, a.y - b.y);
-      if (spread) {
-        view.zoom *= d / spread;
-        view.manual = true;
-      }
+      if (spread) zoomAt((a.x + b.x) / 2, (a.y + b.y) / 2, d / spread);
       spread = d;
     }
     if (!dragging && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 9) dragging = true;
@@ -179,9 +191,7 @@ function gestures(dom: HTMLElement, camera: THREE.Camera) {
   };
   const wheel = (e: WheelEvent) => {
     e.preventDefault();
-    view.zoom *= Math.exp(-e.deltaY * 0.0014);
-    view.manual = true;
-    clampView();
+    zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * 0.0014));
   };
   dom.addEventListener('pointerdown', down);
   window.addEventListener('pointermove', move);
@@ -201,9 +211,9 @@ function gestures(dom: HTMLElement, camera: THREE.Camera) {
 /** Pontos que sobem da palavra resolvida. */
 function floaters(camera: THREE.Camera) {
   return onFx((fx) => {
-    const model = board.current;
-    if (fx.t !== 'solve' || !model || !fx.points) return;
-    const mid = model.cells.get(fx.cells[Math.floor(fx.cells.length / 2)]);
+    if (fx.t !== 'solve' || !fx.points) return;
+
+    const mid = cellSpot(fx.cells[Math.floor(fx.cells.length / 2)]);
     if (!mid) return;
     setTimeout(() => {
       v.set(mid.x, BOARD_H + 0.9, mid.z).project(camera);

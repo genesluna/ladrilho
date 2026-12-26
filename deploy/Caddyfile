@@ -1,0 +1,5 @@
+# O Caddy pede e renova o certificado sozinho, e repassa o WebSocket (/ws) sem configuração extra.
+{$DOMAIN:localhost} {
+	encode zstd gzip
+	reverse_proxy app:3001
+}

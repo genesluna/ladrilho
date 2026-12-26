@@ -1,15 +1,18 @@
-import type { Player } from '@ladrilho/shared';
+import { ANIMALS, type Player } from '@ladrilho/shared';
+import type { ReactNode } from 'react';
 import { useStore } from '../game/store.ts';
 import { useVoice } from '../game/voice.ts';
 import { Crown, Headset, MicOff } from './icons.tsx';
 
 export const glazeVar = (color: number) => ({ '--glaze': `var(--glaze-${color})` }) as React.CSSProperties;
 
-export function Avatar({ p, small }: { p: Pick<Player, 'id' | 'name' | 'color' | 'online'>; small?: boolean }) {
+export const portrait = (avatar: number) => `/avatars/${avatar}.webp`;
+
+export function Avatar({ p, small }: { p: Pick<Player, 'id' | 'color' | 'avatar' | 'online'>; small?: boolean }) {
   const speaking = useVoice((v) => !!v.speaking[p.id]);
   return (
-    <span className={`avatar${small ? ' small' : ''}${speaking ? ' speaking' : ''}${p.online ? '' : ' away'}`} style={glazeVar(p.color)} aria-hidden="true">
-      {[...p.name][0]?.toLocaleUpperCase('pt-BR')}
+    <span className={`avatar${small ? ' small' : ''}${speaking ? ' speaking' : ''}${p.online ? '' : ' away'}`} style={glazeVar(p.color)} title={ANIMALS[p.avatar]} aria-hidden="true">
+      <img src={portrait(p.avatar)} alt="" draggable={false} />
     </span>
   );
 }
@@ -26,7 +29,7 @@ export function VoiceMark({ p }: { p: Player }) {
   );
 }
 
-export function PlayerList({ scores }: { scores?: boolean }) {
+export function PlayerList({ scores, children }: { scores?: boolean; children?: ReactNode }) {
   const players = useStore((s) => s.players);
   const host = useStore((s) => s.host);
   const me = useStore((s) => s.me);
@@ -42,6 +45,7 @@ export function PlayerList({ scores }: { scores?: boolean }) {
             {p.id === host && <span className="mark" title="Quem conduz a mesa"><Crown size={15} /><span className="sr">conduz a mesa</span></span>}
             {!p.online && <small>reconectando</small>}
           </span>
+          {p.id === me && children}
           <VoiceMark p={p} />
           {scores && <output key={p.score} className="score">{p.score}</output>}
         </li>

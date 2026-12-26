@@ -1,47 +1,142 @@
-import { clueCell } from '@ladrilho/shared';
+import { clueBends, clueCell, gridOf, wordCells, type GridView } from '@ladrilho/shared';
 import { useFrame, useThree } from '@react-three/fiber';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { openWord, select } from '../game/play.ts';
-import { activeWord, cellsOf, get, player, useStore, type Game } from '../game/store.ts';
+import { activeGrid, activeWord, cellsOf, get, player, useStore, type Game } from '../game/store.ts';
 import { emit } from '../game/fx.ts';
 import { BoardModel, type BoardSpec, type ClueSpec } from './BoardModel.ts';
 import { bakeWood, glyphAtlas } from './textures.ts';
 import { BOARD_H, glaze, MARGIN, ringGeometry, tileMaterial, wellMaterial } from './tile.ts';
-import { calm, clampView, comfortZoom, view } from './view.ts';
+import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
-/** Cruzadinha da tela inicial. */
+/** Uma direta de verdade na tela inicial: retângulo cheio, como nas revistas. Cores por palavra. */
 const HOME: BoardSpec = (() => {
-  const w = 8;
+  const rows = ['#C#C#S#C#', 'CASA#ATOL', '#SALA#ARE', 'SOL#LER#T', '##SAI#DAR', 'AMAR#MESA'];
+  const w = 9;
   const cells: BoardSpec['cells'] = {};
-  const put = (word: string, r: number, c: number, down: boolean, color: number | null) =>
-    [...word].forEach((ch, k) => {
-      const i = (r + (down ? k : 0)) * w + c + (down ? 0 : k);
-      cells[i] = { ch, color: cells[i]?.color ?? color };
-    });
-  put('LADRILHO', 3, 0, false, null);
-  put('MESA', 0, 1, true, 0);
-  put('AMIGO', 1, 4, true, 1);
-  put('VOZ', 2, 7, true, 4);
-  return { key: 'home', w, h: 6, cells };
+  rows.forEach((row, r) => [...row].forEach((ch, c) => ch !== '#' && (cells[r * w + c] = { ch, color: null })));
+  const paint = (r: number, c: number, len: number, down: boolean, color: number) => {
+    for (let k = 0; k < len; k++) cells[(r + (down ? k : 0)) * w + c + (down ? 0 : k)].color = color;
+  };
+  paint(2, 1, 4, false, 4);
+  paint(3, 0, 3, false, 2);
+  paint(1, 6, 5, true, 1);
+  paint(5, 5, 4, false, 0);
+  let id = 0;
+  const clue = (r: number, c: number, right: string | null, down: string | null, bent = false): ClueSpec => ({
+    cell: r * w + c,
+    ...(right && { right: { id: id++, text: right, bent: bent && c > 0 } }),
+    ...(down && { down: { id: id++, text: down, bent: bent && c === 0 } }),
+  });
+  return {
+    key: 'home', w, h: rows.length, at: 0, cells,
+    clues: [
+      clue(0, 0, 'Sherlock resolve, amante tem', 'Uma para cada letra', true),
+      clue(0, 2, 'Pinta o muro e marca o campo', 'Dança cubana que tempera', true),
+      clue(0, 4, 'Parceiro de Rodrix e Guarabyra', null, true),
+      clue(0, 6, 'Questão de comprimento de onda', 'Hora boa para jogar', true),
+      clue(0, 8, null, 'Uma por casa'),
+      clue(1, 4, 'Anel de coral no oceano', 'Boxeador que flutuava como borboleta'),
+      clue(2, 0, 'Onde a mesa espera', 'Entra pela janela', true),
+      clue(2, 5, 'Cem metros quadrados', null),
+      clue(3, 3, 'O que se faz com a dica', 'O da graça é de quem aparece'),
+      clue(3, 7, null, 'Carta mais alta, ou craque'),
+      clue(4, 0, null, 'Verbo intransitivo de Mário de Andrade', true),
+      clue(4, 1, 'Deixa o palco', null),
+      clue(4, 5, 'Verbo do generoso', null),
+      clue(5, 4, 'Reúne amigos em volta', null),
+    ],
+  };
 })();
 
 function codeBoard(code: string): BoardSpec {
-  return { key: `code-${code}`, w: 4, h: 1, cells: Object.fromEntries([...code].map((ch, i) => [i, { ch, color: null }])) };
-}
-function gameBoard(g: Game): BoardSpec {
-  const clues = new Map<number, ClueSpec>();
-  for (const w of g.puzzle.words) {
-    const cell = clueCell(w, g.puzzle.w);
-    const spec = clues.get(cell) ?? { cell };
-    spec[w.dir === 'A' ? 'across' : 'down'] = { id: w.id, text: w.clue };
-    clues.set(cell, spec);
-  }
-  return { key: `game-${g.id}`, w: g.puzzle.w, h: g.puzzle.h, cells: g.cells, clues: [...clues.values()] };
+  return { key: `code-${code}`, w: 4, h: 1, at: 0, cells: Object.fromEntries([...code].map((ch, i) => [i, { ch, color: null }])) };
 }
 
-export const board: { current: BoardModel | null } = { current: null };
+function gameBoards(g: Game): BoardSpec[] {
+  const { grids, words } = g.puzzle;
+  return grids.map(({ w, h, at }, on) => {
+    const clues = new Map<number, ClueSpec>();
+    const cells: BoardSpec['cells'] = {};
+    for (const word of words) {
+      if (word.on !== on) continue;
+      const cell = clueCell(word, grids);
+      const spec = clues.get(cell) ?? { cell };
+      const bent = clueBends(word);
+      spec[(word.dir === 'A') !== bent ? 'right' : 'down'] = { id: word.id, text: word.clue, bent };
+      clues.set(cell, spec);
+      for (const i of wordCells(word, grids)) cells[i] = g.cells[i];
+    }
+    return { key: `game-${g.id}-${on}`, w, h, at, cells, clues: [...clues.values()] };
+  });
+}
+
+/** Vão entre páginas vizinhas e entre as duas grades de uma página dividida, onde ficam os bichos. */
+const GUTTER = 1.5;
+const SPLIT = 2;
+
+/** Arruma as páginas lado a lado na mesa, alinhadas por cima; devolve o centro de cada grade. */
+function arrange(grids: Pick<GridView, 'w' | 'h' | 'page'>[]): { x: number; z: number }[] {
+  const out: { x: number; z: number }[] = [];
+  let left = 0;
+  for (let page = 0; ; page++) {
+    const mine = grids.map((g, on) => ({ g, on })).filter(({ g }) => g.page === page);
+    if (!mine.length) break;
+    const width = Math.max(...mine.map(({ g }) => g.w)) + MARGIN * 2;
+    let top = 0;
+    for (const { g, on } of mine) {
+      const height = g.h + MARGIN * 2;
+      out[on] = { x: left + width / 2, z: top + height / 2 };
+      top += height + SPLIT;
+    }
+    left += width + GUTTER;
+  }
+  const first = out[0];
+  return out.map((p) => ({ x: p.x - first.x, z: p.z - first.z }));
+}
+
+interface Table {
+  key: string;
+  group: THREE.Group;
+  /** `born`: quando a grade entrou sozinha, com a mesa já posta; -1 se veio com a mesa. */
+  boards: { model: BoardModel; x: number; z: number; born: number }[];
+}
+export const table: { current: Table | null } = { current: null };
+
+/** Centro, na mesa, de uma casa da rodada. */
+export function cellSpot(cell: number): { x: number; z: number } | null {
+  for (const { model, x, z } of table.current?.boards ?? []) {
+    const p = model.cells.get(cell);
+    if (p) return { x: x + p.x, z: z + p.z };
+  }
+  return null;
+}
+
+/** Aponta a câmera para uma grade e, dentro dela, para uma casa e a palavra em volta. */
+function focus(on: number, cell?: number, word: number[] = []) {
+  const b = table.current?.boards[on];
+  if (!b) return;
+  const { w, h } = b.model.spec;
+  const arrived = view.ox !== b.x || view.oz !== b.z;
+  Object.assign(view, { ox: b.x, oz: b.z, hw: w / 2 + MARGIN, hh: h / 2 + MARGIN });
+  const p = cell === undefined ? undefined : b.model.cells.get(cell);
+  if (p && arrived) Object.assign(view, { cx: p.x, cz: p.z });
+  // A casa por último: se a palavra não couber inteira, é ela que tem de aparecer.
+  for (const i of [word.at(-1), word[0], cell]) {
+    const q = i === undefined ? undefined : b.model.cells.get(i);
+    if (q) keepInView(q.x, q.z);
+  }
+  clampView();
+}
+
+/** Onde os bichos se reúnem: a beirada de cima da grade `on`. */
+export function perch(on: number): { x: number; z: number; width: number } {
+  const b = table.current?.boards[on] ?? table.current?.boards[0];
+  if (!b) return { x: 0, z: -4, width: 8 };
+  return { x: b.x, z: b.z - b.model.spec.h / 2 - MARGIN - 0.85, width: b.model.spec.w + MARGIN * 2 };
+}
 
 export function Boards() {
   const gl = useThree((s) => s.gl);
@@ -59,64 +154,93 @@ export function Boards() {
   const code = useStore((s) => s.code);
   const gameId = useStore((s) => s.game?.id ?? 0);
   const key = gameId ? `game-${gameId}` : code ? `code-${code}` : 'home';
-  const [slots, setSlots] = useState<{ model: BoardModel; born: number; gone: number }[]>([]);
+  const [slots, setSlots] = useState<{ table: Table; born: number; gone: number }[]>([]);
   const clock = useRef(0);
 
   useEffect(() => {
     const { game } = get();
-    const spec = game ? gameBoard(game) : code ? codeBoard(code) : HOME;
-    const model = new BoardModel(spec, gl, mats, clock.current ? 0.55 : 0.25);
     const first = clock.current === 0;
-    model.group.position.x = calm.matches || first ? 0 : 30;
-    board.current = model;
-    Object.assign(view, { hw: spec.w / 2 + MARGIN, hh: spec.h / 2 + MARGIN, cx: 0, cz: 0, zoom: 1, manual: false });
-    setSlots((s) => [...s.map((x) => ({ ...x, gone: x.gone || clock.current || 1e-6 })), { model, born: first ? -1 : clock.current, gone: 0 }]);
+    const specs = game ? gameBoards(game) : [code ? codeBoard(code) : HOME];
+    const places = game ? arrange(game.puzzle.grids) : [{ x: 0, z: 0 }];
+    const group = new THREE.Group();
+    const boards = specs.map((spec, on) => {
+      const model = new BoardModel(spec, gl, mats, first ? 0.25 : 0.55);
+      model.group.position.set(places[on].x, 0, places[on].z);
+      group.add(model.group);
+      return { model, ...places[on], born: -1 };
+    });
+    group.position.x = calm.matches || first ? 0 : 30;
+    table.current = { key, group, boards };
+    Object.assign(view, { cx: 0, cz: 0, zoom: 1, manual: false });
+    focus(game ? activeGrid(get()) : 0);
+    setSlots((s) => [...s.map((x) => ({ ...x, gone: x.gone || clock.current || 1e-6 })), { table: table.current!, born: first ? -1 : clock.current, gone: 0 }]);
   }, [key, mats, gl]);
+
+  // Página nova na mesma partida: entra ao lado das que já estão na mesa.
+  const count = useStore((s) => s.game?.puzzle.grids.length ?? 0);
+  useEffect(() => {
+    const { game, sel } = get();
+    const t = table.current;
+    if (!game || !t || t.key !== `game-${game.id}` || t.boards.length >= count) return;
+    const places = arrange(game.puzzle.grids);
+    gameBoards(game).slice(t.boards.length).forEach((spec) => {
+      const place = places[t.boards.length];
+      const model = new BoardModel(spec, gl, mats, 0.55);
+      model.group.position.set(place.x + (calm.matches ? 0 : 30), 0, place.z);
+      t.group.add(model.group);
+      t.boards.push({ model, ...place, born: clock.current });
+    });
+    Object.assign(view, { zoom: 1, manual: false });
+    focus(activeGrid(get()), sel?.cell);
+    setSlots((s) => [...s]);
+  }, [count, key, mats, gl]);
 
   // Estado -> peças.
   useEffect(() => {
     const paint = () => {
       const s = get();
-      const model = board.current;
-      if (!model) return;
-      if (s.game && model.spec.key === `game-${s.game.id}`) {
-        for (const i in s.game.cells) {
-          model.setLetter(+i, s.game.cells[i].ch);
-          const c = s.game.cells[i];
-          model.setFinish(+i, c.color, c.locked && c.color === null ? null : c.pen, !c.locked && c.words.some((w) => s.game!.wrong.includes(w)));
+      const { game } = s;
+      const boards = table.current?.boards;
+      if (!boards || !game || table.current!.key !== `game-${game.id}`) return;
+      const now = s.reveal?.items[s.reveal.at];
+      const word = now ? game.puzzle.words[now.word] : s.reveal || s.phase !== 'playing' ? null : activeWord(s);
+      const solved = new Set(game.puzzle.words.filter((w) => w.answer).map((w) => w.id));
+      const highlight = {
+        id: word?.id ?? null,
+        word: new Set(word ? cellsOf(word) : []),
+        cursor: word && !now ? s.sel!.cell : null,
+        color: glaze(now ? now.color : (player(s.me)?.color ?? 0)),
+      };
+      for (const { model } of boards) {
+        for (const i of model.cells.keys()) {
+          const c = game.cells[i];
+          model.setLetter(i, c.ch);
+          model.setFinish(i, c.color, c.locked && c.color === null ? null : c.pen, !c.locked && c.words.some((w) => game.wrong.includes(w)));
         }
-        const now = s.reveal?.items[s.reveal.at];
-        const word = now ? s.game.puzzle.words[now.word] : s.reveal || s.phase !== 'playing' ? null : activeWord(s);
-        model.setSolved(new Set(s.game.puzzle.words.filter((w) => w.answer).map((w) => w.id)));
-        model.setHighlight({
-          id: word?.id ?? null,
-          word: new Set(word ? cellsOf(word) : []),
-          cursor: word && !now ? s.sel!.cell : null,
-          color: glaze(now ? now.color : (player(s.me)?.color ?? 0)),
-        });
+        model.setSolved(solved);
+        model.setHighlight(highlight);
       }
     };
     paint();
     const offStore = useStore.subscribe((s, o) => {
       if (s.game !== o.game || s.sel !== o.sel || s.phase !== o.phase || s.players !== o.players || s.reveal !== o.reveal) paint();
     });
-    const offFx = onFx((fx) => board.current?.play(fx));
+    const offFx = onFx((fx) => table.current?.boards.forEach(({ model }) => model.play(fx)));
     return () => (offStore(), offFx());
   }, [slots]);
 
-  // A câmera acompanha o cursor quando o tabuleiro não cabe inteiro.
+  // A câmera acompanha o cursor entre as páginas e quando a grade não cabe inteira.
   useEffect(
     () =>
       useStore.subscribe((s, o) => {
         if (!s.game || (s.sel === o.sel && s.reveal === o.reveal)) return;
         const now = s.reveal?.items[s.reveal.at];
+        // Na varredura a câmera só vai atrás dos erros, senão sacudiria a tela.
+        if (now?.ok && s.reveal!.quick) return;
         const cells = now ? cellsOf(s.game.puzzle.words[now.word]) : [];
         const cell = now ? cells[Math.floor(cells.length / 2)] : s.sel?.cell;
-        if (cell === undefined) return;
-        const { w, h } = s.game.puzzle;
-        view.cx = (cell % w) - (w - 1) / 2;
-        view.cz = Math.floor(cell / w) - (h - 1) / 2;
-        clampView();
+        const word = now ? null : activeWord(s);
+        if (cell !== undefined) focus(gridOf(cell, s.game.puzzle.grids), cell, word ? cellsOf(word) : cells);
       }),
     [],
   );
@@ -126,55 +250,68 @@ export function Boards() {
     clock.current += dt;
     let moving = false;
     let dead = false;
-    for (const { model, born, gone } of slots) {
+    for (const { table: t, born, gone } of slots) {
       const inn = born < 0 ? 1 : Math.min(1, (clock.current - born) / 0.95);
       const out = gone ? Math.min(1, (clock.current - gone) / 0.7) : 0;
-      if (calm.matches) model.group.visible = !gone;
-      else model.group.position.x = 30 * (1 - inn) ** 3 - 32 * out * out * out;
+      if (calm.matches) t.group.visible = !gone;
+      else t.group.position.x = 30 * (1 - inn) ** 3 - 60 * out * out * out;
       if (inn < 1 || out > 0) moving = true;
       if (out >= 1) dead = true;
-      model.update(dt);
-      moving ||= model.moving;
+      for (const { model, x, born: came } of t.boards) {
+        if (came >= 0 && !calm.matches) {
+          const u = Math.min(1, (clock.current - came) / 0.95);
+          model.group.position.x = x + 30 * (1 - u) ** 3;
+          if (u < 1) moving = true;
+        }
+        model.update(dt);
+        moving ||= model.moving;
+      }
     }
     if (moving) gl.shadowMap.needsUpdate = true;
     if (dead) {
-      slots.filter((x) => x.gone && clock.current - x.gone >= 0.7).forEach((x) => x.model.dispose());
+      slots.filter((x) => x.gone && clock.current - x.gone >= 0.7).forEach((x) => x.table.boards.forEach((b) => b.model.dispose()));
       setSlots((s) => s.filter((x) => !(x.gone && clock.current - x.gone >= 0.7)));
     }
     if (gameId && !view.manual) {
       const z = comfortZoom();
-      if (Math.abs(z - view.zoom) > 0.02) {
+      // Uma dica mais comprida muda um pouco o espaço livre; isso não é motivo para mexer no zoom.
+      if (Math.abs(z / view.zoom - 1) > 0.12) {
         view.zoom = z;
-        const { sel, game } = get();
-        if (sel && game) {
-          view.cx = (sel.cell % game.puzzle.w) - (game.puzzle.w - 1) / 2;
-          view.cz = Math.floor(sel.cell / game.puzzle.w) - (game.puzzle.h - 1) / 2;
-        }
-        clampView();
+        focus(activeGrid(get()), get().sel?.cell);
       }
     }
   });
 
   return (
     <>
-      {slots.map(({ model }) => (
-        <primitive key={model.spec.key} object={model.group} />
+      {slots.map(({ table: t }) => (
+        <primitive key={t.key} object={t.group} />
       ))}
       <Rings />
     </>
   );
 }
 
+/** O que há sob um ponto da mesa: uma dica, uma casa ou nada. */
+export function pick(x: number, z: number): { clue: number | null; cell: number | null } | null {
+  const t = table.current;
+  for (const b of t?.boards ?? []) {
+    const [lx, lz] = [x - t!.group.position.x - b.x, z - b.z];
+    const clue = b.model.clueUnder(lx, lz);
+    const cell = clue === null ? b.model.at(lx, lz) : null;
+    if (clue !== null || cell !== null) return { clue, cell };
+  }
+  return null;
+}
+
 export function tap(x: number, z: number) {
-  const model = board.current;
-  if (!model) return;
   const { game, phase } = get();
-  const clue = game && phase === 'playing' ? model.clueUnder(x, z) : null;
-  if (clue !== null) return openWord(game!.puzzle.words[clue]);
-  const i = model.at(x, z);
-  if (i === null) return;
-  if (game && phase === 'playing') select(i);
-  else emit({ t: 'nudge', cell: i });
+  const hit = pick(x, z);
+  if (!hit) return;
+  if (!game || phase !== 'playing') {
+    if (hit.cell !== null) emit({ t: 'nudge', cell: hit.cell });
+  } else if (hit.clue !== null) openWord(game.puzzle.words[hit.clue]);
+  else select(hit.cell!);
 }
 
 /** Aros dos jogadores, com o nome de quem está ali. */
@@ -211,17 +348,17 @@ function Ring({ id }: { id: string }) {
   useFrame(({ camera, size, clock }, dt) => {
     const mesh = ref.current;
     const s = get();
-    const model = board.current;
     const cell = mine ? s.sel?.cell : s.players.find((p) => p.id === id)?.cursor?.cell;
-    const p = cell === undefined ? undefined : model?.cells.get(cell);
-    if (!mesh || !model) return;
-    const show = !!p && Math.abs(model.group.position.x) < 0.5;
+    const spot = cell === undefined ? null : cellSpot(cell);
+    if (!mesh) return;
+    const show = !!spot && Math.abs(table.current!.group.position.x) < 0.5;
     if (show) {
       const y = BOARD_H + (mine ? 0.012 : 0.004);
-      if (!mesh.visible) mesh.position.set(p.x, y, p.z);
+      // Perto, desliza; de uma grade para outra, reaparece lá.
+      if (!mesh.visible || Math.hypot(spot.x - mesh.position.x, spot.z - mesh.position.z) > 9) mesh.position.set(spot.x, y, spot.z);
       const k = calm.matches ? 1 : 1 - Math.exp(-dt * 22);
-      mesh.position.x += (p.x - mesh.position.x) * k;
-      mesh.position.z += (p.z - mesh.position.z) * k;
+      mesh.position.x += (spot.x - mesh.position.x) * k;
+      mesh.position.z += (spot.z - mesh.position.z) * k;
       mesh.position.y = y;
       mesh.scale.setScalar(mine ? 1 + Math.sin(clock.elapsedTime * 3.2) * 0.008 : 0.97);
     }

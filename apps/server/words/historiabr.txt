@@ -1,0 +1,1104 @@
+# Navegações e chegada
+Nau|Navio que foi maioria na frota de 1500|2
+Vera Cruz|Primeiro nome da terra, ainda tida por ilha|1
+Santa Cruz|Nome da terra antes de a madeira vencer|2
+Porto Seguro|Onde a esquadra de 1500 achou abrigo|1
+Pascoal|Monte batizado pelo calendário em 1500|2
+Escrivão|Caminha ia ser um em Calicute|3
+Calicute|Destino oficial da frota que achou o Brasil|2
+Índias|Rumo declarado da frota de 1500|1
+Pinzón|Espanhol que teria chegado antes de Cabral|3
+Duarte|Pacheco que pode ter vindo em 1498|3
+Manuel|Rei que recebeu a carta de Caminha|1
+Venturoso|Cognome do rei sortudo de 1500|3
+Frei|Título de Henrique, o da primeira missa|2
+Missa|A primeira daqui virou tela de Meirelles|1
+Meirelles|Victor que levou ao quadro a missa de 1500|2
+Miçanga|Conta de vidro que comprava simpatia|1
+Escambo|Comércio de machado por madeira|1
+Espelho|Reflexo barato nas trocas de 1500|1
+Feitoria|Armazém fortificado do litoral|2
+Corsário|Pirata com licença do rei|1
+Carta|Certidão de nascimento do Brasil, dizem|1
+Calmaria|Desculpa sem vento para o desvio de 1500|2
+Astrolábio|Media a altura do Sol a bordo|1
+Bússola|Agulha que nenhum piloto perdia|1
+Vela|Pano que empurrava a esquadra|1
+Mastro|Poste de caravela|1
+Gávea|Cesto de onde se gritava "terra à vista"|2
+Proa|A parte da nau que chega primeiro|1
+Popa|A parte da nau que se despede do Tejo|1
+Tejo|Rio de onde partiam as caravelas|1
+Sagres|Escola náutica que talvez nem tenha havido|2
+Ceuta|Primeira conquista portuguesa na África|2
+Lisboa|Tremeu em 1755 e viu a corte fugir em 1807|1
+Esquadra|A de 1500 saiu com treze navios|1
+Escorbuto|Tirava dentes e vidas em alto-mar|1
+Grumete|Aprendiz de bordo, quase criança|2
+Marujo|Trabalhava com enjoo e sem laranja|2
+Arcabuz|Arma que fazia mais barulho que estrago|2
+Náufrago|O que Caramuru era ao chegar|2
+Bacharel|O de Cananeia ninguém sabe quem foi|3
+Cananeia|Porto paulista de um bacharel misterioso|3
+Vespúcio|Navegador que virou nome de continente|1
+Loronha|Primeiro arrendatário do pau-brasil|3
+Tinta|O que a Europa queria do pau-brasil|1
+Brasa|Cor da madeira que nomeou o país|1
+Tora|Formato de exportação do pau-brasil|2
+Pau|De arara, a pique ou brasil|1
+Pindorama|Terra das palmeiras, antes de Cabral|2
+Papagaio|Ave que batizou a terra em mapas antigos|2
+Bula|O papa repartiu o mundo com uma|2
+Papa|Alexandre VI, árbitro do mundo em 1493|1
+Castela|A outra parte em Tordesilhas|2
+Mata|A Atlântica viu as caravelas chegarem|1
+# Povos originários
+Sambaqui|Monte de conchas com milhares de anos|2
+Luzia|Liberal do Império ou fóssil mais célebre|2
+Lund|Dinamarquês das grutas de Lagoa Santa|3
+Niéde|Guidon, guardiã da Serra da Capivara|3
+Marajoara|Cerâmica da ilha dos búfalos|1
+Geoglifo|Desenho no chão que só se vê do alto, no Acre|2
+Rupestre|Arte das paredes da Serra da Capivara|1
+Tapuia|Quem não falava a língua do litoral|3
+Nheengatu|Língua geral que resiste no Rio Negro|3
+Cauim|Fermentado de mandioca das festas tupis|3
+Beiju|Pão da terra que os portugueses adotaram|2
+Tipiti|Espreme a mandioca-brava|3
+Igaçaba|Pote de barro que guardava água ou mortos|3
+Tembetá|Enfeite de lábio dos tupis|3
+Maracá|Chocalho nas mãos do pajé|2
+Manto|O tupinambá voltou da Dinamarca em 2024|2
+Coivara|Roça aberta a fogo|3
+Puri|Povo originário do Vale do Paraíba|3
+Botocudo|Nome colonial dos povos do rio Doce|3
+Guaicuru|Povo cavaleiro do Chaco|3
+Mura|Povo que resistiu nos rios amazônicos|3
+Ajuricaba|Preferiu se atirar no rio a ser cativo|3
+Janduí|Nação da Guerra dos Bárbaros|3
+Tupinambá|Povo que manteve Hans Staden cativo|2
+Tupiniquim|Povo que recebeu Cabral na praia|2
+Goitacá|Povo temido do norte fluminense|3
+Temiminó|Povo de Arariboia|3
+Caeté|Povo acusado de comer um bispo|2
+Sardinha|Bispo que virou refeição em 1556|2
+Staden|Alemão que escapou do ritual e escreveu|2
+Hans|Prenome do cativo que não foi devorado|2
+Cunhambebe|Chefe tupinambá temido em Angra|3
+Aimberê|Líder tamoio contra os portugueses|3
+Bartira|Filha de Tibiriçá, mulher de João Ramalho|3
+Tibiriçá|Cacique aliado dos padres em Piratininga|3
+Ramalho|João que já vivia aqui antes das vilas|2
+Piratininga|Planalto onde nasceu São Paulo|2
+Peabiru|Caminho indígena do litoral aos Andes|3
+Flecha|Resposta ao arcabuz|2
+Arco|Metade da arma que resistiu ao arcabuz|2
+Guerra|A "justa" servia para escravizar indígenas|2
+Resgate|Nome hipócrita da compra de cativos|2
+SPI|Órgão de Rondon antes da Funai (sigla)|3
+Fawcett|Coronel inglês que sumiu no Xingu|3
+# Colônia
+Martim|Afonso, fundador de São Vicente|1
+São Vicente|Primeira vila do Brasil, de 1532|1
+Vila|O que São Vicente foi primeiro que todas|2
+Tomé|De Sousa, primeiro governador-geral|1
+Coelho|Duarte que fez Pernambuco dar certo|2
+Coutinho|Donatário da Bahia de fim antropofágico|3
+Pernambuco|Capitania que o açúcar fez prosperar|1
+Itamaracá|Ilha que já foi capitania|2
+Bertioga|Praia do forte São João, contra os tamoios|3
+Iperoig|Praia onde Anchieta ficou refém|3
+Antártica|França que durou pouco no Rio|2
+Guanabara|Estado que foi uma cidade só até 1975|1
+Villegagnon|Francês que virou ilha na baía do Rio|3
+Léry|Calvinista da "Viagem à Terra do Brasil"|3
+Thevet|Frade francês que descreveu o Rio de 1555|3
+Huguenote|Protestante francês no Rio quinhentista|2
+Gândavo|Publicou a primeira história do Brasil|3
+Jesuíta|Soldado de Cristo em missão na colônia|1
+Loyola|Santo fundador da ordem de Anchieta|2
+Colégio|Construção jesuíta que deu em São Paulo|2
+Pátio|O do Colégio viu nascer São Paulo|1
+Catequese|Ensino com hóstia e cartilha|1
+Missão|Aldeamento de padre, ou tarefa difícil|1
+Redução|Aldeamento guarani que não era diminuição|2
+Sepé|Avisou que esta terra tem dono|3
+Tiaraju|Sobrenome do líder guarani das Missões|3
+Madri|Tratado de 1750 que sacrificou as Missões|2
+Uti Possidetis|Quem usa leva, no latim das fronteiras|3
+Gusmão|Alexandre por trás do Tratado de Madri|3
+Tratado|Tordesilhas, Madri ou Petrópolis|1
+Padroado|Punha o rei a nomear bispos|3
+Inquisição|Mandou visitador à Bahia em 1591|2
+Cristão-novo|Judeu batizado à força|1
+Sinagoga|A primeira das Américas foi no Recife|1
+Vieira|Padre que pregou aos peixes|1
+Sermão|Arma do padre Vieira|1
+Antonil|Jesuíta de "Cultura e Opulência do Brasil"|3
+Fé|Faltava ao tupi, com lei e rei|2
+Lei|A de 1831 era para inglês ver|1
+Inglês|Ele veria a lei que ninguém cumpria|1
+Ibérica|União que pôs Portugal sob a Espanha|1
+Filipe|Rei espanhol que mandou em Portugal|1
+Metrópole|Lisboa, vista daqui|2
+Colônia|Brasil até 1815, ou perfume leve|1
+Pacto|O colonial só favorecia um lado|1
+Monopólio|Só a Coroa vendia|1
+Estanco|Exclusividade régia sobre sal e tabaco|3
+Sal|Monopólio régio que ardia no bolso|2
+Dízimo|Décima parte devida à Igreja|1
+Foral|Carta com direitos e deveres do donatário|2
+Câmara|Reunia os "homens bons" da vila|2
+Ouvidor|Juiz da colônia e rua chique do Rio|2
+Meirinho|Oficial de justiça de peruca e pena|3
+Vice-rei|Mandava no Rio até a corte chegar|1
+Alcaide|Autoridade da vila, hoje prefeito|2
+Bando|Decreto lido na rua, ou turma de Lampião|2
+Alvará|Documento que proibiu fábricas em 1785|2
+Tear|Máquina que Dona Maria mandou calar|2
+Pombal|Marquês que expulsou os jesuítas|1
+Lavradio|Marquês vice-rei, hoje rua da Lapa|3
+Marquês|Título de Pombal|1
+Órfã|Vinha de Lisboa para casar na colônia|2
+Dote|Preço que a noiva pagava|1
+Freira|Destino de filha sem casamento à vista|2
+Roda|A dos expostos recebia bebês à noite|2
+Exposto|Bebê deixado na roda do convento|2
+Compadre|Parentesco de pia e de política|2
+Capelão|Padre particular da casa-grande|2
+Capela|Igreja de uso da família do engenho|1
+Santa Casa|Hospital de misericórdia desde a colônia|1
+Forte|Defesa de pedra voltada para o mar|1
+Sacramento|Colônia lusa em frente a Buenos Aires|2
+Mazagão|Cidade marroquina transplantada ao Amapá|3
+Boca do Inferno|Apelido de Gregório de Matos|2
+Matos|Gregório, poeta que não poupava ninguém|2
+Ladino|Africano que já falava português|2
+# Açúcar, gado e outras riquezas
+Açúcar|Primeira doçura da economia colonial|1
+Cana|Mudou da Ásia para Pernambuco|1
+Moenda|Espremia a cana e, às vezes, a mão|1
+Melaço|Sobra escura e pegajosa do engenho|1
+Rapadura|É doce, mas não é mole|1
+Bagaço|O que resta depois da moenda|1
+Garapa|Caldo do engenho|1
+Cachaça|Bebida que rendeu revolta no Rio em 1660|1
+Alambique|Destila o que a moenda espremeu|1
+Caldeira|Vivia no fogo, na casa do engenho|2
+Tacho|Panela de cobre do engenho|1
+Purga|Etapa em que o açúcar clareava|3
+Mascavo|Açúcar que não passou pela purga|1
+Trapiche|Armazém do cais e dos Capitães da Areia|2
+Latifúndio|Muita terra para um dono só|1
+Massapê|Solo escuro que a cana adora|2
+Tabaco|Fumo de rolo que cruzava o Atlântico|1
+Fumo|Ramo do brasão, par do café|2
+Algodão|Ouro branco do Maranhão|1
+Anil|Tinta azul plantada na colônia|2
+Gado|Abriu o sertão a passos lentos|2
+Vaqueiro|Desbravador de couro da cabeça aos pés|1
+Curral|Cercado de boi e de eleitor|1
+Couro|Nomeou uma época, segundo Capistrano|2
+Drogas|As do sertão eram cravo e cacau|2
+Cacau|Riqueza dos coronéis de Ilhéus|1
+Salitre|Ingrediente da pólvora caçado no sertão|2
+Eito|Roça de trabalho forçado|3
+Légua|Medida de sesmaria e de cansaço|2
+Braça|Medida de uns dois metros e pouco|2
+Arroba|Peso de boi antes do e-mail|2
+Alqueire|Medida que muda de tamanho em cada estado|2
+Vara|Medida de pano ou lugar de juiz|2
+Erva|Riqueza verde das Missões, tomada quente|2
+Cal|Vinha de concha de sambaqui moída|2
+Óleo|O de baleia acendia o Rio|1
+# Holandeses
+Holanda|Invasora de Olinda ou sobrenome de Sérgio|1
+Maurício|Prenome do conde de Nassau|1
+Guararapes|Montes de duas derrotas holandesas|2
+Tabocas|Monte da primeira vitória contra a Holanda|3
+Camarão|Filipe potiguar que lutou contra a Holanda|2
+Henrique|Dias, comandante negro em Guararapes|2
+Vidal|De Negreiros, herói de Guararapes|3
+Post|Frans que pintou o Nordeste holandês|3
+Frans|Prenome do paisagista de Nassau|3
+Eckhout|Retratou os povos do Brasil holandês|3
+Companhia|A das Índias Ocidentais tomou Olinda|2
+Voador|Boi que Nassau exibiu na ponte|2
+Florim|Moeda do Recife holandês|3
+Ponte|Nassau cobrou ingresso para inaugurar a sua|2
+# Bandeiras
+Entrada|Expedição oficial ao sertão|2
+Monção|Expedição de canoa rumo a Cuiabá|3
+Raposo|Tavares, bandeirante e rodovia|2
+Fernão|Dias, que morreu crente nas esmeraldas|2
+Esmeralda|Pedra que Fernão Dias julgou ter achado|1
+Turmalina|O que Fernão Dias achou de verdade|2
+Borba|Gato das minas de Sabará|3
+Anhanguera|Diabo velho que ameaçou incendiar um rio|2
+Água|Anhanguera fingiu pôr fogo nela|1
+Velho|Domingos Jorge, algoz de Palmares|2
+Sertanista|Homem de mato adentro|2
+Descalço|Jeito real de andar do bandeirante|2
+Bacamarte|Arma de boca de sino|2
+Mameluco|Filho de branco com indígena|1
+Cafuzo|Filho de africano com indígena|1
+Guairá|Missões destruídas por Raposo Tavares|3
+Paçoca|Farnel pilado de bandeirante|2
+# Ouro e Inconfidência
+Ouro|Um quinto dele era do rei|1
+Faiscador|Garimpeiro por conta própria|3
+Faísca|Lasca de ouro ou de fogo|2
+Data|Lote de mineração, ou dia marcado|2
+Lavra|Mina de grande escala|2
+Aluvião|Depósito de ouro na beira do rio|2
+Pepita|Sorte grande do garimpeiro|1
+Prata|Potosí tinha de sobra, nós não|1
+Fundição|Casa que transformava pó em barra|2
+Barra|Forma legal do ouro|2
+Diamante|Pedra do Tejuco, toda da Coroa|1
+Tejuco|Arraial de Chica da Silva|2
+Arraial|Povoado antes de ser vila|2
+Chica|Da Silva que mandou no Tejuco|1
+Capitação|Imposto por cabeça nas minas|3
+Santo|O do pau oco levava ouro escondido|1
+Oco|Assim era o pau do santo contrabandista|1
+Estrada|A Real ligava Minas ao mar|1
+Registro|Alfândega no meio da Estrada Real|2
+Assumar|Conde que esmagou a revolta de 1720|3
+Vila Rica|Onde os poetas conspiravam em 1789|1
+Gonzaga|Tomás, apaixonado por Marília|1
+Dirceu|Pastor fictício que amava Marília|1
+Cláudio|Manuel, poeta morto na prisão em 1789|2
+Glauceste|Pastor fictício de Cláudio Manuel|3
+Critilo|Assina as "Cartas Chilenas"|3
+Chilenas|Cartas satíricas de Vila Rica|2
+Arcádia|Paraíso de pastores dos poetas mineiros|2
+Alvarenga|Peixoto, inconfidente e poeta|2
+Bárbara|Heliodora ou de Alencar, ambas rebeldes|2
+Silvério|Joaquim dos Reis, delator de 1789|1
+Barbacena|Visconde que suspendeu a derrama|3
+Forca|Fim do alferes|1
+Réu|Tiradentes, em 1792|2
+Barba|Tiradentes ganhou uma de Jesus|2
+Degredo|Pena dos inconfidentes que não morreram|2
+Tardia|Ainda que assim, liberdade|1
+Libertas|Abre o lema latino da bandeira mineira|2
+Tamen|Última palavra do lema mineiro em latim|2
+Barroco|Estilo do ouro nas igrejas|1
+Talha|Madeira esculpida que recebia ouro|2
+Ataíde|Mestre que pintou o teto de São Francisco|3
+Valentim|Mestre do Passeio Público do Rio|3
+Adro|Pátio de igreja com vista para os profetas|2
+Altar|Destino das folhas de ouro|1
+Sino|Batia horas, mortes e revoltas|1
+Panfleto|Arma de papel dos conjurados baianos|1
+Lucas|Dantas, mártir da conjura de 1798|3
+Uraguai|Poema de Basílio sobre as Missões|2
+Basílio|Da Gama, do poema sobre as Missões|2
+Durão|Frei Santa Rita, autor do "Caramuru"|2
+# Escravidão e resistência
+Escravidão|Durou mais de três séculos aqui|1
+Tráfico|Eusébio de Queirós o proibiu em 1850|1
+Navio|Negreiro, no poema de Castro Alves|1
+Tumbeiro|Nome fúnebre do navio do tráfico|3
+Porão|Onde viajavam os africanos sequestrados|1
+Valongo|Cais da memória africana no Rio|2
+Cais|O do Valongo é patrimônio mundial|1
+Luanda|Porto africano de onde mais saíram cativos|2
+Guiné|Nome antigo da costa africana do tráfico|2
+Daomé|Reino africano, hoje Benim|2
+Ajudá|Porto do Daomé ligado à Bahia|3
+Agudá|Retornado do Brasil na África Ocidental|3
+Banzo|Tristeza de quem foi arrancado da África|2
+Malungo|Companheiro de travessia no tumbeiro|3
+Zungu|Casa de angu que escondia fugitivos no Rio|3
+Angu|Papa de fubá das quitandeiras|1
+Quitandeira|Vendia de tudo no tabuleiro|2
+Tabuleiro|Loja que se leva na cabeça|2
+Ganho|Trabalho de rua com lucro para o senhor|2
+Canto|Ponto de ganhadores nas esquinas da Bahia|3
+Tronco|Castigo de madeira da senzala|1
+Açoite|Violência que o pelourinho exibia|1
+Grilhão|Ferro que prendia tornozelos|1
+Cativo|Privado da liberdade|1
+Liberto|Ex-cativo com papel passado|1
+Resistência|Palmares é seu maior símbolo|1
+Mocambo|Abrigo de quem fugia do engenho|2
+Macaco|Bicho que nomeava a capital de Palmares|3
+Barriga|Serra de Palmares|2
+Aqualtune|Avó de Zumbi, segundo a tradição|3
+Tereza|Rainha quilombola em Mato Grosso|2
+Quariterê|Quilombo de Tereza de Benguela|3
+Benguela|Porto angolano no nome de Tereza|2
+Congo|Manuel, líder quilombola de Vassouras|3
+Vassouras|Cidade dos barões e de Manuel Congo|2
+Cosme|Líder quilombola da Balaiada|3
+Mahin|Luísa, mãe lendária de Luiz Gama|3
+Nagô|Iorubá, na Bahia|2
+Jeje|Povo vindo do Daomé para a Bahia|3
+Banto|Família de línguas do quimbundo|2
+Haussá|Povo muçulmano das revoltas baianas|3
+Iorubá|Língua do candomblé ketu|2
+Quimbundo|Deu-nos moleque, caçula e cafuné|2
+Batuque|Festa negra que os senhores temiam|1
+Calundu|Rito africano na colônia|3
+Irmandade|Confraria que comprava alforrias|2
+Rosário|Santa dos homens pretos, no nome da igreja|2
+Tia Ciata|Dona da casa onde o samba cresceu|2
+Dragão do Mar|Jangadeiro que parou o tráfico no Ceará|2
+Redenção|Cidade cearense que aboliu antes, em 1883|3
+Caifazes|Abolicionistas que ajudavam fugas em SP|3
+Jabaquara|Quilombo santista e metrô paulistano|2
+Camélia|Flor dos abolicionistas|2
+Firmina|Maria, autora de "Úrsula"|3
+Úrsula|Romance abolicionista de 1859|3
+Ventre|Livre desde 1871|1
+Sexagenário|Livre, no papel, pela lei de 1885|1
+Abolição|Chegou num domingo de 1888|1
+Maio|Mês da Lei Áurea|1
+Balangandã|Penca de berloques da baiana|2
+Turbante|Adorno das baianas que Debret pintou|1
+# Corte no Rio e Independência
+Corte|Desembarcou inteira no Rio em 1808|1
+Dom|Tratamento de João e dos dois Pedros|1
+Regente|Dom João antes de virar rei|1
+Rei|João VI, aclamado no Rio em 1818|1
+Carlota|Joaquina que sacudiu a poeira dos sapatos|1
+Joaquina|Carlota que detestou o Rio|1
+Maria|Primeira rainha, chamada de louca|1
+Rainha|Carlota, muito a contragosto|2
+Infante|Filho de rei que não herda o trono|2
+Aia|Dama que cuidava das princesas|2
+Aio|Preceptor de príncipe|2
+Abertura|A dos portos ou a lenta e gradual|1
+Cairu|Visconde que defendeu a abertura dos portos|3
+Inglaterra|Escoltou a corte em 1808 e cobrou depois|1
+Napoleão|Empurrou a corte para o Rio|1
+Junot|General que ficou a ver navios em Lisboa|3
+Banco|O do Brasil nasceu em 1808|1
+Pólvora|Produto da fábrica real do Jardim Botânico|2
+Imprensa|Só chegou oficialmente em 1808|1
+Gazeta|Jornal oficial da corte no Rio|2
+Braziliense|Correio que Hipólito fazia em Londres|2
+Hipólito|José da Costa, jornalista em Londres|2
+Botânico|Jardim que Dom João mandou plantar|1
+Palmeira|A imperial descende da que Dom João plantou|1
+Debret|Francês que desenhou as ruas do Rio|1
+Rugendas|Alemão da "Viagem Pitoresca"|2
+Montigny|Grandjean, arquiteto da Missão Francesa|3
+Taunay|Família de artistas e da retirada da Laguna|3
+Reino|Unido a Portugal em 1815|1
+Beija-mão|Fila diante de Dom João|2
+Quinta|A da Boa Vista era a casa do rei|1
+São Cristóvão|Bairro do palácio que virou museu|1
+Museu|O Nacional ardeu em 2018|1
+Paço|Palácio onde se disse o Fico|2
+Rossio|Nome antigo da praça Tiradentes|3
+Coche|Carruagem de rei|2
+Liteira|Transporte de gente por gente|2
+Palanquim|Cadeira coberta levada nos ombros|2
+Rapé|Tabaco de espirro nos salões|2
+Bolso|Dom João guardava frango nele, dizem|2
+Chá|Dom João trouxe chineses para plantá-lo|2
+Cisplatina|Província que virou Uruguai|2
+Leão|Coroado, apelido de um rebelde de 1817|3
+Domingos|Martins, líder pernambucano de 1817|3
+Grito|Foi dado às margens do riacho|1
+Sete|Dia do desfile da Independência|1
+Setembro|Mês do grito|1
+Independência|Ou morte, segundo o príncipe|1
+Morte|Alternativa oferecida em 1822|1
+Príncipe|Pedro, na hora do grito|1
+Laço|Fita portuguesa que Pedro mandou arrancar|2
+Américo|Pedro que pintou o grito|2
+Espada|Erguida no quadro do Ipiranga|1
+Dragão|Cavaleiro da Independência que não solta fogo|2
+Bonifácio|José, o patriarca|1
+Patriarca|Título de José Bonifácio em 1822|1
+Andrada|Sobrenome dos três irmãos de Santos|2
+Ledo|Gonçalves, da maçonaria de 1822|3
+Maçom|Pedro I, com o codinome Guatimozim|2
+Malagueta|Jornal ardido da Independência|3
+Cochrane|Lorde da esquadra de Pedro I|3
+Labatut|General francês da guerra na Bahia|3
+Quitéria|Maria que vestiu farda na Bahia|2
+Joana|Angélica, mártir de um convento baiano|2
+Convento|Joana Angélica morreu à porta de um|2
+Pirajá|Batalha baiana do toque de corneta trocado|3
+Julho|Mês da independência baiana|2
+Felipa|Maria que enfrentou navios em Itaparica|3
+Libra|Moeda em que se pagou a Independência|2
+Dívida|A externa nasceu quase junto com o país|2
+# Primeiro Reinado e Regência
+Imperador|Cargo de Pedro, duas vezes|1
+Imperial|Museu de Petrópolis|1
+Moderador|Quarto poder, só do imperador|1
+Censitário|Voto de quem tinha renda|2
+Mandioca|Constituição que media renda em farinha|2
+Equador|Confederação de Frei Caneca|2
+Caneca|Frei fuzilado no Recife|2
+Domitila|Paixão paulista de Pedro I|2
+Chalaça|Amigo de farras de Pedro I|3
+Amélia|Segunda mulher de Pedro I|2
+Garrafada|Noite de briga no Rio em 1831|3
+Líbero|Badaró, jornalista morto em 1830|3
+Badaró|Líbero que é rua no centro paulistano|3
+Aurora|Fluminense, jornal de Evaristo da Veiga|3
+Evaristo|Da Veiga, jornalista e letrista de hino|3
+Abdicar|Largar a coroa por escrito|1
+Abril|Mês da frota, da forca e da abdicação|2
+Tutor|Bonifácio, para Pedro II menino|2
+Feijó|Padre que governou o Império|2
+Batina|Roupa do regente Feijó|2
+Guarda|A Nacional fabricava coronéis|2
+Ato|Adicional em 1834, Institucional em 1964|2
+Província|Estado, nos tempos do Império|1
+Maioridade|Golpe que coroou um rapaz de 14 anos|1
+Golpe|O da Maioridade foi obra de liberais|1
+Trono|Pedro II ganhou o dele aos 14 anos|1
+Saquarema|Conservador do Império e praia do surfe|2
+Liberal|Luzia, na gíria do Império|2
+Cacete|Argumento nas eleições de 1840|2
+Rusga|Revolta de 1834 em Cuiabá, ou briguinha|3
+Garibaldi|Italiano que levou navios por terra no Sul|2
+Canabarro|General farrapo da República Juliana|3
+Juliana|República catarinense de 1839|3
+Piratini|Primeira capital farroupilha|3
+Porongos|Massacre dos lanceiros negros|3
+Lanceiro|Soldado negro traído em Porongos|3
+Lança|Arma dos farrapos e de São Jorge|1
+Charque|Carne que azedou o Sul em 1835|2
+Estância|Fazenda gaúcha|1
+Sul|Ponto cardeal dos farrapos|1
+Ponche Verde|Paz que encerrou a guerra dos farrapos|3
+Cabano|Rebelde de casa simples no Grão-Pará|2
+Angelim|Eduardo da Cabanagem, ou árvore|3
+Vinagre|Sobrenome azedo de irmãos cabanos|3
+Balaio|Cesto que virou apelido de rebelde|2
+Bem-te-vi|Liberal maranhense e pássaro delator|2
+Cemiterada|Revolta baiana por causa de enterros|3
+Praieira|Revolução pernambucana de 1848|2
+Praia|Rua do jornal liberal do Recife de 1848|3
+Quilo|Medida que o Nordeste quebrou em 1874|2
+Vintém|Moeda da revolta dos bondes, em 1880|2
+# Segundo Reinado
+Magnânimo|Cognome de Pedro II|2
+Bragança|Família dos dois Pedros|1
+Habsburgo|Família de Leopoldina|2
+Dinastia|A dos Bragança acabou em 1889|1
+Teresa|Cristina, imperatriz discreta|2
+Conde|D'Eu, marido de Isabel|1
+Eu|Título do conde que casou com Isabel|2
+Princesa|Assinou a lei com pena de ouro|1
+Redentora|Cognome de Isabel|2
+Herdeira|Isabel, que nunca reinou|1
+Coroa|A de Pedro II está em Petrópolis|1
+Cetro|Bastão de ouro do imperador|1
+Tucano|Seu papo enfeitava o manto de Pedro II|2
+Verde|Da casa de Bragança, não das matas|2
+Amarelo|Cor dos Habsburgo, não do ouro|2
+Esfera|Armilar, na bandeira do Império|2
+Canja|Sopa preferida de Pedro II|1
+Diário|Pedro II escreveu o seu por décadas|1
+Telefone|Invento que espantou Pedro II em 1876|1
+Ferrez|Marc que fotografou o Rio imperial|3
+Florence|Hercule, que inventou a foto em Campinas|3
+Daguerreótipo|Retrato em placa de prata do Império|2
+Pantufa|Calçado de visita no Museu Imperial|1
+Senador|Mandato até a morte, no Império|2
+Duque|Título de Caxias|1
+Nobreza|A do café comprava o título|2
+Fidalgo|"Filho de algo", na origem|2
+Súdito|Obedece ao rei|1
+Varnhagen|Visconde historiador do Império|3
+Café|Pintou de verde o Vale do Paraíba|1
+Cafezal|Mar verde dos barões|1
+Palheta|Trouxe da Guiana as mudas de café|3
+Paraíba|Rio do vale dos barões|1
+Saca|Sessenta quilos de café|1
+Baroneza|Primeira locomotiva do Brasil, com Z|2
+Locomotiva|São Paulo, para quem via vagões no resto|2
+Trilho|Caminho de ferro do café|1
+Ferro|Marcava gado e castigava gente|1
+Vapor|Moveu os trens de Mauá|1
+Gás|Acendeu as ruas do Rio em 1854|1
+Cabo|O submarino ligou o Império à Europa|2
+Bonde|Andava a burro antes da eletricidade|1
+Selo|Pedro II lançou o olho de boi em 1843|1
+Olho de boi|Primeiro da filatelia brasileira|1
+Quebra-quilos|Revolta contra o sistema métrico|2
+Tarifa|A Alves Branco encareceu os importados|2
+Alfândega|Maior fonte de renda do Império|2
+Vergueiro|Senador dono da fazenda Ibicaba|3
+Ibicaba|Fazenda paulista da revolta dos suíços|3
+Suíço|Colono rebelde de Ibicaba|2
+Friburgo|A Nova nasceu suíça|1
+Terra|Só por compra, desde a lei de 1850|2
+Posseiro|Ocupa, mas não tem escritura|1
+Grileiro|Envelhece escritura com inseto|2
+Agregado|José Dias, ou pobre de favor na fazenda|2
+Christie|Questão com os ingleses em 1863|3
+Aberdeen|Bill inglês contra navios do tráfico|3
+Eusébio|De Queirós, da lei de 1850|2
+Paraguai|Vizinho da guerra de 1864 a 1870|1
+Solano|López que enfrentou três países|2
+López|Ditador que tombou em Cerro Corá|2
+Corá|Cerro onde a guerra do Paraguai terminou|3
+Aliança|Tríplice, contra Solano López|1
+Riachuelo|Batalha naval de Barroso|2
+Barroso|Almirante de Riachuelo|2
+Tuiuti|A maior batalha campal do continente|3
+Humaitá|Fortaleza paraguaia e bairro carioca|2
+Itororó|Ponte de Caxias e fonte de cantiga|2
+Avaí|Batalha que virou time em Florianópolis|2
+Voluntário|Da Pátria, às vezes à força|2
+Pátria|Mãe gentil|1
+Zuavo|Soldado negro baiano de calça bufante|3
+Jovita|Cearense que se alistou vestida de homem|3
+Néri|Ana, enfermeira da guerra do Paraguai|2
+Retirada|A da Laguna foi contada por Taunay|2
+Rosas|Caudilho argentino vencido em Caseros|3
+Teófilo|Otoni dos lenços brancos|3
+Agostini|Italiano da caricatura no Império|3
+Nhô Quim|Caipira pioneiro dos quadrinhos|3
+Censo|O primeiro do país foi em 1872|1
+Cedro|Açude de Quixadá, obra do Império|3
+Açude|Obra que o sertão espera desde o Império|1
+Ilha|A Fiscal recebeu o último baile|1
+Fiscal|Ilha do último baile do Império|1
+Baile|O último do Império foi numa ilha|1
+Bendegó|Meteorito levado do sertão ao Rio|2
+Spix|Par de Martius na viagem pelo Brasil|3
+Martius|Par de Spix e das palmeiras|3
+Langsdorff|Barão russo de expedição trágica|3
+Saint-Hilaire|Botânico francês que andou por Minas|3
+Humboldt|Naturalista barrado na fronteira em 1800|2
+Darwin|Naturalista que odiou a escravidão na Bahia|1
+Graham|Maria, inglesa que escreveu diário daqui|3
+Burton|Explorador inglês que foi cônsul em Santos|3
+# Cotidiano de época
+Sobrado|Casa urbana, par do mocambo em Freyre|2
+Solar|Casarão da marquesa de Santos em São Paulo|2
+Casa|A grande do engenho|1
+Azulejo|Enfeite português de igreja e fachada|1
+Muxarabi|Treliça de ver sem ser vista|3
+Rótula|Janela mourisca que a corte mandou tirar|3
+Taipa|Parede de barro socado dos paulistas|2
+Pique|Pau da parede de barro|2
+Adobe|Tijolo cru, muito antes do Photoshop|2
+Telha|Era feita nas coxas, diz a lenda|1
+Rua|A Direita costumava ser torta|2
+Chafariz|Água pública da cidade colonial|1
+Bica|Ponto de encontro das lavadeiras|2
+Aqueduto|O da Carioca virou passagem de bonde|1
+Pilão|Socava milho, café e paçoca|1
+Monjolo|Pilão movido a água|2
+Gamela|Vasilha escavada num pedaço de pau|2
+Alforje|Bolsa dupla no lombo do burro|2
+Cangalha|Armação de carga da mula|2
+Bruaca|Mala de couro do tropeiro|3
+Cincerro|Sino da mula que guia a tropa|3
+Madrinha|Mula que guia a tropa|2
+Pouso|Parada de tropeiro, hoje Alegre em Minas|2
+Rancho|Abrigo de tropeiro|2
+Feira|A de Sorocaba vendia mulas|2
+Cubatão|Serra que castigava tropas e jesuítas|2
+Carro de boi|Canta pela roda|2
+Diligência|Carruagem de linha, ou zelo|2
+Tílburi|Táxi de duas rodas no Rio de Machado|3
+Caleça|Carruagem de passear à vista de todos|3
+Entrudo|Avô molhado do carnaval|2
+Limão de cheiro|Munição perfumada do entrudo|2
+Sarau|Noite de piano e versos|1
+Polca|Febre dançante do Império|2
+Piano|Status na sala imperial|1
+Folhetim|Romance em fatias de jornal|1
+Colombo|Confeitaria carioca de espelhos belgas|2
+Modista|Costureira da rua do Ouvidor|2
+Espartilho|Aperto elegante da sinhá|1
+Crinolina|Armação por baixo da saia|2
+Leque|Abanava e mandava recados|1
+Chita|Pano florido e barato|1
+Baeta|Pano grosso de lã|3
+Casaca|Traje de gala que o oportunista vira|1
+Fraque|Traje de rabo dividido|1
+Bengala|Apoio do dândi que andava muito bem|1
+Polaina|Cobria o sapato do elegante|2
+Monóculo|Meia visão de aristocrata|1
+Penico|Banheiro noturno debaixo da cama|1
+Tigre|Carregador de dejetos no Rio antigo|3
+Candeeiro|Luz de querosene|1
+Castiçal|Porta-vela|1
+Botica|Farmácia de outrora|1
+Boticário|Vendia unguento antes de vender perfume|1
+Barbeiro|Cortava cabelo, sangrava e arrancava dente|1
+Sangria|Cura que tirava saúde|2
+Parteira|Trazia bebês antes da maternidade|1
+Tinteiro|Copo da pluma|1
+Mata-borrão|Seca o que a pena molhou|1
+Lacre|Cera que guarda segredo|1
+Sinete|Carimbo de nobre na cera|2
+Palmatória|Castigo de madeira na escola antiga|1
+Azeite|Luxo de além-mar na mesa colonial|2
+Bacalhau|Peixe da corte e nome de chicote|2
+Manga|Fruta indiana que parece ter nascido aqui|2
+Jaca|Fruta asiática que invadiu a Tijuca|2
+Réis|Dinheiro contado aos mil|1
+Conto|De réis, valia um milhão|1
+Pataca|Moeda de prata de 320 réis|2
+Dobrão|Moeda grande de ouro|2
+Cobre|Metal do vintém e do tacho|2
+Carestia|Preço alto, em linguagem de avô|2
+Paróquia|Onde se votava no Império|2
+Vigário|Conto dele é golpe|1
+Capitão|O do mato caçava gente|1
+Capanga|Segurança de coronel|1
+Navalha|Arma do capoeira carioca|1
+Malta|Bando de capoeiras no Rio imperial|3
+Nagoa|Malta rival dos guaiamuns|3
+Garrucha|Pistola de antigamente|2
+Sabre|Lâmina curva da cavalaria|1
+# Primeira República
+República|Proclamada sem que o povo entendesse|1
+Povo|Viu bestializado a queda do Império|2
+Novembro|Mês da República e da Consciência Negra|1
+Quinze|Dia de novembro da troca de regime|1
+Marechal|Posto de Deodoro e de Floriano|1
+Banir|Expulsar, como fizeram com Pedro II|2
+Positivismo|Doutrina francesa do lema da bandeira|1
+Comte|Filósofo por trás de "Ordem e Progresso"|2
+Lema|Ordem e Progresso, por exemplo|1
+Estrela|Cada estado tem a sua na bandeira|1
+Benjamin|Constant, professor dos republicanos|2
+Quintino|Bocaiuva, jornalista da República|3
+Jardim|Silva, republicano que caiu no Vesúvio|3
+Glicério|Francisco, republicano de Campinas|3
+Rui|Águia de Haia|1
+Haia|Cidade em que Rui virou águia|1
+Águia|Rui Barbosa, depois de Haia|1
+Encilhamento|Bolha financeira do começo da República|2
+Armada|Revolta naval contra Floriano|2
+Custódio|De Melo, almirante rebelde de 1893|3
+Saldanha|Da Gama, almirante morto no Sul|3
+Desterro|Nome antigo de Florianópolis|2
+Maragato|Rebelde gaúcho de lenço vermelho|2
+Chimango|Ave e rival do maragato|3
+Pica-pau|Republicano gaúcho de 1893|3
+Degola|Fim cruel na guerra gaúcha de 1893|2
+Gumercindo|Saraiva, caudilho maragato|3
+Caudilho|Chefe militar dos pampas|2
+Júlio|De Castilhos, mandachuva gaúcho|3
+Borges|De Medeiros, quase eterno no governo gaúcho|3
+Belo Monte|Nome que o Conselheiro deu a Canudos|2
+Vaza-Barris|Rio de Canudos|3
+Beato|O Conselheiro, para seus seguidores|2
+Matadeira|Canhão temido em Canudos|3
+Krupp|Fábrica dos canhões contra Canudos|3
+Moreira|César, coronel que tombou em Canudos|3
+Cocorobó|Açude que cobriu Canudos|3
+Campos|Sales da política dos governadores|2
+Rodrigues|Alves, presidente do bota-abaixo|2
+Pereira|Passos, prefeito do bota-abaixo|2
+Passos|Demoliu o Rio velho para abrir avenidas|2
+Avenida|A Central nasceu do bota-abaixo|2
+Cabeça de porco|Cortiço carioca demolido em 1893|3
+Rato|Oswaldo Cruz comprava por unidade|2
+Peste|A bubônica trouxe Oswaldo Cruz ao cargo|1
+Febre|A amarela afugentava navios do Rio|1
+Mosquito|Alvo das brigadas de Oswaldo Cruz|1
+Lutz|Adolfo que virou instituto, pai de Bertha|2
+Bertha|Lutz, do voto feminino|2
+Vital|Brazil, do soro contra cobras|2
+Pena|Afonso presidente, ou castigo|1
+Nilo|Peçanha, primeiro presidente negro|2
+Hermes|Da Fonseca, marechal presidente|2
+Nair|De Teffé, caricaturista e primeira-dama|3
+Teffé|Nair que levou o Corta-Jaca ao palácio|3
+Venceslau|Brás, presidente da Primeira Guerra|2
+Delfim|Moreira interino ou Netto do milagre|2
+Epitácio|Presidente paraibano, tio de João Pessoa|2
+Artur|Bernardes, presidente em estado de sítio|2
+Washington|Luís, último da República Velha|2
+Leite|Minas, na política do café|1
+Oligarquia|Poder de poucas famílias|1
+Cabresto|Voto que o coronel conduzia|1
+Voto|Era aberto até 1932, e o coronel conferia|1
+Ata|Falsificava-se a bico de pena|2
+Fantasma|Eleitor morto que não faltava à eleição|1
+Fraude|Rotina eleitoral da República Velha|1
+Seringal|Fazenda de borracha|1
+Seringueiro|Sangra a árvore e deve ao barracão|1
+Borracha|Pagou o Teatro Amazonas|1
+Látex|Leite que enriqueceu Manaus|1
+Regatão|Mercador de barco dos rios amazônicos|3
+Barracão|Armazém que endividava o seringueiro|2
+Aviamento|Crédito que prendia o seringueiro|3
+Wickham|Inglês que levou sementes de seringueira|3
+Plácido|De Castro, na conquista do Acre|3
+Galvez|Espanhol que se fez imperador do Acre|3
+Bolívia|Vendeu o Acre no Tratado de Petrópolis|1
+Mamoré|Rio no nome da Ferrovia do Diabo|2
+Diabo|Dono, no apelido, da Madeira-Mamoré|2
+Farquhar|Magnata americano da Madeira-Mamoré|3
+Fordlândia|Cidade americana à beira do Tapajós|2
+Paranhos|Sobrenome dos dois Rio Branco|2
+Trindade|Ilha que os ingleses ocuparam em 1895|3
+Cândido|João, o Almirante Negro|2
+Almirante|Negro, no apelido de João Cândido|1
+Marinheiro|Rebelde de 1910 contra o castigo físico|2
+Monge|José Maria, na origem do Contestado|3
+Greve|Parou São Paulo em 1917|1
+Operário|Grevista de 1917|1
+Anarquista|Não queria patrão nem Estado em 1917|1
+Espanhola|Gripe que levou a culpa de um país neutro|1
+Gripe|A de 1918 matou um presidente eleito|1
+Italiano|Trocou o Vêneto pelo cafezal|1
+Hospedaria|Primeira cama do recém-chegado em SP|2
+Matarazzo|Conde das fábricas paulistas|2
+Delmiro|Gouveia, da linha e da hidrelétrica|3
+Fábrica|Proibida em 1785, incentivada por Vargas|2
+Light|Canadense que iluminou Rio e São Paulo|2
+Luz|Estação paulistana de sotaque inglês|1
+Viaduto|O do Chá já cobrou pedágio|1
+Morro|O do Castelo foi demolido no Rio|2
+Aterro|O do Flamengo engoliu um morro|1
+Teatro|O Municipal do Rio imita o de Paris|1
+Guinle|Família do Copacabana Palace|2
+Vedete|Estrela do teatro de revista|2
+Revista|Teatro da praça Tiradentes|2
+Careta|Revista de humor ou cara torta|2
+Malho|Revista satírica ou martelo|2
+Tico-Tico|Primeira revista infantil do país|2
+Juca Pato|Careca paulistano, símbolo do contribuinte|3
+Nísia|Floresta, educadora potiguar feminista|3
+Celina|Guimarães, eleitora pioneira de Mossoró|3
+Antonieta|De Barros, deputada negra catarinense|3
+Mulher|Vota desde 1932|1
+Laudelina|Pioneira na luta das domésticas|3
+Dirigível|Transporte de Santos Dumont em Paris|1
+Demoiselle|Avião leve de Santos Dumont|2
+Bagatelle|Campo parisiense do voo de 1906|2
+Encantada|Casa de Santos Dumont em Petrópolis|2
+Passarola|Balão do padre voador|2
+Bartolomeu|De Gusmão, padre da passarola|2
+Landell|Padre gaúcho pioneiro do rádio|3
+Telégrafo|Rondon esticou seus fios pelo mato|1
+Dúvida|Rio que Roosevelt percorreu com Rondon|3
+Roosevelt|Ex-presidente que virou rio amazônico|2
+Jahu|Hidroavião paulista que cruzou o Atlântico|3
+Zepelim|Pousava no Recife dos anos 30|1
+Dezoito|Os do Forte, em 1922|1
+Copacabana|Praia da marcha dos tenentes em 1922|1
+Siqueira|Campos, sobrevivente dos 18 do Forte|2
+Tenente|Rebelde de farda dos anos 20|1
+Isidoro|Dias Lopes, general rebelde de 1924|3
+Coluna|Prestes a levou pelo país todo|1
+Miguel|Costa, esquecido no nome da Coluna|3
+Cavaleiro|Prestes, o da Esperança|2
+Padim|Cícero, na boca do romeiro|2
+Cícero|Padre e primeiro prefeito de Juazeiro|1
+Sedição|A de Juazeiro derrubou um governador|3
+Volante|Tropa que caçava Lampião|3
+Corisco|Diabo Loiro do cangaço|2
+Dadá|Companheira de Corisco|3
+Bonita|Maria do capitão Virgulino|1
+Virgulino|Lampião, no batismo|1
+Angico|Grota onde Lampião caiu|3
+Grota|Último esconderijo de Lampião|2
+Coiteiro|Dava abrigo a cangaceiro|3
+Cabra|De Lampião, andava em bando|2
+Rifle|Papo-amarelo do cangaceiro|2
+Punhal|Lâmina comprida do cangaceiro|1
+Cabeleira|Cangaceiro que virou romance de Távora|3
+Tocaia|Emboscada de jagunço|1
+# Era Vargas
+Era|A de Vargas durou quinze anos|1
+Pessoa|João, assassinado no Recife em 1930|2
+Dantas|João que matou João Pessoa|3
+Nego|Palavra da bandeira da Paraíba|2
+Obelisco|Gaúchos amarraram cavalos nele em 1930|2
+Crise|A de 1929 encalhou o café|1
+Queima|Destino do café encalhado nos anos 30|2
+Revolução|A de 30 foi, para muitos, um golpe|1
+Interventor|Governador escolhido por Vargas|2
+Juarez|Távora, tenente cearense de 1930|3
+Aranha|Oswaldo, na Assembleia da ONU em 1947|2
+ANL|Frente de Prestes em 1935 (sigla)|3
+Intentona|Levante comunista de 1935|2
+Tito|Frei que a ditadura quebrou por dentro|3
+Pinto|Sobral que invocou a lei dos animais|3
+Anauê|Saudação dos camisas-verdes|3
+Plínio|Salgado, chefe dos camisas-verdes|2
+Cohen|Plano falso que serviu ao golpe de 1937|2
+Polaca|Constituição de 1937|2
+Estado|O Novo ficou velho em 1945|1
+DIP|Fazia a propaganda de Vargas (sigla)|2
+Voz|A do Brasil abre com "O Guarani"|1
+Cadeia|De rádio, para Brizola em 1961|2
+Rádio|Móvel que reunia a família às oito|1
+Filinto|Müller, chefe da polícia de Vargas|3
+Alzira|Filha e conselheira de Getúlio|3
+Virgínia|Lane, vedete preferida de Getúlio|3
+Capanema|Ministro do palácio modernista do Rio|2
+CLT|Carteira, férias e jornada (sigla)|1
+Carteira|A de trabalho nasceu em 1932|1
+Salário|O mínimo surgiu com Vargas|1
+Sindicato|Vargas o queria por perto e manso|1
+Pelego|Couro de carneiro ou sindicalista manso|2
+Vadio|Podia ser preso por não ter emprego|2
+Malandro|Vargas o queria de carteira assinada|2
+Aço|Produto de Volta Redonda|1
+Volta Redonda|Cidade da siderúrgica de Vargas|1
+FEB|Mostrou que a cobra fumava (sigla)|2
+Monte Castelo|Vitória da FEB e canção da Legião|2
+Montese|Cidade italiana tomada pela FEB|3
+Senta a pua|Grito dos pilotos brasileiros na Itália|3
+Parnamirim|Base potiguar, Trampolim da Vitória|3
+Submarino|Afundou navios e nos levou à guerra|1
+Gasogênio|Movia carro a carvão na guerra|2
+Zweig|Autor de "Brasil, País do Futuro"|2
+Welles|Filmou jangadeiros cearenses em 1942|2
+# 1945 a 1964
+Dutra|Marechal que fechou os cassinos|2
+Cassino|Perdeu a licença em 1946|1
+Roleta|Parou de girar em 1946|1
+UDN|Partido do Brigadeiro (sigla)|2
+Brigadeiro|Doce de campanha presidencial|1
+Eduardo|Gomes, o Brigadeiro|2
+Petróleo|"É nosso", dizia a campanha|1
+Petrobras|Nasceu em 1953, depois de uma campanha|1
+Televisão|Estreou em 1950 para meia dúzia de casas|1
+Chatô|Trouxe a TV para o Brasil|2
+Assis|Chateaubriand, no prenome|2
+Esso|Repórter que era testemunha ocular|2
+Wainer|Samuel da "Última Hora"|3
+Lacerda|Corvo, para os inimigos|2
+Corvo|Apelido maldoso de Lacerda|2
+Tonelero|Rua do atentado contra Lacerda|3
+Gregório|Fortunato, guarda-costas de Vargas|2
+Lama|Mar do governo Vargas, para a oposição|2
+Catete|Palácio da última noite de Vargas|1
+Pijama|O de Vargas está no museu, com o furo|2
+Tiro|No peito, em 24 de agosto de 1954|1
+Agosto|Mês do tiro no Catete|1
+Café Filho|Vice que assumiu em 1954|2
+Palanque|Tablado de comício|1
+Jingle|"Varre, varre, vassourinha" era um|1
+Metas|O plano de JK tinha 31|1
+Isetta|Carrinho Romi de porta na frente|3
+Gordini|Carro apelidado de Leite Glória|3
+Catetinho|Palácio de tábuas de JK|2
+Novacap|Estatal que ergueu Brasília|3
+Israel|Pinheiro, engenheiro da nova capital|3
+Sayão|Bernardo da estrada Belém-Brasília|3
+Cruls|Belga que demarcou o quadrilátero em Goiás|3
+Bosco|Dom que teria sonhado com Brasília|2
+Capital|Foi Salvador e Rio antes de 1960|1
+Aragarças|Levante de 1959 contra JK|3
+Sudene|Órgão nordestino de Celso Furtado (sigla)|2
+Furtado|Celso, economista da Sudene|2
+Julião|Francisco das Ligas Camponesas|3
+Liga|Camponesa, em Pernambuco|2
+Vassoura|Símbolo da campanha de Jânio|1
+Bilhete|Memorando preferido de Jânio|2
+Biquíni|Traje que Jânio quis longe da praia|1
+Rinha|Briga de galo proibida por Jânio|1
+Renúncia|Gesto de Jânio em agosto de 1961|1
+Legalidade|Campanha gaúcha pela posse de Jango|2
+Brizola|Governador que garantiu a posse do cunhado|1
+Plebiscito|Devolveu os poderes a Jango em 1963|1
+Reforma|De base, no programa de Jango|1
+Comício|O da Central inflamou março de 1964|1
+Marcha|A da Família encheu São Paulo em 1964|2
+# Ditadura e abertura
+Ditadura|Durou vinte e um anos|1
+Quartel|De onde os tanques saíram em 1964|1
+Tanque|Saiu à rua em 1964, e não para lavar|1
+Mourão|Olímpio, general apressado de 1964|3
+Auro|Declarou vaga a presidência em 1964|3
+Ranieri|Mazzilli, presidente interino duas vezes|3
+Branco|Castelo, primeiro presidente da ditadura|1
+Costa|E Silva, presidente do AI-5|1
+Médici|General do milagre e do tricampeonato|1
+Geisel|General da distensão lenta|1
+Figueiredo|Preferia o cheiro dos cavalos|2
+Golbery|Bruxo da abertura|2
+Aleixo|Vice civil barrado pelos militares|3
+General|Patente de Geisel e de Figueiredo|1
+Farda|Roupa do poder até 1985|1
+Quepe|Chapéu de quem mandava em 1964|1
+Exílio|Londres de Caetano|1
+Banido|Trocado por embaixador e sem passaporte|2
+Tortura|Crime dos porões da ditadura|1
+Dops|Polícia política (sigla)|2
+DOI-Codi|Porão da rua Tutoia (sigla)|3
+SNI|Ouvido do regime militar (sigla)|2
+Herzog|Vladimir, jornalista morto em 1975|2
+Edson|Luís, estudante morto em 1968|3
+Calabouço|Restaurante estudantil do Rio, em 1968|3
+Passeata|A dos Cem Mil foi no Rio, em 1968|1
+UNE|Congresso desfeito em Ibiúna (sigla)|2
+Ibiúna|Cidade paulista do congresso de 1968|3
+Antônia|Maria, rua da batalha estudantil|3
+Honestino|Guimarães, estudante desaparecido da UnB|3
+Márcio|Moreira Alves do discurso de 1968|3
+Dezembro|Mês do AI-5|2
+Marighella|Baiano, poeta e guerrilheiro|2
+Lamarca|Capitão que trocou de lado|2
+Guerrilha|A do Araguaia ficou anos em segredo|1
+Osvaldão|Gigante da guerrilha do Araguaia|3
+Elbrick|Embaixador trocado por quinze presos|3
+Zuzu|Angel, estilista que procurou o filho|2
+Angel|Zuzu de vestidos e protesto|2
+Rubens|Paiva, deputado desaparecido|2
+Arns|Dom Paulo Evaristo, cardeal da resistência|2
+Helder|Dom de Olinda, voz dos pobres|2
+Camões|Tapava buraco da tesoura no Estadão|2
+Receita|De bolo, no lugar da notícia proibida|1
+Tesoura|Ferramenta do censor|1
+Vandré|Cantou que quem sabe faz a hora|2
+Opinião|Show de Nara e jornal de oposição|2
+Milagre|O econômico acabou com o petróleo caro|1
+Bolo|Tinha de crescer antes de ser dividido|2
+Mobral|Alfabetização dos anos 70 (sigla)|2
+Transamazônica|Estrada militar que a chuva engole|1
+Pau de arara|Caminhão de retirante|1
+Ludwig|Magnata do Projeto Jari|3
+Embraer|Nasceu em 1969 com o avião Bandeirante|1
+Panair|Companhia aérea cassada em 1965|3
+Varig|Estrela brasileira do Natal na TV|2
+Gurgel|Carro nacional que quase deu certo|2
+Arena|Partido oficial da ditadura|1
+Novembrada|Vaia a Figueiredo em Florianópolis|3
+ABC|Berço paulista das greves de 1978|1
+Riocentro|Lá a bomba explodiu no colo errado|2
+Abdias|Nascimento, do Teatro Experimental do Negro|3
+Lélia|Gonzalez do "pretuguês"|3
+Beatriz|Nascimento, historiadora dos quilombos|3
+Dante|De Oliveira, da emenda das Diretas|2
+Emenda|Faltaram 22 votos à das Diretas|1
+Sé|Praça paulistana do comício das Diretas|1
+# Fim do século
+Sarney|Vice que virou presidente em 1985|1
+Gatilho|Reajuste automático dos anos 80|2
+Tablita|Descontava a inflação das dívidas em 1986|3
+Sunab|Multava remarcador de preço (sigla)|3
+Inflação|Dragão dos anos 80|1
+Remarcar|Trocar a etiqueta de novo, em 1989|2
+Overnight|Aplicação de uma noite na hiperinflação|2
+Constituição|A Cidadã é a de 1988|1
+Cidadã|Constituição que Ulysses ergueu|1
+Analfabeto|Só voltou a votar em 1985|1
+Césio|Brilho azul e mortal de Goiânia|1
+Formigueiro|Serra Pelada vista de longe|2
+Mendes|Chico, seringueiro assassinado em 1988|1
+Marajá|Alvo de Collor na campanha|2
+Collor|Presidente que caiu em 1992|1
+Zélia|Ministra que anunciou o confisco|2
+Confisco|Surpresa de março de 1990 na poupança|1
+Poupança|Amanheceu bloqueada em março de 1990|1
+Elba|Perua Fiat que ajudou a derrubar Collor|2
+Impeachment|Inglês que o país aprendeu em 1992|1
+Cara-pintada|Estudante nas ruas de 1992|1
+Carandiru|Presídio do massacre de 1992|1
+Cédula|Papel do eleitor antes da máquina|1
+Urna|Ficou eletrônica nos anos 90|1
+# Quem conta a história
+Vicente|Frei do Salvador, historiador pioneiro|3
+Capistrano|De Abreu, historiador do sertão|3
+Boris|Fausto da "História do Brasil"|3
+Caio|Prado Júnior, historiador|2
+Raízes|As do Brasil são de Sérgio Buarque|1
+Cordial|Homem de Sérgio Buarque, nada gentil|2
+Faoro|Raymundo de "Os Donos do Poder"|3
+Florestan|Fernandes da sociologia paulista|2
+Arquivo|O Nacional guarda a Lei Áurea|1
+Revolta|Vacina, Chibata ou Armada|1
+Motim|Levante a bordo|1
+Levante|Rebelião que parece ordem de acordar|2
+# Curtas de época
+Asa|A do 14 Bis parecia pipa de caixa|1
+Voo|O do 14 Bis durou segundos|1
+Obá|Dom que reinava nas ruas do Rio imperial|3
+Rio|De Janeiro, por engano de navegador|1
+Mar|Nele acabavam o ouro e a Estrada Real|2
+Baú|Guarda-roupa de quem viajava de mula|2
+Selva|Venceu a Madeira-Mamoré no fim|2
+Aldear|Juntar indígenas à sombra da cruz|3
+Rota|A de 1500 deveria terminar na Índia|2
+Areia|Papel de Anchieta em Iperoig|2
+Tributo|Derrama, capitação ou quinto|1
+Sela|Assento de quem vivia na estrada|1
+Boiada|Seguia rio acima pelo São Francisco|1
+Sebo|Matéria da vela de pobre|2
+Cera|Matéria da vela de rico|1
+Esteira|Cama de muita gente na colônia|2
+Catre|Cama tosca de antigamente|2
+Arca|Guardava o enxoval da noiva|2
+Cerca|A Real do Macaco protegia Palmares|2
+Elite|Poucos que mandavam em muitos|1
+Posse|A de Tancredo não chegou a acontecer|1
+Vice|Sarney, Café Filho ou Floriano|1
+Faixa|Figueiredo não quis passá-la a Sarney|1
+Fuzil|Arma de Canudos e dos pracinhas|1
+Oeste|Destino da marcha de Vargas|1
+Juta|Fibra que os japoneses levaram à Amazônia|2
+Usina|Aposentou os velhos engenhos|1
+Fogo|Morto, no engenho que parou de moer|2
+Carne|Com farinha, causa de motim baiano em 1858|2
+Ópera|Luxo de Manaus no auge do látex|2
+Vitrola|Móvel que tocava 78 rotações|1
+Hora|A do Brasil foi apelidada "fala sozinho"|2
+Lote|Pedaço de mata entregue ao colono no Sul|2
+Alemão|Colono de São Leopoldo em 1824|1
+Vêneto|Região de muito bisavô gaúcho|2
+Talian|Fala de colono na Serra Gaúcha|3
+Sírio|Mascate que chegava com passaporte otomano|1
+Turco|Apelido errado do mascate libanês|2
+Cota|Limite para imigrantes na Carta de 1934|2
+Plano|Cohen, de Metas ou Cruzado|1
+Perdão|Dona Maria o deu a todos, menos a um|2
+Sogro|De Pedro I, era imperador da Áustria|2
+Viena|Cidade natal de Leopoldina|2
+Nápoles|Terra da imperatriz Teresa Cristina|2
+Porto|Cidade que guarda o coração de Pedro I|2
+Queluz|Palácio em que Pedro I nasceu e morreu|3
+Paris|Cidade em que Pedro II morreu|2
+Açores|Ilhas de muitos povoadores do Sul|2
+Minho|Região de muito colono português|2
+Fuga|A da corte, em novembro de 1807|1
+Luto|Vestiu as ruas num domingo de 1992|2
+Muda|De café, chegou da Guiana às escondidas|2
+Grão|Vinha antes do Pará e dentro da saca|2
+Tulha|Depósito de café na fazenda|3
+Enxada|Ferramenta do eito|1
+Foice|Ferramenta do canavial|1
+Lenha|Alimentava o engenho e a locomotiva|1
+Tamanco|Calçado barulhento do dono da venda|1
+Venda|Mercearia de beira de estrada|1
+Xale|Agasalho de ombros do Império|1
+Roça|O contrário da corte, em Martins Pena|2
+Juiz|O de paz da comédia de Martins Pena|2
+Nação|Origem africana anotada nos registros|2
+Cela|Última morada de Frei Caneca|2
+Ator|João Caetano, no palco do Império|2
+Metro|Medida francesa que irritou o sertão|2
+Censor|Lia o jornal antes do leitor|1
+Asilo|Pediram em embaixadas, depois de 1964|1
+Refém|Elbrick, por três dias de 1969|1
+Tanoeiro|Fazia barris para o cais|2
+Escola|A Normal formava professoras|1
+Saúva|Ou o Brasil acaba com ela, dizia-se|2
+Trégua|Pausa entre farrapos e imperiais|1
+Rapto|Jeito de casar sem licença do pai|2
+Duelo|Pinheiro Machado aceitou um em 1906|2
+Adaga|Lâmina curta de fidalgo|2
+Sesta|Pausa depois do almoço na casa-grande|1
+Oitava|Peso de ouro nas minas, ou nota acima|2
+Seda|Pano de rainha e de contrabandista|1
+Linho|Pano do coronel engomado|2
+Goma|Mandioca que endurecia colarinho|2
+Botina|Calçado do coronel em dia de festa|1
+Rebenque|Chicote do estancieiro|3
+Laçador|Estátua gaúcha que recebe em Porto Alegre|2
+Eleição|Terminava em ata, não em urna, até 1930|1

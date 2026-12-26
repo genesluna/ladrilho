@@ -1,0 +1,17 @@
+**/node_modules
+**/dist
+**/.data
+**/coverage
+**/test-results
+**/*.log
+**/*.md
+**/.env
+**/.env.*
+.git
+.claude
+deploy
+Dockerfile
+compose.yaml
+# Dos testes de ponta a ponta, só o manifesto, que faz parte do lockfile.
+e2e/*
+!e2e/package.json

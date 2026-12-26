@@ -1,0 +1,1014 @@
+# Filosofia: pensadores, escolas, conceitos, obras, lógica, ética e estética
+Sócrates|Só sabia que nada sabia|1
+Platão|Aluno de Sócrates, professor de Aristóteles|1
+Aristóteles|Preceptor de Alexandre|1
+Tales|De Mileto, via água em tudo|2
+Zenão|Fez Aquiles perder da tartaruga|2
+Heráclito|Não entrava duas vezes no mesmo rio|2
+Parmênides|O ser é, o não ser não é|2
+Pitágoras|Proibia favas e venerava números|2
+Demócrito|Chegou ao átomo sem microscópio|2
+Leucipo|Mestre atomista de Demócrito|3
+Empédocles|Quatro raízes unidas por amor e ódio|3
+Anaximandro|Apostou no ilimitado como princípio|3
+Anaxímenes|O princípio dele era o ar|3
+Anaxágoras|Punha o Nous para ordenar o mundo|3
+Epicuro|Recebia os amigos no jardim|2
+Diógenes|Morava num barril, ou quase|2
+Cínico|Discípulo de quem latia para a convenção|3
+Cínica|Escola que levou vida de cão|2
+Cão|Bicho que deu nome à escola de Diógenes|2
+Pirro|Pai do ceticismo, não o da vitória cara|3
+Sêneca|Estoico que educou Nero sem sucesso|2
+Epicteto|Estoico que nasceu escravizado|3
+Marco Aurélio|Imperador das Meditações|2
+Lucrécio|Pôs os átomos de Epicuro em verso|3
+Cícero|Levou a filosofia grega para o latim|2
+Plotino|Pensador do Uno, autor das Enéadas|3
+Uno|Dele emana tudo, para Plotino|3
+Porfírio|Discípulo de Plotino que tinha uma árvore|3
+Hipátia|Matemática e filósofa de Alexandria|2
+Diotima|Ensinou o amor a Sócrates, no Banquete|3
+Aspásia|Mestra de retórica no círculo de Péricles|3
+Xantipa|Aguentava Sócrates em casa|3
+Hipárquia|Largou tudo para ser cínica com Crates|3
+Crates|Cínico, marido de Hipárquia|3
+Górgias|Sofista com diálogo no nome|3
+Protágoras|O homem é a medida de tudo, disse ele|2
+Sofista|Cobrava para ensinar a ganhar debates|2
+Mênon|Diálogo do escravo que faz geometria|3
+Fédon|Diálogo das últimas horas de Sócrates|3
+Fedro|Diálogo platônico à sombra de um plátano|3
+Timeu|Diálogo em que um artesão faz o mundo|3
+Críton|Amigo que ofereceu a fuga a Sócrates|3
+Banquete|Diálogo sobre o amor, com vinho|2
+República|Livro que expulsa poetas da cidade|2
+Apologia|Defesa de Sócrates diante do júri|2
+Leis|Último e mais longo diálogo de Platão|2
+Íon|Diálogo platônico com um rapsodo|3
+Teeteto|Diálogo que pergunta o que é o saber|3
+Glauco|Irmão de Platão que ouve sobre a caverna|3
+Alcibíades|Chega bêbado no fim do Banquete|3
+Cicuta|Última bebida de Sócrates|1
+Caverna|Cinema de sombras de Platão|1
+Sombra|Realidade de quem está acorrentado|1
+Corrente|Prende o prisioneiro da caverna|1
+Fogo|Fica atrás dos prisioneiros da caverna|1
+Sol|Imagem do Bem, fora da caverna|1
+Bem|Ideia suprema em Platão|2
+Ideia|Em Platão, mais real que a coisa|2
+Forma|Par da matéria em Aristóteles|2
+Matéria|Pede uma forma, em Aristóteles|2
+Eidos|Forma platônica, em grego|3
+Jarro|O de barro ilustra matéria e forma|2
+Barco|O de Teseu trocou todas as tábuas|1
+Teseu|Dono do navio que ainda é o mesmo?|2
+Tábua|Rasa em Locke, trocada em Teseu|1
+Navio|Cabe a pergunta: ainda é o de Teseu?|1
+Navalha|Ferramenta de Ockham|2
+Ockham|Cortava hipóteses sobrando|2
+Papel|A mente ao nascer, em branco, para Locke|2
+Locke|Mente sem ideias inatas, governo com aval|2
+Hobbes|Pôs o lobo dentro do homem|2
+Lobo|Bicho que o homem é para o homem, em Hobbes|2
+Leviatã|Monstro bíblico que virou Estado|2
+Hume|Escocês que acordou Kant|2
+Kant|Königsberg acertava o relógio por ele|2
+Hegel|Viu a coruja voar ao anoitecer|2
+Coruja|Ave de Minerva em Hegel|2
+Minerva|Dona da coruja de Hegel|2
+Marx|Pôs Hegel de cabeça para baixo|2
+Engels|Parceiro de Marx, herdeiro de fábrica|2
+Nietzsche|Filosofava com o martelo|2
+Martelo|Instrumento de filosofar de Nietzsche|2
+Dinamite|Nietzsche dizia ser isso, não um homem|3
+Zaratustra|Desceu da montanha para anunciar|2
+Camelo|Vira leão, e depois criança|3
+Leão|Diz "eu quero" em Zaratustra|3
+Criança|Última metamorfose do espírito|3
+Águia|Animal de Zaratustra, com a serpente|3
+Bigode|Marca facial de Nietzsche|1
+Turim|Cidade do colapso de Nietzsche|3
+Cavalo|Nietzsche o teria abraçado em Turim|2
+Schopenhauer|Pessimista com um poodle|2
+Poodle|Cachorro de Schopenhauer|3
+Pêndulo|Oscila da dor ao tédio, em Schopenhauer|2
+Tédio|O outro lado da dor, em Schopenhauer|2
+Vontade|Força cega do mundo de Schopenhauer|2
+Espinho|Dilema do porco que tem frio|3
+Porco|O espinho dele criou um dilema|2
+Descartes|Duvidou de tudo, menos de que duvidava|1
+Cogito|Latim que garante a existência|2
+Ergo|Conjunção entre pensar e existir|2
+Sum|Conclusão latina de quem pensa|2
+Dúvida|Método de Descartes|1
+Método|Título do discurso de Descartes|1
+Gênio|Maligno, enganava Descartes por hipótese|2
+Cera|Derrete na mão de Descartes|2
+Pineal|Glândula onde Descartes alojou a alma|3
+Glândula|A pineal seria o ponto da alma|2
+Estufa|Descartes pensou ao lado de uma|3
+Cristina|Rainha sueca aluna de Descartes|3
+Elisabeth|Princesa que questionou Descartes por carta|3
+Espinosa|Polia lentes e pensava à maneira geométrica|2
+Lente|Espinosa polia para viver|2
+Conatus|Esforço de perseverar no ser, em Espinosa|3
+Natura|Deus, sive, em Espinosa|3
+Sive|O "ou" entre Deus e a natureza|3
+Ética|A de Espinosa tem teoremas|2
+Leibniz|Vivia no melhor dos mundos possíveis|2
+Mônada|Unidade sem janelas de Leibniz|3
+Janela|A mônada não tem|3
+Relógio|Dois sincronizados explicam corpo e alma|3
+Harmonia|Preestabelecida, em Leibniz|3
+Teodiceia|Defende Deus diante do mal|3
+Cândido|Otimista que Voltaire maltratou|2
+Voltaire|Mandou cultivar o próprio jardim|2
+Pangloss|Doutor para quem tudo vai bem|3
+Jardim|Escola de Epicuro, conselho de Voltaire|2
+Rousseau|Bom selvagem, mau pai|1
+Emílio|Aluno imaginário de Rousseau|2
+Contrato|O social ninguém lembra de ter assinado|1
+Selvagem|O bom é de Rousseau|1
+Cerca|A primeira fundou a sociedade, em Rousseau|2
+Diderot|Editou a Enciclopédia com D'Alembert|2
+Pascal|Apostou em Deus fazendo as contas|2
+Aposta|Argumento de Pascal pela fé|1
+Junco|Pensante e frágil, para Pascal|3
+Caniço|Pascal: o homem é um que pensa|2
+Coração|Tem razões que a razão desconhece|1
+Montaigne|Perguntava-se o que sabia|2
+Ensaio|Montaigne batizou o gênero|2
+Torre|Biblioteca redonda de Montaigne|2
+Gato|Montaigne: quem brinca com quem?|2
+Bacon|Francis para quem saber é poder|2
+Ídolo|Bacon listou os da tribo e do mercado|2
+Tribo|Uma das fontes de ídolos em Bacon|3
+Teatro|Ídolos de Bacon vindos de doutrinas|3
+Berkeley|Bispo para quem ser é ser percebido|2
+Árvore|Cai na floresta sem ninguém ouvir?|1
+Percepção|Sem ela nada existe, para Berkeley|2
+Bispo|Berkeley, no clero|2
+Maquiavel|Escreveu ao príncipe, virou adjetivo|2
+Príncipe|Melhor temido que amado, em Maquiavel|1
+Virtù|Qualidade de quem doma a fortuna|3
+Fortuna|Maquiavel a comparava a um rio em cheia|2
+Raposa|Maquiavel aconselha ser uma, e leão|2
+Morus|Thomas que inventou uma ilha perfeita|2
+Utopia|Lugar nenhum, em grego de Morus|2
+Ilha|Geografia da Utopia|1
+Erasmo|De Roterdã, elogiou a loucura|2
+Loucura|Elogiada por Erasmo|1
+Agostinho|Pedia castidade, mas não ainda|2
+Confissões|Agostinho e Rousseau têm as suas|2
+Pera|Furto juvenil que atormentou Agostinho|3
+Tempo|Agostinho sabia, até lhe perguntarem|2
+Aquino|Tomás das cinco vias|2
+Tomismo|Escola do santo das cinco vias|2
+Suma|Teológica, de Tomás|2
+Vias|São cinco as que Tomás leva até Deus|2
+Boécio|Consolado pela Filosofia na prisão|3
+Anselmo|Provou Deus pela definição|3
+Abelardo|Lógico de Heloísa|2
+Heloísa|Trocou cartas com Abelardo|2
+Escolástica|Filosofia nas universidades medievais|2
+Avicena|Pensou um homem suspenso no ar|3
+Averróis|Comentador de Aristóteles em Córdoba|3
+Maimônides|Guiou os perplexos|3
+Al-Farabi|Segundo mestre, depois de Aristóteles|3
+Al-Ghazali|Autor de A Incoerência dos Filósofos|3
+Ibn Khaldun|Tunisino precursor da sociologia|3
+Kierkegaard|Dinamarquês do salto e da angústia|2
+Salto|Kierkegaard o dá rumo à fé|2
+Fé|Pede um salto em Kierkegaard|1
+Abraão|Cavaleiro da fé em Kierkegaard|2
+Regina|Noiva que Kierkegaard deixou|3
+Angústia|Vertigem da liberdade|2
+Husserl|Pai da fenomenologia|2
+Epoché|Suspende o juízo e põe o mundo entre aspas|3
+Parênteses|Husserl põe o mundo entre eles|3
+Heidegger|Perguntou pelo ser na Floresta Negra|2
+Dasein|Ser-aí, em alemão|3
+Cabana|Heidegger pensava numa, em Todtnauberg|3
+Sartre|Recusou o Nobel e a má-fé|1
+Nada|Par do Ser no calhamaço de Sartre|2
+Náusea|Romance de Sartre com raiz de castanheiro|2
+Garçom|Sartre o viu bancar ser o que é|3
+Café|Escritório parisiense do existencialismo|2
+Inferno|São os outros, em Sartre|1
+Outros|São o inferno, na peça de Sartre|1
+Beauvoir|Ninguém nasce mulher, escreveu ela|2
+Simone|De Beauvoir ou Weil|2
+Mulher|Torna-se, segundo Beauvoir|1
+Camus|Imaginou Sísifo feliz|2
+Sísifo|Camus o quer feliz com a pedra|1
+Pedra|Sísifo a empurra e ela volta|1
+Morro|Sísifo o sobe para sempre|1
+Absurdo|Tema de Camus e prova por redução|2
+Weil|Simone que foi operária por escolha|3
+Arendt|Viu a banalidade do mal em Jerusalém|2
+Eichmann|Réu que deu a Arendt a banalidade do mal|2
+Mal|Banal em Arendt, problema para a teologia|2
+Labor|Difere de trabalho e de ação em Arendt|3
+Ação|Com labor e trabalho, a tríade de Arendt|3
+Foucault|Vigiou o vigiar e o punir|2
+Punir|Par de vigiar em Foucault|2
+Vigiar|Com punir, título de Foucault|2
+Panóptico|Prisão ideal de Bentham, sem canto cego|2
+Prisão|Nascimento contado por Foucault|2
+Presídio|Projeto arquitetônico de Bentham|2
+Bentham|Fez a conta da felicidade e virou múmia|3
+Mill|John Stuart do ensaio Sobre a Liberdade|2
+Harriet|Taylor, parceira intelectual de Mill|3
+Útil|O bem, na conta de Bentham|2
+Prazer|Bentham media, Epicuro moderava|2
+Dor|O outro prato da balança de Bentham|2
+Soma|De felicidades, no utilitarismo|2
+Bonde|Dilema de quem segura a alavanca|1
+Trilho|Um ou cinco amarrados nele?|1
+Alavanca|Puxar ou não, no dilema do bonde|1
+Dilema|Dois chifres, nenhuma saída boa|1
+Chifre|Todo dilema tem dois|2
+Foot|Philippa que criou o dilema do bonde|3
+Derrida|Pai da desconstrução|2
+Deleuze|Rizomático parceiro de Guattari|3
+Guattari|Coautor de O Anti-Édipo|3
+Rizoma|Raiz sem centro de Deleuze e Guattari|3
+Platô|São mil em Deleuze e Guattari|3
+Dobra|Deleuze a leu em Leibniz e no barroco|3
+Barthes|Decretou a morte do autor|2
+Autor|Morto por decreto de Barthes|2
+Mitologias|Barthes sobre luta livre e bife com fritas|3
+Baudrillard|Desconfiava que a cópia engoliu o real|3
+Simulacro|Cópia sem original|2
+Lyotard|Anunciou o fim das grandes narrativas|3
+Levinas|Ética que começa no rosto do outro|3
+Rosto|Em Levinas, já diz "não matarás"|3
+Outro|Para Levinas, vem antes de mim|3
+Buber|Eu e Tu é obra dele|3
+Eu|Par do Tu em Buber|1
+Tu|Pronome de encontro em Buber|2
+Bergson|Filósofo da duração e do riso|2
+Duração|Tempo vivido, para Bergson|3
+Riso|Bergson escreveu um ensaio sobre ele|2
+Bachelard|Poetizou a casa e a chama da vela|3
+Vela|Bachelard meditou sobre a chama dela|1
+Ricoeur|Filósofo francês de Tempo e Narrativa|3
+Merleau-Ponty|Devolveu o corpo à percepção|3
+Corpo|Prisão da alma, para o platônico|2
+Alma|Platão a pôs numa parelha alada|2
+Biga|Alma puxada por dois cavalos no Fedro|3
+Cocheiro|A razão, na parelha alada de Platão|3
+Adorno|Detestava jazz e indústria cultural|2
+Horkheimer|Dividiu com Adorno a Dialética|3
+Benjamin|Lamentou a aura perdida|2
+Aura|O que a cópia tira da obra, em Benjamin|2
+Anjo|O da história olha para trás, em Benjamin|3
+Klee|Pintor do anjo de Walter Benjamin|3
+Ruína|O que o anjo da história enxerga|3
+Marcuse|Homem unidimensional foi crítica sua|3
+Habermas|Aposta no agir comunicativo|3
+Frankfurt|Escola da teoria crítica|2
+Gramsci|Escreveu cadernos no cárcere|2
+Hegemonia|Domínio com consentimento, em Gramsci|2
+Lukács|Húngaro de História e Consciência de Classe|3
+Althusser|Aparelhos ideológicos são conceito dele|3
+Gadamer|Fundiu horizontes em Verdade e Método|3
+Horizonte|Funde-se com outro em Gadamer|3
+Círculo|É hermenêutico ou de Viena|2
+Wittgenstein|Calou-se sobre o que não se pode falar|2
+Pato|É coelho visto de outro jeito|2
+Coelho|Também é pato, no desenho ambíguo|2
+Mosca|Wittgenstein quer tirá-la da garrafa|3
+Garrafa|Prisão da mosca de Wittgenstein|3
+Escada|Suba e jogue fora, diz Wittgenstein|3
+Besouro|Cada um tem o seu na caixa|3
+Caixa|Guarda o besouro de Wittgenstein|3
+Jogo|O de linguagem é de Wittgenstein|2
+Tijolo|Pedido no jogo de linguagem do pedreiro|3
+Tractatus|Livro numerado de Wittgenstein|3
+Russell|Perguntou pelo conjunto dos conjuntos|2
+Bule|Orbita o Sol no argumento de Russell|3
+Barbeiro|Quem faz a barba dele?|2
+Barba|O paradoxo é quem faz a do barbeiro|1
+Frege|Recebeu a má notícia de Russell por carta|3
+Vênus|Estrela da manhã e da tarde em Frege|2
+Sentido|Difere da referência em Frege|3
+Moore|Provou o mundo externo com as mãos|3
+Mão|Moore ergue uma e prova o mundo|1
+Carnap|Queria superar a metafísica pela lógica|3
+Schlick|Animava o Círculo de Viena|3
+Viena|Cidade do Círculo positivista|2
+Popper|Ciência é o que se pode falsear|2
+Cisne|O negro derruba a indução|2
+Corvo|Preto no paradoxo de Hempel|3
+Hempel|Corvos pretos e sapatos brancos são dele|3
+Peru|Indutivista até a véspera do Natal|2
+Kuhn|Pôs o paradigma na boca de todos|2
+Paradigma|Kuhn explica por que ele muda|2
+Feyerabend|Em ciência, vale tudo|3
+Lakatos|Húngaro dos programas de pesquisa|3
+Quine|Atacou dois dogmas do empirismo|3
+Gavagai|Coelho ou parte de coelho, em Quine?|3
+Dogma|Quine atacou dois do empirismo|2
+Kripke|Prodígio da lógica modal|3
+Austin|Mostrou como fazer coisas com palavras|3
+Searle|Trancou-se no quarto chinês|3
+Quarto|Chinês em Searle, preto e branco em Mary|3
+Chinês|Ninguém entende no quarto de Searle|2
+Mary|Cientista que nunca viu cor|3
+Cor|Mary sabe tudo dela e nunca viu|3
+Vermelho|Novidade para Mary ao sair do quarto|2
+Morcego|Nagel perguntou como é ser um|2
+Nagel|Quis saber como é ser morcego|3
+Qualia|O vermelho do vermelho, no plural|3
+Zumbi|Age igual a nós, sem ninguém por dentro|2
+Cuba|Lar do cérebro na hipótese cética|2
+Cérebro|Numa cuba, não saberia|2
+Putnam|Pôs o cérebro na cuba e água na Terra Gêmea|3
+Água|Na Terra Gêmea, não é H2O|1
+Gettier|Três páginas que abalaram o saber|3
+Crença|Verdadeira e justificada, seria saber|2
+Ryle|Fantasma na máquina é expressão dele|3
+Fantasma|Mora na máquina, zomba Ryle|2
+Máquina|O corpo, para Descartes|2
+Dennett|Explicou a consciência e irritou zumbis|3
+Chalmers|Batizou o problema difícil da consciência|3
+Hofstadter|Trançou Gödel, Escher e Bach|3
+Gödel|Provou que nem tudo se prova|2
+Tarski|Definiu verdade com a neve branca|3
+Neve|É branca se e só se é branca|1
+Turing|Trocou "máquinas pensam?" por um teste|2
+Rawls|Vestiu o véu da ignorância|2
+Véu|De ignorância em Rawls, de Maia na Índia|2
+Bolo|Quem corta escolhe por último|1
+Nozick|Ofereceu a máquina de experiências|3
+Singer|Pôs os animais na conta ética|3
+Especismo|Preconceito denunciado por Peter Singer|3
+MacIntyre|Voltou às virtudes de Aristóteles|3
+Nussbaum|Martha das capacidades e emoções|3
+Butler|Judith do gênero em disputa|3
+Gênero|Butler o vê como performance|2
+Haraway|Preferia ser ciborgue a deusa|3
+Ciborgue|Tem manifesto assinado por Haraway|2
+Fraser|Nancy da redistribuição e reconhecimento|3
+Hooks|Bell que assinava em minúsculas|3
+Davis|Angela de Mulheres, Raça e Classe|3
+Sontag|Escreveu contra a interpretação|3
+Kristeva|Teórica búlgaro-francesa do abjeto|3
+Irigaray|Luce de Este Sexo que Não é Um|3
+Murdoch|Iris filósofa e romancista|3
+Anscombe|Cunhou o termo consequencialismo|3
+Rand|Ayn que fez Atlas dar de ombros|3
+Santayana|Quem esquece o passado o repete|3
+James|William, pragmatista e irmão do Henry|3
+Peirce|Pai do pragmatismo e da semiótica|3
+Dewey|Democracia e educação andavam juntas nele|3
+Rorty|Quebrou o espelho da natureza|3
+Emerson|Ensaísta de Autoconfiança|3
+Thoreau|Foi morar no lago e não pagou o imposto|3
+Walden|Lago do retiro de Thoreau|3
+Lago|Vizinho de Thoreau em Walden|1
+Imposto|Thoreau foi preso por não pagar|1
+Ortega|Eu sou eu e minha circunstância|3
+Unamuno|Sentimento trágico da vida em Salamanca|3
+Zambrano|María da razão poética|3
+Vico|Napolitano da Ciência Nova|3
+Croce|Benedetto da estética como expressão|3
+Agamben|Italiano do homo sacer|3
+Eco|Umberto semiólogo que matou monges|2
+Vattimo|Turinês do pensamento fraco|3
+Cioran|Romeno do inconveniente de ter nascido|3
+Žižek|Esloveno que ri, funga e cita Lacan|3
+Byung-Chul Han|Diagnosticou a sociedade do cansaço|3
+Cansaço|Mal da sociedade de Byung-Chul Han|2
+Sloterdijk|Alemão das esferas|3
+Latour|Jamais fomos modernos, escreveu ele|3
+Jonas|Hans do princípio responsabilidade|3
+Stein|Edith, fenomenóloga que virou santa|3
+Scheler|Levou a fenomenologia aos valores|3
+Jaspers|Batizou a era axial|3
+Dilthey|Separou explicar de compreender|3
+Fichte|Pôs o Eu no começo de tudo|3
+Schelling|Colega de quarto de Hegel e Hölderlin|3
+Schiller|Educação estética do homem, em cartas|3
+Herder|Alemão do espírito dos povos|3
+Feuerbach|Deus é o homem projetado, disse ele|3
+Stirner|O único e sua propriedade|3
+Comte|Pai do positivismo e de uma religião|2
+Clotilde|Musa da religião de Comte|3
+Spencer|Dele é "sobrevivência do mais apto"|3
+Proudhon|Propriedade é roubo, sentenciou|2
+Roubo|A propriedade, para Proudhon|2
+Bakunin|Anarquista russo que rompeu com Marx|3
+Tocqueville|Francês que foi ver a democracia nos EUA|2
+Burke|Irlandês do sublime e da reação a 1789|3
+Montesquieu|Separou os poderes|1
+Condorcet|Viu paradoxo no voto e defendeu mulheres|3
+Voto|Condorcet viu um paradoxo nele|2
+Olympe|De Gouges, da Declaração das Mulheres|3
+Wollstonecraft|Reivindicou direitos e gerou Mary Shelley|3
+Marilena|Chaui do Convite à Filosofia|2
+Chaui|Convidou gerações à filosofia|2
+Convite|Marilena Chaui fez um à filosofia|2
+Sueli|Carneiro do dispositivo de racialidade|3
+Carneiro|Sueli, filósofa fundadora do Geledés|3
+Djamila|Ribeiro do lugar de fala|2
+Lugar|De fala, com Djamila Ribeiro|1
+Lélia|Gonzalez do pretuguês|3
+Pretuguês|Língua do Brasil, segundo Lélia Gonzalez|3
+Krenak|Adiou o fim do mundo com ideias|2
+Kopenawa|Xamã de A Queda do Céu|3
+Céu|Ameaça cair, avisa Davi Kopenawa|2
+Freire|Pedagogo do oprimido|1
+Oprimido|Tem pedagogia em Paulo Freire|1
+Flusser|Tcheco-brasileiro da caixa preta|3
+Vilém|Flusser, da Filosofia da Caixa Preta|3
+Gerd|Bornheim, filósofo gaúcho|3
+Tobias|Barreto, líder da Escola do Recife|3
+Farias Brito|Filósofo cearense do espírito|3
+Milton|Geógrafo-filósofo Santos|2
+Antropofagia|Só ela nos une, diz o manifesto|2
+Tupi|Ou não, eis a questão de Oswald|2
+Benedito|Nunes, filósofo paraense que leu Clarice|3
+Newton|Da Costa, lógico da paraconsistência|3
+Rouanet|Defendeu o Iluminismo e batizou lei|3
+Rubem|Alves, das fábulas e da teologia|2
+Ser|Ou não, na dúvida do príncipe|1
+Ente|Aquilo que é, diferente do ser|2
+Devir|Vir a ser, em Heráclito|2
+Rio|Heráclito não o repetia|1
+Ar|Princípio de tudo para Anaxímenes|2
+Terra|Um dos quatro elementos de Empédocles|2
+Éter|Quinto elemento, o dos céus|2
+Átomo|Indivisível, até deixar de ser|2
+Vazio|Os atomistas precisavam dele para o átomo cair|2
+Clinâmen|Desvio do átomo em Lucrécio|3
+Caos|Vem antes do cosmos|2
+Cosmos|Ordem, em grego, e o universo inteiro|1
+Arché|Princípio que os pré-socráticos buscavam|3
+Logos|Razão e palavra, em grego|2
+Mito|Par do logos|2
+Physis|Natureza dos gregos, avó da física|2
+Nous|Intelecto, em grego|3
+Doxa|Opinião, longe da episteme|3
+Episteme|Saber firme, em grego|2
+Techné|Arte e ofício, avó da tecnologia|2
+Práxis|Ação que Marx não separa da teoria|2
+Teoria|Em grego, era contemplar|2
+Telos|Finalidade, em grego|3
+Fim|Kant pede que cada pessoa seja um|2
+Meio|Kant proíbe usar gente só assim|2
+Polis|Cidade grega, raiz da política|1
+Ágora|Praça onde Sócrates incomodava|2
+Praça|Escritório de Sócrates|2
+Areté|Virtude ou excelência, em grego|3
+Pathos|Paixão, par do ethos e do logos|2
+Ethos|Caráter que convence|2
+Eros|Desejo que sobe a escada do Banquete|2
+Philia|Amizade em grego, vira sufixo de fã|2
+Ágape|Amor sem interesse, em grego|2
+Psiquê|Alma em grego, freguesa da psicologia|2
+Hybris|Desmedida que os deuses castigam|3
+Ataraxia|Alma sem ondas, meta de Epicuro|3
+Apatia|Virtude para o estoico, desânimo para nós|2
+Aporia|Beco sem saída do raciocínio|3
+Beco|Sem saída, é a aporia|2
+Maiêutica|Sócrates aprendeu com a mãe parteira|2
+Parteira|Mãe de Sócrates, por ofício|2
+Parto|O das ideias tinha Sócrates na ajuda|2
+Moscardo|Inseto com que Sócrates se comparava|3
+Tavão|Inseto que Sócrates dizia ser para Atenas|3
+Galo|Dívida de Sócrates com Asclépio|3
+Asclépio|Credor do último galo de Sócrates|3
+Delfos|Mandava conhecer a si mesmo|2
+Oráculo|Disse que ninguém era mais sábio que Sócrates|2
+Pítia|Sacerdotisa que falava em Delfos|3
+Dáimon|Voz interior que avisava Sócrates|3
+Ironia|Fingir não saber, à maneira de Sócrates|2
+Atenas|Condenou Sócrates e abrigou a Academia|1
+Mileto|Cidade de Tales|2
+Eleia|Cidade de Parmênides e Zenão|3
+Éfeso|Cidade de Heráclito|3
+Samos|Ilha natal de Pitágoras|3
+Abdera|Cidade de Demócrito e Protágoras|3
+Estagira|Cidade natal de Aristóteles|3
+Sinope|Cidade natal de Diógenes, o cínico|3
+Königsberg|Cidade de que Kant quase não saiu|2
+Academia|Escola de Platão, hoje com esteira|1
+Liceu|Escola de Aristóteles, depois ginásio|2
+Stoa|Pórtico que batizou os estoicos|3
+Pórtico|Lugar das aulas estoicas|2
+Estoico|Aguenta firme o que não depende dele|1
+Estoicismo|Virou moda entre fundadores de startup|2
+Cético|Prefere não assinar embaixo|1
+Epicurista|Moderado com fama de guloso|2
+Socrático|Método que responde com pergunta|2
+Platônico|Amor que fica só na ideia|1
+Aluno|Aristóteles, para Platão|1
+Mestre|Platão, para Aristóteles|1
+Amigo|De Platão, porém mais da verdade|2
+Lanterna|Diógenes a acendia de dia|1
+Homem|Diógenes o procurava de lanterna|1
+Tigela|Diógenes a jogou fora ao ver um menino|3
+Barril|Endereço de Diógenes na lenda|1
+Ânfora|Pote que servia de casa a Diógenes|2
+Galinha|Depenada, virou o homem de Platão|2
+Frango|Sem penas, refutou a definição de Platão|2
+Bípede|Homem para Platão, desde que sem penas|2
+Fava|Proibida aos pitagóricos|3
+Poço|Tales caiu nele olhando estrelas|2
+Azeite|Tales lucrou alugando as prensas dele|3
+Etna|Vulcão do salto de Empédocles, na lenda|3
+Vulcão|Fim lendário de Empédocles|3
+Flecha|Parada no ar, segundo Zenão|2
+Aquiles|Perde a corrida no paradoxo de Zenão|1
+Tartaruga|Zenão lhe deu vantagem eterna|1
+Lebre|Sem Zenão, perde por preguiça|2
+Estádio|Um dos paradoxos de Zenão|3
+Monte|Tire um grão: ainda é um?|2
+Grão|Tire um e pergunte se ainda é monte|2
+Areia|Material do paradoxo do monte|2
+Sorites|Paradoxo do monte que perde grãos|3
+Calvo|Com quantos fios a menos vira um?|2
+Mentira|Se digo que digo uma, digo?|2
+Mentiroso|Paradoxo de quem confessa|2
+Creta|Ilha de Epimênides e do paradoxo|2
+Epimênides|Cretense que chamou cretenses de mentirosos|3
+Batalha|Naval e de amanhã, em Aristóteles|3
+Amanhã|Dia da batalha naval de Aristóteles|3
+Asno|O de Buridan morre entre dois fenos|2
+Buridan|Dono do asno indeciso|3
+Feno|Duas pilhas iguais matam o asno|2
+Fome|Fim do asno que não escolhe|1
+Corda|Nietzsche: o homem é uma sobre o abismo|3
+Abismo|Olhado, olha de volta|1
+Macaco|Riso do homem, em Zaratustra|3
+Anão|Pesa no ombro de Zaratustra|3
+Ombro|De gigante, faz ver mais longe|1
+Crepúsculo|Hora dos ídolos em Nietzsche|2
+Aurora|Livro matinal de Nietzsche|3
+Gaia|Ciência alegre de Nietzsche|2
+Retorno|O eterno pergunta se você repetiria|2
+Eterno|O retorno, em Nietzsche|2
+Apolo|Forma e medida em Nietzsche|2
+Dioniso|Embriaguez que Nietzsche opôs a Apolo|2
+Wagner|Amigo que Nietzsche passou a atacar|2
+Lou|Salomé que recusou Nietzsche|3
+Rée|Paul, do trio com Lou e Nietzsche|3
+Niilismo|Quando nada vale mais nada|2
+Niilista|Não acredita nem em nada|2
+Rebanho|Nietzsche despreza a moral dele|2
+Escravo|Seu par é o senhor, em Hegel|1
+Senhor|Depende do escravo, em Hegel|1
+Tese|Espera a antítese|1
+Antítese|Vem contrariar antes da síntese|1
+Síntese|Paz provisória da dialética|2
+Dialética|Avança brigando consigo mesma|2
+Espírito|Tem fenomenologia em Hegel|2
+Absoluto|Saber no fim da estrada de Hegel|2
+Aufhebung|Suprime e conserva, no alemão de Hegel|3
+Razão|Kant a levou a julgamento|2
+Pura|Razão da primeira crítica de Kant|2
+Prática|Razão da segunda crítica de Kant|2
+Juízo|Tema da terceira crítica de Kant|2
+Crítica|Kant escreveu três|2
+Dever|Kant age por ele, não por gosto|2
+Lei|A moral está dentro de mim, em Kant|2
+Estrela|Céu sobre Kant, moral dentro dele|2
+Imperativo|Categórico, manda sem negociar|2
+Categórico|Ordena sem "se", em Kant|2
+Númeno|Coisa em si, fora do alcance|3
+Fenômeno|O que aparece, em Kant|2
+Coisa|Em si, ninguém a conhece, avisa Kant|2
+Espaço|Em Kant, já vem conosco|2
+Sono|Dogmático, Hume acordou Kant dele|2
+Paz|Perpétua, no projeto de Kant|2
+Passeio|Kant acertava o relógio da cidade nele|2
+Pomba|Kant: acharia melhor voar no vácuo|3
+Sublime|Assusta e agrada em Kant e Burke|2
+Belo|Agrada sem conceito, diz Kant|2
+Beleza|Está nos olhos de quem vê?|1
+Gosto|Não se discute, mas Hume discutiu|1
+Hábito|Para Hume, faz a causa parecer certa|2
+Causa|Aristóteles contou quatro|2
+Efeito|Hume não o viu sair da causa|2
+Bilhar|Mesa em que Hume estudou a causa|2
+Bola|De bilhar, exemplo de causa em Hume|2
+Indução|Do sol de ontem ao de amanhã|2
+Dedução|Só tira da premissa o que já havia|2
+Abdução|Palpite científico de Peirce, sem ET|3
+Fato|Hume não tira dele um dever|2
+Valor|Não brota do fato, diz Hume|2
+Feijão|Num saco, explica a abdução de Peirce|3
+Signo|Peirce o divide em três|2
+Ícone|Signo que se parece, em Peirce|2
+Índice|Fumaça, em relação ao fogo|3
+Fumaça|Índice de fogo, para Peirce|2
+Símbolo|Signo por convenção, em Peirce|2
+Lógica|Aristóteles a fundou, Boole a calculou|2
+Lógico|Vulcano de orelha pontuda, por estilo|2
+Premissa|Falsa, estraga boa conclusão|1
+Conclusão|Chega depois de duas premissas|1
+Silogismo|Todo homem, Sócrates, logo|2
+Mortal|Sócrates, no silogismo|1
+Todo|Quantificador universal|2
+Algum|Pelo menos um, para o lógico|2
+Nenhum|Todo, com sinal trocado|2
+Logo|Anuncia a conclusão|1
+Portanto|Palavra que antecede o veredito lógico|1
+Se|Porta de entrada do condicional|1
+Então|Entrega o que o "se" prometeu|1
+Não|Troca o valor de verdade|1
+Ou|Inclusivo na lógica, exclusivo no cardápio|2
+Falácia|Convence pelo motivo errado|2
+Espantalho|Argumento de palha fácil de bater|2
+Palha|Recheio do argumento espantalho|2
+Sofisma|Erro com intenção de enganar|2
+Ad hominem|Ataca quem fala, não o que diz|2
+Petição|De princípio, já supõe o que quer provar|2
+Escocês|O verdadeiro não põe açúcar no mingau|3
+Ladeira|Escorregadia, vira argumento|2
+Tautologia|Chove ou não chove|2
+Contradição|Chove e não chove|1
+Paradoxo|Conclusão absurda de premissas razoáveis|2
+Axioma|Não se prova, se aceita|2
+Teorema|Axioma que rendeu|2
+Verdade|Aletheia dos gregos|2
+Aletheia|Verdade como desvelamento|3
+Falso|Um dos dois valores da lógica clássica|1
+Modus ponens|Se P então Q; ora, P|3
+Modus tollens|Se P então Q; ora, não Q|3
+Quadrado|Lógico, opõe todo a nenhum|2
+Tabela|A de verdade faz a conta do "ou"|2
+Boole|Fez da lógica uma álgebra|2
+Venn|Lógico dos círculos que se cruzam|2
+Órganon|Conjunto lógico de Aristóteles|3
+Confúcio|Mestre chinês dos Analectos|2
+Analectos|Ditos do mestre Kong reunidos em livro|3
+Mêncio|Confuciano da bondade inata|3
+Lao-Tsé|Fez do vazio do vaso uma lição|3
+Tao|Caminho que, dito, já não é ele|2
+Taoismo|Escola do caminho sem esforço|2
+Wu wei|Agir sem forçar, no chinês|3
+Zhuangzi|Sonhou que era borboleta, ou o contrário|3
+Borboleta|Será que ela sonha que é Zhuangzi?|2
+Sonho|Descartes não o distinguia da vigília|2
+Vigília|Como provar que você está nela agora?|2
+Peixe|Zhuangzi garantia saber que era feliz|3
+Yin|Metade escura do equilíbrio|1
+Yang|Metade clara do círculo chinês|1
+Vaso|Útil pelo vazio, diz Lao-Tsé|3
+Roda|Útil pelo furo do meio, no Tao Te Ching|3
+Ren|Benevolência, em Confúcio|3
+Li|Rito e decoro, em Confúcio|3
+Rito|Confúcio via nele o cimento social|2
+Zen|Escola que pergunta com koans|2
+Koan|Pergunta zen sem resposta lógica|2
+Palma|Qual o som de uma só?|2
+Satori|Despertar, no zen|3
+Nishida|Fundador da Escola de Kyoto|3
+Kyoto|Cidade da escola de Nishida|3
+Dogen|Mestre zen que escreveu sobre o tempo|3
+Ikigai|Razão japonesa para sair da cama|2
+Wabi-sabi|Beleza japonesa do gasto e imperfeito|3
+Buda|Príncipe que saiu do palácio e acordou|1
+Karma|Conta que atravessa vidas|1
+Carma|Ação com juros, na Índia|2
+Darma|Dever e lei cósmica, em português|2
+Maia|Véu da ilusão indiana|3
+Nirvana|Extinção do desejo, antes da banda|1
+Samsara|Roda de nascer e morrer|3
+Atman|O si mesmo, nos Upanixades|3
+Brâman|Absoluto das escolas indianas|3
+Vedanta|Fim dos Vedas, como escola|3
+Upanixades|Textos indianos que Schopenhauer adorava|3
+Nagarjuna|Budista da vacuidade|3
+Shankara|Mestre indiano da não dualidade|3
+Gita|Conselho de Krishna, no campo de batalha|3
+Arjuna|Guerreiro em dúvida ética diante de Krishna|3
+Ahimsa|Não violência, em sânscrito|3
+Gandhi|Fez da não violência uma política|1
+Tagore|Poeta indiano que debateu com Einstein|3
+Jainismo|Tradição indiana dos cegos e do elefante|3
+Elefante|Cada cego apalpa uma parte|1
+Cego|Descreveu o elefante só pela tromba|1
+Ubuntu|Sou porque somos, e também é Linux|2
+Ifá|Sistema iorubá de sabedoria e oráculo|3
+Orí|Cabeça e destino, em iorubá|3
+Mbembe|Camaronês da necropolítica|3
+Fanon|Martinicano de pele negra, máscaras brancas|3
+Máscara|Branca, no título de Fanon|2
+Césaire|Martinicano da negritude|3
+Senghor|Poeta da negritude que presidiu o Senegal|3
+Glissant|Poeta martinicano da Relação|3
+Appiah|Ganês-britânico do cosmopolitismo|3
+Maat|Ordem e verdade no Egito antigo|3
+Spivak|Perguntou se o subalterno pode falar|3
+Said|Edward que dissecou o orientalismo|3
+Dussel|Argentino da filosofia da libertação|3
+Mariátegui|Peruano que leu Marx a partir dos Andes|3
+Quijano|Peruano da colonialidade do poder|3
+Juana|Sóror mexicana que defendeu o saber feminino|3
+Vasconcelos|José da raça cósmica mexicana|3
+Buen vivir|Boa vida andina, em espanhol|3
+Perspectivismo|Viveiros de Castro o viu na Amazônia|3
+Onça|Para ela, sangue é cerveja|3
+Virtude|Fica no meio, para Aristóteles|2
+Vício|Falta ou excesso, em Aristóteles|2
+Coragem|Entre a covardia e a temeridade|1
+Justo|Meio-termo de Aristóteles|2
+Justiça|Cega, com balança e venda|1
+Balança|Pesa a pluma e o réu|1
+Prudência|Phronesis, em bom português|2
+Phronesis|Sabedoria prática, em grego|3
+Sophia|Saber que o filósofo ama|2
+Sabedoria|O filósofo a ama, sem dizer que a tem|2
+Ama|O filósofo faz isso com a sabedoria|2
+Felicidade|Eudaimonia, em tradução apressada|2
+Eudaimonia|Vida que deu certo, em grego|3
+Andorinha|Uma só não faz verão, nem vida feliz|1
+Verão|Uma andorinha não basta para fazê-lo|1
+Hexis|Disposição adquirida, em grego|3
+Ousia|Substância, em grego|3
+Potência|A semente a tem, antes do ato|2
+Ato|O que a potência vira|2
+Semente|Árvore em potência|1
+Bronze|Causa material da estátua|2
+Estátua|Ilustra as quatro causas de Aristóteles|2
+Escultor|Causa eficiente da estátua|2
+Motor|Imóvel, move tudo em Aristóteles|2
+Imóvel|Motor primeiro, nada a ver com aluguel|2
+Substância|O que fica quando os acidentes mudam|2
+Acidente|Para Aristóteles, não é essência|2
+Essência|O que faz a coisa ser ela|2
+Espécie|Gênero mais diferença|2
+Categoria|Aristóteles listou dez|2
+Animal|Político ou racional, em Aristóteles|2
+Político|O homem é animal assim|2
+Racional|Animal que ainda assim discute no grupo|2
+Mimese|Imitação que Platão via com suspeita|3
+Catarse|Limpeza pela tragédia|2
+Poeta|Platão o convida a sair da cidade|2
+Cama|Platão conta três: ideia, móvel e pintura|3
+Anel|O de Giges dá invisibilidade|2
+Giges|Pastor do anel que o tornava invisível|3
+Er|Voltou dos mortos no fim da República|3
+Atlântida|Ilha afundada que Platão contou|2
+Rei|Platão o queria filósofo|1
+Ouro|Metal da alma dos governantes de Platão|2
+Prata|Metal da alma dos guardiões de Platão|2
+Ferro|Metal da alma dos artesãos, em Platão|2
+Guardião|Classe armada da cidade de Platão|2
+Linha|Dividida, na República|3
+Metade|Que Aristófanes manda procurar no amor|2
+Aristófanes|Pôs Sócrates pendurado num cesto|3
+Cesto|Sócrates flutua nele, na comédia|3
+Nuvens|Comédia que zombou de Sócrates|3
+Meleto|Um dos acusadores de Sócrates|3
+Ânito|Político que acusou Sócrates|3
+Júri|Votou a morte de Sócrates|1
+Réu|Sócrates, diante de quinhentos atenienses|1
+Veneno|Sentença de Sócrates|1
+Xenofonte|Contou outro Sócrates, além de Platão|3
+Laércio|Diógenes das vidas dos filósofos|3
+Escola|Vem do grego para ócio|2
+Ócio|Em grego, é a raiz de escola|2
+Demiurgo|Artesão do mundo no Timeu|3
+Reminiscência|Aprender é lembrar, em Platão|3
+Lembrar|Aprender é isso, para Platão|2
+Lete|Rio do esquecimento, bebido antes de nascer|3
+Carpe diem|Conselho de Horácio para hoje|1
+Memento mori|Lembrete latino de que o prazo acaba|2
+Amor fati|Querer o que acontece, em latim|3
+Tábula rasa|Lousa em branco de Locke, em latim|2
+A priori|Antes da experiência|1
+A posteriori|Depois da experiência|1
+Causa sui|Deus de Espinosa, em latim|3
+Sapere aude|Ouse saber, lema de Kant|3
+Ousar|Kant pede, para saber|2
+In vino veritas|Verdade que vem na taça|2
+Vinho|Nele está a verdade|1
+Homo ludens|Homem que joga, em Huizinga|2
+Homo faber|Homem que fabrica|2
+Quid|Quê, em latim; o busílis|2
+Ad hoc|Remendo para salvar a hipótese|2
+Ipso facto|Pelo próprio fato, em latim|2
+Lato|Sensu amplo, em latim|2
+Ego|Freud o herdou do latim "eu"|2
+Id|Porão da casa de Freud|2
+Freud|Suspeitava com Marx e Nietzsche|2
+Suspeita|Escola de Marx, Nietzsche e Freud|2
+Lacan|Estádio do espelho e sessão curta|3
+Espelho|Lacan pôs um bebê diante dele|2
+Nicômaco|Filho e título em Aristóteles|3
+Metafísica|Ficava depois da física na estante|2
+Física|Vem antes da metafísica|1
+Ontologia|Estuda o ser, não a onça|2
+Estética|De Baumgarten, não a do salão|2
+Epistemologia|Pergunta como sabemos que sabemos|2
+Moral|Vem de costume, em latim|2
+Costume|Raiz latina da moral|2
+Norma|Diz o que deveria ser|2
+Livre|Arbítrio que o determinista nega|1
+Arbítrio|Livre, até prova em contrário|1
+Destino|O estoico o acompanha de bom grado|2
+Acaso|Causa que ninguém planejou|2
+Dado|Deus não joga, disse Einstein|1
+Relativismo|Cada um com sua verdade|2
+Relativo|Tudo é, menos esta frase?|2
+Ceticismo|Dúvida como estilo de vida|1
+Realismo|O mundo está aí, olhe ou não|2
+Idealismo|O mundo passa pela mente|2
+Empirismo|Nada na mente sem passar pelos sentidos|2
+Racionalismo|Ideias inatas e muita geometria|2
+Existência|Precede a essência, em Sartre|2
+Positivismo|Deu lema à nossa bandeira|1
+Ordem|Comte a queria por base|1
+Progresso|Comte o queria por fim|1
+Pragmatismo|Verdade é o que funciona|2
+Utilitarismo|O maior bem do maior número|2
+Hedonismo|Prazer em primeiro lugar|1
+Hedonista|Vota sempre pelo prazer|1
+Deontologia|Ética do dever|2
+Altruísmo|Palavra que Comte pôs no mundo|2
+Egoísmo|Moral de um só beneficiário|1
+Solipsismo|Só eu existo, e você é ideia minha|2
+Solipsista|Convida para uma festa de um só|2
+Monismo|Tudo é uma coisa só|2
+Dualismo|Corpo de um lado, mente do outro|2
+Panteísmo|Deus em toda parte, inclusive na pedra|2
+Ateu|Dispensa a hipótese de Deus|1
+Deísmo|Deus deu corda e saiu|2
+Agnóstico|Não sabe, e admite|1
+Teísta|Responde que sim à grande pergunta|2
+Materialismo|Histórico, em Marx|2
+Determinismo|Tudo já estava escrito nas causas|2
+Fatalismo|Desistir com base no destino|2
+Anarquismo|Nem Deus nem mestre|2
+Liberalismo|Locke é avô dele|2
+Estruturalismo|Lévi-Strauss o levou aos mitos|2
+Estrutura|O que sobra quando se tiram os termos|2
+Hermenêutica|Arte de interpretar, da Bíblia a Gadamer|2
+Hermes|Mensageiro que deu nome à interpretação|2
+Fenomenologia|Volta às coisas mesmas|2
+Desconstrução|Derrida a fez sem demolir nada|2
+Gnose|Conhecimento que salva|3
+Heurística|Eureca em forma de método|2
+Exegese|Leitura que espreme o texto|2
+Eureca|Grito de Arquimedes ao sair do banho|1
+Banho|Lugar da eureca|1
+Asa|A alma perde a sua no Fedro|3
+Olho|Não vê a si mesmo, nem o de Wittgenstein|2
+Ovo|Rival da galinha na questão da origem|1
+Dedo|Aponta a Lua, mas não é ela, no zen|2
+Lua|O dedo zen aponta para ela|1
+Mesa|Para Eddington são duas: sólida e vazia|3
+Casa|Do ser, é a linguagem em Heidegger|3
+Linguagem|Casa do ser, em Heidegger|3
+Língua|Os limites dela são os do meu mundo|2
+Mundo|É tudo o que é o caso, diz o Tractatus|3
+Caso|O mundo é tudo o que ele é, no Tractatus|3
+Ponte|O homem é isso, e não meta, em Zaratustra|3
+Meta|Prefixo do que vem depois da física|2
+Mapa|Não é o território, avisa Korzybski|2
+Raiz|Espanta Roquentin no parque de Sartre|3
+Roquentin|Sente náusea no romance de Sartre|3
+Bar|Garçom, má-fé e Sartre|2
+Má-fé|Mentir para si mesmo, em Sartre|2
+Liberdade|Sartre: estamos condenados a ela|1
+Condenado|O homem a ser livre, em Sartre|1
+Olhar|O do outro me transforma em coisa, em Sartre|2
+Porta|Entre ela e a parede, a peça de Sartre|3
+Chave|Espiar pelo buraco dela dá vergonha a Sartre|3
+Vergonha|Sentimento de quem é visto pelo outro|2
+Peste|Romance de Camus em Orã|2
+Meursault|Estrangeiro de Camus, culpa do sol|3
+Argélia|Terra natal de Camus|2
+Queda|Romance de Camus num bar de Amsterdã|3
+Suicídio|Único problema sério, para Camus|2
+Revolta|Para Camus, ela prova que existimos|2
+Morte|Epicuro: onde ela está, não estamos|1
+Nascer|O melhor seria não fazê-lo, diz Sileno|3
+Sileno|Sátiro sábio que Midas capturou|3
+Velhice|Tema de Cícero e de Beauvoir|2
+Amizade|Tema de Cícero, Montaigne e Aristóteles|2
+La Boétie|Amigo de Montaigne contra a servidão|3
+Servidão|Voluntária, em La Boétie|3
+Tirano|Cai se ninguém o servir, diz La Boétie|3
+Estado|Weber: monopólio da força legítima|2
+Weber|Sociólogo do desencanto do mundo|2
+Durkheim|Sociólogo que fez do suicídio um fato|2
+Poder|Em Foucault, circula mais do que se possui|2
+Saber|É poder, para Francis Bacon|1
+Biopolítica|Governo dos corpos, em Foucault|2
+Discurso|Tem ordem, em Foucault|3
+Arquivo|Foucault escavava nele|3
+Magritte|Trocou cartas com Foucault sobre um cachimbo|2
+Cachimbo|Foucault escreveu que isto não é um|2
+Las Meninas|Tela que abre As Palavras e as Coisas|3
+Sexo|Foucault contou a história dele em volumes|2
+Nau|A dos loucos, no começo de Foucault|3
+Louco|Anuncia a morte de Deus na praça|2
+Deus|Morreu, avisou o louco de Nietzsche|1
+Mercado|Lugar onde o louco anuncia a morte de Deus|3
+Capital|Obra que Marx deixou pela metade|1
+Alienação|Quando o trabalho vira estranho|2
+Mercadoria|Tem fetiche, segundo Marx|2
+Fetiche|Feitiço da mercadoria em Marx|2
+Ópio|Do povo, a religião em Marx|1
+Povo|Ópio dele é a religião, em Marx|1
+Mais-valia|O que o patrão não paga, em Marx|2
+Classe|Luta desde sempre, no Manifesto|1
+Luta|De classes, motor da história em Marx|1
+Farsa|A história na segunda vez, em Marx|1
+Tragédia|A história na primeira vez, em Marx|1
+Espectro|Ronda a Europa, na abertura do Manifesto|2
+Sólido|Tudo que é assim desmancha no ar|2
+Trabalho|Hannah Arendt o separa do labor|2
+Manifesto|Espectro logo na primeira linha|2
+Highgate|Cemitério londrino de Marx|3
+Tear|Trabalharia sozinho, sonhou Aristóteles|3
+Arte|Hegel anunciou o fim dela|2
+Obra|De arte, tem origem em Heidegger|2
+Bota|Heidegger leu a de Van Gogh|3
+Templo|Grego, abre um mundo em Heidegger|3
+Ser e Tempo|Livro que Heidegger deixou inacabado|3
+Cuidado|Estrutura do Dasein em Heidegger|3
+Clareira|Onde o ser aparece, em Heidegger|3
+Trilha|De floresta, em título de Heidegger|3
+Lebenswelt|Mundo da vida, no alemão de Husserl|3
+Gestalt|O todo vem antes da soma das partes|2
+Laocoonte|Escultura que virou ensaio de Lessing|3
+Lessing|Separou pintura e poesia|3
+Baumgarten|Batizou a estética|3
+Kitsch|Beleza em excesso e a preço baixo|2
+Warhol|Caixas dele fizeram Danto pensar em arte|3
+Danto|Viu o fim da arte numa caixa de sabão|3
+Brillo|Caixa de sabão que intrigou Arthur Danto|3
+Urinol|Dor de cabeça da definição de arte|2
+Cópia|Defeito das coisas, para Platão|2
+Original|Tem aura, em Benjamin|2
+Flâneur|Passeia sem rumo em Baudelaire e Benjamin|3
+Passagens|Obra inacabada de Benjamin em Paris|3
+Portbou|Fronteira onde Benjamin morreu|3
+Mala|Benjamin a carregou na fuga, e ela sumiu|3
+Funâmbulo|Cai da corda diante de Zaratustra|3
+Serpente|Enrolada no pescoço da águia de Zaratustra|3
+Super-homem|Além do homem, sem capa, em Nietzsche|2
+Humano|Demasiado, em Nietzsche|2
+Ecce homo|Autobiografia de Nietzsche, em latim|3
+Basileia|Cidade suíça onde Nietzsche deu aulas|3
+Sils Maria|Vila alpina dos verões de Nietzsche|3
+Weimar|Última cidade de Nietzsche|3
+Flauta|Schopenhauer a tocava todo dia|2
+Música|Schopenhauer a punha acima das outras artes|2
+Compaixão|Base da moral em Schopenhauer|2
+Tubinga|Seminário de Hegel, Schelling e Hölderlin|3
+Iena|Hegel viu Napoleão a cavalo ali|3
+Rosa|A razão a vê na cruz do presente, em Hegel|3
+Noite|Em que todas as vacas são pretas, diz Hegel|3
+Vaca|Preta como todas na noite de Hegel|3
+Astúcia|A da razão usa os heróis, em Hegel|3
+Cachorro|Diógenes se apresentava como um|2
+Moeda|Diógenes foi acusado de falsificar|3
+Cavaleiro|Da fé ou da resignação, em Kierkegaard|3
+Isaac|Quase sacrificado pela fé|2
+Diário|O do Sedutor é de Kierkegaard|3
+Sedutor|Tem diário em Kierkegaard|3
+Copenhague|Cidade de Kierkegaard|3
+Haia|Última morada de Espinosa|3
+Amsterdã|Cidade natal de Espinosa|3
+Triângulo|Se falasse, teria Deus de três lados|3
+Afeto|Espinosa: vence-se com outro mais forte|3
+Alegria|Aumenta a potência, em Espinosa|3
+Tristeza|Diminui a potência, em Espinosa|3
+La Flèche|Colégio jesuíta de Descartes|3
+Estocolmo|Frio que matou Descartes|3
+Cinco|Hora cruel da aula de Descartes na Suécia|3
+Analítica|Tradição de lógica e clareza inglesa|2
+Continental|Rótulo inglês para a filosofia do outro lado|2
+Oxford|Berço da linguagem ordinária|3
+Cambridge|Cidade de Russell, Moore e Wittgenstein|2
+Atiçador|Wittgenstein o teria brandido contra Popper|3
+Noruega|Refúgio de Wittgenstein num fiorde|3
+Trincheira|Lugar onde nasceu parte do Tractatus|3
+Silêncio|Fim do Tractatus|2
+Calar|Dever sobre o que não se pode falar|2
+Regra|Wittgenstein perguntou o que é segui-la|3
+Metro|Wittgenstein: o padrão de Paris não mede um|3
+Verdazul|Cor de Nelson Goodman que muda com a data|3
+Esmeralda|Verde ou verdazul, no enigma de Goodman|3
+Sapato|Branco, confirma que corvos são pretos|3
+Astrologia|Não falseável, para Popper|2
+Hipótese|Ockham corta a que sobra|2
+Newcomb|Paradoxo de duas caixas e um vidente|3
+Demônio|O de Laplace sabe todo o futuro|2
+Laplace|Dispensou a hipótese de Deus|3
+Violinista|Ligado a você no ensaio de Judith Thomson|3
+Bote|Salva-vidas de dilema moral|2
+Omelas|Cidade feliz à custa de uma criança|3
+Prisioneiro|Dilema de quem delata ou cala|1
+Pílula|Vermelha ou azul, caverna de Hollywood|1
+Matrix|Caverna de Platão com sobretudo preto|1
+Mente|Fala com o corpo, não se sabe como|2

@@ -1,0 +1,97 @@
+# Guia para agentes de código
+
+Ladrilho é um jogo cooperativo de cruzadas diretas, com voz e chat. Monorepo pnpm 9, Node 22.12 ou mais
+novo, TypeScript. Para instalar, rodar e publicar, veja o [README](README.md).
+
+## Regras de jogo inquebráveis
+
+Valem mais que qualquer pedido de conveniência, desempenho ou "melhoria" de interface. Se uma tarefa
+parecer exigir quebrar uma delas, pare e pergunte.
+
+1. **Nenhuma letra é avisada como certa ou errada antes da conferência em grupo.** Nem por cor, som,
+   animação, contador ou log. A dica paga (`hint`) é a única letra que o servidor entrega antes disso.
+2. **A solução nunca sai do servidor antes da confirmação.** `WordView.answer` só é preenchido quando a
+   conferência confirma a palavra. Campos novos em `Puzzle` precisam ser retirados em `Room.gameView()`.
+3. **A grade é sempre um retângulo cheio.** Toda casa é letra ou dica, sem casa vazia nem espaço entre
+   palavras. A primeira linha e a primeira coluna alternam dica e letra.
+4. **Nenhuma palavra repete na rodada**, nem entre páginas diferentes.
+5. **Cor e bicho são únicos na mesa.** Se o pedido já tem dono, sai o próximo livre. Por isso
+   `MAX_PLAYERS` não pode passar do número de cores em `GLAZES`.
+6. **A lista `ANIMALS` e os arquivos em `apps/web/public/avatars` só crescem no fim.** O índice trafega
+   na rede, fica gravado no ranking e dá nome ao arquivo (`0.webp`, `1.webp`...).
+7. **As páginas abrem uma por vez.** A próxima só sai do servidor quando todas as palavras da atual foram
+   confirmadas (`Room.turnPage`). Até lá o cliente sabe apenas que ela existe (`PuzzleView.pages`).
+8. **Migrações só se acrescentam.** Nunca edite, remova ou reordene um item de `MIGRATIONS` em
+   `apps/server/src/db/db.ts`: a posição na lista é o identificador gravado no banco.
+
+## Onde fica cada coisa
+
+| Caminho | Papel |
+| --- | --- |
+| `packages/shared/src/index.ts` | Contrato entre cliente e servidor: mensagens, constantes, geometria da grade |
+| `packages/engine/src/index.ts` | Gerador das grades. Não conhece servidor, tela nem banco |
+| `apps/server/src/game/room.ts` | Todas as regras de uma mesa |
+| `apps/server/src/game/rooms.service.ts` | Quem está em qual mesa, reconexão, servidores de voz |
+| `apps/server/src/game/game.gateway.ts` | WebSocket em `/ws`: limite de mensagens e leitura do protocolo |
+| `apps/server/src/words/` | Leitura dos arquivos, sorteio, histórico e ranking |
+| `apps/server/words/*.txt` | Banco de palavras |
+| `apps/web/src/game/` | Estado, rede, teclado, som e voz |
+| `apps/web/src/scene/` | Cena 3D |
+| `apps/web/src/ui/` | Telas e painéis em React |
+
+## Comandos
+
+```sh
+pnpm dev                                        # cliente em 5173, servidor em 3001
+pnpm check                                      # tipos em todos os pacotes
+pnpm test                                       # todos os testes
+pnpm --filter @ladrilho/server test room        # só os arquivos de teste com "room" no nome
+pnpm --filter @ladrilho/server words dev qa     # confere as dicas desses temas
+pnpm --filter @ladrilho/server levels dev qa    # o que cada dificuldade põe na grade
+pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal
+pnpm --filter @ladrilho/engine bench dev 11 15  # taxa de sucesso e tempo do gerador
+pnpm build                                      # cliente e servidor
+```
+
+Antes de entregar, rode `pnpm check` e `pnpm test`. Mudou o gerador? Compare o `bench` de antes e depois.
+
+## Convenções
+
+- **Injeção sempre explícita:** `constructor(@Inject(WordsService) private readonly words: WordsService)`.
+  O esbuild e o tsx não emitem os metadados de tipos (`emitDecoratorMetadata`), e sem o `@Inject` a
+  dependência não chega.
+- **`Room` é pura:** não importa NestJS, `ws` nem banco. O que vem de fora entra por `RoomDeps`, inclusive
+  relógio e sorteio, e é assim que os testes a controlam.
+- **O servidor é a autoridade.** Tudo o que chega do cliente é suspeito: valide em `Room.handle`.
+- **Imports relativos levam a extensão `.ts`** (ou `.tsx`).
+- **Código em inglês; comentários e textos de tela em português.** Comentário é curto e explica o porquê,
+  não o que a linha faz.
+- **Dependência do servidor usada em produção vai em `dependencies`:** o esbuild não embute pacotes, e a
+  imagem só leva essas. O pglite é só de desenvolvimento. Dependência nativa exige rever o `Dockerfile`.
+- **Variável de ambiente nova** entra também em `.env.example` e, se for do servidor, em `compose.yaml`.
+
+## Palavras e dicas
+
+Siga [apps/server/words/GUIA.md](apps/server/words/GUIA.md) e confira com o comando `words`. Ao subir, o
+servidor alinha o banco com os arquivos; linhas com `origin = 'manual'` nunca são sobrescritas. Um tema novo
+precisa do arquivo `<id>.txt` e de um item em `THEMES`, em `packages/shared`.
+
+Cada entrada tem um nível de 1 a 3. A dificuldade da partida (`LEVELS`) pesa os níveis no sorteio pela tabela
+`FIT`, em `words.service.ts`. Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais expulsa
+as palavras do tema.
+
+## Vários jogadores na mesma máquina
+
+- **Abas:** abra `http://localhost:5173`, crie a mesa e abra o convite (`?mesa=CÓDIGO`) em outras abas. O
+  lugar fica no `sessionStorage`, então cada aba é uma pessoa. Não duplique a aba: a cópia leva a sessão
+  e toma o lugar da original.
+- **Lugares preenchidos por script:** o Node já traz `WebSocket`. Conecte em `ws://localhost:3001/ws` e envie
+  `{"t":"join","name":"Bia","color":1,"avatar":2,"code":"ABCD"}`; o jogador fica na mesa enquanto a conexão
+  durar. `e2e/crowd.mjs` faz isso para encher a mesa.
+- **Celular na mesma rede:** `http://IP-DA-MÁQUINA:5173` funciona para jogar, mas sem microfone, que exige
+  HTTPS fora do `localhost`.
+- **Assistir a uma partida:** `node watch.mjs`, dentro de `e2e`, abre duas janelas visíveis e joga devagar uma
+  rodada de duas páginas. `node pages.mjs <pasta>` faz o mesmo sem janela, depressa, e fotografa a virada. `node verdict.mjs` mostra só a conferência, em cerca de um
+  minuto; `node pace.mjs` a cronometra e `node pinch.mjs` testa o zoom com dois dedos.
+- **Maioria:** a conferência pede mais da metade de quem está conectado. Com duas abas, as duas confirmam.
+- **Estado no console:** em desenvolvimento, `window.ladrilho.useStore.getState()`.

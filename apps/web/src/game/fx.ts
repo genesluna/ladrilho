@@ -4,7 +4,7 @@ import type { Dir } from '@ladrilho/shared';
 export type Fx =
   | { t: 'place'; cell: number; mine: boolean }
   | { t: 'erase'; cell: number; mine: boolean }
-  | { t: 'solve'; cells: number[]; color: number; points: number; mine: boolean }
+  | { t: 'solve'; cells: number[]; color: number; points: number; mine: boolean; quick: boolean }
   | { t: 'wrong'; cells: number[]; mine: boolean }
   | { t: 'suspense' }
   | { t: 'vote' }
@@ -12,6 +12,8 @@ export type Fx =
   | { t: 'help'; cells: number[]; color: number }
   | { t: 'nudge'; cell: number }
   | { t: 'finish' }
+  /** A página fechou e a próxima está a caminho. */
+  | { t: 'page' }
   | { t: 'arrive' }
   | { t: 'depart' }
   | { t: 'message' }

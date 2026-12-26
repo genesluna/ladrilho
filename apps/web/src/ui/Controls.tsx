@@ -1,15 +1,16 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { canRoute, hearMyself, listDevices, setAudio, startTest, stopTest, testLevel, useAudio } from '../game/audio.ts';
 import { leave } from '../game/net.ts';
 import { sound } from '../game/sound.ts';
 import { dismissNotice, joinVoice, leaveVoice, toggleMute, useVoice } from '../game/voice.ts';
-import { Close, Exit, HangUp, Headset, Keys, Mic, MicOff, Muted, Volume } from './icons.tsx';
+import { Close, Exit, HangUp, Headset, Keys, Mic, MicOff, Muted, Tune, Volume } from './icons.tsx';
 
 export function VoiceControl({ compact }: { compact?: boolean }) {
   const { state, joining, listenOnly } = useVoice();
   if (state === 'off')
     return (
-      <button className={compact ? 'icon-btn' : 'btn quiet'} onClick={() => void joinVoice()} disabled={joining} aria-label={compact ? 'Entrar na voz' : undefined}>
-        <Headset /> {!compact && (joining ? 'Conectando…' : 'Entrar na voz')}
+      <button className={compact ? 'icon-btn' : 'btn quiet'} onClick={() => void joinVoice()} disabled={joining} aria-label="Entrar na voz">
+        <Headset /> {!compact && (joining ? 'Conectando…' : <span>Entrar<span className="long"> na voz</span></span>)}
       </button>
     );
   const on = state === 'on';
@@ -18,9 +19,11 @@ export function VoiceControl({ compact }: { compact?: boolean }) {
       <button className={`icon-btn ${on ? 'live' : 'off'}`} onClick={toggleMute} disabled={listenOnly} aria-pressed={!on} aria-label={on ? 'Desligar microfone' : 'Ligar microfone'} title={listenOnly ? 'Sem microfone: só ouvindo' : on ? 'Desligar microfone (1)' : 'Ligar microfone (1)'}>
         {on ? <Mic /> : <MicOff />}
       </button>
-      <button className="icon-btn" onClick={leaveVoice} aria-label="Sair da voz" title="Sair da voz">
-        <HangUp />
-      </button>
+      {!compact && (
+        <button className="icon-btn" onClick={leaveVoice} aria-label="Sair da voz" title="Sair da voz">
+          <HangUp />
+        </button>
+      )}
     </span>
   );
 }
@@ -36,38 +39,100 @@ export function VoiceNotice() {
   );
 }
 
-export function SoundControl() {
-  const prefs = useSyncExternalStore(sound.watch, () => sound.prefs);
+/** Tudo de som num lugar só: microfone, fone, vozes e efeitos. */
+export function AudioControl({ label }: { label?: string }) {
+  const { muted, volume } = useSyncExternalStore(sound.watch, () => sound.prefs);
   const [open, setOpen] = useState(false);
-  const box = useRef<HTMLSpanElement>(null);
-  useEffect(() => {
-    if (!open) return;
-    const away = (e: Event) => !box.current?.contains(e.target as Node) && setOpen(false);
-    const esc = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
-    document.addEventListener('pointerdown', away);
-    document.addEventListener('keydown', esc);
-    return () => (document.removeEventListener('pointerdown', away), document.removeEventListener('keydown', esc));
-  }, [open]);
-  const silent = prefs.muted || prefs.volume === 0;
   return (
-    <span className="popover-host" ref={box}>
-      <button className="icon-btn" aria-expanded={open} aria-label="Sons do jogo" title="Sons do jogo" onClick={() => setOpen(!open)}>
-        {silent ? <Muted /> : <Volume />}
+    <>
+      <button type="button" className={label ? 'btn quiet' : 'icon-btn'} onClick={() => setOpen(true)} aria-label={label ? undefined : 'Áudio: microfone, fone e volumes'} title="Microfone, fone e volumes">
+        {label ? <Tune /> : muted || volume === 0 ? <Muted /> : <Volume />} {label}
       </button>
-      {open && (
-        <div className="popover">
-          <label>
-            Volume dos sons
-            <input
-              type="range" min="0" max="1" step="0.05" value={prefs.muted ? 0 : prefs.volume}
-              onChange={(e) => sound.set({ volume: +e.target.value, muted: false })}
-              onPointerUp={() => sound.sample()} onKeyUp={() => sound.sample()}
-            />
-          </label>
-          <button className="btn quiet" onClick={() => sound.set({ muted: !prefs.muted })}>{prefs.muted ? 'Ligar sons' : 'Silenciar'}</button>
+      {open && <AudioDialog close={() => setOpen(false)} />}
+    </>
+  );
+}
+
+const percent = (v: number) => `${Math.round(v * 100)}%`;
+const fill = (v: number) => ({ '--fill': percent(v) }) as React.CSSProperties;
+
+function AudioDialog({ close }: { close: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  const bar = useRef<HTMLElement>(null);
+  const a = useAudio();
+  const fx = useSyncExternalStore(sound.watch, () => sound.prefs);
+  const effects = fx.muted ? 0 : fx.volume;
+  const inVoice = useVoice((v) => v.state !== 'off');
+  useEffect(() => {
+    ref.current?.showModal();
+    void listDevices();
+    return stopTest;
+  }, []);
+  const live = a.test === 'on' || a.test === 'recording';
+  useEffect(() => {
+    if (!live) return;
+    let id = 0;
+    let shown = 0;
+    const tick = () => {
+      shown = Math.max(testLevel(), shown * 0.9);
+      bar.current?.style.setProperty('--level', String(shown));
+      id = requestAnimationFrame(tick);
+    };
+    tick();
+    return () => cancelAnimationFrame(id);
+  }, [live]);
+  const pick = (value: string, list: { id: string; name: string }[], change: (id: string) => void, id: string) => (
+    <select id={id} value={list.some((d) => d.id === value) ? value : ''} onChange={(e) => change(e.target.value)}>
+      <option value="">Padrão do sistema</option>
+      {list.map((d) => <option key={d.id} value={d.id}>{d.name}</option>)}
+    </select>
+  );
+  return (
+    <dialog ref={ref} className="dialog audio" onClose={close} onClick={(e) => e.target === ref.current && ref.current.close()} aria-labelledby="audio-title">
+      <header className="panel-head">
+        <h2 id="audio-title">Áudio</h2>
+        <button type="button" className="icon-btn" onClick={() => ref.current?.close()} aria-label="Fechar"><Close /></button>
+      </header>
+      <section>
+        <label htmlFor="audio-mic">Microfone</label>
+        {pick(a.mic, a.mics, (mic) => setAudio({ mic }), 'audio-mic')}
+        {a.test === 'off' || a.test === 'starting' ? (
+          <button type="button" className="btn quiet" disabled={a.test === 'starting'} onClick={() => void startTest()}><Mic /> {a.test === 'starting' ? 'Abrindo…' : 'Testar microfone'}</button>
+        ) : (
+          <>
+            <div className="meter" role="img" aria-label="Volume captado pelo microfone"><i ref={bar} /></div>
+            <button type="button" className="btn quiet" disabled={a.test !== 'on'} onClick={() => void hearMyself()}>
+              {a.test === 'recording' ? 'Gravando, fale algo…' : a.test === 'playing' ? 'Tocando de volta…' : 'Gravar 3 segundos e ouvir'}
+            </button>
+          </>
+        )}
+        {a.problem && <p className="err" role="alert">{a.problem}</p>}
+        {!a.mics.length && a.test === 'off' && !a.problem && <small>Teste uma vez para o navegador mostrar a lista de aparelhos.</small>}
+        <label className="tick"><input type="checkbox" checked={a.clean} onChange={(e) => setAudio({ clean: e.target.checked })} /> Reduzir ruído e eco</label>
+      </section>
+      <section>
+        <label htmlFor="audio-out">Fone ou alto-falante</label>
+        {canRoute ? pick(a.out, a.outs, (out) => (setAudio({ out }), sound.sample()), 'audio-out') : <small>Este navegador usa sempre a saída escolhida no sistema.</small>}
+        <label className="slide">
+          Vozes
+          <input type="range" min="0" max="1" step="0.05" value={a.voices} style={fill(a.voices)} onChange={(e) => setAudio({ voices: +e.target.value })} />
+          <output>{percent(a.voices)}</output>
+        </label>
+        <label className="slide">
+          Sons do jogo
+          <input
+            type="range" min="0" max="1" step="0.05" value={effects} style={fill(effects)}
+            onChange={(e) => sound.set({ volume: +e.target.value, muted: false })} onPointerUp={() => sound.sample()} onKeyUp={() => sound.sample()}
+          />
+          <output>{percent(effects)}</output>
+        </label>
+        <div className="row">
+          <button type="button" className="btn quiet" onClick={() => sound.sample()}>Tocar um som</button>
+          <button type="button" className="btn quiet" onClick={() => sound.set({ muted: !fx.muted })}>{fx.muted ? 'Ligar sons do jogo' : 'Silenciar sons do jogo'}</button>
         </div>
-      )}
-    </span>
+      </section>
+      {inVoice && <button type="button" className="btn quiet" onClick={() => { leaveVoice(); ref.current?.close(); }}><HangUp /> Sair da voz</button>}
+    </dialog>
   );
 }
 

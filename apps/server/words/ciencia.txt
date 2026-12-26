@@ -1,46 +1,1031 @@
-Entropia|Num sistema isolado, nunca diminui sozinha
-Fóton|Partícula de luz sem massa
-Quark|Partícula de sabores estranhos, com nome tirado de Joyce
-Bóson|Família da partícula de Higgs
-Neutrino|Atravessa a Terra quase sem perceber
-Quasar|Núcleo galáctico que brilha de muito longe
-Pulsar|Farol cósmico descoberto por Jocelyn Bell
-Supernova|Morte espetacular de uma estrela
-Nebulosa|Berçário de estrelas, ou explicação confusa
-Parsec|Medida de distância que Han Solo usou como se fosse de tempo
-Perigeu|Ponto em que a Lua está mais perto de nós
-Sizígia|Alinhamento de três astros, e ótima palavra de forca
-Exoplaneta|Mundo que gira em torno de outro sol
-Schrödinger|Dono do gato mais incerto da física
-Heisenberg|Autor do princípio da incerteza e apelido de Walter White
-Maxwell|Quatro equações e um demônio
-Euler|Juntou e, i, π, 1 e 0 numa só identidade
-Gödel|Provou que há verdades sem prova
-Hipátia|Matemática de Alexandria morta por uma turba
-Feynman|Físico dos diagramas e dos bongôs
-Mendel|Monge das ervilhas
-Mitocôndria|Usina da célula, herdada da mãe
-Ribossomo|Fábrica de proteínas da célula
-Enzima|Catalisador biológico
-Telômero|Ponta do cromossomo que encurta com a idade
-Príon|Proteína malformada por trás da vaca louca
-Placebo|Funciona porque se acredita
-Sinapse|Onde um neurônio passa recado a outro
-Dopamina|Neurotransmissor cobiçado pelas notificações
-Serendipidade|Achar o que não se procurava, como Fleming
-Penicilina|O mofo que virou remédio
-Axioma|Verdade que dispensa demonstração
-Lema|Degrau de um teorema, ou frase de bandeira
-Corolário|Consequência que o teorema traz de brinde
-Assíntota|Reta que a curva persegue ao infinito
-Fractal|Repete a si mesmo em qualquer escala
-Primo|Só se divide por um e por si, ou vem ao almoço de família
-Hipotenusa|Maior lado do triângulo retângulo
-Abscissa|Primeira coordenada, a do eixo x
-Isótopo|Mesmo elemento, outra massa
-Titânio|Metal leve e forte dos implantes, com nome mitológico
-Mercúrio|Metal líquido, planeta veloz e mensageiro dos deuses
-Catalisador|Acelera a reação e sai ileso
-Paralaxe|Mudança aparente de posição que mede estrelas e anima páginas
-Osmose|Dizem que se aprende assim, dormindo sobre o livro
-Paradigma|O que Kuhn viu mudar nas revoluções científicas
+Entropia|Num sistema isolado, nunca diminui sozinha|2
+Fóton|Partícula de luz sem massa|1
+Quark|Partícula de seis sabores, nenhum comestível|2
+Bóson|Família da partícula de Higgs|2
+Neutrino|Atravessa a Terra quase sem perceber|2
+Quasar|Núcleo galáctico que brilha de muito longe|2
+Pulsar|Farol cósmico descoberto por Jocelyn Bell|2
+Supernova|Morte espetacular de uma estrela|1
+Nebulosa|Berçário de estrelas, ou explicação confusa|2
+Parsec|Distância que Han Solo usou como tempo|3
+Perigeu|Ponto em que a Lua está mais perto de nós|2
+Sizígia|Alinhamento de três astros, difícil na forca|3
+Exoplaneta|Mundo que gira em torno de outro sol|1
+Schrödinger|Dono do gato mais incerto da física|2
+Heisenberg|Dono da incerteza e apelido de Walter White|2
+Maxwell|Quatro equações e um demônio|3
+Euler|Juntou e, i, π, 1 e 0 numa só identidade|3
+Gödel|Provou que há verdades sem prova|3
+Hipátia|Matemática de Alexandria morta por uma turba|3
+Feynman|Físico dos diagramas e dos bongôs|3
+Mendel|Monge das ervilhas|2
+Mitocôndria|Usina da célula, herdada da mãe|1
+Ribossomo|Fábrica de proteínas da célula|2
+Enzima|Catalisador biológico|2
+Telômero|Ponta do cromossomo que encurta com a idade|2
+Príon|Proteína malformada por trás da vaca louca|3
+Placebo|Funciona porque se acredita|1
+Sinapse|Onde um neurônio passa recado a outro|2
+Dopamina|Neurotransmissor cobiçado pelas notificações|2
+Serendipidade|Achar o que não se procurava, como Fleming|2
+Penicilina|O mofo que virou remédio|1
+Axioma|Verdade que dispensa demonstração|2
+Lema|Degrau de um teorema, ou frase de bandeira|2
+Corolário|Consequência que o teorema traz de brinde|2
+Assíntota|Reta que a curva persegue ao infinito|3
+Fractal|Repete a si mesmo em qualquer escala|2
+Primo|Só se divide por um e por si, e é da família|2
+Hipotenusa|Maior lado do triângulo retângulo|1
+Abscissa|Primeira coordenada, a do eixo x|2
+Isótopo|Mesmo elemento, outra massa|2
+Titânio|Metal leve dos implantes, de nome mitológico|2
+Mercúrio|Metal líquido, planeta e deus mensageiro|1
+Catalisador|Acelera a reação e sai ileso|2
+Paralaxe|Mede estrelas e dá profundidade a sites|3
+Osmose|Jeito preguiçoso de aprender, dizem|2
+Paradigma|Muda nas revoluções científicas de Kuhn|2
+Aorta|A maior avenida do sangue|1
+Veia|Caminho de volta ao coração|1
+Baço|Órgão que recicla glóbulos vermelhos|2
+Rim|Filtro que trabalha em dupla|1
+Fêmur|O osso mais longo do corpo|1
+Tíbia|Osso da canela, e flauta romana|2
+Ulna|Nome atual do antigo cúbito|2
+Rádio|Osso do antebraço que Marie Curie descobriu|3
+Úmero|Osso que vai do ombro ao cotovelo|2
+Costela|Matéria-prima de Eva|1
+Crânio|Hamlet conversou com um|1
+Pele|O maior órgão do corpo|1
+Íris|Dá cor ao olho e nome a mensageira grega|2
+Retina|Tela onde o olho projeta o mundo|1
+Córnea|Janela transparente do olho|1
+Pupila|Abre no escuro, e também é aluna|1
+Ílio|Osso da bacia, e outro nome de Troia|3
+Ísquio|Osso em que a gente se senta|3
+Púbis|Osso na frente da bacia|2
+Sacro|Osso com nome de santo|2
+Cóccix|O que restou da nossa cauda|2
+Rótula|Nome antigo da patela|2
+Patela|Osso do joelho, para o ortopedista atual|2
+Tarso|Ossos do pé, ou terra natal de São Paulo|2
+Carpo|Os oito ossos do punho|2
+Falange|Osso do dedo, ou tropa de Alexandre|2
+Hálux|Dedão do pé, com pompa|3
+Timo|Glândula que encolhe depois da infância|3
+Fígado|Prometeu perdia o seu todo dia|1
+Bile|Líquido verde que ataca a gordura|2
+Útero|Primeira residência de todo mundo|1
+Ovário|Guarda óvulos e hormônios|1
+Óvulo|Célula à espera de um nadador|1
+Gene|Trecho de DNA com instruções|1
+Genoma|O código-fonte da espécie|2
+Alelo|Versão alternativa de um gene|2
+Códon|Três letras que valem um aminoácido|3
+Íntron|Trecho do RNA que fica na sala de edição|3
+Éxon|Trecho do gene que sobrevive ao corte|3
+DNA|Hélice dupla da herança (sigla)|1
+RNA|Mensageiro de fita única (sigla)|2
+ATP|Moeda de energia da célula (sigla)|3
+Núcleo|Sede do DNA na célula|1
+Célula|Robert Hooke a batizou ao olhar cortiça|1
+Neuro|Prefixo dos assuntos nervosos|1
+Axônio|Cabo de saída do neurônio|2
+Glia|Células que dão suporte aos neurônios|3
+Nervo|Fio que leva a dor até o cérebro|1
+Tendão|O de Aquiles era fatal|1
+Vírus|Só se reproduz na casa dos outros|1
+Fungo|Reino do cogumelo e da frieira|1
+Ameba|Muda de forma para andar|2
+Alga|Faz fotossíntese sem ser planta de jardim|2
+Germe|Micróbio na conversa do dia a dia|1
+Bacilo|Bactéria em forma de bastão|2
+Coco|Bactéria esférica, e fruta tropical|2
+Vacina|Deve o nome à vaca de Jenner|1
+Soro|Butantan o tira do sangue de cavalos|2
+Pus|Sinal amarelado de infecção|1
+Febre|O corpo aumentando o termostato|1
+Gripe|Volta todo inverno com roupa nova|1
+Asma|Aperta os brônquios e pede bombinha|1
+Sarna|Coceira causada por um ácaro|1
+Lepra|Nome antigo da hanseníase|1
+Cólera|Doença que John Snow achou no poço|2
+Tifo|Doença levada pelo piolho nas guerras|2
+Tétano|Medo de quem pisa em prego|1
+Raiva|Pasteur a venceu num menino mordido|1
+Peste|Matou um terço da Europa medieval|1
+Ebola|Vírus com nome de rio congolês|2
+Zika|Vírus com nome de floresta em Uganda|2
+Dengue|Presente do Aedes|1
+Caxumba|Incha as bochechas de quem não se vacinou|1
+Sífilis|Mal que a penicilina tornou curável|2
+Escorbuto|Marujo sem laranja pegava|2
+Anemia|Falta ferro no sangue|1
+Cárie|Buraco que sustenta o dentista|1
+Edema|Inchaço no prontuário|2
+Trauma|Lesão no corpo ou na alma|1
+Cisto|Bolsinha que preocupa no exame|2
+Tumor|Crescimento que pode ser benigno|1
+Câncer|Doença, signo e trópico|1
+Pólipo|Achado comum na colonoscopia|2
+Úlcera|Dois australianos culparam uma bactéria|2
+Coma|Sono de que o médico tenta acordar|1
+Dreno|Tubo que o cirurgião deixa no paciente|1
+Sonda|Entra no paciente ou sai para Marte|1
+Bisturi|Caneta afiada do cirurgião|1
+Estetoscópio|Laennec o criou para não encostar o ouvido|1
+Gaze|Tecido que não pode ficar na cirurgia|1
+Gesso|Sulfato de cálcio que ganha autógrafos|1
+Sutura|Costura de médico|1
+Laudo|Texto final do radiologista|1
+Biópsia|Um pedacinho vai para o microscópio|1
+Autópsia|Exame que o paciente não acompanha|1
+Raio X|Radiografia que Röntgen fez da mulher|1
+Tomógrafo|Fatia o paciente sem cortar|2
+Dose|Faz o remédio virar veneno, para Paracelso|2
+Droga|Remédio, para o farmacólogo|2
+Ópio|Seiva da papoula que gera a morfina|1
+Morfina|Analgésico com nome do deus dos sonhos|2
+Quinina|Remédio da malária que amarga a tônica|2
+Insulina|Chave que abre a célula para o açúcar|1
+Cortisol|Hormônio do estresse|2
+Tiroxina|Hormônio da tireoide|3
+Histamina|Culpada pelo espirro alérgico|2
+Serotonina|Mensageira química do humor|2
+Melatonina|Hormônio que avisa que anoiteceu|2
+Adrenalina|Hormônio do susto e do salto|1
+Ocitocina|Hormônio do abraço e do parto|2
+Endorfina|Recompensa química de quem corre|2
+Hormônio|Mensageiro que viaja pelo sangue|1
+Tireoide|Borboleta no pescoço|2
+Hipófise|Glândula do tamanho de ervilha que manda|2
+Pâncreas|Fabrica insulina atrás do estômago|1
+Esôfago|Corredor entre a garganta e o estômago|1
+Faringe|Cruzamento do ar com a comida|2
+Laringe|Casa das cordas vocais|2
+Traqueia|Tubo de anéis que leva ar|1
+Brônquio|Galho da árvore respiratória|2
+Alvéolo|Saquinho onde o sangue pega oxigênio|2
+Pulmão|O esquerdo é menor para caber o coração|1
+Diafragma|Músculo do soluço|1
+Cérebro|Gasta um quinto da nossa energia|1
+Cerebelo|Pequeno responsável pelo equilíbrio|2
+Amígdala|Amêndoa do medo no cérebro|2
+Hipocampo|Cavalo-marinho da memória|2
+Tálamo|Central de triagem dos sentidos|3
+Córtex|Casca pensante|2
+Medula|Tutano, no hospital|2
+Vértebra|Peça da coluna|1
+Atlas|Primeira vértebra, que segura a cabeça|2
+Áxis|Segunda vértebra, pivô do pescoço|3
+Estribo|Menor osso do corpo, dentro do ouvido|2
+Bigorna|Osso do ouvido e mesa do ferreiro|2
+Cóclea|Caracol que ouve|3
+Tímpano|Tambor do ouvido|1
+Clavícula|Osso que a mochila machuca|1
+Escápula|A antiga omoplata|2
+Omoplata|Nome antigo da escápula|2
+Esterno|Osso no meio do peito|2
+Mandíbula|Único osso móvel do rosto|1
+Molar|Dente triturador|1
+Dentina|Fica sob o esmalte|2
+Esmalte|Substância mais dura do corpo|1
+Siso|Dente que nasce com o juízo|1
+Bíceps|Músculo de duas cabeças|1
+Tríceps|Músculo de três cabeças atrás do braço|1
+Deltoide|Músculo do ombro em forma de triângulo|2
+Glúteo|O máximo deles serve para sentar|1
+Trapézio|Quadrilátero, músculo e número de circo|1
+Sóleo|Músculo da panturrilha, sob os gêmeos|3
+Artéria|Leva o sangue para fora do coração|1
+Capilar|Vaso fino como um fio de cabelo|1
+Átrio|Sala de entrada do coração|2
+Plasma|Parte líquida do sangue ou quarto estado|2
+Hemácia|Glóbulo vermelho|1
+Plaqueta|Tampa o vazamento de sangue|1
+Leucócito|Soldado de branco no sangue|2
+Linfa|Líquido que os gânglios filtram|2
+Sangue|Tem tipo, banco e doador|1
+Suor|Ar-condicionado do corpo|1
+Saliva|Começa a digestão antes do estômago|1
+Lágrima|Lubrificante emotivo|1
+Urina|O rim produz, a bexiga guarda|1
+Ureter|Cano que liga o rim à bexiga|2
+Uretra|Última saída da bexiga|2
+Bexiga|Reservatório que aperta na viagem|1
+Cólon|Parte comprida do intestino grosso|2
+Íleo|Trecho final do intestino delgado|3
+Jejuno|Meio do intestino, quase sempre vazio|3
+Duodeno|Doze dedos de intestino|2
+Apêndice|Sobra do intestino, ou fim de livro|1
+Reto|Trecho final do intestino, ou ângulo|1
+Ceco|Fundo de saco do intestino grosso|3
+Nariz|O nosso distingue milhares de cheiros|1
+Narina|Uma das duas entradas de ar|1
+Olho|Tem ponto cego de fábrica|1
+Ouvido|Também cuida do equilíbrio|1
+Osso|O bebê tem mais de duzentos e setenta|1
+Tato|Sentido que mora na pele|1
+Olfato|Sentido que traz lembranças|1
+Visão|Sentido que usa cones e bastonetes|1
+Audição|Vai de vinte a vinte mil hertz|1
+Paladar|Doce, salgado, azedo, amargo e umami|1
+Pelo|Arrepia graças a um músculo mínimo|1
+Unha|Placa de queratina no dedo|1
+Queratina|Proteína do cabelo e do chifre|1
+Colágeno|Proteína mais abundante do corpo|1
+Melanina|Pigmento que protege do sol|1
+Derme|Camada da pele onde a tatuagem fica|2
+Epiderme|Camada externa que se renova todo mês|1
+Tecido|Reunião de células, ou peça do alfaiate|1
+Músculo|O cardíaco nunca tira férias|1
+Coração|Bomba de quatro câmaras|1
+Umbigo|Cicatriz que todo mundo tem|1
+Átomo|Indivisível, até Rutherford dividir|2
+Íon|Átomo que perdeu ou ganhou elétron|1
+Ânion|Íon de carga negativa|2
+Cátion|Íon de carga positiva|2
+Elétron|Partícula que J. J. Thomson descobriu|1
+Próton|Define o número atômico|2
+Nêutron|Partícula sem carga que Chadwick achou|1
+Múon|Primo pesado do elétron|3
+Glúon|Cola que prende os quarks|3
+Méson|Partícula de um quark e um antiquark|3
+Píon|Méson descoberto com ajuda de César Lattes|3
+Lattes|Físico do méson que virou currículo|2
+Hádron|Partícula que dá nome ao colisor do CERN|3
+Lépton|Família do elétron e do neutrino|3
+Férmion|Partícula que não divide o mesmo estado|3
+Pósitron|O elétron do avesso|3
+Molécula|Átomos de mãos dadas|1
+Mol|Dúzia do químico, com 23 zeros|2
+Ácido|pH abaixo de sete|1
+Base|Neutraliza o ácido e sustenta o prédio|1
+Sal|Produto de ácido com base|1
+Óxido|Composto de dois elementos, um é oxigênio|2
+Éter|Anestésico antigo e meio que a luz dispensa|2
+Éster|Dá o cheiro artificial de fruta|3
+Etanol|Álcool do carro e do brinde|1
+Metanol|Álcool que cega|2
+Metano|Gás do pântano e do arroto bovino|2
+Etano|Hidrocarboneto de dois carbonos|3
+Butano|Gás do isqueiro|1
+Propano|Três carbonos no botijão|2
+Octano|Oito carbonos na gasolina|2
+Etileno|Gás que amadurece a banana|2
+Benzeno|Anel que Kekulé viu em sonho|3
+Fenol|Antisséptico que Lister levou à cirurgia|3
+Aldeído|Função química do cheiro de baunilha|3
+Cetona|Função química do removedor de esmalte|3
+Acetona|Tira o esmalte da unha|1
+Amina|Cheiro de peixe na química orgânica|3
+Amida|Função que une os aminoácidos|3
+Ureia|Wöhler a fez sem precisar de rim|3
+Glicose|Açúcar que circula no sangue|1
+Frutose|Açúcar do mel e da maçã|1
+Lactose|Açúcar que nem todo adulto digere|1
+Amido|Reserva de energia da batata|2
+Lipídio|Gordura em linguagem de laboratório|2
+Proteína|Cadeia de aminoácidos dobrada|1
+Glúten|Rede de proteínas que estica a massa|1
+Polímero|Cadeia de unidades repetidas, como o náilon|2
+Náilon|Fibra que virou meia em 1940|2
+Teflon|Descoberto por acaso, não gruda|1
+Baquelite|Plástico pioneiro dos telefones pretos|2
+Látex|Sangue branco da seringueira|1
+Ferro|Metal que dá cor ao sangue|1
+Cobre|Metal que esverdeia estátuas|1
+Zinco|Galvaniza o telhado|2
+Níquel|Metal da moeda e da alergia a brinco|2
+Cromo|Brilho do para-choque antigo|2
+Cobalto|Azul dos vidros e das baterias|2
+Prata|Melhor condutor de eletricidade|2
+Ouro|Metal que não enferruja nem sai de moda|1
+Estanho|Metal que faz bronze com o cobre|2
+Chumbo|Metal dos encanamentos romanos|1
+Platina|Metal que os espanhóis viam como praga|2
+Urânio|Elemento batizado por causa de um planeta|2
+Tório|Elemento com nome do deus do trovão|3
+Rênio|Metal raro que homenageia o rio Reno|3
+Ósmio|Elemento natural mais denso|3
+Irídio|Pista do meteoro que matou dinossauros|3
+Índio|Metal macio das telas de toque|3
+Gálio|Metal que derrete na mão|3
+Silício|Areia que virou vale na Califórnia|1
+Boro|Elemento do vidro que vai ao forno|3
+Carbono|Diamante e grafite|1
+Grafite|Carbono de escrever e de desenhar no muro|1
+Grafeno|Folha de carbono com um átomo de altura|2
+Diamante|Vem do grego para invencível|2
+Enxofre|Cheiro clássico do inferno|1
+Fósforo|Achado na urina por um alquimista|2
+Fosfato|Sal do refrigerante e do adubo|2
+Cloro|Cheiro de piscina|1
+Flúor|Elemento da pasta de dente|1
+Bromo|Único não metal líquido|3
+Iodo|Vai no sal para evitar o bócio|1
+Astato|Halogênio raríssimo e radioativo|3
+Hélio|Descoberto no Sol antes da Terra|2
+Neônio|Letreiro luminoso de Las Vegas|2
+Neon|Gás que acende o letreiro do bar|1
+Argônio|Gás nobre com nome de preguiçoso|3
+Xenônio|Gás nobre do farol, estranho em grego|3
+Radônio|Gás radioativo que sobe do porão|3
+Criptônio|Gás nobre que lembra Superman|2
+Oxigênio|Sai da fotossíntese e entra no pulmão|1
+Ozônio|Escudo contra ultravioleta|1
+Hidrogênio|O mais simples dos elementos|1
+Nitrogênio|Quatro quintos do ar|1
+Nitrato|Sal do deserto chileno que deu guerra|2
+Amônia|Fritz Haber a tirou do ar|3
+Lítio|Metal da bateria e do Nirvana|2
+Sódio|Metal que explode na água e salga no prato|1
+Potássio|Símbolo K, fama de banana|1
+Cálcio|Metal do osso e do leite|1
+Magnésio|Queima com luz branca e forte|2
+Bário|Contraste do raio X do estômago|3
+Berílio|Metal leve da esmeralda|3
+Césio|Marca os segundos no relógio atômico|2
+Rubídio|Metal alcalino batizado pelo vermelho|3
+Estrôncio|Vermelho dos fogos de artifício|3
+Alumínio|Já valeu mais que ouro, hoje é latinha|1
+Bismuto|Metal de cristais em arco-íris|3
+Arsênio|Veneno preferido de Madame Bovary|2
+Cianeto|Veneno que cheira a amêndoas|2
+Tungstênio|Filamento da lâmpada antiga|2
+Vanádio|Elemento de nome de deusa nórdica|3
+Nióbio|Metal raro que o Brasil tem de sobra|1
+Tântalo|Metal de celular, castigado no mito|3
+Paládio|Metal caro do catalisador do carro|3
+Polônio|Elemento batizado em honra à pátria de Curie|2
+Plutônio|Combustível do DeLorean|2
+Einstênio|Elemento que homenageia o pai de E=mc²|3
+Radioisótopo|Traçador que brilha no exame|3
+Liga|Bronze ou aço, para o metalúrgico|2
+Aço|Ferro com pitada de carbono|1
+Bronze|Liga que deu nome a uma idade|1
+Latão|Liga dos instrumentos de sopro|2
+Amálgama|Liga de mercúrio no dente antigo|2
+Ferrugem|Óxido que come o portão|1
+Alquimia|Mãe da química, atrás de ouro|1
+Alambique|Destila cachaça desde os árabes|1
+Destilação|Separa pelo ponto de ebulição|1
+Solvente|Água é o universal|1
+Soluto|Some dentro da água|2
+Solução|Sal dissolvido ou fim do problema|1
+Mistura|Homogênea ou heterogênea|1
+Coloide|Nem solução nem suspensão, como a maionese|3
+Emulsão|Óleo e água em trégua|2
+Aerossol|Partículas suspensas no ar|2
+Fusão|Do sólido ao líquido, ou energia do Sol|1
+Fissão|Rachou o núcleo e mudou a guerra|2
+Ebulição|Cem graus ao nível do mar|1
+Sublimação|Naftalina pula o líquido|2
+Combustão|Reação que precisa de oxigênio|1
+Lavoisier|Nada se perde, exceto a cabeça dele|2
+Dalton|Via o mundo em átomos e em poucas cores|3
+Mendeleev|Deixou lacunas na tabela e acertou|2
+Avogadro|Conde do número de seis e 23 zeros|3
+Pauling|Dois Nobéis e muita vitamina C|3
+Nobel|Inventou a dinamite e o prêmio|1
+Boyle|Aperta o gás, o volume cai|3
+Kelvin|Escala em que zero é zero mesmo|2
+Celsius|Sueco que pôs cem graus entre gelo e vapor|2
+Joule|Unidade de energia com nome de cervejeiro|2
+Watt|Unidade de potência do pai do vapor|2
+Volt|Unidade em homenagem ao dono da pilha|2
+Volta|Italiano que inventou a pilha|2
+Ampère|Corrente elétrica com sotaque francês|2
+Ohm|Resistência de um alemão|2
+Newton|Maçã, prisma e três leis|1
+Pascal|Pressão, triângulo e linguagem|2
+Hertz|Ciclos por segundo|2
+Tesla|Sérvio da corrente alternada|2
+Farad|Unidade de capacitância|3
+Faraday|Autor da gaiola que barra raios|2
+Coulomb|Unidade de carga elétrica|3
+Weber|Unidade de fluxo magnético|3
+Henry|Unidade de indutância|3
+Bel|Unidade que quase só se usa dividida por dez|3
+Decibel|Mede o barulho do vizinho|1
+Bar|Unidade de pressão que serve chope|2
+Lux|Mede luz e dá nome a sabonete|2
+Lúmen|O que olhar na caixa da lâmpada|2
+Candela|Intensidade de uma vela, em unidade oficial|3
+Mach|Número que mede avião supersônico|2
+Erg|Unidade de energia do sistema antigo|3
+Dina|Força do sistema CGS|3
+Metro|Já foi uma barra de platina em Paris|1
+Grama|Mil vezes menor que o quilo|1
+Quilo|Perdeu o padrão metálico em 2019|1
+Litro|Decímetro cúbico|1
+Légua|Uns seis quilômetros, para o tropeiro|2
+Milha|Um quilômetro e seiscentos|1
+Jarda|Três pés, no futebol americano|2
+Polegada|Medida da tela|1
+Braça|Medida de profundidade do velho marinheiro|2
+Quilate|Pureza do ouro ou peso do diamante|1
+Nano|Prefixo do bilionésimo|1
+Micro|Prefixo do milionésimo|1
+Mega|Prefixo do milhão, e loteria|1
+Giga|Prefixo do bilhão|1
+Tera|Prefixo do trilhão|1
+Peta|Prefixo de quinze zeros, ou mentira|2
+Pico|Prefixo do trilionésimo, ou cume|2
+Sol|Estrela que faz 99% do peso da vizinhança|1
+Lua|Afasta-se de nós quase 4 cm por ano|1
+Terra|Terceira pedra a partir do Sol|1
+Marte|Planeta dos robôs aposentados|1
+Vênus|Seu dia dura mais que o ano|2
+Júpiter|Gigante da Grande Mancha Vermelha|1
+Saturno|Boiaria na água, com anéis e tudo|1
+Urano|William Herschel o achou no quintal|2
+Netuno|Achado primeiro na conta, depois no céu|2
+Plutão|Rebaixado em 2006|1
+Ceres|Planeta anão no cinturão de asteroides|3
+Éris|Discórdia que rebaixou Plutão|3
+Io|Lua de Júpiter cheia de vulcões|3
+Europa|Lua gelada com oceano por baixo|2
+Titã|Lua de Saturno com lagos de metano|2
+Calisto|Lua de Júpiter e ninfa de Ártemis|3
+Ganimedes|Maior lua do Sistema Solar|3
+Encélado|Lua de Saturno que esguicha gelo|3
+Tritão|Lua de Netuno que orbita na contramão|3
+Fobos|Lua de Marte, medo em grego|3
+Deimos|Lua menor de Marte|3
+Caronte|Lua de Plutão com nome de barqueiro|3
+Miranda|Lua de Urano saída de Shakespeare|3
+Sírio|Estrela mais brilhante do céu noturno|2
+Vega|Estrela que chamou Jodie Foster em Contato|3
+Antares|Coração vermelho do Escorpião|3
+Rigel|Estrela azul no pé de Órion|3
+Polar|Estrela que aponta o norte|1
+Órion|Caçador do céu, dono das Três Marias|2
+Touro|Constelação que abriga as Plêiades|2
+Lira|Constelação de Vega|3
+Cruzeiro|Constelação da nossa bandeira|1
+Plêiades|As sete irmãs do céu|2
+Andrômeda|Galáxia que vai colidir com a nossa|2
+Galáxia|Bilhões de estrelas em torno de um buraco|1
+Astro|Corpo celeste, ou famoso|1
+Órbita|Caminho sem fim em volta de um astro|1
+Elipse|Kepler a pôs no lugar do círculo|2
+Cometa|Bola de gelo sujo com cauda|1
+Halley|Volta a cada 76 anos|1
+Meteoro|Estrela cadente, para o astrônomo|1
+Meteorito|O Bendegó sobreviveu ao incêndio do museu|2
+Bólido|Meteoro que explode em luz|3
+Asteroide|Pedra que mora entre Marte e Júpiter|1
+Cratera|Cicatriz na cara da Lua|1
+Eclipse|Lua no meio do caminho|1
+Umbra|Parte mais escura da sombra|3
+Penumbra|Quase sombra do eclipse|2
+Coroa|Halo do Sol que o eclipse revela|2
+Fotosfera|Superfície visível do Sol|3
+Aurora|Vento solar dançando no polo|2
+Zênite|Ponto do céu acima da sua cabeça|2
+Nadir|Ponto do céu debaixo dos seus pés|3
+Apogeu|A Lua no ponto mais distante|2
+Afélio|Terra mais longe do Sol, em julho|3
+Periélio|Terra mais perto do Sol, em janeiro|3
+Azimute|Ângulo medido no horizonte a partir do norte|3
+Magnitude|Quanto menor, mais brilha a estrela|2
+Astrolábio|GPS do navegador medieval|2
+Sextante|Media a altura do Sol a bordo|2
+Luneta|Galileu apontou a sua para Júpiter|1
+Telescópio|Olho gigante no topo da montanha|1
+Hubble|Viu que o universo se expande|2
+Webb|Telescópio de espelhos dourados|3
+Kepler|Três leis para os planetas|2
+Galileu|Para ele, no entanto, ela se movia|2
+Copérnico|Tirou a Terra do centro|2
+Ptolomeu|Punha a Terra no centro de tudo|2
+Tycho|Astrônomo dinamarquês de nariz postiço|3
+Sagan|Somos poeira de estrelas, dizia|2
+Hawking|Uma breve história do tempo é dele|2
+Penrose|Escada impossível e buracos negros|3
+Einstein|Deus não joga dados, dizia|1
+Bohr|Pôs os elétrons em degraus|3
+Planck|Pai do quantum|3
+Quantum|Pacotinho mínimo de energia|2
+Fermi|Perguntou onde está todo mundo|3
+Dirac|Previu a antimatéria na equação|3
+Pauli|Princípio de exclusão, sem expulsar ninguém|3
+Born|Deu probabilidade à onda quântica|3
+Curie|Sobrenome com Nobel de física e de química|2
+Röntgen|Descobriu o raio X|3
+Rutherford|Viu partículas ricochetearem no ouro|3
+Higgs|O bóson demorou 48 anos para lhe dar razão|2
+CERN|Lá nasceu a web e colidem prótons (sigla)|2
+NASA|Levou o homem à Lua (sigla)|1
+ITA|Escola de engenheiros em São José (sigla)|2
+INPE|Vigia a Amazônia do espaço (sigla)|2
+Apollo|Programa que chegou à Lua|1
+Sputnik|Bipe soviético que assustou o mundo|2
+Laika|Primeira terráquea em órbita|2
+Gagarin|Viu que a Terra é azul|2
+Armstrong|Um pequeno passo dele|1
+Aldrin|Segundo a pisar na Lua|3
+Tereshkova|Primeira mulher no espaço|3
+Voyager|Sonda com disco de ouro na bagagem|2
+Rover|Jipe que passeia em Marte|2
+Foguete|Newton explica: empurra para baixo e sobe|1
+Satélite|Natural como a Lua ou artificial como o GPS|1
+Cosmos|Série de Sagan, universo em grego|2
+Universo|Nasceu há 13,8 bilhões de anos|1
+Big Bang|Começou como apelido de deboche|2
+Vácuo|Nele ninguém ouve seu grito|1
+Espaço|A fronteira final|1
+Tempo|Passa mais devagar para quem corre muito|2
+Gravidade|A mais fraca das forças, e ninguém escapa|1
+Massa|Não muda na Lua, ao contrário do peso|2
+Peso|Muda na Lua, ao contrário da massa|1
+Força|Massa vezes aceleração|1
+Inércia|Primeira lei de Newton e da segunda-feira|1
+Atrito|Sem ele ninguém andaria|1
+Torque|Força que gira, aliada da chave de roda|2
+Impulso|Força vezes tempo, ou compra no caixa|2
+Empuxo|Força que fez Arquimedes sair pelado|2
+Arquimedes|Gritou eureca no banho|1
+Eureca|Grito de banheira|1
+Alavanca|Com ela Arquimedes moveria o mundo|1
+Roldana|Divide o esforço de puxar o balde|2
+Pêndulo|Vai e vem do relógio de Foucault|1
+Mola|Obedece à lei de Hooke|1
+Onda|Leva energia sem levar matéria|2
+Crista|Ponto alto da onda|2
+Vale|Ponto baixo da onda|2
+Som|Viaja mais rápido na água que no ar|1
+Eco|Som que bate e volta|1
+Timbre|Diferencia a flauta do violino|1
+Luz|Onda e partícula, conforme a pergunta|1
+Laser|Luz disciplinada, do ponteiro à cirurgia|1
+Prisma|Quebra a luz branca em sete cores|1
+Lente|Convergente ou divergente|1
+Espelho|Devolve a imagem invertida|1
+Refração|Entorta o canudo no copo|1
+Reflexão|Ângulo que volta igual ao que chegou|2
+Difração|Onda que contorna o obstáculo|3
+Miopia|Só vê bem de perto|1
+Óptica|Parte da física que estuda a luz|1
+Espectro|Do vermelho ao violeta, ou fantasma|2
+Fluido|Líquido ou gás, para o físico|2
+Gás|Ocupa todo o espaço que lhe dão|1
+Sólido|Tem forma própria|1
+Líquido|Tem volume próprio, mas não forma|1
+Calor|Vai sempre do quente para o frio|1
+Frio|Para o físico, só ausência de calor|1
+Entalpia|Letra H da termodinâmica|3
+Carnot|Francês da máquina térmica ideal|3
+Doppler|Explica a sirene que muda de tom|2
+Pilha|Ideia que Volta tirou de uma rã|2
+Ânodo|Eletrodo onde ocorre a oxidação|3
+Cátodo|Eletrodo onde ocorre a redução|3
+Diodo|Só deixa a corrente ir num sentido|3
+LED|Diodo que ilumina (sigla)|1
+Ímã|Dois polos inseparáveis|1
+Magneto|Gera faísca no motor e brigava com Xavier|2
+Bússola|Aponta para o norte, quase|1
+Spin|Giro quântico que não gira de fato|3
+Fóssil|Morto que conta a evolução|1
+Dínamo|Transforma pedalada em luz|2
+Motor|Transforma energia em movimento|1
+Reator|Onde se domestica a fissão|2
+Radar|Palíndromo que multa|1
+Sonar|Morcego de submarino|2
+Curto|Circuito que derruba o disjuntor|1
+Fio|Condutor encapado|1
+Polo|Extremo do ímã ou do planeta|1
+Zero|Invenção indiana que não vale nada|1
+Um|Neutro na multiplicação|1
+Dois|O único par entre os primos|1
+Sete|Primo dos dias da semana|2
+Nove|Prova real de quem não tem calculadora|2
+Dez|Base do nosso sistema numérico|1
+Onze|Primeiro primo de dois algarismos|1
+Mil|Dez ao cubo|1
+Milhão|Dez elevado a seis|1
+Bilhão|Nove zeros no Brasil, doze em Portugal|1
+Googol|Um seguido de cem zeros, quase buscador|3
+Pi|Irracional e celebrado em 14 de março|1
+Fi|Letra da proporção áurea|3
+Áurea|Proporção divina, ou princesa da lei|2
+Número|Pitágoras via um em tudo|2
+Par|Assim é a soma de dois ímpares|1
+Ímpar|Sobra um quando se divide por dois|1
+Soma|Resultado de adição, e droga de Huxley|1
+Adição|Operação do mais|1
+Subtração|Operação do menos, ou furto elegante|1
+Produto|Resultado da multiplicação|1
+Divisão|Operação que o zero proíbe|1
+Resto|O que sobra da divisão|1
+Quociente|Resultado da divisão, o Q do QI|1
+Fração|Pedaço com numerador e denominador|1
+Razão|Divisão entre grandezas, e o oposto da emoção|2
+Raiz|Quadrada na conta, subterrânea na planta|1
+Cubo|Três dimensões iguais, sucesso de Rubik|1
+Cone|Chapéu de bruxa, para o geômetra|1
+Esfera|Forma preferida da bolha de sabão|1
+Cilindro|Lata de óleo, para o geômetra|1
+Pirâmide|Um terço do prisma, em volume|2
+Tetraedro|Quatro faces, o dado da adaga no RPG|2
+Octaedro|Dado de oito faces|2
+Dodecaedro|Doze pentágonos, cosmo de Platão|3
+Icosaedro|Dado de vinte faces do RPG|3
+Polígono|Figura fechada de lados retos|1
+Triângulo|Seus ângulos somam 180 graus|1
+Quadrado|Lados iguais, ou pessoa careta|1
+Losango|Forma do amarelo na bandeira|1
+Rombo|Losango, ou prejuízo no caixa|2
+Trapezoide|Osso do punho com forma de geometria|3
+Pentágono|Cinco lados, e QG militar americano|1
+Hexágono|Forma preferida da abelha|1
+Octógono|Placa de pare e ringue de MMA|1
+Círculo|Vicioso, ou de área πr²|1
+Raio|Metade do diâmetro|1
+Diâmetro|Duas vezes o raio|1
+Corda|Liga dois pontos da circunferência|2
+Arco|Pedaço da circunferência|1
+Tangente|Toca a curva num só ponto|2
+Secante|Corta o círculo em dois pontos|2
+Seno|Cateto oposto sobre hipotenusa|2
+Cosseno|Cateto adjacente sobre hipotenusa|2
+Cateto|Lado que forma o ângulo reto|1
+Ângulo|Agudo, reto ou obtuso|1
+Grau|Um de 360 da volta completa|1
+Radiano|Ângulo cujo arco mede um raio|3
+Vértice|Encontro de duas arestas|1
+Aresta|Encontro de faces que convém aparar|2
+Área|Grandeza que se mede em hectares|1
+Volume|Espaço ocupado, ou botão do som|1
+Plano|Duas dimensões, ou estratégia|1
+Ponto|Não tem dimensão, para Euclides|1
+Reta|Caminho mais curto na geometria plana|1
+Eixo|Linha em torno da qual tudo gira|1
+Vetor|Tem módulo, direção e sentido|2
+Tensor|Vetor turbinado, que deu nome a biblioteca|3
+Matriz|Linhas e colunas de Neo|2
+Escalar|Grandeza sem direção, ou subir a montanha|2
+Sigma|Letra do somatório|2
+Delta|Letra grega da variação|2
+Beta|Partícula que é elétron veloz|2
+Alfa|Partícula que é núcleo de hélio|2
+Gama|Raio que fez Bruce Banner ficar verde|2
+Lambda|Comprimento de onda em grego|3
+Ômega|Letra da resistência elétrica|2
+Teta|Letra comum para ângulos|2
+Épsilon|Tão pequeno quanto se queira|3
+Limite|O cálculo chega perto dele sem tocar|2
+Derivada|Taxa de variação do instante|2
+Integral|Área sob a curva, ou pão com fibras|2
+Cálculo|Briga de Newton e Leibniz, ou pedra no rim|2
+Leibniz|Rival de Newton no cálculo|3
+Função|Para cada x, um único y|2
+Variável|Letra que espera um valor|1
+Incógnita|Fica isolada quando se resolve a equação|1
+Equação|Igualdade com um mistério dentro|1
+Fórmula|Bhaskara decorada na escola|1
+Bhaskara|Só o Brasil dá a ele a do segundo grau|1
+Parábola|Curva da bola, ou história de Jesus|1
+Hipérbole|Curva de dois ramos, ou exagero|2
+Logaritmo|Expoente que Napier domesticou|2
+Expoente|Número pequeno que manda no grande|2
+Potência|Base elevada, ou país temido|1
+Fatorial|Ponto de exclamação da matemática|2
+Conjunto|Cantor os colecionou até o infinito|2
+Cantor|Matemático de infinitos, sem precisar de voz|3
+Grupo|Estrutura algébrica de Galois|3
+Galois|Escreveu álgebra na véspera do duelo|3
+Álgebra|Palavra árabe que deu letras às contas|2
+Geometria|Sem ela não se entrava na Academia|2
+Aritmética|Contas de quem aprende a contar|1
+Teorema|Verdade com demonstração|1
+Prova|O que o matemático exige e o aluno teme|1
+Lógica|Ciência que Aristóteles organizou|1
+Gauss|Somou de 1 a 100 ainda menino|3
+Fermat|Não coube na margem dele|3
+Euclides|Geômetra xará do autor de Os Sertões|2
+Pitágoras|Quadrado dos catetos e nada de favas|1
+Tales|De Mileto, mediu a pirâmide pela sombra|2
+Riemann|Hipótese que vale um milhão de dólares|3
+Hilbert|Hotel infinito e 23 problemas|3
+Fibonacci|Contou coelhos e achou uma sequência|2
+Noether|Ligou simetria a conservação|3
+Ramanujan|Gênio indiano do táxi 1729|3
+Turing|Quebrou o Enigma e propôs um teste|2
+Lovelace|Condessa do primeiro algoritmo|3
+Boole|Só aceita verdadeiro ou falso|3
+Napier|Inventor dos logaritmos|3
+Laplace|Dispensou Deus da hipótese, dizem|3
+Fourier|Decompõe qualquer sinal em ondas|3
+Nash|Mente brilhante dos jogos|2
+Bayes|Reverendo que atualiza probabilidades|3
+Média|Some tudo e divida|1
+Moda|Valor mais frequente, e o da passarela|2
+Mediana|Divide a distribuição em duas metades|2
+Desvio|Padrão na estatística, suspeito no caixa|2
+Amostra|Pedaço da população que vai à pesquisa|1
+Dado|Informação ou cubo de sorte|1
+Acaso|Deus de quem joga dados|2
+Caos|Borboleta que bate asa e muda o tempo|2
+Teoria|Muito mais do que um palpite, na ciência|1
+Hipótese|Palpite que aceita ser testado|1
+Tese|Quatro anos e uma banca|1
+Lei|Descreve o que sempre acontece|1
+Método|Francis Bacon e Descartes tinham o seu|2
+Empírico|Conhecimento que vem da observação|2
+Dedução|Do geral ao particular, à moda de Holmes|2
+Indução|Do particular ao geral|2
+Navalha|A de Ockham corta explicações demais|2
+Ockham|Guilherme que preferia o mais simples|3
+Popper|Ciência tem de poder ser refutada|3
+Kuhn|Trocou o paradigma da ciência|3
+Bacon|Filósofo do método, delícia no prato|2
+Descartes|Pensava, logo existia|1
+Darwin|Voltou do Beagle com uma ideia perigosa|1
+Beagle|Navio de Darwin, cão do Snoopy|2
+Wallace|Chegou à seleção natural junto com Darwin|3
+Lamarck|Esticou o pescoço da girafa|2
+Lineu|Deu nome e sobrenome aos seres vivos|2
+Pasteur|Fervura do leite leva seu nome|1
+Koch|Bacilo da tuberculose é dele|3
+Jenner|Tirou da vaca a primeira vacina|3
+Sabin|Vacina em gotinhas|2
+Salk|Vacina injetável da pólio, sem patente|3
+Fleming|Desleixo de laboratório que deu Nobel|2
+Lister|Cirurgião que inspirou nome de enxaguante|3
+Semmelweis|Médico que implorou por mãos lavadas|3
+Snow|Tirou a alavanca da bomba e parou a cólera|3
+Harvey|Provou que o sangue circula|3
+Vesálio|Abriu corpos e corrigiu Galeno|3
+Galeno|Médico dos gladiadores|3
+Hipócrates|Juramento de todo médico|1
+Avicena|Médico persa lido por séculos na Europa|3
+Freud|Às vezes um charuto é só um charuto|1
+Pavlov|Tocava a sineta e o cão babava|1
+Skinner|Behaviorista da caixa, diretor em Springfield|3
+Piaget|Observou os filhos para explicar crianças|2
+Jung|Arquétipos e inconsciente coletivo|2
+Watson|Dupla de Crick ou de Holmes|2
+Crick|Parceiro de Watson na hélice|3
+Franklin|A foto 51 era dela, ou a pipa era dele|2
+Goodall|Batizou chimpanzés em Gombe|3
+Oswaldo|Cruz que enfrentou a Revolta da Vacina|1
+Chagas|Descobriu doença, parasita e vetor|2
+Vital Brazil|Pai do soro contra picada de cobra|2
+Nise|Psiquiatra que trocou choque por pincel|3
+Schenberg|Físico recifense que também criticava arte|3
+Vida|A ciência ainda procura outra fora daqui|1
+Morte|Fim que o tardígrado adia|2
+Ser|Vivo, na aula de biologia|2
+Reino|Animal, vegetal ou de fungos|1
+Filo|Entre o reino e a classe|2
+Classe|Mamíferos são uma, na taxonomia|2
+Ordem|Primatas, para Lineu|2
+Gênero|Primeiro nome do Homo sapiens|2
+Homo|Gênero de sapiens e erectus|1
+Hominídeo|Família de Lucy e a nossa|2
+Lucy|Fóssil etíope com nome de canção dos Beatles|2
+Luzia|Fóssil mineiro que sobreviveu ao fogo|2
+Mutação|Erro de cópia que às vezes ajuda|1
+Mutante|Aluno do professor Xavier|1
+Evolução|Darwin quase não usou esta palavra|1
+Seleção|Natural para Darwin, canarinho na Copa|1
+Ancestral|Comum entre nós e o chimpanzé|1
+Mitose|Uma célula vira duas iguais|2
+Meiose|Divisão que gera gametas|2
+Gameta|Óvulo ou espermatozoide|2
+Zigoto|A primeira célula de cada um|2
+Embrião|Antes do feto|1
+Feto|Passageiro do útero|1
+Placenta|Ponte entre mãe e filho|1
+Clone|A ovelha Dolly era um|1
+Dolly|Ovelha copiada de uma mama|1
+CRISPR|Tesoura que edita genes (sigla)|3
+Plasmídeo|Anel de DNA que a bactéria empresta|3
+Capsídeo|Capa de proteína do vírus|3
+Fago|Vírus que devora bactéria|3
+Bactéria|Vive no iogurte e no seu intestino|1
+Micróbio|Leeuwenhoek o viu na gota d'água|1
+Arqueia|Domínio que adora fonte fervente|3
+Levedura|Fungo do pão e da cerveja|1
+Mofo|Fungo que rendeu Nobel a Fleming|1
+Esporo|Semente mínima do fungo|2
+Parasita|Mora de graça, filme coreano|1
+Lombriga|Áscaris em bom português|1
+Tênia|A solitária do intestino|1
+Tripanossomo|Parasita da doença de Chagas|3
+Barbeiro|Inseto de Chagas ou dono da navalha|1
+Malária|Doença que o mosquito-prego leva|1
+Sarampo|Manchas vermelhas que a vacina venceu|1
+Rubéola|Doença perigosa na gravidez|2
+Varíola|Única doença humana já erradicada|1
+Pólio|Zé Gotinha veio acabar com ela|1
+Coronavírus|Tem espinhos em forma de halo solar|1
+Pandemia|A de 1918 ficou conhecida como espanhola|1
+Epidemia|Surto que saiu do controle|1
+Surto|Aumento súbito de casos|1
+Contágio|Passa de um para outro, até bocejo|1
+Imune|Quem a doença não pega|1
+Anticorpo|Defesa feita sob medida|1
+Antígeno|O que acorda o sistema imune|2
+Alergia|Defesa que exagera|1
+Choque|Elétrico, térmico ou anafilático|1
+Toxina|Veneno de origem viva|1
+Veneno|Todo remédio vira um em excesso|1
+Paracelso|Alquimista suíço, pai da toxicologia|3
+Antídoto|Desfaz o efeito do veneno|1
+Botox|Toxina que congela rugas|1
+Aspirina|Salgueiro em comprimido|2
+Dipirona|Remédio popular aqui, proibido nos EUA|1
+Antibiótico|Inútil contra vírus|1
+Pílula|Remédio que mudou os anos sessenta|2
+Xarope|Remédio doce, sujeito chato|1
+Pomada|Remédio de passar na pele|1
+Seringa|Injeta a vacina e dá medo|1
+Agulha|Fura no hospital, borda em casa|1
+Maca|Cama com rodas do pronto-socorro|1
+UTI|Cuidado que não tira o olho (sigla)|1
+SUS|Saúde pública de todos (sigla)|1
+Fiocruz|Castelo mourisco da vacina no Rio|2
+Butantan|Instituto das cobras em São Paulo|1
+Pulso|Bate no punho|1
+Sístole|O coração aperta|2
+Diástole|O coração relaxa|2
+Infarto|Falta de sangue no músculo do peito|1
+Trombo|Coágulo que entope a veia|2
+AVC|Derrame, para o médico (sigla)|1
+Coágulo|Sangue que virou tampa|1
+Estresse|Alarme do corpo que não desliga|1
+Sono|REM é uma das suas fases|1
+Sonho|Matéria-prima de Freud e da padaria|1
+Ciclo|Volta que sempre recomeça|1
+Reflexo|Martelinho no joelho|1
+Trismo|Espasmo que trava a mandíbula|3
+Câimbra|Músculo que travou sem licença|1
+Fáscia|Membrana que embrulha músculos|3
+Axila|Sovaco com diploma|1
+Nuca|Fica do outro lado da testa|1
+Glote|Fecha a passagem quando se engole|2
+Úvula|Sininho da garganta|2
+Língua|Músculo que fala e saboreia|1
+Palato|Céu da boca|1
+Gengiva|Moldura dos dentes|1
+Canino|Dente de vampiro|1
+Incisivo|Dente da frente, ou argumento afiado|1
+Sinovial|Líquido que lubrifica juntas|3
+Menisco|Amortecedor do joelho do jogador|2
+Ligamento|O cruzado é o terror dos atletas|1
+Menarca|Primeira menstruação|2
+Menopausa|Fim dos ciclos férteis|1
+Andropausa|Queda hormonal masculina|2
+Folículo|Fábrica de um fio de cabelo|2
+Pólen|Pó fértil que dá espirro|1
+Clorofila|Verde que come luz|1
+Estroma|Tecido de sustentação do órgão|3
+Vacúolo|Depósito da célula vegetal|2
+Lisossomo|Setor de reciclagem da célula|2
+Membrana|Porteira da célula|2
+Celulose|Parede vegetal que vira papel|1
+Quitina|Armadura do camarão e do cogumelo|2
+Xilema|Leva seiva da raiz às folhas|3
+Floema|Distribui o açúcar da folha|3
+Lignina|Endurece a madeira|3
+Taxonomia|Dar nome aos bois e aos besouros|2
+Botânica|Ciência das plantas|1
+Zoologia|Ciência dos bichos|1
+Ecologia|Estuda a casa de todos|2
+Genética|Explica o nariz do avô em você|1
+Anatomia|Leonardo a estudou dissecando|1
+Citologia|Estuda células|2
+Histologia|Estuda tecidos, mas não os da costura|2
+Patologia|Estuda doenças|1
+Oncologia|Estuda tumores|1
+Cardiologia|Especialidade do coração|1
+Pediatria|Medicina de quem está crescendo|1
+Ortopedia|Medicina de ossos quebrados|1
+Geriatria|Medicina dos avós|1
+Virologia|Estuda o que quase não é vivo|2
+Etologia|Lorenz seguido por gansos a consagrou|3
+Lorenz|Pai adotivo de gansos, Nobel de 1973|3
+Geologia|Lê a história nas pedras|1
+Geólogo|Bate martelo em pedra e escreve tese|1
+Sismo|Tremor de terra|1
+Sismógrafo|Desenha terremotos|1
+Richter|Escala de terremotos|1
+Epicentro|Bem em cima do foco do terremoto|1
+Placa|Tectônica sob nós, de carro na rua|1
+Tectônica|A dança lenta dos continentes|2
+Wegener|Fez os continentes andarem|3
+Pangeia|Quando todos os continentes eram um|1
+Gondwana|Uniu Brasil e África antes da separação|3
+Manto|Entre a crosta e o núcleo da Terra|1
+Crosta|Casca do planeta e do pão|1
+Magma|Rocha derretida ainda no subsolo|1
+Sílex|Pedra do primeiro isqueiro|2
+Quartzo|Cristal que dá ritmo ao relógio|2
+Mica|Mineral que descama e brilha|2
+Talco|O mais mole na escala de Mohs|2
+Mohs|Escala da dureza dos minerais|3
+Hematita|Minério de ferro com cor de sangue|3
+Pirita|Ouro de tolo|2
+Galena|Minério de chumbo dos rádios antigos|3
+Bauxita|Minério do alumínio|2
+Petróleo|Plâncton de milhões de anos no tanque|1
+Carvão|Floresta antiga que move locomotivas|1
+Trilobita|Fóssil de três lobos|2
+Jurássico|Período do parque de Spielberg|1
+Cretáceo|Período que acabou com meteoro|2
+Triássico|Período dos primeiros dinossauros|3
+Devoniano|Período dos peixes|3
+Cambriano|Período da explosão de vida|3
+Holoceno|Época em que nasceu a agricultura|3
+Antropoceno|Época com a nossa assinatura|2
+Pleistoceno|Época do gelo e dos mamutes|3
+Éon|Maior fatia do tempo geológico|3
+Era|Paleozoica, Mesozoica ou Cenozoica|1
+Datação|Serviço do carbono 14|2
+Lupa|Lente de Sherlock|1
+Balança|Lavoisier não largava a sua|2
+Béquer|Copo do laboratório|2
+Pipeta|Conta-gotas de precisão|2
+Bureta|Goteja na titulação|3
+Proveta|Tubo graduado que virou apelido de bebê|2
+Tubo|De ensaio na bancada|1
+Funil|Põe líquido em gargalo estreito|1
+Pinça|Dedos finos do laboratório|1
+Microscópio|Hooke usou o seu para ver pulgas|1
+Centrífuga|Gira e separa o sangue|1
+Autoclave|Esteriliza com vapor sob pressão|2
+Jaleco|Uniforme branco do laboratório|1
+Petri|Dono da plaquinha de cultura|2
+Barômetro|Torricelli o fez com mercúrio|2
+Torricelli|Mediu o peso do ar|3
+Termômetro|Diz se a febre é desculpa|1
+Voltímetro|Mede a tensão da tomada|1
+Multímetro|Canivete suíço do eletricista|2
+Relógio|Mede o tempo e às vezes para nele|1
+Régua|Trinta centímetros de estojo|1
+Compasso|Desenha círculos e marca o samba|1
+Ábaco|Calculadora de bolinhas|1
+Paquímetro|Mede com nônio|3
+Transistor|Semicondutor que aposentou a válvula|2
+Válvula|Deixa o sangue passar num só sentido|2
+Chip|Silício impresso|1
+Robô|Palavra tcheca para trabalho forçado|1
+Pressão|Alta para o hipertenso, baixa no ciclone|1
+Tensão|Diferença medida em volts|1
+Carga|Positiva ou negativa, leve no caminhão|1
+Campo|Magnético ou de futebol|1
+Fase|Lua cheia é uma|1
+Fluxo|O que atravessa uma superfície|2
+Meia-vida|Tempo para a radiação cair à metade|2
+Radiação|Alfa, beta e gama|1
+Ácaro|Divide o travesseiro com você|1
+Piolho|Vetor do tifo, terror da escola|1
+Alça|Trecho de Henle no rim|3
+Néfron|Unidade que filtra dentro do rim|3
+Lóbulo|Parte da orelha que leva brinco|2
+Lobo|Frontal no cérebro, mau no conto|1
+Sulco|Vala entre as dobras do cérebro|2
+Giro|Dobra saliente do cérebro|3
+Íngua|Gânglio inchado, para a vovó|2
+Hérnia|Órgão que escapou do lugar|1
+Gota|Ácido úrico no dedão do rei|2
+Artrose|Desgaste das juntas|2
+Artrite|Inflamação das juntas|1
+Tosse|Expulsa o que irrita a garganta|1
+Espirro|Reflexo que ganha votos de saúde|1
+Soluço|Diafragma em descompasso|1
+Bócio|Papo que o sal iodado evitou|2
+Catapora|Varicela, para a mãe da gente|1
+Dieta|A cetogênica nasceu contra a epilepsia|2
+Gordura|Rende nove calorias por grama|1
+Caloria|Aquece um grama de água em um grau|1
+Vitamina|Do A ao K, com lacunas|1
+Tiamina|Vitamina B1, que evita o beribéri|3
+Niacina|Vitamina B3|3
+Retinol|Vitamina A, também em creme caro|2
+Buraco negro|Nem a luz sai dele|1
+Anã|Tipo de estrela do Sol, amarela|2
+Gigante|Fase vermelha que espera o Sol|2
+Nova|Estrela que brilha de repente|2
+Titânia|Lua de Urano e rainha das fadas|3
+Oberon|Lua de Urano e rei das fadas|3
+Mimas|Lua que parece a Estrela da Morte|3
+Reia|Lua de Saturno e mãe de Zeus|3
+Jato|Saída de matéria que empurra o avião|1
+Fulereno|Bola de futebol com 60 carbonos|3
+Isômero|Mesma fórmula, outro arranjo|3
+Orgânica|Química do carbono|1
+Valência|Camada do átomo e cidade da paella|2
+Iônica|Ligação entre íons, e ordem de coluna|2
+Redox|Um perde elétron, outro ganha|3
+Alcalino|Tem pH acima de sete|2
+Soda|Cáustica no ralo, limonada no copo|1
+Cal|Pinta o tronco e esteriliza a cova|1
+Ametista|Quartzo roxo do Rio Grande do Sul|2
+Safira|Coríndon azul|2
+Rubi|Coríndon vermelho|2
+Meitner|Explicou a fissão e ficou sem Nobel|3
+Hooke|Molas, células e brigas com Newton|3
+Halo|Anel de luz em volta da Lua|2

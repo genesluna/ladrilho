@@ -1,6 +1,6 @@
 import { randomBytes, randomInt } from 'node:crypto';
 import { Inject, Injectable } from '@nestjs/common';
-import type { ClientMsg, ServerMsg } from '@ladrilho/shared';
+import type { ClientMsg, Invitation, ServerMsg } from '@ladrilho/shared';
 import type { WebSocket } from 'ws';
 import { WordsService } from '../words/words.service.ts';
 import { Room } from './room.ts';
@@ -41,8 +41,12 @@ export class RoomsService {
     const seat: Seat = { room, id: randomBytes(6).toString('hex'), token: randomBytes(18).toString('base64url'), socket };
     this.seats.set(seat.id, seat);
     this.bySocket.set(socket, seat);
-    room.add(seat.id, msg.name, msg.color);
+    room.add(seat.id, msg.name, msg.color, msg.avatar);
     this.welcome(seat);
+  }
+
+  invitation(code: string): Invitation | null {
+    return this.rooms.get(code.toUpperCase())?.invitation() ?? null;
   }
 
   handle(socket: WebSocket, msg: ClientMsg) {
@@ -95,7 +99,7 @@ export class RoomsService {
         const socket = this.seats.get(id)?.socket;
         if (socket) deliver(socket, msg);
       },
-      deal: (theme) => this.words.deal(theme),
+      deal: (themes, level) => this.words.deal(themes, level),
       onDealt: (grids) => void this.words.touch(grids),
       onFinished: (match) => void this.words.record(match),
     });

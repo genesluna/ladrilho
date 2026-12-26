@@ -1,0 +1,35 @@
+# Como escrever o banco de palavras
+
+Um arquivo por tema, uma entrada por linha: `Resposta|Dica|nível`. Linhas com `#` são comentários.
+
+Quem joga é um grupo de software (QA, dev, design, gestão), adulto, de nível médio-alto a alto,
+acostumado às cruzadas diretas de revista. A dica aparece dentro de uma casa pequena da grade.
+
+## Resposta
+- De 2 a 14 letras depois de tirar acentos, espaços e hifens. Escreva com a grafia correta (`Açaí`).
+- Uma palavra só, sempre que der. Expressões e nomes compostos só quando são muito conhecidos.
+- Sem repetição dentro do arquivo. Nada de plural ou conjugação só para fazer volume.
+- A grade é um retângulo cheio, com muitos cruzamentos. Por isso, **ao menos metade das entradas
+  deve ter de 3 a 6 letras**, com letras comuns (A, E, O, I, R, S, T, N, L, M). O resto, de 7 a 11.
+
+## Dica
+- De 6 a 46 caracteres, sem ponto final. O ideal é de 15 a 38.
+- Oblíqua, mas justa: trocadilho, duplo sentido, referência, definição lateral. Depois de resolver,
+  a pessoa tem que pensar "claro!". Nada de definição de dicionário para palavra óbvia.
+- Correta. Na dúvida sobre um fato (data, autor, capital, símbolo), escolha outra dica.
+- Concorda com a resposta em gênero, número e classe: verbo pede verbo, sigla avisa `(sigla)`,
+  inglês avisa `em inglês` quando não for termo corrente do ofício.
+- Não contém a resposta, nem o mesmo radical.
+- Sem ofensa a grupos, sem baixaria, sem política partidária atual.
+- Varie a forma: não comece várias seguidas do mesmo jeito.
+
+## Nível
+A nota é do par resposta e dica, para quem resolve revista e não é especialista no tema. Sem nível, vale 2.
+- **1, leve:** resposta de uso comum e dica que leva direto a ela. `Forno|Sai pão, entra pizza|1`
+- **2, médio:** resposta conhecida com dica oblíqua, ou menos comum com dica generosa. `Chuí|Arroio do extremo sul|2`
+- **3, difícil:** termo de especialista, ou dica que pede referência específica. `Kyoto|Cidade da escola de Nishida|3`
+
+A partida leve não usa palavra de nível 3. Por isso todo tema precisa de boa parte das curtas nos níveis 1 e 2.
+
+## Conferir
+`pnpm --filter @ladrilho/server words <tema>` aponta repetição, tamanho e dica que entrega a resposta.

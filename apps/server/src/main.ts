@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { THEMES } from '@ladrilho/shared';
-import { Controller, Get, Header, Inject, Logger, Module, Query } from '@nestjs/common';
+import { Controller, Get, Header, Inject, Logger, Module, Param, Query } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import type { NestExpressApplication } from '@nestjs/platform-express';
 import { WsAdapter } from '@nestjs/platform-ws';
@@ -31,7 +31,18 @@ class RankingController {
   }
 }
 
-@Module({ controllers: [HealthController, RankingController], providers: [{ provide: DB, useFactory: connect }, WordsService, RoomsService, GameGateway] })
+@Controller('api/mesa')
+class InvitationController {
+  constructor(@Inject(RoomsService) private readonly rooms: RoomsService) {}
+
+  @Get(':code')
+  @Header('Cache-Control', 'no-store')
+  show(@Param('code') code: string) {
+    return { table: this.rooms.invitation(code) };
+  }
+}
+
+@Module({ controllers: [HealthController, RankingController, InvitationController], providers: [{ provide: DB, useFactory: connect }, WordsService, RoomsService, GameGateway] })
 class AppModule {}
 
 const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn', 'log'] });

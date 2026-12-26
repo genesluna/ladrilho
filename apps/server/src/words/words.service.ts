@@ -1,9 +1,22 @@
 import { Inject, Injectable, Logger, type OnModuleInit } from '@nestjs/common';
 import type { Deal } from '@ladrilho/engine';
-import { CRAFT_THEMES, plain, type RankRow, type ThemeId } from '@ladrilho/shared';
+import { CRAFT_THEMES, LEVEL_DEFAULT, plain, type Level, type RankRow, type ThemeId } from '@ladrilho/shared';
 import { DB, type Db } from '../db/db.ts';
 import type { MatchRecord } from '../game/room.ts';
 import { readWords, type Entry } from './files.ts';
+
+/**
+ * O que cada nível de partida prefere, por nível de palavra. No leve, as difíceis nem
+ * entram; no difícil, as leves ainda servem de liga, porque sem elas a grade não fecha.
+ */
+const FIT: Record<Level, Record<Level, number | null>> = {
+  1: { 1: 5, 2: 0, 3: null },
+  2: { 1: 0, 2: 3, 3: 1 },
+  3: { 1: 0, 2: 4, 3: 8 },
+};
+
+/** Até este tamanho uma palavra pode voltar em toda partida. */
+const SHORT = 5;
 
 @Injectable()
 export class WordsService implements OnModuleInit {
@@ -19,11 +32,11 @@ export class WordsService implements OnModuleInit {
   /** Alinha o banco com os arquivos, sem tocar no que foi editado à mão no Postgres. */
   async seed(files: Record<string, Entry[]>): Promise<number> {
     for (const [theme, list] of Object.entries(files)) {
-      const cols = [list.map((e) => e.answer), list.map((e) => e.grid), list.map((e) => e.clue)];
+      const cols = [list.map((e) => e.answer), list.map((e) => e.grid), list.map((e) => e.clue), list.map((e) => e.level)];
       await this.db.query(
-        `insert into words (theme, answer, grid, clue, origin)
-         select $1, a, g, c, 'arquivo' from unnest($2::text[], $3::text[], $4::text[]) as t(a, g, c)
-         on conflict (theme, grid) do update set answer = excluded.answer, clue = excluded.clue, active = true
+        `insert into words (theme, answer, grid, clue, level, origin)
+         select distinct on (g) $1, a, g, c, l, 'arquivo' from unnest($2::text[], $3::text[], $4::text[], $5::int[]) as t(a, g, c, l)
+         on conflict (theme, grid) do update set answer = excluded.answer, clue = excluded.clue, level = excluded.level, active = true
          where words.origin = 'arquivo'`,
         [theme, ...cols],
       );
@@ -37,27 +50,38 @@ export class WordsService implements OnModuleInit {
   }
 
   /**
-   * Candidatas para uma partida, começando pelas que não aparecem há mais tempo.
-   * As do tema têm preferência na grade; as demais completam os vãos. A Mistura
-   * leva um terço de palavras do ofício.
+   * Candidatas para uma partida: as dos temas escolhidos têm preferência na grade, as
+   * demais fecham os cruzamentos. A Mistura leva um terço de palavras do ofício.
+   *
+   * Só as longas descansam depois de sair. As curtas ficam sempre à disposição: são
+   * poucas, toda grade depende delas, e sem elas nenhuma fecha.
    */
-  async deal(theme: ThemeId): Promise<Deal> {
-    const [main, filler] = await Promise.all([
-      theme === 'mistura'
-        ? Promise.all([this.pick(`not (theme = any($2)) and theme <> 'curtas'`, 160, CRAFT_THEMES), this.pick('theme = any($2)', 80, CRAFT_THEMES)]).then((x) => x.flat())
-        : this.pick('theme = $2', 240, theme),
-      this.pick('theme <> $2 and length(grid) <= 6', 600, theme),
-    ]);
-    return { main, filler };
-  }
-
-  private async pick(where: string, limit: number, arg: unknown): Promise<Entry[]> {
-    const { rows } = await this.db.query<Entry>(
-      `select answer, grid, clue, theme from words
-       where active and ${where} order by last_used_at nulls first, random() limit $1`,
-      [limit, arg],
+  async deal(themes: ThemeId[], level: Level = LEVEL_DEFAULT): Promise<Deal> {
+    const { rows } = await this.db.query<Entry & { recent: boolean }>(
+      `select answer, grid, clue, theme, level, coalesce(last_used_at > now() - interval '3 days', false) as recent
+       from words where active order by random()`,
     );
-    return rows;
+    // Da mesma palavra em dois temas vale a primeira: que seja a de dica mais adequada ao nível.
+    const fitting = rows
+      .flatMap((e) => (FIT[level][e.level] === null ? [] : [{ ...e, fit: FIT[level][e.level]! }]))
+      .sort((a, b) => b.fit - a.fit);
+    const long = new Map<string, number>();
+    for (const e of fitting) if (e.grid.length > SHORT) long.set(e.theme, (long.get(e.theme) ?? 0) + 1);
+    const resting = new Map<string, number>();
+    const awake = fitting.filter((e) => {
+      if (!e.recent || e.grid.length <= SHORT) return true;
+      const n = (resting.get(e.theme) ?? 0) + 1;
+      resting.set(e.theme, n);
+      return n > long.get(e.theme)! / 2; // quem joga muito não esvazia o tema
+    });
+    const craft = (e: Entry) => CRAFT_THEMES.includes(e.theme);
+    let main: Entry[];
+    if (themes.includes('mistura')) {
+      const work = awake.filter(craft);
+      main = [...work, ...awake.filter((e) => !craft(e) && e.theme !== 'curtas').slice(0, work.length * 2)];
+    } else main = awake.filter((e) => (themes as string[]).includes(e.theme));
+    const chosen = new Set(main);
+    return { main, filler: awake.filter((e) => !chosen.has(e)) };
   }
 
   async touch(grids: string[]) {
@@ -72,15 +96,16 @@ export class WordsService implements OnModuleInit {
     const col = <T, K extends keyof T>(list: T[], key: K) => list.map((x) => x[key]);
     await this.quietly(
       this.db.query(
-        `with m as (insert into matches (room, theme, size, elapsed_ms) values ($1, $2, $3, $4) returning id),
+        `with m as (insert into matches (room, theme, pages, elapsed_ms, level) values ($1, $2, $3, $4, $19) returning id),
          t as (insert into match_topics (match_id, who, theme, points, words, misses)
-               select m.id, x.* from m, unnest($13::text[], $14::text[], $15::int[], $16::int[], $17::int[]) as x)
-         insert into match_players (match_id, who, name, color, score, words, assists, misses, won)
-         select m.id, p.* from m, unnest($5::text[], $6::text[], $7::int[], $8::int[], $9::int[], $10::int[], $11::int[], $12::boolean[]) as p`,
+               select m.id, x.* from m, unnest($14::text[], $15::text[], $16::int[], $17::int[], $18::int[]) as x)
+         insert into match_players (match_id, who, name, color, avatar, score, words, assists, misses, won)
+         select m.id, p.* from m, unnest($5::text[], $6::text[], $7::int[], $8::int[], $9::int[], $10::int[], $11::int[], $12::int[], $13::boolean[]) as p`,
         [
-          m.room, m.theme, m.size, Math.round(m.elapsed),
-          col(people, 'who'), col(people, 'name'), col(people, 'color'), col(people, 'score'), col(people, 'words'), col(people, 'assists'), col(people, 'misses'), col(people, 'won'),
+          m.room, m.themes.join('+'), m.pages.join('+'), Math.round(m.elapsed),
+          col(people, 'who'), col(people, 'name'), col(people, 'color'), col(people, 'avatar'), col(people, 'score'), col(people, 'words'), col(people, 'assists'), col(people, 'misses'), col(people, 'won'),
           col(topics, 'who'), col(topics, 'theme'), col(topics, 'points'), col(topics, 'words'), col(topics, 'misses'),
+          m.level,
         ],
       ),
     );
@@ -90,7 +115,7 @@ export class WordsService implements OnModuleInit {
   async ranking(theme?: string): Promise<RankRow[]> {
     const { rows } = await this.db.query<RankRow>(
       `with latest as (
-         select distinct on (who) who, name, color from match_players order by who, match_id desc
+         select distinct on (who) who, name, color, avatar from match_players order by who, match_id desc
        ), totals as (
          ${
            theme
@@ -102,7 +127,7 @@ export class WordsService implements OnModuleInit {
        ), wins as (
          select who, count(*) as wins from match_players where won group by who
        )
-       select l.name, l.color, t.matches::int, coalesce(w.wins, 0)::int as wins, t.points::int, t.words::int, t.misses::int
+       select l.name, l.color, l.avatar, t.matches::int, coalesce(w.wins, 0)::int as wins, t.points::int, t.words::int, t.misses::int
        from totals t join latest l using (who) left join wins w using (who)
        order by t.points desc, t.words desc, l.name limit 50`,
       [theme ?? null],

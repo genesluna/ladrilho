@@ -1,13 +1,14 @@
-import { plain, THEMES, wordCells, type Dir, type WordView } from '@ladrilho/shared';
+import { gridOf, plain, themeLabel, wordCells, type Dir, type WordView } from '@ladrilho/shared';
 import { useEffect, useRef, useState } from 'react';
-import { arrow, askCheck, askHelp, cycle, erase, openWord, reveal, turn, type as typeLetter } from '../game/play.ts';
-import { activeWord, hasGuess, useStore } from '../game/store.ts';
+import { arrow, askCheck, askHelp, cycle, erase, openGrid, openWord, reveal, turn, type as typeLetter } from '../game/play.ts';
+import { activeGrid, activeWord, hasGuess, useStore } from '../game/store.ts';
 import { toggleMute } from '../game/voice.ts';
 import { toggleZoom } from '../scene/view.ts';
 import { Chat } from './Chat.tsx';
-import { LeaveButton, ShortcutsButton, SoundControl, VoiceControl } from './Controls.tsx';
-import { Backspace, Chat as ChatIcon, Check, Close, Expand, Hand, Left, List, Reveal, Right } from './icons.tsx';
-import { Avatar, glazeVar, PlayerList } from './Players.tsx';
+import { LeaveButton, ShortcutsButton, AudioControl, VoiceControl } from './Controls.tsx';
+import { Backspace, Chat as ChatIcon, Check, Close, Expand, Hand, Left, List, Lock, Reveal, Right } from './icons.tsx';
+import { Invite } from './Lobby.tsx';
+import { Avatar, glazeVar, PlayerList, portrait } from './Players.tsx';
 import { Stage } from './Stage.tsx';
 
 export const clock = (ms: number) => {
@@ -27,20 +28,64 @@ function Timer() {
   return <time className="timer" aria-label="Tempo de partida">{clock(Date.now() - since)}</time>;
 }
 
+/** Quanto falta para fechar a página aberta por último. */
 function Progress() {
-  const words = useStore((s) => s.game!.puzzle.words);
+  const { words: all, grids } = useStore((s) => s.game!.puzzle);
+  const page = grids.at(-1)!.page;
+  const words = all.filter((w) => grids[w.on].page === page);
   const done = words.filter((w) => w.answer);
   return (
-    <div className="progress" role="img" aria-label={`${done.length} de ${words.length} palavras`}>
+    <div className={`progress${words.length > 40 ? ' dense' : ''}`} role="img" aria-label={`${done.length} de ${words.length} palavras desta página`}>
       {words.map((_, i) => <i key={i} className={done[i] ? 'on' : ''} style={done[i] ? glazeVar(done[i].color!) : undefined} />)}
     </div>
+  );
+}
+
+/** As páginas da rodada em miniatura: onde estou, quanto falta, quem está em cada grade e as que ainda vão abrir. */
+function PageNav() {
+  const { pages, grids, words } = useStore((s) => s.game!.puzzle);
+  const now = useStore(activeGrid);
+  const players = useStore((s) => s.players);
+  const me = useStore((s) => s.me);
+  if (pages.length < 2 && grids.length < 2) return null;
+  const last = grids.at(-1)!.page;
+  return (
+    <nav className={`pagenav${grids.length < 2 ? ' lone' : ''}`} aria-label="Páginas da rodada">
+      {pages.length > 1 && <span className="count" aria-hidden="true">{last + 1} de {pages.length}</span>}
+      {pages.map((_, page) => {
+        if (page > last) {
+          const wait = `Página ${page + 1}: abre quando a ${page} estiver completa`;
+          return <span className="sheetlet locked" key={page} role="img" aria-label={wait} title={wait}><Lock size={18} /></span>;
+        }
+        const mine = grids.map((g, on) => ({ g, on })).filter(({ g }) => g.page === page);
+        return (
+          <span className="sheetlet" key={page}>
+            {mine.map(({ g, on }, k) => {
+              const all = words.filter((w) => w.on === on);
+              const done = all.filter((w) => w.answer).length;
+              const here = players.filter((p) => p.id !== me && p.online && p.cursor && gridOf(p.cursor.cell, grids) === on);
+              const name = `Página ${page + 1}${mine.length > 1 ? (k ? ', grade de baixo' : ', grade de cima') : ''}`;
+              return (
+                <button
+                  key={on} className={g.h > g.w ? 'tall' : ''} aria-current={now === on || undefined} onClick={() => openGrid(on)}
+                  aria-label={`${name}: ${done} de ${all.length} palavras${here.length ? `. Com ${here.map((p) => p.name).join(', ')}` : ''}`}
+                  title={`${name}: ${done} de ${all.length} palavras`} style={{ '--done': done / all.length } as React.CSSProperties}
+                >
+                  <span>{here.slice(0, 4).map((p) => <img key={p.id} src={portrait(p.avatar)} alt="" style={glazeVar(p.color)} />)}</span>
+                </button>
+              );
+            })}
+          </span>
+        );
+      })}
+    </nav>
   );
 }
 
 function Clue({ w, active }: { w: WordView; active: boolean }) {
   const ref = useRef<HTMLButtonElement>(null);
   // O palpite atual, a lápis; riscado depois que a conferência derruba.
-  const guess = useStore((s) => (w.answer || !s.game ? '' : wordCells(w, s.game.puzzle.w).map((i) => s.game!.cells[i].ch || '·').join('')));
+  const guess = useStore((s) => (w.answer || !s.game ? '' : wordCells(w, s.game.puzzle.grids).map((i) => s.game!.cells[i].ch || '·').join('')));
   const wrong = useStore((s) => !!s.game?.wrong.includes(w.id));
   const others = useStore((s) =>
     s.players.filter((p) => p.id !== s.me && p.online && p.cursor?.dir === w.dir && s.game?.cells[p.cursor.cell]?.words.includes(w.id)).map((p) => p.id).join());
@@ -63,7 +108,9 @@ function Dot({ id }: { id: string }) {
 }
 
 export function Clues({ onPick }: { onPick?: () => void }) {
-  const words = useStore((s) => s.game!.puzzle.words);
+  const all = useStore((s) => s.game!.puzzle.words);
+  const on = useStore(activeGrid);
+  const words = all.filter((w) => w.on === on);
   const active = useStore((s) => activeWord(s)?.id);
   const part = (dir: Dir, title: string) => (
     <section>
@@ -120,7 +167,7 @@ function VoteCard() {
     return (
       <div className="panel vote" role="status">
         <b className="count">{left}</b>
-        <p><b>A grade encheu.</b> A conferência começa sozinha; mude uma letra para adiar.</p>
+        <p><b>A página encheu.</b> A conferência começa sozinha; mude uma letra para adiar.</p>
       </div>
     );
   const voted = vote.ids.includes(me);
@@ -148,14 +195,25 @@ function RevealBar() {
   const now = reveal.items[reveal.at];
   const word = useStore((s) => (now ? s.game!.puzzle.words[now.word] : null));
   const left = reveal.items.length;
+  const { pages, grids } = useStore((s) => s.game!.puzzle);
+  const page = grids.at(-1)!.page + 1;
+  // Na varredura é sempre o mesmo painel, senão a entrada dele recomeçaria a cada palavra.
+  const key = reveal.quick ? 'quick' : now?.word;
   if (!now || !word)
     return (
-      <div className="panel cluebar reveal" role="status">
-        <p className="lead-in">{reveal.at < 0 ? `Conferindo ${left} ${left === 1 ? 'palpite' : 'palpites'}…` : 'Conferido.'}</p>
+      <div key={key} className="panel cluebar reveal" role="status">
+        <p className="lead-in">{reveal.at < 0 ? `Conferindo ${left} ${left === 1 ? 'palpite' : 'palpites'}…` : `Página ${page} completa! Vem aí a ${page + 1} de ${pages.length}.`}</p>
+      </div>
+    );
+  // Rápido demais para ler uma a uma: só os erros ganham o palco.
+  if (reveal.quick && (now.ok || !reveal.shown))
+    return (
+      <div key={key} className="panel cluebar reveal">
+        <p className="lead-in">Conferindo {reveal.at + 1} de {left}…</p>
       </div>
     );
   return (
-    <div key={now.word} className={`panel cluebar reveal ${reveal.shown ? (now.ok ? 'ok' : 'no') : ''}`} style={glazeVar(now.color)}>
+    <div key={key} className={`panel cluebar reveal ${reveal.shown ? (now.ok ? 'ok' : 'no') : ''}`} style={glazeVar(now.color)}>
       <span className="text">{word.clue}</span>
       <span className="guess-line">
         <strong>{reveal.shown ? now.text : plain(now.text)}</strong>
@@ -237,7 +295,7 @@ function ChatToast({ open }: { open: () => void }) {
 }
 
 export function Play({ wide }: { wide: boolean }) {
-  const theme = useStore((s) => THEMES.find((t) => t.id === s.game!.puzzle.theme)!.name);
+  const theme = useStore((s) => themeLabel(s.game!.puzzle.themes));
   const players = useStore((s) => s.players);
   const unread = useStore((s) => s.unread);
   const [sheet, setSheet] = useState<'chat' | 'clues' | null>(null);
@@ -257,6 +315,7 @@ export function Play({ wide }: { wide: boolean }) {
     return (
       <main className="play wide">
         <Stage>
+          <PageNav />
           <VoteCard />
           <button className="icon-btn raised corner" onClick={toggleZoom} aria-label="Aproximar ou ver a grade inteira" title="Aproximar ou ver a grade inteira"><Expand /></button>
         </Stage>
@@ -266,7 +325,7 @@ export function Play({ wide }: { wide: boolean }) {
             <header className="panel-head"><h1>{theme}</h1><Timer /></header>
             <Progress />
             <PlayerList scores />
-            <div className="row tools"><VoiceControl /><span className="grow" /><SoundControl /><ShortcutsButton /><LeaveButton /></div>
+            <div className="row tools"><VoiceControl /><span className="grow" /><Invite compact /><AudioControl /><ShortcutsButton /><LeaveButton /></div>
           </section>
           <section className="panel talkbox">
             <div className="tabs" role="tablist">
@@ -287,10 +346,11 @@ export function Play({ wide }: { wide: boolean }) {
         </div>
         <Timer />
         <VoiceControl compact />
-        <SoundControl />
+        <AudioControl />
         <LeaveButton />
       </header>
       <Stage>
+        <PageNav />
         <ChatToast open={() => setSheet('chat')} />
         <VoteCard />
         <div className="float-tools">
@@ -308,6 +368,7 @@ export function Play({ wide }: { wide: boolean }) {
           <section className="panel sheet" role="dialog" aria-label={sheet === 'chat' ? 'Conversa' : 'Dicas'}>
             <header className="panel-head">
               <h2>{sheet === 'chat' ? 'Conversa' : theme}</h2>
+              {sheet === 'chat' && <Invite compact />}
               <button className="icon-btn" onClick={() => setSheet(null)} aria-label="Fechar"><Close /></button>
             </header>
             {sheet === 'chat' ? <Chat /> : <Clues onPick={() => setSheet(null)} />}

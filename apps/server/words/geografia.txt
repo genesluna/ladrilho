@@ -1,0 +1,1019 @@
+# Países
+Irã|A Pérsia, desde 1935|2
+Omã|Sultanato na esquina da Arábia|2
+Togo|Tripa de terra entre Gana e Benim|2
+Mali|País de Timbuktu|2
+Peru|Tem Machu Picchu e não tem glu-glu|1
+Cuba|Ilha em forma de crocodilo no Caribe|1
+Chile|País tão comprido que mal cabe no mapa|1
+Egito|Presente do Nilo, segundo Heródoto|1
+Índia|Triângulo que empurra o Himalaia|1
+China|Cinco fusos no tamanho, um só no relógio|2
+Japão|Quatro ilhas grandes e milhares pequenas|1
+Nepal|Única bandeira que não tem quatro lados|2
+Butão|Reino que mede a felicidade|2
+Laos|Único do Sudeste Asiático sem mar|2
+Catar|Península que é verbo de quem recolhe|2
+Kuwait|Emirado espremido entre Iraque e Arábia|2
+Iêmen|Terra do porto de Moca|2
+Síria|País de Alepo e Palmira|2
+Líbano|Tem um cedro na bandeira|1
+Jordânia|País da cidade cor-de-rosa de Petra|2
+Iraque|Mesopotâmia, em nome moderno|1
+Turquia|Um pé na Europa e outro na Ásia|1
+Grécia|Deu nome a tudo e tem ilhas de sobra|1
+Itália|Bota que chuta a Sicília|1
+Malta|Arquipélago no umbigo do Mediterrâneo|2
+Mônaco|Principado menor que muito bairro|2
+Suíça|Confederação de bandeira quadrada|1
+Áustria|Não tem cangurus, avisam as camisetas|2
+França|O Hexágono, para os íntimos|2
+Espanha|Divide a península com os portugueses|1
+Portugal|Começa no Minho e acaba no Algarve|1
+Andorra|Principado escondido nos Pireneus|2
+Irlanda|Ilha esmeralda|2
+Islândia|Gelo no nome, vulcões no chão|1
+Noruega|País dos fiordes|1
+Suécia|Cruz amarela em fundo azul|1
+Finlândia|País dos mil lagos e do sol da meia-noite|2
+Dinamarca|Dona da Groenlândia e de muito vento|1
+Estônia|Báltica que fala parente do finlandês|2
+Letônia|Báltica do meio|2
+Lituânia|Báltica mais ao sul|2
+Polônia|Já sumiu do mapa por 123 anos|2
+Rússia|Onze fusos horários|1
+Ucrânia|Trigal sob céu azul, na bandeira|2
+Belarus|Rússia Branca, em outro nome|2
+Moldávia|Espremida entre Romênia e Ucrânia|2
+Romênia|Fala latim entre eslavos|2
+Bulgária|País das rosas e do iogurte|2
+Sérvia|Belgrado é com ela|2
+Croácia|Litoral de mil ilhas e camisa xadrez|2
+Bósnia|Vem sempre junto da Herzegovina|2
+Kosovo|Tem o próprio mapa na bandeira azul|2
+Albânia|País da águia de duas cabeças|2
+Eslovênia|Capital Liubliana, alpes e uma nesga de mar|2
+Hungria|Tem um mar interno chamado Balaton|2
+Chipre|Ilha com o próprio mapa na bandeira|2
+Armênia|Tem o Ararat no brasão, mas não no mapa|2
+Geórgia|País do Cáucaso ou estado do pêssego|2
+Mongólia|Mais cavalos do que gente|2
+Coreia|Península cortada perto do paralelo 38|1
+Vietnã|Um S comprido no Mar da China|2
+Camboja|Templo de Angkor na bandeira|2
+Tailândia|Antigo Sião|2
+Mianmar|Birmânia, até 1989|2
+Malásia|Metade na península, metade em Bornéu|2
+Singapura|Cidade, ilha e país|2
+Indonésia|Mais de 17 mil ilhas|2
+Brunei|Sultanato petrolífero em Bornéu|2
+Filipinas|Arquipélago batizado por um rei espanhol|2
+Timor|Leste, onde também se fala português|2
+Austrália|Ilha grande demais para ser ilha|1
+Samoa|Vizinha da linha de data que pulou um dia|2
+Tonga|Reino polinésio que nunca foi colônia|2
+Fiji|Arquipélago bom de rúgbi|2
+Nauru|Menor república do mundo|3
+Palau|Bandeira de lua cheia no Pacífico|3
+Tuvalu|País que ganha dinheiro com o .tv|3
+Vanuatu|Arquipélago onde nasceu o bungee jump|3
+Kiribati|Ocupa os quatro hemisférios|3
+Marrocos|País africano a 14 km da Espanha|1
+Argélia|Maior país da África|2
+Tunísia|Fica onde esteve Cartago|2
+Líbia|País de Trípoli e muita areia|2
+Sudão|Tem mais pirâmides que o Egito|2
+Etiópia|Berço do café e de Lucy|2
+Eritreia|Separou-se da Etiópia e ficou com o mar|2
+Somália|Ponta do Chifre da África|2
+Quênia|País dos maratonistas e do Masai Mara|2
+Uganda|Uma das nascentes do Nilo|2
+Ruanda|País das mil colinas|2
+Tanzânia|Dona do Kilimanjaro|2
+Zâmbia|Divide Vitória, a catarata|2
+Zimbábue|País batizado por ruínas de pedra|2
+Malaui|País e lago africano|2
+Moçambique|Canal, ilha e país do Índico|2
+Namíbia|País do deserto que encontra o mar|2
+Botsuana|Lá o Okavango morre no deserto|2
+Lesoto|Cercado de África do Sul por todos os lados|2
+Madagascar|Ilha dos lêmures e dos baobás|2
+Gabão|Floresta equatorial de capital Libreville|2
+Congo|Rio, bacia e dois países vizinhos|2
+Camarões|País batizado por crustáceos|2
+Chade|Lago que encolhe e país que o cerca|2
+Níger|País de Niamei|3
+Nigéria|País mais populoso da África|1
+Benim|Antigo Daomé|2
+Gana|Antiga Costa do Ouro|2
+Libéria|Fundada por ex-escravizados americanos|2
+Gâmbia|Um rio com país em volta|2
+Senegal|Ponta mais ocidental do continente africano|2
+Mauritânia|Vizinha do Saara Ocidental ao sul|2
+Seicheles|Ilhas do coco mais indecente do mundo|3
+Comores|Arquipélago perto de Madagascar|3
+Cabo Verde|Dez ilhas de vento e morna|2
+México|Emprestou o nome ao golfo|1
+Belize|América Central em inglês|2
+Honduras|Profundezas, no nome espanhol|2
+Panamá|Chapéu feito no Equador|2
+Haiti|Primeira república negra das Américas|2
+Jamaica|Ilha do Bob e do café Blue Mountain|1
+Bahamas|Primeira parada de Colombo|2
+Barbados|Ilha de Rihanna|2
+Dominica|Ilha que não é a república do merengue|3
+Suriname|Vizinho que fala holandês|2
+Guiana|Vizinha que fala inglês|2
+Venezuela|Caribenha do Salto Ángel e do Orinoco|1
+Colômbia|Tem praia em dois oceanos|2
+Equador|País ou linha, os dois em Quito|1
+Uruguai|Banda Oriental|2
+Argentina|País com prata no nome|1
+Canadá|País com mais lagos que qualquer outro|1
+Groenlândia|Terra verde coberta de gelo|1
+Bolívia|Tem marinha, mas não tem mar|1
+# Capitais e cidades
+Roma|Tem sete colinas e boca|1
+Londres|Cidade do meridiano e do metrô mais antigo|1
+Berlim|Já teve um muro no meio|1
+Praga|Cidade dourada ou maldição|2
+Atenas|Cidade da deusa da coruja|1
+Oslo|Entrega o Nobel da Paz|2
+Riga|Capital letã que não é briga|2
+Kiev|Capital que virou frango à moda|2
+Minsk|Capital onde morou Lee Oswald|3
+Sófia|Capital com nome de sabedoria|2
+Tirana|Capital albanesa de nome despótico|2
+Berna|Capital dos ursos, e não Genebra|2
+Genebra|Sede da Cruz Vermelha, ou bebida|2
+Zurique|Cidade dos bancos, mas não capital|2
+Dublin|Capital de Joyce e da Guinness|2
+Varsóvia|Reconstruída tijolo por tijolo|2
+Cracóvia|Antiga capital polonesa|2
+Moscou|Terceira Roma, dizem os russos|2
+Budapeste|Duas cidades costuradas pelo Danúbio|2
+Belgrado|Cidade branca onde o Sava encontra o Danúbio|2
+Ancara|Capital turca, para surpresa de Istambul|2
+Istambul|Já foi Bizâncio e Constantinopla|1
+Cairo|Vizinha das pirâmides|1
+Trípoli|Capital de três cidades, no nome|2
+Túnis|Quase leva o nome do país inteiro|2
+Argel|Capital onde Cervantes foi cativo|2
+Rabat|Capital marroquina, não Casablanca|2
+Dacar|Capital que o rali levou no nome|2
+Acra|Capital africana quase no meridiano zero|3
+Lagos|Maior cidade nigeriana, ou espelhos d'água|2
+Abuja|Capital planejada da Nigéria|2
+Adis Abeba|Sede da União Africana|2
+Nairóbi|Tem parque de leões ao lado dos prédios|2
+Maputo|Já foi Lourenço Marques|2
+Lusaca|Capital da Zâmbia|3
+Harare|Antiga Salisbury|3
+Pretória|Uma das três capitais sul-africanas|2
+Bamako|Capital malinesa à beira do Níger|3
+Lomé|Capital colada na fronteira com Gana|3
+Praia|Capital de Cabo Verde, com pé na areia|2
+Bagdá|Cidade das mil e uma noites|1
+Teerã|Capital ao pé dos montes Elburz|2
+Cabul|Capital afegã no alto|2
+Déli|A Nova é capital da Índia|2
+Daca|Capital de Bangladesh|2
+Lima|Capital onde quase nunca chove|2
+Quito|Capital a poucos passos da linha|2
+Bogotá|Capital a 2600 metros mais perto do céu|2
+Caracas|Capital que é também interjeição|2
+La Paz|Sede de governo com teleférico no trânsito|2
+Sucre|Capital boliviana no papel|2
+Assunção|Capital que já foi mãe de cidades|2
+Santiago|Capital aos pés dos Andes|1
+Montevidéu|Sede do Mercosul e do mate na rambla|1
+Buenos Aires|Fundada duas vezes, com bom clima no nome|1
+Havana|Capital do Malecón|2
+Ottawa|Capital que desempatou Toronto e Montreal|2
+Kingston|Capital do reggae|2
+Manágua|Capital à beira do lago Xolotlán|3
+Tóquio|Quioto com as sílabas trocadas|1
+Quioto|Antiga capital imperial de mil templos|2
+Pequim|Capital do Norte, no nome chinês|2
+Seul|Capital cortada pelo rio Han|2
+Hanói|Capital das torres de quebra-cabeça|2
+Manila|Cidade que virou envelope pardo|2
+Jacarta|Batávia, no tempo dos holandeses|2
+Bangcoc|Capital do nome mais comprido|2
+Katmandu|Porta de entrada do Himalaia|2
+Ulan Bator|Capital mais fria do mundo|2
+Doha|Capital que nomeou rodada de comércio|2
+Riad|Capital saudita no meio do deserto|2
+Sanaã|Cidade iemenita de casas-torre|3
+Amã|Já se chamou Filadélfia|3
+Damasco|Cidade antiquíssima, também seca e doce|2
+Beirute|Capital que virou sanduíche|2
+Nicósia|Capital dividida de Chipre|2
+Valeta|Capital maltesa com nome de sarjeta|3
+Astana|Quer dizer capital, em cazaque|3
+Baku|Capital do petróleo no Cáspio|2
+Tbilisi|Capital de águas quentes no Cáucaso|3
+Erevan|Capital com vista para o Ararat|3
+Camberra|Capital que evitou briga com Sydney|2
+Wellington|Capital mais ao sul, com nome de duque|2
+Suva|Capital das Fiji, no meio do Pacífico|3
+Reykjavik|Baía fumegante de capital|2
+Helsinque|Capital em frente a Tallinn|2
+Tallinn|Capital medieval e digital do Báltico|2
+Vilnius|Capital barroca da Lituânia|3
+Estocolmo|Cidade de ilhas, Nobel e síndrome|2
+Bruxelas|Capital de waffle e de burocrata|2
+Amsterdã|Mais bicicletas do que gente|1
+Copenhague|Cidade da sereia de bronze|2
+Edimburgo|Capital do castelo na rocha|2
+Cardiff|Capital galesa do rúgbi|2
+Belfast|Lá construíram o Titanic|2
+Vaduz|Capital de Liechtenstein|3
+Vaticano|País dentro de uma cidade|1
+San Marino|República encravada na Itália|2
+Veneza|Rua de lá só de barco|1
+Milão|Cidade da moda e do risoto amarelo|1
+Turim|Cidade do sudário e da Fiat|2
+Pisa|Cidade que lucra com erro de obra|1
+Siena|Cidade toscana, rival de Florença e cor|2
+Florença|Berço do Renascimento sobre o Arno|1
+Gênova|Porto do pesto e de Colombo|2
+Bolonha|Universidade mais velha e molho à moda|2
+Verona|Vende balcão a namorados|2
+Bari|Porto italiano de São Nicolau|3
+Nice|Balneário francês, legal em inglês|2
+Lyon|Onde o Ródano recebe o Saône|2
+Marselha|Porto do sabão e do hino|2
+Lourdes|Gruta francesa de peregrinos|2
+Braga|Cidade portuguesa mais antiga que o país|2
+Évora|Capital do Alentejo e capela de ossos|2
+Faro|Cidade do Algarve ou nariz de cão|2
+Coimbra|Mais linda na hora da despedida|2
+Algarve|O oeste, para os árabes de Portugal|2
+Sevilha|Cidade do barbeiro|2
+Toledo|Cidade de El Greco e de boas espadas|2
+Bilbao|Um museu a salvou da ferrugem|2
+Málaga|Terra natal de Picasso|2
+Cádis|Porto andaluz mais velho que Roma|3
+Barcelona|Capital catalã|1
+Madri|Capital no meio da península|1
+Granada|Cidade da Alhambra, ou explosivo|2
+Petra|Cidade esculpida na rocha rosa|2
+Meca|Todos rezam virados para ela|1
+Jerusalém|Três religiões, uma cidade velha|1
+Dubai|Construiu ilhas em forma de palmeira|1
+Mumbai|Bombaim, desde 1995|2
+Goa|Cantinho português na Índia|2
+Agra|Cidade do Taj Mahal|2
+Calcutá|Onde Madre Teresa trabalhou|2
+Osaka|Cidade japonesa do castelo e do takoyaki|2
+Kobe|Cidade japonesa do boi massageado|2
+Macau|Cassinos com placas em português|2
+Xangai|Porto dos arranha-céus chineses|2
+Cantão|Porto chinês ou estado suíço|2
+Lhasa|Cidade do Potala, no Tibete|2
+Sydney|Ópera em forma de velas|1
+Perth|Cidade australiana longe de todas as outras|2
+Miami|Capital não oficial da América Latina|2
+Boston|Lá jogaram chá no mar|2
+Chicago|Cidade dos ventos|1
+Seattle|Cidade da chuva, do grunge e do café|2
+Detroit|Cidade dos motores|2
+Memphis|Cidade de Elvis e do Egito antigo|2
+Cusco|Umbigo do mundo, em quéchua|2
+Nazca|Desenhos que só o céu vê|2
+Arica|Porto chileno na beira do Atacama|3
+Ushuaia|Fim do mundo com aeroporto|2
+Mendoza|Terra do malbec|2
+Bariloche|Neve preferida dos brasileiros|1
+Córdoba|Uma na Argentina, outra na Andaluzia|2
+Salta|Província argentina que parece pular|3
+Cali|Cidade colombiana da salsa|2
+Medellín|Cidade da eterna primavera|2
+Cartagena|Porto murado do Caribe colombiano|2
+Potosí|Montanha que virou sinônimo de riqueza|3
+Cancún|Praia maia de hotel com pulseirinha|1
+Acapulco|Balneário dos sonhos do Chaves|2
+Tijuana|Vizinha mexicana de San Diego|2
+Odessa|Porto da escadaria de Eisenstein|3
+Ialta|Balneário da conferência de 1945|2
+Timbuktu|Fim do mundo, na expressão inglesa|2
+Fez|Cidade marroquina que virou chapéu|2
+Tânger|Porto marroquino que nomeou uma fruta|2
+Casablanca|Bogart ficou por lá|2
+Marrakech|Cidade vermelha de encantadores de cobra|2
+Suez|Canal que poupa a volta na África|1
+Assuã|Represa que afogou aldeias da Núbia|3
+Luxor|Templo egípcio e hotel em Las Vegas|2
+Gizé|Endereço da Esfinge|2
+Alepo|Cidade síria do sabão|2
+Palmira|Ruínas no deserto sírio|3
+Babel|Torre que explica tanta língua|2
+Ur|Cidade suméria de duas letras|2
+Tiro|Porto fenício da púrpura|3
+Samarcanda|Joia da Rota da Seda|3
+# Moedas
+Iene|Paga o sushi em Tóquio|1
+Iuane|Dinheiro com o rosto de Mao|2
+Won|Moeda sul-coreana que parece vitória|2
+Rúpia|Moeda indiana, e do Nepal também|2
+Baht|Paga a massagem em Bangcoc|3
+Dong|Moeda vietnamita que soa como sino|3
+Kip|Dinheiro de Vientiane|3
+Lek|Dinheiro de Tirana|3
+Leu|Moeda romena já devidamente estudada|3
+Lev|Moeda búlgara antes do euro|3
+Kuna|Moeda croata antes do euro|3
+Dinar|Dinheiro de Belgrado e de Argel|2
+Dirrã|Moeda de Marrocos e dos Emirados|3
+Rial|Moeda iraniana com uma letra a mais que rir|2
+Rand|Dinheiro com os cinco grandes animais|3
+Naira|Dinheiro de Nollywood|3
+Birr|Paga o café em Adis Abeba|3
+Cedi|Dinheiro ganês com nome de búzio|3
+Kwanza|Moeda e rio de Angola|3
+Metical|Dinheiro de Maputo|3
+Pula|Moeda de Botsuana que quer dizer chuva|3
+Taka|Paga a costureira em Daca|3
+Peso|Moeda que a balança mexicana aceita|2
+Sol|Moeda do Peru que nasce todo dia|2
+Bolívar|Moeda venezuelana com nome de libertador|2
+Quetzal|Ave e dinheiro da Guatemala|2
+Lempira|Moeda hondurenha com nome de cacique|3
+Colón|Moeda costa-riquenha e um genovês|3
+Balboa|Moeda panamenha que viu o Pacífico|3
+Gourde|Cabaça que virou dinheiro no Haiti|3
+Dólar|Verde, nos Estados Unidos|1
+Euro|Moeda sem rei, só com pontes e janelas|1
+Franco|Moeda suíça e muito sincera|2
+Libra|Moeda, peso e signo|1
+Zloty|Moeda polonesa de nome dourado|3
+Forint|Paga o goulash em Budapeste|3
+Rublo|Dinheiro do Kremlin|1
+Lira|Moeda turca que também tem cordas|2
+Shekel|Moeda de Israel desde a Bíblia|2
+Dracma|Moeda grega aposentada pelo euro|2
+Peseta|Moeda espanhola aposentada|2
+Escudo|Moeda portuguesa que protegia|2
+Marco|Moeda alemã que virou história|2
+# Rios do mundo
+Nilo|Corre para o norte e transborda na Bíblia|1
+Amazonas|Rio batizado por guerreiras gregas|1
+Reno|Rio do ouro de Wagner e do vinho branco|2
+Sena|Rio que divide Paris em duas margens|1
+Tâmisa|Rio que passa debaixo da Tower Bridge|1
+Pó|Rio do norte italiano que o aspirador leva|2
+Tibre|Rio de Rômulo e Remo|2
+Arno|Rio que passa sob a Ponte Vecchio|2
+Ebro|Rio que deu nome à Ibéria|3
+Douro|Rio que desce com vinho até o Porto|1
+Minho|Rio na fronteira de Portugal com a Galícia|2
+Mondego|Rio de Coimbra|3
+Tejo|Maior rio ibérico, mas não o da aldeia|2
+Danúbio|Azul só na valsa|2
+Volga|Rio dos barqueiros russos|2
+Don|Rio tranquilo de Cholokhov|3
+Ural|Rio e montes que separam continentes|2
+Ob|Rio siberiano de duas letras|3
+Lena|Rio siberiano que inspirou Lenin|3
+Amur|Rio entre a Rússia e a China|3
+Neva|Rio de São Petersburgo que cai do céu|2
+Elba|Rio alemão ou exílio de Napoleão|2
+Oder|Rio da fronteira entre Alemanha e Polônia|3
+Ródano|Rio de Lyon a Marselha|2
+Loire|Rio francês dos castelos|2
+Garona|Rio de Toulouse e Bordeaux|3
+Ganges|Rio sagrado de Varanasi|1
+Indo|Rio do Paquistão que está a caminho|2
+Bramaputra|Rio que desce do Tibete a Bangladesh|3
+Mekong|Rio de seis países asiáticos|2
+Yangtzé|Maior rio da Ásia|2
+Amarelo|Rio chinês carregado de barro|2
+Eufrates|Par do Tigre na Mesopotâmia|2
+Tigre|Rio listrado da Mesopotâmia|2
+Jordão|Rio de batismo|1
+Orinoco|Rio venezuelano de Enya|2
+Prata|Rio largo que Solís chamou de mar doce|2
+Madalena|Rio colombiano de García Márquez|3
+Paraguai|Rio que alaga o Pantanal|1
+Mississippi|Rio de Tom Sawyer e de muitos esses|2
+Missouri|Rio e estado de Mark Twain|2
+Colorado|Rio que cavou o Grand Canyon|2
+Hudson|Rio que já serviu de pista de pouso|2
+Yukon|Rio da corrida do ouro no Alasca|3
+Zambeze|Rio que despenca em Vitória|2
+Limpopo|Rio do elefante de Kipling|3
+Okavango|Rio que não chega a mar nenhum|3
+Rubicão|Rio que César atravessou sem volta|2
+# Rios do Brasil
+Paranaíba|Junta-se ao Grande e forma outro|3
+Parnaíba|Rio do delta entre Piauí e Maranhão|2
+Paranapanema|Rio que separa paulistas dos vizinhos do sul|2
+Grande|Rio na divisa de Minas com São Paulo|2
+Jequitinhonha|Vale mineiro das bonecas de barro|2
+Mucuri|Rio entre Minas e Bahia|3
+Pardo|Rio marrom do interior paulista|3
+Tibagi|Rio paranaense dos diamantes|3
+Ivaí|Rio do noroeste paranaense|3
+Jacuí|Rio gaúcho que chega ao Guaíba|3
+Taquari|Rio gaúcho das cheias de 2023 e 2024|3
+Trombetas|Rio paraense que parece fanfarra|3
+Japurá|Rio que entra no Brasil vindo da Colômbia|3
+Içá|Afluente do Solimões e formiga comestível|3
+Juruena|Forma o Tapajós com o Teles Pires|3
+Aripuanã|Rio que corta o noroeste de Mato Grosso|3
+Guaporé|Rio da fronteira com a Bolívia|3
+Apa|Rio da fronteira com o Paraguai|3
+Miranda|Rio pantaneiro com nome de Carmen|3
+Potengi|Rio que banha Natal|3
+Mearim|Rio maranhense de pororoca|3
+Jaguaribe|Rio cearense que já foi o maior seco do mundo|3
+Poti|Rio que encontra o Parnaíba em Teresina|3
+Paraopeba|Rio mineiro atingido pela lama de 2019|3
+Verde|Cabo africano da cor da mata|2
+Pinheiros|Rio paulistano que já correu ao contrário|2
+Tamanduateí|Rio paulistano com bicho no nome|3
+Ribeira|Rio do vale que divide SP e Paraná|3
+Beberibe|Rio que encontra o Capibaribe|3
+Teles Pires|Rio que se junta ao Juruena|3
+# Ilhas
+Bali|Ilha hindu de país muçulmano|2
+Java|Ilha mais populosa e linguagem do café|2
+Sumatra|Ilha de tigre e orangotango|2
+Bornéu|Ilha dividida por três países|2
+Papua|Metade da Nova Guiné|2
+Creta|Ilha do Minotauro|2
+Rodes|Ilha do Colosso|2
+Delos|Ilha onde Apolo nasceu|3
+Ítaca|Destino atrasado de Ulisses|2
+Corfu|Ilha grega perto da Albânia|3
+Sicília|Ilha do Etna|1
+Sardenha|Ilha que lembra peixe em lata|2
+Córsega|Ilha natal de Napoleão|1
+Ibiza|Ilha das baladas sem fim|2
+Maiorca|A grande das Baleares, terra de Nadal|2
+Capri|Ilha da Gruta Azul e da salada|2
+Murano|Ilha que sopra vidro|2
+Açores|Ilhas portuguesas no meio do Atlântico|2
+Canárias|Ilhas batizadas por cães, não por aves|2
+Galápagos|Ilhas que fizeram Darwin pensar|1
+Páscoa|Ilha dos moais|1
+Taiti|Ilha que Gauguin pintou|2
+Tasmânia|Ilha do diabo de desenho animado|2
+Zanzibar|Ilha das especiarias e do Freddie|2
+Man|Ilha dos gatos sem rabo|3
+Aruba|Ilha holandesa com sol o ano todo|2
+Curaçao|Ilha do licor azul|2
+Tobago|Metade menor de Trinidad|2
+Martinica|Ilha caribenha que é França|2
+Bermudas|Triângulo ou calça curta|1
+Malvinas|Falklands, para os argentinos|2
+Ceilão|Sri Lanka, no pacote de chá|2
+Maldivas|País mais baixo do mundo|2
+Reunião|Ilha francesa que podia ser um e-mail|3
+Honshu|Ilha de Tóquio|3
+Okinawa|Ilha dos centenários|2
+Cozumel|Ilha mexicana de mergulho|3
+Manhattan|Ilha comprada por bugigangas|2
+Sentinela|Ilha do Norte que não quer visitas|3
+Ilhéu|Ilha que não chegou a crescer|2
+Bananal|Maior ilha fluvial do mundo, sem cacho|2
+Cardoso|Ilha paulista do parque em Cananeia|3
+Mel|Ilha doce do litoral paranaense|2
+Trindade|Ilha brasileira longe de tudo|3
+Marambaia|Restinga militar no Rio|3
+Tinharé|Ilha baiana de Morro de São Paulo|3
+Boipeba|Ilha baiana vizinha de Tinharé|3
+Combu|Ilha do chocolate em frente a Belém|3
+# Mares, costas e oceanos
+Índico|Oceano das monções|2
+Pacífico|Oceano batizado num dia calmo|1
+Atlântico|Oceano que separa Recife de Dacar|1
+Ártico|Oceano que tem urso e não tem pinguim|1
+Egeu|Mar com nome de pai que se jogou|2
+Jônico|Mar grego ou coluna com volutas|2
+Adriático|Mar entre a Itália e os Bálcãs|2
+Tirreno|Mar a oeste da bota|3
+Báltico|Mar quase sem sal|2
+Cáspio|Maior lago do mundo, chamado de mar|2
+Morto|Mar onde ninguém afunda|1
+Vermelho|Mar que se abriu para Moisés|1
+Aral|Mar que virou deserto de barcos|2
+Caribe|Mar dos piratas|1
+Sargaços|Mar sem praia|2
+Mancha|Canal, nódoa ou terra de Quixote|2
+Bósforo|Estreito que corta Istambul|2
+Dardanelos|Estreito que Xerxes mandou chicotear|3
+Gibraltar|Rochedo inglês na ponta da Espanha|2
+Magalhães|Estreito do navegador que não voltou|2
+Bering|Estreito entre a Rússia e o Alasca|2
+Ormuz|Estreito por onde passa muito petróleo|2
+Malaca|Estreito asiático ou bengala|3
+Áden|Golfo na saída do Mar Vermelho|3
+Golfo|Baía que cresceu|2
+Baía|A de Fundy tem a maior maré do mundo|2
+Fiorde|Vale de geleira invadido pelo mar|2
+Ria|Vale de rio afogado pelo mar|3
+Istmo|Fio de terra que segura dois pedaços|2
+Península|Quase ilha|1
+Cabo|Ponta de terra ou o posto antes de sargento|1
+Pontal|Bico de terra avançando na água|2
+Estreito|Aperto entre dois mares|2
+Canal|O do Panamá corta caminho|2
+Delta|Foz em leque com letra grega|2
+Estuário|Foz larga em que a maré entra|2
+Porto|Fim de viagem do navio|1
+Areia|Rocha que o tempo moeu|1
+Orla|Beirada disputada por quiosques|2
+Costa|Litoral ou parte de trás|2
+Litoral|Faixa que esvazia na segunda-feira|1
+Maré|A Lua a puxa duas vezes por dia|1
+Preamar|Maré no auge|2
+Baixa-mar|Hora boa de catar siri|2
+Ressaca|Mar bravo ou domingo de manhã|1
+Onda|Sobe, quebra e volta|1
+Corrente|A do Golfo aquece a Europa|2
+Humboldt|Corrente fria que refresca o Peru|2
+Coral|Animal que constrói barreira|1
+Barreira|A Grande de Corais fica na Austrália|2
+Abissal|Fundo onde a luz não chega|2
+Fossa|Vala submarina, ou esgoto sem rede|2
+Marianas|Ilhas da fossa mais funda|2
+Plataforma|Continental, antes do abismo|2
+Talude|Rampa depois da plataforma continental|3
+Salinidade|Quase dez vezes maior no Mar Morto|2
+Salina|Colhe-se branco em Mossoró|2
+Farol|Pisca na costa para ninguém bater|1
+Atracar|Encostar o navio no cais|1
+Tsunami|Onda de porto, em japonês|1
+Iceberg|Mostra um décimo do que é|1
+Banquisa|Mar congelado das regiões polares|3
+# Montanhas, desertos e relevo
+Everest|Teto do mundo com fila no topo|1
+Himalaia|Morada das neves, em sânscrito|1
+Alpes|Montanhas que Aníbal cruzou de elefante|2
+Andes|Espinha dorsal da América do Sul|1
+Atlas|Livro de mapas ou serra do Marrocos|2
+Cáucaso|Cordilheira entre o Mar Negro e o Cáspio|2
+Pireneus|Muralha entre franceses e espanhóis|2
+Apeninos|Coluna vertebral da Itália|2
+Cárpatos|Montanhas do conde Drácula|2
+Bálcãs|Península de fronteiras complicadas|2
+Rochosas|Montanhas de Denver e de Banff|2
+Etna|Vulcão siciliano que não se aposenta|2
+Vesúvio|Enterrou Pompeia numa tarde|1
+Fuji|Monte sagrado que Hokusai desenhou 36 vezes|1
+Olimpo|Montanha grega de moradores ilustres|2
+Sinai|Península e monte dos dez mandamentos|1
+Ararat|Onde a arca teria encalhado|2
+Aconcágua|Ponto mais alto das Américas|1
+Quilimanjaro|Neve pertinho da linha do Equador|2
+Cervino|Matterhorn, para os italianos|3
+Eiger|Parede norte que assusta alpinista|3
+Krakatoa|Vulcão que se ouviu a milhares de km em 1883|2
+Pelée|Vulcão que arrasou Saint-Pierre em 1902|3
+Saara|Deserto que já foi verde|1
+Atacama|Deserto mais seco do mundo|1
+Gobi|Deserto frio de dinossauros|2
+Negueve|Deserto do sul de Israel|3
+Mojave|Deserto de Las Vegas|3
+Sonora|Deserto mexicano que soa bem|3
+Patagônia|Terra de pés grandes e ventos maiores|2
+Tibete|Terra dos monges e dos iaques|2
+Decã|Planalto do sul da Índia|3
+Altiplano|Planície nas alturas da Bolívia|2
+Serrania|Conjunto de montes em fila|2
+Cordilheira|Montanhas de mãos dadas|1
+Cume|Onde o alpinista tira a foto|1
+Pico|Alto da serra ou do trânsito|1
+Monte|Branco, no alto dos Alpes|1
+Morro|Elevação que, no Rio, tem samba|1
+Colina|Roma tem sete|1
+Vale|Espaço entre montes, ou diz que serve|1
+Cânion|Itaimbezinho, por exemplo|2
+Itaimbezinho|Cânion gaúcho de Cambará do Sul|3
+Garganta|Passagem estreita, ou caminho da voz|2
+Desfiladeiro|Passagem apertada entre montanhas|2
+Encosta|Lado do morro que escorrega na chuva|1
+Vertente|Lado por onde a água desce|2
+Escarpa|Degrau gigante do relevo|2
+Penhasco|Beira perigosa de desenho animado|1
+Platô|Mesa alta do relevo|2
+Planalto|O Central abriga Brasília|1
+Planície|Relevo que não cansa o ciclista|1
+Depressão|Terreno mais baixo que o entorno|2
+Cuesta|Relevo de Botucatu, em espanhol|3
+Botucatu|Cidade paulista de bons ares, em tupi|3
+Mar de morros|Relevo mineiro, segundo Ab'Sáber|3
+Inselberg|Monte-ilha, em alemão|3
+Tepui|Montanha de topo plano, como o Roraima|3
+Duna|O vento a constrói e a carrega|1
+Barcana|Duna em forma de meia-lua|3
+Oásis|Parada com água e tâmara|1
+Uádi|Rio seco do deserto|3
+Erg|Mar de areia no Saara|3
+Caverna|Dentro dela há estalactite|1
+Gruta|A de Maquiné encantou Guimarães Rosa|2
+Dolina|Buraco redondo de terreno calcário|3
+Carste|Relevo de cavernas e sumidouros|3
+Estalactite|Goteja do teto há milênios|2
+Estalagmite|Cresce do chão, gota a gota|2
+Voçoroca|Erosão que engole pasto e estrada|2
+Erosão|Escultora sem pressa|2
+Assoreado|Rio que ficou raso de tanta terra|2
+Geleira|Rio que anda alguns metros por ano|2
+Morena|Entulho deixado pela geleira|3
+Vulcão|Montanha com boca|1
+Lava|Sai quente do vulcão, ou limpa|1
+Magma|Lava antes de sair de casa|2
+Cratera|Boca de vulcão ou buraco na Lua|1
+Caldeira|Vulcão que afundou em si mesmo|2
+Gêiser|Fonte que pontualmente explode|2
+Cinza|Fecha aeroporto quando o vulcão quer|2
+Basalto|Lava fria que deu a terra roxa|2
+Granito|Rocha do Pão de Açúcar e da pia|1
+Gnaisse|Rocha do Corcovado, parente do granito|3
+Arenito|Rocha de Vila Velha|2
+Calcário|Rocha das cavernas e do cimento|2
+Mármore|Calcário que passou por calor e pressão|2
+Xisto|Rocha que se abre em folhas|2
+Argila|Terra que vira tijolo e máscara|2
+Rocha|Assunto do geólogo|1
+Falha|A de San Andreas não tem conserto|2
+Placa|A tectônica anda poucos centímetros por ano|2
+Tremor|A terra o sente antes da mesa|2
+Sismo|Terremoto, para o jornal português|2
+Terremoto|Treino obrigatório nas escolas japonesas|1
+Richter|Americano da escala de terremotos|1
+Epicentro|Bem em cima do foco|2
+Pangeia|Continente único antes da separação|2
+Gondwana|Sul da Pangeia|3
+Laurásia|Norte da Pangeia|3
+Manto|Fica entre a crosta e o núcleo|2
+Crosta|Casca do planeta|1
+Solo|Chão do agrônomo|2
+Húmus|Matéria escura que engorda a terra|2
+Terra roxa|Solo vermelho que italiano batizou|2
+Loess|Solo amarelo trazido pelo vento na China|3
+Turfa|Carvão que ainda não chegou lá|3
+Aquífero|O Guarani fica debaixo dos nossos pés|2
+Lençol|O freático não se estende na cama|2
+Nascente|Berço do rio|1
+Olho-d'água|Onde o rio abre a pálpebra|2
+Afluente|Rio que desiste do nome|2
+Meandro|Curva de rio preguiçoso|2
+Leito|Cama do rio|1
+Margem|Beira do rio e do caderno|1
+Jusante|Para onde o rio vai|2
+Montante|De onde o rio vem, ou quantia|2
+Vazante|Quando o Pantanal seca|2
+Cheia|Metade do ano no Pantanal|2
+Bacia|A do Amazonas não cabe no banheiro|1
+Divisor|O de águas decide o rumo da chuva|2
+Queda|Cascata, ou o que se teme na escada|2
+Salto|O Ángel é o mais alto do mundo|2
+Catarata|Vitória, Niágara ou problema de vista|1
+Niágara|Queda que divide EUA e Canadá|1
+Corredeira|Trecho de rio para quem tem capacete|2
+Sete Quedas|Maravilha que o lago de Itaipu cobriu|2
+Lago|O mais fundo é o Baikal|1
+Baikal|Lago mais profundo do mundo|2
+Titicaca|Lago mais alto com navio|2
+Ladoga|Lago vizinho de São Petersburgo|3
+Como|Lago italiano de Clooney|2
+Ness|Lago escocês de um só monstro|2
+Erie|Grande Lago vizinho de Cleveland|3
+Huron|Grande Lago entre Michigan e Ontário|3
+Balaton|Praia dos húngaros|3
+Pântano|Terreno que engole bota|1
+Brejo|Para onde a vaca foi|1
+Represa|Lago que o homem inventou|1
+# Clima
+Monção|Vento que marca a chuva na Índia|2
+Alísios|Ventos que trouxeram as caravelas|2
+Siroco|Vento do Saara que chega à Itália|3
+Mistral|Vento frio da Provença|3
+Föhn|Vento quente dos Alpes e secador alemão|3
+Zonda|Vento quente argentino|3
+Pampeiro|Vento frio argentino|3
+Tufão|Furacão do Pacífico asiático|2
+Furacão|Ganha nome de gente no Caribe|1
+Ciclone|Gira no sentido horário no sul|2
+Tornado|Funil que leva Dorothy|1
+Brisa|Vento de praia que cansa menos|1
+El Niño|Aquece o Pacífico perto do Natal|2
+La Niña|Esfria o Pacífico|2
+Catarina|Furacão raro que atingiu o Sul em 2004|2
+Chuva|Belém a tem quase toda tarde|1
+Granizo|Gelo que amassa capô|1
+Geada|Pesadelo do cafezal paranaense|1
+Neve|Atração eventual de São Joaquim|1
+Nevasca|Fecha a estrada e o aeroporto de branco|2
+Névoa|Visita as serras de manhã|1
+Orvalho|Molha o pasto sem chover|1
+Umidade|Baixa em Brasília em agosto|2
+Estiagem|Seca, em linguagem de meteorologista|2
+Trópico|O de Capricórnio corta São Paulo|2
+Capricórnio|Trópico e signo de dezembro|2
+Câncer|Trópico que cruza o México e o Saara|2
+Polar|Frente que derruba a temperatura|2
+Equatorial|Clima quente e chuvoso o ano todo|2
+Semiárido|Clima do sertão|2
+Temperado|Clima das quatro estações bem marcadas|2
+Tundra|Vegetação rasteira do gelo|2
+Taiga|Floresta de pinheiros da Sibéria|2
+Savana|Cerrado africano com leões|2
+Estepe|Planície seca ou pneu reserva|2
+Pradaria|Campo onde pastavam bisões|2
+Selva|Floresta em que se entra com guia|2
+Mata|Ciliar, protege a beira do rio|2
+Cocais|Mata maranhense de babaçu|2
+Campo|Lugar de vaca, longe da cidade|2
+Vereda|Caminho de buritis no cerrado|2
+Inverno|Junho no Sul, dezembro no Norte|1
+Verão|Janeiro aqui, julho lá|1
+Solstício|Dia mais longo ou mais curto do ano|2
+Equinócio|Dia e noite empatam|2
+Zênite|Ponto bem acima da cabeça|2
+Aurora|Boreal, luz dos polos|2
+Isoterma|Linha que une temperaturas iguais|2
+Altitude|Falta de ar em La Paz|2
+# Cartografia e orientação
+Mapa|Diz onde fica o tesouro|1
+Globo|Mapa que não mente na forma|2
+Escala|Um para um milhão, por exemplo|1
+Legenda|Explica o mapa ou o filme estrangeiro|1
+Mercator|Fez a Groenlândia parecer a África|2
+Peters|Projeção que estica a África|3
+Ptolomeu|Desenhou o mundo sem sair de Alexandria|2
+Cantino|Planisfério de 1502 obtido por espionagem|3
+Portulano|Mapa costeiro dos navegadores medievais|3
+Planisfério|A Terra espichada na parede|2
+Meridiano|O de Greenwich é o zero|2
+Greenwich|Bairro londrino da longitude zero|2
+Paralelo|Linha deitada do globo|2
+Latitude|Distância até a linha do Equador|2
+Longitude|Problema que o relógio de Harrison resolveu|2
+Hemisfério|Metade do mundo|2
+Polo|O Sul é mais frio|1
+Eixo|A Terra gira nele, inclinada|2
+Coordenada|Par de números que acha qualquer lugar|2
+Norte|Direção do ímã|1
+Sul|Onde aponta o Cruzeiro no céu|1
+Leste|Lado em que o sol acorda|1
+Oeste|Onde o Sol se põe|1
+Oriente|O Médio e o Extremo ficam nele|2
+Ocidente|Lado que se desorienta|2
+Nordeste|Região dos nove estados|2
+Sudeste|Região de quatro estados e muito trânsito|2
+Rosa|A dos ventos não tem espinho|1
+Rumo|Direção, no navio ou na vida|1
+Cota|Número de altura no mapa|2
+Curva|A de nível liga pontos de mesma altura|2
+Sextante|Media o Sol do convés|2
+GPS|Recalculando rota (sigla)|1
+Satélite|Fotografa o desmatamento do alto|2
+Topógrafo|Profissional do tripé na beira da estrada|2
+Geógrafo|Estuda o espaço sem sair da Terra|2
+Cartógrafo|Desenha o que não pode ver inteiro|2
+Fuso|O Brasil tem quatro|2
+Antípoda|Quem está do outro lado do mundo|2
+IBGE|Conta os brasileiros e desenha o país (sigla)|1
+Fronteira|Linha que rio, serra ou briga desenham|1
+Divisa|Limite entre estados|1
+Limite|Fim de um município ou da paciência|1
+Enclave|País cercado por outro, como Lesoto|2
+# Continentes e regiões
+África|Continente do Cairo ao Cabo|1
+Ásia|Continente que tem mais da metade do mundo|1
+Europa|Continente raptado por Zeus|1
+América|Continente do navegador errado|1
+Oceania|Continente de ilhas|1
+Antártida|Continente sem país nem prefeito|1
+Ibéria|Península de dois países e meio|2
+Lapônia|Endereço do Papai Noel|2
+Sibéria|Lugar frio para mandar desafeto|1
+Bretanha|Região francesa de menires e crepes|2
+Provença|Lavanda do sul da França|2
+Alsácia|Região francesa de sotaque alemão|2
+Normandia|Praias do Dia D e do camembert|2
+Toscana|Região italiana de ciprestes e vinho|2
+Úmbria|Região de São Francisco de Assis|3
+Puglia|Salto da bota|3
+Calábria|Ponta da bota|2
+Lombardia|Região de Milão|2
+Baviera|Estado alemão da Oktoberfest|2
+Prússia|Reino do azul e do Kaiser|2
+Saxônia|Terra alemã de Leipzig e Dresden|2
+Galícia|Fala galego e fica no noroeste espanhol|2
+Catalunha|Terra de Gaudí e de Dalí|2
+Aragão|Reino espanhol de Fernando|2
+Castela|Metade do casamento de Isabel e Fernando|2
+Andaluzia|Sul espanhol do flamenco|2
+Alentejo|Terra portuguesa de cortiça e calma|2
+Escócia|Tem monstro no lago e saia no homem|1
+Gales|País de dragão vermelho na bandeira|2
+Flandres|Região belga e folha de lata|3
+Transilvânia|Região romena de vampiro|1
+Crimeia|Península do Mar Negro|2
+Anatólia|Parte asiática da Turquia|2
+Levante|Leste do Mediterrâneo|2
+Magreb|Marrocos, Argélia e Tunísia juntos|2
+Sahel|Faixa seca ao sul do Saara|3
+Punjab|Terra dos cinco rios|3
+Caxemira|Região do Himalaia e lã macia|2
+Bengala|Golfo a leste da Índia, ou apoio|2
+Indochina|Península do Vietnã, do Laos e do Camboja|2
+Manchúria|Nordeste da China|2
+Polinésia|Triângulo entre Havaí, Páscoa e Nova Zelândia|2
+Texas|Estado da estrela solitária|2
+Alasca|Estado que os russos venderam barato|1
+Havaí|Estado americano sem vizinho|2
+Flórida|Estado dos jacarés e aposentados|2
+Nevada|Estado de Las Vegas|2
+Utah|Estado dos mórmons|2
+Ohio|Estado que soa como bom-dia em japonês|2
+Iowa|Milharal e prévias eleitorais|3
+Maine|Estado de lagosta e Stephen King|3
+Oregon|Trilha do velho oeste|3
+Quebec|Canadá em francês|2
+Terra do Fogo|Arquipélago gelado de nome quente|2
+# Povos e línguas
+Celta|Povo da Irlanda antiga e carro da Chevrolet|2
+Basco|Povo de língua sem parentes|2
+Berbere|Povo do Atlas, antes dos árabes|2
+Tuaregue|Povo azul do Saara|2
+Beduíno|Morador do deserto que se muda|2
+Curdo|Povo grande sem país|2
+Persa|Povo do Irã, tapete e gato|2
+Hindu|Fiel do Ganges|2
+Sikh|Turbante do Punjab|2
+Tâmil|Povo e língua do sul da Índia|3
+Mongol|Povo de Gengis e do ger|2
+Uigur|Povo muçulmano do oeste da China|3
+Maori|Povo do haka|2
+Inuit|Povo do Ártico, dono da palavra iglu|2
+Sami|Povo das renas da Lapônia|3
+Massai|Povo queniano de manto vermelho|2
+Zulu|Povo e língua sul-africanos, ou Z no rádio|2
+Suaíli|Língua de "hakuna matata"|2
+Quéchua|Língua dos incas|2
+Aimará|Povo do Titicaca|2
+Mapuche|Povo que resistiu a incas e espanhóis|3
+Maia|Povo de Chichén Itzá|2
+Asteca|Povo de Tenochtitlán|2
+Inca|Povo de Machu Picchu|1
+Taíno|Povo que recebeu Colombo|3
+Catalão|Língua de Gaudí e de Messi menino|2
+Galego|Quase português, com x em tudo|2
+Farsi|Língua de Teerã|2
+Hebraico|Língua lida da direita para a esquerda|2
+Urdu|Língua oficial do Paquistão|2
+Hindi|Língua de Bollywood|1
+Cigano|Povo de raízes indianas, sem país próprio|2
+Nômade|Mora onde a barraca está|1
+Etnia|Grupo de língua e costumes em comum|2
+Censo|Pergunta de porta em porta a cada década|1
+# Bandeiras e símbolos
+Folha|Está na bandeira do Canadá|1
+Dragão|Está na bandeira do Butão|2
+Águia|Pousa na bandeira do México|2
+Cedro|Árvore da bandeira do Líbano|2
+Tricolor|Bandeira da França, da Itália e da Irlanda|2
+Listra|A bandeira americana tem treze|1
+Estrela|Cinquenta na bandeira americana|1
+Mastro|Onde a bandeira mora|1
+Flâmula|Bandeira comprida de clube|2
+Pavilhão|Bandeira ou tenda de exposição|2
+# Brasil
+Mata Atlântica|Bioma que quase todo brasileiro pisa|2
+Amazônia|Exporta chuva em rios voadores|1
+Matopiba|Fronteira agrícola de quatro estados|3
+Zona da Mata|Faixa úmida do Nordeste ou de Minas|2
+Triângulo|Região mineira de Uberlândia|1
+Uberlândia|Maior cidade do Triângulo Mineiro|2
+Contagem|Cidade mineira que parece aritmética|2
+Ipatinga|Cidade mineira da Usiminas|3
+Itatiaia|Parque nacional mais antigo do país|3
+Agulhas Negras|Pico do Itatiaia que só costura nuvem|3
+Bandeira|Pico do Caparaó|2
+Marumbi|Pico paranaense de montanhistas|3
+Espinhaço|Serra que corre de Minas à Bahia|3
+Cipó|Serra mineira de cachoeiras|3
+Capivara|Serra piauiense das pinturas|2
+Ibiapaba|Serra cearense de clima ameno|3
+Ubajara|Gruta e bondinho no Ceará|3
+Bodoquena|Serra vizinha de Bonito|3
+Aparados|Da Serra, parque dos cânions|3
+Tambaba|Praia naturista da Paraíba|3
+Pipa|Praia potiguar que o vento conhece|2
+Jericoacoara|Vila cearense de duna e pedra furada|2
+Canoa Quebrada|Praia cearense de lua e estrela|2
+Morro Branco|Falésias coloridas do Ceará|3
+Galinhas|O porto delas fica em Pernambuco|1
+Maragogi|Praia alagoana de galés|2
+Itaúnas|Vila capixaba que a areia engoliu|3
+Guarapari|Praia capixaba das areias radioativas|2
+Vila Velha|Cidade capixaba do convento da Penha|2
+Arpoador|Pedra carioca do aplauso ao pôr do sol|2
+Saquarema|Lá o surfe tem campeonato mundial|2
+Cabo Frio|Cidade fluminense de água gelada|2
+Arraial do Cabo|Caribe fluminense de água gelada|2
+Bombinhas|Península catarinense de mergulho|3
+Garopaba|Praia catarinense das baleias-francas|3
+Imbituba|Porto catarinense das baleias|3
+Cambará|Cidade gaúcha dos cânions|3
+Uruguaiana|Fronteira gaúcha com Paso de los Libres|3
+Livramento|Cidade gaúcha colada em Rivera|3
+Ponta Porã|Vira Pedro Juan Caballero ao atravessar a rua|2
+Tabatinga|Cidade amazonense vizinha de Letícia|3
+Cametá|Cidade paraense no baixo Tocantins|3
+Bragança|Cidade paraense da farinha|3
+Alter do Chão|Praia de rio em Santarém|2
+Oriximiná|Cidade paraense de cinco sílabas|3
+Balsas|Cidade maranhense da soja|3
+Barreirinhas|Porta dos Lençóis|3
+Sinop|Cidade mato-grossense com nome de sigla|3
+Sorriso|Capital da soja com nome alegre|3
+Cáceres|Cidade do Pantanal mato-grossense|3
+Dourados|Cidade sul-mato-grossense e peixes de rio|2
+Aquidauana|Portal do Pantanal sul|3
+Anápolis|Cidade goiana dos remédios|3
+Caldas Novas|Água quente em Goiás|2
+Pirenópolis|Cidade goiana das cavalhadas|2
+Ribeirão Preto|Capital do agronegócio e do chope paulista|2
+Piracicaba|Lugar onde o peixe para|2
+Holambra|Cidade paulista das flores e dos tamancos|2
+Atibaia|Cidade paulista dos morangos|2
+Campos do Jordão|Inverno chique na serra paulista|1
+Peruíbe|Litoral paulista de lama medicinal|3
+Guarujá|Praia da Baixada Santista|1
+Paranaguá|Porto da soja, perto da Ilha do Mel|2
+Morretes|Cidade paranaense do barreado|3
+Suape|Porto pernambucano|3
+Pecém|Porto cearense|3
+Tubarão|Porto capixaba do minério ou peixe com fama|3
+Megalópole|Metrópoles emendadas|2
+Conurbação|Cidades que cresceram até se encostar|2
+Subúrbio|Onde o trem para|2
+Periferia|Longe do centro, perto do mundo|1
+Êxodo|O rural encheu as cidades|2
+Migrante|Muda de lugar levando a mala|1
+Município|São mais de cinco mil no país|1
+Distrito|O Federal não tem prefeito|1
+Capital|Cuida do governo ou do dinheiro|1
+Povoado|Lugar pequeno demais para ter prefeito|2
+# Mais nomes curtos
+Iaque|Boi peludo do Himalaia|2
+Iurta|Tenda redonda da Mongólia|3
+Iglu|Casa de gelo com porta baixa|1
+Fado|Trilha sonora de Lisboa|1
+Souk|Mercado labiríntico de Marrakech|3
+Medina|Parte antiga e murada da cidade árabe|2
+Casbá|Cidadela no alto de Argel|3
+Dique|Holandês põe o dedo para não vazar|1
+Pólder|Terra que a Holanda tirou do mar|3
+Eclusa|Elevador de navio do Panamá|2
+Moinho|Silhueta holandesa que gira|1
+Rota|A da Seda ligava a China a Roma|2
+Seda|Rota de Marco Polo|1
+Trilha|Inca, até Machu Picchu|2
+Marco Polo|Veneziano que contou a China|1
+Amundsen|Chegou ao Polo Sul antes de Scott|2
+Scott|Perdeu a corrida do Polo Sul|3
+Hillary|Neozelandês no topo do Everest em 1953|2
+Tenzing|Xerpa que subiu o Everest com Hillary|3
+Xerpa|Povo que carrega a fama dos alpinistas|2
+Cook|Capitão inglês morto no Havaí|2
+Gama|Vasco que achou o caminho das Índias|1
+Bojador|Quem quer passar dele passa além da dor|3
+Boa Esperança|Cabo que antes era das Tormentas|2
+Horn|Cabo temido no sul do Chile|3
+Agulhas|Cabo mais ao sul da África|3
+Roca|Cabo mais ocidental da Europa continental|3
+Seixas|Ponta paraibana, extremo leste do país|3
+Moa|Rio acriano que nasce no extremo oeste|3
+Caburaí|Monte que desbancou o Oiapoque no norte|3
+Sal|Ilha de Cabo Verde ou tempero de Uyuni|2
+Uyuni|Salar boliviano que vira espelho|2
+Lhama|Carteiro peludo dos Andes|1
+Puna|Mal da altitude e planalto andino|3
+Lagoa|Água parada dos Patos|1
+Riacho|Rio que ainda não cresceu|1
+Chaco|Planície quente do Paraguai|2
+Llanos|Planícies da Venezuela|3
+Acácia|Árvore onde a girafa almoça|2
+Baobá|Árvore gorda do Senegal|2
+Tâmara|Fruta de oásis|1
+Oliva|Fruta que cobre a Andaluzia|2
+Tulipa|Já valeu uma casa em Amsterdã|2
+Arroz|Desenha degraus nas montanhas de Bali|1
+Terraço|Degrau agrícola dos incas|2
+Trigo|Ouro da Ucrânia e do pampa argentino|1
+Mina|Buraco lucrativo do Atacama|1
+Ferro|Minério de Kiruna e de Itabira|1
+Estanho|Metal que a Bolívia exportou|2
+Lítio|Metal dos salares andinos|2
+Níquel|Metal da Nova Caledônia e do troco|2
+Cinturão|O de Fogo contorna o Pacífico|2
+Azul|Danúbio, para Strauss|1

@@ -1,0 +1,1037 @@
+# Teoria e partitura
+Dó|Primeira da escala, ou pena de alguém|1
+Ré|Nota que tira o carro da vaga|1
+Mi|Corda mais grave e mais aguda do violão|2
+Fá|Nota que dá nome à clave dos graves|2
+Sol|Astro que virou nota|1
+Lá|Nota de 440 hertz|2
+Si|Última antes de voltar ao dó|1
+Tônica|Nota de repouso, ou parceira do gim|2
+Dominante|Quinto grau, louco para resolver|2
+Sensível|Sétimo grau, a um fio do repouso|3
+Grau|Lugar da nota na escala, ou na lente|2
+Terça|Intervalo que decide se o acorde é triste|2
+Quarta|Distância de dó a fá, no meio da semana|1
+Quinta|Intervalo do power chord e véspera de sexta|1
+Sexta|Grau da escala mais esperado do escritório|1
+Oitava|De um dó ao dó seguinte|1
+Nona|A última sinfonia de Beethoven|1
+Uníssono|Todos na mesmíssima nota|1
+Trítono|Intervalo apelidado de diabo na música|3
+Intervalo|Distância entre notas, ou hora do café|1
+Semitom|Passo entre teclas vizinhas do piano|2
+Semínima|Vale duas colcheias|3
+Mínima|Metade da semibreve|2
+Semibreve|Figura redonda e sem haste|2
+Breve|Nota longa, apesar do nome|2
+Fusa|Metade de uma semicolcheia|3
+Semifusa|Quatro bandeirinhas na haste e muita pressa|3
+Haste|Perna da semínima, ou dos óculos|1
+Pausa|Silêncio com hora para acabar|1
+Silêncio|Também se escreve na partitura|2
+Compasso|Divide a pauta, ou desenha círculos|1
+Binário|Compasso de marcha, código de máquina|2
+Ternário|Compasso que rodopia no salão|2
+Tempo|O músico conta, o relógio também|1
+Pulso|Batida constante, no braço ou na música|1
+Andamento|Velocidade da música, ou do projeto|2
+Anacruse|Notas que chegam antes do primeiro compasso|3
+Ligadura|Curva que emenda duas notas|2
+Staccato|Notas curtas e separadas, em italiano|2
+Legato|Sem buraco entre as notas, em italiano|3
+Pizzicato|Violino que dispensa o arco|2
+Glissando|Escorregão de uma nota até outra|3
+Trinado|Duas notas em alta rotação, ou canário|2
+Ornamento|Enfeite barroco, na nota ou na fachada|2
+Arpejo|Acorde servido uma nota por vez|2
+Vibrato|Tremidinha que aquece a nota longa|2
+Tremolo|Mesma nota repetida a toda velocidade|2
+Forte|Letra f na partitura, muralha no morro|2
+Crescendo|Do sussurro ao estrondo|1
+Dinâmica|Vai do pianíssimo ao fortíssimo|2
+Adágio|Andamento calmo, ou provérbio|2
+Allegro|Rápido e contente, em italiano|2
+Andante|Ritmo de caminhada, ou cavaleiro errante|2
+Presto|Rapidíssimo, ou deixo de imprestável|2
+Largo|Andamento bem lento, ou praça|2
+Vivace|Andamento cheio de vida, em italiano|2
+Lento|Andamento de quem não tem deploy hoje|1
+Grave|Som de contrabaixo, ou caso de hospital|1
+Agudo|Som de flautim, acento de "café"|1
+Scherzo|"Brincadeira" italiana dentro da sinfonia|3
+Minueto|Dança de peruca, passinho e mesura|2
+Gavota|Dança francesa das suítes barrocas|3
+Giga|Fecha a suíte barroca, ou lota o pendrive|3
+Sarabanda|Dança lenta que já foi escandalosa|3
+Mazurca|Dança polonesa cara a Chopin|2
+Polonaise|Dança que Chopin fez heroica|2
+Polca|Dança boêmia que ajudou a gerar o maxixe|2
+Coda|Cauda da partitura|2
+Cadência|Hora de o solista se exibir sozinho|2
+Motivo|Quatro notas bastam na Quinta de Beethoven|2
+Tema|O que as variações variam|1
+Variação|Goldberg batizou trinta|3
+Frase|Também se toca, com respiro no final|2
+Movimento|A sinfonia clássica costuma ter quatro|1
+Abertura|Orquestra toca, pano ainda fechado|1
+Interlúdio|Música de passagem entre dois trechos|2
+Partitura|Leitura de cabeceira do regente|1
+Cifra|Acorde em letra, ou dinheiro em número|1
+Tablatura|Mostra onde pôr o dedo, não qual é a nota|2
+Modo|Dórico, frígio ou de usar|2
+Dórico|Coluna simples, escala antiga|2
+Lídio|Modo grego de quarta aumentada|3
+Frígio|Modo de sabor espanhol, gorro da República|3
+Menor|Tom com fama de triste|1
+Maior|Tom com fama de feliz|1
+Atonal|Música sem centro, à moda de Schoenberg|3
+Dodecafonismo|Doze sons em fila, sem favoritos|3
+Cromática|Escala que não pula nenhuma tecla|2
+Pentatônica|Escala de cinco notas do solo de blues|2
+Enarmonia|Dó sustenido e ré bemol, por exemplo|3
+Diapasão|Garfo que só serve o lá|2
+Afinação|Costuma faltar no chuveiro|1
+Afinador|Visita o piano e discute com cada corda|1
+Afinar|Torcer a cravelha até acertar|1
+Solfejo|Cantar as notas pelo próprio nome|2
+Ouvido|O absoluto reconhece a nota sem ajuda|1
+Absoluto|Ouvido que dispensa diapasão|1
+Harmônico|Som fantasma de quem só roça a corda|3
+Tessitura|Faixa em que a voz trabalha sem sofrer|3
+Pestana|Dedo sobre todas as cordas, ou cílio|2
+Capotraste|Grampo que sobe o tom do violão|3
+Dedilhado|Violão sem palheta e sem pressa|2
+Palhetada|Golpe do guitarrista na corda|2
+Ritornelo|Dois-pontos que mandam repetir|3
+Polifonia|Várias vozes, cada uma com sua vida|2
+Monodia|Uma só linha de canto|3
+Cânone|"Frère Jacques", quando a turma entra em fila|2
+Neuma|Rabisco medieval, avô da nota|3
+Guido|Monge de Arezzo que batizou as notas|3
+Gregoriano|Canto de mosteiro com nome de papa|1
+Madrigal|Canção polifônica da Renascença italiana|2
+Motete|Peça sacra a várias vozes|3
+Salmo|Canto atribuído ao rei Davi|1
+Hino|Ouve-se de pé|1
+Missa|Bach fez uma monumental, em si menor|2
+Miserere|Mozart menino o copiou de ouvido em Roma|3
+Kyrie|Pedido grego no começo da missa cantada|3
+Aleluia|Coro de Handel que levanta a plateia|1
+Amém|Última palavra de muito coral|1
+Lied|Canção alemã de Schubert|3
+Opus|Etiqueta numerada na obra do compositor|2
+Köchel|O K antes do número nas obras de Mozart|3
+Estudo|Peça de Chopin que também é lição|2
+Balada|Gênero de Chopin, ou programa de sábado|1
+Serenata|Mozart fez uma pequena e noturna|1
+Seresta|Cantoria ao luar, em bom português|2
+Rapsódia|Húngara em Liszt, azul em Gershwin|2
+Improviso|O jazzista inventa, Schubert escreveu|1
+Bagatela|Coisa à toa, ou Für Elise|2
+Elise|Destinatária da bagatela de Beethoven|2
+Barcarola|Canção de gondoleiro|3
+Marcha|Nupcial, militar ou do carro|1
+Marchinha|Carnaval de salão em dois tempos|1
+Quarteto|Dois violinos, viola e violoncelo|1
+Quinteto|Schubert fez um para a truta|2
+Truta|Peixe que nada num quinteto de Schubert|3
+Notação|Escrita da música, ou da matemática|2
+Entoar|Pôr a melodia na voz|2
+
+# Orquestra e instrumentos
+Orquestra|Cem músicos obedecem a uma varinha|1
+Sinfônica|Orquestra das grandes, como a OSESP|1
+Filarmônica|A de Viena toca no Ano-Novo|2
+Câmara|Música para poucos, em sala pequena|1
+Banda|Chico a viu passar|1
+Coreto|Palco redondo no meio da praça|1
+Fanfarra|Metais e tambores no desfile da escola|1
+Regente|Maestro, ou Feijó|1
+Spalla|Violinista que aperta a mão do maestro|3
+Naipe|Família da orquestra ou do baralho|1
+Sopro|Família da flauta e do trompete|1
+Madeira|Família da flauta, mesmo a de prata|2
+Metais|Naipe do trombone|1
+Percussão|Família em que tudo apanha|1
+Cozinha|Baixo e bateria, na gíria dos músicos|3
+Tutti|Todos juntos, na partitura|2
+Corda|O piano esconde mais de duzentas|2
+Cravelha|Pino de madeira que estica a corda|3
+Tarraxa|Gira na cabeça do violão|2
+Traste|Filete no braço, ou sujeito imprestável|2
+Braço|Parte do violão onde a mão esquerda mora|1
+Casa|Vão entre dois trastes|2
+Mão|Direita na melodia, esquerda no acorde|1
+Ponte|Trecho entre a estrofe e o refrão|2
+Alma|Pauzinho escondido dentro do violino|3
+Tampo|Face do violão|2
+Boca|Buraco redondo no meio do violão|1
+Caixa|Tambor de rufo, ou de som|1
+Rufo|Suspense de tambor antes do salto mortal|2
+Pele|Membrana do tambor|1
+Baqueta|Par que o baterista joga para a plateia|1
+Prato|Disco de metal que explode no clímax|1
+Bumbo|Tambor tocado com o pé|1
+Chimbal|Par de pratos que abre e fecha no pedal|3
+Crina|Rabo de cavalo a serviço do violino|2
+Breu|Resina que faz o arco falar|2
+Palheta|Lasca que vibra no clarinete|2
+Bocal|Ponto de encontro do lábio e do trompete|1
+Surdina|Abafa o trompete de Miles Davis|2
+Pistão|Válvula de trompete e de motor|2
+Vara|Parte móvel do trombone|1
+Fole|Pulmão da sanfona|2
+Tecla|Preta ou branca, de tocar ou digitar|1
+Pedal|Segura o som do piano, ou move a bike|1
+Martelo|Bate na corda dentro do piano|1
+Cauda|O piano de concerto tem, o vestido também|1
+Marfim|Cobria as teclas brancas de antigamente|1
+Ébano|Par do marfim no dueto de Paul e Stevie|2
+Estante|Móvel de livros ou de partitura|1
+Luthier|Artesão que dá alma ao violino|2
+Stradivarius|Violino que custa uma mansão|1
+Amati|Família de luthiers, antes de Stradivari|3
+Cremona|Cidade italiana dos grandes violinos|3
+Clarinete|Abre a Rhapsody in Blue com um lamento|2
+Clarone|Irmão grave do clarinete|3
+Trompete|Inflava as bochechas de Dizzy Gillespie|2
+Trombone|Metal que estica e encolhe para mudar de nota|1
+Flautim|Miúdo e o mais agudo das madeiras|2
+Pífano|Flauta das bandas de Caruaru|2
+Ocarina|Flauta de Link, em Zelda|2
+Contrabaixo|Toca-se de pé, de tão grande|1
+Violoncelo|Canta entre os joelhos de quem toca|1
+Celesta|Voz de sininho da Fada Açucarada|3
+Tímpano|Tambor afinado, ou membrana do ouvido|1
+Xilofone|Esqueletos soam assim em Saint-Saëns|2
+Marimba|Xilofone africano com cabaças|2
+Vibrafone|Lâminas de metal, sonho de Lionel Hampton|3
+Pianola|Toca sozinha, com rolo de papel|2
+Realejo|Manivela, música e periquito|2
+Bandoneón|Fole portenho de Troilo|2
+Harmônio|Órgão de fole, de igreja pequena|3
+Gamba|Viola antiga presa entre as pernas|3
+Guitarra|Elétrica no rock, portuguesa no fado|1
+Ukulele|Quatro cordas havaianas|1
+Balalaica|Três cordas russas em caixa triangular|2
+Sitar|Cordas indianas em Norwegian Wood|2
+Tabla|Par de tambores da música indiana|3
+Koto|Longa cítara japonesa|3
+Gamelão|Orquestra de gongos de Java e Bali|3
+Bongô|Par de tambores cubanos, no colo|2
+Conga|Tambor cubano alto e estreito|2
+Cajón|Caixote peruano em que o músico senta|2
+Maraca|Chocalho que se toca aos pares|1
+Caxixi|Cestinho que acompanha o berimbau|3
+Xequerê|Cabaça vestida de contas|3
+Ganzá|Chocalho cilíndrico do samba|2
+Reco-reco|Raspa e ronca, com nome em dobro|1
+Repinique|Tambor agudo que chama a bateria|3
+Atabaque|Tambor que chama os orixás|1
+Alfaia|Tambor grave do maracatu|3
+Castanhola|Concha de madeira na mão da espanhola|1
+Matraca|Tabuinha barulhenta do boi maranhense|2
+Apito|Voz do mestre de bateria|1
+Chocalho|Instrumento de bebê e de sambista|1
+Vuvuzela|Trilha irritante da Copa de 2010|1
+Berrante|Chifre que chama a boiada|1
+Corneta|Acorda o quartel|1
+Clarim|Toque agudo de alvorada|2
+Trombeta|Derrubou os muros de Jericó|1
+Kazoo|Tubinho que se toca cantarolando|3
+Kalimba|Lâminas tocadas com os polegares|2
+Kora|Harpa de 21 cordas do griô|3
+Oud|Alaúde árabe, em três letras|3
+Griô|Guarda a memória da África na voz|3
+Charango|Cordas andinas em casco de tatu|3
+Quena|Flauta reta dos Andes|3
+Pã|Deus que fez flauta de caniços|2
+Cavaquinho|Quatro cordas que choram em Brasileirinho|1
+Escaleta|Teclado que se sopra|2
+Mellotron|Teclado de fitas em Strawberry Fields|3
+Hammond|Órgão elétrico do rock e do gospel|3
+Fender|Marca da Stratocaster|2
+Gibson|Marca da Les Paul|2
+Marshall|Amplificador que o rock empilha|3
+Steinway|Piano que o concertista exige|3
+Gaiteiro|Escocês de saia ou gaúcho de bombacha|2
+Pianista|Tem oitenta e oito chances de errar|2
+Baixista|Esquecido na foto da banda|2
+Baterista|Alvo das piadas entre músicos|2
+Violeiro|Almir Sater, por ofício|2
+
+# Gêneros e danças
+Pagode|Samba de fundo de quintal|1
+Axé|Saudação que virou som de trio elétrico|1
+Sertanejo|Gênero das duplas de primeira e segunda voz|1
+Modinha|Canção sentimental do Brasil Império|2
+Moda|De viola, no sertão; de desfile, em Milão|1
+Maracatu|Cortejo de rei, rainha e alfaia|2
+Embolada|Desafio de língua rápida e pandeiro|2
+Carimbó|Ritmo do Pará com nome de tambor|2
+Lambada|Dança colada que girou o mundo em 1989|1
+Brega|Romântico assumido, de Reginaldo Rossi|1
+Arrocha|Bolero baiano de teclado e aperto|2
+Mangue|Lama que deu beat no Recife|2
+Boi|O Garantido é vermelho, o Caprichoso é azul|1
+Toada|Canção do boi de Parintins|2
+Aboio|Canto do vaqueiro para a boiada|2
+Xaxado|Dança de cangaceiro, com rifle por dama|2
+Afoxé|Os Filhos de Gandhy, no Carnaval|2
+Ijexá|Ritmo de afoxé, de origem iorubá|3
+Olodum|Bloco do Pelourinho que gravou com Michael|1
+Congada|Festa em que se coroa um rei africano|2
+Batuque|Reunião de tambores|1
+Vanerão|Baile gaúcho em alta velocidade|3
+Chamamé|Ritmo de fronteira, sanfona e suspiro|3
+Milonga|Prima campeira do tango|2
+Guarânia|Gênero paraguaio de Índia|3
+Chula|Dança de homem só, sobre uma lança|3
+Trap|Rap de batida arrastada, armadilha em inglês|2
+Salsa|Dança caribenha, ou tempero verde|1
+Merengue|Dança dominicana, ou suspiro da torta|1
+Cúmbia|Ritmo que a Colômbia deu à América|2
+Mambo|Pérez Prado o numerava: o 5 pegou|2
+Rumba|Ritmo cubano, avô da salsa|2
+Bachata|Ritmo romântico da República Dominicana|2
+Habanera|Ritmo cubano da entrada de Carmen|3
+Reggaeton|Batida porto-riquenha de Gasolina|2
+Dub|Reggae desmontado na mesa de som|3
+Soca|Ritmo de Trinidad, ou martela no pilão|3
+Zouk|Ritmo das Antilhas francesas|3
+Morna|Saudade cabo-verdiana, nem quente nem fria|3
+Kuduro|Dança angolana de quadril rígido|2
+Semba|Ritmo angolano, primo do nosso samba|3
+Afrobeat|Invenção nigeriana de Fela Kuti|3
+Gospel|Música de igreja que formou Aretha|1
+Ragtime|Piano sincopado de Scott Joplin|3
+Swing|Jazz das big bands, balanço em inglês|2
+Bebop|Jazz nervoso de Parker e Gillespie|3
+Cool|Jazz de Miles que nasceu com frieza|3
+Country|Chapéu, violão e Nashville|1
+Bluegrass|Caipira americano de banjo veloz|3
+Folk|Violão e gaita antes de Dylan se eletrizar|2
+Techno|Batida que Detroit exportou para Berlim|2
+Trance|Eletrônica que promete transe|2
+Emo|Franja no olho e coração partido|1
+Indie|Independente, até assinar com a gravadora|1
+Hardcore|Punk com o dobro da pressa|2
+Thrash|Metal veloz de Slayer e Metallica|3
+Prog|Rock de vinte minutos e tema de ficção|3
+Glam|Rock de plataforma e purpurina|3
+K-pop|Coreografia impecável, made in Seul|1
+Raga|Base melódica da música indiana|3
+Klezmer|Festa judaica com clarinete que ri e chora|3
+Tarantela|Dança italiana com nome de aranha|2
+Mariachi|Serenata de sombreiro e trompete|1
+Bolerão|Dois pra lá, dois pra cá, à moda antiga|2
+Candombe|Tambores afro-uruguaios de Montevidéu|3
+Chanson|Canção à francesa, com cigarro e esquina|3
+Opereta|Parente leve da obra de Puccini|2
+Musical|De repente todos cantam na rua|1
+Batucada|Só percussão, até numa caixa de fósforos|1
+Partido|Samba alto, de improviso e palma|2
+Gafieira|Salão de samba com regras de etiqueta|2
+Seresteiro|Trabalha ao luar, embaixo da janela|2
+Roda|De samba, ou viva, em Chico Buarque|1
+Batida|Do violão de João, do limão com cachaça|2
+Balanço|Swing em português, ou planilha de fim de ano|1
+Ginga|Molejo de sambista e capoeirista|1
+Suingue|Balanço abrasileirado até na grafia|2
+Molejo|Balanço de colchão e de pagodeiro|1
+Bamba|Mestre do samba, ou sucesso de Ritchie Valens|2
+Passista|Fala com os pés na avenida|1
+Avenida|Passarela do samba|1
+Quadra|Onde a escola de samba ensaia|1
+Escola|De samba: aluno de qualquer idade|1
+Desfile|Samba com cronômetro|1
+Bloco|De Carnaval, ou de concreto|1
+Folia|Carnaval ou Reis, com música|1
+
+# Brasil: gente, canções e discos
+Asa|A Branca bateu e virou clássico de Gonzaga|1
+Assum|O Preto, cego para cantar melhor no baião|2
+Juazeiro|Árvore e baião de Luiz Gonzaga|3
+Sabiá|Ave de Tom e Chico, vaiada em festival|2
+Wave|Onda de Jobim, em inglês|2
+Corcovado|Morro que Tom via da janela|2
+Ipanema|Por onde passa a garota mais cantada|1
+Garota|A de Ipanema tinha nome: Helô|1
+Saudade|Uma bossa de 1958 mandou que ela chegasse|2
+Desafinado|Defesa bossa-novista de quem erra o tom|1
+Luiza|Valsa de Tom com nome de moça e um Z|2
+Lígia|Canção em que Tom nega tudo, e se entrega|3
+Águas|Em março, viraram dueto de Tom e Elis|1
+Matita|Pererê, no disco de Tom Jobim|3
+Dindi|Canção de Jobim com jeito de apelido|3
+Triste|Bossa de Tom sobre a vida na solidão|3
+Pato|Ave que João Gilberto pôs a cantar|2
+Samba-canção|Gênero de fossa, ou cueca larga|2
+Fossa|Estado de espírito de Maysa|2
+Maysa|Meu Mundo Caiu, na voz e nos olhos|3
+Dolores|Duran de A Noite do Meu Bem|3
+Construção|Chico empilhou nela só proparoxítonas|2
+Cálice|Título de Chico e Gil que soa como ordem|2
+Geni|Encarou o zepelim e levou pedrada|2
+Zepelim|Dirigível que assustou a cidade de Geni|2
+Januária|Moça na janela, em Chico Buarque|3
+Bárbara|Dueto da peça Calabar|3
+Calabar|O elogio da traição, em musical censurado|3
+Paratodos|Disco em que Chico saúda seus mestres|3
+Cotidiano|Casamento em looping, segundo Chico|2
+Pedreiro|Pedro, o que espera o trem em Chico|2
+Guri|Orgulho da mãe na canção de Chico|2
+Francis|Hime, parceiro de Chico em Trocando em Miúdos|3
+Sampa|Declaração de amor na Ipiranga com a São João|1
+Cajuína|Bebida que Caetano ofereceu a Torquato|3
+Leãozinho|Caetano o fez pequeno e carinhoso|1
+Terra|Planeta que Caetano viu numa cela, em foto|2
+Alegria|Veio em dobro no título de Caetano|2
+Reconvexo|Caetano compôs, Bethânia tomou para si|3
+Odara|Caetano quer ficar assim, em iorubá|3
+Tigresa|Felina de unhas negras em Caetano|2
+Transa|Disco que Caetano gravou em Londres|3
+Veloso|Sobrenome do autor de Sampa|1
+Torquato|Neto da Geleia Geral|3
+Geleia|Era geral para Torquato e Gil|3
+Capinam|Parceiro de Gil em Soy Loco por Ti, América|3
+Refazenda|Disco de Gil com cheiro de abacateiro|3
+Realce|Disco brilhante de Gil, ou tinta do cabelo|2
+Expresso|Trem de Gil para 2222, ou café|2
+Domingo|No parque, acabou mal para José e João|2
+Drão|Gil a compôs para o fim de um casamento|3
+Fé|Gil costuma andar com ela|1
+Preta|Filha cantora de Gil|2
+Esotérico|Mistério de Gil cantado pelos Doces Bárbaros|3
+Bárbaros|Doces, eram Gal, Gil, Caetano e Bethânia|2
+Ben|Jorge antes de virar Jor|2
+Mahal|Taj em Jorge Ben e na Índia|1
+Fusca|Carro de Jorge Ben em País Tropical|2
+Teresa|Nega de Jorge Ben|3
+Tábua|De Esmeralda, no disco de Jorge Ben|3
+Alquimista|Está chegando, avisa Jorge Ben|2
+Gita|Raul foi buscar o título na Índia|3
+Maluco|Beleza, para Raul|1
+Mosca|Pousou na sopa de Raul|1
+Ouro|De tolo, na estreia solo de Raul|2
+Metrô|Raul tomou o da linha 743|3
+Cowboy|Raul fez um fora da lei|2
+Paulo|Coelho letrista, antes dos best-sellers|1
+Ovelha|Negra na família de Rita Lee|1
+Mania|De você, em Rita Lee|2
+Lança|Perfume proibido, sucesso de Rita Lee|1
+Roberto|De Carvalho para Rita, Carlos para o Brasil|1
+Arnaldo|Antunes dos Titãs, Baptista dos Mutantes|2
+Panis|Et Circencis, o latim torto da Tropicália|3
+Maria|Milton a chamou duas vezes no título|1
+Brant|Fernando, letrista de Travessia|3
+Esquina|Ponto de encontro do clube de Milton e Lô|1
+Minas|Disco de Milton com o nome do estado|1
+Geraes|Disco de Milton com grafia antiga|3
+Beto|Guedes de Sol de Primavera|3
+Guedes|Beto do Clube da Esquina|3
+Toninho|Horta das harmonias mineiras|3
+Horta|Toninho, guitarrista plantado em Minas|3
+Venturini|Flávio de O Terço e do 14 Bis|3
+Nascimento|Sobrenome de Milton|1
+Sina|Destino em Djavan|3
+Samurai|Djavan com gaita de Stevie Wonder|3
+Oceano|Djavan o descobriu num deserto|2
+Açaí|Fruta que Djavan pôs em canção|2
+Lilás|Cor de um disco de Djavan|3
+Lulu|Santos de Como uma Onda|2
+Santos|Lulu que fez do sinal um samba-rock|2
+Onda|Zen-surfismo de Lulu Santos e Nelson Motta|1
+Kid|Abelha, ou Vinil|2
+Abelha|Kid de Paula Toller|2
+Paula|Toller, voz do Kid Abelha|2
+Blitz|Banda de Você Não Soube Me Amar|2
+RPM|Banda de Paulo Ricardo (sigla)|2
+Ira|Banda paulista de Nasi e Scandurra|3
+Plebe|Rude no rock de Brasília|3
+Capital|Inicial de Dinho, em Brasília|2
+Barão|Vermelho de Frejat|1
+Frejat|Assumiu o Barão quando Cazuza saiu|2
+Lobão|Autor de Me Chama|2
+Marina|Lima de Fullgás|2
+Fullgás|Disco de Marina Lima a todo vapor|3
+Astronauta|De mármore, na versão gaúcha de Starman|3
+Camisa|De Vênus, banda baiana de Marcelo Nova|3
+Vital|Comprou moto e largou tudo nos Paralamas|3
+Óculos|Sofrem com eles os Paralamas|2
+Alagados|Trenchtown e Maré no mesmo refrão|3
+Lanterna|Dos Afogados, nos Paralamas|2
+Sonífera|Ilha de estreia dos Titãs|2
+Polícia|Título dos Titãs regravado pelo Sepultura|2
+Comida|Os Titãs avisaram que só ela não basta|2
+Epitáfio|Titãs lamentam o que não fizeram|2
+Flores|Título dos Titãs que cabe num vaso|2
+Nando|Reis que saiu dos Titãs|2
+Relicário|Guarda relíquias e um sucesso de Nando Reis|2
+Eduardo|Conheceu Mônica na Legião|1
+Índios|Fecha o disco Dois, da Legião, entre aspas|2
+Dado|Guitarrista da Legião, ou peça de tabuleiro|1
+Bonfá|Luiz do Orfeu Negro, Marcelo da Legião|3
+Chorão|Voz do Charlie Brown Jr., apesar das lágrimas|2
+Raimundos|Misturaram forró com hardcore|2
+Mamonas|Assassinas de Brasília Amarela|1
+Dinho|Voz dos Mamonas, ou do Capital Inicial|2
+Pitty|Baiana de Admirável Chip Novo|2
+Nação|Zumbi, a de Chico Science|2
+Zumbi|Nação musical, ou dançarino de Thriller|1
+Afrociberdelia|Segundo disco de Chico Science|3
+Science|Chico que fincou antena na lama|2
+Lenine|Pernambucano de Paciência|3
+Paciência|Lenine pede um pouco mais, a alma também|2
+Zeca|Baleiro ou Pagodinho|1
+Pagodinho|Zeca que deixa a vida levar|1
+Baleiro|Zeca maranhense, de doce nome|2
+Céu|Cantora paulistana de nome lá no alto|2
+Criolo|Não viu amor em SP|3
+Aragão|Jorge de Malandro e do Fundo de Quintal|3
+Beth|Carvalho, madrinha do samba|2
+Carvalho|Beth que não perdia o Cacique de Ramos|2
+Cacique|De Ramos, bloco à sombra da tamarineira|2
+Clara|Nunes, a guerreira do samba|2
+Nunes|Clara de O Mar Serenou|2
+Ivone|Dona do sonho e do Império Serrano|2
+Lara|Dona Ivone do Sonho Meu|2
+Clementina|De Jesus, descoberta aos sessenta e poucos|3
+Jamelão|Voz da Mangueira que odiava ser "puxador"|3
+Mangueira|Verde e rosa, no pé do morro|1
+Portela|Escola da águia, azul e branca|1
+Candeia|Sambista e luz de azeite|3
+Monarco|Bamba da Portela com pose de rei|3
+Paulinho|Da Viola, portelense de fala mansa|2
+Ismael Silva|Bamba do Estácio e da Deixa Falar|3
+Estácio|Berço da primeira escola de samba|3
+Ataulfo|Alves, saudoso de Amélia|3
+Amélia|Mulher sem vaidade no samba de Mário Lago|1
+Lupicínio|Mestre gaúcho da dor de cotovelo|3
+Aurora|Moça insincera de marchinha, ou amanhecer|2
+Jardineira|Triste pela camélia, na marchinha|2
+Camélia|Caiu do galho na marchinha|2
+Braguinha|Letrista de Carinhoso, dito João de Barro|3
+Lamartine|Babo, autor de hinos de clubes cariocas|3
+Babo|Lamartine que musicou meio Campeonato Carioca|3
+Ary|Barroso, da Aquarela e da gaitinha|2
+Barroso|Ary, flamenguista de microfone|2
+Valente|Assis de Brasil Pandeiro|3
+Dalva|De Oliveira, estrela do rádio|3
+Herivelto|Compôs contra Dalva, e Dalva respondeu|3
+Ângela|Maria que o rádio chamava de Sapoti|3
+Cauby|Peixoto de Conceição|3
+Nazareth|Ernesto dos tangos brasileiros|3
+Odeon|Cinema carioca que virou choro de Nazareth|3
+Zequinha|De Abreu, dono do Tico-Tico no Fubá|3
+Fubá|Farinha onde o tico-tico faz a festa|1
+Jacob|Do Bandolim, autor de Noites Cariocas|3
+Waldir|Azevedo de Brasileirinho|3
+Brasileirinho|Choro que acelera em cavaquinho|2
+Donga|Registrou Pelo Telefone em 1916|3
+Telefone|Por ele começou o samba gravado|2
+Sinhô|Rei do samba dos anos 20|3
+Radamés|Gnattali no choro, guerreiro em Aida|3
+Baden|Powell do violão, não o dos escoteiros|3
+Powell|Baden dos afro-sambas|3
+Toquinho|Parceiro miúdo de Vinicius|2
+Nara|Leão, musa da bossa|2
+Astrud|Gilberto que cantou a Garota em inglês|3
+Getz|Stan do sax, parceiro de João Gilberto|3
+Menescal|Roberto de O Barquinho|3
+Barquinho|Bossa que desliza numa tarde de sol|2
+Lyra|Carlos de Minha Namorada|3
+Donato|João acreano de A Rã|3
+Rã|Bicho saltitante de João Donato|2
+Eumir|Deodato que pôs funk em Zaratustra|3
+Mendes|Sérgio que levou Mas que Nada ao mundo|3
+Airto|Moreira, percussão de Miles e de Chick Corea|3
+Hermeto|Bruxo que tira som até de chaleira|3
+Pascoal|Sobrenome de Hermeto|3
+Chaleira|Hermeto a toca, a avó faz café|1
+Egberto|Gismonti de Palhaço e Frevo|3
+Naná|Vasconcelos, mestre do berimbau|3
+Sivuca|Sanfoneiro paraibano de Feira de Mangaio|3
+Edu|Lobo de Ponteio|3
+Lobo|Edu do Arrastão, ou vilão de Prokofiev|2
+Arrastão|Pesca que fez Elis vencer um festival|3
+Ponteio|Toque de viola que venceu em 1967|3
+Vandré|Caminhou sem falar das flores|3
+Disparada|Dividiu com A Banda o festival de 1966|3
+Festival|Fábrica de clássicos e vaias dos anos 60|1
+Jair|Rodrigues, a voz de Disparada|2
+Jairzinho|Filho cantor de Jair Rodrigues|2
+Fino|Da bossa, programa de Elis e Jair|3
+Ney|Voz aguda de penas e maquiagem|2
+Matogrosso|Ney dos Secos & Molhados|2
+Secos|Par dos Molhados|1
+Vira|Lusitano dos Secos & Molhados|2
+Baianos|Novos, num sítio em Jacarepaguá|2
+Moraes|Moreira que pôs voz no trio elétrico|3
+Pepeu|Gomes, guitarra dos Novos Baianos|3
+Baby|Ex-Consuelo, sempre do Brasil|2
+Osmar|Par de Dodô na invenção do trio elétrico|3
+Armandinho|Guitarra baiana, filho de Osmar|3
+Ivete|Fez o Brasil tirar o pé do chão|1
+Sangalo|Ivete de Juazeiro|1
+Daniela|Mercury, rainha do Canto da Cidade|2
+Carlinhos|Brown do Candeal|2
+Timbalada|Grupo de Brown com corpos pintados|2
+Tribalistas|Marisa, Arnaldo e Carlinhos|2
+Marisa|Monte de Amor I Love You|2
+Monte|Marisa, ou elevação modesta|1
+Adriana|Calcanhotto, também Partimpim|2
+Partimpim|Adriana Calcanhotto para crianças|3
+Zizi|Possi de Per Amore|3
+Fafá|De Belém, dona de uma gargalhada|2
+Elba|Ramalho de Banho de Cheiro|2
+Ramalho|Zé de Avôhai ou Elba de Banho de Cheiro|2
+Avôhai|Pai e avô numa canção de Zé Ramalho|3
+Alceu|Valença que ouve os sinos de Olinda|2
+Valença|Pernambucano de Coração Bobo|2
+Anunciação|Alceu a ouviu chegando pelos quintais|2
+Tropicana|Morena de Alceu, com gosto de fruta|2
+Fagner|Cearense de Borbulhas de Amor|2
+Belchior|Rapaz latino-americano de Sobral|2
+Alucinação|Disco de Belchior com Velha Roupa Colorida|3
+Ednardo|Autor de Pavão Mysteriozo|3
+Pavão|Mysteriozo que abria Saramandaia|3
+Gonzaguinha|Autor de Sangrando e Explode Coração|2
+Ivan|Lins de Madalena|2
+Lins|Ivan que começou de novo|2
+Madalena|Elis a consagrou, Ivan Lins a compôs|2
+Aldir|Blanc, médico que preferiu letrar|3
+Blanc|Metade de Bosco na parceria|3
+Bosco|João de Corsário e Papel Machê|3
+Bêbado|Par da equilibrista na canção da anistia|2
+Equilibrista|A esperança, em Bosco e Blanc|2
+Corsário|Pirata oficial, em João Bosco|3
+Guinga|Violonista e dentista carioca|3
+Sater|Almir da viola pantaneira|2
+Almir|Violeiro que tocou em frente|2
+Tinoco|Dupla caipira de Tonico|2
+Tonico|Metade da dupla coração do Brasil|2
+Inezita|Dama da viola e da Marvada Pinga|3
+Xororó|Segunda metade de Chitãozinho|1
+Chitãozinho|Primeira metade de Xororó|1
+Evidências|Hino do karaokê brasileiro|1
+Zezé|Di Camargo, filho de Francisco|1
+Leandro|Irmão de Leonardo na dupla goiana|1
+Marília|Mendonça, rainha da sofrência|1
+Sofrência|Dor de cotovelo sertaneja|1
+Erasmo|Tremendão, parceiro do Rei|1
+Tremendão|Apelido de Erasmo Carlos|2
+Wanderléa|Ternurinha da Jovem Guarda|3
+Guarda|Jovem, mandava tudo para o inferno|1
+Detalhes|Miudezas de um amor, segundo Roberto Carlos|2
+Calhambeque|Carro velho do jovem Roberto|1
+Emoções|O Rei costuma abrir o show com elas|2
+Martinho|Bamba que veio da Vila Isabel|2
+Vila|Isabel de Noel e de Martinho|1
+Bezerra|Da Silva, cronista do morro|3
+Moreira|Kid do samba de breque|3
+Simonal|Dono da pilantragem de Meu Limão|3
+Tornado|Tony que venceu com BR-3|3
+Cassiano|Autor de Primavera, sucesso de Tim Maia|3
+Hyldon|Na rua, na chuva, na fazenda|3
+Tetê|Espíndola que cantou Escrito nas Estrelas|3
+Arrigo|Barnabé do Clara Crocodilo|3
+Macalé|Jards, maldito da MPB|3
+Luiz|Melodia, Gonzaga ou Bonfá|1
+Sampaio|Sérgio que pôs o bloco na rua|3
+Sabotage|Rapper do Canão, em O Invasor|3
+Mano|Brown, para os Racionais|2
+Brown|James do soul, Mano do Capão|2
+Edi|Rock dos Racionais|3
+Rappa|Banda de Minha Alma|2
+Falcão|Voz d'O Rappa, ou ave de rapina|1
+Ludmilla|Trocou o "Beyoncé" pelo próprio nome|3
+Iza|Dona de mim, em pop carioca|2
+Liniker|Voz de Índigo Borboleta Anil|3
+Buchecha|Dupla de Claudinho|2
+Claudinho|Quis só love com Buchecha|2
+
+# Mundo: rock, jazz, soul, pop
+Harrison|Beatle de Something e da cítara|2
+Starr|Sobrenome artístico do baterista dos Beatles|2
+Help|Pedido de socorro de Lennon, em inglês|1
+Abbey|Road dos Beatles na faixa de pedestres|2
+Eleanor|Rigby, solitária dos Beatles|2
+Rigby|Eleanor que juntava o arroz do casamento|2
+Jude|Consolado por Paul em sete minutos|2
+Lucy|No céu com diamantes, ou fóssil famoso|2
+Pepper|Sargento dos corações solitários|2
+Epstein|Brian, empresário dos Beatles|3
+Liverpool|Porto dos Beatles e time de Salah|1
+Cavern|Porão inglês onde os Beatles suaram|3
+Richards|Keith dos riffs dos Stones|3
+Keith|Richards, ou Moon do The Who|3
+Mick|Jagger, para os íntimos|2
+Angie|Balada dos Stones com nome de mulher|3
+Page|Jimmy da guitarra de dois braços|3
+Plant|Robert dos agudos do Led Zeppelin|3
+Led|Zeppelin de luz econômica|2
+Zeppelin|Banda inglesa com nome de dirigível|2
+Sabbath|Black de Ozzy e Iommi|2
+Ozzy|Mordeu um morcego no palco|2
+Iommi|Guitarrista de dedais do Black Sabbath|3
+Purple|Banda Deep da fumaça sobre a água|2
+Maiden|Donzela de ferro do metal, em inglês|2
+Lemmy|Baixo e verruga do Motörhead|3
+Metallica|Banda de Enter Sandman|2
+Slayer|Banda de Reign in Blood|3
+Angus|Guitarrista do AC/DC em uniforme escolar|3
+Kiss|Banda de cara pintada e língua de fora|1
+Ramones|Família falsa, de jaqueta e "hey ho"|2
+Clash|Banda de London Calling|3
+Pistols|Sex que gritavam contra a rainha|2
+Sid|Vicious, baixista que mal tocava|3
+Cure|Banda de Robert Smith: a cura, em inglês|3
+Smiths|Banda de Morrissey e Johnny Marr|3
+Morrissey|Cantor inglês de topete e queixas|3
+Joy|Division, antes de virar New Order|3
+Ian|Curtis, do Joy Division|3
+Genesis|Banda bíblica de Peter Gabriel e Phil Collins|2
+Collins|Baterista que virou cantor no Genesis|2
+Yes|Banda prog que concordava em inglês|3
+Rush|Trio canadense, pressa em inglês|3
+Crimson|King do rock progressivo|3
+Waters|Roger do muro, ou Muddy do blues|3
+Gilmour|David, solista de Comfortably Numb|3
+Syd|Barrett, o diamante louco|3
+Muro|Tijolos de Roger Waters|2
+Porco|Voou inflável sobre uma usina, no Pink Floyd|3
+Doors|Banda de portas da percepção|2
+Woodstock|Três dias de paz, música e lama|1
+Lama|Cenário de Woodstock e do Rock in Rio de 1985|1
+Santana|Guitarrista mexicano de Oye Como Va|2
+Clapton|Guitarrista chamado de Deus nos muros|2
+Layla|Paixão de Clapton pela mulher do amigo|3
+Beck|Jeff da guitarra, ou o de Loser|3
+Who|Banda de Pete Townshend, quem em inglês|2
+Tommy|Ópera-rock do rapaz do pinball|3
+Lola|Personagem dos Kinks que surpreende|3
+Baez|Joan de Diamonds and Rust|3
+Joan|Baez, Jett ou Miró em catalão|3
+Cohen|Leonard de Hallelujah|2
+Cash|Johnny que cantou na prisão, dinheiro vivo|2
+Dolly|Parton, ou ovelha clonada|1
+Jolene|Ruiva de quem Dolly Parton tinha medo|3
+Neil|Young, Diamond ou Peart|2
+Young|Neil de Heart of Gold, jovem em inglês|2
+Simon|Paul, parceiro de Garfunkel|2
+Garfunkel|Art que cantou a ponte sobre águas turvas|2
+Carole|King de Tapestry|3
+King|B.B. da guitarra Lucille, ou Carole|2
+Lucille|Guitarra de B.B. King|3
+Joni|Mitchell do disco Blue|3
+Blue|Disco de Joni Mitchell, azul em inglês|2
+Tina|Turner, simplesmente a melhor|1
+Turner|Tina das pernas e do vozeirão|1
+Chuck|Berry, do passo de pato|2
+Berry|Pai do rock que inventou Johnny B. Goode|2
+Ray|Charles, Hit the Road Jack|2
+Otis|Redding, ou marca de elevador|3
+Marvin|Gaye de What's Going On|3
+Stevie|Wonder, Nicks ou Ray Vaughan|2
+Wonder|Stevie das teclas de Superstition|2
+Etta|James de At Last|3
+Muddy|Waters, a lama no blues de Chicago|3
+Armstrong|Um pisou na Lua, outro soprou trompete|1
+Louis|Armstrong de sorriso e lenço na mão|2
+Duke|Duque Ellington, em inglês|2
+Ellington|Pianista de Take the A Train|3
+Basie|Conde das big bands|3
+Parker|Charlie do sax bebop, apelido Bird|3
+Bird|Apelido do saxofonista Charlie Parker|3
+Monk|Pianista Thelonious de chapéus estranhos|3
+Mingus|Charles do contrabaixo e do mau humor|3
+Chet|Baker, trompete suave e voz de sussurro|3
+Evans|Bill, pianista de Kind of Blue|3
+Brubeck|Pianista do quarteto de Take Five|3
+Hancock|Herbie de Cantaloupe Island|3
+Corea|Chick, pianista de Spain|3
+Jarrett|Keith que improvisou em Colônia|3
+Gillespie|Dizzy de trompete entortado para cima|3
+Sarah|Vaughan, a divina do jazz|3
+Diana|Ross das Supremes, ou Krall do piano|2
+Norah|Jones, filha de Ravi Shankar|3
+Django|Reinhardt, cigano do jazz de dedos feridos|3
+Cole|Porter de Night and Day, ou Nat King|3
+Porter|Cole dos musicais da Broadway|3
+Gershwin|Pôs jazz na sala de concerto, em azul|3
+Summertime|Canção de ninar de Porgy and Bess|2
+Bernstein|Regeu e compôs West Side Story|3
+Gaga|Lady de Bad Romance|1
+Whitney|Guarda-costas dela era Kevin Costner|2
+Celine|Dion do naufrágio|2
+Dion|Celine de My Heart Will Go On|2
+Mariah|Descongela todo Natal|2
+Cyndi|Lauper das garotas que querem diversão|3
+Britney|Fez mais uma vez, oops|2
+Spice|Garotas inglesas com nome de tempero|2
+Oasis|Irmãos brigões de Wonderwall|2
+Blur|Rival do Oasis, desfoque no Photoshop|3
+Radiohead|Banda de Creep e OK Computer|2
+Coldplay|Banda de Yellow e estádios coloridos|2
+Muse|Trio de Matt Bellamy, musa em inglês|3
+Pearl|Jam de Eddie Vedder|2
+Vedder|Eddie do Pearl Jam|3
+Cornell|Chris do Soundgarden|3
+Grohl|Baterista do Nirvana que fundou o Foo Fighters|3
+Nevermind|Disco do bebê que nada atrás do dólar|2
+Bristol|Cidade inglesa do trip-hop|3
+Portishead|Trip-hop melancólico de Dummy|3
+Daft|Punk de capacete|2
+Kraftwerk|Alemães que cantavam a autoestrada e robôs|3
+Robô|Personagem de palco do Kraftwerk|2
+Jarre|Jean-Michel dos lasers|3
+Vangelis|Grego das Carruagens de Fogo|3
+Eno|Brian da música ambiente, ou sal de fruta|3
+Rihanna|A mais famosa de Barbados, sob guarda-chuva|1
+Drake|Rapper canadense de Hotline Bling|2
+Tupac|Rapper morto em Las Vegas em 1996|2
+Eminem|Rapper branco de Detroit em Lose Yourself|2
+Nas|Rapper de Illmatic|3
+Kendrick|Lamar, Pulitzer do rap|3
+Lauryn|Hill de Doo Wop|3
+Fugees|Trio de Lauryn Hill|3
+Marley|Sobrenome real do reggae|1
+Tosh|Peter que saiu dos Wailers|3
+Bob|Marley ou Dylan|1
+Kingston|Capital do reggae|2
+Fela|Kuti, pai do afrobeat|3
+Makeba|Miriam do Pata Pata|3
+Cesária|Évora, a diva dos pés descalços|3
+Évora|Cesária de Sodade|3
+Shankar|Ravi do sitar|3
+Buena|Vista dos velhinhos cubanos|2
+Celia|Cruz, a rainha da salsa|3
+Mercedes|Sosa, ou o carro que Janis pedia|2
+Sosa|Mercedes de Gracias a la Vida|2
+Violeta|Parra, a flor da canção chilena|2
+Parra|Violeta de Volver a los 17|3
+Jara|Víctor, cantor chileno morto em 1973|3
+Fito|Páez, rosarino de Mariposa Tecknicolor|3
+Soda|Stereo de Buenos Aires|3
+Cerati|Gustavo do Soda Stereo|3
+Amália|Rodrigues, a voz do fado|2
+Grândola|Vila morena que deu senha à revolução|3
+Volare|Sucesso italiano de Modugno|2
+Fernando|Balada do Abba com nome de homem|2
+Chiquitita|Abba em espanhol carinhoso|2
+Psy|Coreano do trote de Gangnam|2
+Rosalía|Catalã de Motomami|3
+
+# Concerto e ópera
+Schubert|Largou a Oitava no segundo movimento|2
+Schumann|Robert de Carnaval, marido de Clara|3
+Mendelssohn|Autor da marcha que leva noivas ao altar|2
+Berlioz|Sinfonia Fantástica por amor a uma atriz|3
+Strauss|Johann das valsas, Richard de Zaratustra|2
+Danúbio|Rio que Strauss pintou de azul|1
+Radetzky|Marcha que Viena aplaude no Ano-Novo|3
+Bruckner|Austríaco das sinfonias catedrais|3
+Schoenberg|Aboliu a hierarquia entre as doze notas|3
+Berg|Alban de Wozzeck e Lulu|3
+Boulez|Regente e vanguardista francês|3
+Bartók|Húngaro que gravava canções de aldeia|3
+Sibelius|Finlandês de um concerto para violino gelado|3
+Finlândia|Poema sinfônico de Sibelius, e seu país|2
+Smetana|Fez o rio Moldávia virar música|3
+Moldávia|Rio de Smetana, ou país vizinho da Romênia|2
+Mussorgsky|Autor dos Quadros de uma Exposição|3
+Rimsky|Korsakov do besouro|3
+Besouro|Voa a toda velocidade em Rimsky-Korsakov|2
+Sherazade|Mil e uma noites em suíte sinfônica|2
+Prokofiev|Autor de Pedro e o Lobo|3
+Rachmaninoff|Mãos enormes e concertos à altura|3
+Sabre|Dança frenética de Khachaturian|3
+Falla|Manuel do Amor Brujo|3
+Aranjuez|Palácio do concerto de Joaquín Rodrigo|3
+Tárrega|Violonista que inspirou o toque da Nokia|3
+Segóvia|Andrés do violão, ou cidade do aqueduto|2
+Elgar|Autor de Pompa e Circunstância|3
+Pompa|Par de circunstância em Elgar|2
+Purcell|Inglês de Dido e Eneias|3
+Britten|Autor de Peter Grimes|3
+Copland|Pôs caubóis no balé americano|3
+Barber|Samuel do Adágio que faz chorar|3
+Reich|Steve do minimalismo e das palmas|3
+Pärt|Estoniano de Spiegel im Spiegel|3
+Monteverdi|Fez de Orfeu uma das primeiras óperas|3
+Palestrina|Mestre renascentista das missas a capela|3
+Scarlatti|Domenico de mais de 500 sonatas|3
+Pachelbel|Dono do cânone de todo casamento|3
+Rameau|Barroco francês, teórico da harmonia|3
+Lully|Feriu o próprio pé ao marcar o compasso|3
+Paganini|Diziam que vendeu a alma pelo violino|2
+Gounod|Pôs uma Ave Maria sobre Bach|3
+Ave|Maria, em Schubert e em Gounod|1
+Offenbach|Pai do cancã de Orfeu no Inferno|3
+Orff|Autor de O Fortuna, trilha de tudo que é épico|3
+Carmina|Burana de Orff|2
+Burana|Canções medievais, com Carmina antes|2
+Mignone|Francisco das Valsas de Esquina|3
+Guiomar|Novaes, pianista paulista|3
+Karajan|Regia de olhos fechados em Berlim|3
+Dudamel|Regente venezuelano formado no El Sistema|3
+Argerich|Martha, furacão argentino do piano|3
+Gould|Glenn que cantarolava sobre Bach|3
+Goldberg|Insone das variações de Bach|3
+Horowitz|Vladimir do piano, voltou a Moscou em 1986|3
+Casals|Violoncelo que redescobriu as suítes de Bach|3
+Caruso|Tenor napolitano dos primeiros discos|2
+Pavarotti|Um dos três tenores, com lenço branco|1
+Plácido|Domingo tranquilo entre os três tenores|2
+Carreras|O mais jovem dos três tenores|2
+Sayão|Bidu, soprano brasileira do Met|3
+Scala|Teatro de Milão, templo da ópera|2
+Fenice|Teatro de Veneza que renasceu das cinzas|3
+Bayreuth|Cidade do festival wagneriano|3
+Violetta|Morre tuberculosa e afinada em Verdi|3
+Alfredo|Amado de La Traviata|3
+Scarpia|Vilão esfaqueado por Tosca|3
+Butterfly|Espera o navio de Pinkerton|2
+Pinkerton|Tenente que abandona Butterfly|3
+Rodolfo|Poeta sem lenha em La Bohème|3
+Calaf|Resolve os enigmas de Turandot|3
+Liù|Escrava fiel em Turandot|3
+Gilda|Filha escondida de Rigoletto|3
+Escamillo|Toureiro por quem Carmen troca José|3
+José|Soldado que perde a cabeça por Carmen|2
+Pamina|Filha da Rainha da Noite|3
+Tamino|Príncipe que ganha uma flauta mágica|3
+Rainha|Da Noite, em agudos furiosos|1
+Giovanni|Don que Mozart mandou para o inferno|2
+Leporello|Criado que faz a lista de Don Giovanni|3
+Catálogo|Ária com as conquistas de Don Giovanni|3
+Rosina|Moça cortejada em O Barbeiro de Sevilha|3
+Nabucco|Ópera do coro dos escravos hebreus|3
+Tristão|Bebeu o filtro com Isolda|2
+Isolda|Morre de amor em Wagner|2
+Siegfried|Herói wagneriano que mata o dragão|3
+Dragão|Guarda o anel em Wagner|2
+Wotan|Deus caolho do Anel de Wagner|3
+Parsifal|Última ópera de Wagner|3
+Lohengrin|Cavaleiro que chega puxado por um cisne|3
+Fidelio|Única ópera de Beethoven|3
+Salomé|Dança dos sete véus em Richard Strauss|2
+Véu|Salomé dançou com sete|1
+Porgy|Par de Bess|3
+Bess|Amada de Porgy em Gershwin|3
+Palhaço|Ri de coração partido, em Leoncavallo|2
+Canio|Veste a fantasia e chora em Pagliacci|3
+Libreto|Texto que o tenor decora em italiano|2
+Recitativo|Meio fala, meio canto, entre árias|3
+Coloratura|Malabarismo vocal de soprano|3
+Castrato|Voz de menino em corpo de homem, no barroco|2
+Farinelli|Castrato que cantava para um rei triste|3
+Mezzo|Voz entre soprano e contralto|2
+Bravo|Grito de quem gostou da ópera, ou furioso|1
+Fosso|Onde a orquestra se esconde na ópera|1
+Balcão|Lugar mais barato, e mais alto, da ópera|2
+Camarote|Assento nobre do teatro ou cabine do navio|1
+Verismo|Ópera de gente comum e faca na mão|3
+
+# Estúdio, disco e palco
+Microfone|Aumenta a voz e a vontade de discursar|1
+Mixagem|Decide se o baixo vai aparecer|2
+Master|Matriz do disco, ou cartão|2
+Fita|Rolo magnético, ou laço de presente|1
+Canal|Um para cada microfone na mesa de som|2
+Pista|Onde se dança, se pousa e se investiga|1
+Faixa|Música do disco, ou onde se atravessa a rua|1
+Vinil|Voltou da morte, com chiado e tudo|1
+LP|Disco de dois lados (sigla)|1
+CD|Arco-íris de plástico com 74 minutos (sigla)|1
+EP|Maior que single, menor que álbum (sigla)|2
+Cassete|Rebobina-se com caneta|1
+Compacto|Disco pequeno, um sucesso de cada lado|2
+Single|Música que sai sozinha, solteira em inglês|1
+Álbum|Guarda fotos, figurinhas ou canções|1
+Capa|Rosto do disco, ou de super-herói|1
+Encarte|Trazia as letras, em letra miúda|2
+Lado|O B guardava as canções esquisitas|1
+Agulha|Costura, ou lê o sulco do vinil|1
+Sulco|Trilho da agulha no vinil|2
+Vitrola|Móvel que tocava discos na casa da avó|1
+Gramofone|O cachorro da RCA escuta um|2
+Fonógrafo|Edison falou de um carneirinho nele|2
+Jukebox|Troca moeda por música no bar|2
+Walkman|Pôs fita e fone na rua, em 1979|1
+iPod|Mil músicas no bolso, prometeu Jobs|1
+Rádio|Noel, Dalva e Cauby moravam nele|1
+AM|Rádio de longo alcance e chiado (sigla)|1
+FM|Faixa do rádio sem tanto chiado (sigla)|1
+Dial|Gira para trocar de estação|2
+Chiado|Charme do vinil, ou do sotaque carioca|1
+Reverb|Efeito que põe a voz numa catedral|2
+Delay|Eco de pedaleira, atraso em inglês|2
+Loop|Trecho que se repete, ou bug sem saída|1
+Sample|Pedaço de outra música, com ou sem licença|2
+Beat|Batida do rap, geração de Kerouac|2
+Groove|Faz a cabeça balançar sozinha|2
+Riff|Frase de guitarra que gruda|2
+Fuzz|Pedal de som felpudo em Satisfaction|3
+Distorção|Defeito que o rock adotou|1
+Ruído|Som indesejado, até virar gênero|1
+Volume|Em Spinal Tap, vai até o onze|2
+Fone|Isola do escritório aberto|1
+Estéreo|Som em dois canais|1
+Mono|Som de um canal só, ou macaco em espanhol|1
+Take|Tentativa de gravação, em inglês|2
+Playback|O microfone é só enfeite|1
+Autotune|Afina até quem não devia|1
+Karaokê|Coragem japonesa servida com cerveja|1
+Jam|Encontro de improviso, geleia em inglês|2
+Cover|Banda que toca o repertório dos outros|1
+Remix|A mesma música, com outra roupa|1
+Turnê|Hotel, ônibus, palco, hotel|1
+Roadie|Carrega o amplificador e ninguém aplaude|2
+Show|Começa sempre depois da hora do ingresso|1
+Ingresso|Some do site em três minutos|1
+Cachê|Pagamento do artista|1
+Produtor|George Martin, para os Beatles|2
+Selo|Marca da gravadora, ou do correio|1
+Motown|Gravadora de Detroit do soul|2
+Blue Note|Gravadora de jazz de capas famosas|3
+Hit|Gruda no ouvido e no rádio|1
+Sucesso|Toca até enjoar|1
+Jingle|Vende refrigerante cantando|1
+Vinheta|Plim-plim, por exemplo|1
+Trilha|Música de filme, ou caminho no mato|1
+Arranjo|Vestido da canção, ou vaso de flores|1
+Letra|Metade da canção, ou forma do médico|1
+Parceria|Um faz a letra; o outro, a música|1
+Cantor|Trabalha com a garganta|1
+Canto|Arte da voz, ou quina da parede|1
+Voz|Instrumento que ninguém esquece em casa|1
+Falsete|Agudo emprestado dos Bee Gees|1
+Melisma|Uma sílaba, notas demais|3
+Crooner|Voz aveludada à frente da orquestra|2
+Coral|Vozes em grupo, ou bichinho do recife|1
+Gogó|Ferramenta do cantor, na gíria|1
+Rouco|Joe Cocker, pela voz|2
+Assobio|Música de bolso, sem instrumento|1
+Ar|Combustível de quem canta|1
+Fôlego|Falta ao cantor no fim da frase longa|1
+Ninar|Cantar para que o público durma|1
+Aplauso|Paga que não cai na conta|1
+Grade|Primeira fila do show|2
+Coreografia|Passos combinados do K-pop|1
+Embalo|Ritmo de sábado à noite, com Travolta|2
+Chuveiro|Palco sem plateia, com boa acústica|1
+Acústica|Virtude de teatro grego|1
+Isopor|Não isola o som do estúdio, apesar da fama|2
+Eletrola|Aparelho de discos de antigamente|2
+Radiola|Nome maranhense da parede de som do reggae|3
+DJ|Toca o que os outros gravaram (sigla)|1
+MC|Mestre de cerimônias do baile (sigla)|1
+Scratch|DJ que arranha o disco de propósito|2
+Duo|Simon & Garfunkel, em número|1
+Banquinho|Assento da bossa, ao lado do violão|1
+Virada|Passeio do baterista pelos tambores|2
+Contratempo|Imprevisto, ou acento fora da batida forte|2
+Levada|Jeito de tocar o ritmo|2
+Nota só|Samba de uma, em Tom e Newton Mendonça|1

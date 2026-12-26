@@ -1,0 +1,58 @@
+name: ladrilho
+
+services:
+  app:
+    build: .
+    image: ${APP_IMAGE:-ladrilho:latest}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://ladrilho:${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD no arquivo .env (veja .env.example)}@db:5432/ladrilho
+      # Sem valor aqui: vêm do .env e, se não estiverem lá, vale o padrão do código.
+      STUN_URL:
+      TURN_URL:
+      TURN_USERNAME:
+      TURN_CREDENTIAL:
+    ports:
+      - '${APP_BIND:-127.0.0.1}:${PORT:-3001}:3001'
+
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ladrilho
+      POSTGRES_DB: ladrilho
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD no arquivo .env (veja .env.example)}
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      # Por TCP: durante a criação do banco o Postgres só atende pelo socket local.
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'ladrilho', '-d', 'ladrilho']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 30s
+
+  # `docker compose --profile https up -d`: certificado automático para DOMAIN.
+  caddy:
+    image: caddy:2-alpine
+    profiles: [https]
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+    ports:
+      - '80:80'
+      - '443:443'
+      - '443:443/udp'
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy:/data
+
+volumes:
+  db:
+  caddy:

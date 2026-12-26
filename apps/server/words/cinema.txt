@@ -1,0 +1,1104 @@
+# Set, ofícios e técnica
+Set|Lugar da filmagem, onde se pede silêncio|1
+Câmera|Encará-la é quebrar a quarta parede|1
+Ação|Grito do diretor, ou gênero de explosões|1
+Lente|Olho de vidro da câmera|1
+Foco|Nitidez da imagem ou da reunião|1
+Luz|Primeira parte de "câmera, ação"|1
+Filtro|Suaviza a luz, o café e o Instagram|1
+Grua|Guindaste que faz a câmera voar|1
+Trilho|Ferrovia particular da câmera|1
+Zoom|Aproxima sem sair do lugar, ou reunião|1
+Plano|Unidade de filmagem, ou de saúde|1
+Contraplano|Resposta visual de um diálogo|2
+Sequência|Plano longo de Welles, ou o filme 2|2
+Panorâmica|A câmera gira a cabeça e vê a paisagem|1
+Travelling|Câmera que passeia sobre trilhos|2
+Steadicam|Correu macia pelos corredores de O Iluminado|3
+Montagem|Para Eisenstein, a essência do cinema|2
+Edição|Onde o filme perde meia hora e melhora|1
+Fade|Escurece a tela aos poucos, em inglês|2
+Fusão|Uma imagem derrete na outra|2
+Raccord|Continuidade entre planos, em francês|3
+Quadro|São vinte e quatro por segundo|1
+Frame|Quadro da animação, em inglês|2
+Película|Filme do tempo do projetor, ou do carro|1
+Rolo|Lata de filme, ou confusão|1
+Bitola|Largura do filme ou do trilho do trem|2
+Super-oito|Bitola caseira dos anos 70|2
+Negativo|Filme revelado, ou resposta de soldado|1
+Projetor|Lança o filme sobre as cabeças|1
+Cabine|Sala do projecionista e do piloto|1
+Diretor|Senta na cadeira com o nome dele|1
+Direção|Oscar de quem manda no set, ou volante|1
+Continuísta|Repara que o copo mudou de mão|2
+Contrarregra|Garante que a arma esteja na gaveta|2
+Maquinista|Conduz trens ou monta trilhos de câmera|2
+Fotógrafo|Pinta com luz no set|1
+Assistente|Quem de fato grita com os figurantes|2
+Figurante|Atravessa a rua ao fundo, sem fala|1
+Protagonista|Chega vivo ao fim, em geral|1
+Coadjuvante|Rouba a cena e leva o Oscar menor|1
+Mocinho|Atira melhor que dez bandidos juntos|1
+Mocinha|Amarrada nos trilhos, no cinema mudo|1
+Bandido|Usa chapéu preto no bangue-bangue|1
+Vilã|Rouba a novela e ganha a torcida|1
+Par|Romântico, com química ou sem|1
+Papel|O ator briga por ele, a impressora come|1
+Ponta|Aparição rápida de Hitchcock|2
+Boom|Microfone na vara, ou estrondo em inglês|2
+Foley|Arte de fazer passos com sapatos no estúdio|3
+Som|Chegou ao cinema em 1927 e aposentou astros|1
+Mudo|Cinema que falava com cartelas|1
+Sonoro|Filme que O Cantor de Jazz inaugurou|1
+Cartela|Texto do cinema mudo ou do bingo|2
+Dublagem|Voz brasileira do ator estrangeiro|1
+Dublador|Você conhece a voz, nunca o rosto|1
+Legenda|Leitura obrigatória no pé da tela|1
+Maquiagem|Oscar que envelhece atores em duas horas|1
+Peruca|Cabelo do departamento de figurino|1
+Prótese|Nariz falso de Nicole Kidman em As Horas|2
+Látex|Pele de monstro|2
+Sangue|Em Psicose, era calda de chocolate|1
+Ketchup|Hemorragia de baixo orçamento|1
+Dublar|Emprestar a voz ao galã|1
+Maquete|Cidade pronta para Godzilla destruir|1
+Miniatura|Nave enorme que cabe na mesa|1
+Chroma|Fundo verde que vira qualquer lugar|2
+Verde|Cor do fundo que some na pós-produção|1
+Efeito|Especial, feito no computador|1
+Truque|Herança do mágico Méliès|1
+Animação|Desenho que ganha vida, ou entusiasmo|1
+Massinha|Matéria-prima de Wallace e Gromit|1
+Argumento|Pai do roteiro, ou arma de discussão|2
+Storyboard|O filme em quadrinhos, antes da filmagem|2
+Decupagem|Divisão da cena em planos|3
+Diálogo|Parte mais afiada dos filmes de Wilder|1
+Fala|"Eu voltarei", para Schwarzenegger|1
+Texto|O ator decora, ou finge|1
+Improvisar|Esquecer o texto com talento|1
+Decorar|Memorizar falas, ou arrumar a sala|1
+Fim|Letreiro que esvaziava a sala|1
+Final|Nem sempre é feliz|1
+Flashback|Volta ao passado sem DeLorean|1
+MacGuffin|Objeto que move a trama e não importa|3
+Cliffhanger|Deixa o herói pendurado até a semana que vem|2
+Reviravolta|Especialidade de Shyamalan|1
+Créditos|Passam rápido enquanto a sala esvazia|1
+Letreiro|Hollywood tem um no morro|1
+Título|No Brasil, costuma ganhar subtítulo|1
+Cartaz|Rosto do filme na porta do cinema|1
+Pôster|Saul Bass fez o de Um Corpo que Cai|1
+Locação|Set que não foi construído|2
+Estúdio|Fábrica de filmes com cidade falsa|1
+Orçamento|Estoura antes do último dia de filmagem|1
+Verba|Falta ao cinema independente|1
+Edital|Esperança do curta-metragista|2
+Produção|Cuida de tudo que o diretor esqueceu|1
+Megafone|Voz do diretor no cinema antigo|1
+Cadeira|De lona, com nome atrás|1
+Iluminador|Sabe onde nasce a sombra|1
+Sombra|Atriz principal do expressionismo alemão|2
+Fumaça|Efeito barato de filme de mistério|1
+Chuva|Gene Kelly dançou nela, com febre|1
+Guarda-chuva|Mary Poppins viaja com ele|1
+Neve|Muitas vezes, era sabão ou papel picado|1
+Tapete|Vermelho, na noite de gala|1
+Pipoca|Sustenta o cinema mais que o ingresso|1
+Bala|Barulho de papel na sessão, ou tiro|1
+Poltrona|Tem número e fileira|1
+Fileira|A primeira dá torcicolo|1
+Sala|De projeção ou de espera|1
+Lanterninha|Achava seu lugar no escuro|1
+Bilhete|Entrada do cinema, ou recado na geladeira|1
+Bilheteria|Avatar lidera a mundial|1
+Fila|Começa na pipoca e termina no trailer|1
+Matinê|Sessão da tarde, à francesa|1
+Sessão|A da Tarde reprisava A Lagoa Azul|1
+Reprise|Já vi, e vejo de novo|1
+Cineclube|Projeção seguida de debate interminável|1
+Cinemateca|Guarda filmes para que não virem pó|1
+Drive-in|Cinema em que se vai de carro|1
+Cinéfilo|Sabe quem fotografou o filme|1
+Cinemão|Produção de muita verba, em tom de desdém|2
+
+# Gêneros, mercado e prêmios
+Suspense|Bomba sob a mesa, ensinava Hitchcock|1
+Terror|Não desça ao porão|1
+Horror|Gênero de Lovecraft e de casa mal-assombrada|1
+Comédia|Raramente ganha o Oscar|1
+Aventura|Indiana Jones, sem plano de saúde|1
+Guerra|Gênero de Dunkirk e Platoon|1
+Ficção|Científica com robôs, ou só mentira|1
+Documentário|Cinema que jura dizer a verdade|1
+Slasher|Terror de faca, máscara e adolescentes|3
+Gore|Terror de vísceras, em inglês|3
+Trash|Tão ruim que é ótimo|2
+Cult|Fracassou na estreia, virou religião|1
+Giallo|Suspense italiano, amarelo no nome|3
+Blockbuster|Arrasa quarteirão, ou locadora falida|1
+Locadora|Cobrava multa por fita não rebobinada|1
+Franquia|Velozes e Furiosos, no décimo filme|1
+Trilogia|O Poderoso Chefão, em números|1
+Prequela|Filmada depois, passa-se antes|2
+Remake|O mesmo filme, outra vez, em inglês|1
+Reboot|Franquia que reinicia como computador|2
+Temporada|Uma leva de episódios|1
+Episódio|Fatia de série|1
+Série|Só mais uma e eu durmo|1
+Minissérie|Tem poucos capítulos e hora para acabar|1
+Capítulo|Pedaço de novela|1
+Streaming|Acabou com a locadora|1
+Netflix|Começou mandando DVDs pelo correio|1
+Maratona|Uma temporada numa noite só|1
+Sofá|Primeira fila de quem vê em casa|1
+Controle|Remoto, some entre as almofadas|1
+Ibope|Pontos que matam ou salvam a novela|1
+Antena|Ganhava palha de aço na ponta|1
+Tevê|Tela da sala, por extenso|1
+Telão|Cinema improvisado na praça|1
+Hollywood|Bairro com letreiro no morro|1
+Bollywood|Mumbai, com canto e dança|1
+Paramount|Estúdio da montanha estrelada|2
+Leão|Ruge antes dos filmes da Metro|1
+Metro|Estúdio do leão, ou cem centímetros|1
+Fox|Estúdio de holofotes e fanfarra|2
+Warner|Estúdio do Pernalonga e de Harry Potter|1
+Disney|Dono do rato e, hoje, de meio cinema|1
+Pixar|Estúdio da luminária saltitante|1
+Luminária|Mascote saltitante da Pixar|2
+Universal|Estúdio do globo giratório|2
+Globo|De Ouro em Hollywood, da novela no Rio|1
+Berlim|Festival do urso, ou ladrão de série espanhola|1
+Veneza|Festival do leão, entre canais|1
+Sundance|Festival de inverno dos independentes|2
+Bafta|Oscar britânico, em forma de máscara|2
+Troféu|Vai para a estante depois do discurso|1
+Envelope|Trocado na noite de La La Land e Moonlight|1
+Discurso|A orquestra o interrompe no Oscar|1
+Framboesa|Fruta de ouro para os piores do ano|1
+Academia|Entrega o Oscar, ou cobra mensalidade|1
+Indicado|Já é uma honra, dizem os que perdem|1
+Estatueta|Pesa quase quatro quilos e é careca|1
+Júri|Dá a Palma ou o veredito|1
+Star|Estrela de Hollywood, em inglês|1
+Estrela|Tem camarim e calçada da fama|1
+Calçada|Chão de estrelas em Hollywood|1
+Astro|Brilha no céu ou no letreiro|1
+Fama|Dura quinze minutos, segundo Warhol|1
+Paparazzo|Fotógrafo batizado por A Doce Vida|2
+Autógrafo|A selfie o aposentou|1
+Agente|Fica com dez por cento, ou é o 007|1
+
+# Objetos, bichos e lugares de filme
+Trenó|Brinquedo que explica o cidadão Kane|2
+Escada|Descida de carrinho em Potemkin|2
+Carrinho|De bebê, desgovernado na escadaria de Odessa|2
+Potemkin|Encouraçado amotinado de Eisenstein|2
+Odessa|Cidade da escadaria de Eisenstein|2
+Encouraçado|Navio de Eisenstein|2
+Navalha|Abre o olho em Buñuel|2
+Lua|Levou um foguete no olho em 1902|2
+Foguete|Acertou o olho da Lua|2
+Bengala|Acessório de Carlitos|1
+Bigode|O de Groucho era pintado|1
+Bota|Jantar de Chaplin em Busca do Ouro|2
+Pão|Dançou espetado em garfos por Chaplin|2
+Relógio|Harold Lloyd ficou pendurado num|1
+Faca|No chuveiro, ao som de violinos agudos|1
+Motel|Doze quartos, doze vagas, um Norman|2
+Mãe|A melhor amiga de Norman Bates|1
+Mamãe|Norman a mantém no porão|2
+Pássaros|Atacam Bodega Bay em Hitchcock|1
+Janela|A indiscreta tem vista para o crime|1
+Binóculo|Lazer de James Stewart com a perna quebrada|1
+Gesso|Prende James Stewart à janela indiscreta|2
+Baú|Mesa de jantar com cadáver em Festim Diabólico|3
+Coque|Penteado hipnótico de Kim Novak|3
+Monólito|Intrigou macacos e astronautas em 2001|2
+Osso|Jogado ao alto, vira nave em 2001|1
+HAL|Computador que lê lábios em 2001|2
+Laranja|Fruta mecânica de Kubrick|1
+Leite|Bebida de Alex e seus drugues|2
+Drugue|Companheiro de Alex em Laranja Mecânica|3
+Cílio|Postiço num olho só, em Laranja Mecânica|2
+Hotel|O Overlook contratava zelador de inverno|1
+Zelador|Emprego de Jack Torrance no inverno|2
+Gêmeas|Convidam Danny para brincar no corredor|1
+Triciclo|Veículo de Danny nos corredores do Overlook|2
+Porta|Jack a abriu a machadadas|1
+Iceberg|Coadjuvante gelado de Titanic|1
+Titanic|Todo mundo sabe o fim, e foi ver assim mesmo|1
+Navio|Cenário do romance de Jack e Rose|1
+Proa|Lugar de abrir os braços em Titanic|1
+Rose|Não dividiu a porta com Jack|1
+Jack|Congelou em Titanic e enlouqueceu no Overlook|1
+Colar|Joia que a velha Rose joga no mar|1
+Chicote|Arma de Indiana Jones|1
+Chapéu|Indiana Jones volta para buscá-lo|1
+Arca|Perdida para Indiana, lotada para Noé|1
+Graal|Cálice de Indiana Jones e do Monty Python|1
+Cobra|Terror de Indiana Jones|1
+Caveira|De cristal, no quarto Indiana Jones|1
+Templo|O da Perdição tem carrinho de mina|2
+Mina|Trilhos malucos de Indiana Jones|2
+Bicicleta|Roubada em Roma, voadora com o ET|1
+Dedo|Brilha na ponta em ET|1
+Dinossauro|Renasceu do âmbar no parque de Spielberg|1
+Âmbar|Guardou o mosquito de Jurassic Park|1
+Mosquito|Doador de DNA de Jurassic Park|1
+Parque|Jurássico, com falha de segurança|1
+Raptor|Aprendeu a abrir portas em Jurassic Park|2
+Copo|Treme quando o tiranossauro se aproxima|1
+Boia|Amarela, presa ao tubarão de Spielberg|2
+Barco|Precisava ser maior, em Tubarão|1
+Praia|O prefeito não quis fechá-la em Tubarão|1
+Casaco|Vermelho em meio ao preto e branco|2
+Lista|Schindler fez uma para salvar vidas|1
+Schindler|Industrial que fez uma lista|1
+Napalm|Perfume matinal do coronel Kilgore|2
+Selva|Cenário de Platoon e Predador|1
+Cavalo|Cabeça na cama em O Poderoso Chefão|1
+Cannoli|Leve o doce, deixe a arma|3
+Padrinho|Vito Corleone, no original|1
+Máfia|Família que resolve tudo em família|1
+Gato|Colo de Vito Corleone na primeira cena|1
+Táxi|Escritório noturno de Travis Bickle|2
+Espelho|Travis Bickle conversava com ele|1
+Moicano|Corte de cabelo de Travis Bickle|2
+Ringue|Local de trabalho de Rocky|1
+Escadaria|Rocky a sobe em festa na Filadélfia|1
+Luva|Par vermelho de Rocky|1
+Filadélfia|Cidade de Rocky e filme de Tom Hanks|1
+Banco|Forrest Gump senta num e conta a vida|1
+Bombom|Vida em caixa, para a mãe de Forrest|1
+Pena|Flutua na abertura de Forrest Gump|1
+Camarão|Negócio de Bubba e Forrest|1
+Bubba|Amigo de Forrest louco por camarão|3
+Bola|Chama-se Wilson em Náufrago|1
+Wilson|Bola de vôlei que emocionou plateias|1
+Náufrago|Tom Hanks e uma bola de vôlei|1
+Ilha|Do Medo, para DiCaprio|1
+Pião|Será que para, no fim de A Origem?|2
+Sonho|Matéria-prima de A Origem|1
+Sabão|Produto feito pelo Clube da Luta|2
+Clube|Da Luta, do qual não se fala|1
+Luta|Clube secreto de Tyler Durden|1
+Tatuagem|Memória na pele em Amnésia|1
+Amnésia|Filme contado de trás para a frente|2
+Polaroid|Foto que ajuda a memória de Leonard|2
+Caixa|Brad Pitt quer saber o que há nela em Seven|1
+Pecado|Seven conta sete|1
+Sete|Pecados de David Fincher|1
+Caminhão|Persegue um motorista em Encurralado|2
+Encurralado|Spielberg, um caminhão e uma estrada|3
+Ônibus|Não pode andar a menos de 80 com Keanu|2
+Capacete|Vader respira dentro de um|1
+Nave|Millennium Falcon, por exemplo|1
+Falcon|Nave Millennium de Han Solo|2
+Droide|C-3PO, por espécie|2
+Sith|O lado sombrio da Força|2
+Força|Que ela esteja com você|1
+Império|Contra-atacou em 1980|1
+Ewok|Ursinho guerreiro de Endor|3
+Han|Atirou primeiro|2
+Chewbacca|Copiloto peludo de Han Solo|2
+Chewie|Apelido do copiloto peludo|2
+Jabba|Lesma gigante e credor de Han Solo|2
+Rey|Catadora de sucata que vira jedi|3
+Kylo|Ren, neto problemático de Vader|3
+Anakin|Vader antes da máscara|2
+Padmé|Mãe de Luke e Leia|3
+Tatooine|Planeta de dois sóis|3
+Boba|Fett, caçador de recompensas|3
+Grogu|O bebê verde de The Mandalorian|3
+Darth|Título de Vader e de Maul|2
+Kenobi|Obi-Wan, mestre de Anakin|2
+Maul|Darth de sabre duplo e chifres|3
+Avatar|Azul no cinema, foto no perfil|1
+Azul|É a cor mais quente|1
+Veludo|Azul em David Lynch|2
+Orelha|Achada na grama em Veludo Azul|2
+Estrada|De tijolos amarelos ou perdida, em Lynch|2
+Mulholland|Cidade dos Sonhos, no original de Lynch|3
+Sapo|Chovem aos montes em Magnólia|2
+Magnólia|Flor com chuva de sapos|2
+Pantera|Cor-de-rosa em filme de Peter Sellers|1
+Diamante|A primeira Pantera Cor-de-Rosa era um|1
+Falcão|Maltês, estatueta cobiçada por Bogart|2
+Maltês|Falcão que fez de Bogart um detetive|2
+Salvo-conduto|Papel valioso em Casablanca|3
+Aeroporto|Neblina e despedida em Casablanca|1
+Neblina|Esconde aviões de papelão em Casablanca|2
+Roma|Cidade aberta de Rossellini, bairro de Cuarón|1
+Vespa|Moto de A Princesa e o Plebeu|2
+Tiffany|Joalheria do café da manhã de Audrey|2
+Croissant|Café da manhã diante da vitrine da Tiffany|2
+Vestido|O branco de Marilyn voou no metrô|1
+Piscina|Começa com um morto em Crepúsculo dos Deuses|2
+Crepúsculo|Dos Deuses para Wilder, dos vampiros em 2008|1
+Apartamento|Jack Lemmon emprestava o seu ao chefe|2
+Raquete|Escorredor de macarrão de Jack Lemmon|3
+Macarrão|Jantar romântico da Dama e o Vagabundo|1
+Dama|Cocker que divide macarrão com o Vagabundo|1
+Vagabundo|Vira-lata romântico, ou tipo de Chaplin|1
+Tornado|Levou Dorothy de Kansas a Oz|1
+Sapatinho|De cristal, esquecido na escada do baile|1
+Rubi|Pedra dos sapatos de Dorothy|1
+Espantalho|Queria um cérebro em Oz|1
+Lata|Material do homem sem coração em Oz|1
+Oz|Mágico que era só um homem atrás da cortina|1
+Dorothy|Não estava mais no Kansas|1
+Kansas|Estado sem cores de Dorothy|1
+Totó|Cachorro de Dorothy, ou cineasta mirim|1
+Tara|Fazenda de Scarlett O'Hara|3
+Cortina|Virou vestido de Scarlett O'Hara|2
+Vento|Levou tudo com Clark Gable|1
+
+# Diretores do mundo
+Griffith|Pioneiro da montagem, de Intolerância|3
+Vertov|Saiu com uma câmera por cidades soviéticas|3
+Dreyer|Dinamarquês da paixão de Joana d'Arc|3
+Vigo|Jean de O Atalante, morto aos 29|3
+Bresson|Fez de um burro o protagonista: Balthazar|3
+Resnais|Levou Hiroshima ao amor|3
+Rohmer|Éric dos contos das quatro estações|3
+Malle|Louis de Adeus, Meninos|3
+Demy|Fez Cherbourg inteira cantar|3
+Besson|Luc de O Profissional|3
+Haneke|Austríaco de Amor e A Professora de Piano|3
+Wilder|Billy de Quanto Mais Quente Melhor|3
+Ford|John dos westerns, Harrison dos chicotes|2
+Hawks|Howard de Rio Bravo|3
+Huston|John de O Falcão Maltês, ou Anjelica Addams|3
+Capra|Frank de A Felicidade Não se Compra|3
+Kazan|Elia de Sindicato de Ladrões|3
+Lumet|Trancou doze jurados numa sala|3
+Jurado|São doze no filme de Lumet|1
+Altman|Robert de Nashville e muitos personagens|3
+Friedkin|Dirigiu O Exorcista|3
+Cimino|Michael de O Franco-Atirador|3
+Malick|Terrence de A Árvore da Vida|3
+Lean|David de Lawrence da Arábia|3
+Reed|Carol de O Terceiro Homem|3
+Loach|Ken do cinema operário inglês|3
+Leigh|Vivien de Scarlett, ou Mike de Segredos|3
+Ridley|Scott de Blade Runner|2
+Scott|Ridley de Gladiador|2
+Cameron|Afundou o Titanic e foi para Pandora|2
+Zemeckis|Robert de De Volta para o Futuro|3
+Carpenter|John de Halloween, carpinteiro em inglês|3
+Craven|Wes de Pânico e A Hora do Pesadelo|3
+Romero|Pai dos zumbis modernos|3
+Raimi|Sam do Homem-Aranha de Tobey Maguire|3
+Fincher|David de Seven e Zodíaco|3
+Linklater|Filmou um menino crescer por doze anos|3
+Jarmusch|Jim de Estranhos no Paraíso|3
+Villeneuve|Canadense de A Chegada e Duna|3
+Chazelle|Damien de Whiplash e La La Land|3
+Gerwig|Greta de Barbie e Lady Bird|3
+Bigelow|Primeira mulher a levar o Oscar de direção|3
+Campion|Jane de O Piano|3
+Peele|Jordan de Corra! e Nós|3
+Aster|Ari de Hereditário, flor em inglês|3
+Eggers|Robert de A Bruxa e O Farol|3
+Lanthimos|Grego de O Lagosta e Pobres Criaturas|3
+Lagosta|Bicho escolhido por Colin Farrell|2
+Trier|Lars de Dogville|3
+Dogville|Cidade de giz no chão|3
+Herzog|Arrastou um navio morro acima|3
+Wenders|Pôs anjos sobre Berlim|3
+Anjo|Escuta pensamentos em Asas do Desejo|2
+Fassbinder|Alemão de Lili Marlene e quarenta filmes|3
+Rossellini|Roberto de Roma, Cidade Aberta|3
+Sica|Vittorio de Ladrões de Bicicleta|3
+Bertolucci|Filmou o último imperador da China|3
+Sorrentino|Paolo de A Grande Beleza|3
+Moretti|Nanni de O Quarto do Filho|3
+Benigni|Subiu nas poltronas para pegar o Oscar|2
+Argento|Dario de Suspiria|3
+Scola|Ettore de Feios, Sujos e Malvados|3
+Saura|Carlos de Cría Cuervos|3
+Cuarón|Mexicano de Gravidade e Roma|3
+Iñárritu|Mexicano de Birdman e O Regresso|3
+Kiarostami|Iraniano de Gosto de Cereja|3
+Cereja|Tem gosto no filme de Kiarostami|2
+Panahi|Iraniano que filmou proibido de filmar|3
+Farhadi|Iraniano de A Separação|3
+Ang|Lee do tigre, do dragão e da montanha|3
+Kar-wai|Diretor de Amor à Flor da Pele|3
+Bong|Joon-ho de Parasita|3
+Kitano|Takeshi de Hana-bi|3
+Mizoguchi|Mestre japonês de Contos da Lua Vaga|3
+Takahata|Isao de O Túmulo dos Vagalumes|3
+Forman|Milos de Amadeus|3
+Amadeus|Mozart visto por um colega invejoso|2
+Wajda|Polonês de O Homem de Mármore|3
+Tarr|Béla húngaro dos planos sem pressa|3
+Kieslowski|Fez filmes azul, branco e vermelho|3
+Stalker|Guia da Zona em Tarkovski|3
+Zona|Lugar proibido de Stalker|2
+
+# Atores e atrizes
+Audrey|Hepburn, boneca de luxo|2
+Hepburn|Audrey do pretinho ou Katharine dos 4 Oscars|2
+Marilyn|Loura de Quanto Mais Quente Melhor|1
+Monroe|Cantou parabéns ao presidente|1
+Greta|Garbo que queria ficar só|2
+Garbo|Riu em Ninotchka e virou manchete|2
+Marlene|Dietrich de O Anjo Azul|3
+Dietrich|Anjo azul de cartola|3
+Bette|Davis dos olhos cantados nos anos 80|3
+Davis|Bette de A Malvada, ou a Viola premiada|3
+Scarlett|O'Hara ou Johansson|2
+Rhett|Disse que não dava a mínima a Scarlett|3
+Gable|Clark do bigode e do vento|3
+Grace|Kelly, de Hollywood ao trono de Mônaco|2
+Kelly|Grace princesa, Gene sapateador|2
+Ingrid|Bergman de Casablanca|2
+Hayworth|Rita que tirou a luva em Gilda|3
+Ava|Gardner, o animal mais belo do mundo|3
+Judy|Garland no fim do arco-íris|2
+Garland|Judy de O Mágico de Oz|2
+Liza|Minnelli, filha de Judy|3
+Astaire|Dançou no teto e nas paredes|2
+Ginger|Fazia tudo de Fred, de costas e de salto|3
+Fred|Astaire do sapateado ou Flintstone da pedra|1
+Cary|Grant perseguido por um avião|3
+Grant|Cary do terno cinza, Hugh da livraria|2
+Stewart|James da janela indiscreta|2
+Fonda|Henry, Jane ou Peter|2
+Jane|Fonda, Campion ou a de Tarzan|1
+Newman|Paul de Butch Cassidy, ou rival de Jerry|2
+Redford|Robert, o Sundance Kid|2
+Hoffman|Dustin de Tootsie e Rain Man|2
+Tootsie|Dustin Hoffman de saia e óculos|2
+Nicholson|Jack de sobrancelha arqueada|2
+Hackman|Gene de Operação França|3
+Eastwood|Pistoleiro que virou diretor|1
+Clint|O bom, entre o mau e o feio|2
+Feio|Par do bom e do mau em Leone|1
+Wayne|John dos westerns, ou Bruce de Gotham|2
+Peck|Gregory de O Sol É para Todos|3
+Poitier|Primeiro negro a levar o Oscar de ator|3
+Denzel|Washington de Dia de Treinamento|2
+Morgan|Freeman, voz de Deus e de pinguins|2
+Freeman|Morgan de Um Sonho de Liberdade|2
+Samuel|L. Jackson, de Tarantino à Marvel|2
+Hanks|Tom do táxi espacial, do banco e da ilha|1
+Cruise|Faz as próprias cenas de risco|2
+Pitt|Brad de Clube da Luta|1
+Brad|Pitt, para os íntimos|1
+Clooney|George do assalto a cassinos|2
+Damon|Matt, resgatado de Marte e da guerra|2
+DiCaprio|Lutou com um urso e ganhou o Oscar|1
+Depp|Johnny das tesouras e do rum|1
+Keanu|Reeves de Matrix e John Wick|1
+Reeves|Keanu do sobretudo preto|2
+Willis|Bruce, duro de matar|1
+Bruce|Lee, Willis ou Wayne|1
+Lee|Bruce do kung fu, Christopher de Drácula|1
+Rocky|Subiu a escadaria e virou estátua|1
+Balboa|Sobrenome do garanhão italiano|2
+Adrian|Nome gritado por Rocky ao fim da luta|2
+Rambo|Veterano de faixa na cabeça|1
+Stallone|Escreveu Rocky para ele mesmo viver|1
+Meryl|Streep, recordista de indicações|2
+Streep|Meryl de saltos e Prada|2
+Prada|O diabo veste, e a estagiária sofre|1
+Diabo|Veste Prada|1
+Cate|Blanchett, elfa e Bob Dylan|3
+Blanchett|Cate de Tár e Blue Jasmine|3
+Kate|Winslet do naufrágio e da memória apagada|2
+Winslet|Kate, a Rose de Titanic|2
+Nicole|Kidman de Moulin Rouge|2
+Julia|Roberts, uma linda mulher|1
+Roberts|Julia de sorriso largo|1
+Sandra|Bullock, à deriva em Gravidade|2
+Jodie|Foster que ouviu inocentes e alienígenas|2
+Foster|Jodie de O Silêncio dos Inocentes|2
+Inocente|No filme de Hannibal, faz silêncio|1
+Uma|Thurman de macacão amarelo|2
+Thurman|Uma de Kill Bill|2
+Noiva|Sai do coma para matar Bill|2
+Bill|Alvo da Noiva de Tarantino|1
+Natalie|Portman de Cisne Negro|2
+Portman|Natalie que dançou até sangrar|2
+Tilda|Swinton, a feiticeira de Nárnia|3
+Huppert|Isabelle de Elle|3
+Binoche|Juliette de A Liberdade É Azul|3
+Deneuve|Catherine, a bela da tarde|3
+Bardot|Brigitte que pôs Búzios no mapa|2
+Búzios|Praia que ganhou estátua de Bardot|1
+Karina|Anna, musa de Godard|3
+Delon|Alain de O Samurai|3
+Belmondo|Passa o polegar nos lábios em Acossado|3
+Acossado|Belmondo em fuga, no filme de Godard|3
+Loren|Sophia de Duas Mulheres|2
+Sophia|Loren, a italiana do Oscar|2
+Magnani|Anna que corre atrás do caminhão em Roma|3
+Mastroianni|Marcello, chamado da fontana|3
+Marcello|Nome que Anita Ekberg chama da água|3
+Bardem|Assassino de cabelo tigela dos Coen|3
+Banderas|Antonio do Zorro e do Gato de Botas|2
+Zorro|Assina com três golpes de espada|1
+Hopkins|Ganhou o Oscar com poucos minutos em cena|3
+Hannibal|Canibal de paladar refinado|2
+Fígado|Prato de Hannibal, com favas e chianti|2
+Fava|Acompanhamento do jantar de Hannibal|3
+Olivier|Laurence que filmou o próprio Hamlet|3
+Liz|Taylor dos olhos violeta|2
+Taylor|Elizabeth, Cleópatra de oito casamentos|2
+Cleópatra|Quase faliu a Fox, com Liz Taylor|2
+Connery|O primeiro Bond do cinema|2
+Bond|Pede o martíni batido, não mexido|1
+Martíni|Batido, não mexido|1
+Moore|Roger de 007, Demi de Ghost|2
+Craig|Daniel, o Bond louro|2
+Bean|Mr. do ursinho e do silêncio|2
+Python|Grupo Monty, ou linguagem com indentação|1
+Brian|Confundido com o Messias pelo Monty Python|2
+Mifune|Samurai preferido de Kurosawa|3
+Chan|Jackie que quebra os próprios ossos|2
+Jet|Li das artes marciais, jato em inglês|2
+Ledger|Coringa de Oscar póstumo|2
+Joaquin|Phoenix que dançou na escada|3
+Phoenix|Joaquin apaixonado por um sistema, em Ela|3
+Ela|Voz de sistema operacional no filme de Jonze|2
+Barbie|Boneca que fez dupla com Oppenheimer|1
+Ken|Descobre o patriarcado e os cavalos|1
+Bacon|Kevin, a seis graus de qualquer ator|2
+Cillian|Murphy de boina em Birmingham|3
+
+# Filmes e personagens
+Gilda|Nunca houve mulher como ela|3
+Laura|Retrato que enfeitiça detetive, ou a Palmer|3
+Rebecca|Nunca aparece, mas assombra Manderley|3
+Marnie|Ladra de Hitchcock com pavor de vermelho|3
+Festim|Diabólico em Hitchcock|2
+Corda|Título original de Festim Diabólico|3
+Marion|Rouba 40 mil e para no motel errado|3
+Travis|Motorista insone de Taxi Driver|2
+Montana|Tony, o Scarface|2
+Scarface|Digam olá ao amiguinho dele|2
+Sonny|Corleone que parou no pedágio errado|3
+Fredo|O irmão fraco dos Corleone|3
+Pedágio|Fim da linha para Sonny Corleone|2
+Jules|Recita Ezequiel antes de atirar|3
+Vega|Vincent de Pulp Fiction|3
+Marsellus|Wallace, o chefão de Pulp Fiction|3
+Landa|Coronel que pede leite em Bastardos Inglórios|3
+Thelma|Parceira de Louise no abismo|2
+Louise|Ao volante com Thelma|1
+Tyler|Durden, sabonete e anarquia|2
+Marla|Penetra dos grupos de apoio em Clube da Luta|3
+Forrest|Correu até cansar, e voltou|1
+Gump|Sobrenome do corredor que sentou no banco|1
+Indiana|Nome que veio do cachorro|2
+Jones|Arqueólogo que foge de cobras|1
+ET|Só queria telefonar para casa (sigla)|1
+Elliott|Menino que escondeu o ET no armário|3
+Marty|Viajou a 1955 e quase não nasceu|2
+McFly|Covarde? Não chame Marty disso|2
+Doc|Brown do DeLorean|2
+DeLorean|Precisa chegar a 88 milhas por hora|2
+Gremlin|Não o alimente depois da meia-noite|2
+Gizmo|Mogwai que não pode se molhar|3
+Goonies|Turma atrás do tesouro de Willy Caolho|2
+Sloth|Goonie que ama chocolate|3
+Miyagi|Ensinava caratê com cera e cerca|2
+Cera|Passe e tire, no método Miyagi|2
+Ferris|Matou aula em Chicago|3
+Bueller|Ferris da folga|3
+Baby|Ninguém a deixa num canto em Dirty Dancing|2
+Maverick|Piloto de óculos aviador em Top Gun|2
+Goose|Copiloto de Maverick|3
+Freddy|Mata quem dorme|2
+Krueger|Suéter listrado e garras|2
+Jason|Trabalha às sextas-feiras 13|1
+Chucky|Boneco que não vem com nota fiscal|2
+Pennywise|Palhaço do bueiro em It|3
+Bueiro|Endereço do palhaço de It|1
+Carrie|A estranha do balde de sangue|2
+Balde|De sangue, sobre a rainha do baile|2
+Regan|Gira a cabeça em O Exorcista|3
+Exorcista|Padre Merrin, por especialidade|1
+Samara|Sai do poço e da TV em O Chamado|2
+Poço|De onde sai a menina de O Chamado|1
+Annabelle|Boneca de Invocação do Mal|2
+Torrance|Só trabalho, sem diversão, enlouqueceu|3
+Danny|Filho iluminado de Jack Torrance|2
+Jigsaw|Quer jogar um jogo|3
+Myers|Michael da máscara branca no Halloween|3
+Bruxa|A de Blair ninguém vê|1
+Blair|Bruxa filmada com câmera na mão|2
+Vampiro|Nosferatu ou Edward|1
+Edward|Tem mãos de tesoura, ou brilha ao sol|1
+Tesoura|Mão de Johnny Depp em Burton|1
+Beetlejuice|Não diga três vezes|2
+King Kong|Subiu no Empire State por amor|1
+Kong|Gorila de coração mole em Nova York|1
+Exterminador|Do futuro, voltou várias vezes|1
+Skynet|Rede que declarou guerra aos humanos|2
+Connor|Sarah ou John, na mira da Skynet|2
+Robocop|Policial de lata de Detroit|1
+Predador|Caçador invisível de Schwarzenegger|1
+Replicante|Androide de Blade Runner|2
+Unicórnio|Origami em Blade Runner|2
+Origami|Dobradura deixada para Deckard|2
+Morpheus|Oferece duas pílulas a Neo|2
+Pílula|A vermelha acorda, a azul adormece|1
+Colher|Não existe, ensina o menino em Matrix|2
+Smith|Agente que se multiplica em Matrix|2
+Truman|Vivia num estúdio sem saber|2
+Beleza|Americana, com pétalas vermelhas|2
+Pétala|Chove no teto em Beleza Americana|2
+Gladiador|Maximus, por força do ofício|1
+Maximus|General que virou escravo que virou gladiador|2
+Coliseu|Local de trabalho do gladiador Maximus|1
+Areia|Maximus a esfrega nas mãos antes da luta|1
+Biga|Corrida mais famosa de Ben-Hur|2
+Ben-Hur|Charlton Heston de biga|1
+Espártaco|Todos dizem ser ele|2
+Lawrence|T. E. no deserto, de olhos azuis|2
+Zelig|Homem-camaleão de Woody Allen|3
+Annie|Hall, noiva neurótica|3
+Manhattan|Ilha em preto e branco de Woody Allen|2
+Hulot|Senhor de cachimbo e capa de Tati|3
+Gelsomina|Palhacinha de A Estrada da Vida|3
+Cabíria|Noites romanas de Giulietta Masina|3
+Alfredo|Projecionista de Cinema Paradiso|3
+Paradiso|Cinema da infância de Totó|2
+Ventilador|Abre Apocalypse Now com som de helicóptero|2
+Kurtz|Coronel no fim do rio em Apocalypse Now|3
+Helicóptero|Chega ao som de Wagner no Vietnã de Coppola|1
+Vietnã|Guerra de Platoon|1
+Platoon|Oliver Stone no Vietnã|2
+Dunkirk|Praia cercada, em três tempos, por Nolan|2
+Interestelar|Um pai atravessa o buraco de minhoca|2
+Lebowski|Só queria o tapete de volta|3
+Dude|Apelido do grande Lebowski|3
+Boliche|Esporte do Dude|2
+Whiplash|Baterista contra professor tirano|2
+Birdman|Super-herói em decadência na Broadway|2
+Tár|Maestrina vivida por Cate Blanchett|3
+Elle|Isabelle Huppert para Verhoeven, em francês|3
+Corra|Conselho de Jordan Peele ao namorado|2
+Midsommar|Terror em pleno sol da Suécia|3
+Pânico|Terror que começa ao telefone|2
+Persona|Duas mulheres viram uma em Bergman|3
+Xadrez|Jogo contra a Morte em O Sétimo Selo|2
+Selo|Sétimo em Bergman|2
+Morango|Silvestre, em Bergman|2
+Morte|Joga xadrez em Bergman|2
+Ran|Rei Lear de Kurosawa|3
+Viver|Kurosawa: um burocrata e um balanço|3
+Balanço|Última cena do burocrata de Viver|3
+Samurai|São sete em Kurosawa|1
+Harakiri|Ritual samurai no filme de Kobayashi|3
+Rififi|Assalto francês em meia hora de silêncio|3
+Assalto|Passatempo de Danny Ocean e mais dez|2
+Cassino|Scorsese em Las Vegas|2
+Touro|Indomável no ringue de Scorsese|1
+LaMotta|Boxeador de Touro Indomável|3
+Sting|Golpe de Mestre, no original|3
+Golpe|De mestre, com Newman e Redford|2
+Zodíaco|Assassino de cartas cifradas, em Fincher|2
+Memento|Amnésia, no original|3
+Up|Balões, uma casa e um viúvo, em inglês|2
+Marte|Matt Damon plantou batatas lá|1
+Batata|Colheita de Matt Damon em Marte|1
+Pinguim|Imperador em marcha, ou vilão de Gotham|1
+Marcha|Dos pinguins, em documentário francês|1
+Babe|Porquinho que queria ser cão pastor|2
+Free Willy|Orca que salta sobre o menino|1
+Orca|Willy, por espécie|1
+Lassie|Collie que sempre volta para casa|1
+Hachiko|Cachorro que esperava na estação|2
+
+# Animação
+Dory|Peixe azul de memória curta|1
+Marlin|Pai superprotetor de Nemo|2
+Anêmona|Casa de Nemo, difícil de pronunciar|1
+Wall-E|Robô que compacta lixo e coleciona trecos|1
+Eva|Paixão branca e flutuante de Wall-E|2
+Carl|Viúvo que voou de casa com balões|2
+Ellie|Grande amor do velhinho de Up|3
+Sulley|Monstro azul de bolinhas roxas|2
+Boo|Menina que não teme os monstros da Pixar|2
+Rex|Tiranossauro inseguro de Toy Story|2
+Sid|Vizinho cruel de brinquedos, ou preguiça|2
+Andy|Nome escrito na sola da bota de Woody|2
+Garfo|Vira brinquedo em Toy Story 4|2
+Bo Peep|Pastora de porcelana de Toy Story|3
+Merida|Ruiva do arco em Valente|3
+Riley|Menina com cinco emoções na cabeça|3
+Tristeza|Azul e indispensável em Divertida Mente|1
+Raiva|Vermelho que pega fogo em Divertida Mente|1
+Medo|Roxo e magrelo em Divertida Mente|1
+Nojinho|Verde que torce o nariz para brócolis|2
+Ansiedade|Laranja que toma o painel de Riley|1
+Miguel|Menino que toca para os mortos em Coco|2
+Linguini|Cozinheiro puxado pelos cabelos|3
+Ratatouille|Prato que devolveu a infância a um crítico|1
+Bela|Leitora presa com uma fera|1
+Fera|Tem castelo, rosa e mau humor|1
+Gaston|Caçador que ama o próprio espelho|2
+Candelabro|Mordomo luminoso de A Bela e a Fera|1
+Bule|Mãe de Zip em A Bela e a Fera|2
+Aladdin|Ladrão de pão que ganhou três desejos|1
+Lâmpada|Apartamento apertado do Gênio|1
+Gênio|Azul, na voz de Robin Williams|1
+Jasmine|Princesa com tigre de estimação|2
+Jafar|Vizir de cajado em forma de cobra|2
+Abu|Macaco de Aladdin|3
+Timão|Suricato de lema despreocupado|1
+Pumba|Javali que come insetos com Timão|1
+Javali|Pumba, por espécie|1
+Suricato|Timão, por espécie|2
+Hakuna|Matata, sem problemas|1
+Nala|Leoa amiga de Simba|2
+Rafiki|Mandril que ergue o leãozinho|2
+Hiena|Capanga risonha de Scar|1
+Mogli|Menino criado por lobos|1
+Balu|Urso que ensina só o necessário|2
+Cruella|Queria um casaco de dálmatas|1
+Dálmata|São cento e um na Disney|1
+Pinta|Marca registrada de cento e um cães|1
+Cinderela|Perde o prazo, a carruagem e o sapato|1
+Abóbora|Carruagem até a meia-noite|1
+Malévola|Não foi convidada para o batizado|1
+Maçã|Presente envenenada da rainha má|1
+Dunga|Anão sem fala, xará do capitão do tetra|1
+Zangado|Anão que nunca acorda bem|1
+Soneca|Anão que cochila no expediente|1
+Anão|São sete, com mina própria|1
+Dengoso|Anão que fica vermelho|1
+Tiana|Princesa que beijou o sapo e virou uma|3
+Rapunzel|Usa frigideira e solta os cabelos na torre|1
+Frigideira|Arma de Rapunzel em Enrolados|1
+Stitch|Alienígena azul adotado no Havaí|1
+Lilo|Havaiana que adota um alienígena|2
+Hades|Deus do submundo de cabelo em chamas|1
+Mushu|Dragãozinho falante de Mulan|2
+Tarzan|Lorde criado por macacos|1
+Chita|Macaca companheira de Tarzan|2
+Cipó|Transporte público de Tarzan|1
+Maui|Semideus tatuado de Moana|2
+Anna|Irmã de Elsa, noiva apressada|2
+Sven|Rena de Kristoff|3
+Burro|Tagarela que casou com uma dragoa|1
+Ogro|Shrek, por espécie|1
+Pântano|Endereço de Shrek|1
+Biscoito|Doce que perdeu as pernas em Shrek|1
+Gru|Malvado favorito dos minions|2
+Minion|Amarelo, de macacão, louco por banana|1
+Panda|Mestre de kung fu guloso|1
+Alex|Leão de Madagascar ou drugue de Kubrick|2
+Zebra|Marty, em Madagascar|1
+Banguela|Dragão preto de Soluço|2
+Soluço|Viking franzino que treina dragões|2
+Scrat|Persegue uma noz pela Era do Gelo|3
+Noz|Obsessão do esquilo da Era do Gelo|1
+Manny|Mamute ranzinza da Era do Gelo|3
+Mamute|Manny, na Era do Gelo|1
+Blu|Arara carioca que não sabia voar|2
+Arara|Ave azul do filme Rio|1
+Coraline|Achou outra mãe com botões nos olhos|2
+Botão|Olho da outra mãe de Coraline|1
+Gromit|Cão genial do inventor Wallace|2
+Wallace|Inventor que ama queijo e tem Gromit|2
+Shaun|Carneiro da Aardman, ou do pub dos zumbis|3
+Chihiro|Menina que trabalha numa casa de banhos|2
+Haku|Menino dragão de Chihiro|3
+Ponyo|Peixinha que quer ser menina em Miyazaki|3
+Mononoke|Princesa criada por lobos em Miyazaki|3
+Kiki|Bruxinha que faz entregas|3
+Vassoura|Veículo de trabalho de Kiki|1
+Howl|Dono do castelo animado|3
+Vagalume|Tem túmulo no filme mais triste do Ghibli|2
+Paprika|Sonhos à solta em Satoshi Kon|3
+Tetsuo|Amigo que perde o controle em Akira|3
+
+# Desenhos e séries
+Pernalonga|O que é que há, velhinho?|1
+Cenoura|Lanche do Pernalonga, ou rival de Zé Pequeno|1
+Patolino|Pato que cospe ao falar|1
+Frajola|Gato que acha que viu um passarinho|1
+Piu-piu|Acha que viu um gatinho|1
+Coiote|Melhor cliente da Acme|1
+Acme|Loja de confiança do Coiote|2
+Bigorna|Cai sempre em cima do Coiote|1
+Taz|Demônio da Tasmânia, em três letras|2
+Jerry|Rato de Tom, ou o Seinfeld|1
+Pica-Pau|Dono da risada mais famosa dos desenhos|1
+Scooby|Detetive movido a biscoitos|1
+Salsicha|Dono medroso do Scooby|1
+Velma|Perde os óculos na hora do monstro|2
+Daphne|Ruiva de lilás da turma do Scooby|2
+Vilma|Mulher do Fred Flintstone|1
+Bedrock|Cidade da Idade da Pedra|3
+Dino|Bicho de estimação dos Flintstones|2
+Pedrita|Filha do Fred, osso no cabelo|2
+Barney|Vizinho do Fred, bêbado do Moe ou Stinson|2
+Rosie|Robô doméstica dos Jetsons|3
+Catatau|Ursinho sensato de Zé Colmeia, ou Leminski|2
+Colmeia|Sobrenome do urso ladrão de cestas|1
+Smurf|Azul que mora em cogumelo|1
+Smurfette|Loira da aldeia azul|2
+Gargamel|Odeia pequenos seres azuis|2
+Cogumelo|Moradia de Smurf|1
+He-Man|Tinha a força e o cabelo chanel|1
+Esqueleto|Vilão de Eternia com risada fina|1
+Gorpo|Mago atrapalhado que não mostra o rosto|3
+Lion|Líder dos Thundercats|2
+Uni|Unicórnia que impede a volta para casa|3
+Tiamat|Dragão de cinco cabeças do desenho|3
+Esponja|Mora num abacaxi no fundo do mar|1
+Abacaxi|Casa de Bob Esponja|1
+Patrick|Estrela que mora embaixo da pedra|2
+Molusco|Lula que toca clarinete e odeia vizinhos|2
+Maggie|Chupeta de Springfield|2
+Chupeta|Acessório de Maggie Simpson|1
+Burns|Patrão de Homer: excelente|2
+Krusty|Palhaço fumante de Springfield|2
+Apu|Balconista do Kwik-E-Mart|2
+Duff|Cerveja de Homer|2
+Rosquinha|Combustível de Homer Simpson|1
+Bender|Robô que bebe e xinga em Futurama|2
+Fry|Entregador congelado por mil anos|3
+Leela|Capitã de um olho só em Futurama|3
+Kenny|Morria em quase todo episódio de South Park|2
+Cartman|Mimado de South Park|3
+Stewie|Bebê que planeja matar a mãe|3
+Morty|Neto ansioso do cientista Rick|2
+BoJack|Cavalo astro de sitcom em decadência|3
+Caco|Sapo dos Muppets ou esnobe do Arouche|2
+Piggy|Porquinha apaixonada por Caco|2
+Muppet|Marionete de Jim Henson|2
+Elmo|Monstrinho vermelho de voz fina|2
+Garibaldo|Passarão da Vila Sésamo|2
+Gunther|Garçom que amava Rachel em silêncio|3
+Janice|Oh, meu Deus: a risada de Friends|3
+Elaine|Dança pior que todos em Seinfeld|3
+Dwight|Vende papel e cultiva beterraba|3
+Pam|Recepcionista de The Office|3
+Scranton|Cidade da papelaria de The Office|3
+Penny|Vizinha de Leonard e Sheldon|2
+Leonard|Colega de apartamento de Sheldon|2
+Bazinga|Sheldon avisa que era piada|2
+Locke|Careca que voltou a andar em Lost|3
+Hurley|Milionário azarado de Lost|3
+Sayid|Iraquiano de Lost|3
+Escotilha|Mistério de metal na selva de Lost|2
+Cuddy|Chefe do doutor House|3
+Meredith|Grey da anatomia|3
+Grey|Anatomia de Shonda Rhimes|2
+Jesse|Aprendiz de Heisenberg|3
+Hank|Cunhado da DEA em Breaking Bad|3
+Skyler|Senhora Heisenberg|3
+Heisenberg|Chapéu preto de Walter White|2
+Gus|Frango frito e metanfetamina|3
+Kim|Advogada parceira de Jimmy em Saul|3
+Draper|Don da publicidade em Mad Men|3
+Peggy|De secretária a redatora em Mad Men|3
+Carmela|Senhora Soprano|3
+Melfi|Psiquiatra de mafioso|3
+Cersei|Rainha do vinho em Westeros|2
+Jaime|Lannister que perdeu a mão|3
+Sansa|Stark que virou rainha no Norte|2
+Bran|Caiu da torre e viu demais|3
+Ned|Stark decapitado cedo demais|3
+Hodor|Segurou a porta|2
+Drogo|Khal que coroou o cunhado com ouro|3
+Daenerys|Mãe dos dragões|2
+Westeros|Continente de verões longos|2
+Trono|De ferro, desconfortável e disputado|1
+Cooper|Agente que ama café e torta em Twin Peaks|3
+Café|Bom demais, para o agente Cooper|1
+Arquivo|X de Mulder e Scully|1
+Uhura|Oficial de comunicações da Enterprise|3
+Picard|Capitão careca da Enterprise|3
+Klingon|Raça guerreira com dicionário próprio|2
+Borg|Resistir é inútil|3
+Data|Androide da Enterprise, no calendário|2
+Tardis|Cabine azul maior por dentro|3
+Sherlock|Cumberbatch em Baker Street|1
+Shelby|Thomas de Birmingham|3
+Boina|Esconde a lâmina em Peaky Blinders|2
+Dustin|Menino sem dentes de Stranger Things|3
+Hawkins|Cidade do Mundo Invertido|3
+Demogorgon|Monstro cuja cabeça abre em flor|3
+Waffle|Café da manhã de Eleven|2
+Coroa|Série de Claire Foy e Olivia Colman|2
+Lasso|Ted, técnico otimista|3
+Carmy|Chef estressado de O Urso|3
+Chef|Vem depois do "sim" na cozinha de O Urso|1
+Ruptura|Separa o eu do trabalho do eu de casa|2
+Lumon|Empresa que divide a memória em Ruptura|3
+Round|Seis, na série coreana de jogos mortais|1
+Nairóbi|Falsificadora de La Casa de Papel|3
+Tóquio|Narradora de La Casa de Papel|2
+Professor|Cérebro do assalto em La Casa de Papel|1
+Vermelho|Cor do macacão de La Casa de Papel|1
+Mando|Mercenário que adota o bebê verde|3
+Wandinha|Addams de tranças e nenhum sorriso|1
+Mortícia|Corta as flores e guarda os caules|2
+Addams|Família de mansão e mãozinha|1
+Mãozinha|Faz-tudo da família Addams|1
+Endora|Sogra mágica de A Feiticeira|3
+Samantha|Feiticeira que mexe o nariz|2
+Nariz|Samantha o mexe para fazer mágica|1
+Columbo|Só mais uma coisa, senhor|3
+MacGyver|Clipe, chiclete e uma bomba desarmada|2
+Clipe|MacGyver faz milagre com ele|1
+Alf|ETeimoso que queria comer o gato|2
+Narcos|Wagner Moura como Pablo Escobar|2
+Joel|Leva Ellie pelo país em The Last of Us|2
+Dark|Série alemã de viagem no tempo|2
+Gambito|Da Rainha, em série e no tabuleiro|1
+Fleabag|Fala com a câmera e ama um padre|3
+Dinastia|Novela americana de ricos e ombreiras|3
+Ombreira|Acessório essencial das vilãs dos anos 80|1
+Jaspion|Herói japonês das manhãs da Manchete|2
+
+# Brasil: cinema e TV
+Limite|Único longa de Mário Peixoto|3
+Mauro|Humberto de Ganga Bruta|3
+Humberto|Mauro, pioneiro de Cataguases|3
+Atlântida|Estúdio carioca das chanchadas|2
+Vera Cruz|Estúdio paulista de O Cangaceiro|2
+Cangaceiro|Herói do filme premiado de Lima Barreto|2
+Ankito|Rival de Oscarito nas chanchadas|3
+Dercy|Gonçalves da língua solta|2
+Anselmo|Duarte, Palma de Ouro em 1962|3
+Pagador|De Promessas, Palma em 1962|1
+Cruz|Zé do Burro a carregou até a igreja|1
+Sganzerla|Rogério, dono do Bandido da Luz Vermelha|3
+Bressane|Matou a família e foi ao cinema|3
+Person|Luiz Sérgio de São Paulo S/A|3
+Diegues|Cacá de Bye Bye Brasil|3
+Cacá|Diegues, para os amigos do Cinema Novo|2
+Xica|Da Silva, na pele de Zezé Motta|2
+Caravana|Rolidei, em Bye Bye Brasil|3
+Hirszman|Leon de Eles Não Usam Black-Tie|3
+Transe|Estado da terra para Glauber|2
+Corisco|Cangaceiro louro de Glauber|3
+Barravento|Primeiro longa de Glauber|3
+Mojica|José Marins por trás das unhas de Zé|3
+Caixão|Zé das unhas compridas|1
+Unha|Marca registrada de Zé do Caixão|1
+Babenco|Hector de Pixote e Carandiru|3
+Pixote|Menino de rua no filme de Babenco|2
+Carandiru|Presídio de Babenco e Drauzio Varella|1
+Meirelles|Fernando de Cidade de Deus|2
+Buscapé|Queria ser fotógrafo em Cidade de Deus|2
+Bené|O bandido mais gente boa de Cidade de Deus|3
+Dadinho|É o... melhor não chamar assim|2
+Galinha|Foge na abertura de Cidade de Deus|2
+Padilha|José de Tropa de Elite|3
+Tropa|De elite, com o capitão Nascimento|1
+Moura|Wagner de O Agente Secreto|1
+Kleber|Mendonça Filho, do Recife|2
+Aquarius|Prédio que Sônia Braga não vende|2
+Lunga|Justiceiro de Bacurau|3
+Braga|Sônia de Dona Flor|2
+Muylaert|Anna de Que Horas Ela Volta?|3
+Val|Papel de Regina Casé que entra na piscina|3
+Casé|Regina de Que Horas Ela Volta?|1
+Karim|Aïnouz de Madame Satã|3
+Satã|Madame da Lapa, papel de Lázaro Ramos|2
+Lázaro|Ramos que copiava|2
+Ramos|Lázaro, ou o autor filmado em Vidas Secas|2
+Selton|Mello de O Palhaço|2
+Mello|Selton, o Chicó do cinema|2
+Arraes|Guel de O Auto da Compadecida|3
+Santoro|Rodrigo que foi Xerxes|2
+Xerxes|Rei persa de Rodrigo Santoro|3
+Montenegro|Fernanda indicada por Central do Brasil|1
+Torres|Fernanda de Ainda Estou Aqui|1
+Fernanda|Mãe ou filha, as duas foram ao Oscar|1
+Eunice|Paiva em Ainda Estou Aqui|2
+Leila|Diniz de Todas as Mulheres do Mundo|2
+Diniz|Leila que foi grávida à praia de biquíni|2
+Furtado|Jorge de Ilha das Flores|3
+Tomate|Protagonista vegetal de Ilha das Flores|2
+Cabra|Marcado para morrer, em Coutinho|2
+Estômago|Filme em que a boa comida manda na cadeia|3
+Lisbela|Moça apaixonada por cinema e um prisioneiro|2
+Leléu|Prisioneiro conquistador de Lisbela|3
+Tainá|Pequena heroína indígena da Amazônia|2
+Bicho|De sete cabeças, com Rodrigo Santoro|1
+Bodanzky|Laís de Bicho de Sete Cabeças|3
+Camurati|Carla que filmou Carlota Joaquina|3
+Carlota|Joaquina que marcou a Retomada|2
+Retomada|Volta do cinema brasileiro nos anos 90|2
+Embrafilme|Estatal do cinema extinta em 1990|3
+Jeca|Caipira de Mazzaropi|1
+Caipira|Tipo que fez a fortuna de Mazzaropi|1
+Zacarias|Trapalhão de peruca e risada infantil|1
+Dedé|Santana dos Trapalhões|1
+Porcina|Viúva de um santo que não morreu|2
+Roque|Santeiro que voltou para estragar a festa|2
+Malta|Sinhozinho das pulseiras barulhentas|2
+Lobisomem|O professor Aristóbulo, na lua cheia|1
+Odorico|Prefeito em busca de um defunto|2
+Sucupira|Cidade do Bem-Amado|2
+Defunto|Sucupira não tinha um para o cemitério|1
+Isaura|Escrava de Lucélia Santos vista na China|1
+Lucélia|Santos, estrela da Escrava Isaura|2
+Leôncio|Senhor cruel da escrava Isaura|2
+Juma|Marruá que vira onça|2
+Onça|Forma de Juma quando fica com reiva|1
+Pantanal|Novela de águas, onças e banhos de rio|1
+Tufão|Marido enganado de Carminha|2
+Lixão|Origem de Nina em Avenida Brasil|2
+Perpétua|Irmã beata que guarda uma caixa branca|2
+Jade|Moça de O Clone, ou pedra verde|1
+Clone|Cópia de Lucas na novela de Glória Perez|1
+Flora|A que não era a favorita|2
+Donatela|Injustiçada de A Favorita|2
+Bebel|Filha de Lineu, ou a moça da "catiguria"|2
+Crô|Mordomo fiel de Tereza Cristina|2
+Félix|Jogou a sobrinha na caçamba|2
+Caçamba|Berço improvisado por Félix|1
+Fátima|Maria que vendeu a casa da mãe em Vale Tudo|2
+Lineu|Fiscal sanitário da Grande Família|2
+Agostinho|Taxista de camisa estampada, genro de Lineu|2
+Tuco|Filho folgado de Lineu, ou pistoleiro feio|2
+Nenê|Dona da casa da Grande Família|2
+Beiçola|Pasteleiro da Grande Família|2
+Magda|Cala a boca, ouvia no Sai de Baixo|2
+Arouche|Largo do apartamento do Sai de Baixo|2
+Vani|Noiva neurótica de Rui em Os Normais|2
+Rui|Noivo de Vani|3
+Raimundo|Professor da Escolinha, com salário ó|1
+Anysio|Chico de mais de duzentos personagens|1
+Bozó|Dizia trabalhar na Globo|2
+Jô|Viva o Gordo, e um beijo dele|1
+Gordo|Beijo de Jô, ou par do Magro|1
+Magro|Stan Laurel, no Brasil|1
+Nino|Aprendiz de feiticeiro de trezentos anos|2
+Morgana|Bruxa do Castelo Rá-Tim-Bum|2
+Castelo|Rá-Tim-Bum, com porteiro de senhas|1
+Celeste|Cobra cor-de-rosa do Castelo Rá-Tim-Bum|2
+Girafales|Professor que leva flores a Dona Florinda|1
+Florinda|Dona de bobes e bofetadas|1
+Barriga|Senhor que cobra o aluguel e apanha|1
+Aluguel|São catorze meses de atraso na vila|1
+Nhonho|Filho do Senhor Barriga|1
+Barril|Esconderijo do menino mais pobre da vila|1
+Chapolin|Não contavam com a sua astúcia|1
+Marreta|Arma biônica do Chapolin|1
+Astúcia|Com a do Chapolin ninguém contava|1
+Xuxa|Descia de nave para dar bom-dia|1
+Chacrinha|Buzinava e jogava bacalhau na plateia|1
+Buzina|Chacrinha a usava contra calouros|1
+Bacalhau|Chacrinha o jogava na plateia|1
+Calouro|Enfrentava a buzina, ou o trote|1
+Silvio|Santos dos aviõezinhos de dinheiro|1
+Hebe|Dona do sofá e do selinho|1
+Tupi|Primeira emissora de TV do Brasil|1
+Manchete|TV de Pantanal, ou título de jornal|1
+Excelsior|Emissora extinta em 1970|3
+Emissora|Globo, Tupi ou Manchete|1

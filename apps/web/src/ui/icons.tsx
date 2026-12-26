@@ -24,9 +24,15 @@ export const Volume = icon(<><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z" /><
 export const Muted = icon(<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5" />);
 export const Left = icon(<path d="m14.500 5-7 7 7 7" />);
 export const Right = icon(<path d="m9.500 5 7 7-7 7" />);
+export const Lock = icon(<><rect x="5.500" y="11" width="13" height="9" rx="2.500" /><path d="M8.500 11V8a3.500 3.500 0 0 1 7 0v3" /></>);
 export const Close = icon(<path d="m6 6 12 12M18 6 6 18" />);
 export const Backspace = icon(<path d="M9 5h9.500A1.500 1.500 0 0 1 20 6.500v11a1.500 1.500 0 0 1-1.500 1.500H9l-6-7zM11.500 9.500l5 5M16.500 9.500l-5 5" />);
 export const Expand = icon(<path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6" />);
 export const Exit = icon(<path d="M10 4H6.500A2.500 2.500 0 0 0 4 6.500v11A2.500 2.500 0 0 0 6.500 20H10M15 8l4 4-4 4M19 12H9" />);
 export const Keys = icon(<><rect x="3" y="6" width="18" height="12" rx="2.500" /><path d="M7 10h.01M11 10h.01M15 10h.01M17.500 10h.01M8 14h8" /></>);
+export const Trophy = icon(<><path d="M8 4h8v6a4 4 0 0 1-8 0zM12 14v4M8.500 20.500h7M10 18h4" /><path d="M8 6H4.500v1.500A3.500 3.500 0 0 0 8 11M16 6h3.500v1.500A3.500 3.500 0 0 1 16 11" /></>);
+export const Invite = icon(<><circle cx="10" cy="8" r="3.500" /><path d="M3.500 19.500a6.500 6.500 0 0 1 13 0M19 7.500v6M16 10.500h6" /></>);
+export const Plus = icon(<path d="M12 5v14M5 12h14" />);
+export const Tune = icon(<><path d="M4 7h9M19 7h1M4 17h2M12 17h8" /><circle cx="16" cy="7" r="2.500" /><circle cx="9" cy="17" r="2.500" /></>);
+export const Dice = icon(<><rect x="4" y="4" width="16" height="16" rx="4" /><path d="M8.500 8.500h.01M15.500 8.500h.01M12 12h.01M8.500 15.500h.01M15.500 15.500h.01" /></>);
 export const Crown = icon(<path d="m4 8 4 4 4-7 4 7 4-4-1.500 10h-13z" />);

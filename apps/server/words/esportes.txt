@@ -1,0 +1,1098 @@
+# Futebol: campo e jogo
+Trave|Salva o goleiro sem querer|1
+Travessão|Barra em que a bola explode e volta|1
+Rede|Balança e ninguém dorme nela|1
+Baliza|Meta do jogo ou pesadelo da autoescola|1
+Barra|O gol, para quem joga na praia|1
+Cal|Pó branco da marca do pênalti|2
+Pênalti|Tão sério que o presidente devia bater|1
+Paradinha|Truque de Pelé antes de cobrar|1
+Cavadinha|Cobrança suave no meio do gol|1
+Panenka|Tcheco que cavou o pênalti em 1976|3
+Falta|Infração ou aquilo que a saudade sente|1
+Barreira|Fila de quem protege o que pode|1
+Spray|Risca a grama e some em um minuto|1
+Escanteio|Cobrança de quem foi posto de lado|2
+Lateral|Cobra com as mãos ou corre pela beirada|1
+Área|Onde falta vira pênalti|1
+Campo|Tem quatro linhas e um círculo|1
+Grama|Tapete natural do jogo|1
+Meio|Setor onde Zidane mandava|2
+Apito|Som que encerra a discussão|1
+Juiz|Tem mãe muito lembrada|1
+Árbitro|Vestia preto e apita até hoje|1
+Cartão|Amarelo avisa, vermelho despede|1
+Amarelo|O segundo do jogo vale vermelho|1
+Vermelho|Manda mais cedo para o chuveiro|1
+Expulso|Sai antes da hora e nem olha para trás|1
+VAR|Juiz de poltrona e monitor (sigla)|1
+Impedimento|Regra explicada com saleiros na mesa|1
+Banheira|Onde o atacante folgado espera a bola|2
+Zaga|Dupla que não deixa passar|1
+Zagueiro|Profissional do chutão|1
+Beque|Zagueiro de antigamente|2
+Líbero|Sobra na zaga ou só defende no vôlei|2
+Volante|Marca no meio ou gira no carro|1
+Meia|Arma o jogo ou protege o pé|1
+Ponta|Corria pelo canto e cruzava|2
+Centroavante|Vive de gol na área|1
+Nove|Camisa do artilheiro|1
+Dez|Camisa que Pelé tornou sagrada|1
+Onze|Escalação completa, em número|1
+Sete|Camisa de Garrincha|1
+Camisa|Pesa em decisão|1
+Chuteira|Pendurada na aposentadoria|1
+Trava|Dente da sola da chuteira|2
+Meião|Vai até o joelho do jogador|1
+Caneleira|Escudo escondido na meia|1
+Calção|Uniforme da cintura para baixo|1
+Colete|Separa os times no treino|1
+Braçadeira|Joia de pano do capitão|1
+Goleiro|Onde ele pisa nem grama nasce|1
+Arqueiro|Guarda-metas ou Robin Hood|1
+Luva|Goleiro e boxeador usam o par|1
+Defesa|O melhor ataque, dizem|1
+Ataque|Setor de quem recebe os aplausos|1
+Gandula|Devolve a bola e nunca joga|1
+Maca|Transporte de quem caiu fazendo cena|1
+Massagista|Corre ao campo com água milagrosa|1
+Técnico|Primeiro demitido na crise|1
+Cartola|Dirigente de clube sem coelho dentro|1
+Olheiro|Descobre craque na várzea|1
+Peneira|Teste em que passa um entre mil|1
+Reserva|Quem entra no segundo tempo, talvez|1
+Banco|Assento de quem não foi escalado|1
+Titular|Começa jogando|1
+Suplente|Esquenta assento|1
+Prancheta|Onde a tática sempre funciona|1
+Tática|Plano que dura até o primeiro gol|1
+Retranca|Todos atrás e seja o que Deus quiser|1
+Ferrolho|Esquema suíço de trancar a defesa|2
+Catenaccio|Cadeado tático italiano|3
+Carrossel|Futebol total da Holanda de 1974|2
+Tiqui-taca|Passe, passe, passe, à espanhola|2
+Contra-ataque|Vingança em alta velocidade|1
+Pressing|Sufocar a saída de bola, em inglês|2
+Carrinho|Desarme que suja o calção|1
+Desarme|Roubo dentro da regra|2
+Bico|Chute de quem não tem técnica|1
+Chutão|Solução de zagueiro apressado|1
+Chute|Pode ser a gol ou no vestibular|1
+Bomba|Chute de Éder ou Nelinho|2
+Cabeçada|Gol de testa, ou adeus de Zidane|1
+Testada|Cabeceio firme|2
+Peixinho|Mergulho para cabecear rente ao chão|2
+Voleio|Chute no ar, ou tênis junto à rede|1
+Folha-seca|Chute de Didi que caía de repente|2
+Elástico|Drible de Rivelino que vai e volta|2
+Pedalada|Drible de Robinho em 2002|1
+Drible|Mentira contada com os pés|1
+Finta|Promete ir e não vai|1
+Carretilha|Lambreta por cima do marcador|2
+Embaixadinha|Conta-se sem deixar cair|1
+Letra|Gol de calcanhar com perna cruzada|2
+Calcanhar|Assinatura de Sócrates|2
+Bola|Rola, quica e não entra|1
+Capotão|Bola pesada de couro costurado|2
+Couro|A bola, para o narrador antigo|2
+Gorduchinha|Bola de Osmar Santos|2
+Tiro|De meta ou de largada|1
+Passe|Presente para o companheiro|1
+Tabela|Toma lá, dá cá, ou classificação|1
+Cruzamento|Bola na área ou esquina perigosa|1
+Lançamento|Especialidade de Gérson, 40 metros|1
+Domínio|A bola vem e obedece|2
+Matada|No peito, amacia a bola|2
+Caneleiro|Jogador que bate mais que joga|2
+Ângulo|Onde a coruja dorme|1
+Coruja|Dorme no canto alto do gol|1
+Gaveta|Canto superior onde ninguém alcança|2
+Cobertura|Gol por cima do goleiro adiantado|1
+Golaço|Tento no aumentativo|1
+Tento|Gol, em português de locutor|2
+Contra|Gol que o autor não comemora|1
+Artilheiro|Dono da chuteira de ouro|1
+Matador|Não perdoa na cara do gol|1
+Hat-trick|Três gols do mesmo autor, à inglesa|2
+Goleada|Placar que faz a torcida sair cedo|1
+Sacode|Vitória de lavada, na gíria|2
+Olímpico|Gol direto do escanteio|1
+Placar|Não mente, mas esconde o jogo|1
+Empate|Um ponto para cada lado|1
+Derrota|Tem poucos pais|2
+Virada|Buscar o jogo quando já estava perdido|1
+Acréscimo|Minutos em que mora o milagre|1
+Intervalo|Quinze minutos de bronca|1
+Prorrogação|Trinta minutos a mais de sofrimento|1
+Mata-mata|Quem perde volta para casa|1
+Chave|De braço no tatame, da Copa no sorteio|1
+Grupo|O da morte assusta no sorteio|1
+Final|Decisão com hora marcada|1
+Semifinal|A um passo da decisão|1
+Rachão|Treino de brincadeira na véspera|2
+Treino|Didi dizia que o jogo é outro|1
+Vestiário|Lá se grita e lá se chora|1
+Preleção|Discurso antes do túnel|2
+Túnel|O time sai dele para o barulho|1
+Rodada|Jogos do fim de semana|1
+Turno|Metade do campeonato|1
+Returno|Todos se reencontram com mando trocado|1
+Série|A é elite, B é purgatório|1
+Acesso|Festa de quem sobe de divisão|1
+Lanterna|Último colocado que ilumina a tabela|1
+Degola|Rebaixamento, no jargão sangrento|2
+Campeão|Dá a volta com a taça|1
+Vice|O primeiro dos últimos, para o torcedor|1
+Título|Sai no jornal e vai para a galeria|1
+Taça|Ergue-se com as duas mãos|1
+Troféu|Enfeita a sala do clube|1
+Mando|Vantagem de jogar em casa|2
+Casa|Onde o time manda o jogo|1
+Fora|Gol que já valeu mais|2
+Súmula|Relatório do juiz|2
+Tapetão|Campo em que advogado decide|1
+Regulamento|Debaixo do braço de quem empata|1
+Embaixada|Controle de bola com sede diplomática|2
+Marra|Pose de Romário|2
+Raça|Suor exigido pela torcida|1
+Garra|A charrua é uruguaia|1
+Marcação|Homem a homem ou por zona|1
+Sobra|Bola que ninguém quis e alguém chutou|2
+Rebote|Segunda chance debaixo da tabela|1
+Bate-pronto|Chute no instante em que a bola quica|2
+Ligação|A direta pula o meio de campo|2
+Sola|Entrada que dá cartão|2
+Cera|Demora de quem está ganhando|1
+Cai-cai|Atacante que desaba com o vento|1
+Salto alto|Calçado do favorito que perde|1
+Pipocar|Sumir na hora da decisão|1
+Amarelar|Perder a cor na decisão|1
+Secar|Torcer contra|1
+Pé-frio|Torcedor que dá azar|1
+Pé-quente|Talismã na arquibancada|1
+Mandinga|Trabalho de Pai Santana no vestiário|2
+Futsal|Modalidade de Falcão, o do bigode|1
+Showbol|Futebol de veteranos com paredes|2
+Botão|Futebol de mesa e palheta|1
+Pebolim|Totó, em São Paulo|1
+Totó|Pebolim, no Rio|1
+Altinha|Roda de bola na praia carioca|2
+Terrão|Campo sem grama da periferia|2
+Society|Futebol de sete em grama sintética|2
+# Torcida, rádio e imprensa
+Torcida|Joga com o time, mas sem salário|1
+Torcedor|Sofre por vocação|1
+Arquibancada|Degraus que tremem no gol|1
+Cadeira|Lugar numerado do estádio|1
+Alambrado|Tela em que o atacante se pendura|1
+Fosso|Separava a geral do gramado|2
+Ingresso|Papel mais caro na mão do cambista|1
+Cambista|Vende entrada na calçada|1
+Bandeirão|Cobre a torcida inteira|1
+Vuvuzela|Zumbido da Copa de 2010|1
+Corneta|Som do torcedor que critica tudo|1
+Foguete|Anuncia gol no bairro|1
+Charanga|Bandinha de Jaime de Carvalho no Fla|3
+Caldeirão|Estádio que ferve|1
+Alçapão|Estádio pequeno que engole visitante|2
+Rival|Dá graça ao campeonato|1
+Freguês|Rival que sempre perde|1
+Tabu|Anos sem ganhar do mesmo adversário|1
+Radinho|Colado ao ouvido no estádio|1
+Narrador|Estica o "o" do gol|1
+Osmar|Santos do "ripa na chulipa"|2
+Fiori|Abria as cortinas do espetáculo|3
+Saldanha|João Sem Medo, técnico e cronista|2
+Nogueira|Armando, poeta da crônica esportiva|2
+Replay|Mostra de novo o que você não viu|1
+Mesa|Redonda, discute o lance até a meia-noite|1
+Bolão|Aposta de escritório na Copa|1
+Palpite|Dois a um, por exemplo|1
+Figurinha|Difícil, vale dez repetidas|1
+Álbum|Coleção que toma a Copa e o salário|1
+Bafo|Jogo de virar figurinha com a palma|2
+# Craques do Brasil
+Friedenreich|El Tigre, craque do tempo amador|3
+Domingos|Da Guia, o Divino Mestre|3
+Ademir|Da Guia palmeirense ou queixada de 1950|3
+Zizinho|Mestre Ziza, ídolo de Pelé|3
+Nilton|Santos, a Enciclopédia|2
+Djalma|Lateral direito campeão em 1958 e 1962|2
+Gilmar|Goleiro bicampeão do mundo|2
+Mauro|Capitão que ergueu a taça em 1962|3
+Zito|Volante do Santos de Pelé|3
+Pepe|O Canhão da Vila|3
+Coutinho|Parceiro de tabela de Pelé|2
+Pagão|Atacante santista que Chico Buarque adora|3
+Canhoteiro|Ponta que era o Garrincha da esquerda|3
+Amarildo|Substituiu Pelé em 1962|3
+Clodoaldo|Driblou quatro na final de 1970|3
+Tostão|Fez dupla com Pelé e virou médico|1
+Félix|Goleiro do tricampeonato|2
+Piazza|Volante que virou zagueiro em 1970|3
+Everaldo|Estrela dourada na bandeira do Grêmio|3
+Capita|Apelido de Carlos Alberto Torres|2
+Dadá|Maravilha que parava no ar|2
+Reinaldo|Punho erguido do Atlético Mineiro|2
+Nelinho|Dono do chute de curva impossível|3
+Leão|Goleiro Emerson de quatro Copas|2
+Cerezo|Toninho do meio-campo de 1982|2
+Júnior|Lateral que gravou Voa, Canarinho|2
+Leandro|Lateral genial do Flamengo de 81|3
+Careca|Parceiro de Maradona no Napoli|2
+Dinamite|Roberto, maior artilheiro do Vasco|2
+Raí|Irmão de Sócrates, ídolo no Morumbi|1
+Müller|Atacante do São Paulo ou bombardeiro Gerd|2
+Branco|Lateral da falta contra a Holanda em 94|2
+Aldair|Zagueiro de prata da Roma e do tetra|2
+Mazinho|Embalou o bebê ao lado de Bebeto|3
+Zinho|Enceradeira de 1994|3
+Viola|Entrou na prorrogação da final de 1994|3
+Jorginho|Cruzou para Romário contra a Suécia|3
+Edmundo|Animal de São Januário|2
+Animal|Apelido que Osmar Santos deu a Edmundo|2
+Dener|Craque da Lusa que se foi cedo|3
+Denílson|Quatro turcos o perseguiram em 2002|2
+Marcos|Santo do Palestra e goleiro do penta|2
+Dida|Goleiro gelado do Milan|2
+Lúcio|Zagueiro do penta que subia ao ataque|2
+Juninho|Pernambucano das faltas no Lyon|2
+Imperador|Adriano na Itália|2
+Robinho|Das pedaladas sobre Rogério|1
+Ganso|Maestro alto do Santos de 2010|2
+Gaúcho|Sobrenome artístico do Ronaldo de Barcelona|1
+Fenômeno|Ronaldo, para os italianos|1
+Baixinho|Romário, na própria opinião e na dos outros|1
+Galinho|Zico, em Quintino|1
+Rei|Pelé, sem precisar de sobrenome|1
+Edson|Quem Pelé era em casa|1
+Mané|Garrincha na intimidade|1
+Elza|Soares, amor de Garrincha|1
+Sissi|Craque careca da Copa de 1999|3
+Cristiane|Maior parceira de Marta na seleção|2
+Pretinha|Atacante pioneira da seleção feminina|3
+# Craques do mundo
+Maradona|Fez dois gols famosos contra a Inglaterra|1
+Diego|Nome do dono da mão de Deus|1
+Mão|A de Deus marcou em 1986|1
+Messi|Canhoto de Rosário|1
+Kempes|Artilheiro da Copa de 1978|3
+Ardiles|Argentino de 78 que foi para o Tottenham|3
+Caniggia|Loiro que eliminou o Brasil em 1990|3
+Batistuta|Batigol da Fiorentina|2
+Riquelme|Camisa dez pausado do Boca|2
+Di Stéfano|Flecha Loira do Real Madrid|2
+Bilardo|Técnico argentino campeão em 1986|3
+Menotti|Técnico magro e fumante de 1978|3
+Varela|Obdulio, capitão do Maracanazo|3
+Obdulio|Pôs a bola debaixo do braço em 1950|3
+Ghiggia|Calou o Maracanã com um chute|3
+Schiaffino|Empatou a decisão de 1950|3
+Francescoli|Príncipe uruguaio do River|3
+Forlán|Melhor jogador da Copa de 2010|2
+Suárez|Uruguaio que defendeu com a mão e mordeu|2
+Valderrama|Cabeleira loira da Colômbia|2
+Higuita|Goleiro do escorpião|2
+Escorpião|Defesa de Higuita com os calcanhares|2
+Chilavert|Goleiro paraguaio que batia falta|2
+Figueroa|Elías, chileno zagueiro do Inter|3
+Puskás|Major húngaro que virou prêmio de gol|2
+Kocsis|Artilheiro húngaro da Copa de 1954|3
+Yashin|Aranha Negra, goleiro de boina|3
+Eusébio|Pantera do Benfica, nascida em Moçambique|2
+Figo|Trocou o Barça pelo Real e ouviu vaias|2
+Fontaine|Marcou treze gols numa só Copa|3
+Kopa|Francês com nome de mundial|3
+Platini|Dez da França e da Juventus|2
+Zidane|Maestro careca de duas Copas do Mundo|1
+Henry|Atacante francês do Arsenal invicto|2
+Thuram|Lateral que fez dois na semifinal de 98|3
+Cantona|Francês da gola levantada em Manchester|3
+Banks|Fez de Pelé a defesa do século|3
+Moore|Capitão inglês campeão em 1966|3
+Charlton|Bobby, craque inglês de pouco cabelo|3
+Hurst|Fez três na final de 1966|3
+Best|Norte-irlandês de sobrenome superlativo|3
+Lineker|Inglês artilheiro da Copa de 1986|3
+Shilton|Goleiro inglês que Maradona driblou|3
+Gascoigne|Chorou na semifinal de 1990|3
+Beckham|Inglês das faltas em curva|1
+Gerrard|Capitão do milagre de Istambul|3
+Cruyff|Holandês da laranja mecânica|2
+Laranja|Mecânica, a Holanda de 1974|1
+Neeskens|Bateu pênalti no início da final de 74|3
+Rep|Johnny da Holanda dos anos 70|3
+Gullit|Holandês de tranças do Milan|2
+Van Basten|Voleio impossível na Euro de 1988|2
+Rijkaard|Trio holandês do Milan, com Gullit|3
+Bergkamp|Holandês com medo de avião|3
+Robben|Cortava para a esquerda, e todos sabiam|2
+Kaiser|Beckenbauer, por apelido|2
+Beckenbauer|Campeão como capitão e como técnico|2
+Gerd|Müller, bombardeiro alemão|2
+Matthäus|Alemão de cinco Copas|3
+Klinsmann|Mergulhava para comemorar|2
+Kahn|Goleiro alemão batido em Yokohama|2
+Klose|Passou Ronaldo entre os artilheiros de Copa|2
+Neuer|Goleiro que joga de líbero|2
+Rossi|Paolo, algoz de 1982|2
+Paolo|Rossi, ou Maldini|2
+Zoff|Goleiro campeão do mundo aos quarenta|3
+Tardelli|Grito de gol da final de 1982|3
+Baggio|Mandou por cima o pênalti de 1994|1
+Baresi|Líbero do Milan operado durante a Copa|3
+Maldini|Dinastia de zagueiros do Milan|2
+Totti|Capitão eterno da Roma|2
+Buffon|Goleiro italiano campeão em 2006|2
+Pirlo|Maestro barbudo da Itália|2
+Schillaci|Totò, surpresa de 1990|3
+Meazza|Campeão de 1934 que virou estádio|3
+Iniesta|Fez o gol da Copa de 2010|2
+Xavi|Metrônomo do meio-campo do Barcelona|2
+Casillas|Goleiro campeão que ergueu a taça em 2010|2
+Puyol|Zagueiro cabeludo do Barcelona|3
+Butragueño|O Abutre do Real Madrid|3
+Stoichkov|Búlgaro genioso de 1994|3
+Hagi|Maradona dos Cárpatos|3
+Suker|Croata artilheiro de 1998|3
+Modric|Croata que interrompeu a dupla da Bola de Ouro|2
+Laudrup|Sobrenome dos irmãos Michael e Brian|3
+Ibra|Sueco que fala de si na terceira pessoa|2
+Milla|Camaronês que dançou na bandeirinha|3
+Weah|Craque liberiano que virou presidente|3
+Eto'o|Camaronês do Barcelona e da Inter|2
+Drogba|Marfinense que pediu paz em seu país|2
+Okocha|Nigeriano tão bom que o chamaram duas vezes|3
+Salah|Faraó egípcio do Liverpool|2
+Ferguson|Escocês do chiclete no Manchester|3
+Mourinho|Treinador que se disse especial|2
+Guardiola|Treinador que tirou centroavante do Barça|2
+Sacchi|Arrigo da pressão no Milan|3
+Michels|Rinus, pai do futebol total|3
+Herrera|Helenio do ferrolho interista|3
+# Clubes
+Ajax|Herói grego que virou clube de Amsterdã|2
+Milan|Rubro-negro de San Siro|1
+Barça|Mais que um clube catalão|1
+Real|Madri tem um, de camisa branca|1
+Atlético|Colchonero, em Madri|2
+Bayern|Clube grande de Munique|1
+Boca|Clube da Bombonera|1
+Bombonera|Caixa de chocolates que treme|2
+River|Clube platino da faixa vermelha|2
+Racing|Rival do Independiente em Avellaneda|3
+Peñarol|Carbonero de Montevidéu|2
+Nacional|Rival uruguaio do Peñarol|2
+Colo-Colo|Clube chileno com nome de cacique|2
+Benfica|Águias de Lisboa|1
+Porto|Dragões portugueses|1
+Sporting|Leões verdes de Lisboa|2
+Belenenses|Azul do bairro de Belém, em Lisboa|3
+Celtic|Verde e branco de Glasgow|2
+Arsenal|Canhão londrino|2
+Chelsea|Azul rico de Londres|2
+Everton|Vizinho azul do Liverpool|2
+Liverpool|Clube que nunca caminha só|1
+Leeds|Clube inglês do Maldito Futebol Clube|3
+Juventus|Senhora de Turim ou Moleque da Mooca|1
+Torino|Clube grená do desastre de Superga|3
+Lazio|Águia celeste de Roma|2
+Roma|Loba de amarelo e vermelho|1
+Napoli|Clube do altar de Maradona|2
+Lyon|Sete títulos franceses seguidos nos anos 2000|2
+Santos|Alvinegro que foi mar afora com Pelé|1
+Palestra|Itália, antes de virar Palmeiras|2
+Lusa|Portuguesa de Desportos|2
+América|Clube carioca de Lamartine Babo|2
+Lamartine|Compôs os hinos dos clubes do Rio|3
+Ponte|Preta, macaca de Campinas|1
+Macaca|Mascote adotada pela Ponte Preta|2
+Bugre|Guarani de Campinas, campeão de 1978|2
+Bahia|Tricolor de aço de Salvador|1
+Avaí|Leão da Ilha em Florianópolis|2
+Criciúma|Tigre catarinense da Copa do Brasil de 91|2
+Paysandu|Venceu o Boca na Bombonera em 2003|2
+Treze|Galo de Campina Grande com nome de número|3
+Moto|Club maranhense de duas rodas|3
+Urubu|Mascote que a torcida do Flamengo soltou|1
+Almirante|Mascote vascaíno|2
+Gavião|Ave da torcida corintiana|1
+Periquito|Mascote antigo do Palmeiras|2
+Mosqueteiro|Mascote do Corinthians, ou D'Artagnan|2
+Coelho|Mascote do América Mineiro|2
+Furacão|Athletico Paranaense, em meteorologia|1
+Colorado|Torcedor do Inter|1
+Gremista|Torcedor azul, preto e branco|1
+Rubro|Metade do Flamengo|1
+Tricolor|São Paulo, Flu, Grêmio ou Bahia|1
+Alvinegro|Santos, Botafogo ou Corinthians|1
+Alviverde|Palmeiras ou Coritiba|1
+Faixa|Do campeão no peito, do judoca na cintura|1
+Escudo|Beijado na chegada ao clube novo|1
+Estrela|Cada título vira uma no uniforme|1
+Mascote|Bicho que representa o time|1
+Clube|Tem sócio, hino e dívida|1
+Diretoria|Promete reforço em janeiro|1
+Reforço|Contratação que ainda não decepcionou|1
+# Estádios e copas
+Wembley|Arco de Londres, templo inglês|2
+Azteca|Palco de Pelé em 70 e Maradona em 86|2
+Centenário|Estádio uruguaio da primeira final|2
+Anfield|Gramado inglês dos Reds|3
+Camp Nou|Casa do Barcelona|2
+San Siro|Teto dividido por Milan e Inter|2
+Bernabéu|Santiago que hospeda o Real Madrid|2
+Sarriá|Tragédia de 1982 em Barcelona|3
+Vila|Belmiro, o alçapão santista|1
+Gávea|Sede do Flamengo|1
+Laranjeiras|Sede tricolor no Rio|2
+Arruda|Estádio do Santa Cruz|3
+Aflitos|Estádio do Náutico, de nome sincero|3
+Castelão|Estádio de Fortaleza ou de São Luís|2
+Mangueirão|Belém o enche em dia de Re-Pa|2
+Fonte Nova|Estádio de Salvador que renasceu em 2013|2
+Parque|Antártica ou São Jorge|2
+Estádio|Coliseu com placar eletrônico|1
+Arena|Estádio que ficou caro|1
+Copa|De quatro em quatro anos, para o país|1
+Mundial|Copa do planeta inteiro|1
+Uruguai|Venceu em casa a primeira Copa|1
+Suécia|Palco do primeiro título brasileiro|1
+Chile|País da Copa de Garrincha|1
+México|Palco do tri|1
+Gana|Suárez a tirou da semifinal com a mão|2
+Camarões|Leões que venceram a Argentina em 1990|2
+Hungria|Encantou em 1954 e perdeu a final|2
+Azzurra|Seleção italiana, pela cor|2
+Celeste|Olímpica, a do Uruguai|1
+Canarinho|Seleção de camisa amarela|1
+Seleção|Ali todo brasileiro é técnico|1
+Escrete|Seleção, no tempo do rádio|2
+Rimet|Jules, dono do nome da taça roubada|2
+Pickles|Cachorro que achou a taça roubada em 1966|3
+Naranjito|Mascote cítrico da Copa de 1982|3
+Willie|Leão mascote da Copa de 1966|3
+Zakumi|Leopardo mascote da Copa de 2010|3
+Footix|Galo mascote da Copa de 1998|3
+Ciao|Mascote italiano de 1990, sem rosto|3
+Jabulani|Bola que enlouqueceu goleiros em 2010|1
+Telstar|Bola de gomos pretos e brancos de 1970|3
+Brazuca|Bola da Copa de 2014|1
+Panini|Editora das figurinhas da Copa|1
+Eurocopa|Torneio de seleções do Velho Mundo|1
+Champions|Liga dos europeus, com hino|1
+Mundialito|Torneio uruguaio de 1980|3
+Libertadores|Obsessão sul-americana|1
+Recopa|Taça que une dois campeões|2
+Supercopa|Troféu que abre a temporada|2
+Tríplice|Coroa de três títulos num ano|2
+FIFA|Manda no futebol, da Suíça (sigla)|1
+CBF|Dona da seleção brasileira (sigla)|1
+UEFA|Federação do futebol europeu (sigla)|1
+CBD|Avó da CBF (sigla)|3
+Miller|Charles que trouxe a bola na mala|2
+Bosman|Belga que libertou o passe na Europa|3
+# Olimpíadas e atletismo
+Olímpia|Berço grego dos Jogos|2
+Atenas|Sede de 1896 e de 2004|1
+Tocha|Viaja de mão em mão até o estádio|1
+Chama|Fica acesa até o encerramento|1
+Anéis|Cinco, entrelaçados|1
+Pódio|Degraus para três|1
+Ouro|O que Adhemar trouxe de Helsinque|1
+Prata|Metal de quem perdeu a final|1
+Bronze|Ganha quem venceu a última disputa|1
+Medalha|Morde-se para a foto|1
+Louro|Coroa do vencedor antigo|2
+Coubertin|Barão que ressuscitou os Jogos|2
+Citius|Mais rápido, em latim olímpico|3
+Altius|Mais alto, no lema olímpico|3
+Fortius|Mais forte, no lema olímpico|3
+Hino|Toca para o primeiro lugar|1
+Boicote|Esvaziou Moscou em 1980|2
+Trégua|Paz sagrada durante os Jogos antigos|2
+Misha|Urso que chorou em Moscou|2
+Seul|Cidade asiática dos Jogos de 1988|2
+Sydney|Cidade da ópera e dos Jogos de 2000|1
+Munique|Sede olímpica marcada pela tragédia de 72|2
+Montreal|Sede em que Nadia tirou dez|2
+Helsinque|Lá Zatopek ganhou três ouros|3
+Antuérpia|Porto belga dos primeiros ouros do Brasil|3
+Paraense|Guilherme do primeiro ouro brasileiro|3
+Atleta|Dorme cedo por profissão|1
+Delegação|Desfila atrás da bandeira|1
+Recorde|Existe para ser quebrado|1
+Marca|Resultado que o atleta persegue|1
+Índice|Marca mínima para ir aos Jogos|2
+Maratona|Fidípides correu e não voltou|1
+Pista|Oval de quatrocentos metros|1
+Raia|Corredor do nadador e do velocista|1
+Bastão|Passa de mão em mão no revezamento|1
+Revezamento|Corrida em que se entrega o serviço|1
+Largada|Queima quem sai antes do tiro|1
+Queimar|Sair antes do tiro|1
+Bloco|Apoio do pé do velocista|2
+Tiro curto|Corrida de quem não economiza|2
+Reta|A final é a mais longa|2
+Obstáculo|Tem poço d'água na corrida dos 3000|1
+Salto|Em altura, distância ou ornamentais|1
+Triplo|Salto de Adhemar e de João do Pulo|1
+Vara|Ergue o saltador ou pega o peixe|1
+Sarrafo|Cai se o saltador encostar|1
+Caixa|De areia, recebe quem salta em distância|2
+Dardo|Lança que voa mais de oitenta metros|1
+Disco|Míron esculpiu quem o lançava|2
+Peso|Bola de ferro que se arremessa do pescoço|1
+Martelo|Bola presa a um cabo, apesar do nome|1
+Marcha|Atlética, um pé sempre no chão|1
+Fundista|Corredor de longa distância|1
+Velocista|Resolve tudo em dez segundos|1
+Cronômetro|Inimigo do corredor|1
+Centésimo|Fração que separa o ouro da prata|1
+Fôlego|Falta na subida|1
+Cãibra|Trava a perna no pior momento|1
+Decatlo|Dez provas em dois dias|1
+Pentatlo|Cinco provas, a moderna tem esgrima|1
+Triatlo|Nada, pedala e corre|1
+Adhemar|Ferreira da Silva, bicampeão do triplo|2
+João do Pulo|Recordista do triplo em 1975|2
+Joaquim|Cruz dos 800 metros|2
+Vanderlei|Agarrado por um intruso em Atenas|2
+Maurren|Ouro no salto por um centímetro|2
+Bolt|Raio jamaicano|1
+Jamaica|Ilha de velocistas e de um trenó|1
+Owens|Jesse que estragou a festa de Berlim|2
+Zatopek|Locomotiva Humana tcheca|3
+Bikila|Venceu a maratona descalço em Roma|3
+Nurmi|Finlandês Voador dos anos 20|3
+Carl|Lewis, o Filho do Vento|2
+Fosbury|Passou a saltar de costas|3
+Bubka|Czar do salto com vara|3
+Beamon|Voou 8,90 metros no México|3
+Isinbayeva|Russa da vara e dos recordes|3
+Griffith|Florence das unhas longas e recordes|3
+Coe|Sebastian, rival de Ovett|3
+Silvestre|Santo da corrida de 31 de dezembro|1
+Doping|Reprovação no exame de urina|1
+# Água
+Piscina|Olímpica, tem cinquenta metros|1
+Touca|Diminui o atrito do nadador|1
+Óculos|Do nadador, embaçam|1
+Maiô|Uniforme da nadadora|1
+Sunga|Uniforme do nadador|1
+Borboleta|Nado que cansa só de olhar|1
+Peito|Nado de sapo|1
+Costas|Nado de quem olha para o teto|1
+Crawl|Nado mais rápido|1
+Medley|Quatro nados numa prova só|1
+Braçada|Uma após a outra, até a borda|1
+Pernada|Motor de popa do nadador|1
+Borda|O nadador bate nela para vencer|1
+Mergulho|Entrada de cabeça|1
+Apneia|Prender o ar por esporte|1
+Trampolim|Balança antes do salto|1
+Plataforma|Dez metros acima da piscina|1
+Cloro|Perfume da piscina|1
+Boia|Marca a raia ou salva a criança|1
+Cielo|Cesar mais rápido dos 50 metros|1
+Xuxa|Scherer das piscinas|3
+Borges|Gustavo de quatro medalhas na natação|3
+Prado|Ricardo, prata nos 400 medley em 1984|3
+Lenk|Maria, pioneira do nado borboleta|3
+Phelps|Colecionou 23 ouros|1
+Spitz|Sete ouros e um bigode em Munique|3
+Thorpe|Torpedo australiano|3
+Ledecky|Americana imbatível nos 800 metros|3
+Weissmuller|Nadador que virou Tarzan|3
+Tarzan|Papel do nadador Johnny Weissmuller|1
+Prancha|Companheira do surfista|1
+Onda|O surfista espera por ela|1
+Tubo|Corredor de água do surfista|2
+Aéreo|Manobra que tira a prancha da onda|2
+Quilha|Dá rumo à prancha e ao barco|2
+Parafina|Evita que o surfista escorregue|1
+Swell|Ondulação que anima o surfista|3
+Drop|Descida da onda, em inglês|3
+Caldo|Tombo que o surfista bebe|2
+Nazaré|Ondas gigantes em Portugal|1
+Pipeline|Tubo havaiano perfeito|3
+Slater|Surfista careca de onze títulos|2
+Mineirinho|Adriano, campeão mundial de surfe em 2015|3
+Crista|Topo da onda ou do galo|1
+Marola|Onda que não anima ninguém|1
+Haole|Forasteiro no pico do surfe|3
+Vela|Leva Scheidt sem motor|2
+Regata|Corrida de barcos ou camiseta sem manga|1
+Barco|Quem não rema fica nele|1
+Casco|Parte do veleiro que toca a água|1
+Leme|Direção do veleiro|1
+Mastro|Sustenta a vela|1
+Proa|Nariz do barco|1
+Popa|Vento bom vem dela|1
+Bombordo|Esquerda de quem olha para a proa|2
+Boreste|Direita, a bordo|2
+Bolina|Navegar quase contra o vento|3
+Genoa|Vela de proa com nome de cidade|3
+Balão|Vela colorida de vento em popa|2
+Escota|Cabo que controla a vela|3
+Cabo|Corda, a bordo|2
+Nó|Laço e velocidade do barco|1
+Cambar|Virar de bordo cruzando o vento|3
+Barlavento|Lado de onde sopra|2
+Sotavento|Lado para onde o vento vai|2
+Calmaria|Terror do velejador|1
+Rajada|Vento que faz o veleiro inclinar|1
+Timoneiro|Quem manda no rumo|1
+Proeiro|Tripulante da frente|2
+Trapézio|Pendura o velejador para fora do barco|2
+Laser|Classe de Scheidt, ou luz concentrada|2
+Star|Classe de Torben e Marcelo|3
+Iate|Clube de quem tem barco|1
+Veleiro|Barco que depende do vento|1
+Marina|Estacionamento de barco|1
+Âncora|Freio de mão do iate|1
+Torben|Grael de cinco medalhas|2
+Grael|Família que veleja melhor que o vento|2
+Lars|Grael, velejador e irmão de Torben|2
+Martine|Grael, bicampeã com Kahena|3
+Kahena|Parceira de Martine|3
+Scheidt|Robert do Laser|2
+Amyr|Klink, remou da África à Bahia|2
+Klink|Atravessou o Atlântico a remo|2
+Bote|Barco pequeno ou ataque de cobra|1
+Skiff|Barco estreito de um remador só|3
+Caiaque|Barco de origem inuíte|1
+Canoagem|Modalidade de Isaquias|1
+Isaquias|Baiano de muitas medalhas em canoa|2
+Oito|Barco grande do remo, com timoneiro|2
+Vara de pesca|Equipamento do pescador esportivo|1
+Isca|Convite que o peixe não devia aceitar|1
+Pesca|Esporte de paciência e exagero|1
+Anzol|Ponto de interrogação do pescador|1
+Robalo|Troféu do pescador de mangue|2
+Dourado|Peixe que salta na briga com o pescador|2
+# Ginástica
+Argola|Aparelho de Zanetti|2
+Zanetti|Arthur, ouro em Londres|2
+Solo|Aparelho sem aparelho|2
+Paralelas|Barras que nunca se encontram|1
+Alça|Tem o cavalo da ginástica|2
+Cavalo|Com alças, não galopa|1
+Mortal|Salto que não mata|1
+Parafuso|Giro no eixo durante o salto|2
+Pirueta|Volta inteira do ginasta|1
+Magnésio|Pó branco nas mãos do ginasta|1
+Collant|Uniforme justo da ginasta|1
+Fita|Serpenteia na ginástica rítmica|1
+Arco|Bambolê olímpico, ou arma de Robin Hood|1
+Nadia|Comaneci, a do dez perfeito|2
+Comaneci|Romena que o placar não soube pontuar|2
+Romênia|Pátria da ginasta do primeiro dez|2
+Biles|Simone que dá nome a vários saltos|2
+Simone|Biles das cambalhotas impossíveis|2
+Hypólito|Diego ou Daniele da ginástica|2
+Cambalhota|Primeira acrobacia da criança|1
+Espacate|Abertura total das pernas|1
+Parada|De mãos, de cabeça para baixo|2
+Nota|Dez foi a de Nadia|1
+Jurado|Dá décimos e leva vaias|1
+# Lutas
+Judô|Caminho suave|1
+Quimono|Roupa que o judoca agarra|1
+Ippon|Golpe perfeito que encerra a luta|2
+Wazari|Quase ippon|3
+Tatame|Chão do judoca|1
+Dan|Grau da faixa-preta|2
+Kano|Jigoro, criador do judô|3
+Sensei|Mestre, no tatame|1
+Dojo|Sala de treino das artes marciais|2
+Oss|Saudação de quem usa quimono|3
+Aurélio|Miguel, ouro em Seul|3
+Sarah|Menezes, ouro no judô em Londres|3
+Mayra|Aguiar de três bronzes olímpicos|2
+Riner|Teddy, gigante francês do judô|3
+Caratê|Mãos vazias, em japonês|1
+Kata|Luta coreografada contra ninguém|2
+Miyagi|Ensinava caratê encerando carros|2
+Aikidô|Usa a força do adversário|2
+Kendo|Esgrima japonesa de bambu|2
+Sumô|Vence quem empurra mais quilos|1
+Dohyo|Ringue circular do sumô|3
+Jiu-jítsu|Arte suave dos Gracie|1
+Gracie|Família que levou o jiu-jítsu ao octógono|2
+Royce|Gracie magro que venceu os grandões|3
+Rickson|Gracie que se diz invicto|3
+Guarda|Posição do lutador ou do trânsito|2
+Raspagem|Inverte a posição no jiu-jítsu|3
+Mata-leão|Estrangulamento pelas costas|1
+Kimura|Chave de braço com nome de judoca|3
+Triângulo|Finalização com as pernas|2
+Armlock|Chave de braço, em inglês|3
+Tapinha|Sinal de desistência no tatame|2
+Octógono|Gaiola do MMA|1
+UFC|Torneio do octógono (sigla)|1
+Spider|Anderson Silva, em inglês|2
+Minotauro|Rodrigo Nogueira no octógono|2
+Belfort|Vitor, fenômeno do vale-tudo|2
+Muay thai|Luta das oito armas|2
+Boxe|Nobre arte|1
+Ringue|Quadrado, apesar do nome em inglês|1
+Corda|Cerca o ringue e aquece o boxeador|1
+Córner|Onde o boxeador senta e ouve conselho|2
+Round|Três minutos de pancada|1
+Assalto|Round, sem polícia|2
+Jab|Soco curto que mede distância|2
+Direto|Soco sem escalas|1
+Gancho|Soco curvo ou capitão pirata|1
+Cruzado|Soco em curva, ou plano de Sarney|1
+Uppercut|Pancada que sobe até o queixo|2
+Queixo|Alvo do uppercut|1
+Clinche|Abraço de boxeador cansado|2
+Nocaute|Fim da luta antes da hora|1
+Lona|Colchão do nocauteado|1
+Contagem|Vai até dez para quem caiu|1
+Pontos|Decidem a luta sem nocaute|1
+Esquiva|Falcão da prata, ou o desvio do golpe|1
+Sparring|Apanha para o campeão treinar|2
+Saco|Pendurado, só apanha|1
+Bandagem|Faixa por baixo da luva|2
+Cinturão|Muda de dono a cada desafio|1
+Ali|Flutuava como borboleta|1
+Clay|Sobrenome que Ali abandonou|2
+Foreman|George, derrotado no Zaire|3
+Frazier|Joe, rival de Ali em Manila|3
+Manila|Cidade da terceira luta de Ali e Frazier|3
+Zaire|País da Luta na Selva|3
+Tyson|Mordeu uma orelha|1
+Orelha|Perda de Holyfield|2
+Holyfield|Evander, vítima da mordida|2
+Marciano|Rocky, peso-pesado invicto|3
+Rocky|Marciano, Balboa ou Graziano|1
+Louis|Joe que derrubou Schmeling na revanche|3
+Sugar|Ray Robinson, ou açúcar em inglês|3
+Balança|Decide a categoria do lutador|1
+Pluma|Peso de boxeador leve|2
+Mosca|Peso levíssimo ou centro do alvo|1
+Pena|Categoria entre o galo e o leve|2
+Pesado|Categoria de Ali|1
+Servílio|De Oliveira, bronze no boxe em 1968|3
+Esgrima|Duelo sem mortos nem feridos|1
+Florete|Arma leve da esgrima|2
+Sabre|Arma que toca com o fio|2
+Espada|Arma da esgrima, toca o corpo todo|1
+Touché|Tocado, admite o esgrimista|2
+Máscara|Grade que protege o esgrimista|1
+Luta|Greco-romana ou livre|1
+# Xadrez
+Xeque|Aviso de perigo ao monarca|1
+Mate|Fim de jogo no tabuleiro|1
+Dama|A peça mais forte do tabuleiro|1
+Torre|Só anda reto e mora no canto|1
+Bispo|Anda na diagonal e reza|1
+Peão|Pode virar dama se chegar ao fim|1
+Roque|Jogada em que rei e torre se protegem|2
+Tabuleiro|Campo de 64 casas|1
+Lance|Movimento no xadrez ou na quadra|1
+Coroação|Prêmio do peão que atravessou tudo|2
+Gambito|Sacrifício na abertura, ou o da rainha|2
+Abertura|Começo decorado da partida|1
+Siciliana|Defesa que responde ao peão do rei|2
+Afogado|Rei sem lance e sem xeque|2
+Garfo|Cavalo que ataca duas peças|2
+Cravada|Peça que não pode sair da frente|3
+Pastor|Mate em quatro lances|2
+Blitz|Partida de poucos minutos|2
+Elo|Pontuação do enxadrista|3
+FIDE|Federação do xadrez (sigla)|3
+Zugzwang|Qualquer lance piora, em alemão|3
+Simultânea|O mestre joga contra vários|2
+Fischer|Bobby que venceu Spassky em 1972|2
+Spassky|Perdeu o match do século em Reykjavik|3
+Reykjavik|Capital do duelo Fischer e Spassky|3
+Kasparov|Perdeu para o Deep Blue|1
+Deep Blue|Computador que venceu Kasparov|1
+Karpov|Rival eterno de Kasparov|2
+Capablanca|Cubano campeão do mundo de xadrez|3
+Alekhine|Russo que tirou o título de Capablanca|3
+Tal|Mikhail, o Mago de Riga|3
+Judit|Polgár, a maior das enxadristas|3
+Carlsen|Norueguês que abriu mão do título mundial|2
+Mequinho|Gaúcho, primeiro grande mestre do Brasil|3
+Morphy|Prodígio de Nova Orleans no tabuleiro|3
+Philidor|Músico para quem o peão é a alma do jogo|3
+Damas|Jogo em que comer é obrigatório|1
+Pedra|Peça de damas ou de curling|1
+# Automobilismo
+Pole|Primeira posição da largada|1
+Grid|Fila de carros antes da largada|1
+Pit stop|Troca de pneus em dois segundos|1
+Pneu|Macio, médio ou duro|1
+Slick|Pneu sem sulcos|2
+Capacete|O de Senna era amarelo|1
+Macacão|Roupa à prova de fogo do piloto|1
+Cockpit|Escritório apertado do piloto|1
+Motor|Coração do carro|1
+Asa|Aqui ela segura o carro no chão|2
+Aerofólio|Pressiona o carro contra a pista|1
+Chicane|Curva em ziguezague|2
+Curva|Onde se ganha ou se perde a corrida|1
+Brita|Caixa que segura carro desgovernado|2
+Muro|Dos campeões, em Montreal|3
+Vácuo|Carona no ar do carro da frente|2
+Volta|A mais rápida rende manchete|1
+Padoque|Área VIP dos boxes|2
+Piloto|Corre sentado|1
+Copiloto|Lê o caminho no rali|1
+Rali|Corrida na lama e na poeira|1
+Dacar|Capital que batiza um rali|1
+Kart|Escola de quase todo piloto|1
+Escuderia|Time de corrida|1
+Quadriculada|Bandeira do fim|1
+Bandeirada|Fim da corrida e começo do táxi|1
+Champanhe|Chuveiro do pódio|1
+Derrapar|Perder a traseira na curva|1
+Fangio|Argentino de cinco títulos na Fórmula 1|2
+Ascari|Italiano campeão pela Ferrari nos anos 50|3
+Clark|Jim, escocês voador da Lotus|3
+Stewart|Jackie que lutou pela segurança|3
+Rindt|Campeão póstumo de 1970|3
+Lauda|Voltou às pistas seis semanas após o fogo|2
+Hunt|Rival playboy de Lauda|3
+Prost|Professor e rival de Senna|1
+Mansell|Leão inglês do bigode|2
+Hill|Pai e filho campeões, Graham e Damon|3
+Berger|Austríaco parceiro de Senna na McLaren|3
+Villeneuve|Gilles, ídolo ferrarista, ou Jacques|2
+Schumacher|Sete títulos, cinco na Ferrari|1
+Hamilton|Inglês fã declarado de Senna|1
+Räikkönen|Homem de Gelo finlandês|2
+Ayrton|Prenome do dono do capacete amarelo|1
+Wilson|Fittipaldi, irmão de Emerson|3
+Copersucar|Marca de açúcar na equipe Fittipaldi|3
+Pace|José Carlos, nome de Interlagos|3
+Moco|Apelido de José Carlos Pace|3
+Barrichello|Chorou na primeira vitória, na Alemanha|2
+Massa|Campeão por alguns segundos em 2008|2
+Ferrari|Cavalo rampante e vermelho|1
+Maranello|Endereço da Ferrari|2
+Lotus|Equipe de Clark, Emerson e Senna|2
+McLaren|Equipe dos três títulos de Senna|1
+Tyrrell|Fez um carro de seis rodas|3
+Brabham|Piloto campeão no próprio carro|3
+Benetton|Equipe com marca de malhas coloridas|2
+Minardi|Pequena italiana querida do grid|3
+Mônaco|Corrida entre iates e muros|1
+Monza|Templo italiano da velocidade|2
+Suzuka|Circuito japonês em forma de oito|2
+Silverstone|Circuito inglês num antigo aeródromo|2
+Spa|Circuito belga da curva Eau Rouge|3
+Ímola|Pista italiana do fim de semana de 1994|2
+Tamburello|Curva de primeiro de maio|3
+Jacarepaguá|Antigo autódromo carioca|2
+Indianápolis|Quinhentas milhas e leite no pódio|1
+Leite|Bebida do vencedor em Indianápolis|2
+Le Mans|Vinte e quatro horas de corrida|1
+Helio|Castroneves, o que escala o alambrado|2
+Ingo|Hoffmann, doze vezes campeão da Stock Car|3
+Agostini|Italiano lendário da motovelocidade|3
+Doohan|Australiano rival de Barros nas motos|3
+# Tênis e raquetes
+Tênis|Esporte e calçado|1
+Raquete|Agassi trocava, McEnroe quebrava|1
+Saque|Começa o ponto ou esvazia a conta|1
+Ace|Saque que ninguém devolve|1
+Lob|Bola alta sobre quem subiu à rede|2
+Smash|Pancada de cima para baixo|2
+Slice|Bola cortada que quica baixo|2
+Backhand|Golpe do lado contrário, em inglês|2
+Forehand|Golpe do lado da mão, em inglês|2
+Set|Tem no mínimo seis games|1
+Game|Parte do set, ou jogo em inglês|1
+Tie-break|Desempate do seis a seis|1
+Deuce|Quarenta iguais, em inglês|3
+Love|Zero no tênis, amor fora dele|2
+Let|Saque que toca a fita e se repete|3
+Quinze|Primeiro ponto do game|1
+Vantagem|Vem depois do quarenta iguais|1
+Dupla|Falta que dá o ponto ao rival|2
+Saibro|Piso vermelho de Paris|1
+Wimbledon|Grama, roupa branca e morangos|1
+Garros|Aviador que dá nome ao torneio de Paris|2
+Kuerten|Desenhou um coração no saibro|1
+Esther|Maria Bueno, bailarina do tênis|2
+Bueno|Maria Esther, rainha de Wimbledon|2
+Meligeni|Fininho, argentino que jogou pelo Brasil|2
+Larri|Passos, treinador de Guga|3
+Borg|Sueco gelado de cinco Wimbledons seguidos|2
+McEnroe|Você não pode estar falando sério!|2
+Connors|Jimmy, canhoto americano brigão|3
+Lendl|Tcheco que nunca venceu Wimbledon|3
+Becker|Campeão em Wimbledon aos dezessete|2
+Edberg|Sueco do saque e voleio|3
+Sampras|Pete dos sete Wimbledons|2
+Agassi|Usou peruca numa final em Paris|2
+Graf|Steffi, alemã do Golden Slam de 1988|2
+Evert|Chris, rival de Martina|3
+Martina|Navratilova, nove vezes em Wimbledon|2
+Seles|Monica que gemia a cada golpe|3
+Serena|A Williams mais nova|1
+Venus|A Williams mais velha|2
+Federer|Suíço da elegância com raquete|1
+Nadal|Dono do saibro parisiense|1
+Rafa|Nadal, para os amigos|1
+Davis|Copa por países no tênis|2
+Ashe|Arthur da quadra central de Nova York|3
+Slam|Torneio grande, chamado grand|2
+Pingue-pongue|Tênis de mesa sem compromisso|1
+Hoyama|Hugo do tênis de mesa|3
+Squash|Raquete, bola e quatro paredes|1
+Padel|Tênis em quadra de vidro|2
+Badminton|Peteca com raquete|1
+# Basquete
+Cesta|Vale dois, vale três ou vai à feira|1
+Aro|Fica a três metros e cinco do chão|1
+Garrafão|Área pintada debaixo da cesta|1
+Enterrada|Cesta de cima para baixo|1
+Bandeja|Arremesso perto do aro, ou do garçom|1
+Toco|Bloqueio que humilha|2
+Armador|Cérebro do time de basquete|2
+Pivô|Gigante do garrafão|1
+Ala|Joga pelos lados da quadra|1
+Passos|Infração de quem anda com a bola|2
+Quadra|Piso do basquete e do vôlei|1
+Jordan|Camisa 23 que voava|1
+Pippen|Escudeiro de Jordan|3
+Rodman|Rebotes e cabelo colorido|3
+Bulls|Touros de Chicago|1
+Lakers|Time de Magic e de Kobe|2
+Celtics|Verdes de Boston|2
+Magic|Johnson do sorriso e do passe|2
+Bird|Larry, o rival de Magic|3
+Kobe|Marcou 81 pontos numa noite|2
+Shaq|Pivô que quebrava tabelas|2
+Wilt|Marcou cem pontos num jogo|3
+Kareem|Pivô do gancho do céu|3
+Naismith|Pendurou cestos de pêssego no ginásio|3
+Wlamir|Marques, Diabo Loiro do basquete|3
+Amaury|Pasos do basquete bicampeão|3
+Ubiratan|Pivô brasileiro no Hall da Fama|3
+Janeth|Cestinha brasileira campeã em 1994|3
+Cestinha|Maior pontuador do jogo|1
+Globetrotters|Malabaristas do Harlem|2
+# Vôlei e praia
+Vôlei|Três toques e passa para o outro lado|1
+Levantador|Serve de bandeja para o atacante|1
+Ponteiro|Atacante de lado ou do relógio|1
+Oposto|Atacante que joga na diagonal|2
+Bloqueio|Muro de mãos na rede|1
+Manchete|Defesa de vôlei e capa de jornal|1
+Cortada|Ataque de cima da rede|1
+Largadinha|Finge a pancada e só encosta|2
+Antena|Limite da rede de vôlei|2
+Rodízio|Troca de posição, ou de pizza|1
+Jornada|Nas estrelas, saque de Bernard|2
+Bernard|Criador do saque Jornada nas Estrelas|3
+Renan|Dal Zotto da geração de prata|3
+Montanaro|José, da geração de prata|3
+Tande|Alexandre, ouro em Barcelona|2
+Giovane|Gávio, ouro em 1992 e em 2004|2
+Maurício|Levantador de Barcelona|2
+Nalbert|Capitão do ouro em Atenas|3
+Escadinha|Serginho, líbero bicampeão|2
+Ricardinho|Levantador que acelerava o jogo|2
+Fofão|Levantadora do ouro em Pequim|2
+Sheilla|Oposta do bicampeonato olímpico|3
+Leila|Canhota brasileira dos anos 90|2
+Virna|Atacante dos bronzes de 1996 e 2000|3
+Mireya|Cubana que provocava as brasileiras|3
+Kiraly|Karch, ouro na quadra e na areia|3
+Jackie|Silva, ouro na areia de Atlanta|3
+Sandra|Pires, parceira de Jackie|3
+Shelda|Parceira de Adriana Behar|3
+Emanuel|Parceiro de Ricardo no ouro de Atenas|3
+Areia|Piso do vôlei de praia|1
+# Outros esportes
+Golfe|Dezoito buracos e muito andar|1
+Taco|De golfe, de sinuca ou de assoalho|1
+Buraco|Alvo do golfista e pavor do motorista|1
+Green|Gramado em volta do buraco|2
+Tee|Pino que segura a bola de golfe|3
+Birdie|Uma tacada abaixo do par|3
+Eagle|Duas tacadas abaixo do par|3
+Bogey|Uma tacada acima do par|3
+Par|Número esperado de tacadas|2
+Caddie|Carrega os tacos do golfista|2
+Tiger|Woods de camisa vermelha no domingo|1
+Beisebol|Nove contra nove e muita espera|1
+Base|O corredor do beisebol quer roubá-la|1
+Strike|Todos os pinos, ou erro do rebatedor|1
+Home run|Rebatida que vai para a arquibancada|2
+Babe|Ruth, lenda dos Yankees|3
+Yankees|Time de listras de Nova York|2
+Boliche|Derruba-se tudo e comemora-se|1
+Pino|Um dos dez no fim da pista|1
+Rúgbi|Só se passa a bola para trás|1
+Try|Vale cinco no rúgbi|3
+Haka|Dança maori antes do jogo|2
+Mandela|Vestiu a camisa verde na final de 1995|2
+Críquete|Partida que pode durar cinco dias|2
+Hóquei|Taco, disco e às vezes gelo|1
+Curling|Vassoura e pedra no gelo|1
+Vassoura|Equipamento do jogador de curling|1
+Esqui|Desce a montanha sobre duas tábuas|1
+Slalom|Descida em ziguezague entre balizas|2
+Bobsled|Trenó dos jamaicanos no filme|2
+Patins|Botas com rodas ou lâminas|1
+Skate|Tábua de quatro rodas|1
+Ollie|Pulo básico do skatista|3
+Shape|Tábua do skatista|2
+Rampa|Impulso do skatista|1
+Burnquist|Bob que saltou de skate no Grand Canyon|2
+Ciclismo|Volta da França, sem escalas|1
+Pedal|Peça que o ciclista empurra|1
+Selim|Banco da magrela|1
+Guidão|Direção da bicicleta|1
+Pelotão|Grupo compacto de ciclistas|1
+Fuga|Quem escapa do pelotão|2
+Velódromo|Pista inclinada de bicicletas|1
+Tour|Volta francesa da camisa amarela|1
+Giro|Volta italiana da camisa rosa|2
+Merckx|Belga apelidado de Canibal|3
+Indurain|Espanhol de cinco Tours seguidos|3
+Hipismo|Esporte em que um atleta come feno|1
+Sela|Assento do cavaleiro|1
+Estribo|Apoio do pé do cavaleiro|1
+Rédea|Volante do cavalo|1
+Galope|Mais rápido que o trote|1
+Trote|Andar do cavalo ou susto no calouro|1
+Jóquei|Pesa pouco e corre montado|1
+Páreo|Corrida de cavalos|1
+Turfe|Aposta em quatro patas|2
+Azarão|Cavalo em que ninguém apostou|1
+Baloubet|Du Rouet, cavalo de Rodrigo Pessoa|3
+Potro|Atleta do turfe na infância|2
+Everest|Pico de quem escala por esporte|1
+Hillary|Chegou ao topo com Tenzing|2
+Alpinista|Sobe porque a montanha está lá|1
+Rapel|Descer pela corda|1
+Mochila|Casa nas costas do trilheiro|1
+Trilha|Caminho do caminhante e som do filme|1
+Alvo|O arqueiro mira no centro|1
+Flecha|Sai do arco e não volta|1
+Halter|Peso de mão da academia|1
+Anilha|Disco da barra de musculação|2
+Supino|Exercício de quem empurra deitado|1
+Arranco|Do chão ao alto num só movimento|2
+Bíceps|Músculo favorito do espelho|1
+Caçapa|Destino da bola oito|1
+Tacada|Golpe de sinuca ou de sorte|1
+Rui|Chapéu das mesas de sinuca|3
+Handebol|Futebol de mãos|1
+Queimada|Jogo de escola em que a bola persegue|1
+Asa-delta|Salta da Pedra Bonita sem motor|1
+Paraquedas|É bom que abra|1
+Fair play|Jogo limpo, em inglês|1
+Time|Joga junto e perde junto|1
+Adversário|Sem ele não há jogo|1
+Revanche|Segunda chance de quem perdeu|1
+Desafio|O do vôlei pede o vídeo|2

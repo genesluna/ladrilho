@@ -1,21 +1,29 @@
-import { generate, type Deal } from '@ladrilho/engine';
+import { generateSoftly, type Deal } from '@ladrilho/engine';
 import {
+  ANIMALS,
   CHAT_MAX,
   GLAZES,
   MAX_PLAYERS,
   NAME_MAX,
+  PAGES,
+  LEVEL_DEFAULT,
+  LEVELS,
+  PAGES_DEFAULT,
+  PAGES_MAX,
   plain,
-  SIZES,
-  THEMES,
+  tidyThemes,
   wordCells,
   type ChatMsg,
   type ClientMsg,
   type GameView,
+  type Invitation,
+  type Level,
+  type GridView,
+  type PageKind,
   type Phase,
   type Player,
   type RoomView,
   type ServerMsg,
-  type Size,
   type ThemeId,
   type Verdict,
   type Vote,
@@ -25,12 +33,12 @@ import {
 export const POINTS = { letter: 10, assist: 5 };
 const CHAT_KEEP = 80;
 const VOTE_MS = 30_000;
-const FULL_MS = 6_000;
+const FULL_MS = 4_000;
 
 interface Puzzle {
-  w: number;
-  h: number;
-  theme: ThemeId;
+  pages: PageKind[];
+  grids: GridView[];
+  themes: ThemeId[];
   words: (WordView & { grid: string; full: string; topic: string })[];
 }
 
@@ -45,7 +53,10 @@ interface Cell {
 }
 
 interface Game {
+  /** O que a mesa já viu: as páginas abertas. */
   puzzle: Puzzle;
+  /** A rodada inteira. As páginas fechadas não saem daqui. */
+  round: Puzzle;
   cells: Map<number, Cell>;
   solved: Set<number>;
   wrong: Set<number>;
@@ -60,17 +71,18 @@ export type Topics = Record<string, { points: number; words: number; misses: num
 
 export interface MatchRecord {
   room: string;
-  theme: ThemeId;
-  size: Size;
+  themes: ThemeId[];
+  pages: PageKind[];
+  level: Level;
   elapsed: number;
-  players: { name: string; color: number; score: number; words: number; assists: number; misses: number; topics: Topics }[];
+  players: { name: string; color: number; avatar: number; score: number; words: number; assists: number; misses: number; topics: Topics }[];
 }
 
 /** O que a sala precisa do mundo lá fora. */
 export interface RoomDeps {
   send: (playerId: string, msg: ServerMsg) => void;
   /** Sorteia as candidatas de uma partida. */
-  deal: (theme: ThemeId) => Promise<Deal>;
+  deal: (themes: ThemeId[], level: Level) => Promise<Deal>;
   /** Palavras que entraram na grade, para demorarem a voltar. */
   onDealt?: (grids: string[]) => void;
   onFinished?: (match: MatchRecord) => void;
@@ -86,8 +98,9 @@ export class Room {
   readonly players = new Map<string, Player>();
   host = '';
   phase: Phase = 'lobby';
-  theme: ThemeId = 'mistura';
-  size: Size = 'media';
+  themes: ThemeId[] = ['mistura'];
+  pages: PageKind[] = PAGES_DEFAULT;
+  level: Level = LEVEL_DEFAULT;
   private chat: ChatMsg[] = [];
   private chatId = 0;
   private game: Game | null = null;
@@ -115,15 +128,12 @@ export class Room {
     return ![...this.players.values()].some((p) => p.online);
   }
 
-  add(id: string, rawName: unknown, wanted: unknown): Player {
-    const taken = new Set([...this.players.values()].map((p) => p.color));
-    const color = Number.isInteger(wanted) && GLAZES[wanted as number] && !taken.has(wanted as number)
-      ? (wanted as number)
-      : GLAZES.findIndex((_, i) => !taken.has(i));
+  add(id: string, rawName: unknown, color?: unknown, avatar?: unknown): Player {
     const player: Player = {
       id,
       name: clean(rawName, NAME_MAX) || 'Visitante',
-      color,
+      color: this.free('color', color, GLAZES.length),
+      avatar: this.free('avatar', avatar, ANIMALS.length),
       score: 0,
       words: 0,
       assists: 0,
@@ -137,6 +147,14 @@ export class Room {
     this.others(id, { t: 'player', player });
     this.event(player, 'sentou à mesa');
     return player;
+  }
+
+  /** Cor e bicho são únicos na mesa: se o pedido já tem dono, sai o próximo livre. */
+  private free(what: 'color' | 'avatar', wanted: unknown, total: number, except?: Player): number {
+    const taken = new Set([...this.players.values()].filter((p) => p !== except).map((p) => p[what]));
+    const from = Number.isInteger(wanted) && (wanted as number) >= 0 && (wanted as number) < total ? (wanted as number) : 0;
+    for (let k = 0; k < total; k++) if (!taken.has((from + k) % total)) return (from + k) % total;
+    return from;
   }
 
   setOnline(id: string, online: boolean) {
@@ -172,13 +190,24 @@ export class Room {
     }
   }
 
+  /** Para quem recebeu o convite saber de quem é a mesa. */
+  invitation(): Invitation {
+    return {
+      host: this.players.get(this.host)?.name ?? '',
+      phase: this.phase,
+      full: this.full,
+      players: [...this.players.values()].filter((p) => p.online).map(({ name, color, avatar }) => ({ name, color, avatar })),
+    };
+  }
+
   view(): RoomView {
     return {
       code: this.code,
       host: this.host,
       phase: this.phase,
-      theme: this.theme,
-      size: this.size,
+      themes: this.themes,
+      pages: this.pages,
+      level: this.level,
       players: [...this.players.values()],
       chat: this.chat,
       game: this.gameView(),
@@ -191,12 +220,19 @@ export class Room {
     const p = this.players.get(id);
     if (!p) return;
     switch (msg.t) {
+      case 'look':
+        // No meio da partida a cor já está nas letras escritas.
+        if (this.phase === 'playing') return;
+        p.color = this.free('color', msg.color, GLAZES.length, p);
+        p.avatar = this.free('avatar', msg.avatar, ANIMALS.length, p);
+        return this.all({ t: 'player', player: p });
       case 'options':
         if (id !== this.host || this.phase === 'playing' || this.dealing) return;
-        if (!THEMES.some((t) => t.id === msg.theme) || !Object.hasOwn(SIZES, msg.size)) return;
-        this.theme = msg.theme;
-        this.size = msg.size;
-        return this.all({ t: 'options', theme: this.theme, size: this.size });
+        if (!Array.isArray(msg.themes) || !validPages(msg.pages)) return;
+        this.themes = tidyThemes(msg.themes);
+        this.pages = [...msg.pages];
+        if (LEVELS.some((l) => l.id === msg.level)) this.level = msg.level;
+        return this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level });
       case 'start':
         if (id === this.host && this.phase !== 'playing') void this.start();
         return;
@@ -245,13 +281,7 @@ export class Room {
     this.dealing = true;
     this.all({ t: 'dealing', on: true });
     try {
-      const { w, h, words } = generate(await this.deps.deal(this.theme), SIZES[this.size], this.deps.rnd);
-      this.begin({
-        w, h, theme: this.theme,
-        words: words.map(({ entry, dir, row, col }, id) => ({
-          id, dir, row, col, len: entry.grid.length, clue: entry.clue, grid: entry.grid, full: entry.answer, topic: entry.theme,
-        })),
-      });
+      this.begin(await this.compose(this.themes, this.pages));
     } catch (err) {
       console.error('Falha ao montar a grade', err);
       this.all({ t: 'dealing', on: false });
@@ -261,22 +291,67 @@ export class Room {
     }
   }
 
-  private begin(puzzle: Puzzle) {
-    const cells = new Map<number, Cell>();
-    for (const w of puzzle.words)
-      for (const i of wordCells(w, puzzle.w)) {
-        const c = cells.get(i) ?? { ch: '', by: null, pen: null, hint: false, locked: false, color: null, words: [] };
-        c.words.push(w.id);
-        cells.set(i, c);
+  /** Monta as grades de todas as páginas, sem repetir palavra entre elas. */
+  private async compose(themes: ThemeId[], pages: PageKind[]): Promise<Puzzle> {
+    const deal = await this.deps.deal(themes, this.level);
+    const used = new Set<string>();
+    const puzzle: Puzzle = { pages, themes, grids: [], words: [] };
+    let at = 0;
+    for (const [page, kind] of pages.entries())
+      for (let k = 0; k < PAGES[kind].grids; k++) {
+        const { w, h } = PAGES[kind];
+        const fresh = (list: Deal['main']) => list.filter((e) => !used.has(e.grid));
+        const { words } = await generateSoftly({ main: fresh(deal.main), filler: fresh(deal.filler) }, { w, h }, this.deps.rnd);
+        const on = puzzle.grids.push({ w, h, page, at }) - 1;
+        at += w * h;
+        for (const { entry, dir, row, col } of words) {
+          used.add(entry.grid);
+          puzzle.words.push({ id: puzzle.words.length, on, dir, row, col, len: entry.grid.length, clue: entry.clue, grid: entry.grid, full: entry.answer, topic: entry.theme });
+        }
       }
-    this.game = { puzzle, cells, solved: new Set(), wrong: new Set(), topics: new Map(), hints: SIZES[this.size].hints, startedAt: this.now(), endedAt: null };
+    return puzzle;
+  }
+
+  private begin(round: Puzzle) {
+    this.game = {
+      puzzle: { ...round, grids: [], words: [] }, round, cells: new Map(), solved: new Set(), wrong: new Set(), topics: new Map(),
+      hints: 0, startedAt: this.now(), endedAt: null,
+    };
+    this.openPage(0);
     this.phase = 'playing';
     for (const p of this.players.values()) {
       Object.assign(p, { score: 0, words: 0, assists: 0, misses: 0, cursor: null });
       this.all({ t: 'player', player: p });
     }
     this.all({ t: 'game', game: this.gameView()! });
-    this.deps.onDealt?.(puzzle.words.map((w) => w.grid));
+  }
+
+  /** Põe na mesa uma página da rodada, com as dicas a que ela dá direito. */
+  private openPage(page: number) {
+    const { puzzle, round, cells } = this.game!;
+    const fresh = round.words.filter((w) => round.grids[w.on].page === page);
+    puzzle.grids.push(...round.grids.filter((g) => g.page === page));
+    puzzle.words.push(...fresh);
+    for (const w of fresh)
+      for (const i of wordCells(w, puzzle.grids)) {
+        const c = cells.get(i) ?? { ch: '', by: null, pen: null, hint: false, locked: false, color: null, words: [] };
+        c.words.push(w.id);
+        cells.set(i, c);
+      }
+    const { hints, grids } = PAGES[round.pages[page]];
+    this.game!.hints += hints * grids;
+    this.deps.onDealt?.(fresh.map((w) => w.grid));
+  }
+
+  /** A página fechou: abre a próxima ou, se era a última, termina a partida. */
+  private turnPage() {
+    const { puzzle, round } = this.game!;
+    const next = puzzle.grids.at(-1)!.page + 1;
+    if (next >= round.pages.length) return this.finish();
+    this.openPage(next);
+    for (const p of this.players.values()) p.cursor = null;
+    this.all({ t: 'page', game: this.gameView()! });
+    this.say({ kind: 'event', from: null, name: `Página ${next}`, color: 5, text: `completa. Agora, a ${next + 1} de ${round.pages.length}` });
   }
 
   private setLetter(p: Player, i: number, ch: string) {
@@ -298,7 +373,7 @@ export class Room {
     const cell = g?.cells.get(i);
     if (!g || !cell || cell.locked || g.hints <= 0) return;
     const w = g.puzzle.words[cell.words[0]];
-    cell.ch = w.grid[wordCells(w, g.puzzle.w).indexOf(i)];
+    cell.ch = w.grid[wordCells(w, g.puzzle.grids).indexOf(i)];
     Object.assign(cell, { by: null, pen: null, hint: true, locked: true });
     g.hints--;
     this.all({ t: 'hint', cell: i, ch: cell.ch, by: p.id, hints: g.hints });
@@ -320,7 +395,7 @@ export class Room {
     const g = this.game!;
     return g.puzzle.words
       .filter((w) => !g.solved.has(w.id) && !g.wrong.has(w.id))
-      .map((w) => ({ w, cells: wordCells(w, g.puzzle.w).map((i) => g.cells.get(i)!) }))
+      .map((w) => ({ w, cells: wordCells(w, g.puzzle.grids).map((i) => g.cells.get(i)!) }))
       .filter(({ cells }) => cells.every((c) => c.ch));
   }
 
@@ -413,7 +488,7 @@ export class Room {
     // Só trava depois de julgar tudo, para a autoria das letras valer nos dois sentidos.
     for (const { word, ok, color } of items)
       if (ok)
-        for (const i of wordCells(g.puzzle.words[word], g.puzzle.w)) {
+        for (const i of wordCells(g.puzzle.words[word], g.puzzle.grids)) {
           const c = g.cells.get(i)!;
           c.locked = true;
           c.color ??= color;
@@ -432,7 +507,7 @@ export class Room {
       const w = g.puzzle.words[i.word];
       this.say({ kind: 'event', from: i.by, name: i.name, color: i.color, text: `jurava que "${w.clue}" era ${i.text}` });
     }
-    if (g.solved.size === g.puzzle.words.length) this.finish();
+    if (g.solved.size === g.puzzle.words.length) this.turnPage();
   }
 
   private topic(id: string, theme: string) {
@@ -450,11 +525,12 @@ export class Room {
     this.all({ t: 'finished', elapsed });
     this.deps.onFinished?.({
       room: this.code,
-      theme: g.puzzle.theme,
-      size: this.size,
+      themes: g.puzzle.themes,
+      pages: this.pages,
+      level: this.level,
       elapsed,
-      players: [...this.players.values()].map(({ id, name, color, score, words, assists, misses }) => ({
-        name, color, score, words, assists, misses, topics: g.topics.get(id) ?? {},
+      players: [...this.players.values()].map(({ id, name, color, avatar, score, words, assists, misses }) => ({
+        name, color, avatar, score, words, assists, misses, topics: g.topics.get(id) ?? {},
       })),
     });
   }
@@ -464,9 +540,9 @@ export class Room {
     if (!g) return null;
     return {
       puzzle: {
-        w: g.puzzle.w,
-        h: g.puzzle.h,
-        theme: g.puzzle.theme,
+        pages: g.puzzle.pages,
+        grids: g.puzzle.grids,
+        themes: g.puzzle.themes,
         words: g.puzzle.words.map(({ grid: _g, full: _f, topic: _t, ...view }) => view),
       },
       cells: [...g.cells].map(([i, c]) => ({ i, ch: c.ch, locked: c.locked, color: c.color, pen: c.pen })),
@@ -477,9 +553,10 @@ export class Room {
     };
   }
 
-  /** Só para testes: a resposta de cada palavra. */
+  /** Só para testes: a resposta de cada palavra da rodada, inclusive das páginas fechadas. */
   solution() {
-    return this.game!.puzzle.words.map((w) => ({ id: w.id, grid: w.grid, cells: wordCells(w, this.game!.puzzle.w) }));
+    const { words, grids } = this.game!.round;
+    return words.map((w) => ({ id: w.id, page: grids[w.on].page, clue: w.clue, grid: w.grid, cells: wordCells(w, grids) }));
   }
 
   // ---------- envio ----------
@@ -498,6 +575,10 @@ export class Room {
   private others(id: string, msg: ServerMsg) {
     for (const p of this.players.values()) if (p.online && p.id !== id) this.send(p.id, msg);
   }
+}
+
+function validPages(pages: unknown): pages is PageKind[] {
+  return Array.isArray(pages) && pages.length >= 1 && pages.length <= PAGES_MAX && pages.every((k) => typeof k === 'string' && Object.hasOwn(PAGES, k));
 }
 
 function clean(raw: unknown, max: number): string {

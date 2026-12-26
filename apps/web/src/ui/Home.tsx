@@ -1,28 +1,70 @@
-import { GLAZES, NAME_MAX } from '@ladrilho/shared';
-import { useState } from 'react';
+import { ANIMALS, GLAZES, NAME_MAX, type Invitation } from '@ladrilho/shared';
+import { useEffect, useState } from 'react';
 import { join, resume } from '../game/net.ts';
-import { sound } from '../game/sound.ts';
 import { useStore } from '../game/store.ts';
-import { SoundControl } from './Controls.tsx';
-import { glazeVar } from './Players.tsx';
+import { AudioControl } from './Controls.tsx';
+import { GlazePicker, LookButton, saveLook, type Look } from './Look.tsx';
+import { glazeVar, portrait } from './Players.tsx';
+import { RankingButton } from './Ranking.tsx';
 
 const invited = new URLSearchParams(location.search).get('mesa')?.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4) || null;
 
 export const profile = {
   name: localStorage.getItem('ladrilho.nome') ?? '',
   color: Number(localStorage.getItem('ladrilho.cor') ?? Math.floor(Math.random() * GLAZES.length)),
+  avatar: Number(localStorage.getItem('ladrilho.bicho') ?? Math.floor(Math.random() * ANIMALS.length)),
 };
 if (!GLAZES[profile.color]) profile.color = 0;
+if (!ANIMALS[profile.avatar]) profile.avatar = 0;
 // Recarregar a página devolve a pessoa ao lugar dela.
-if (invited && profile.name) resume(profile.name, profile.color, invited);
+if (invited && profile.name) resume(profile, invited);
 
-export function Home({ glaze, setGlaze }: { glaze: number; setGlaze: (g: number) => void }) {
+/** Como está a mesa do convite: `undefined` enquanto não se sabe, `null` se ela não existe mais. */
+function useInvitation(code: string | null) {
+  const [table, setTable] = useState<Invitation | null>();
+  useEffect(() => {
+    if (!code) return;
+    let live = true;
+    const ask = () =>
+      fetch(`/api/mesa/${code}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((r: { table: Invitation | null }) => live && setTable(r.table), () => {});
+    void ask();
+    const t = setInterval(ask, 4000);
+    return () => {
+      live = false;
+      clearInterval(t);
+    };
+  }, [code]);
+  return table;
+}
+
+const names = (list: string[]) => (list.length > 3 ? `${list.slice(0, 2).join(', ')} e mais ${list.length - 2}` : list.join(', ').replace(/, ([^,]*)$/, ' e $1'));
+
+/** De quem é a mesa, quem já está nela e se dá para entrar. */
+function Invite({ code, table }: { code: string; table: Invitation | null | undefined }) {
+  if (table === null) return <h1>Esta mesa já fechou <small>Peça um convite novo ou abra a sua.</small></h1>;
+  const here = table?.players ?? [];
+  const state = !table ? 'Você foi convidado para jogar'
+    : table.full ? 'Os oito lugares estão ocupados'
+    : !here.length ? 'Ninguém na mesa agora'
+    : `${names(here.map((p) => p.name))} ${here.length > 1 ? 'estão' : 'está'} ${table.phase === 'playing' ? 'jogando; dá para entrar no meio' : 'à sua espera'}`;
+  return (
+    <h1>
+      {table?.host ? `Mesa de ${table.host}` : `Mesa ${code}`}
+      <small>{state}</small>
+      {here.length > 0 && <span className="guests" aria-hidden="true">{here.map((p, i) => <img key={i} src={portrait(p.avatar)} alt="" style={glazeVar(p.color)} />)}</span>}
+    </h1>
+  );
+}
+
+export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void }) {
   const conn = useStore((s) => s.conn);
   const error = useStore((s) => s.error);
   const [name, setName] = useState(profile.name);
   const [code, setCode] = useState(invited ?? '');
   const [missing, setMissing] = useState<'name' | 'code' | null>(null);
   const busy = conn === 'connecting';
+  const table = useInvitation(invited);
+  const closed = table === null;
 
   const go = (target?: string) => {
     if (!name.trim()) {
@@ -35,36 +77,35 @@ export function Home({ glaze, setGlaze }: { glaze: number; setGlaze: (g: number)
     }
     setMissing(null);
     localStorage.setItem('ladrilho.nome', name.trim());
-    localStorage.setItem('ladrilho.cor', String(glaze));
-    join(name.trim(), glaze, target);
+    saveLook(look);
+    join({ name: name.trim(), ...look }, target);
   };
 
   return (
     <section className="panel side-panel home">
       <header className="panel-head">
-        <h1>{invited ? `Guardaram um lugar para você na mesa ${invited}` : 'Palavras cruzadas a muitas mãos'}</h1>
-        <SoundControl />
+        {invited ? <Invite code={invited} table={table} /> : <h1>Ladrilho <small>Palavras cruzadas a muitas mãos</small></h1>}
+        <RankingButton />
+        <AudioControl />
       </header>
-      <form onSubmit={(e) => { e.preventDefault(); go(code ? code : undefined); }}>
+      <form onSubmit={(e) => { e.preventDefault(); go(closed || !code ? undefined : code); }}>
+        <div className="you">
+        <LookButton look={look} pick={setLook} />
         <label className="field">
           Seu nome
           <input id="name" value={name} maxLength={NAME_MAX} autoComplete="nickname" onChange={(e) => { setName(e.target.value); setMissing(null); }} aria-invalid={missing === 'name'} aria-describedby="name-err" />
           {missing === 'name' && <small id="name-err" className="err">Diga como quer ser chamado.</small>}
         </label>
+        </div>
         <fieldset className="field">
-          <legend>Seu esmalte</legend>
-          <div className="glazes">
-            {GLAZES.map((g, i) => (
-              <label key={g.name} style={glazeVar(i)} title={g.name}>
-                <input type="radio" name="glaze" checked={glaze === i} onChange={() => { setGlaze(i); sound.press(); }} />
-                <span><span className="sr">{g.name}</span></span>
-              </label>
-            ))}
-          </div>
+          <legend>Sua cor</legend>
+          <GlazePicker value={look.color} pick={(color) => setLook({ ...look, color })} />
         </fieldset>
-        {invited ? (
+        {closed ? (
+          <button className="btn primary big" disabled={busy}>{busy ? 'Abrindo…' : 'Abrir uma mesa'}</button>
+        ) : invited ? (
           <>
-            <button className="btn primary big" disabled={busy}>{busy ? 'Entrando…' : `Entrar na mesa ${invited}`}</button>
+            <button className="btn primary big" disabled={busy || table?.full}>{busy ? 'Entrando…' : table?.full ? 'Mesa cheia' : 'Entrar na mesa'}</button>
             <button type="button" className="btn quiet" disabled={busy} onClick={() => go()}>Abrir outra mesa</button>
           </>
         ) : (
@@ -81,7 +122,7 @@ export function Home({ glaze, setGlaze }: { glaze: number; setGlaze: (g: number)
             {missing === 'code' && <small id="code-err" className="err">O código tem quatro letras.</small>}
           </>
         )}
-        {error && <p className="err" role="alert">{error}</p>}
+        {error && !closed && <p className="err" role="alert">{error}</p>}
       </form>
     </section>
   );

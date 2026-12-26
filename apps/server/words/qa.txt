@@ -1,41 +1,830 @@
-Regressão|Teste que procura o que quebrou depois de pronto
-Bug|Inseto que o desenvolvedor chama de comportamento inesperado
-Flaky|Diz-se do teste que passa ou falha conforme o humor
-Mock|Dublê que confere se foi chamado do jeito combinado
-Stub|Dublê humilde: só devolve a resposta pronta
-Fixture|Cenário montado antes que o teste suba ao palco
-Asserção|Afirmação que, se falsa, pinta tudo de vermelho
-Cobertura|Percentual que tranquiliza o gerente e engana o analista
-Fumaça|Teste rápido para saber se algo pega fogo ao ligar
-Sanidade|Teste breve, e o que se perde na véspera da entrega
-Heurística|Regra prática do testador, falível por definição
-Oráculo|Em Delfos ou no teste, diz qual é o resultado certo
-Severidade|Mede o estrago, não a pressa
-Prioridade|Mede a pressa, não o estrago
-Homologação|Ambiente onde o cliente descobre o que realmente queria
-Produção|Ambiente em que o usuário testa de graça
-Evidência|Captura de tela que encerra a discussão
-Reproduzir|O que ninguém consegue fazer com o defeito depois de aberto o chamado
-Gherkin|Pepino em conserva que fala Dado, Quando e Então
-Cucumber|Vegetal que executa especificações
-Cypress|Árvore de cemitério, em inglês, que testa no navegador
-Selenium|Elemento de número 34 que automatiza navegadores
-Mutante|Código alterado de propósito para ver se os testes percebem
-Exploratório|Teste sem roteiro, mas com método
-Carga|Teste que simula a Black Friday antes da Black Friday
-Estresse|Teste que empurra o sistema até quebrar, e o estado de quem assiste
-Borda|Caso que mora no limite e ninguém previu
-Partição|Classe de equivalência em que um valor responde por todos
-Pesticida|Paradoxo do teste que, de tão repetido, deixa de achar defeitos
-Pirâmide|De faraós ou de testes, tem base larga
-Falha|Sintoma visível de um defeito
-Defeito|Nasce do erro humano e pode dormir anos no código
-Rastreável|Qualidade do requisito que deixa pistas até o teste
-Usabilidade|Atributo que Nielsen avalia por dez heurísticas
-Auditoria|Visita que faz a documentação aparecer
-Snapshot|Fotografia que o teste compara e todos atualizam sem olhar
-Canário|Avisava do gás na mina; hoje avisa do deploy ruim
-Chamado|Nasce aberto e morre "não reproduzido"
-Bloqueante|Defeito que cancela o fim de semana
-Validar|Perguntar se construímos o produto certo
-Verificar|Perguntar se construímos certo o produto
+Regressão|Procura o que quebrou depois de pronto|2
+Bug|Inseto que o dev chama de funcionalidade|1
+Flaky|Diz-se do teste que passa conforme o humor|3
+Mock|Dublê que confere se foi chamado|3
+Stub|Dublê humilde: só devolve a resposta pronta|3
+Fixture|Cenário montado antes de abrir a cortina|3
+Asserção|Afirmação que, se falsa, tinge tudo de rubro|3
+Cobertura|Acalma o gerente e engana o analista|3
+Fumaça|Teste para saber se algo pega fogo ao ligar|2
+Sanidade|Teste breve, e o que se perde na entrega|2
+Heurística|Regra prática, falível por definição|2
+Oráculo|Em Delfos ou no teste, sabe a resposta certa|2
+Severidade|Mede o estrago, não a pressa|2
+Prioridade|Mede a pressa, não o estrago|2
+Homologação|Onde o cliente descobre o que queria|2
+Produção|Ambiente em que o usuário testa de graça|2
+Evidência|Captura de tela que encerra a discussão|2
+Reproduzir|Fazer o defeito acontecer de novo|2
+Gherkin|Pepino que fala Dado, Quando e Então|3
+Cucumber|Vegetal que executa especificações|3
+Cypress|Cipreste, em inglês, que testa no navegador|3
+Selenium|Elemento 34 que automatiza navegadores|3
+Mutante|Código alterado para ver se o teste percebe|2
+Exploratório|Teste sem roteiro, mas com método|2
+Carga|Simula a Black Friday antes da Black Friday|2
+Estresse|Teste que empurra o sistema até quebrar|1
+Borda|Caso que mora no limite e ninguém previu|2
+Partição|Classe em que um valor responde por todos|3
+Pesticida|Paradoxo do teste que, repetido, perde efeito|3
+Pirâmide|De faraós ou de testes, tem base larga|1
+Falha|Sintoma visível de um defeito|2
+Defeito|Nasce do erro humano e dorme anos no código|2
+Rastreável|Diz-se do requisito que deixa pistas até o fim|2
+Usabilidade|Nielsen a avalia com dez heurísticas|2
+Auditoria|Visita que faz a documentação aparecer|1
+Snapshot|Fotografia que todos atualizam sem olhar|3
+Canário|Avisava do gás na mina, e hoje do deploy ruim|2
+Chamado|Nasce aberto e morre "não reproduzido"|2
+Bloqueante|Defeito que cancela o fim de semana|2
+Validar|Perguntar se construímos o produto certo|2
+Verificar|Perguntar se construímos certo o produto|2
+Teste|Mostra que há defeito, nunca que não há|2
+Testar|Duvidar com método|2
+Testador|Pede menos um café ao garçom, só para ver|3
+Caso|O de teste tem passos, o de amor tem riscos|2
+Suíte|Quarto de hotel cheio de testes|1
+Roteiro|Guia passo a passo do teste ou do filme|1
+Passo|Reproduzir o defeito exige descrever cada um|2
+Dublê|Substitui o ator ou a dependência na cena|1
+Fake|Dublê que funciona de verdade, mas não serve|3
+Spy|Dublê que anota tudo, em inglês|3
+Espião|Dublê que registra cada chamada|2
+Dummy|Dublê de corpo presente, só preenche a vaga|3
+Boneco|Vai no carro do teste de colisão|1
+Massa|De pão ou de dados, prepara-se antes|2
+Setup|Arruma a casa antes do teste|2
+Teardown|Desmonta o cenário depois do teste|3
+Runner|Corredor que executa a bateria de testes|3
+Verde|Cor que autoriza o merge|2
+Vermelho|Primeira cor do ciclo do TDD|2
+Amarelo|Cor do teste que foi pulado|2
+TDD|Vermelho, verde, refatora (sigla)|3
+BDD|Especifica por comportamento (sigla)|3
+ATDD|Começa pelo critério de aceite (sigla)|3
+UAT|O usuário dá a palavra final (sigla)|3
+DoD|Só está pronto se ela disser que está (sigla)|3
+Aceite|Assinatura que transfere o problema|2
+Aceitação|Teste em que o cliente dá a bênção|2
+Critério|Sem ele, "pronto" é questão de opinião|2
+Unitário|Teste da menor peça, sozinha|2
+Integração|Teste em que as peças prontas se estranham|2
+Sistema|Teste do conjunto já montado|2
+Contrato|Teste que vigia o acordo entre dois serviços|2
+Ponta a ponta|Teste que atravessa tudo e demora|2
+Funcional|Teste do que o sistema faz|1
+Caixa-preta|Testa-se sem ver dentro, acha-se após a queda|2
+Caixa-branca|Testa-se lendo o código por dentro|2
+Cinza|Caixa entre a preta e a branca|1
+Alfa|Teste feito ainda dentro de casa|2
+Beta|Teste feito na casa do usuário|1
+Piloto|Teste com poucos, ou quem conduz o avião|1
+Fuzz|Joga lixo na entrada para ver o que acontece|3
+Fuzzing|Bombardeio de entradas aleatórias|3
+Macaco|Testa apertando tudo, sem plano algum|2
+Gorila|Teste que martela um só módulo|3
+Soak|Teste que deixa o sistema de molho por horas|3
+Pico|Teste de subida brusca, ou cume|1
+Volume|Teste com o banco abarrotado|2
+Resistência|Teste de longa duração, ou luta clandestina|2
+Fadiga|Quebra a asa do avião e o testador|2
+Ruptura|Ponto a que o teste de estresse quer chegar|2
+Limite|É na vizinhança dele que moram os defeitos|2
+Fronteira|Onde os erros costumam cruzar|1
+Mínimo|Menor valor que ainda deve passar|1
+Máximo|Maior valor que o campo tolera|1
+Vazio|Primeiro valor que se tenta num campo|2
+Zero|Divisor que todo testador experimenta|1
+Negativo|Saldo que o teste tenta sacar|2
+Emoji|O nome de cliente que derruba o cadastro|2
+Apóstrofo|Derruba o formulário de Joana d'Arc|2
+Espaço|Vai no fim do email e ninguém enxerga|2
+Decisão|Tabela que cruza condições e ações|2
+Estado|O teste de transição verifica cada mudança|2
+Transição|Passagem de um estado a outro|1
+Pairwise|Combina parâmetros dois a dois|3
+Ortogonal|Tabela que reduz combinações, em ângulo reto|3
+Combinação|Cresce tanto que não dá para testar todas|2
+Exaustivo|Teste impossível, segundo o segundo princípio|3
+Princípio|O ISTQB lista sete|3
+ISTQB|Certifica testadores mundo afora (sigla)|3
+Ciclomática|Complexidade medida por McCabe|3
+McCabe|Contou caminhos no fluxo do código|3
+Caminho|A cobertura mais cara quer percorrer todos|2
+Ramo|Cada saída do if, na cobertura|2
+Laço|Testa-se com zero, uma e muitas voltas|2
+Mutação|Troca o sinal de mais por menos e espera|3
+Sobreviver|Façanha do mutante que o teste não notou|3
+Matar|O que o bom teste faz com o mutante|3
+Myers|Glenford, da arte de testar software|3
+Beizer|Boris, autor do paradoxo do pesticida|3
+Kaner|Cem, defensor do teste exploratório|3
+Bach|James ou Johann Sebastian, mestre da variação|2
+Bolton|Michael que separa testar de checar|3
+Weinberg|Qualidade é valor para alguém, disse Gerald|3
+Nielsen|Jakob das dez heurísticas|3
+Dijkstra|Teste não prova ausência de erro, avisou|3
+Hopper|Colou a mariposa no diário, com fita|3
+Mariposa|Primeiro bug com autópsia|3
+Inseto|Seis pernas e um chamado aberto|1
+Barata|Bug de seis pernas e cozinha|1
+Grilo|Só canta quando você para de procurar|2
+Formiga|Inseto trabalhador, raro no log|1
+Praga|Rogada ou de insetos, é difícil de exterminar|1
+Colmeia|Onde o bug trabalha em equipe|2
+Heisenbug|Some quando se tenta observá-lo|3
+Bohrbug|Defeito estável como o átomo de Niels|3
+Schroedinbug|Só falha quando alguém nota que nem devia ir|3
+Mandelbug|Defeito de causas tão caóticas que é fractal|3
+Falso positivo|Alarme sem incêndio|1
+Falso negativo|Incêndio sem alarme|1
+Falso|Positivo que faz perder a tarde|2
+Alarme|Toca à toa até que ninguém mais acredite|2
+Lobo|De tanto falso alarme, enfim apareceu|2
+Triagem|Separa defeitos no time e doentes no hospital|1
+Backlog|Cemitério de defeitos de prioridade baixa|3
+Crítico|Defeito que acorda o diretor|2
+Grave|Defeito sério, ou som de contrabaixo|1
+Trivial|Defeito que ninguém corrige, de tão simples|2
+Cosmético|Defeito que só fere a vista|2
+Leve|Severidade que nunca entra na sprint|2
+Alta|Prioridade de tudo, segundo o cliente|2
+Duplicado|Fim do chamado que outro já abriu|2
+Reaberto|Chamado que voltou dos mortos|2
+Fechado|Estado feliz do chamado|1
+Aberto|Estado inicial do chamado|1
+Adiado|Destino do defeito que ninguém quer agora|2
+Resolvido|O dev diz que está, o testador confere|2
+Pendente|Estado do que espera alguém|1
+Escapar|Verbo do defeito que o cliente encontrou|2
+Raiz|Causa que os cinco porquês perseguem|2
+Causa|Ishikawa a procura na espinha do peixe|2
+Ishikawa|Japonês do diagrama de espinha de peixe|3
+Espinha|De peixe, organiza as causas|2
+Peixe|Seu esqueleto virou diagrama de causas|2
+Porquê|Pergunta-se cinco vezes até a causa|2
+Pareto|Poucas causas, a maior parte dos defeitos|3
+Oitenta|Por cento, na conta de Pareto|2
+Efeito|O que a causa deixa para trás|1
+Sintoma|O usuário relata este, não a doença|1
+Diagnóstico|Conclusão do médico e do depurador|1
+Autópsia|Exame do incidente que já morreu|2
+Post mortem|Reunião em latim depois do incidente|2
+Incidente|Eufemismo oficial para desastre em produção|2
+Desastre|Tem plano de recuperação que ninguém testou|2
+Prova|Condena o réu e assusta o aluno|1
+Indício|Aponta, mas sozinho não condena|2
+Pista|O detetive a segue, o avião a usa|1
+Rastro|O log deixa, o criminoso tenta apagar|1
+Lupa|Ferramenta de Holmes e ícone da busca|1
+Holmes|Elimina o impossível e fica com a verdade|2
+Watson|Médico que anota os casos do detetive|2
+Doyle|Pai de Holmes que acreditava em fadas|3
+Poirot|Belga de bigode e pequenas células cinzentas|2
+Marple|Solteirona que resolve crimes tricotando|3
+Agatha|Rainha do crime, a Christie|1
+Maigret|Comissário de cachimbo de Simenon|3
+Dupin|Detetive de Poe na Rua Morgue|3
+Poe|Inventou o detetive e o corvo que repete|2
+Columbo|Sempre tinha só mais uma pergunta|3
+Scooby|Cão que desmascara o zelador|1
+Detetive|Jogo em que o culpado estava na biblioteca|1
+Mordomo|Suspeito de sempre, e quase nunca foi ele|1
+Crime|O perfeito não deixa log|1
+Cena|Do crime ou da peça, não se mexe nela|1
+Álibi|Estava em outro lugar, em latim|1
+Motivo|Holmes o procura, a revisão também|2
+Culpa|O blameless a deixa de fora|2
+Culpado|Volta sempre ao local do crime|1
+Réu|Senta-se no banco e ouve a sentença|1
+Juiz|Decide com a toga ou com o apito|1
+Júri|Doze pessoas em dúvida razoável|1
+Laudo|Papel que o perito assina|1
+Perito|Fala no tribunal com luvas e diplomas|1
+Perícia|Exame técnico depois do estrago|1
+Legista|Médico cujos pacientes não reclamam|1
+DNA|Testemunha em dupla hélice (sigla)|1
+Digital|Impressão que fica no copo|1
+Impressão|A digital identifica, a primeira engana|2
+Pegada|Marca de sapato ou de carbono|1
+Sangue|O luminol o faz brilhar|1
+Luminol|Faz brilhar no escuro o que foi limpo|2
+Arma|Do crime, some sempre no rio|1
+Fato|Aquilo contra o que não há argumento|1
+Relato|Versão de quem viu o defeito|2
+Versão|A do suspeito muda, a do software também|2
+Oitiva|Sessão de ouvir testemunhas|2
+Testemunha|Viu tudo, lembra pela metade|1
+Depor|Contar ao juiz, ou derrubar o rei|1
+Jurar|Prometer com a mão no livro|1
+Mentir|O polígrafo acha que percebe|1
+Polígrafo|Aparelho que mede o suor da mentira|1
+Verdade|Pilatos perguntou o que era e não esperou|2
+Dúvida|Benefício dado ao réu|1
+Duvidar|Método de Descartes e do testador|2
+Descartes|Duvidou de tudo, menos de que duvidava|2
+Suspeita|Vem antes da prova|2
+Suspeito|Todo commit feito às dezoito de sexta|2
+Mistério|Enredo de Christie ou defeito intermitente|2
+Enigma|Esfinge propõe, Édipo resolve|1
+Esfinge|Decifra-me ou te devoro|1
+Édipo|Investigou o crime e descobriu ser o culpado|2
+Pergunta|O bom testador faz a que ninguém quis fazer|2
+Investigar|Puxar o fio até achar a ponta|1
+Deduzir|Ir da regra ao caso, à moda de Holmes|2
+Induzir|Ir de muitos casos à regra|2
+Inferir|Concluir o que não está escrito|2
+Hipótese|Vive até o experimento discordar|2
+Tese|Defende-se diante da banca|1
+Teoria|Na prática, é outra|1
+Lógica|Aristóteles a organizou|2
+Lógico|Senhor Spock, por definição|2
+Premissa|De duas delas sai a conclusão|2
+Conclusão|Última parte do silogismo e da tese|1
+Silogismo|Prova que Sócrates é mortal|2
+Sócrates|Mortal, conforme todo livro de lógica|2
+Mortal|O que Sócrates é, por silogismo|2
+Axioma|Verdade que dispensa prova|2
+Teorema|O de Fermat esperou 358 anos por prova|2
+Fermat|Disse ter a prova, mas faltou margem|3
+Lema|Pequeno teorema ou frase de bandeira|2
+Falácia|Argumento que engana com elegância|2
+Sofisma|Raciocínio torto com cara de reto|2
+Espantalho|Falácia que põe palha na boca do outro|2
+Ad hominem|Ataca a pessoa, não o argumento|2
+Petição|Falácia quando é de princípio|3
+Círculo|Raciocínio que volta ao ponto de partida|1
+Vicioso|Círculo de quem testa o próprio teste|2
+Tautologia|Verdadeira em qualquer linha da tabela|3
+Contradição|A e não A, na mesma frase|2
+Negação|Troca verdadeiro por falso|1
+Conjunção|O "e" da tabela-verdade|2
+Disjunção|O "ou" da tabela-verdade|3
+Ou|Basta um lado ser verdadeiro|2
+Não|Inverte tudo na lógica|1
+Se|Começa a condição|1
+Logo|Anuncia a conclusão do silogismo|2
+Então|Terceira palavra do cenário em Gherkin|3
+Dado|Abre o cenário, ou rola na mesa|2
+Quando|Pergunta do prazo e passo do cenário|2
+Paradoxo|Esta frase é falsa|1
+Mentiroso|Se ele diz que é, vira paradoxo|2
+Creta|Ilha de Epimênides e do labirinto|2
+Zenão|Fez Aquiles perder para a tartaruga|3
+Aquiles|Nunca alcança a tartaruga, só na teoria|2
+Tartaruga|Venceu Aquiles por largar na frente|1
+Flecha|Zenão a deixou parada no ar|2
+Russell|Perguntou quem barbeia o barbeiro|3
+Barbeiro|Paradoxo de Russell com espuma e navalha|2
+Teseu|Dono do navio de peças todas trocadas|2
+Navio|O de Teseu trocou todas as tábuas|2
+Gödel|Provou que nem tudo se prova|3
+Hempel|Viu nos corvos pretos um paradoxo|3
+Corvo|Preto, confirma a hipótese de Hempel|2
+Cisne|O negro derruba a certeza|2
+Popper|Ciência é o que se pode refutar|3
+Refutar|O que um só cisne negro consegue|2
+Hume|Desconfiou da indução|3
+Pirro|Cético grego, ou rei de vitória cara|3
+Cético|Só acredita rodando na máquina dele|2
+Ockham|Frade franciscano da navalha|3
+Navalha|A de Ockham corta hipóteses de sobra|2
+Gato|O de Schrödinger passa e falha ao mesmo tempo|2
+Monty|Apresentador das três portas do paradoxo|3
+Bode|Está atrás de duas das três portas|3
+Teste cego|Provador não sabe o que bebe|1
+Placebo|Pílula de farinha que faz efeito|1
+Controle|Grupo que não recebe o remédio|2
+Amostra|Parte que fala pelo todo|1
+Viés|Vê o que esperava ver|2
+Correlação|Não é causa, repita comigo|2
+Bayes|Reverendo que atualizava probabilidades|3
+Média|O rio tem meio metro de fundo, segundo ela|2
+Mediana|Valor do meio da fila|2
+Moda|O valor mais repetido e a roupa também|1
+Desvio|Afastamento da média ou da estrada|1
+Curva|A normal tem forma de sino|1
+Sino|Forma da distribuição normal|2
+Gauss|Dono da curva em forma de sino|3
+Outlier|Ponto fora da curva, em inglês|3
+Quartil|Cada corte dos dados em quatro partes iguais|2
+Percentil|O 95 é o preferido da latência|3
+Taxa|A de falha é medida, a de juro é cobrada|1
+Razão|Resultado de divisão, ou o que o cliente tem|2
+Total|Soma que fecha a planilha|1
+Risco|Probabilidade vezes impacto|2
+Impacto|Multiplica a probabilidade no cálculo de risco|2
+Azar|Risco sem planilha|2
+Sorte|Estratégia de teste não recomendada|2
+Aposta|Risco que se corre por gosto|1
+Roleta|Teste russo que ninguém deve repetir|2
+Moeda|Teste de dois resultados possíveis|2
+Seguro|Vende tranquilidade por apólice|1
+Apólice|Contrato de quem calcula riscos|1
+Perigo|Risco que já mostra os dentes|2
+Ameaça|O T da matriz SWOT|2
+Medo|Bom conselheiro na véspera da entrega|2
+Cautela|Vai de galocha com previsão de sol|2
+Cuidado|Placa colada na porta de vidro|2
+Prevenir|Mais barato que remediar|1
+Remediar|Sai mais caro que prevenir|1
+Mitigar|Tornar o risco suportável|2
+Contingência|Plano para quando o plano falha|2
+Murphy|Se algo pode dar errado, é dele a lei|2
+Torrada|Cai com a manteiga para baixo|1
+Queijo|O suíço de Reason explica acidentes|3
+Buraco|Do queijo suíço ou da cobertura|1
+Reason|James do queijo suíço dos acidentes|3
+Titanic|Dispensou botes por excesso de confiança|1
+Iceberg|Mostra um décimo do problema|1
+Bote|Faltou no Titanic|1
+Ariane|Foguete vencido por uma conversão numérica|3
+Challenger|Ônibus espacial traído por um anel, em 1986|3
+Therac|Máquina de radiação de software fatal|3
+Chernobyl|Um teste de segurança deu no que deu|2
+Boeing|O 737 MAX lhe ensinou sobre sensores|1
+Tacoma|Ponte que dançou até cair, em 1940|3
+Hindenburg|Dirigível que acabou em chamas|2
+Mariner|Sonda perdida por um sinal omitido em 1962|3
+Avião|Voa graças a checklists|1
+Checklist|Lista que salvou mais pilotos que o talento|2
+Lista|De verificação, o piloto não dispensa|1
+Marcar|Fazer o xis na caixinha|1
+Régua|Mede em linha reta|1
+Metro|Já foi barra de platina, hoje é luz|2
+Milímetro|Folga que decide o encaixe|2
+Mícron|Milésimo do milímetro|2
+Palmo|Medida que cabe na mão|1
+Trena|Fita que mede e volta correndo|1
+Prumo|Diz se a parede está em pé|2
+Nível|Bolha que acusa a estante torta|1
+Esquadro|Garante o ângulo reto|1
+Compasso|Abre as pernas e fecha o círculo|1
+Balança|Justiça a segura, o açougueiro a vigia|1
+Peso|Padrão de um quilo na balança de feira|2
+Quilo|Já foi um cilindro guardado perto de Paris|2
+Grama|Masculino na balança, feminina no jardim|1
+Medir|Primeiro passo para melhorar|2
+Medida|Provisória no governo, exata na costura|1
+Métrica|Quando vira meta, deixa de prestar|2
+Meta|Ao virar alvo, estraga a medida|2
+Goodhart|Medida que vira meta perde valor, notou ele|3
+Exato|Sem casas a mais nem a menos|1
+Preciso|Acerta sempre o mesmo ponto, mesmo errado|2
+Acurácia|Perto do alvo, nem sempre junto|2
+Alvo|Quem o acerta por sorte não é preciso|2
+Mira|Ajusta-se antes do tiro|1
+Erro|Humano, segundo Alexander Pope|1
+Margem|Do rio ou de erro na pesquisa|1
+Tolerância|Folga que a peça admite|2
+Folga|Espaço entre as peças ou dia de descanso|1
+Rigor|Falta no teste feito às pressas|2
+Rigoroso|Inverno ou auditor|2
+Calibrar|Encher o pneu ou acertar o instrumento|1
+Aferir|O que se faz com a pressão e a balança|2
+Gabarito|Tem as respostas certas da prova|1
+Nota|A do app cai uma estrela por bug|2
+Estrela|Uma só, na avaliação do cliente furioso|1
+Padrão|O ouro já foi um|2
+Ouro|Padrão dos resultados de referência|2
+Selo|Certifica o produto ou paga a carta|1
+Carimbo|Burocracia que cabe na mão|1
+Aval|Assinatura que diz "eu garanto"|2
+Aprovar|Dar o polegar para cima|1
+Reprovar|Dar o polegar para baixo|1
+Recusar|Devolver à fábrica|2
+Rejeitar|Verbo do transplante e do revisor severo|2
+Conferir|Olhar de novo, por via das dúvidas|1
+Checar|Bolton o separa de testar|3
+Revisar|Ler atrás do que os outros não viram|2
+Revisão|A do carro vence por quilometragem|1
+Rever|Olhar de novo, até de trás para a frente|1
+Olhar|O primeiro, sem vício, vale ouro|2
+Olho|O clínico enxerga o defeito de longe|2
+Clínico|Olho de quem acha defeito sem procurar|2
+Notar|Dar-se conta do detalhe|1
+Achar|Verbo do detetive sortudo e do palpiteiro|2
+Procurar|O que se faz antes de achar|1
+Buscar|Caçar no log|2
+Caçar|Perseguir bicho ou bug|1
+Caça|De bugs, paga recompensa|2
+Recompensa|Prêmio de quem reporta a falha|1
+Rede|Embaixo do trapézio e da refatoração|2
+Trapézio|Arte que pede rede de segurança|2
+Capacete|Obrigatório na obra e no crash test|1
+Colete|À prova de balas, alguém teve de testar|1
+Cinto|Airbag sozinho não basta|2
+Airbag|Teste que ninguém quer fazer duas vezes|2
+Freio|Testa-se antes da ladeira|1
+Ladeira|Mau lugar para testar o freio|1
+Pneu|O estepe raramente é testado|1
+Estepe|Descobre-se vazio no pior momento|1
+Extintor|Quebre o vidro em caso de incêndio|1
+Incêndio|O dev apaga um por dia, figuradamente|1
+Fogo|Prova que o metal nobre aguenta|2
+Bombeiro|Apaga incêndio e não o causou|1
+Simulado|Ensaio do vestibular ou da evacuação|1
+Simular|Fingir falta ou falha|1
+Ensaio|Vem antes da estreia, no palco e na bancada|1
+Ensaiar|Errar antes para não errar na estreia|1
+Estreia|Primeira vez diante do público|1
+Plateia|Aumenta a chance de a demo falhar|2
+Demo|Hora escolhida pelo bug para aparecer|2
+Ambiente|Na homologação, nunca é igual ao real|2
+Espelho|Homologação deveria ser o da produção|2
+Réplica|Cópia fiel, ou resposta no debate|1
+Clone|Ambiente gêmeo, no sonho do testador|1
+Sujo|Estado do banco depois de cem execuções|2
+Limpar|Deixar o ambiente como se encontrou|1
+Resetar|Voltar ao estado inicial|1
+Tentar|De novo, é a primeira receita contra o flaky|2
+Repetir|Condição para chamar de científico|2
+Rodar|O que se faz com a suíte e com o pião|1
+Pular|Marcar o teste com skip|2
+Ignorar|O jeito covarde de deixar tudo verde|2
+Passar|Destino do teste, do tempo e da camisa|1
+Falhar|O teste novo deve fazer isso primeiro|2
+Quebrar|Talento do testador|2
+Cair|Verbo do servidor na sexta à noite|1
+Travar|Congelar sem fazer frio|1
+Vazar|Perder memória ou segredo|1
+Sumir|O que o defeito faz quando o dev chega|1
+Voltar|O que a regressão flagra o defeito fazendo|2
+Oscilar|Comportamento de pêndulo e de teste instável|1
+Instável|Tempo de verão, teste de rede|1
+Estável|Versão em que nada muda|1
+Estranho|Primeira palavra do dev ao ver o defeito|2
+Raro|Defeito que só aparece com o cliente|2
+Comum|Caso mais percorrido|2
+Feliz|Caminho em que tudo dá certo|2
+Triste|Caminho que o teste não pode esquecer|2
+Trilho|Bonde e caminho feliz não saem dele|1
+Atalho|O usuário descobre um que ninguém testou|2
+Usuário|Clica onde ninguém imaginou|1
+Cliente|Testador não remunerado|2
+Persona|Usuário inventado com nome e foto|2
+Leigo|O melhor testador de usabilidade|2
+Criança|Testadora impiedosa de brinquedo e interface|2
+Avó|Teste de usabilidade com bolo no final|2
+Clique|Duplo, cria dois pedidos iguais|1
+Pressa|Inimiga da perfeição|1
+Perfeição|Dela a pressa é inimiga|1
+Pronto|Palavra que cada um define a seu modo|2
+Feito|É melhor que impecável, dizem os apressados|1
+Qualidade|Adequação ao uso, para Juran|2
+Juran|Joseph da trilogia da qualidade|3
+Deming|Levou a estatística da qualidade ao Japão|3
+Crosby|Defendeu o zero defeito|3
+Shewhart|Pai das cartas de controle|3
+Feigenbaum|Quis a qualidade total na empresa inteira|3
+Toyota|Fez da parada da linha uma virtude|2
+Kaizen|Melhoria contínua, em japonês|3
+Jidoka|Máquina que para sozinha ao errar, na Toyota|3
+Andon|Cordão que o operário puxa para parar tudo|3
+Kanban|Cartão japonês que puxa o trabalho|2
+Gemba|Lugar onde a coisa acontece, em japonês|3
+Muda|Desperdício japonês, ou planta para o jardim|3
+Poka-yoke|Dispositivo japonês à prova de distração|3
+Sigma|Seis dela dão quase zero defeito|2
+Lean|Magro, em inglês, e sem desperdício|2
+PDCA|Planeje, faça, confira, aja (sigla)|3
+Ciclo|O de Deming tem quatro letras|2
+Norma|Diz como deve ser, em papel timbrado|1
+ISO|Normas que vêm de Genebra (sigla)|2
+IEEE|Engenheiros que publicam normas (sigla)|3
+ABNT|Dona das margens da sua monografia (sigla)|1
+CMMI|Maturidade em cinco níveis (sigla)|3
+Inmetro|Selo na tomada e no brinquedo|1
+Anvisa|Libera o remédio e fiscaliza a cozinha|1
+Maturidade|O CMMI a mede em níveis|2
+Processo|Todos o criticam até a primeira auditoria|2
+Política|Documento que abre o manual da qualidade|2
+Manual|Só é lido depois que quebra|1
+Ata|Prova de que a reunião existiu|1
+Relatório|Tem gráfico na capa e risco no anexo|2
+Gráfico|Pode mentir sem errar um número|2
+Planilha|Ferramenta de teste mais usada do mundo|2
+Matriz|Cruza requisito com teste|2
+Requisito|Muda na véspera|2
+Escopo|Cresce no escuro|2
+Ambíguo|Requisito que cada um lê de um jeito|1
+Ambiguidade|Vi o homem com o binóculo|2
+Lacuna|O que o requisito não diz|2
+Omissão|Defeito do que não foi escrito|1
+Vago|Requisito como "deve ser rápido"|1
+Claro|Requisito raro, ou o oposto de escuro|1
+Regra|A exceção a confirma, dizem|1
+Exceção|Confirma a regra e derruba o servidor|2
+Conforme|Assim o auditor chama o que está certo|2
+Desvio padrão|Sigma, para os estatísticos|2
+Jest|Gracejo, em inglês, que testa JavaScript|3
+Mocha|Café com chocolate que roda testes|3
+Chai|Chá indiano que afirma e compara|3
+Sinon|Grego que convenceu Troia, hoje cria dublês|3
+Jasmine|Flor que testa JavaScript, em inglês|3
+Karma|Volta para quem não escreveu teste|3
+Junit|Matriarca dos testes em Java|3
+Pytest|Testa a cobra sem cerimônia|3
+Rspec|Escreve testes de Ruby em tom de conversa|3
+Vitest|Primo veloz do Jest|3
+Playwright|Dramaturgo da Microsoft que abre navegadores|3
+Appium|Automatiza o celular|3
+Postman|Carteiro que entrega requisições|3
+Insomnia|Rival do carteiro que não dorme|3
+Jmeter|Mede carga com interface de outra década|3
+Gatling|Metralhadora de requisições|3
+Locust|Nuvem de gafanhotos sobre o servidor|3
+Karate|Arte marcial que testa APIs|3
+Espresso|Café curto que testa telas no Android|3
+Detox|Desintoxica o app de React Native|3
+Burp|Arroto que intercepta requisições|3
+Sonar|Do morcego e da qualidade do código|2
+Jira|Onde o defeito ganha número e dono|3
+Bugzilla|Monstro japonês que cataloga defeitos|3
+Mantis|Louva-a-deus que registra defeitos|3
+Sentry|Vigia que avisa do erro em produção|3
+Sentinela|Fica de guarda no log|1
+Faker|Inventa nomes e endereços para o teste|3
+Stryker|Põe mutantes à prova|3
+Istanbul|Cidade turca que mede cobertura|3
+Lighthouse|Farol do Google que dá nota ao site|3
+Farol|Avisa das pedras antes do navio|1
+Pact|Acordo, em inglês, entre consumidor e API|3
+Raio-X|Vê por dentro sem abrir|1
+Contraste|A leitura em cinza-claro sofre sem ele|1
+Daltônico|Quem confunde o verde e o vermelho do painel|1
+Legenda|Ajuda quem não ouve, ou não quer ouvir|1
+Acessível|Diz-se da página que o leitor de tela lê|2
+Rampa|Substitui a escada e aumenta a carga|2
+Escada|A rampa de carga sobe em degraus|2
+Platô|Carga que parou de subir|2
+Gargalo|Ponto estreito da garrafa e do sistema|1
+Lento|Adjetivo do sistema que ninguém quantifica|2
+Lentidão|Queixa sem número e sem horário|2
+Demora|O usuário clica de novo por causa dela|1
+Rápido|Requisito que ninguém sabe medir|2
+Tempo|Falta para testar, sobra para corrigir|2
+Espera|Explícita, no teste, vence o sleep|2
+Sleep|Soneca que esconde o teste mal sincronizado|3
+Timeout|O teste cansou de esperar|2
+Pausa|Suspense no meio do depurador|2
+Baseline|Linha de partida das comparações|3
+Densidade|Defeitos por mil linhas|2
+MTTR|Tempo médio de conserto (sigla)|3
+MTBF|Tempo médio entre falhas (sigla)|3
+SLA|Contrato que o servidor descumpre (sigla)|3
+SLO|Meta interna de confiabilidade (sigla)|3
+Placar|Mostra quantos testes passaram|1
+Painel|Tem luzes verdes até alguém perguntar|2
+Sprint|Corrida em que o teste fica para o último dia|2
+Retro|Reunião que promete não repetir o erro|2
+Bounty|Recompensa por bug, e chocolate de coco|2
+Pareamento|Quatro olhos em uma tela|2
+Quatro|Número de olhos em um bom review|2
+Bloqueio|O testador o relata na daily|2
+Impedir|Barrar o defeito na entrada|1
+Véspera|Dia em que o requisito muda|2
+Prazo|Encolhe primeiro o tempo de teste|2
+Corte|O orçamento o faz no teste primeiro|2
+Custo|Cresce quanto mais tarde se acha o defeito|2
+Barato|Assim é o defeito achado cedo|1
+Caro|Assim é o defeito achado em produção|1
+Cedo|Quando vale a pena começar a testar|1
+Tarde|Quando costumam chamar o testador|2
+Ontem|Data em que funcionava|2
+Hoje|Dia em que parou de funcionar|2
+Sempre|Frequência do defeito fácil de corrigir|2
+Nunca|Frequência do defeito, segundo o dev|2
+Talvez|Resposta que o booleano não aceita|1
+Quase|Assim está pronto tudo o que falta testar|2
+Depende|Resposta padrão do consultor|2
+Todos|Quantificador que um contraexemplo derruba|2
+Nenhum|Quantos defeitos restam, dizem os otimistas|1
+Algum|Basta um, para o existencial ser verdadeiro|2
+Faro|Dom do cão e do testador experiente|1
+Nariz|Órgão que sente código ruim|2
+Cheiro|Do código, denuncia o podre|2
+Mofo|Cresce no teste que ninguém roda|2
+Podre|Teste abandonado, ou maçã do cesto|1
+Cão|Fareja a mala no aeroporto|1
+Toupeira|Espiã infiltrada que mal enxerga|2
+Agulha|Some no palheiro|1
+Palheiro|Log de produção à procura da agulha|1
+Pente|O fino não deixa passar nada|1
+Peneira|Tapar o sol com ela não funciona|1
+Funil|Muitos chamados entram, poucos saem|1
+Filtro|Separa o ruído do sinal, ou coa o café|1
+Ruído|Atrapalha o sinal e a conversa|1
+Sinal|O que se tenta ouvir no meio do ruído|1
+Joio|Separa-se do trigo na triagem|1
+Trigo|Fica depois de separado o joio|1
+Crivo|Passar por ele é ser examinado|2
+Labirinto|Minotauro no fim, fio na entrada|1
+Fio|Da meada, é preciso achar a ponta|1
+Meada|Perde-se o fio dela|1
+Novelo|Ariadne o emprestou a Teseu|2
+Bússola|Perde o rumo perto de um ímã|1
+Norte|Perde-se quando falta critério|2
+Radar|Lê-se igual ao contrário e multa na estrada|1
+Mapa|Mental, ajuda a explorar o sistema|1
+Explorar|Navegar sem mapa, mas anotando|1
+Missão|Orienta a sessão exploratória, ou foi a Marte|2
+Sessão|Unidade de tempo do teste exploratório|2
+Diário|Guarda o que o testador viu, dia a dia|1
+Anotar|Hábito que salva a memória|1
+Caderno|Log de papel|1
+Foto|Prova que o Photoshop enfraqueceu|2
+Print|Prova que chega cortada no grupo|1
+Vídeo|Mostra o defeito em movimento|1
+Câmera|Testemunha que grava sem piscar|1
+Gravar|Garantir prova para depois|1
+Marca d'água|Prova contra a cédula falsa|1
+Cédula|Prova-se contra a luz|1
+Luz|Contra ela se vê a nota falsa|1
+Pirata|Cópia sem tapa-olho|1
+Original|O que a cópia tenta ser|1
+Autêntico|O perito garante que o quadro é|1
+Genuíno|Couro que não é imitação|1
+Legítimo|De direito, como o herdeiro|1
+Quilate|Mede pureza do ouro e peso do diamante|1
+Diamante|Só outro o risca|1
+Mohs|Escala que risca um mineral com outro|3
+Dureza|Mohs a mediu, o fim do mês também|2
+Pureza|Vinte e quatro quilates, no ouro|1
+Trinca|Começa pequena no vidro e no para-brisa|2
+Fissura|Rachadura discreta no concreto|1
+Furo|Do pneu, do jornal ou da história|1
+Fresta|Por ela entra o vento e o invasor|2
+Goteira|Defeito que só aparece quando chove|1
+Mancha|Defeito que o sabão não resolve|1
+Ferrugem|Defeito que o tempo dá ao portão|1
+Cisco|Incomoda no olho e vende roteador|2
+Rasura|Invalida o cheque|1
+Errata|Confissão impressa do editor|1
+Gafe|Defeito social em produção|1
+Lapso|Falha de memória ou espaço de tempo|2
+Deslize|Erro pequeno que escorregou|1
+Engano|Desculpa de quem ligou errado|1
+Equívoco|Erro com vocabulário melhor|2
+Tropeço|Erro que só a pedra viu|2
+Acerto|O contrário do erro, ou pagamento da conta|1
+Certo|Marcado com um V|1
+Errado|Marcado com um X|1
+Correto|Politicamente, é quem mede palavras|1
+Perfeito|Pretérito já concluído, ou sem defeito|1
+Ideal|Mundo onde há tempo para testar|2
+Vacina|Teste em três fases antes do braço|1
+Febre|O termômetro acusa, não causa|1
+Exame|O de sangue pede jejum|1
+Dose|Diferença entre remédio e veneno|1
+Cura|O paliativo não é|2
+Paliativo|Alivia o sintoma e poupa a causa|1
+Recaída|Regressão do paciente|1
+Contágio|O defeito passa de um módulo a outro|2
+Quarentena|Isolamento do teste instável|2
+Isolar|Separar do resto para achar a causa|1
+Cobaia|Usuário do beta, sem saber|1
+Risada|Reação ao ver o bug pela primeira vez|2
+Pânico|Reação ao ver o bug pela segunda vez|2
+Susto|Efeito do alerta às três da manhã|1
+Calma|Primeira etapa de todo incidente|2
+Dilema|Do prisioneiro ou do bonde|1
+Bonde|Dilema ético sobre trilhos|2
+Nash|Mente brilhante do equilíbrio|3
+Xadrez|Jogo em que se testa antes, só na cabeça|2
+Xeque|Ameaça que o rei tem de responder|1
+Lance|Jogada ou oferta no leilão|1
+Sudoku|Lógica em nove por nove|1
+Dominó|Efeito em que uma falha derruba a próxima|1
+Borboleta|Bate asas e causa um furacão|1
+Acaso|Descobridor da penicilina|2
+Fleming|Achou a penicilina por descuido|2
+Loteria|Teste de probabilidade com fila|1
+Urna|Dela a estatística tira bolinhas|2
+Blefe|O dev diz que testou|1
+Truque|Mágico repete, ninguém percebe|1
+Ilusão|De ótica, engana quem confere|1
+Miragem|Defeito da vista no deserto|1
+Venn|Seus círculos se cruzam|2
+Diagrama|Explica melhor que mil palavras e setas|2
+Moebius|Fita de um lado só|3
+Escher|Desenhou escadas que sobem sem fim|3
+Penrose|Triângulo impossível e buracos negros|3
+Infinito|Número de quartos no hotel de Hilbert|2
+Hilbert|Dono do hotel lotado que sempre tem vaga|3
+Cantor|Georg que mediu infinitos|3
+Tribunal|Lugar onde a prova é tudo|1
+Sentença|O juiz a dá, o português a constrói|1
+Veredito|Palavra final dos jurados|1
+Recurso|Segunda chance no tribunal e no VAR|1
+Acusar|O log faz isso com nome e linha|2
+Defender|Proteger a tese ou o gol|1
+Log|Depoimento do servidor, com data e hora|2
+Tela|Lugar onde o erro aparece para o usuário|1
+Dev|Jura que na máquina dele funciona|1
+Hotfix|Conserto quente servido em produção|3
+Quente|Conserto feito direto em produção|2
+Reparo|Conserto com nota fiscal|1
+Conserto|Com S, arruma o que quebrou|1
+Emenda|Às vezes sai pior que o soneto|1
+Soneto|Costuma ser melhor que a emenda|1
+Remendo|Calça de festa junina e hotfix|1
+Curativo|Esconde a ferida e o sintoma|1
+Recall|Montadora chama o defeito de volta|1
+Garantia|Acaba um dia antes de o aparelho quebrar|1
+Lote|Unidade que o inspetor amostra|2
+Inspetor|Bugiganga ou Clouseau|2
+Clouseau|Inspetor que acerta apesar de si mesmo|3
+Inspeção|Leitura formal criada por Fagan na IBM|2
+Fagan|Formalizou a inspeção de código na IBM|3
+Vistoria|O bombeiro a faz antes do alvará|1
+Alvará|Papel que o bar mostra ao fiscal|1
+Fiscal|Aparece quando o alvará venceu|1
+Multa|Nota baixa com boleto|1
+Lacre|Rompido, anula a garantia|1
+Cadeia|De custódia, mantém a prova íntegra|2
+Custódia|Cadeia que protege a prova|2
+Íntegro|Dado que chegou completo, ou homem honesto|1
+Prova real|Desfaz a conta para ver se bate|1
+Noves fora|Prova de tabuada dos nossos avós|2
+Conta|Prova real confirma se ela fechou|1
+Tabuada|Oito vezes sete ainda derruba adulto|1
+Soma|A ordem das parcelas não a altera|1
+Parcela|Sua ordem não altera a soma|1
+Igual|O que o assert espera do resultado|1
+Diferente|Assim veio o resultado, e o teste acusou|1
+Esperado|Par do obtido no relato de defeito|2
+Obtido|O resultado que decepcionou o esperado|2
+Real|O caso de uso que ninguém previu|2
+Verídico|Baseado em fatos|1
+Sincero|Dá feedback sem anestesia|1
+Honesto|Diógenes o procurava de lanterna|2
+Diógenes|Buscava um homem honesto de lanterna|3
+Lanterna|Diógenes a acendia de dia|2
+Curioso|Assim é o testador, e era o gato do ditado|1
+Atento|Quem lê até as letras miúdas|1
+Detalhe|O diabo mora nele|1
+Diabo|Mora nos detalhes|1
+Advogado|Do diabo, discorda por ofício|1
+Teimoso|Defeito que volta a cada versão|2
+Teima|O replay do futebol a tira|2
+Chato|Elogio disfarçado ao testador|2
+Rabugento|Testador às dezoito de sexta|2
+Paciência|Virtude de Jó e jogo de cartas|1
+Jó|Bíblico modelo de paciência|1
+Jeito|No Brasil, dá-se um a todo defeito|1
+Rotina|Repetição que pede automação|1
+Automação|Repete sem bocejar|1
+Robô|Testador que não toma café|1
+Gravador|Copia cliques e gera teste frágil|2
+Frágil|Etiqueta da caixa e do seletor por posição|1
+Robusto|Aguenta entrada torta sem reclamar|2
+Resiliente|Cai, levanta e segue atendendo|1
+Tolerante|Sistema que perdoa falhas|2
+Redundante|O segundo motor do avião, por exemplo|2
+Escudo|Capitão América testa a defesa com ele|2
+Calcanhar|Ponto fraco de Aquiles|1
+Invasor|Testador sem contrato|2
+Ético|Hacker que avisa antes|1
+Vulnerável|Sistema sem atualização|1
+Brecha|Fresta na lei e no sistema|1
+Injetar|Pôr falha de propósito para ver a reação|2
+Sabotar|Quebrar de propósito, sem ser testador|1
+Colisão|Ensaio em que o boneco leva a pior|1
+Queda|Teste que o celular faz sozinho|2
+Impermeável|Celular que passou no teste do balde|1
+Elo|O mais fraco decide a força da corrente|1
+Corrente|Tão forte quanto seu elo mais fraco|1
+Corda|Arrebenta do lado mais fraco|1
+Nó|Górdio, Alexandre resolveu na espada|2
+Górdio|Nó que Alexandre cortou|2
+Lego|Pecinha que acha o pé descalço no escuro|1
+Legível|Teste que se entende sem o autor|2
+Nome|O bom, no teste, já conta o que falhou|2
+Título|Resume o defeito em uma linha|2
+Descrição|"Não funciona" não é uma|2
+Anexo|Print que o relator esqueceu|2
+Relator|Autor do chamado ou do processo|2
+Tíquete|Do cinema ou do suporte|1
+Suporte|Pergunta se está ligado na tomada|1
+Tomada|Primeira hipótese do suporte técnico|1
+Reinício|Remédio que o suporte receita sempre|1
+Coincidência|Detetive não acredita nela|2
+Padronizar|Fazer todos errarem do mesmo jeito|2
+Kappa|Mede a concordância entre avaliadores|3
+Lição|Aprendida, vira slide na retrospectiva|2
+Tentativa|Forma dupla com erro|1
+Rascunho|Versão que ninguém quer assinar|1
+Crítica|Construtiva, quando feita ao código dos outros|1
+Opinião|Resultado sem evidência|2
+Palpite|Hipótese sem método|1
+Chute|Palpite na prova ou bola no gol|1
+Intuição|Experiência que não sabe se explicar|1
+Consenso|Todos concordam, e ninguém testou|1
+Unânime|Toda assim é burra, para Nelson Rodrigues|2
+Senso|O comum é o menos comum deles|1
+Anzol|Prende o peixe e o clique|1
+Ágil|Time que entrega em pouco tempo|1
+Contagem|Regressiva antes do foguete|1
+Abortar|Interromper a missão antes da ignição|1
+Lançar|Pôr no ar o foguete ou a versão|1

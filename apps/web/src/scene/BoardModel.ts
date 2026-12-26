@@ -14,14 +14,16 @@ export interface BoardCell {
 }
 export interface ClueSpec {
   cell: number;
-  across?: { id: number; text: string };
-  down?: { id: number; text: string };
+  right?: { id: number; text: string; bent: boolean };
+  down?: { id: number; text: string; bent: boolean };
 }
 export interface BoardSpec {
   key: string;
   clues?: ClueSpec[];
   w: number;
   h: number;
+  /** Número da primeira casa; as casas chegam com a numeração da rodada inteira. */
+  at: number;
   cells: Record<number, BoardCell>;
 }
 export interface Highlight {
@@ -90,6 +92,14 @@ export class BoardModel {
   /** Alguma peça se mexeu neste quadro: a sombra precisa ser refeita. */
   moving = true;
 
+  /** Coluna e linha de uma casa, com o centro da grade na origem. */
+  private spot(i: number): [x: number, z: number, step: number] {
+    const { w, h, at } = this.spec;
+    const c = (i - at) % w;
+    const r = Math.floor((i - at) / w);
+    return [c - (w - 1) / 2, r - (h - 1) / 2, c + r];
+  }
+
   private clues: {
     list: ClueSpec[];
     mesh: THREE.InstancedMesh;
@@ -112,7 +122,7 @@ export class BoardModel {
   ) {
     const ids = Object.keys(spec.cells).map(Number);
     const n = ids.length;
-    this.board = new THREE.Mesh(boardGeometry(spec.w, spec.h, ids), mats.board);
+    this.board = new THREE.Mesh(boardGeometry(spec.w, spec.h, ids.map((i) => i - spec.at)), mats.board);
     this.board.castShadow = this.board.receiveShadow = true;
 
     const attr = () => new THREE.InstancedBufferAttribute(new Float32Array(n * 4), 4).setUsage(THREE.DynamicDrawUsage) as THREE.InstancedBufferAttribute;
@@ -133,10 +143,9 @@ export class BoardModel {
 
     ids.forEach((i, k) => {
       const c = spec.cells[i];
+      const [x, z, step] = this.spot(i);
       const p: Piece = {
-        i, k,
-        x: (i % spec.w) - (spec.w - 1) / 2,
-        z: Math.floor(i / spec.w) - (spec.h - 1) / 2,
+        i, k, x, z,
         yaw: (((i * 7919) % 13) / 13 - 0.5) * 0.035,
         ch: c.ch, color: c.color, pen: c.locked === false ? (c.pen ?? null) : null, wrong: false, shown: !!c.ch,
         drop: OFF, dropFrom: 1.3, leave: OFF, hop: OFF, shake: OFF, nudge: OFF,
@@ -144,7 +153,7 @@ export class BoardModel {
       };
       if (p.shown && !calm.matches) {
         // Peças que já existem chegam caindo, em diagonal.
-        p.drop = -(dealFrom + ((i % spec.w) + Math.floor(i / spec.w)) * 0.045);
+        p.drop = -(dealFrom + step * 0.045);
         p.dropFrom = 4;
       }
       this.pieces.push(p);
@@ -162,7 +171,7 @@ export class BoardModel {
 
   private layClues(gl: THREE.WebGLRenderer, list: ClueSpec[]) {
     const n = list.length;
-    const { tex, cols, rows } = clueAtlas(gl, list.map((c) => ({ across: c.across?.text, down: c.down?.text })));
+    const { tex, cols, rows } = clueAtlas(gl, list.map((c) => ({ right: c.right, down: c.down })));
     const geo = clueGeometry.clone();
     const attr = (size: number) => new THREE.InstancedBufferAttribute(new Float32Array(n * size), size);
     const info = attr(4);
@@ -179,8 +188,9 @@ export class BoardModel {
     mesh.frustumCulled = false;
     list.forEach((c, k) => {
       this.clueAt.set(c.cell, c);
-      info.setXYZW(k, k, c.across && c.down ? 2 : c.down ? 1 : 0, ((c.cell * 7919) % 17) / 17, 0);
-      this.m.position.set((c.cell % this.spec.w) - (this.spec.w - 1) / 2, BOARD_H + CLUE_H / 2 - 0.045, Math.floor(c.cell / this.spec.w) - (this.spec.h - 1) / 2);
+      info.setXYZW(k, k, c.right && c.down ? 2 : c.down ? 1 : 0, ((c.cell * 7919) % 17) / 17, 0);
+      const [x, z] = this.spot(c.cell);
+      this.m.position.set(x, BOARD_H + CLUE_H / 2 - 0.045, z);
       this.m.rotation.set(0, 0, 0);
       this.m.scale.setScalar(1);
       this.m.updateMatrix();
@@ -190,15 +200,15 @@ export class BoardModel {
     this.clues = { list, mesh, mat, tex, across, down, done, heat: list.map(() => ({ a: 0, d: 0 })) };
   }
 
-  /** Dica sob o ponto: na peça dupla, a metade de cima é a horizontal. */
+  /** Dica sob o ponto: na peça dupla, a metade de cima é a que sai pela direita. */
   clueUnder(x: number, z: number): number | null {
     const { w, h } = this.spec;
     const c = Math.round(x + (w - 1) / 2);
     const r = Math.round(z + (h - 1) / 2);
-    const spec = c >= 0 && c < w ? this.clueAt.get(r * w + c) : undefined;
+    const spec = c >= 0 && c < w ? this.clueAt.get(this.spec.at + r * w + c) : undefined;
     if (!spec) return null;
     const lower = z + (h - 1) / 2 - r > 0;
-    return (spec.across && spec.down ? (lower ? spec.down : spec.across) : (spec.across ?? spec.down))!.id;
+    return (spec.right && spec.down ? (lower ? spec.down : spec.right) : (spec.right ?? spec.down))!.id;
   }
 
   setSolved(ids: ReadonlySet<number>) {
@@ -211,11 +221,11 @@ export class BoardModel {
     const { color, id } = this.highlight;
     c.list.forEach((spec, k) => {
       const heat = c.heat[k];
-      heat.a += ((spec.across && spec.across.id === id ? 1 : 0) - heat.a) * ease;
-      heat.d += ((spec.down && spec.down.id === id ? 1 : 0) - heat.d) * ease;
+      heat.a += ((spec.right?.id === id ? 1 : 0) - heat.a) * ease;
+      heat.d += ((spec.down?.id === id ? 1 : 0) - heat.d) * ease;
       c.across.setXYZW(k, color.r, color.g, color.b, heat.a);
       c.down.setXYZW(k, color.r, color.g, color.b, heat.d);
-      c.done.setXY(k, spec.across && this.solved.has(spec.across.id) ? 1 : 0, spec.down && this.solved.has(spec.down.id) ? 1 : 0);
+      c.done.setXY(k, spec.right && this.solved.has(spec.right.id) ? 1 : 0, spec.down && this.solved.has(spec.down.id) ? 1 : 0);
     });
     c.across.needsUpdate = c.down.needsUpdate = c.done.needsUpdate = true;
   }
@@ -224,7 +234,7 @@ export class BoardModel {
     const { w, h } = this.spec;
     const c = Math.round(x + (w - 1) / 2);
     const r = Math.round(z + (h - 1) / 2);
-    const i = r * w + c;
+    const i = this.spec.at + r * w + c;
     return c >= 0 && c < w && r >= 0 && r < h && this.cells.has(i) ? i : null;
   }
 
@@ -275,9 +285,10 @@ export class BoardModel {
         });
       case 'nudge':
         return each([fx.cell], (p) => (p.nudge = 0));
+      case 'page':
       case 'finish':
-        // Onda final que nasce no centro do mosaico.
-        for (const p of this.pieces) if (!calm.matches) p.hop = -(1.1 + Math.hypot(p.x, p.z) * 0.13);
+        // Onda que nasce no centro do mosaico.
+        for (const p of this.pieces) if (!calm.matches) p.hop = -((fx.t === 'page' ? 0.1 : 1.1) + Math.hypot(p.x, p.z) * 0.1);
     }
   }
 

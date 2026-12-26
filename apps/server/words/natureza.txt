@@ -1,45 +1,1003 @@
-Axolote|Salamandra mexicana que nunca deixa a infância
-Ornitorrinco|Mamífero de bico que bota ovos e confunde taxonomistas
-Equidna|Mamífero espinhoso que bota ovos
-Pangolim|Mamífero coberto de escamas que vira bola
-Tardígrado|Urso-d'água que sobreviveu ao vácuo do espaço
-Muriqui|Maior primata das Américas, e dos mais pacíficos
-Uirapuru|Dizem que a mata silencia quando ele canta
-Harpia|Águia das nossas matas com nome de monstro grego
-Urutau|Ave que passa o dia fingindo ser um toco
-Bromélia|Planta que junta água no copo de folhas
-Mandacaru|Quando fulora na seca, é sinal que a chuva chega
-Jequitibá|Gigante da Mata Atlântica que pode viver séculos
-Baobá|Ameaçava o planeta do Pequeno Príncipe
-Sequoia|Conífera colossal que dá nome a fundo de investimento
-Líquen|Sociedade entre fungo e alga
-Micélio|Rede subterrânea dos fungos
-Simbiose|Convivência íntima entre espécies
-Mimetismo|Arte de parecer outro para não virar almoço
-Camuflagem|Some sem sair do lugar
-Migração|Viagem das andorinhas e pesadelo de quem cuida do banco de dados
-Hibernar|Passar o inverno em modo de economia de energia
-Crisálida|Fase em que a lagarta se refaz
-Ecdise|Troca de pele da cigarra, em termo técnico
-Cigarra|Cantou o verão inteiro, segundo a fábula
-Estalactite|Pende do teto da caverna, gota a gota
-Geodo|Pedra sem graça por fora e cristalina por dentro
-Basalto|Rocha escura do derrame de lava
-Obsidiana|Vidro que o vulcão fabrica
-Magma|Lava antes de sair de casa
-Gêiser|Chaleira natural de Yellowstone
-Fiorde|Braço de mar entre paredões escavados por geleiras
-Delta|Foz em leque, ou a variação do matemático
-Estuário|Onde o rio e o mar se misturam
-Igapó|Mata amazônica que vive alagada
-Restinga|Vegetação entre a praia e a mata
-Mangue|Berçário lamacento dos caranguejos
-Tundra|Planície de musgo sobre solo congelado
-Estepe|Campo sem árvores que viaja no porta-malas
-Monção|Vento sazonal que leva as chuvas à Ásia
-Siroco|Vento quente que sai do Saara
-Minuano|Vento frio que corta o pampa
-Solstício|Dia mais longo ou noite mais longa do ano
-Equinócio|Dia e noite empatados
-Quelônio|Jabuti, cágado ou tartaruga, para o biólogo
-Cupim|Arquiteto de torres de terra e terror dos móveis
+Axolote|Salamandra mexicana que nunca deixa a infância|2
+Ornitorrinco|Bota ovos, tem bico e dá leite|1
+Equidna|Mamífero espinhoso que bota ovos|2
+Pangolim|Mamífero coberto de escamas que vira bola|2
+Tardígrado|Urso-d'água que sobreviveu ao vácuo do espaço|2
+Muriqui|Maior primata das Américas, e bem pacífico|3
+Uirapuru|Dizem que a mata silencia quando ele canta|2
+Harpia|Águia brasileira com nome de monstro grego|2
+Urutau|Ave que passa o dia fingindo ser um toco|3
+Bromélia|Planta que junta água no copo de folhas|2
+Mandacaru|Quando fulora na seca, anuncia chuva|2
+Jequitibá|Gigante secular da Mata Atlântica|2
+Baobá|Ameaçava o planeta do Pequeno Príncipe|1
+Sequoia|Conífera colossal e fundo de investimento|2
+Líquen|Sociedade entre fungo e alga|2
+Micélio|Rede subterrânea dos fungos|2
+Simbiose|Convivência íntima entre espécies|2
+Mimetismo|Arte de parecer outro para não virar almoço|2
+Camuflagem|Some sem sair do lugar|1
+Migração|A das andorinhas não derruba o banco de dados|2
+Hibernar|Passar o inverno em modo de economia|1
+Crisálida|Fase em que a lagarta se refaz|2
+Ecdise|Troca de pele da cigarra, em termo técnico|3
+Cigarra|Cantou o verão inteiro, segundo a fábula|1
+Estalactite|Pende do teto da caverna, gota a gota|1
+Geodo|Sem graça por fora, cristalino por dentro|3
+Basalto|Rocha escura do derrame de lava|2
+Obsidiana|Vidro que o vulcão fabrica|2
+Magma|Lava antes de sair de casa|1
+Gêiser|Chaleira natural de Yellowstone|2
+Fiorde|Braço de mar entre paredões noruegueses|1
+Delta|Foz em leque, ou a variação do matemático|1
+Estuário|Onde o rio e o mar se misturam|2
+Igapó|Mata amazônica que vive alagada|2
+Restinga|Mata de areia, de bromélias e pitangas|2
+Mangue|Berçário lamacento dos caranguejos|1
+Tundra|Planície de musgo sobre solo congelado|2
+Estepe|Campo sem árvores que viaja no porta-malas|2
+Monção|Vento sazonal que leva as chuvas à Ásia|2
+Siroco|Vento quente que sai do Saara|3
+Minuano|Vento frio que corta o pampa|2
+Solstício|Dia mais longo ou noite mais longa do ano|1
+Equinócio|Dia e noite empatados|2
+Quelônio|Jabuti, cágado ou tartaruga, para o biólogo|2
+Cupim|Arquiteto de torres e terror dos móveis|1
+Onça|Pinta da nota de cinquenta|1
+Puma|Suçuarana de tênis|2
+Leão|Rei da savana e do imposto de renda|1
+Leoa|Caça enquanto o rei dorme|1
+Tigre|Listras até na pele|1
+Lobo|O guará gosta de fruta|1
+Guará|Lobo de pernas longas na nota de duzentos|1
+Raposa|Desdenhou as uvas que não alcançou|1
+Urso|Panda, polar ou de pelúcia|1
+Panda|Passa o dia comendo bambu|1
+Coala|Dorme vinte horas no eucalipto|1
+Canguru|Leva o filho no bolso|1
+Gambá|Marsupial brasileiro de má fama no perfume|1
+Cuíca|Marsupial pequeno que geme no samba|2
+Anta|Tromba curta e injusta fama de burra|1
+Paca|Roedor noturno de pintas brancas|2
+Cutia|Enterra castanhas e planta floresta|2
+Capivara|Maior roedor do mundo, e o mais zen|1
+Preá|Primo selvagem do porquinho-da-índia|2
+Quati|Rabo de anéis e assalto a lanche|1
+Tatu|Vira bola e já foi mascote da Copa|1
+Tamanduá|Abraço apertado e língua de sessenta cm|1
+Preguiça|Pecado capital pendurado na embaúba|1
+Bugio|Ronca alto na mata ao amanhecer|2
+Mico|Leão-dourado, ou vexame|1
+Sagui|Macaquinho de tufos na orelha|1
+Macaco|Cada um no seu galho|1
+Gorila|Bate no peito e come folhas|1
+Babuíno|Macaco de focinho comprido e bumbum pelado|1
+Lêmure|Só vive em Madagascar|2
+Társio|Primatinha de olhos enormes|3
+Gibão|Acrobata dos braços compridos|2
+Bonobo|Primo que resolve briga com carinho|2
+Orangotango|Homem da floresta, em malaio|1
+Chimpanzé|Divide com a gente quase 99% do DNA|1
+Elefante|Incomoda muita gente|1
+Girafa|Sete vértebras no pescoço, como nós|1
+Zebra|Resultado improvável de listras|1
+Hiena|Ri sem achar graça|1
+Gnu|Antílope da travessia e do software livre|2
+Rinoceronte|Dürer desenhou um sem ver|2
+Hipopótamo|Cavalo do rio, em grego|1
+Camelo|Duas corcovas de reserva|1
+Dromedário|Uma corcova só|1
+Lhama|Cospe quando se irrita nos Andes|1
+Alpaca|Lã andina e metal de talher|2
+Vicunha|A lã mais cara dos Andes|2
+Alce|Galhada mais larga do hemisfério norte|1
+Rena|Rudolph tem nariz vermelho|1
+Cervo|O do Pantanal tem casco de brejo|2
+Veado|Bambi, entre nós|1
+Bisão|Quase sumiu das pradarias|2
+Búfalo|Dá muçarela e domina Marajó|1
+Iaque|Boi peludo do Himalaia|2
+Boi|Ruminante de bandeira e bumbá|1
+Vaca|Quatro câmaras no estômago|1
+Cabra|Sobe onde ninguém sobe|1
+Bode|Leva culpa como expiatório|1
+Ovelha|A negra saiu do rebanho de Rita Lee|1
+Porco|Transpira pouco, daí a lama|1
+Javali|Invasor bravo, avô do porco|1
+Cavalo|Dorme em pé e come o peão no xadrez|1
+Asno|Buridan matou um de indecisão|2
+Mula|Filha híbrida que não deixa herdeiros|1
+Rato|Primeiro a deixar o navio que afunda|1
+Esquilo|Estoca nozes e esquece onde|1
+Castor|Engenheiro de barragens|1
+Marmota|Prevê o inverno e prende Bill Murray|2
+Lontra|Dorme de mãos dadas no mar|2
+Ariranha|Onça-d'água dos rios brasileiros|2
+Foca|Equilibra bola e começa no jornal|1
+Morsa|John Lennon dizia ser uma|2
+Baleia|Cachorra de Vidas Secas|2
+Jubarte|Canta em Abrolhos|2
+Cachalote|Moby Dick era um|2
+Orca|Golfinho com fama de assassina|1
+Boto|Vira moço bonito nas festas do rio|1
+Golfinho|Chama os amigos por assobio próprio|1
+Toninha|Golfinho mais ameaçado do nosso litoral|3
+Peixe-boi|Mamífero manso que pasta no rio|1
+Morcego|Dorme de cabeça para baixo e vê pelo eco|1
+Ouriço|Do mar ou da mata, sempre espetado|1
+Porco-espinho|O dilema dele é abraçar no frio|1
+Texugo|Animal da casa Lufa-Lufa|2
+Furão|Doninha doméstica que fura festa|2
+Irara|Papa-mel das nossas matas|3
+Coelho|Relógio atrasado e cartola|1
+Lebre|Perdeu a corrida por soberba|1
+Suricato|Timão, de sentinela na areia|2
+Gato|Sete vidas e nenhuma obediência|1
+Jaguatirica|Gato pintado, menor que a onça|2
+Lince|Olhar que ninguém engana|2
+Guepardo|Mais rápido em terra|1
+Leopardo|Guarda a presa em cima da árvore|2
+Pantera|Onça preta, ou cor-de-rosa|1
+Cão|Descende do lobo e pede petisco|1
+Chacal|Emprestou a cabeça a Anúbis|2
+Coiote|Compra da Acme e nunca alcança a ave|1
+Dingo|Cão selvagem australiano|2
+Arara|Fala alto e estampa a nota de dez|1
+Tucano|Bico enorme e leve|1
+Papagaio|Repete fofoca|1
+Jandaia|Canta na carnaúba de Iracema|3
+Periquito|Verde como o Palmeiras|1
+Beija-flor|Voa de marcha à ré|1
+Sabiá|Canta nas palmeiras de Gonçalves Dias|1
+Bem-te-vi|Dedura todo mundo em três sílabas|1
+João-de-barro|Pedreiro com asas|1
+Pardal|Imigrante europeu de toda praça|1
+Pombo|Já foi correio, hoje quer migalha|1
+Rola|Pombinha de arrulho no quintal|2
+Canário|Cor da camisa da seleção|1
+Curió|Cantor cobiçado em rinha de canto|2
+Pintassilgo|O quadro de Fabritius e o romance de Tartt|3
+Tico-tico|Está no fubá|1
+Coruja|Ave de Minerva que vira a cabeça|1
+Mocho|Coruja de orelhas e banco sem encosto|2
+Gavião|Fiel na torcida, afiado na garra|1
+Falcão|Mergulha a mais de 300 por hora|1
+Águia|Símbolo de Roma e de Washington|1
+Condor|Asas abertas sobre os Andes|1
+Urubu|Faxineiro de asas negras|1
+Abutre|Come quem já não reclama|1
+Carcará|Pega, mata e come|2
+Seriema|Pernuda que grita no cerrado|2
+Ema|A maior ave do Brasil|1
+Avestruz|Não enterra a cabeça, é calúnia|1
+Emu|Venceu uma guerra na Austrália|2
+Quivi|Ave ou fruta da Nova Zelândia|2
+Dodô|Sumiu de Maurício no século 17|2
+Moa|Ave gigante extinta da Nova Zelândia|3
+Pinguim|De fraque no gelo e na geladeira|1
+Gaivota|Fernão Capelo era uma|2
+Albatroz|Ave que Baudelaire viu manca no convés|3
+Fragata|Navio e ave de papo vermelho|2
+Pelicano|Leva a rede no bico|1
+Garça|Pescadora elegante de pernas finas|1
+Socó|Garça atarracada, imóvel na beira do brejo|3
+Tuiuiú|Símbolo do Pantanal|2
+Jaburu|Outro nome do tuiuiú, e palácio do vice|2
+Íbis|Ave de Thot e pior time do mundo|2
+Flamingo|Fica rosa de tanto comer camarão|1
+Cisne|O patinho feio crescido|1
+Pato|Nada, anda e voa, tudo mais ou menos|1
+Ganso|Alarme que salvou Roma|2
+Marreco|Pato menor, sucesso em Brusque|2
+Galo|Despertador sem botão de soneca|1
+Peru|Ave de Natal com nome de país|1
+Pavão|Mil olhos na cauda|1
+Faisão|Ave de caça e banquete|2
+Codorna|Põe ovo pequeno e pintado|1
+Perdiz|Ave de campo que só voa em susto|2
+Inhambu|Ave do chão que pia no fim da tarde|3
+Macuco|Ave grande que dorme em galho alto|3
+Jacu|Ave do café caro, ou caipira|2
+Mutum|Terra de Miguilim e ave escura|3
+Araponga|Ferreiro da mata, ou espião|2
+Cegonha|Entregadora de bebês|1
+Grou|Ave de papel que se dobra mil vezes|3
+Corvo|Nunca mais, dizia o de Poe|2
+Gralha|Planta araucárias sem querer|2
+Pega|Ave ladra de Rossini|3
+Melro|Um dos Beatles o cantou na madrugada|3
+Rouxinol|Cantor noturno de Keats|2
+Cuco|Põe ovo no ninho alheio e dá as horas|1
+Andorinha|Uma só não faz verão|1
+Bacurau|Ave noturna, filme e último ônibus|2
+Anum|Ave preta que cata carrapato no pasto|3
+Saíra|Ave de sete cores|3
+Tiê|Sangue da Mata Atlântica|3
+Cobra|Vai fumar, no lema da FEB|1
+Víbora|Cobra venenosa ou língua ferina|1
+Jiboia|Engoliu um elefante e parecia chapéu|2
+Sucuri|Gigante dos rios que aperta sem picar|1
+Naja|Dança para a flauta que não ouve|1
+Cascavel|Chocalho no rabo e cidade no Paraná|1
+Jararaca|O veneno dela inspirou remédio de pressão|2
+Surucucu|Maior serpente peçonhenta das Américas|2
+Coral|Cobra colorida, recife ou coro|1
+Píton|Serpente que virou linguagem|2
+Lagarto|Toma sol para ligar o motor|1
+Calango|Lagartinho do sertão e do muro quente|2
+Teiú|Lagartão que rouba ovos no galinheiro|3
+Iguana|Lagarto que virou bicho de estimação|1
+Camaleão|Muda de cor mais por humor que por fuga|1
+Gecko|Anda no teto e vende seguro nos EUA|3
+Jacaré|Boca larga do Pantanal|1
+Crocodilo|Chora lágrimas falsas|1
+Jabuti|Tartaruga de terra firme que virou troféu|1
+Cágado|Sem acento, vira vexame|1
+Tartaruga|Venceu a lebre e mora na nota de dois|1
+Dragão|O de Komodo existe|1
+Sapo|Nunca lava o pé|1
+Rã|Salta e aparece no cardápio francês|1
+Perereca|Anfíbio com ventosas nos dedos|1
+Girino|Sapo antes das pernas|1
+Tritão|Salamandra aquática, filho de Poseidon|2
+Cobra-cega|Anfíbio sem pernas ou brincadeira de venda|2
+Tubarão|Troca de dentes a vida toda|1
+Raia|Prima achatada do tubarão, faixa da piscina|1
+Arraia|Peixe chato de ferrão, ou pipa|1
+Atum|Peixe veloz que acaba na lata|1
+Sardinha|Viaja apertada|1
+Bacalhau|Peixe que veio do frio para a Páscoa|1
+Salmão|Sobe o rio para se despedir|1
+Truta|Peixe de rio frio, parceiro na gíria|1
+Tilápia|Peixe africano dos açudes brasileiros|1
+Dourado|Rei do rio que salta na linha|2
+Pintado|Peixe de couro cheio de manchas|2
+Surubim|Bagre listrado e nobre|2
+Jaú|Bagre gigante com nome de cidade paulista|3
+Pacu|Peixe do Pantanal com dente de gente|2
+Piranha|Dentadura do rio|1
+Piaba|Peixinho que não sai do raso na ladeira|2
+Lambari|Peixe pequeno de anzol de criança|2
+Traíra|Peixe de dentes, amigo falso|1
+Tucunaré|Peixe brigão de olho pintado na cauda|2
+Pirarucu|Respira ar e pesa mais que você|2
+Tambaqui|Peixe que come fruta na mata alagada|2
+Bagre|Peixe de bigode e sem escamas|1
+Enguia|Migra até o mar dos Sargaços|2
+Poraquê|Dá choque de centenas de volts no Amazonas|2
+Moreia|Mora na toca e abre a boca|2
+Robalo|Peixe nobre do estuário|2
+Badejo|Peixe da moqueca capixaba|2
+Garoupa|Ilustra a nota de cem|1
+Pargo|Peixe vermelho de forno|3
+Linguado|Achatado, com os dois olhos num lado|1
+Baiacu|Infla quando se assusta|1
+Pescada|Peixe branco de filé, amarela ou branca|2
+Cavala|Peixe veloz de nome quase equino|2
+Xaréu|Peixe forte da puxada baiana|3
+Carpa|Peixe colorido do lago japonês|1
+Betta|Peixe brigão de aquário|2
+Rêmora|Pega carona no tubarão|2
+Lampreia|Vampiro sem mandíbula dos rios|3
+Celacanto|Dado por extinto, reapareceu em 1938|3
+Peixe-palhaço|Nemo procurado pelo pai|1
+Cavalo-marinho|Nele, o pai é que engravida|1
+Polvo|Três corações e oito braços|1
+Lula|Molusco de dez braços servido em anéis|1
+Sépia|Tinta do molusco que virou filtro de foto|2
+Náutilo|Concha espiral e submarino de Nemo|2
+Ostra|Fabrica joia quando se irrita|1
+Mexilhão|Paga quando o mar bate na rocha|2
+Vieira|Concha de Santiago e padre dos sermões|2
+Marisco|Fruto do mar grudado na pedra|1
+Caracol|Leva a casa nas costas|1
+Lesma|Caracol sem teto|1
+Caramujo|Molusco que vive sem pressa|1
+Concha|Casa abandonada na praia, talher de sopa|1
+Pérola|Irritação que virou joia|1
+Camarão|Dorme e a onda leva|1
+Lagosta|Crustáceo caro que muda de cor na panela|1
+Siri|Nada com o remo das patas, responde no iPhone|1
+Caranguejo|Anda de lado e não tem pescoço|1
+Craca|Carona incômoda no casco do navio|2
+Krill|Camarãozinho que sustenta baleias|2
+Água-viva|Queima sem ter fogo|1
+Medusa|Gelatina do mar com cabelo de serpentes|2
+Anêmona|Flor do mar que é bicho|2
+Esponja|Bicho sem cérebro, inclusive o Bob|1
+Estrela-do-mar|Perde um braço e faz outro|1
+Plâncton|Vive à deriva e alimenta o oceano|1
+Inseto|Seis pernas é o seu limite|1
+Abelha|Dança para dar o endereço da flor|1
+Jataí|Abelha pequena sem ferrão|2
+Mamangava|Abelhão que poliniza o maracujá|3
+Vespa|Pica e circula em Roma sobre duas rodas|1
+Marimbondo|Vespa brava de casa de papel|1
+Formiga|Leva cinquenta vezes o próprio peso|1
+Saúva|Ou o Brasil acaba com ela|2
+Tanajura|Saúva alada que vira farofa|2
+Içá|Tanajura frita em Silveiras|3
+Zangão|Macho sem ferrão da colmeia|1
+Rainha|Põe mil ovos por dia na colmeia|1
+Mosca|Caiu na sopa de Raul Seixas|1
+Mutuca|Mosca de picada doída|2
+Mosquito|Só a fêmea pica|1
+Pernilongo|Violinista da madrugada|1
+Borrachudo|Pica no litoral e coça uma semana|1
+Muriçoca|Zum-zum nordestino|1
+Barata|Fez G.H. encarar a própria existência|2
+Grilo|Consciência do Pinóquio|1
+Gafanhoto|Praga do Egito em nuvem|1
+Louva-a-deus|Reza antes de devorar o noivo|1
+Joaninha|Come pulgões vestida de bolinhas|1
+Besouro|Darwin guardou um na boca|2
+Escaravelho|Rola esterco e era sagrado no Egito|2
+Vagalume|Pisca-pisca que namora|1
+Libélula|Helicóptero dos lagos|1
+Borboleta|Prova com os pés|2
+Mariposa|Ronda a lâmpada|1
+Lagarta|Fumava narguilé no País das Maravilhas|2
+Larva|Infância do inseto|1
+Pupa|Mosca em obras|2
+Casulo|Quarto de hotel da mariposa|1
+Traça|Rói o livro sem ler|1
+Pulga|Salta alto e mora atrás da orelha|1
+Percevejo|Inseto fedido, ou tachinha|2
+Pulgão|Suga a planta e é ordenhado por formiga|2
+Centopeia|Nunca tem cem pernas exatas|1
+Lacraia|Centopeia de picada dolorida|2
+Aranha|Oito olhos e fio próprio|1
+Tarântula|Aranha peluda que inspirou dança|2
+Caranguejeira|Aranha enorme mais feia do que perigosa|1
+Viúva-negra|Come o marido e tem ampulheta no ventre|1
+Escorpião|Brilha sob luz ultravioleta|1
+Carrapato|Não larga do boi|1
+Minhoca|Ara a terra de graça|1
+Sanguessuga|Médico antigo a receitava|1
+Bicho-da-seda|Só come amora e fez uma rota famosa|1
+Bicho-pau|Finge que é graveto|1
+Colmeia|Cidade de hexágonos|1
+Enxame|Mudança das abelhas em bando|1
+Favo|Hexágono cheio de mel|1
+Mel|Não estraga nem na tumba do faraó|1
+Cera|Vela, prancha ou favo|1
+Própolis|Cola das abelhas para a garganta|2
+Teia|Armadilha de fio de seda|1
+Ninho|Casa de galhos sem financiamento|1
+Toca|Buraco do coelho|1
+Covil|Casa do lobo|2
+Alcateia|Coletivo de lobos|1
+Matilha|Coletivo de cães|1
+Cardume|Coletivo de peixes|1
+Manada|Coletivo de elefantes|1
+Boiada|Vai junto quando passa um boi|1
+Rebanho|Coletivo de ovelhas|1
+Revoada|Muitas aves, um só rumo|1
+Bando|Coletivo de aves ou de ladrões|1
+Presa|Quem é caçada, ou dente do javali|1
+Predador|Caça para viver, e vem do espaço no cinema|1
+Carnívoro|Dieta de leão|1
+Herbívoro|Dieta de vaca|1
+Onívoro|Come de tudo, como nós|1
+Garra|Unha de quem caça, raça de time|1
+Bico|Ferramenta da ave e serviço extra|1
+Pena|Voa com a ave e castiga o réu|1
+Pluma|Leve como samba em carro alegórico|1
+Asa|Condição para voar e para xícara|1
+Cauda|Longa na estatística e no piano|2
+Chifre|Queratina na testa|1
+Casco|Unha de cavalo, dorso de tartaruga|1
+Crina|Cabeleira do cavalo e do arco do violino|1
+Juba|Cabelo de leão|1
+Tromba|Nariz do elefante e aguaceiro|1
+Marfim|Dente que condenou elefantes|1
+Escama|Telha de peixe|1
+Guelra|Pulmão de peixe|1
+Barbatana|Só ela aparece no filme de Spielberg|1
+Ferrão|Arma de um só uso para a abelha|1
+Antena|Sensor do inseto e da TV velha|1
+Focinho|Nariz de bicho|1
+Pelagem|Casaco de fábrica|1
+Plumagem|Guarda-roupa da ave|1
+Cio|Tempo de namoro dos bichos|1
+Cria|Filhote, na lida do campo|1
+Filhote|Bebê de bicho|1
+Bezerro|Filho da vaca, de ouro na Bíblia|1
+Potro|Filho da égua|1
+Cordeiro|Filhote silencioso para Clarice|3
+Pinto|Filhote que sai do ovo com frio|1
+Ovo|Chegou antes da galinha, dizem os répteis|1
+Uivo|Conversa de lobo e poema de Ginsberg|1
+Ronrom|Motor de gato satisfeito|1
+Miado|Pedido de comida às cinco da manhã|1
+Latido|Campainha de quatro patas|1
+Rugido|Leva a voz do leão a oito quilômetros|1
+Mugido|Fala da vaca|1
+Relincho|Fala do cavalo|1
+Zurro|Fala do burro|1
+Pio|Som curto de pintinho|1
+Coaxar|Cantar como sapo|1
+Ipê|Fica sem folhas para exibir o amarelo|1
+Pau-brasil|Madeira que batizou o país|1
+Jacarandá|Deixa Pretória roxa em outubro|2
+Cedro|Árvore da bandeira do Líbano|1
+Mogno|Madeira nobre cobiçada na Amazônia|2
+Peroba|Madeira dos móveis e do óleo que os lustra|2
+Imbuia|Parente da canela que vira armário no Sul|3
+Angico|Árvore de casca que curte couro|3
+Aroeira|Dá a pimenta que não é pimenta|2
+Cajueiro|O de Natal parece um bosque|1
+Embaúba|Árvore da preguiça e das formigas|2
+Figueira|Árvore que Buda e Judas conheceram|2
+Seringueira|Chora borracha|1
+Castanheira|Torre amazônica protegida por lei|2
+Sumaúma|Rainha da floresta amazônica|3
+Araucária|Candelabro do Paraná|2
+Pinheiro|Árvore de dezembro|1
+Pinhão|Semente que a gralha enterra|1
+Carvalho|Árvore dos barris de vinho|1
+Oliveira|Árvore que Atena deu a Atenas|1
+Faia|Árvore europeia de casca lisa e cinza|3
+Olmo|Árvore de quem pede peras, em espanhol|3
+Bétula|Árvore de casca branca da Rússia|2
+Salgueiro|Chora na beira do lago e desfila no Rio|2
+Álamo|Árvore alta e forte no Texas|2
+Plátano|A folha dele parece a do Canadá|2
+Bordo|A folha dele é a bandeira canadense|2
+Freixo|Árvore do mundo dos vikings|3
+Tília|Árvore de chá calmante|2
+Eucalipto|Australiano que dá papel no Brasil|1
+Acácia|Árvore da sombra na savana|2
+Ébano|Madeira negra das teclas|1
+Teca|Madeira de barco vinda da Ásia|2
+Sândalo|Madeira indiana de incenso|2
+Bambu|Capim que cresce um metro num dia|1
+Palmeira|Onde canta o sabiá|1
+Coqueiro|Inclina-se para posar na praia|1
+Dendê|Palmeira do óleo do acarajé|1
+Buriti|Palmeira que indica água por perto|2
+Açaí|Palmeira que dá energia roxa|1
+Carnaúba|Palmeira que encera carro|2
+Babaçu|Palmeira das quebradeiras de coco|2
+Juçara|Palmeira do palmito que morre no corte|3
+Palmito|Miolo comestível da pupunha|1
+Umbu|Fruta da árvore sagrada do sertão|3
+Juazeiro|Fica verde na seca, cidade de Padre Cícero|2
+Xiquexique|Cacto de nome repetido|3
+Facheiro|Cacto alto da caatinga|3
+Palma|Cacto que alimenta o gado na seca|2
+Cacto|Guarda água atrás de espinhos|1
+Agave|Mãe da tequila e do sisal|2
+Sisal|Fibra da Bahia que vira corda|2
+Babosa|Planta gosmenta do cabelo e da queimadura|1
+Orquídea|Mora na árvore sem pagar aluguel|2
+Vitória-régia|Bandeja redonda dos igarapés|1
+Aguapé|Flutua no lago e cobre tudo|2
+Lótus|Nasce no lodo e sai limpa|2
+Nenúfar|Monet pintou centenas|2
+Rosa|Flor vaidosa do Pequeno Príncipe|1
+Cravo|Brigou com a rosa e derrubou ditadura|1
+Lírio|Flor que não fia nem tece|2
+Tulipa|Primeira bolha financeira|2
+Dália|Flor mexicana de muitas pétalas|2
+Violeta|Flor modesta e cor do arco-íris|1
+Margarida|Bem me quer, mal me quer|1
+Girassol|Van Gogh e o sol são fãs|1
+Hortênsia|Flor azul de Gramado|1
+Azaleia|Flor símbolo de São Paulo|2
+Camélia|Dama de Dumas e flor abolicionista|2
+Gardênia|Flor de Billie Holiday|3
+Jasmim|Flor que perfuma chá e Aladdin|1
+Lavanda|Roxa em Provença e no sabonete|1
+Papoula|Flor do sono, do pão e da guerra|2
+Íris|Van Gogh a pintou no hospício|2
+Narciso|Flor que se olha no lago|1
+Begônia|Flor de sombra dos vasos da avó|2
+Gerânio|Flor de sacada europeia|2
+Petúnia|Flor de vaso e tia do Harry Potter|2
+Antúrio|Flor de plástico que é de verdade|2
+Crisântemo|Flor do trono do Japão|2
+Copo-de-leite|Flor branca de Diego Rivera|2
+Gérbera|Margarida colorida de floricultura|2
+Lilás|Flor que virou cor|1
+Magnólia|Flor antiga, filme com chuva de sapos|2
+Hibisco|Flor do chá vermelho|2
+Primavera|Bougainville no Brasil, estação no mundo|1
+Alamanda|Trepadeira de flor amarela em funil|3
+Quaresmeira|Floresce roxa antes da Páscoa|2
+Manacá|Flor que muda de roxo para branco|3
+Flamboyant|Árvore de fogo que nasceu em Madagascar|2
+Paineira|Tronco espinhento e algodão no fruto|2
+Mulungu|Árvore de flor vermelha que acalma|3
+Copaíba|Árvore do óleo que cicatriza|2
+Andiroba|Óleo amazônico que afasta mosquito|3
+Guaraná|Semente que parece olho e tira o sono|1
+Cacau|Nasce no tronco e acaba em bombom|1
+Cupuaçu|Primo do cacau, perfumado e branco|2
+Caju|Fruto falso com castanha de verdade|1
+Pitanga|Frutinha que o queixoso chora, no plural|2
+Jabuticaba|Só dá no tronco e no Brasil|1
+Goiaba|Bicho dentro é brinde|1
+Manga|Fruta que não briga com leite|1
+Jaca|Trinta quilos pendurados no tronco|1
+Cajá|Fruta amarela e azeda do Nordeste|2
+Graviola|Prima grande da pinha, boa de suco|2
+Pinha|Fruta-do-conde, ou enfeite de Natal|2
+Ata|Fruta-do-conde no Ceará, registro na reunião|3
+Araçá|Goiabinha azeda do mato|2
+Jambo|Fruta que deixa tapete rosa no chão|2
+Ingá|Vagem de algodão doce|3
+Pequi|Morda com cuidado, tem espinho|2
+Mangaba|Fruta do cerrado que deu borracha|3
+Murici|Frutinha amarela, cada um cuide de si|3
+Bacuri|Fruta amazônica e criança|3
+Tamarindo|Azedo em fruta de vagem|1
+Figo|A vespa morre dentro dele|2
+Amora|Comida do bicho-da-seda|2
+Uva|Raposa diz que está verde|1
+Trigo|Capim que virou civilização|2
+Milho|Capim que os maias divinizaram|1
+Arroz|Capim que cresce alagado|1
+Centeio|Capim do pão preto e do apanhador|2
+Cevada|Capim que termina em cerveja|1
+Cana|Capim doce de Pernambuco|1
+Capim|Almoço do gado|1
+Grama|Plante, mas não pise|1
+Musgo|Forro de pedra úmida|1
+Samambaia|Planta sem flor pendurada na varanda|1
+Avenca|Samambaia delicada que teme vento|2
+Xaxim|Samambaia que virou vaso e quase sumiu|2
+Cavalinha|Planta mais antiga que os dinossauros|3
+Hera|Sobe em universidade e em parede|2
+Cipó|Transporte do Tarzan|1
+Trepadeira|Escala sem corda|1
+Liana|Cipó com nome de moça|2
+Erva|Daninha na horta, mate na cuia|1
+Joio|Separa-se do trigo|1
+Dioneia|Fecha a boca quando a mosca pousa|3
+Nepente|Jarra que afoga insetos|3
+Mandrágora|Raiz que grita ao ser arrancada|2
+Cicuta|Último gole de Sócrates|2
+Beladona|Veneno que dilatava pupilas de damas|2
+Urtiga|Queima sem fogo|1
+Coca|Folha dos Andes|1
+Tabaco|Folha que Nicot levou à França|2
+Mate|Folha da roda gaúcha|1
+Boldo|Folha amarga da ressaca|1
+Arruda|Ramo contra mau-olhado|1
+Alecrim|Dourado, nasceu no campo|1
+Hortelã|Refresca o hálito e o quibe|1
+Raiz|Bebe água no escuro|1
+Caule|Eixo da planta|1
+Tronco|Guarda a idade em anéis|1
+Galho|Problema pendurado na árvore|1
+Ramo|Galho fino, ou setor de negócio|1
+Folha|Cozinha com luz|2
+Flor|Isca colorida para abelha|1
+Fruto|O que a flor vira|1
+Semente|Uma floresta em miniatura|1
+Pétala|Parte da flor que decide o amor|1
+Sépala|Proteção verde do botão|2
+Estame|Parte masculina da flor|2
+Pistilo|Parte feminina da flor|2
+Néctar|Bebida dos deuses e das abelhas|1
+Pólen|Viaja nas pernas da abelha|1
+Seiva|Sangue de árvore|1
+Resina|Vira âmbar com paciência|2
+Âmbar|Mosquito preso em Jurassic Park|1
+Casca|Roupa da árvore|1
+Copa|Chapéu da árvore, torneio de futebol|1
+Espinho|Defesa da rosa|1
+Broto|Planta bebê, gíria da jovem guarda|1
+Muda|Planta nova que não fala|1
+Botão|Flor antes de abrir|1
+Bulbo|Tulipa enterrada, espera a primavera|2
+Tubérculo|Batata, para o botânico|1
+Rizoma|Gengibre, ou conceito de Deleuze|2
+Vagem|Estojo de feijão|1
+Bolota|Fruto do carvalho, joia do esquilo|2
+Poda|Tesoura no galho para a planta reagir|1
+Mata|A Atlântica perdeu quase tudo|1
+Bosque|Floresta de passeio|1
+Floresta|Chapeuzinho desobedeceu aqui|1
+Selva|Lugar de Mowgli|1
+Jângal|Floresta de Kipling|3
+Taiga|Floresta de coníferas da Sibéria|2
+Savana|Cerrado com leões|1
+Cerrado|Savana brasileira de raízes profundas|1
+Caatinga|Bioma que só existe no Brasil|1
+Pampa|Campo do gaúcho a cavalo|1
+Pantanal|Maior planície alagada do mundo|1
+Amazônia|Bioma com rios voadores|1
+Deserto|O do Atacama é o mais seco|1
+Oásis|Água no meio da areia, briga de irmãos|1
+Duna|Morro que o vento muda de lugar|1
+Pradaria|Onde a casa dos Ingalls ficava|2
+Campina|Grande na Paraíba, é relva aberta|2
+Várzea|Futebol na beira do rio que transborda|2
+Vereda|Caminho de buritis no grande sertão|2
+Capão|Ilha de mato no campo|3
+Brejo|Destino da vaca azarada|1
+Pântano|Lar de Shrek|1
+Charco|Poça grande onde o sapo mora|1
+Lodo|Onde o lótus nasce|1
+Lama|O Capibaribe a deu ao manguebeat|2
+Manguezal|Mata de raízes no ar|1
+Recife|Muro de coral, capital do frevo|1
+Atol|Anel de coral no oceano|2
+Abrolhos|Arquipélago das jubartes|2
+Noronha|Ilha dos golfinhos rotadores|1
+Rocha|Magmática, sedimentar ou metamórfica|1
+Pedra|No meio do caminho de Drummond|1
+Mineral|Reino das pedras, água na garrafa|1
+Granito|Rocha dura da bancada da cozinha|1
+Gnaisse|Rocha listrada do Corcovado|3
+Mármore|Calcário que passou por muita pressão|1
+Calcário|Rocha das cavernas e das conchas antigas|2
+Arenito|Rocha de areia de Vila Velha|2
+Areia|Quartzo miúdo na sunga|1
+Argila|Barro do oleiro|1
+Barro|Suja a bota e vira telha|1
+Ardósia|Pedra da lousa e do piso|2
+Xisto|Rocha que se abre em folhas|3
+Quartzito|Pedra de São Tomé das Letras|3
+Pedra-pomes|Rocha que boia e lixa calcanhar|1
+Ágata|Pedra em faixas, xará de Christie|2
+Ônix|Pedra preta de anel e Chevrolet|2
+Opala|Pedra leitosa e carro dos anos setenta|2
+Topázio|Pedra imperial de Ouro Preto|2
+Turmalina|Pedra que em Paraíba é azul-neon|2
+Esmeralda|Pedra verde que Fernão Dias não achou|1
+Turquesa|Pedra azul que os persas adoravam|2
+Jade|Pedra verde venerada na China|2
+Malaquita|Mineral verde de cobre|3
+Granada|Gema vermelha, cidade da Alhambra|2
+Gema|Pedra preciosa ou amarelo do ovo|1
+Cristal|Átomos em fila perfeita|2
+Pepita|Ouro que coube na peneira|1
+Jazida|Minério à espera de licença|2
+Seixo|Pedra que o rio alisou|2
+Cascalho|Pedrinhas do rio, dinheiro na gíria|2
+Húmus|Terra gorda feita por minhoca|2
+Solo|Terra do agrônomo, número do guitarrista|1
+Turfa|Carvão jovem do brejo|3
+Monte|Fuji ou Everest|1
+Montanha|Pariu um rato|1
+Serra|Do Mar, da Mantiqueira ou do marceneiro|1
+Morro|Elevação que o samba desceu|1
+Colina|Morro baixo e suave|1
+Chapada|Montanha de topo plano, como a Diamantina|1
+Cume|Fim da subida|1
+Pico|Ponto mais alto, como o da Neblina|1
+Vale|Entre dois morros corre um rio|1
+Cânion|O Itaimbezinho é um|2
+Planalto|Terreno elevado, palácio em Brasília|1
+Planície|Terreno sem altos nem baixos|1
+Falésia|Paredão na beira do mar|2
+Penhasco|Beira do abismo|1
+Abismo|Olha de volta, segundo Nietzsche|2
+Ravina|Sulco que a chuva cavou|2
+Voçoroca|Buraco que a erosão não para de abrir|3
+Erosão|Água e vento esculpindo sem pressa|1
+Caverna|Onde Platão viu sombras|1
+Gruta|Caverna de santo ou de Maquiné|1
+Lapa|Gruta, ou bairro boêmio carioca|2
+Dolina|Terreno que afundou sobre a caverna|3
+Estalagmite|Cresce do chão da caverna|1
+Vulcão|Montanha com dor de barriga|1
+Lava|Desce o vulcão, ou o que a máquina faz|1
+Caldeira|Cratera enorme de vulcão que afundou|2
+Fumarola|Suspiro quente do vulcão|3
+Etna|Empédocles teria se jogado nele|2
+Vesúvio|Vulcão que guardou Pompeia|1
+Krakatoa|Explosão ouvida a milhares de quilômetros|2
+Ilha|Nenhum homem é uma, dizia Donne|1
+Arquipélago|Reunião de ilhas|1
+Istmo|Panamá é um, cortado|2
+Península|Quase ilha, como a Ibérica|1
+Cabo|O da Boa Esperança já foi das Tormentas|1
+Baía|Guanabara é uma|1
+Golfo|Mar que entrou na terra|1
+Enseada|Curva do mar em Botafogo|2
+Praia|Mar, areia e mate gelado|1
+Costa|Litoral, ou parte de trás do corpo|1
+Litoral|Beira de mar que Minas não tem|1
+Mar|Morto, Vermelho ou Negro|1
+Oceano|Cobre setenta por cento do planeta|1
+Onda|O surfista espera a perfeita|1
+Maré|Sobe e desce por culpa da Lua|1
+Ressaca|Mar bravo, ou domingo bravo|1
+Marola|Onda que não assusta surfista|1
+Espuma|Fim da onda, começo do chope|1
+Tsunami|Onda de porto, em japonês|1
+Corrente|A do Golfo aquece a Europa|1
+Abissal|Onde o peixe leva a própria lanterna|2
+Pélago|Alto-mar, em palavra de poeta|3
+Sargaço|Alga que dá nome a um mar|2
+Maresia|Cheiro do mar que enferruja|1
+Rio|Nunca se entra duas vezes no mesmo|1
+Riacho|Rio menino|1
+Regato|Riozinho de poema antigo|2
+Córrego|Rio que a cidade escondeu sob o asfalto|2
+Igarapé|Riacho estreito da Amazônia|1
+Nascente|Onde o rio começa e o Sol aparece|1
+Foz|Fim do rio, cidade das Cataratas|1
+Leito|Cama do rio|1
+Margem|A terceira é de Guimarães Rosa|2
+Afluente|Rio que entrega suas águas a outro|1
+Meandro|Curva do rio preguiçoso|2
+Cachoeira|Água que resolveu pular|1
+Catarata|Iguaçu nos olhos|1
+Cascata|Queda-d'água, ou C do CSS|1
+Lago|Água doce parada|1
+Lagoa|Espelho da Pampulha|1
+Laguna|Lagoa com saída para o mar|2
+Açude|Água guardada do sertão|1
+Aquífero|O Guarani dorme sob oito estados|2
+Poço|Fundo onde às vezes se chega|1
+Fonte|Água que brota, ou Arial|1
+Pororoca|Onda que sobe o rio Amazonas|1
+Enchente|Rio fora da cama|1
+Cheia|Rio no máximo, fase da Lua|1
+Vazante|Quando o rio se recolhe|2
+Correnteza|Camarão que dorme conhece|1
+Amazonas|Maior rio do mundo em volume|1
+Negro|Rio escuro que passa por Manaus|1
+Solimões|Amazonas antes de encontrar o Negro|2
+Xingu|Rio do parque indígena|2
+Tapajós|Rio que encontra o Amazonas em Santarém|2
+Madeira|Maior afluente do Amazonas|2
+Araguaia|Rio da ilha do Bananal|2
+Paraná|Rio que move Itaipu|1
+Tietê|Rio que foge do mar|1
+Nilo|Rio que deu o Egito|1
+Clima|O que se espera, tempo é o que se tem|2
+Tempo|Assunto de elevador|1
+Chuva|Gene Kelly cantou embaixo dela|1
+Garoa|São Paulo era a terra dela|1
+Chuvisco|Garoa que mal molha|1
+Toró|Chuva de encher rua|1
+Temporal|Chuva brava com vento|1
+Tempestade|Depois dela vem a bonança|1
+Dilúvio|Noé levou a sério a previsão|1
+Raio|Dizem que não cai duas vezes no mesmo lugar|1
+Relâmpago|Luz antes do barulho|1
+Trovão|Som atrasado do raio|1
+Granizo|Gelo que amassa carro|1
+Neve|Raridade em São Joaquim|1
+Nevasca|Neve com vento|1
+Geada|Queima o café de madrugada|1
+Gelo|Água de mau humor|1
+Geleira|Rio que anda centímetros por dia|1
+Iceberg|Convidado do Titanic|1
+Orvalho|Gota da manhã na folha|1
+Sereno|Umidade da noite, tranquilo de dia|1
+Neblina|Esconde a serra e a pista|1
+Névoa|Neblina leve de Avalon|1
+Bruma|Névoa que também é seca|2
+Nuvem|Algodão no céu ou servidor alheio|1
+Cirro|Nuvem alta em fios|2
+Cúmulo|Nuvem de algodão, ou absurdo|2
+Nimbo|Nuvem escura que manda pegar o guarda-chuva|2
+Estrato|Nuvem em camada, sem ser de banco|2
+Arco-íris|Tem um pote de ouro no fim|1
+Vento|Levou tudo com Scarlett|1
+Brisa|Vento gentil da praia|1
+Alísio|Vento que trouxe as caravelas|2
+Rajada|Vento de repente|1
+Vendaval|Vento que derruba árvore|1
+Furacão|Tem nome próprio e olho|1
+Tufão|Furacão do Pacífico|1
+Ciclone|Gira e assusta Santa Catarina|1
+Tornado|Levou Dorothy|1
+Redemoinho|Saci viaja nele|1
+Seca|Vidas de Graciliano|1
+Estiagem|Falta de chuva na lavoura|1
+Verão|Cigarra canta, formiga trabalha|1
+Outono|Folhas no chão|1
+Inverno|Formiga colhe o que guardou|1
+Estação|Uma das quatro de Vivaldi|1
+Aurora|Nascer do dia|1
+Alvorada|Dia nascendo, palácio de Brasília|1
+Poente|Lado para onde o Sol se vai|1
+Ocaso|Sol em despedida|2
+Crepúsculo|Luz que resta, com vampiros|1
+Luar|O do sertão não tem igual|1
+Noite|Turno da coruja|1
+Dia|Uma volta da Terra|1
+Céu|Azul por causa de Rayleigh|1
+Sol|Quando nasce é para todos|1
+Lua|Cheia para o lobisomem|1
+Estrela|A de Belém guiou três reis|1
+Terra|Planeta que é quase todo água|1
+Ar|Mistura invisível que o vento leva|1
+Água|Mole em pedra dura|1
+Fogo|Limpa e renova o cerrado, com medida|2
+Queimada|Fumaça na mata, jogo na escola|1
+Cinza|Restou do fogo e da quarta-feira|1
+Bioma|A Mata Atlântica é um, o Cerrado é outro|1
+Fauna|Conjunto dos bichos de um lugar|1
+Flora|Deusa das flores e vegetação do lugar|1
+Biota|Fauna e flora somadas|2
+Nicho|Papel da espécie no ambiente e no mercado|2
+Habitat|Endereço natural da espécie|1
+Espécie|Darwin quis saber a origem dela|1
+Raça|Vira-lata não tem, e tem de sobra|2
+Endêmico|Só existe naquele lugar|2
+Nativo|Já morava aqui|1
+Exótico|Veio de fora, como o javali|1
+Extinto|Dodô, moa e tilacino|1
+Extinção|Fim da linha para o dodô|1
+Mamute|Elefante peludo da era do gelo|1
+Mastodonte|Parente do mamute, coisa enorme|2
+Dinossauro|Seu descendente está na sua canja|1
+Tiranossauro|Braços curtos, mordida longa|1
+Diplodoco|Dinossauro de pescoço e cauda sem fim|3
+Raptor|Dinossauro que abria portas no cinema|2
+Megatério|Preguiça do tamanho de elefante|3
+Gliptodonte|Tatu do tamanho de um fusca|3
+Biodiversidade|O Brasil é campeão mundial|1
+Ecossistema|Vida e ambiente em rede, ou startups|1
+Decompositor|Fungo que fecha o ciclo da mata|2
+Adubo|Comida de planta|1
+Esterco|Resíduo do curral que aduba a horta|1
+Guano|Fezes de aves que enriqueceram o Peru|2
+Compostagem|Casca de banana virando terra|1
+Reciclar|Dar outra vida à latinha|1
+Reserva|Área protegida, banco no futebol|1
+Parque|Itatiaia foi o primeiro nacional|1
+Ibama|Fiscal da mata (sigla)|1
+Desmatar|Transformar floresta em toco|1
+Garimpo|Suja o rio de mercúrio|1
+Efeito estufa|Cobertor de carbono do planeta|1
+Degelo|Primavera do rio, pesadelo do urso polar|1
+Predação|Relação que acaba em almoço|2
+Mutualismo|Relação em que os dois ganham|2
+Comensal|Convidado que não prejudica o hospedeiro|3
+Hospedeiro|Quem abriga o parasita sem cobrar diária|1
+Colônia|Formigas, corais ou perfume|2
+Metamorfose|Gregor Samsa e a lagarta conhecem|1
+Instinto|Sabe sem ter aprendido|1
+Bote|Ataque da cobra, barco pequeno|1
+Tocaia|Espera da onça e do jagunço|2
+Rastro|Pegada que o caçador segue|1
+Pegada|Marca na lama, ou de carbono|1
+Território|O cachorro demarca no poste|1
+Acasalar|Formar par na primavera|1
+Pastar|Comer capim, ou se dar mal|1
+Ruminar|Mastigar de novo, até as ideias|1
+Uivar|Falar com a lua|1
+Miar|Reclamar do pote vazio|1
+Latir|Avisar que o carteiro chegou|1
+Voar|Ícaro tentou|1
+Nadar|O pato faz sem aula|1
+Caçar|Procurar almoço com garras|1
+Migrar|Trocar de hemisfério no inverno|1
+Pousar|Fim do voo|1
+Rugir|Falar como leão|1
+Piar|Falar como pintinho|1
+Zumbir|Voar com som de abelha|1
+Chocar|Esquentar ovo ou escandalizar|1
+Brotar|Aparecer do chão|1
+Florir|Ipê faz sem folhas|1
+Murchar|Perder o viço por falta d'água|1
+Noturno|Hábito da coruja, peça de Chopin|1
+Diurno|Hábito do bem-te-vi|1
+Aquático|Vive no molhado|1
+Arisco|Bicho que foge ao menor gesto|1
+Manso|Boi que não assusta|1
+Bravio|Mar ou bicho sem doma|2
+Silvestre|Do mato, e corrida de fim de ano|1
+Selvagem|Sem coleira|1
+Fera|Bicho bravo, par da Bela|1
+Bicho|Animal ou jogo de contravenção|1
+Animal|O homem é um político, disse Aristóteles|1
+Mamífero|Tem pelo e tomou leite|1
+Ave|Tem pena e bota ovo|1
+Réptil|Sangue frio e escamas|1
+Anfíbio|Infância na água, vida em terra|1
+Peixe|Respira debaixo d'água sem cilindro|1
+Felino|Cai de pé|1
+Canino|Parente do lobo ou dente pontudo|1
+Bovino|Do gado|1
+Equino|Do cavalo|1
+Suíno|Do porco|1
+Ovino|Do carneiro|1
+Caprino|Da cabra|1
+Aquilino|Nariz de águia|2
+Primata|Ordem do mico e de quem lê esta dica|1
+Roedor|Dentes que nunca param de crescer|1
+Marsupial|Mãe com bolsa de série|1
+Cetáceo|Baleia ou golfinho|2
+Molusco|Corpo mole, às vezes com concha|1
+Crustáceo|Lagosta, craca e tatuzinho-de-jardim|1
+Aracnídeo|Oito pernas e nenhuma antena|1
+Invertebrado|Sem coluna, como a lula|1
+Gado|Rebanho de corte ou de leite|1
+Touro|Ferdinando preferia cheirar flores|1
+Égua|Mãe do potro, espanto no Ceará|1
+Jumento|Nosso irmão, cantou Luiz Gonzaga|1
+Burro|Híbrido teimoso, amigo do Shrek|1
+Pônei|Cavalo que não cresceu|1
+Corcel|Cavalo de poesia e Ford antigo|2
+Alazão|Cavalo de pelo avermelhado|2
+Baio|Cavalo de pelo amarelado e crina escura|3
+Carneiro|Representa Áries no zodíaco|1
+Galinha|Atravessou a rua e virou piada|1
+Poodle|Cão de penteado francês|1
+Beagle|Cão farejador de aeroporto|2
+Dálmata|Cão pintado que Cruella queria vestir|1
+Boxer|Cão de focinho curto, ou cueca|1
+Pug|Cão de cara amassada|1
+Husky|Cão de trenó|1
+Fila|Cão brasileiro, ou espera no banco|1
+Vira-lata|Caramelo é o mais famoso|1
+Persa|Gato de focinho achatado e tapete caro|1
+Siamês|Gato de olhos azuis|1
+Angorá|Gato, coelho e cabra de pelo longo|2
+Hamster|Corre na rodinha sem sair do lugar|1
+Chinchila|Roedor andino de pelo denso|2
+Porquinho|O da Índia veio dos Andes|1
+Mangusto|Encara a naja e vence|2
+Civeta|Come o café antes de você|3
+Ocelote|Outro nome da jaguatirica|3
+Jaguar|Onça que virou carro inglês|1
+Suçuarana|Onça de uma cor só|2
+Tapir|Outro nome da anta|2
+Caititu|Porco-do-mato de colar branco|3
+Queixada|Porco-do-mato que bate os dentes|3
+Mocó|Roedor das pedras da caatinga|3
+Ratão|Do banhado, lembra uma capivara pequena|3
+Uacari|Macaco amazônico de cara vermelha|3
+Zogue-zogue|Macaquinho de nome repetido|3
+Guariba|Bugio, no Nordeste|3
+Órix|Antílope de chifres longos e retos|3
+Gazela|Refeição veloz do guepardo|2
+Antílope|Família da gazela e do gnu|1
+Impala|Antílope saltador e Chevrolet|2
+Cudo|Antílope africano de chifres em espiral|3
+Camurça|Cabra dos Alpes e couro macio|2
+Íbex|Cabra selvagem que escala barragem|3
+Muflão|Avô selvagem da ovelha|3
+Narval|Unicórnio dos mares gelados|2
+Beluga|Baleia branca do caviar que não é dela|2
+Dugongo|Primo marinho do peixe-boi|3
+Wombat|Marsupial de fezes em cubos|3
+Diabo|O da Tasmânia gira no desenho|1
+Quokka|Marsupial que sorri na selfie|3
+Colibri|Beija-flor com sotaque caribenho|1
+Martim|Pescador de penas, par de Iracema|3
+Cacatua|Papagaio branco de topete|2
+Calopsita|Ave de topete e bochecha laranja|2
+Maritaca|Barulho verde no fim da tarde|2
+Maracanã|Ararinha que batizou estádio|2
+Trinca-ferro|Canto forte, bico mais ainda|3
+Azulão|Pássaro da canção de Jaime Ovalle|3
+Sanhaço|Pássaro azulado que ataca o mamão|3
+Cambacica|Rouba o néctar da garrafinha|3
+Corruíra|Passarinho marrom que mora no telhado|3
+Quero-quero|Dono do gramado em dia de jogo|1
+Biguá|Seca as asas abertas ao sol|3
+Colhereiro|Ave rosa de bico de talher|3
+Atobá|Mergulhador de Abrolhos|3
+Saracura|Ave do brejo que anuncia chuva|3
+Jaçanã|Anda sobre a vitória-régia|3
+Jacutinga|Ave rara que semeia o palmito|3
+Tangará|Dança em fila para a fêmea|3
+Mainá|Ave indiana que imita gente|3
+Estorninho|Nuvem que dança no céu europeu|3
+Tordo|Pássaro de Jogos Vorazes|2
+Milhafre|Ave de rapina dos Açores|3
+Esmerilhão|Menor falcão da Europa|3
+Tainha|Festa de inverno em Santa Catarina|2
+Merluza|Peixe branco de filé congelado|2
+Arenque|Peixe em conserva dos nórdicos|2
+Anchova|Salga a pizza e divide a mesa|1
+Namorado|Peixe comprometido no nome|2
+Cação|Tubarão na peixaria|2
+Marlim|Lutou com o velho de Hemingway|2
+Barracuda|Torpedo de dentes|2
+Acará|Peixe amazônico, bandeira nos aquários|3
+Matrinxã|Peixe amazônico de brasa|3
+Jundiá|Bagre dos rios do Sul|3
+Piau|Peixe de três pintas, quase estado|3

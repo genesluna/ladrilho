@@ -1,8 +1,9 @@
 import { useStore } from '../game/store.ts';
-import { LeaveButton, SoundControl, VoiceControl } from './Controls.tsx';
-import { Setup } from './Lobby.tsx';
+import { LeaveButton, AudioControl, VoiceControl } from './Controls.tsx';
+import { Invite, Setup } from './Lobby.tsx';
 import { clock } from './Play.tsx';
 import { Avatar } from './Players.tsx';
+import { RankingButton } from './Ranking.tsx';
 
 const s = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
@@ -15,7 +16,7 @@ export function Finish() {
     <section className="panel side-panel finish">
       <header className="panel-head">
         <h1>Mosaico completo</h1>
-        <SoundControl />
+        <AudioControl />
         <LeaveButton />
       </header>
       <div className="scroll">
@@ -26,14 +27,14 @@ export function Finish() {
               <Avatar p={p} />
               <div>
                 <b>{p.name}</b>
-                <small>{s(p.words, 'palavra', 'palavras')}, {s(p.assists, 'assistência', 'assistências')}, {s(p.misses, 'palpite furado', 'palpites furados')}</small>
+                <small>{[s(p.words, 'palavra', 'palavras'), p.assists && s(p.assists, 'assistência', 'assistências'), p.misses && s(p.misses, 'furo', 'furos')].filter(Boolean).join(', ')}</small>
                 <i className="bar" />
               </div>
               <output className="score">{p.score}</output>
             </li>
           ))}
         </ol>
-        <div className="row"><VoiceControl /></div>
+        <div className="row"><Invite /><VoiceControl /><RankingButton label="Ranking de todas as partidas" /></div>
         <Setup />
       </div>
     </section>

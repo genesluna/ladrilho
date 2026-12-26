@@ -1,9 +1,9 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { generate, sketch, type Entry, type Layout } from '../src/index.ts';
+import { clueSpot, generate, generateSoftly, sketch, type Entry, type Layout } from '../src/index.ts';
 
 const dir = new URL('../../../apps/server/words/', import.meta.url);
-const all: Entry[] = readdirSync(dir).flatMap((f) =>
+const all: Entry[] = readdirSync(dir).filter((f) => f.endsWith('.txt')).flatMap((f) =>
   readFileSync(new URL(f, dir), 'utf8').split(/\r?\n/).filter((l) => l.includes('|') && !l.startsWith('#')).map((l) => {
     const [answer, clue] = l.split('|');
     return { answer, clue, theme: f.replace('.txt', ''), grid: answer.normalize('NFD').replace(/[^A-Za-z]/g, '').toUpperCase() };
@@ -23,8 +23,9 @@ function seeded(seed: number) {
 function audit(g: Layout) {
   const letters = new Map<string, string>();
   const owners = new Map<string, number[]>();
-  const clues = new Map<string, string[]>();
-  g.words.forEach(({ entry, dir, row, col }, id) => {
+  const exits = new Map<string, string[]>();
+  g.words.forEach((p, id) => {
+    const { entry, dir, row, col } = p;
     const [dr, dc] = dir === 'D' ? [1, 0] : [0, 1];
     [...entry.grid].forEach((c, k) => {
       const [r, q] = [row + dr * k, col + dc * k];
@@ -33,14 +34,16 @@ function audit(g: Layout) {
       letters.set(`${r},${q}`, c);
       owners.set(`${r},${q}`, [...(owners.get(`${r},${q}`) ?? []), id]);
     });
-    expect(Math.min(row - dr, col - dc), `${entry.grid} sem casa de dica`).toBeGreaterThanOrEqual(0);
-    const at = `${row - dr},${col - dc}`;
-    clues.set(at, [...(clues.get(at) ?? []), dir]);
+    const clue = clueSpot(p);
+    expect(Math.min(clue.row, clue.col), `${entry.grid} sem casa de dica`).toBeGreaterThanOrEqual(0);
+    const at = `${clue.row},${clue.col}`;
+    exits.set(at, [...(exits.get(at) ?? []), clue.row === row ? 'direita' : 'baixo']);
   });
-  for (const [at, dirs] of clues) {
+  for (const [at, list] of exits) {
     expect(letters.has(at), `dica sobre letra em ${at}`).toBe(false);
-    expect(new Set(dirs).size, `duas dicas no mesmo sentido em ${at}`).toBe(dirs.length);
+    expect(new Set(list).size, `duas dicas na mesma saída em ${at}`).toBe(list.length);
   }
+  expect(letters.size + exits.size, 'há casa que não é letra nem dica').toBe(g.w * g.h);
   expect(new Set(g.words.map((p) => p.entry.grid)).size, 'palavra repetida').toBe(g.words.length);
 
   const known = new Set(g.words.map((p) => `${p.dir} ${p.row},${p.col} ${p.entry.grid}`));
@@ -64,41 +67,34 @@ function audit(g: Layout) {
 const themes = ['mistura', ...new Set(all.map((e) => e.theme).filter((t) => t !== 'curtas'))];
 const pick = (theme: string) => {
   const main = all.filter((e) => (theme === 'mistura' ? e.theme !== 'curtas' : e.theme === theme));
-  return { main, filler: all.filter((e) => !main.includes(e) && e.grid.length <= 6) };
+  return { main, filler: all.filter((e) => !main.includes(e)) };
 };
+const own = (g: Layout, theme: string) => g.words.filter((p) => p.entry.theme === theme).length / g.words.length;
 
 describe('motor de diretas', () => {
   for (const theme of themes)
-    for (const [w, h] of [[10, 8], [13, 10], [16, 12]])
-      it(`${theme} ${w}x${h}: válida, conectada e densa`, () => {
-        for (let seed = 1; seed <= 3; seed++) {
-          const g = generate(pick(theme), { w, h, attempts: 6, refine: 60 }, seeded(seed));
-          expect(g.w).toBeLessThanOrEqual(w);
-          expect(g.h).toBeLessThanOrEqual(h);
+    for (const [w, h] of [[11, 15], [11, 7]])
+      it(`${theme} ${w}x${h}: retângulo cheio, válido e conectado`, () => {
+        for (let seed = 1; seed <= 2; seed++) {
+          const g = generate(pick(theme), { w, h }, seeded(seed));
+          expect([g.w, g.h]).toEqual([w, h]);
           audit(g);
-          expect(g.density, `semente ${seed}`).toBeGreaterThan(0.7);
+          if (theme !== 'mistura') expect(own(g, theme), 'poucas palavras do tema').toBeGreaterThan(0.25);
         }
       });
 
-  it('é determinístico para a mesma semente', () => {
-    const run = () => sketch(generate(pick('qa'), { w: 12, h: 9, attempts: 4, refine: 30 }, seeded(42)));
-    expect(run()).toEqual(run());
+  it('aceita outros formatos', () => {
+    for (const [w, h] of [[7, 7], [8, 6], [13, 9], [9, 13]]) audit(generate(pick('mistura'), { w, h }, seeded(3)));
   });
 
-  it('o refinamento nunca piora a grade', () => {
-    for (let seed = 1; seed <= 4; seed++) {
-      const raw = generate(pick('mistura'), { w: 13, h: 10, attempts: 4, refine: 0 }, seeded(seed));
-      const fine = generate(pick('mistura'), { w: 13, h: 10, attempts: 4, refine: 120 }, seeded(seed));
-      expect(fine.density).toBeGreaterThanOrEqual(raw.density - 0.02);
-    }
-  });
-
-  it('usa bastante palavra do tema', () => {
-    const g = generate(pick('dev'), { w: 16, h: 12 }, seeded(5));
-    expect(g.words.filter((p) => p.entry.theme === 'dev').length).toBeGreaterThanOrEqual(8);
+  it('é determinístico para a mesma semente, e a versão que cede a vez dá o mesmo resultado', async () => {
+    const deal = pick('qa');
+    const one = sketch(generate(deal, { w: 11, h: 7 }, seeded(42)));
+    expect(sketch(generate(deal, { w: 11, h: 7 }, seeded(42)))).toEqual(one);
+    expect(sketch(await generateSoftly(deal, { w: 11, h: 7 }, seeded(42)))).toEqual(one);
   });
 
   it('avisa quando não há palavras que caibam', () => {
-    expect(() => generate({ main: [], filler: [] }, { w: 10, h: 8 })).toThrow();
+    expect(() => generate({ main: [], filler: [] }, { w: 11, h: 7 })).toThrow();
   });
 });

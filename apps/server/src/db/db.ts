@@ -53,6 +53,10 @@ const MIGRATIONS = [
      misses integer not null
    );
    create index match_topics_theme on match_topics (theme, who);`,
+  `alter table match_players add column avatar integer not null default 0;
+   alter table matches rename column size to pages;`,
+  `alter table words add column level smallint not null default 2;
+   alter table matches add column level smallint not null default 2;`,
 ];
 
 export async function migrate(db: Db) {

@@ -4,6 +4,7 @@ import { VoiceNotice } from './ui/Controls.tsx';
 import { Finish } from './ui/Finish.tsx';
 import { Home, profile } from './ui/Home.tsx';
 import { Lobby } from './ui/Lobby.tsx';
+import type { Look } from './ui/Look.tsx';
 import { Play } from './ui/Play.tsx';
 import { Stage } from './ui/Stage.tsx';
 
@@ -11,7 +12,7 @@ const Scene = lazy(() => import('./scene/Scene.tsx'));
 const wideQuery = matchMedia('(min-width: 1080px) and (min-height: 560px)');
 
 export function App() {
-  const [glaze, setGlaze] = useState(profile.color);
+  const [look, setLook] = useState<Look>({ color: profile.color, avatar: profile.avatar });
   const [wide, setWide] = useState(wideQuery.matches);
   const seated = useStore((s) => !!s.code);
   const phase = useStore((s) => s.phase);
@@ -32,7 +33,7 @@ export function App() {
 
   return (
     <>
-      <Suspense fallback={null}><Scene glaze={glaze} /></Suspense>
+      <Suspense fallback={null}><Scene glaze={look.color} avatar={look.avatar} /></Suspense>
       <div id="labels" aria-hidden="true" />
       <div className="ui">
         {seated && phase === 'playing' && hasGame ? (
@@ -40,7 +41,7 @@ export function App() {
         ) : (
           <main className="split">
             <Stage />
-            {!seated ? <Home glaze={glaze} setGlaze={setGlaze} /> : phase === 'finished' && hasGame ? <Finish /> : <Lobby />}
+            {!seated ? <Home look={look} setLook={setLook} /> : phase === 'finished' && hasGame ? <Finish /> : <Lobby />}
           </main>
         )}
         <div className="banners">

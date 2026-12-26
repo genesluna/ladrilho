@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host",
     "build": "tsc -p . && vite build",
-    "check": "tsc -p ."
+    "check": "tsc -p .",
+    "test": "vitest run"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^6.0.0",
@@ -26,6 +27,7 @@
     "@types/three": "^0.188.0",
     "@vitejs/plugin-react": "^6.4.0",
     "typescript": "^7.1.2",
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }
