@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch --clear-screen=false src/main.ts",
-    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --target=node22 --packages=external --alias:@ladrilho/shared=../../packages/shared/src/index.ts --alias:@ladrilho/engine=../../packages/engine/src/index.ts --outfile=dist/main.js",
+    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --target=node26 --packages=external --alias:@ladrilho/shared=../../packages/shared/src/index.ts --alias:@ladrilho/engine=../../packages/engine/src/index.ts --outfile=dist/main.js",
     "check": "tsc -p .",
     "test": "vitest run --testTimeout=30000",
     "coverage": "vitest run --coverage --coverage.reporter=lcov --coverage.include=src/** --testTimeout=30000",
@@ -28,7 +28,7 @@
     "@electric-sql/pglite": "^0.6.4",
     "@ladrilho/engine": "workspace:^",
     "@ladrilho/shared": "workspace:^",
-    "@types/node": "22",
+    "@types/node": "26",
     "@types/pg": "^8.23.1",
     "@types/ws": "^8.18.2",
     "@vitest/coverage-v8": "^5.1.2",

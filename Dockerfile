@@ -2,9 +2,10 @@
 
 # As etapas de construção rodam na arquitetura de quem constrói: o resultado é só
 # JavaScript, então serve para arm64 e amd64 sem compilar sob emulação.
-FROM --platform=$BUILDPLATFORM node:22-alpine AS base
+FROM --platform=$BUILDPLATFORM node:26-alpine AS base
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0 CI=true
-RUN corepack enable
+# O Node não traz mais o corepack. A versão do pnpm continua vindo do packageManager.
+RUN npm install -g corepack@0.37.0 && corepack enable
 WORKDIR /app
 # Só os manifestos: mudar código não refaz a instalação.
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
@@ -30,7 +31,7 @@ RUN --mount=type=cache,id=pnpm,target=/pnpm-store \
     pnpm install --prod --frozen-lockfile --ignore-scripts --store-dir /pnpm-store \
       --filter "@ladrilho/server"
 
-FROM node:22-alpine
+FROM node:26-alpine
 # O Nest se despede reenviando o sinal a si mesmo, e o kernel ignora isso no PID 1: o tini ocupa esse lugar.
 RUN apk add --no-cache tini
 ENV NODE_ENV=production PORT=3001 WEB_DIST=/app/apps/web/dist WORDS_DIR=/app/apps/server/words
