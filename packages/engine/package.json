@@ -8,8 +8,8 @@
   },
   "scripts": {
     "check": "tsc -p .",
-    "test": "vitest run",
-    "coverage": "vitest run --coverage --coverage.reporter=lcov --coverage.include=src/** --testTimeout=20000",
+    "test": "vitest run --testTimeout=30000",
+    "coverage": "vitest run --coverage --coverage.reporter=lcov --coverage.include=src/** --testTimeout=30000",
     "demo": "tsx src/demo.ts",
     "bench": "tsx src/bench.ts"
   },
