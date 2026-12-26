@@ -5,7 +5,7 @@ export type VoiceState = 'off' | 'on' | 'muted';
 export type PageKind = 'inteira' | 'dividida';
 export type Phase = 'lobby' | 'playing' | 'finished';
 
-export const MAX_PLAYERS = 8;
+export const MAX_PLAYERS = 12;
 export const NAME_MAX = 16;
 export const CHAT_MAX = 240;
 
@@ -19,6 +19,10 @@ export const GLAZES = [
   { name: 'Anil', hex: '#3a5bc7' },
   { name: 'Rosa', hex: '#cc4f85' },
   { name: 'Ardósia', hex: '#56636f' },
+  { name: 'Céu', hex: '#2b95d6' },
+  { name: 'Uva', hex: '#5b2fa8' },
+  { name: 'Cereja', hex: '#a3122f' },
+  { name: 'Carvão', hex: '#2a2d36' },
 ] as const;
 
 /** Os bichos que cada pessoa pode ser. O índice trafega na rede e dá nome à figura em `avatars/`: só acrescente ao fim. */
@@ -95,6 +99,45 @@ export function tidyThemes(ids: readonly unknown[]): ThemeId[] {
 export function themeLabel(ids: readonly ThemeId[]): string {
   const names = ids.map((id) => THEMES.find((t) => t.id === id)?.name ?? id);
   return names.length > 2 ? `${names[0]} e mais ${names.length - 1}` : names.join(' e ');
+}
+
+export interface Scenery {
+  id: string;
+  name: string;
+  /** Temas que levam a ele no automático. */
+  themes: readonly ThemeId[];
+}
+/** Cenários da mesa. O primeiro é o padrão: fica com os temas que nenhum outro pediu e com os empates. */
+export const SCENERIES = [
+  { id: 'madeira', name: 'Madeira', themes: [] },
+  { id: 'praia', name: 'Praia', themes: ['geografia', 'natureza'] },
+  { id: 'boteco', name: 'Boteco', themes: ['brasil', 'cozinha', 'esportes'] },
+  { id: 'revista', name: 'Revista', themes: ['palavras'] },
+  { id: 'biblioteca', name: 'Biblioteca', themes: ['filosofia', 'historiabr', 'historia', 'literatura'] },
+  { id: 'atelie', name: 'Ateliê', themes: ['arte', 'design', 'gestao'] },
+  { id: 'laboratorio', name: 'Laboratório', themes: ['ciencia', 'dev', 'qa'] },
+  { id: 'palco', name: 'Palco', themes: ['musica', 'cinema'] },
+] as const satisfies readonly Scenery[];
+export type SceneryId = (typeof SCENERIES)[number]['id'];
+/** A escolha da mesa: um cenário ou deixar que os temas decidam. */
+export type SceneryPick = SceneryId | 'auto';
+
+export function isSceneryPick(v: unknown): v is SceneryPick {
+  return v === 'auto' || SCENERIES.some((s) => s.id === v);
+}
+
+/** No automático vale o sorteio da mesa, entre os cenários que mais combinam com os temas. */
+export function sceneryOf(pick: SceneryPick, themes: readonly ThemeId[], draw: number): SceneryId {
+  if (pick !== 'auto') return pick;
+  const fit = fitting(SCENERIES, themes);
+  return fit[draw % fit.length].id;
+}
+
+/** Os cenários com mais temas marcados. Se nenhum tema tem cenário, como na Mistura, servem todos. */
+export function fitting<T extends Scenery>(list: readonly T[], themes: readonly ThemeId[]): T[] {
+  const votes = list.map((s) => themes.filter((t) => s.themes.includes(t)).length);
+  const most = Math.max(...votes);
+  return list.filter((_, i) => votes[i] === most);
 }
 
 export interface WordView {
@@ -205,6 +248,11 @@ export interface RoomView {
   themes: ThemeId[];
   pages: PageKind[];
   level: Level;
+  scenery: SceneryPick;
+  /** Número sorteado pelo servidor: no automático, decide o cenário da mesa. */
+  draw: number;
+  /** Se a partida dá letras reveladas. */
+  allowHints: boolean;
   players: Player[];
   chat: ChatMsg[];
   game: GameView | null;
@@ -224,7 +272,8 @@ export type ClientMsg =
   | { t: 'leave' }
   /** Trocar de bicho ou de cor, fora da partida. */
   | { t: 'look'; color: number; avatar: number }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level }
+  /** Sem `scenery` ou `allowHints`, eles ficam como estão. */
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick; allowHints?: boolean }
   | { t: 'start' }
   | { t: 'lobby' }
   | { t: 'cursor'; cell: number; dir: Dir }
@@ -242,7 +291,7 @@ export type ServerMsg =
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level }
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; draw: number; allowHints: boolean }
   | { t: 'dealing'; on: boolean }
   | { t: 'game'; game: GameView }
   /** A página atual fechou: a mesma partida, com a próxima página aberta. */

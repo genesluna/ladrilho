@@ -29,7 +29,7 @@ Baco|Deus do vinho pintado por Caravaggio|1
 Pigmalião|Escultor que se apaixonou pela estátua|2
 Galateia|Estátua que ganhou vida|3
 Tarsila|Pintou o Abaporu|1
-Abaporu|Pé enorme de Tarsila|1
+Abaporu|Pé enorme de Tarsila|2
 Anita|Malfatti que irritou Lobato|2
 Portinari|Pintou Guerra e Paz para a ONU|1
 Volpi|Pintor das bandeirinhas|2
@@ -100,7 +100,7 @@ Van Eyck|Pintou o casal Arnolfini|3
 Giotto|Afrescou a capela em Pádua|3
 Rafael|Reuniu filósofos na Escola de Atenas|2
 Leonardo|Escrevia ao contrário e pintou La Gioconda|1
-Gioconda|Outro nome da Mona Lisa|1
+Gioconda|Outro nome da Mona Lisa|2
 Mona|Lisa do Louvre|1
 Lisa|Sorri no Louvre, ou toca sax em Springfield|1
 Louvre|Museu com pirâmide na porta|1
@@ -157,7 +157,7 @@ Tríptico|Pintura em três painéis|1
 Retrato|Pose para a eternidade|1
 Selfie|Autorretrato com braço esticado|1
 Paisagem|Gênero em que Constable só via campo|1
-Marinha|Pintura de mar e barcos|2
+Marinha|Tela de ondas e veleiros, ou força naval|2
 Nu|Modelo sem figurino|1
 Esboço|Rascunho do pintor|1
 Croqui|Desenho rápido de moda ou arquitetura|1
@@ -205,7 +205,7 @@ Fantoche|Boneco de luva|1
 Marionete|Vive presa por fios|1
 Mamulengo|Boneco popular de Pernambuco|2
 Kabuki|Teatro japonês de maquiagem forte|2
-Nô|Teatro japonês de máscara e silêncio|2
+Nô|Teatro japonês de máscara e gestos lentos|2
 Monólogo|Conversa de um ator só|1
 Aparte|Fala que só a plateia ouve|2
 Deixa|Sinal para o ator entrar|2
@@ -245,7 +245,7 @@ Haroldo|Tigre de Calvin|2
 Garfield|Odeia segunda e ama lasanha|1
 Popeye|Marinheiro movido a espinafre|1
 Batman|Órfão rico que virou morcego|1
-Robin|Ajudante de Batman ou de Sherwood|1
+Robin|Parceiro de Batman, ou arqueiro de Sherwood|1
 Coringa|Carta sem naipe, vilão sem juízo|1
 Gotham|Cidade que chama morcego no céu|1
 Superman|Repórter que se esconde atrás dos óculos|1
@@ -292,7 +292,7 @@ Murakami|Takashi das flores sorridentes|3
 Ai Weiwei|Espalhou sementes de porcelana na Tate|3
 Hirst|Pôs um tubarão no formol|2
 Tubarão|Está no formol por ordem de Damien Hirst|2
-Cama|Obra desarrumada de Tracey Emin|3
+Cama|Van Gogh pintou a do seu quarto em Arles|2
 Koons|Faz cachorros de balão em aço|2
 Kapoor|Autor do feijão espelhado de Chicago|3
 Feijão|Apelido da escultura espelhada de Chicago|2
@@ -330,7 +330,7 @@ Fluxus|Movimento de Nam June Paik e de Yoko|3
 Yoko|Deixou o público cortar sua roupa|3
 Paik|Nam June, pioneiro da videoarte|3
 Morandi|Passou a vida pintando garrafas|3
-Garrafa|Modelo preferido de Morandi|3
+Garrafa|Embalagem de refrigerante que Warhol pintou|2
 Modigliani|Alongou pescoços como ninguém|2
 Pescoço|Parte do corpo esticada por Modigliani|2
 De Chirico|Pintou praças vazias e metafísicas|3
@@ -421,7 +421,7 @@ Siqueiros|Muralista que atacou a casa de Trótski|3
 Orozco|Mexicano do homem em chamas|3
 Posada|Gravou a caveira Catrina|3
 Catrina|Caveira elegante do México|1
-Muralismo|Arte mexicana do tamanho da parede|1
+Muralismo|Arte mexicana do tamanho da parede|2
 Mural|Pintura que mora na parede|1
 Casa Azul|Lar de Frida em Coyoacán|2
 Coluna|Partida, é autorretrato de Frida|2
@@ -466,7 +466,7 @@ Nery|Ismael, modernista das figuras duplas|3
 Pancetti|Marujo que virou pintor do mar|3
 Goeldi|Oswaldo das xilogravuras sombrias|3
 Samico|Gravador dos mitos nordestinos|3
-Vitalino|Mestre dos bonecos de Caruaru|1
+Vitalino|Mestre dos bonecos de Caruaru|2
 Barro|Matéria-prima de Vitalino|1
 Caruaru|Terra dos bonecos de Vitalino|2
 Brennand|Ceramista da oficina-museu no Recife|3
@@ -692,7 +692,7 @@ Modelo|Posa horas sem se mexer|1
 Pose|Trabalho de quem fica parado|1
 Olímpia|Nua de Manet que encara o público|2
 Almoço|Piquenique escandaloso de Manet|2
-Ninfeia|Flor aquática de Monet|1
+Ninfeia|Flor aquática de Monet|2
 Giverny|Vila do jardim de Monet|2
 Ponte|A (?) japonesa fica no jardim de Monet|2
 Sol|Nascente que batizou o impressionismo|2
@@ -731,7 +731,7 @@ Aranha|Mamãe gigante de Louise Bourgeois|2
 Giacometti|Esculpiu gente fina como palito|2
 Arp|Hans ou Jean, dadaísta|3
 Tzara|Tirava poemas do chapéu|3
-Cabaré|O Voltaire foi berço do Dadá|2
+Cabaré|O (?) Voltaire foi berço do Dadá|2
 Dadá|Movimento com nome de balbucio|2
 Höch|Hannah das fotomontagens|3
 O'Keeffe|Georgia das flores enormes|2
@@ -949,8 +949,8 @@ Teatro|Casa em que o terceiro sinal cala todos|1
 Ator|Vive de ser outro|1
 Atriz|Montenegro, por profissão|1
 Peça|Obra de palco ou de carro|1
-Fala|O que o ator decora|1
-Texto|Decorado antes da estreia|1
+Fala|Cada frase que o ator diz em cena|1
+Texto|O dramaturgo escreve, o elenco decora|1
 Estreia|Noite de frio na barriga|1
 Ensaio|Repetição antes do aplauso|1
 Elenco|Time do diretor|1
@@ -1101,7 +1101,7 @@ Haddock|Capitão dos xingamentos em Tintim|2
 Panoramix|Druida da poção mágica|2
 Druida|Cozinha a poção de Asterix|1
 Gaulês|Asterix por nascimento|1
-Menir|Pedra que Obelix carrega|1
+Menir|Pedra que Obelix carrega|2
 Smurf|Azul e do tamanho de três maçãs|1
 Lucky|Luke que saca mais rápido que a sombra|2
 Mandrake|Mágico de cartola dos quadrinhos|2
@@ -1138,7 +1138,7 @@ Belmonte|Pai do Juca Pato|3
 Banca|Vende gibi e jornal|1
 Otaku|Fã de mangá|1
 Tezuka|Pai do Astro Boy|2
-Akira|Moto vermelha em Neo-Tóquio|2
+Akira|Mangá da moto vermelha em Neo-Tóquio|2
 Luffy|Pirata de borracha|2
 Sailor|Moon de uniforme|1
 Cosplay|Vestir-se de personagem|1

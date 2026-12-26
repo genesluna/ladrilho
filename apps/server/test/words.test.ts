@@ -86,17 +86,44 @@ describe('palavras no Postgres', () => {
     await rested();
   });
 
+  it('entre as que já saíram, volta antes a que saiu há mais tempo', async () => {
+    // Numa noite de várias rodadas, o dia não separa quem saiu há uma de quem saiu há dez: a fila de saída separa.
+    const count = new Map<string, number>();
+    for (const e of Object.values(files).flat()) count.set(e.grid, (count.get(e.grid) ?? 0) + 1);
+    // Com uma dica só e o mesmo nível, a preferência das duas parte do mesmo ponto.
+    const [old, recent] = files.palavras.filter((e) => e.grid.length === 9 && e.level === 2 && count.get(e.grid) === 1);
+    const between = files.palavras.filter((e) => e.grid.length < 9).slice(0, 500);
+    const fit = async (word: Entry) => {
+      const { main, filler } = await words.deal(['palavras']);
+      return [...main, ...filler].find((e) => e.grid === word.grid)!.fit!;
+    };
+    const rest = await fit(old);
+    expect(await fit(recent)).toBe(rest);
+    await words.touch([old]);
+    await words.touch(between);
+    await words.touch([recent]);
+    // O relógio do banco de teste anda de milissegundo em milissegundo: sem afastar as saídas, duas seguidas empatam.
+    await db.query(`update words set last_used_at = now() - interval '2 hours' where grid = $1`, [old.grid]);
+    await db.query(`update words set last_used_at = now() - interval '1 hour' where grid = any($1)`, [between.map((e) => e.grid)]);
+    const [far, near] = [await fit(old), await fit(recent)];
+    expect(far).toBeLessThan(rest);
+    expect(rest - far).toBeLessThan((rest - near) * 0.9);
+    await rested();
+  });
+
   it('palavra que volta traz outra dica, até esgotar todas', async () => {
     const own: Entry[] = ['Primeira dica', 'Segunda dica', 'Terceira dica'].map((clue) => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme: 'curtas', level: 2 }));
     await words.seed({ curtas: [...files.curtas, ...own] });
-    const seen = new Set<string>();
-    for (let k = 0; k < own.length; k++) {
+    const seen: string[] = [];
+    // Duas voltas: na segunda, as dicas saem na mesma ordem, da mais antiga para a mais recente.
+    for (let k = 0; k < own.length * 2; k++) {
       const all = (await words.deal(['mistura'])).filler.filter((e) => e.grid === 'ZZZ');
       expect(all).toHaveLength(1);
-      seen.add(all[0].clue);
+      seen.push(all[0].clue);
       await words.touch(all);
     }
-    expect(seen.size).toBe(own.length);
+    expect(new Set(seen.slice(0, own.length)).size).toBe(own.length);
+    expect(seen.slice(own.length)).toEqual(seen.slice(0, own.length));
     await words.seed(files);
     await rested();
   });

@@ -1,4 +1,4 @@
-import { ANIMALS, GLAZES, NAME_MAX, type Invitation } from '@ladrilho/shared';
+import { ANIMALS, GLAZES, MAX_PLAYERS, NAME_MAX, type Invitation } from '@ladrilho/shared';
 import { useEffect, useState } from 'react';
 import { join, resume } from '../game/net.ts';
 import { seatLeft, type Seat } from '../game/seat.ts';
@@ -63,7 +63,7 @@ function Invite({ code, table }: { code: string; table: Invitation | null | unde
   if (table === null) return <h1>Esta mesa já fechou <small>Peça um convite novo ou abra a sua.</small></h1>;
   const here = table?.players ?? [];
   const state = !table ? 'Você foi convidado para jogar'
-    : table.full ? 'Os oito lugares estão ocupados'
+    : table.full ? `Os ${MAX_PLAYERS} lugares estão ocupados`
     : !here.length ? 'Ninguém na mesa agora'
     : `${names(here.map((p) => p.name))} ${here.length > 1 ? 'estão' : 'está'} ${table.phase === 'playing' ? 'jogando; dá para entrar no meio' : 'à sua espera'}`;
   return (

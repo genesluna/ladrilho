@@ -53,7 +53,7 @@ export function clueSpot({ dir, row, col }: Pick<Placement, 'dir' | 'row' | 'col
 
 /** Árvore de prefixos em vetores planos. O nó 0 quer dizer "nenhuma sequência aberta"; o 1 é a raiz. */
 interface Lexicon {
-  words: { entry: Entry; main: boolean; value: number }[];
+  words: { entry: Entry; value: number; weight: number }[];
   child: Int32Array;
   mask: Int32Array;
   depth: Uint8Array;
@@ -70,6 +70,12 @@ const ROOT = 1;
 /** Quanto uma palavra do tema vale a mais, na nota e na folga. Calibrado com `bench`. */
 const THEME_BONUS = 9;
 const THEME_WEIGHT = 30;
+/** Quanto custa uma palavra de duas letras. Com 3, uma grade em pé levava até 17 delas; com 16, umas 4, que é o que a borda exige. */
+const TINY_COST = 16;
+/** Quanto custa uma palavra de três letras. Com 0.8, cada resposta curta nova no banco tirava lugar das maiores: a rodada de dev foi de 23 para 29 delas. Com 4, volta a 23 e fecha como antes. */
+const SHORT_COST = 4;
+/** Em quantos pontos de nota negativa a palavra perde quase dois terços da atração. */
+const FADE = 6;
 /** Filhas de cada grade que seguem adiante. Com mais que isso, uma só família toma o feixe e todas morrem juntas. */
 const KIDS = 2;
 
@@ -81,8 +87,13 @@ function lexicon(deal: Deal, span: number, rnd: () => number): Lexicon {
       const n = entry.grid.length;
       if (n < 2 || n > span || seen.has(entry.grid)) continue;
       seen.add(entry.grid);
+      // As de duas letras são argamassa: nem do tema valem mais, e só entram quando a grade não fecha sem elas.
+      const themed = main && n > 2;
+      const fit = entry.fit ?? 0;
       // Palavra longa e do tema vale mais; o sorteio faz cada partida puxar para um lado.
-      words.push({ entry, main, value: Math.min(n, 9) * 0.9 - (n === 2 ? 3 : n === 3 ? 0.8 : 0) + (main ? THEME_BONUS + n * 0.25 : 0) + (entry.fit ?? 0) + rnd() * 3 });
+      const value = Math.min(n, 9) * 0.9 - (n === 2 ? TINY_COST : n === 3 ? SHORT_COST : 0) + (themed ? THEME_BONUS + n * 0.25 : 0) + fit + rnd() * 3;
+      // A nota só chega quando a palavra fecha. Sem isto, a que está em baixa ainda atrairia a busca pelo começo.
+      words.push({ entry, value, weight: (themed ? THEME_WEIGHT : 1) * Math.exp(Math.min(0, fit) / FADE) });
     }
   const size = words.reduce((s, x) => s + x.entry.grid.length, 2);
   const child = new Int32Array(size * 26);
@@ -111,7 +122,7 @@ function lexicon(deal: Deal, span: number, rnd: () => number): Lexicon {
   for (let n = nodes - 1; n >= ROOT; n--) {
     if (end[n] >= 0) {
       least[n] = 0;
-      for (let k = 0; k < cols; k++) room[n * cols + k] += words[end[n]].main ? THEME_WEIGHT : 1;
+      for (let k = 0; k < cols; k++) room[n * cols + k] += words[end[n]].weight;
     }
     for (let c = 0; c < 26; c++) {
       const m = child[n * 26 + c];

@@ -10,6 +10,17 @@
     "build": "pnpm --filter @ladrilho/web build && pnpm --filter @ladrilho/server build",
     "start": "node apps/server/dist/main.js",
     "check": "pnpm -r check",
-    "test": "pnpm -r test"
+    "test": "pnpm -r test",
+    "test:qg": "node --test \".github/quality-gate/*.test.mjs\"",
+    "coverage": "pnpm -r coverage",
+    "qg": "bash scripts/qg.sh all",
+    "qg:coverage": "bash scripts/qg.sh coverage",
+    "qg:smells": "bash scripts/qg.sh smells",
+    "qg:duplication": "bash scripts/qg.sh duplication",
+    "qg:security": "bash scripts/qg.sh security"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0"
   }
 }

@@ -52,7 +52,7 @@ Dinâmica|Vai do pianíssimo ao fortíssimo|2
 Adágio|Andamento calmo, ou provérbio|2
 Allegro|Rápido e contente, em italiano|2
 Andante|Ritmo de caminhada, ou cavaleiro errante|2
-Presto|Rapidíssimo, ou deixo de imprestável|2
+Presto|Rapidíssimo, ou sirvo para alguma coisa|2
 Largo|Andamento bem lento, ou praça|2
 Vivace|Andamento cheio de vida, em italiano|2
 Lento|Andamento de quem não tem deploy hoje|1
@@ -193,7 +193,7 @@ Stradivarius|Violino que custa uma mansão|1
 Amati|Família de luthiers, antes de Stradivari|3
 Cremona|Cidade italiana dos grandes violinos|3
 Clarinete|Abre a Rhapsody in Blue com um lamento|2
-Clarone|Irmão grave do clarinete|3
+Clarone|Madeira grave que parece sax, mas é preta|3
 Trompete|Inflava as bochechas de Dizzy Gillespie|2
 Trombone|Metal que estica e encolhe para mudar de nota|1
 Flautim|Miúdo e o mais agudo das madeiras|2
@@ -236,7 +236,7 @@ Chocalho|Instrumento de bebê e de sambista|1
 Vuvuzela|Trilha irritante da Copa de 2010|1
 Berrante|Chifre que chama a boiada|1
 Corneta|Acorda o quartel|1
-Clarim|Toque agudo de alvorada|2
+Clarim|Metal agudo que toca a alvorada|2
 Trombeta|Derrubou os muros de Jericó|1
 Kazoo|Tubinho que se toca cantarolando|3
 Kalimba|Lâminas tocadas com os polegares|2
@@ -252,7 +252,7 @@ Mellotron|Teclado de fitas em Strawberry Fields|3
 Hammond|Órgão elétrico do rock e do gospel|3
 Fender|Marca da Stratocaster|2
 Gibson|Marca da Les Paul|2
-Marshall|Amplificador que o rock empilha|3
+Marshall|Amplificador que o rock empilha|2
 Steinway|Piano que o concertista exige|3
 Gaiteiro|Escocês de saia ou gaúcho de bombacha|2
 Pianista|Tem oitenta e oito chances de errar|2
@@ -349,20 +349,20 @@ Bloco|De Carnaval, ou de concreto|1
 Folia|Carnaval ou Reis, com música|1
 
 # Brasil: gente, canções e discos
-Asa|A Branca bateu e virou clássico de Gonzaga|1
-Assum|O Preto, cego para cantar melhor no baião|2
+Asa|A (?) Branca bateu e virou clássico de Gonzaga|1
+Assum|O (?) Preto, cego para cantar melhor no baião|2
 Juazeiro|Árvore e baião de Luiz Gonzaga|3
 Sabiá|Ave de Tom e Chico, vaiada em festival|2
 Wave|Onda de Jobim, em inglês|2
 Corcovado|Morro que Tom via da janela|2
 Ipanema|Por onde passa a garota mais cantada|1
 Garota|A (?) de Ipanema tinha nome: Helô|1
-Saudade|Uma bossa de 1958 mandou que ela chegasse|2
+Saudade|Uma bossa de 1958 disse que dela já chega|2
 Desafinado|Defesa bossa-novista de quem erra o tom|1
 Luiza|Valsa de Tom com nome de moça e um Z|2
 Lígia|Canção em que Tom nega tudo, e se entrega|3
 Águas|Em março, viraram dueto de Tom e Elis|1
-Matita|Pererê, no disco de Tom Jobim|3
+Matita|Perê, no disco de Tom Jobim|3
 Dindi|Canção de Jobim com jeito de apelido|3
 Triste|Bossa de Tom sobre a vida na solidão|3
 Pato|Ave que João Gilberto pôs a cantar|2
@@ -383,7 +383,7 @@ Pedreiro|Pedro, o que espera o trem em Chico|2
 Guri|Orgulho da mãe na canção de Chico|2
 Francis|Hime, parceiro de Chico em Trocando em Miúdos|3
 Sampa|Declaração de amor na Ipiranga com a São João|1
-Cajuína|Bebida que Caetano ofereceu a Torquato|3
+Cajuína|Bebida que o pai de Torquato serviu a Caetano|3
 Leãozinho|Caetano o fez pequeno e carinhoso|1
 Terra|Planeta que Caetano viu numa cela, em foto|2
 Alegria|Veio em dobro no título de Caetano|2
@@ -407,14 +407,14 @@ Bárbaros|Doces, eram Gal, Gil, Caetano e Bethânia|2
 Ben|Jorge antes de virar Jor|2
 Mahal|Taj em Jorge Ben e na Índia|1
 Fusca|Carro de Jorge Ben em País Tropical|2
-Teresa|Nega de Jorge Ben|3
+Teresa|Cristina, sambista carioca ou imperatriz|2
 Tábua|De Esmeralda, no disco de Jorge Ben|3
 Alquimista|Está chegando, avisa Jorge Ben|2
 Gita|Raul foi buscar o título na Índia|3
 Maluco|Beleza, para Raul|1
 Mosca|Pousou na sopa de Raul|1
 Ouro|De tolo, na estreia solo de Raul|2
-Metrô|Raul tomou o da linha 743|3
+Metrô|Raul tomou o da linha 743|2
 Cowboy|Raul fez um fora da lei|2
 Paulo|Coelho letrista, antes dos best-sellers|1
 Ovelha|Negra na família de Rita Lee|1
@@ -440,7 +440,7 @@ Oceano|Djavan o descobriu num deserto|2
 Açaí|Fruta que Djavan pôs em canção|2
 Lilás|Cor de um disco de Djavan|3
 Lulu|Santos de Como uma Onda|2
-Santos|Lulu que fez do sinal um samba-rock|2
+Santos|Lulu de Tempos Modernos, ou time de Pelé|2
 Onda|Zen-surfismo de Lulu Santos e Nelson Motta|1
 Kid|Abelha, ou Vinil|2
 Abelha|Kid de Paula Toller|2
@@ -456,8 +456,8 @@ Lobão|Autor de Me Chama|2
 Marina|Lima de Fullgás|2
 Fullgás|Disco de Marina Lima a todo vapor|3
 Astronauta|De mármore, na versão gaúcha de Starman|3
-Camisa|De Vênus, banda baiana de Marcelo Nova|3
-Vital|Comprou moto e largou tudo nos Paralamas|3
+Camisa|De Vênus, banda baiana de Marcelo Nova|2
+Vital|Comprou moto e largou tudo nos Paralamas|2
 Óculos|Sofrem com eles os Paralamas|2
 Alagados|Trenchtown e Maré no mesmo refrão|3
 Lanterna|Dos Afogados, nos Paralamas|2
@@ -467,7 +467,7 @@ Comida|Os Titãs avisaram que só ela não basta|2
 Epitáfio|Titãs lamentam o que não fizeram|2
 Flores|Título dos Titãs que cabe num vaso|2
 Nando|Reis que saiu dos Titãs|2
-Relicário|Guarda relíquias e um sucesso de Nando Reis|2
+Relicário|Cofre de santo e sucesso de Nando Reis|2
 Eduardo|Conheceu Mônica na Legião|1
 Índios|Fecha o disco Dois, da Legião, entre aspas|2
 Dado|Guitarrista da Legião, ou peça de tabuleiro|1
@@ -556,11 +556,11 @@ Edu|Lobo de Ponteio|3
 Lobo|Edu do Arrastão, ou vilão de Prokofiev|2
 Arrastão|Pesca que fez Elis vencer um festival|3
 Ponteio|Toque de viola que venceu em 1967|3
-Vandré|Caminhou sem falar das flores|3
+Vandré|Caminhou e, sim, falou das flores|3
 Disparada|Dividiu com A Banda o festival de 1966|3
 Festival|Fábrica de clássicos e vaias dos anos 60|1
 Jair|Rodrigues, a voz de Disparada|2
-Jairzinho|Filho cantor de Jair Rodrigues|2
+Jairzinho|Furacão da Copa de 70, ou voz do Balão Mágico|2
 Fino|Da bossa, programa de Elis e Jair|3
 Ney|Voz aguda de penas e maquiagem|2
 Matogrosso|Ney dos Secos & Molhados|2
@@ -662,10 +662,10 @@ Jude|Consolado por Paul em sete minutos|2
 Lucy|No céu com diamantes, ou fóssil famoso|2
 Pepper|Sargento dos corações solitários|2
 Epstein|Brian, empresário dos Beatles|3
-Liverpool|Porto dos Beatles e time de Salah|1
+Liverpool|Porto dos Beatles e time de camisa vermelha|1
 Cavern|Porão inglês onde os Beatles suaram|3
 Richards|Keith dos riffs dos Stones|3
-Keith|Richards, ou Moon do The Who|3
+Keith|Richards, ou Moon do The Who|2
 Mick|Jagger, para os íntimos|2
 Angie|Balada dos Stones com nome de mulher|3
 Page|Jimmy da guitarra de dois braços|3
@@ -712,7 +712,7 @@ Who|Banda de Pete Townshend, quem em inglês|2
 Tommy|Ópera-rock do rapaz do pinball|3
 Lola|Personagem dos Kinks que surpreende|3
 Baez|Joan de Diamonds and Rust|3
-Joan|Baez, Jett ou Miró em catalão|3
+Joan|Baez, Jett ou Miró em catalão|2
 Cohen|Leonard de Hallelujah|2
 Cash|Johnny que cantou na prisão, dinheiro vivo|2
 Dolly|Parton, ou ovelha clonada|1
@@ -732,7 +732,7 @@ Chuck|Berry, do passo de pato|2
 Berry|Pai do rock que inventou Johnny B. Goode|2
 Ray|Charles, Hit the Road Jack|2
 Otis|Redding, ou marca de elevador|3
-Marvin|Gaye de What's Going On|3
+Marvin|Gaye de What's Going On|2
 Stevie|Wonder, Nicks ou Ray Vaughan|2
 Wonder|Stevie das teclas de Superstition|2
 Etta|James de At Last|3
@@ -757,7 +757,7 @@ Sarah|Vaughan, a divina do jazz|3
 Diana|Ross das Supremes, ou Krall do piano|2
 Norah|Jones, filha de Ravi Shankar|3
 Django|Reinhardt, cigano do jazz de dedos feridos|3
-Cole|Porter de Night and Day, ou Nat King|3
+Cole|Porter de Night and Day, ou Nat King|2
 Porter|Cole dos musicais da Broadway|3
 Gershwin|Pôs jazz na sala de concerto, em azul|3
 Summertime|Canção de ninar de Porgy and Bess|2
@@ -838,15 +838,15 @@ Boulez|Regente e vanguardista francês|3
 Bartók|Húngaro que gravava canções de aldeia|3
 Sibelius|Finlandês de um concerto para violino gelado|3
 Finlândia|Poema sinfônico de Sibelius, e seu país|2
-Smetana|Fez o rio Moldávia virar música|3
-Moldávia|Rio de Smetana, ou país vizinho da Romênia|2
+Smetana|Fez o rio Moldava virar música|3
+Moldávia|País espremido entre Romênia e Ucrânia|2
 Mussorgsky|Autor dos Quadros de uma Exposição|3
 Rimsky|Korsakov do besouro|3
 Besouro|Voa a toda velocidade em Rimsky-Korsakov|2
 Sherazade|Mil e uma noites em suíte sinfônica|2
 Prokofiev|Autor de Pedro e o Lobo|3
 Rachmaninoff|Mãos enormes e concertos à altura|3
-Sabre|Dança frenética de Khachaturian|3
+Sabre|Arma da dança frenética de Khachaturian|3
 Falla|Manuel do Amor Brujo|3
 Aranjuez|Palácio do concerto de Joaquín Rodrigo|3
 Tárrega|Violonista que inspirou o toque da Nokia|3
@@ -878,7 +878,7 @@ Karajan|Regia de olhos fechados em Berlim|3
 Dudamel|Regente venezuelano formado no El Sistema|3
 Argerich|Martha, furacão argentino do piano|3
 Gould|Glenn que cantarolava sobre Bach|3
-Goldberg|Insone das variações de Bach|3
+Goldberg|Cravista do conde insone, em Bach|3
 Horowitz|Vladimir do piano, voltou a Moscou em 1986|3
 Casals|Violoncelo que redescobriu as suítes de Bach|3
 Caruso|Tenor napolitano dos primeiros discos|2
@@ -916,7 +916,7 @@ Wotan|Deus caolho do Anel de Wagner|3
 Parsifal|Última ópera de Wagner|3
 Lohengrin|Cavaleiro que chega puxado por um cisne|3
 Fidelio|Única ópera de Beethoven|3
-Salomé|Dança dos sete véus em Richard Strauss|2
+Salomé|Dança com sete véus em Richard Strauss|2
 Véu|Salomé dançou com sete|1
 Porgy|Par de Bess|3
 Bess|Amada de Porgy em Gershwin|3
@@ -930,7 +930,7 @@ Farinelli|Castrato que cantava para um rei triste|3
 Mezzo|Voz entre soprano e contralto|2
 Bravo|Grito de quem gostou da ópera, ou furioso|1
 Fosso|Onde a orquestra se esconde na ópera|1
-Balcão|Lugar mais barato, e mais alto, da ópera|2
+Balcão|Andar de cima no teatro, ou tampo do bar|2
 Camarote|Assento nobre do teatro ou cabine do navio|1
 Verismo|Ópera de gente comum e faca na mão|3
 
@@ -952,7 +952,7 @@ Single|Música que sai sozinha, solteira em inglês|1
 Álbum|Guarda fotos, figurinhas ou canções|1
 Capa|Rosto do disco, ou de super-herói|1
 Encarte|Trazia as letras, em letra miúda|2
-Lado|O B guardava as canções esquisitas|1
+Lado|O (?) B guardava as canções esquisitas|1
 Agulha|Costura, ou lê o sulco do vinil|1
 Sulco|Trilho da agulha no vinil|2
 Vitrola|Móvel que tocava discos na casa da avó|1
@@ -1028,7 +1028,7 @@ Eletrola|Aparelho de discos de antigamente|2
 Radiola|Nome maranhense da parede de som do reggae|3
 DJ|Toca o que os outros gravaram (sigla)|1
 MC|Mestre de cerimônias do baile (sigla)|1
-Scratch|DJ que arranha o disco de propósito|2
+Scratch|Arranhão de propósito do DJ no vinil|2
 Duo|Simon & Garfunkel, em número|1
 Banquinho|Assento da bossa, ao lado do violão|1
 Virada|Passeio do baterista pelos tambores|2
@@ -1036,7 +1036,7 @@ Contratempo|Imprevisto, ou acento fora da batida forte|2
 Levada|Jeito de tocar o ritmo|2
 Nota só|Samba de uma, em Tom e Newton Mendonça|1
 Contraponto|Melodias independentes que conversam|2
-Fuga|Forma musical em que um tema persegue outro|2
+Fuga|Forma musical em que as vozes se perseguem|2
 Síncope|Acento fora do lugar no samba, ou desmaio|2
 Noturno|Peça que Chopin não reservava à madrugada|2
 Bolero|Quinze minutos de crescendo de Ravel|1
@@ -1113,7 +1113,7 @@ Banjo|Cordas do bluegrass|2
 Baixo|Ninguém nota até ele parar|2
 Cuíca|Tambor que chora no samba|1
 Surdo|Tambor grave, coração da bateria|1
-Agogô|Duas campânulas de metal|1
+Agogô|Duas campânulas de metal|2
 Berimbau|Arco que comanda a roda|1
 Pandeiro|Jackson o levava no nome|1
 Tamborim|Pequeno da bateria, tocado com baqueta|1
@@ -1130,7 +1130,7 @@ Gongo|Bate no fim do round|1
 Sino|Quasímodo ficou surdo com ele|1
 Teclado|Digita acordes ou e-mails|1
 Moog|Sintetizador com nome do inventor|3
-Bateria|Neil Peart cercava-se dela|1
+Bateria|Neil Peart cercava-se dela|2
 Arco|Fricciona o violino, ou curva da ponte|1
 Batuta|Varinha sem magia do maestro|1
 Maestro|O único músico que não faz som|1
@@ -1145,7 +1145,7 @@ Ritmo|O coração tem um|1
 Melodia|O que se assobia da canção|1
 Harmonia|Quesito de escola de samba|2
 Acorde|Três notas juntas, ou ordem de despertador|1
-Escala|Subir de dó a dó|1
+Escala|Sete notas em fila, ou parada do voo|1
 Nota|Musical, fiscal ou de prova|1
 Clave|Desenho no começo da pauta|1
 Pauta|Cinco linhas para notas, uma para reunião|1
@@ -1207,7 +1207,7 @@ Lô|Borges do Clube da Esquina|2
 Travessia|Canção que lançou Milton Nascimento|1
 Alcione|Marrom do samba|1
 Cartola|Sambista de As Rosas não Falam|1
-Adoniran|Perdeu o Trem das Onze|1
+Adoniran|Não podia perder o Trem das Onze|1
 Pixinguinha|Autor de Carinhoso|1
 Carinhoso|Choro em que o coração bate feliz|1
 Gonzaga|Rei do Baião|1

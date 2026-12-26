@@ -1,6 +1,9 @@
+<img width="1917" height="956" alt="image" src="https://github.com/user-attachments/assets/cee5d1b4-cf8b-43c5-9f37-48f056322b8a" />
+
+
 # Ladrilho
 
-Cruzadas diretas, no padrão das revistas brasileiras, para resolver em grupo: até 8 pessoas na mesma
+Cruzadas diretas, no padrão das revistas brasileiras, para resolver em grupo: até 12 pessoas na mesma
 mesa, com voz e chat. Quem abre a mesa escolhe a dificuldade, os temas e as páginas da rodada e manda o convite. As páginas
 abrem uma por vez: a próxima só chega quando a atual está completa. Todo
 mundo escreve a lápis na mesma grade, e ninguém sabe se acertou até a mesa pedir a conferência.
@@ -94,12 +97,25 @@ Se usa o perfil `https`, inclua `--profile https` nos dois comandos.
 
 ### Deploy automático
 
-Cada mudança na `main` passa pelos testes e vai para <https://ladrilho.genesluna.dev>, pelo
-[workflow](.github/workflows/ci.yml) e pelo [job do Nomad](deploy/nomad.hcl). A versão nova só assume quando
-responde em `/health`; se não responder, a atual continua. A troca encerra as partidas em andamento.
+O trabalho se junta na `dev`, o branch padrão, que passa pelos testes sem publicar nada. Cada PR entra nela por *squash*,
+e o título do PR vira o do commit. O caminho até o ar tem dois passos:
+
+1. **PR da `dev` para a `main`**, que só aceita *merge commit*. Ainda não publica: o
+   [Release Please](https://github.com/googleapis/release-please) abre, ou atualiza, um PR com a próxima versão e a lista
+   do que mudou, montada pelos [títulos dos commits](AGENTS.md#commits).
+2. **PR do Release Please.** Juntá-lo atualiza o `CHANGELOG.md`, cria a versão no GitHub e faz o deploy.
+
+Mudança que não gera versão, como `docs` ou `chore`, espera a próxima. Para publicar sem versão nova, rode o workflow
+*CI* pela aba *Actions*, no branch `main`.
+
+O deploy passa pelos testes e vai para <https://ladrilho.genesluna.dev>, pelo [workflow](.github/workflows/ci.yml) e pelo
+[job do Nomad](deploy/nomad.hcl). A versão nova só assume quando responde em `/health`; se não responder, a atual
+continua. A troca encerra as partidas em andamento.
 
 Durante a troca, as duas versões usam o mesmo banco por alguns segundos, e a antiga continua com ele se a nova
 falhar. Por isso, uma migração só acrescenta: apagar ou renomear fica para um deploy seguinte.
+
+O Release Please depende de *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests*.
 
 ### Backup do Postgres
 

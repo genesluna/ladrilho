@@ -1,0 +1,44 @@
+name: Título do PR
+
+# O PR entra na dev por squash: o título vira o commit que o Release Please lê. Fora do formato, a
+# mudança some da lista de novidades sem aviso. É um workflow à parte porque editar o título não deve
+# rodar os testes de novo.
+
+on:
+  pull_request:
+    branches: [dev]
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: titulo-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  titulo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # A base, não o PR: senão uma mudança na regra julgaria o título do próprio PR que a fez. Só o PR
+      # que traz a regra encontra a base sem ela.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.base_ref }}
+          persist-credentials: false
+      - id: base
+        run: test -f commitlint.config.js && echo "regra=true" >> "$GITHUB_OUTPUT" || echo "regra=false" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.base.outputs.regra != 'true'
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - run: pnpm install --frozen-lockfile --filter ladrilho --ignore-scripts
+      - name: O título segue o Conventional Commits
+        env:
+          TITULO: ${{ github.event.pull_request.title }}
+        run: printf '%s\n' "$TITULO" | pnpm exec commitlint --verbose

@@ -84,7 +84,7 @@ Martelo|Instrumento de filosofar de Nietzsche|2
 Dinamite|Nietzsche dizia ser isso, não um homem|3
 Zaratustra|Desceu da montanha para anunciar|2
 Camelo|Vira leão, e depois criança|3
-Leão|Diz "eu quero" em Zaratustra|3
+Leão|Em Nietzsche, o camelo se transforma nele|3
 Criança|Última metamorfose do espírito|3
 Águia|Animal de Zaratustra, com a serpente|3
 Bigode|Marca facial de Nietzsche|1
@@ -95,7 +95,7 @@ Poodle|Cachorro de Schopenhauer|3
 Pêndulo|Oscila da dor ao tédio, em Schopenhauer|2
 Tédio|O outro lado da dor, em Schopenhauer|2
 Vontade|Força cega do mundo de Schopenhauer|2
-Espinho|Dilema do porco que tem frio|3
+Espinho|Impede o porco de Schopenhauer de se aquecer|3
 Porco|O espinho dele criou um dilema|2
 Descartes|Duvidou de tudo, menos de que duvidava|1
 Cogito|Latim que garante a existência|2
@@ -118,8 +118,8 @@ Sive|O "ou" entre Deus e a natureza|3
 Ética|A (?) de Espinosa tem teoremas|2
 Leibniz|Vivia no melhor dos mundos possíveis|2
 Mônada|Unidade sem janelas de Leibniz|3
-Janela|A mônada não tem|3
-Relógio|Dois sincronizados explicam corpo e alma|3
+Janela|As mônadas de Leibniz não têm nenhuma|3
+Relógio|Kant era tão pontual que acertavam um por ele|2
 Harmonia|Preestabelecida, em Leibniz|3
 Teodiceia|Defende Deus diante do mal|3
 Cândido|Otimista que Voltaire maltratou|2
@@ -189,11 +189,11 @@ Epoché|Suspende o juízo e põe o mundo entre aspas|3
 Parênteses|Husserl põe o mundo entre eles|3
 Heidegger|Perguntou pelo ser na Floresta Negra|2
 Dasein|Ser-aí, em alemão|3
-Cabana|Heidegger pensava numa, em Todtnauberg|3
+Cabana|Refúgio de Heidegger na Floresta Negra|3
 Sartre|Recusou o Nobel e a má-fé|1
 Nada|Par do Ser no calhamaço de Sartre|2
 Náusea|Romance de Sartre com raiz de castanheiro|2
-Garçom|Sartre o viu bancar ser o que é|3
+Garçom|Em Sartre, exemplo de má-fé no café|3
 Café|Escritório parisiense do existencialismo|2
 Inferno|São os outros, em Sartre|1
 Outros|São o inferno, na peça de Sartre|1
@@ -215,7 +215,7 @@ Foucault|Vigiou o vigiar e o punir|2
 Punir|Par de vigiar em Foucault|2
 Vigiar|Com punir, título de Foucault|2
 Panóptico|Prisão ideal de Bentham, sem canto cego|2
-Prisão|Nascimento contado por Foucault|2
+Prisão|Teve o nascimento contado por Foucault|2
 Presídio|Projeto arquitetônico de Bentham|2
 Bentham|Fez a conta da felicidade e virou múmia|3
 Mill|John Stuart do ensaio Sobre a Liberdade|2
@@ -242,7 +242,7 @@ Mitologias|Barthes sobre luta livre e bife com fritas|3
 Baudrillard|Desconfiava que a cópia engoliu o real|3
 Simulacro|Cópia sem original|2
 Lyotard|Anunciou o fim das grandes narrativas|3
-Levinas|Ética que começa no rosto do outro|3
+Levinas|Fez a ética começar no rosto do outro|3
 Rosto|Em Levinas, já diz "não matarás"|3
 Outro|Para Levinas, vem antes de mim|3
 Buber|Eu e Tu é obra dele|3
@@ -356,7 +356,7 @@ Hooks|Bell que assinava em minúsculas|3
 Davis|Angela de Mulheres, Raça e Classe|3
 Sontag|Escreveu contra a interpretação|3
 Kristeva|Teórica búlgaro-francesa do abjeto|3
-Irigaray|Luce de Este Sexo que Não é Um|3
+Irigaray|Luce de Este Sexo que Não É Só um Sexo|3
 Murdoch|Iris filósofa e romancista|3
 Anscombe|Cunhou o termo consequencialismo|3
 Rand|Ayn que fez Atlas dar de ombros|3
@@ -403,7 +403,7 @@ Roubo|A propriedade, para Proudhon|2
 Bakunin|Anarquista russo que rompeu com Marx|3
 Tocqueville|Francês que foi ver a democracia nos EUA|2
 Burke|Irlandês do sublime e da reação a 1789|3
-Montesquieu|Separou os poderes|1
+Montesquieu|Separou os poderes|2
 Condorcet|Viu paradoxo no voto e defendeu mulheres|3
 Voto|Condorcet viu um paradoxo nele|2
 Olympe|De Gouges, da Declaração das Mulheres|3
@@ -479,7 +479,7 @@ Parteira|Mãe de Sócrates, por ofício|2
 Parto|O (?) das ideias tinha Sócrates na ajuda|2
 Moscardo|Inseto com que Sócrates se comparava|3
 Tavão|Inseto que Sócrates dizia ser para Atenas|3
-Galo|Dívida de Sócrates com Asclépio|3
+Galo|Sócrates morreu devendo um a Asclépio|3
 Asclépio|Credor do último galo de Sócrates|3
 Delfos|Mandava conhecer a si mesmo|2
 Oráculo|Disse que ninguém era mais sábio que Sócrates|2
@@ -510,7 +510,7 @@ Mestre|Platão, para Aristóteles|1
 Amigo|De Platão, porém mais da verdade|2
 Lanterna|Diógenes a acendia de dia|1
 Homem|Diógenes o procurava de lanterna|1
-Tigela|Diógenes a jogou fora ao ver um menino|3
+Tigela|Diógenes a jogou fora: bastavam as mãos|3
 Barril|Endereço de Diógenes na lenda|1
 Ânfora|Pote que servia de casa a Diógenes|2
 Galinha|Depenada, virou o homem de Platão|2
@@ -520,7 +520,7 @@ Fava|Proibida aos pitagóricos|3
 Poço|Tales caiu nele olhando estrelas|2
 Azeite|Tales lucrou alugando as prensas dele|3
 Etna|Vulcão do salto de Empédocles, na lenda|3
-Vulcão|Fim lendário de Empédocles|3
+Vulcão|Empédocles teria se atirado num: o Etna|3
 Flecha|Parada no ar, segundo Zenão|2
 Aquiles|Perde a corrida no paradoxo de Zenão|1
 Tartaruga|Zenão lhe deu vantagem eterna|1
@@ -536,14 +536,14 @@ Mentiroso|Paradoxo de quem confessa|2
 Creta|Ilha de Epimênides e do paradoxo|2
 Epimênides|Cretense que chamou cretenses de mentirosos|3
 Batalha|Naval e de amanhã, em Aristóteles|3
-Amanhã|Dia da batalha naval de Aristóteles|3
+Amanhã|O sol nascerá? Hume diz que é só hábito|3
 Asno|O (?) de Buridan morre entre dois fenos|2
 Buridan|Dono do asno indeciso|3
 Feno|Duas pilhas iguais matam o asno|2
 Fome|Fim do asno que não escolhe|1
 Corda|Nietzsche: o homem é uma sobre o abismo|3
 Abismo|Olhado, olha de volta|1
-Macaco|Riso do homem, em Zaratustra|3
+Macaco|Infinitos deles datilografariam Shakespeare|2
 Anão|Pesa no ombro de Zaratustra|3
 Ombro|De gigante, faz ver mais longe|1
 Crepúsculo|Hora dos ídolos em Nietzsche|2
@@ -561,7 +561,7 @@ Niilista|Não acredita nem em nada|2
 Rebanho|Nietzsche despreza a moral dele|2
 Escravo|Seu par é o senhor, em Hegel|1
 Senhor|Depende do escravo, em Hegel|1
-Tese|Espera a antítese|1
+Tese|Abre a tríade dialética e rende doutorado|1
 Antítese|Vem contrariar antes da síntese|1
 Síntese|Paz provisória da dialética|2
 Dialética|Avança brigando consigo mesma|2
@@ -575,7 +575,7 @@ Juízo|Tema da terceira crítica de Kant|2
 Crítica|Kant escreveu três|2
 Dever|Kant age por ele, não por gosto|2
 Lei|A (?) moral está dentro de mim, em Kant|2
-Estrela|Céu sobre Kant, moral dentro dele|2
+Estrela|Cada luz do céu que enchia Kant de admiração|2
 Imperativo|Categórico, manda sem negociar|2
 Categórico|Ordena sem "se", em Kant|2
 Númeno|Coisa em si, fora do alcance|3
@@ -655,7 +655,7 @@ Zhuangzi|Sonhou que era borboleta, ou o contrário|3
 Borboleta|Será que ela sonha que é Zhuangzi?|2
 Sonho|Descartes não o distinguia da vigília|2
 Vigília|Como provar que você está nela agora?|2
-Peixe|Zhuangzi garantia saber que era feliz|3
+Peixe|Não sabe o que é a água, diz a parábola|2
 Yin|Metade escura do equilíbrio|1
 Yang|Metade clara do círculo chinês|1
 Vaso|Útil pelo vazio, diz Lao-Tsé|3
@@ -757,7 +757,7 @@ Er|Voltou dos mortos no fim da República|3
 Atlântida|Ilha afundada que Platão contou|2
 Rei|Platão o queria filósofo|1
 Ouro|Metal da alma dos governantes de Platão|2
-Prata|Metal da alma dos guardiões de Platão|2
+Prata|Metal da alma dos guerreiros de Platão|2
 Ferro|Metal da alma dos artesãos, em Platão|2
 Guardião|Classe armada da cidade de Platão|2
 Linha|Dividida, na República|3
@@ -802,8 +802,8 @@ Suspeita|Escola de Marx, Nietzsche e Freud|2
 Lacan|Estádio do espelho e sessão curta|3
 Espelho|Lacan pôs um bebê diante dele|2
 Nicômaco|Filho e título em Aristóteles|3
-Metafísica|Ficava depois da física na estante|2
-Física|Vem antes da metafísica|1
+Metafísica|Na estante, vinha após os livros da natureza|2
+Física|O que vem depois dela ganhou o prefixo meta|1
 Ontologia|Estuda o ser, não a onça|2
 Estética|De Baumgarten, não a do salão|2
 Epistemologia|Pergunta como sabemos que sabemos|2
@@ -816,14 +816,14 @@ Destino|O estoico o acompanha de bom grado|2
 Acaso|Causa que ninguém planejou|2
 Dado|Deus não joga, disse Einstein|1
 Relativismo|Cada um com sua verdade|2
-Relativo|Tudo é, menos esta frase?|2
+Relativo|Tudo é (?), menos esta frase?|2
 Ceticismo|Dúvida como estilo de vida|1
 Realismo|O mundo está aí, olhe ou não|2
 Idealismo|O mundo passa pela mente|2
 Empirismo|Nada na mente sem passar pelos sentidos|2
 Racionalismo|Ideias inatas e muita geometria|2
 Existência|Precede a essência, em Sartre|2
-Positivismo|Deu lema à nossa bandeira|1
+Positivismo|Deu lema à nossa bandeira|2
 Ordem|Comte a queria por base|1
 Progresso|Comte o queria por fim|1
 Pragmatismo|Verdade é o que funciona|2
@@ -874,13 +874,13 @@ Meta|Prefixo do que vem depois da física|2
 Mapa|Não é o território, avisa Korzybski|2
 Raiz|Espanta Roquentin no parque de Sartre|3
 Roquentin|Sente náusea no romance de Sartre|3
-Bar|Garçom, má-fé e Sartre|2
+Bar|Sede da filosofia de botequim|2
 Má-fé|Mentir para si mesmo, em Sartre|2
 Liberdade|Sartre: estamos condenados a ela|1
 Condenado|O homem a ser livre, em Sartre|1
 Olhar|O (?) do outro me faz coisa, em Sartre|2
-Porta|Entre ela e a parede, a peça de Sartre|3
-Chave|Espiar pelo buraco dela dá vergonha a Sartre|3
+Porta|Abre-se na peça de Sartre e ninguém sai|3
+Chave|Abre a fechadura por onde Sartre espia|2
 Vergonha|Sentimento de quem é visto pelo outro|2
 Peste|Romance de Camus em Orã|2
 Meursault|Estrangeiro de Camus, culpa do sol|3
@@ -955,7 +955,7 @@ Portbou|Fronteira onde Benjamin morreu|3
 Mala|Benjamin a carregou na fuga, e ela sumiu|3
 Funâmbulo|Cai da corda diante de Zaratustra|3
 Serpente|Enrolada no pescoço da águia de Zaratustra|3
-Super-homem|Além do homem, sem capa, em Nietzsche|2
+Super-homem|Übermensch sem capa nem Krypton|2
 Humano|Demasiado, em Nietzsche|2
 Ecce homo|Autobiografia de Nietzsche, em latim|3
 Basileia|Cidade suíça onde Nietzsche deu aulas|3
@@ -966,7 +966,7 @@ Música|Schopenhauer a punha acima das outras artes|2
 Compaixão|Base da moral em Schopenhauer|2
 Tubinga|Seminário de Hegel, Schelling e Hölderlin|3
 Iena|Hegel viu Napoleão a cavalo ali|3
-Rosa|A razão a vê na cruz do presente, em Hegel|3
+Rosa|O Nome da (?), romance do filósofo Eco|2
 Noite|Em que todas as vacas são pretas, diz Hegel|3
 Vaca|Preta como todas na noite de Hegel|3
 Astúcia|A (?) da razão usa os heróis, em Hegel|3
@@ -984,7 +984,7 @@ Afeto|Espinosa: vence-se com outro mais forte|3
 Alegria|Aumenta a potência, em Espinosa|3
 Tristeza|Diminui a potência, em Espinosa|3
 La Flèche|Colégio jesuíta de Descartes|3
-Estocolmo|Frio que matou Descartes|3
+Estocolmo|Cidade cujo frio matou Descartes|3
 Cinco|Hora cruel da aula de Descartes na Suécia|3
 Analítica|Tradição de lógica e clareza inglesa|2
 Continental|Rótulo inglês para a filosofia do outro lado|2

@@ -97,7 +97,7 @@ Veado|Bambi, entre nós|1
 Bisão|Quase sumiu das pradarias|2
 Búfalo|Dá muçarela e domina Marajó|1
 Iaque|Boi peludo do Himalaia|2
-Boi|Ruminante de bandeira e bumbá|1
+Boi|Ruminante de carro, de piranha e de bumbá|1
 Vaca|Quatro câmaras no estômago|1
 Cabra|Sobe onde ninguém sobe|1
 Bode|Leva culpa como expiatório|1
@@ -134,7 +134,7 @@ Lebre|Perdeu a corrida por soberba|1
 Suricato|Timão, de sentinela na areia|2
 Gato|Sete vidas e nenhuma obediência|1
 Jaguatirica|Gato pintado, menor que a onça|2
-Lince|Olhar que ninguém engana|2
+Lince|Felino de olhar que ninguém engana|2
 Guepardo|Mais rápido em terra|1
 Leopardo|Guarda a presa em cima da árvore|2
 Pantera|Onça preta, ou cor-de-rosa|1
@@ -154,7 +154,7 @@ João-de-barro|Pedreiro com asas|1
 Pardal|Imigrante europeu de toda praça|1
 Pombo|Já foi correio, hoje quer migalha|1
 Rola|Pombinha de arrulho no quintal|2
-Canário|Cor da camisa da seleção|1
+Canário|Pássaro que deu apelido à seleção|1
 Curió|Cantor cobiçado em rinha de canto|2
 Pintassilgo|O quadro de Fabritius e o romance de Tartt|3
 Tico-tico|Está no fubá|1
@@ -228,7 +228,7 @@ Calango|Lagartinho do sertão e do muro quente|2
 Teiú|Lagartão que rouba ovos no galinheiro|3
 Iguana|Lagarto que virou bicho de estimação|1
 Camaleão|Muda de cor mais por humor que por fuga|1
-Gecko|Anda no teto e vende seguro nos EUA|3
+Gecko|Lagartixa em inglês, vende seguro nos EUA|3
 Jacaré|Boca larga do Pantanal|1
 Crocodilo|Chora lágrimas falsas|1
 Jabuti|Tartaruga de terra firme que virou troféu|1
@@ -256,7 +256,7 @@ Surubim|Bagre listrado e nobre|2
 Jaú|Bagre gigante com nome de cidade paulista|3
 Pacu|Peixe do Pantanal com dente de gente|2
 Piranha|Dentadura do rio|1
-Piaba|Peixinho que não sai do raso na ladeira|2
+Piaba|Peixinho que a cantiga manda sair da lagoa|2
 Lambari|Peixe pequeno de anzol de criança|2
 Traíra|Peixe de dentes, amigo falso|1
 Tucunaré|Peixe brigão de olho pintado na cauda|2
@@ -324,7 +324,7 @@ Mutuca|Mosca de picada doída|2
 Mosquito|Só a fêmea pica|1
 Pernilongo|Violinista da madrugada|1
 Borrachudo|Pica no litoral e coça uma semana|1
-Muriçoca|Zum-zum nordestino|1
+Muriçoca|Zum-zum nordestino|2
 Barata|Fez G.H. encarar a própria existência|2
 Grilo|Consciência do Pinóquio|1
 Gafanhoto|Praga do Egito em nuvem|1
@@ -332,7 +332,7 @@ Louva-a-deus|Reza antes de devorar o noivo|1
 Joaninha|Come pulgões vestida de bolinhas|1
 Besouro|Darwin guardou um na boca|2
 Escaravelho|Rola esterco e era sagrado no Egito|2
-Vagalume|Pisca-pisca que namora|1
+Vaga-lume|Pisca-pisca que namora|1
 Libélula|Helicóptero dos lagos|1
 Borboleta|Prova com os pés|2
 Mariposa|Ronda a lâmpada|1
@@ -354,7 +354,7 @@ Escorpião|Brilha sob luz ultravioleta|1
 Carrapato|Não larga do boi|1
 Minhoca|Ara a terra de graça|1
 Sanguessuga|Médico antigo a receitava|1
-Bicho-da-seda|Só come amora e fez uma rota famosa|1
+Bicho-da-seda|Só come folha de amoreira e fez rota famosa|1
 Bicho-pau|Finge que é graveto|1
 Colmeia|Cidade de hexágonos|1
 Enxame|Mudança das abelhas em bando|1
@@ -370,14 +370,14 @@ Alcateia|Coletivo de lobos|1
 Matilha|Coletivo de cães|1
 Cardume|Coletivo de peixes|1
 Manada|Coletivo de elefantes|1
-Boiada|Vai junto quando passa um boi|1
+Boiada|Segue o berrante pela estrada de terra|1
 Rebanho|Coletivo de ovelhas|1
 Revoada|Muitas aves, um só rumo|1
 Bando|Coletivo de aves ou de ladrões|1
 Presa|Quem é caçada, ou dente do javali|1
 Predador|Caça para viver, e vem do espaço no cinema|1
-Carnívoro|Dieta de leão|1
-Herbívoro|Dieta de vaca|1
+Carnívoro|Leão, pela dieta|1
+Herbívoro|Vaca, pela dieta|1
 Onívoro|Come de tudo, como nós|1
 Garra|Unha de quem caça, raça de time|1
 Bico|Ferramenta da ave e serviço extra|1
@@ -414,7 +414,7 @@ Latido|Campainha de quatro patas|1
 Rugido|Leva a voz do leão a oito quilômetros|1
 Mugido|Fala da vaca|1
 Relincho|Fala do cavalo|1
-Zurro|Fala do burro|1
+Zurro|Fala do burro|2
 Pio|Som curto de pintinho|1
 Coaxar|Cantar como sapo|1
 Ipê|Fica sem folhas para exibir o amarelo|1
@@ -426,7 +426,7 @@ Peroba|Madeira dos móveis e do óleo que os lustra|2
 Imbuia|Parente da canela que vira armário no Sul|3
 Angico|Árvore de casca que curte couro|3
 Aroeira|Dá a pimenta que não é pimenta|2
-Cajueiro|O (?) de Natal parece um bosque|1
+Cajueiro|O (?) de Pirangi parece um bosque|1
 Embaúba|Árvore da preguiça e das formigas|2
 Figueira|Árvore que Buda e Judas conheceram|2
 Seringueira|Chora borracha|1
@@ -473,7 +473,7 @@ Babosa|Planta gosmenta do cabelo e da queimadura|1
 Orquídea|Mora na árvore sem pagar aluguel|2
 Vitória-régia|Bandeja redonda dos igarapés|1
 Aguapé|Flutua no lago e cobre tudo|2
-Lótus|Nasce no lodo e sai limpa|2
+Lótus|Nasce no lodo e sai limpo|2
 Nenúfar|Monet pintou centenas|2
 Rosa|Flor vaidosa do Pequeno Príncipe|1
 Cravo|Brigou com a rosa e derrubou ditadura|1
@@ -516,7 +516,7 @@ Cacau|Nasce no tronco e acaba em bombom|1
 Cupuaçu|Primo do cacau, perfumado e branco|2
 Caju|Fruto falso com castanha de verdade|1
 Pitanga|Frutinha que o queixoso chora, no plural|2
-Jabuticaba|Só dá no tronco e no Brasil|1
+Jabuticaba|Dá no tronco e, dizem, só no Brasil|1
 Goiaba|Bicho dentro é brinde|1
 Manga|Fruta que não briga com leite|1
 Jaca|Trinta quilos pendurados no tronco|1
@@ -533,7 +533,7 @@ Murici|Frutinha amarela, cada um cuide de si|3
 Bacuri|Fruta amazônica e criança|3
 Tamarindo|Azedo em fruta de vagem|1
 Figo|A vespa morre dentro dele|2
-Amora|Comida do bicho-da-seda|2
+Amora|Fruta do pé que alimenta o bicho-da-seda|2
 Uva|Raposa diz que está verde|1
 Trigo|Capim que virou civilização|2
 Milho|Capim que os maias divinizaram|1
@@ -584,7 +584,7 @@ Néctar|Bebida dos deuses e das abelhas|1
 Pólen|Viaja nas pernas da abelha|1
 Seiva|Sangue de árvore|1
 Resina|Vira âmbar com paciência|2
-Âmbar|Mosquito preso em Jurassic Park|1
+Âmbar|Prisão do mosquito em Jurassic Park|1
 Casca|Roupa da árvore|1
 Copa|Chapéu da árvore, torneio de futebol|1
 Espinho|Defesa da rosa|1
@@ -597,7 +597,7 @@ Rizoma|Gengibre, ou conceito de Deleuze|2
 Vagem|Estojo de feijão|1
 Bolota|Fruto do carvalho, joia do esquilo|2
 Poda|Tesoura no galho para a planta reagir|1
-Mata|A Atlântica perdeu quase tudo|1
+Mata|A (?) Atlântica perdeu quase tudo|1
 Bosque|Floresta de passeio|1
 Floresta|Chapeuzinho desobedeceu aqui|1
 Selva|Lugar de Mowgli|1
@@ -700,7 +700,7 @@ Baía|Guanabara é uma|1
 Golfo|Mar que entrou na terra|1
 Enseada|Curva do mar em Botafogo|2
 Praia|Mar, areia e mate gelado|1
-Costa|Litoral, ou parte de trás do corpo|1
+Costa|Litoral, ou sobrenome de Gal|1
 Litoral|Beira de mar que Minas não tem|1
 Mar|Morto, Vermelho ou Negro|1
 Oceano|Cobre setenta por cento do planeta|1
@@ -714,9 +714,9 @@ Corrente|A (?) do Golfo aquece a Europa|1
 Abissal|Onde o peixe leva a própria lanterna|2
 Pélago|Alto-mar, em palavra de poeta|3
 Sargaço|Alga que dá nome a um mar|2
-Maresia|Cheiro do mar que enferruja|1
+Maresia|Cheiro de praia que enferruja o portão|1
 Rio|Nunca se entra duas vezes no mesmo|1
-Riacho|Rio menino|1
+Riacho|Curso d'água que ainda é menino|1
 Regato|Riozinho de poema antigo|2
 Córrego|Rio que a cidade escondeu sob o asfalto|2
 Igarapé|Riacho estreito da Amazônia|1
@@ -731,16 +731,16 @@ Catarata|Iguaçu nos olhos|1
 Cascata|Queda-d'água, ou C do CSS|1
 Lago|Água doce parada|1
 Lagoa|Espelho da Pampulha|1
-Laguna|Lagoa com saída para o mar|2
+Laguna|Água salobra que se comunica com o mar|2
 Açude|Água guardada do sertão|1
-Aquífero|O Guarani dorme sob oito estados|2
+Aquífero|O (?) Guarani dorme sob oito estados|2
 Poço|Fundo onde às vezes se chega|1
 Fonte|Água que brota, ou Arial|1
 Pororoca|Onda que sobe o rio Amazonas|1
 Enchente|Rio fora da cama|1
 Cheia|Rio no máximo, fase da Lua|1
 Vazante|Quando o rio se recolhe|2
-Correnteza|Camarão que dorme conhece|1
+Correnteza|Leva rio abaixo a canoa sem remo|1
 Amazonas|Maior rio do mundo em volume|1
 Negro|Rio escuro que passa por Manaus|1
 Solimões|Amazonas antes de encontrar o Negro|2
@@ -765,7 +765,7 @@ Relâmpago|Luz antes do barulho|1
 Trovão|Som atrasado do raio|1
 Granizo|Gelo que amassa carro|1
 Neve|Raridade em São Joaquim|1
-Nevasca|Neve com vento|1
+Nevasca|Tempestade branca que fecha estrada|1
 Geada|Queima o café de madrugada|1
 Gelo|Água de mau humor|1
 Geleira|Rio que anda centímetros por dia|1
@@ -791,7 +791,7 @@ Tufão|Furacão do Pacífico|1
 Ciclone|Gira e assusta Santa Catarina|1
 Tornado|Levou Dorothy|1
 Redemoinho|Saci viaja nele|1
-Seca|Vidas de Graciliano|1
+Seca|Flagelo do sertão de Graciliano|1
 Estiagem|Falta de chuva na lavoura|1
 Verão|Cigarra canta, formiga trabalha|1
 Outono|Folhas no chão|1
@@ -809,7 +809,7 @@ Céu|Azul por causa de Rayleigh|1
 Sol|Quando nasce é para todos|1
 Lua|Cheia para o lobisomem|1
 Estrela|A (?) de Belém guiou três reis|1
-Terra|Planeta que é quase todo água|1
+Terra|Planeta com nome do que cobre 30% dele|1
 Ar|Mistura invisível que o vento leva|1
 Água|Mole em pedra dura|1
 Fogo|Limpa e renova o cerrado, com medida|2
@@ -826,7 +826,7 @@ Raça|Vira-lata não tem, e tem de sobra|2
 Endêmico|Só existe naquele lugar|2
 Nativo|Já morava aqui|1
 Exótico|Veio de fora, como o javali|1
-Extinto|Dodô, moa e tilacino|1
+Extinto|Dodô, moa ou tilacino|1
 Extinção|Fim da linha para o dodô|1
 Mamute|Elefante peludo da era do gelo|1
 Mastodonte|Parente do mamute, coisa enorme|2
@@ -836,7 +836,7 @@ Diplodoco|Dinossauro de pescoço e cauda sem fim|3
 Raptor|Dinossauro que abria portas no cinema|2
 Megatério|Preguiça do tamanho de elefante|3
 Gliptodonte|Tatu do tamanho de um fusca|3
-Biodiversidade|O Brasil é campeão mundial|1
+Biodiversidade|Riqueza em que o Brasil é campeão mundial|1
 Ecossistema|Vida e ambiente em rede, ou startups|1
 Decompositor|Fungo que fecha o ciclo da mata|2
 Adubo|Comida de planta|1
@@ -873,7 +873,7 @@ Voar|Ícaro tentou|1
 Nadar|O pato faz sem aula|1
 Caçar|Procurar almoço com garras|1
 Migrar|Trocar de hemisfério no inverno|1
-Pousar|Fim do voo|1
+Pousar|Encerrar o voo com as patas no galho|1
 Rugir|Falar como leão|1
 Piar|Falar como pintinho|1
 Zumbir|Voar com som de abelha|1
@@ -902,8 +902,8 @@ Canino|Parente do lobo ou dente pontudo|1
 Bovino|Do gado|1
 Equino|Do cavalo|1
 Suíno|Do porco|1
-Ovino|Do carneiro|1
-Caprino|Da cabra|1
+Ovino|Do carneiro|2
+Caprino|Da cabra|2
 Aquilino|Nariz de águia|2
 Primata|Ordem do mico e de quem lê esta dica|1
 Roedor|Dentes que nunca param de crescer|1
@@ -953,7 +953,7 @@ Zogue-zogue|Macaquinho de nome repetido|3
 Guariba|Bugio, no Nordeste|3
 Órix|Antílope de chifres longos e retos|3
 Gazela|Refeição veloz do guepardo|2
-Antílope|Família da gazela e do gnu|1
+Antílope|Grupo da gazela e do gnu|1
 Impala|Antílope saltador e Chevrolet|2
 Cudo|Antílope africano de chifres em espiral|3
 Camurça|Cabra dos Alpes e couro macio|2

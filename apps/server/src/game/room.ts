@@ -3,6 +3,7 @@ import {
   ANIMALS,
   CHAT_MAX,
   GLAZES,
+  isSceneryPick,
   MAX_PLAYERS,
   NAME_MAX,
   PAGES,
@@ -11,6 +12,7 @@ import {
   PAGES_DEFAULT,
   PAGES_MAX,
   plain,
+  SCENERIES,
   tidyThemes,
   wordCells,
   type ChatMsg,
@@ -23,6 +25,7 @@ import {
   type Phase,
   type Player,
   type RoomView,
+  type SceneryPick,
   type ServerMsg,
   type ThemeId,
   type Verdict,
@@ -101,6 +104,9 @@ export class Room {
   themes: ThemeId[] = ['mistura'];
   pages: PageKind[] = PAGES_DEFAULT;
   level: Level = LEVEL_DEFAULT;
+  scenery: SceneryPick = 'auto';
+  private draw: number;
+  allowHints = true;
   private chat: ChatMsg[] = [];
   private chatId = 0;
   private game: Game | null = null;
@@ -110,7 +116,13 @@ export class Room {
   constructor(
     readonly code: string,
     private readonly deps: RoomDeps,
-  ) {}
+  ) {
+    this.draw = this.dice(SCENERIES.length);
+  }
+
+  private dice(sides: number) {
+    return Math.floor((this.deps.rnd ?? Math.random)() * sides);
+  }
 
   private now() {
     return (this.deps.now ?? Date.now)();
@@ -208,6 +220,9 @@ export class Room {
       themes: this.themes,
       pages: this.pages,
       level: this.level,
+      scenery: this.scenery,
+      draw: this.draw,
+      allowHints: this.allowHints,
       players: [...this.players.values()],
       chat: this.chat,
       game: this.gameView(),
@@ -232,7 +247,9 @@ export class Room {
         this.themes = tidyThemes(msg.themes);
         this.pages = [...msg.pages];
         if (LEVELS.some((l) => l.id === msg.level)) this.level = msg.level;
-        return this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level });
+        if (isSceneryPick(msg.scenery)) this.scenery = msg.scenery;
+        if (typeof msg.allowHints === 'boolean') this.allowHints = msg.allowHints;
+        return this.tellOptions();
       case 'start':
         if (id === this.host && this.phase !== 'playing') void this.start();
         return;
@@ -241,6 +258,7 @@ export class Room {
         this.closeVote();
         this.phase = 'lobby';
         this.game = null;
+        this.redraw();
         return this.all({ t: 'lobby' });
       case 'cursor': {
         if (!this.game?.cells.has(msg.cell) || (msg.dir !== 'A' && msg.dir !== 'D')) return;
@@ -272,6 +290,16 @@ export class Room {
         if (msg.to !== id && this.players.get(msg.to)?.online) this.send(msg.to, { t: 'signal', from: id, data: msg.data });
         return;
     }
+  }
+
+  private tellOptions() {
+    this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level, scenery: this.scenery, draw: this.draw, allowHints: this.allowHints });
+  }
+
+  /** O passo nunca completa a volta: entre todos os cenários, o mesmo não sai duas vezes seguidas. */
+  private redraw() {
+    this.draw += 1 + this.dice(SCENERIES.length - 1);
+    this.tellOptions();
   }
 
   // ---------- partida ----------
@@ -313,6 +341,8 @@ export class Room {
   }
 
   private begin(round: Puzzle) {
+    // Quem vem da sala de espera já viu o cenário: só muda para quem joga de novo direto.
+    if (this.phase === 'finished') this.redraw();
     this.game = {
       puzzle: { ...round, grids: [], words: [] }, round, cells: new Map(), solved: new Set(), wrong: new Set(), topics: new Map(),
       hints: 0, startedAt: this.now(), endedAt: null,
@@ -339,7 +369,7 @@ export class Room {
         cells.set(i, c);
       }
     const { hints, grids } = PAGES[round.pages[page]];
-    this.game!.hints += hints * grids;
+    if (this.allowHints) this.game!.hints += hints * grids;
     this.deps.onDealt?.(fresh.map(({ grid, clue }) => ({ grid, clue })));
   }
 

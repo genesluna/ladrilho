@@ -1,4 +1,4 @@
-# Publicado pelo GitHub Actions a cada mudança na main. O banco e a DATABASE_URL já existem no servidor.
+# Publicado pelo GitHub Actions a cada versão. O banco e a DATABASE_URL já existem no servidor.
 variable "imagem" {
   type = string
 }

@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { get, useStore } from '../game/store.ts';
 import { cellSpot, pick, refocus, strum, tap } from './Boards.tsx';
-import { BOARD_H } from './tile.ts';
+import { BOARD_H, deck } from './tile.ts';
 import { calm, clampView, maxZoom, view } from './view.ts';
 
 const FOV = 26;
@@ -138,6 +138,7 @@ function gestures(dom: HTMLElement, camera: THREE.Camera, color: () => number) {
   const world = (e: PointerEvent) => {
     const r = dom.getBoundingClientRect();
     ray.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2), camera);
+    plane.constant = -deck.h;
     return ray.ray.intersectPlane(plane, hit);
   };
   // Letra pequena demais na peça? Parar o mouse em cima mostra a dica inteira.

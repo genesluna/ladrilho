@@ -1,15 +1,18 @@
 import { gridOf, wordCells, type GridView } from '@ladrilho/shared';
 import { useFrame, useThree } from '@react-three/fiber';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { openWord, select } from '../game/play.ts';
 import { activeGrid, activeWord, cellsOf, get, player, set, useStore, type Game } from '../game/store.ts';
 import { emit } from '../game/fx.ts';
 import { BoardModel, type BoardSpec } from './BoardModel.ts';
+import { Decor } from './Decor.tsx';
+import { useLook } from './scenery.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
-import { bakeWood, glyphAtlas } from './textures.ts';
-import { BOARD_H, glaze, MARGIN, ringGeometry, tileMaterial, wellMaterial } from './tile.ts';
+import { table, type Table } from './table.ts';
+import { bakeFormica, bakeLeather, bakeSteel, bakeWood, glyphAtlas } from './textures.ts';
+import { boardMaterial, deck, glaze, MARGIN, ringGeometry, setCover, tileMaterial, wellMaterial, type Cover } from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
 function codeBoard(code: string): BoardSpec {
@@ -50,14 +53,6 @@ function arrange(grids: Pick<GridView, 'w' | 'h' | 'page'>[]): { x: number; z: n
   return out.map((p) => ({ x: p.x - first.x, z: p.z - first.z }));
 }
 
-interface Table {
-  key: string;
-  group: THREE.Group;
-  /** `born`: quando a grade entrou sozinha, com a mesa já posta; -1 se veio com a mesa. */
-  boards: { model: BoardModel; x: number; z: number; born: number }[];
-}
-export const table: { current: Table | null } = { current: null };
-
 /** Centro, na mesa, de uma casa da rodada. */
 export function cellSpot(cell: number): { x: number; z: number } | null {
   for (const { model, x, z } of table.current?.boards ?? []) {
@@ -91,25 +86,48 @@ export function refocus() {
   if (s.sel && word) focus(activeGrid(s), s.sel.cell, cellsOf(word));
 }
 
-/** Onde os bichos se reúnem: a beirada de cima da grade `on`. */
-export function perch(on: number): { x: number; z: number; width: number } {
+/** Onde os bichos se reúnem: a beirada de cima da grade `on`. Sem mesa posta não há lugar certo. */
+export function perch(on: number): { x: number; z: number; width: number } | null {
   const b = table.current?.boards[on] ?? table.current?.boards[0];
-  if (!b) return { x: 0, z: -4, width: 8 };
+  if (!b) return null;
   return { x: b.x, z: b.z - b.model.spec.h / 2 - MARGIN - 0.85, width: b.model.spec.w + MARGIN * 2 };
 }
+
+/** Do que o tabuleiro é feito. */
+const FINISH = {
+  wood: { bake: bakeWood, bumpy: true, roughness: 0.52, metalness: 0 },
+  paper: { bake: bakeWood, bumpy: false, roughness: 0.95, metalness: 0 },
+  book: { bake: bakeLeather, bumpy: true, roughness: 0.72, metalness: 0 },
+  tin: { bake: bakeFormica, bumpy: false, roughness: 0.44, metalness: 0 },
+  steel: { bake: bakeSteel, bumpy: false, roughness: 0.5, metalness: 0.35 },
+  marquee: { bake: bakeWood, bumpy: false, roughness: 0.68, metalness: 0 },
+} satisfies Record<Cover, object>;
 
 export function Boards() {
   const gl = useThree((s) => s.gl);
   const mats = useMemo(() => {
     const glyphs = glyphAtlas(gl);
-    const wood = bakeWood(gl, { size: 2048, planks: 1, dark: '#2f1a0f', mid: '#643b20', light: '#8d5a33', seam: 0 });
-    wood.repeat.setScalar(1 / 17);
+    const well = [new THREE.Color(), new THREE.Color()] as const;
     return {
       tile: tileMaterial(glyphs),
-      well: wellMaterial(),
-      board: new THREE.MeshStandardMaterial({ map: wood, bumpMap: wood, bumpScale: 0.6, roughness: 0.52 }),
+      well: wellMaterial(...well, glyphs),
+      board: boardMaterial(),
+      colors: well,
     };
   }, [gl]);
+
+  // Trocar de cenário repinta os mesmos materiais: as grades na mesa não são refeitas.
+  const look = useLook();
+  useLayoutEffect(() => {
+    const cover = look.cover ?? 'wood';
+    const { bake, bumpy, ...finish } = FINISH[cover];
+    const wood = bake(gl, look.board);
+    wood.texture.repeat.setScalar(1 / 17);
+    setCover(cover);
+    Object.assign(mats.board, { map: wood.texture, bumpMap: bumpy ? wood.texture : null, ...finish, needsUpdate: true });
+    mats.colors.forEach((c, i) => c.copy(look.well[i]));
+    return () => wood.dispose();
+  }, [gl, mats, look]);
 
   const code = useStore((s) => s.code);
   const gameId = useStore((s) => s.game?.id ?? 0);
@@ -209,6 +227,7 @@ export function Boards() {
   );
 
   useFrame((_, raw) => {
+    if (!calm.matches) deck.time.value += Math.min(raw, 0.1);
     const dt = Math.min(raw, 0.05);
     clock.current += dt;
     let moving = false;
@@ -248,7 +267,10 @@ export function Boards() {
   return (
     <>
       {slots.map(({ table: t }) => (
-        <primitive key={t.key} object={t.group} />
+        <primitive key={t.key} object={t.group}>
+          {/* A tela inicial fica limpa: os objetos são da mesa de quem joga. */}
+          {t.key !== 'home' && <Decor boards={t.boards.map(({ model, x, z }) => ({ x, z, w: model.spec.w, h: model.spec.h, group: model.group }))} playing={t.key.startsWith('game')} />}
+        </primitive>
       ))}
       <Rings />
     </>
@@ -351,7 +373,7 @@ function Ring({ id }: { id: string }) {
     if (!mesh) return;
     const show = !!spot && Math.abs(table.current!.group.position.x) < 0.5;
     if (show) {
-      const y = BOARD_H + (mine ? 0.012 : 0.004);
+      const y = deck.h + (mine ? 0.012 : 0.004);
       // Perto, desliza; de uma grade para outra, reaparece lá.
       if (!mesh.visible || Math.hypot(spot.x - mesh.position.x, spot.z - mesh.position.z) > 9) mesh.position.set(spot.x, y, spot.z);
       const k = calm.matches ? 1 : 1 - Math.exp(-dt * 22);
@@ -364,7 +386,7 @@ function Ring({ id }: { id: string }) {
     if (label.current) {
       label.current.style.opacity = show ? '1' : '0';
       if (show) {
-        v.set(mesh.position.x, BOARD_H + 0.1, mesh.position.z - 0.56).project(camera);
+        v.set(mesh.position.x, deck.h + 0.1, mesh.position.z - 0.56).project(camera);
         label.current.style.transform = `translate(${((v.x + 1) / 2) * size.width}px, ${((1 - v.y) / 2) * size.height}px) translate(-50%, -100%)`;
       }
     }

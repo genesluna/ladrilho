@@ -11,8 +11,11 @@ import type { ClientMsg } from '@ladrilho/shared';
 import type { WebSocket } from 'ws';
 import { RoomsService } from './rooms.service.ts';
 
-/** Fichas por segundo e reserva: digitação rápida passa, inundação não. */
-const RATE = { perSecond: 40, burst: 120 };
+/**
+ * Fichas por segundo e reserva: digitação rápida passa, inundação não. A reserva cobre quem entra na voz
+ * com a mesa cheia: são onze conexões negociadas de uma vez, cada uma com uma dúzia ou mais de mensagens.
+ */
+const RATE = { perSecond: 40, burst: 300 };
 const HEARTBEAT = 25_000;
 
 @WebSocketGateway({ path: '/ws', maxPayload: 64 * 1024 })
