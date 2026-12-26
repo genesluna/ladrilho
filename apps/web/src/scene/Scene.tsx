@@ -23,7 +23,7 @@ export default function Scene({ glaze, avatar }: { glaze: number; avatar: number
       <Table />
       <Boards />
       <Animals glaze={glaze} avatar={avatar} />
-      <Rig />
+      <Rig glaze={glaze} />
       <Quality />
     </Canvas>
   );

@@ -3,7 +3,7 @@ import { useEffect, useRef } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { get, useStore } from '../game/store.ts';
-import { cellSpot, pick, tap } from './Boards.tsx';
+import { cellSpot, pick, strum, tap } from './Boards.tsx';
 import { BOARD_H } from './tile.ts';
 import { calm, clampView, MAX_ZOOM, view } from './view.ts';
 
@@ -11,7 +11,7 @@ const FOV = 26;
 const TAN = Math.tan(THREE.MathUtils.degToRad(FOV / 2));
 
 /** Enquadra o tabuleiro na área livre da interface e cuida dos gestos. */
-export function Rig() {
+export function Rig({ glaze }: { glaze: number }) {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
   const dom = useThree((s) => s.gl.domElement);
   const playing = useStore((s) => !!s.game);
@@ -28,7 +28,7 @@ export function Rig() {
       cz: view.oz + view.cz,
       // Com espaço sobrando, os bichos entram no quadro.
       top: view.zoom < 1.05 && (roomy || !playing) ? 1.7 : 0,
-      elev: playing ? 1.16 : 0.9,
+      elev: playing ? 1.16 : 1.02,
       sx: stage.x + stage.w / 2,
       sy: stage.y + stage.h / 2,
       px: calm.matches ? 0 : view.pointer.x,
@@ -55,7 +55,9 @@ export function Rig() {
     camera.setViewOffset(size.width, size.height, size.width / 2 - n.sx, size.height / 2 - n.sy, size.width, size.height);
   });
 
-  useEffect(() => gestures(dom, camera), [dom, camera]);
+  const mine = useRef(glaze);
+  mine.current = glaze;
+  useEffect(() => gestures(dom, camera, () => mine.current), [dom, camera]);
   useEffect(() => floaters(camera), [camera]);
   return null;
 }
@@ -108,7 +110,7 @@ const ray = new THREE.Raycaster();
 const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -BOARD_H);
 const hit = new THREE.Vector3();
 
-function gestures(dom: HTMLElement, camera: THREE.Camera) {
+function gestures(dom: HTMLElement, camera: THREE.Camera, color: () => number) {
   const active = new Map<number, { x: number; y: number }>();
   let start = { x: 0, y: 0 };
   let dragging = false;
@@ -156,6 +158,9 @@ function gestures(dom: HTMLElement, camera: THREE.Camera) {
     if (active.size === 1) {
       start = { x: e.clientX, y: e.clientY };
       dragging = false;
+      // Fora da partida o toque só faz som: responde ao apertar, sem esperar o dedo levantar.
+      const at = get().phase !== 'playing' && world(e);
+      if (at) strum(at.x, at.z, color());
     } else dragging = true;
     spread = 0;
     (document.activeElement as HTMLElement | null)?.blur?.();

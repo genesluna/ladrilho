@@ -1,4 +1,4 @@
-import { clueBends, clueCell, gridOf, wordCells, type GridView } from '@ladrilho/shared';
+import { gridOf, wordCells, type GridView } from '@ladrilho/shared';
 import { useFrame, useThree } from '@react-three/fiber';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
@@ -6,50 +6,11 @@ import { onFx } from '../game/fx.ts';
 import { openWord, select } from '../game/play.ts';
 import { activeGrid, activeWord, cellsOf, get, player, useStore, type Game } from '../game/store.ts';
 import { emit } from '../game/fx.ts';
-import { BoardModel, type BoardSpec, type ClueSpec } from './BoardModel.ts';
+import { BoardModel, type BoardSpec } from './BoardModel.ts';
+import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
 import { bakeWood, glyphAtlas } from './textures.ts';
 import { BOARD_H, glaze, MARGIN, ringGeometry, tileMaterial, wellMaterial } from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
-
-/** Uma direta de verdade na tela inicial: retângulo cheio, como nas revistas. Cores por palavra. */
-const HOME: BoardSpec = (() => {
-  const rows = ['#C#C#S#C#', 'CASA#ATOL', '#SALA#ARE', 'SOL#LER#T', '##SAI#DAR', 'AMAR#MESA'];
-  const w = 9;
-  const cells: BoardSpec['cells'] = {};
-  rows.forEach((row, r) => [...row].forEach((ch, c) => ch !== '#' && (cells[r * w + c] = { ch, color: null })));
-  const paint = (r: number, c: number, len: number, down: boolean, color: number) => {
-    for (let k = 0; k < len; k++) cells[(r + (down ? k : 0)) * w + c + (down ? 0 : k)].color = color;
-  };
-  paint(2, 1, 4, false, 4);
-  paint(3, 0, 3, false, 2);
-  paint(1, 6, 5, true, 1);
-  paint(5, 5, 4, false, 0);
-  let id = 0;
-  const clue = (r: number, c: number, right: string | null, down: string | null, bent = false): ClueSpec => ({
-    cell: r * w + c,
-    ...(right && { right: { id: id++, text: right, bent: bent && c > 0 } }),
-    ...(down && { down: { id: id++, text: down, bent: bent && c === 0 } }),
-  });
-  return {
-    key: 'home', w, h: rows.length, at: 0, cells,
-    clues: [
-      clue(0, 0, 'Sherlock resolve, amante tem', 'Uma para cada letra', true),
-      clue(0, 2, 'Pinta o muro e marca o campo', 'Dança cubana que tempera', true),
-      clue(0, 4, 'Parceiro de Rodrix e Guarabyra', null, true),
-      clue(0, 6, 'Questão de comprimento de onda', 'Hora boa para jogar', true),
-      clue(0, 8, null, 'Uma por casa'),
-      clue(1, 4, 'Anel de coral no oceano', 'Boxeador que flutuava como borboleta'),
-      clue(2, 0, 'Onde a mesa espera', 'Entra pela janela', true),
-      clue(2, 5, 'Cem metros quadrados', null),
-      clue(3, 3, 'O que se faz com a dica', 'O da graça é de quem aparece'),
-      clue(3, 7, null, 'Carta mais alta, ou craque'),
-      clue(4, 0, null, 'Verbo intransitivo de Mário de Andrade', true),
-      clue(4, 1, 'Deixa o palco', null),
-      clue(4, 5, 'Verbo do generoso', null),
-      clue(5, 4, 'Reúne amigos em volta', null),
-    ],
-  };
-})();
 
 function codeBoard(code: string): BoardSpec {
   return { key: `code-${code}`, w: 4, h: 1, at: 0, cells: Object.fromEntries([...code].map((ch, i) => [i, { ch, color: null }])) };
@@ -58,18 +19,10 @@ function codeBoard(code: string): BoardSpec {
 function gameBoards(g: Game): BoardSpec[] {
   const { grids, words } = g.puzzle;
   return grids.map(({ w, h, at }, on) => {
-    const clues = new Map<number, ClueSpec>();
+    const mine = words.filter((word) => word.on === on);
     const cells: BoardSpec['cells'] = {};
-    for (const word of words) {
-      if (word.on !== on) continue;
-      const cell = clueCell(word, grids);
-      const spec = clues.get(cell) ?? { cell };
-      const bent = clueBends(word);
-      spec[(word.dir === 'A') !== bent ? 'right' : 'down'] = { id: word.id, text: word.clue, bent };
-      clues.set(cell, spec);
-      for (const i of wordCells(word, grids)) cells[i] = g.cells[i];
-    }
-    return { key: `game-${g.id}-${on}`, w, h, at, cells, clues: [...clues.values()] };
+    for (const word of mine) for (const i of wordCells(word, grids)) cells[i] = g.cells[i];
+    return { key: `game-${g.id}-${on}`, w, h, at, cells, clues: clueSpecs(mine, grids) };
   });
 }
 
@@ -225,7 +178,10 @@ export function Boards() {
     const offStore = useStore.subscribe((s, o) => {
       if (s.game !== o.game || s.sel !== o.sel || s.phase !== o.phase || s.players !== o.players || s.reveal !== o.reveal) paint();
     });
-    const offFx = onFx((fx) => table.current?.boards.forEach(({ model }) => model.play(fx)));
+    const offFx = onFx((fx) => {
+      if (fx.t === 'wake') return table.current?.key === 'home' && table.current.boards[0].model.wave(touched);
+      table.current?.boards.forEach(({ model }) => model.play(fx));
+    });
     return () => (offStore(), offFx());
   }, [slots]);
 
@@ -304,14 +260,42 @@ export function pick(x: number, z: number): { clue: number | null; cell: number 
   return null;
 }
 
+/** Última peça tocada fora da partida. */
+let touched: number | null = null;
+/** Contagem do tabuleiro inicial que está na mesa. */
+let secrets: { of: BoardModel; count: Secrets } | null = null;
+
 export function tap(x: number, z: number) {
   const { game, phase } = get();
   const hit = pick(x, z);
-  if (!hit) return;
-  if (!game || phase !== 'playing') {
-    if (hit.cell !== null) emit({ t: 'nudge', cell: hit.cell });
-  } else if (hit.clue !== null) openWord(game.puzzle.words[hit.clue]);
+  if (!hit || !game || phase !== 'playing') return;
+  if (hit.clue !== null) openWord(game.puzzle.words[hit.clue]);
   else select(hit.cell!);
+}
+
+/** Fora da partida as peças são um brinquedo: cada casa tem uma nota e, na tela inicial, ganha a sua cor. */
+export function strum(x: number, z: number, color: number) {
+  const hit = pick(x, z);
+  const cell = hit?.cell ?? null;
+  touched = cell;
+  // Dica não muda de cor, mas também responde: casa muda parece defeito.
+  if (hit && cell === null) emit({ t: 'nudge', cell: -1 });
+  if (cell === null) return;
+  const model = table.current!.boards.find((b) => b.model.cells.has(cell))!.model;
+  const { w, at, key } = model.spec;
+  const p = model.cells.get(cell)!;
+  if (key === 'home') model.setFinish(cell, p.color === color ? null : color, null, false);
+  emit({ t: 'touch', cell, note: ((cell - at) % w) + Math.floor((cell - at) / w) });
+  if (key !== 'home') return;
+  if (secrets?.of !== model) secrets = { of: model, count: new Secrets() };
+  const found = secrets.count.tap(cell);
+  // Quem clica na ordem de leitura passa pelo nome no meio do caminho: a contagem não para por isso.
+  if (!found || (found === 'name' && model.busy)) return secrets.count.last.forEach((i) => model.play({ t: 'nudge', cell: i }));
+  if (found === 'all') {
+    model.party(cell);
+    secrets = null;
+  } else model.spell(NAME);
+  emit({ t: 'party', big: found === 'all' });
 }
 
 /** Aros dos jogadores, com o nome de quem está ali. */

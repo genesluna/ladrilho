@@ -21,7 +21,7 @@ export function GlazePicker({ value, pick, taken }: { value: number; pick: (colo
     <div className="glazes">
       {GLAZES.map((g, i) => (
         <label key={g.name} style={glazeVar(i)} title={taken?.has(i) ? `${g.name}, em uso` : g.name}>
-          <input type="radio" name="glaze" checked={value === i} disabled={taken?.has(i)} onChange={() => { pick(i); sound.press(); }} />
+          <input type="radio" name="glaze" checked={value === i} disabled={taken?.has(i)} onChange={() => { pick(i); sound.color(i); }} />
           <span><span className="sr">{g.name}</span></span>
         </label>
       ))}
