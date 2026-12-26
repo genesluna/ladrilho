@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "6ea85439c6c076c7b2c6f7ad52c9be059594691f",
+  "include-component-in-tag": false,
+  "pull-request-header": "Juntar este PR publica a versão abaixo.",
+  "pull-request-footer": "Atualizado a cada mudança na main pelo [Release Please](https://github.com/googleapis/release-please).",
+  "changelog-sections": [
+    { "type": "feat", "section": "Novidades" },
+    { "type": "fix", "section": "Correções" },
+    { "type": "perf", "section": "Desempenho" },
+    { "type": "revert", "section": "Desfeito" }
+  ],
+  "packages": {
+    ".": {
+      "release-type": "node",
+      "package-name": "ladrilho"
+    }
+  }
+}

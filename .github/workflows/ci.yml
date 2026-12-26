@@ -23,10 +23,11 @@ jobs:
       - run: pnpm check
       - run: pnpm test
 
+  # Só a pedido, na main: do release.yml, quando sai uma versão, ou de alguém, em Actions.
   # A troca de versão encerra as partidas em andamento, que ficam só na memória.
   deploy:
     needs: testes
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04-arm
     concurrency:
       group: deploy

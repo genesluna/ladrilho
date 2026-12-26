@@ -71,6 +71,21 @@ Antes de entregar, rode `pnpm check` e `pnpm test`. Mudou o gerador? Compare o `
   imagem só leva essas. O pglite é só de desenvolvimento. Dependência nativa exige rever o `Dockerfile`.
 - **Variável de ambiente nova** entra também em `.env.example` e, se for do servidor, em `compose.yaml`.
 
+## Commits
+
+Os PRs apontam para a `dev` e entram por *squash*: o título do PR vira o do commit. A `main` só recebe
+a `dev` e o PR do Release Please, que é o que publica o jogo.
+
+Esse título vira a lista de novidades e decide a versão, pelo Release Please. O formato é o
+[Conventional Commits](https://www.conventionalcommits.org/pt-br), em português: `feat: faz o teclado recolher`.
+
+- `feat` sobe a versão do meio (0.1.0 → 0.2.0) e `fix`, a última (0.1.0 → 0.1.1). Os dois são lidos por quem
+  joga: diga o que mudou no jogo, não no código.
+- `perf` e `revert` também entram na lista. `docs`, `test`, `refactor`, `build`, `ci` e `chore` não geram versão.
+- `feat!` ou `BREAKING CHANGE:` no rodapé leva à versão 1.0.0 e, depois dela, à próxima inteira.
+- **Um título fora do formato é ignorado sem aviso**, e a mudança some da lista.
+- Não edite à mão o `CHANGELOG.md`, a versão do `package.json` da raiz nem o `.release-please-manifest.json`.
+
 ## Palavras e dicas
 
 Siga [apps/server/words/GUIA.md](apps/server/words/GUIA.md) e confira com o comando `words`. Ao subir, o
