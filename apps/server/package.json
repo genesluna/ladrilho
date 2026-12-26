@@ -9,7 +9,8 @@
     "check": "tsc -p .",
     "test": "vitest run",
     "words": "tsx src/words/check.ts",
-    "levels": "tsx src/words/levels.ts"
+    "levels": "tsx src/words/levels.ts",
+    "repeat": "tsx src/words/repeat.ts"
   },
   "dependencies": {
     "@nestjs/common": "^12.7.6",

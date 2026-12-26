@@ -94,6 +94,21 @@ describe('motor de diretas', () => {
     expect(sketch(await generateSoftly(deal, { w: 11, h: 7 }, seeded(42)))).toEqual(one);
   });
 
+  it('usa as palavras de duas letras só onde a grade não fecha sem elas', () => {
+    // Já foram até 17 numa grade em pé: voltavam em toda partida, cada vez com outra dica.
+    const tiny = [1, 2, 3, 4].map((seed) => generate(pick('mistura'), { w: 11, h: 15 }, seeded(seed)).words.filter((p) => p.entry.grid.length === 2).length);
+    expect(tiny.reduce((a, b) => a + b) / tiny.length).toBeLessThanOrEqual(6);
+  });
+
+  it('palavra em baixa cede o lugar às outras', () => {
+    const deal = pick('mistura');
+    const first = generate(deal, { w: 11, h: 15 }, seeded(5));
+    const out = new Set(first.words.map((p) => p.entry.grid));
+    const low = (list: Entry[]) => list.map((e) => (out.has(e.grid) ? { ...e, fit: -40 } : e));
+    const again = generate({ main: low(deal.main), filler: low(deal.filler) }, { w: 11, h: 15 }, seeded(5));
+    expect(again.words.filter((p) => out.has(p.entry.grid)).length).toBeLessThanOrEqual(3);
+  });
+
   it('avisa quando não há palavras que caibam', () => {
     expect(() => generate({ main: [], filler: [] }, { w: 11, h: 7 })).toThrow();
   });

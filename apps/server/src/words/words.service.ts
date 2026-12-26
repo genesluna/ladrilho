@@ -16,8 +16,10 @@ const FIT: Record<Level, Record<Level, number | null>> = {
 };
 
 /** Quanto uma palavra perde de preferência ao sair, e em quantos dias recupera tudo. */
-const TIRED = 12;
+const TIRED = 40;
 const REST_DAYS = 30;
+/** Quantas palavras precisam ir à mesa depois dela para o cansaço cair à metade: umas quinze rodadas. */
+const HALF = 1500;
 
 /** Na escolha da dica, quanto vale ela ser de um dos temas pedidos. */
 const ON_THEME = 6;
@@ -25,6 +27,8 @@ const ON_THEME = 6;
 /** Dias desde o último uso, ou nulo para o que nunca saiu. */
 type Row = Entry & { word_age: number | null; clue_age: number | null };
 const fatigue = (age: number | null) => (age === null ? 0 : TIRED * Math.max(0, 1 - age / REST_DAYS));
+/** Entre as dicas da mesma palavra, a descansada ganha de qualquer cansada, e das cansadas, a que saiu há mais tempo. */
+const stale = (age: number | null) => (age === null || age >= REST_DAYS ? 0 : 100 - age);
 
 @Injectable()
 export class WordsService implements OnModuleInit {
@@ -65,8 +69,9 @@ export class WordsService implements OnModuleInit {
    * preferência na grade, as demais fecham os cruzamentos. A Mistura leva um terço de
    * palavras do ofício.
    *
-   * O que saiu há pouco perde a preferência e a recupera aos poucos, mas nada é
-   * retirado: toda grade depende das curtas, e sem elas nenhuma fecha.
+   * O que saiu há pouco perde a preferência e a recupera aos poucos, a mais antiga
+   * antes da mais recente. Nada é retirado: toda grade depende das curtas, e sem elas
+   * nenhuma fecha.
    */
   async deal(themes: ThemeId[], level: Level = LEVEL_DEFAULT): Promise<Deal> {
     const { rows } = await this.db.query<Row>(
@@ -81,11 +86,13 @@ export class WordsService implements OnModuleInit {
     for (const row of rows) {
       const fit = FIT[level][row.level];
       if (fit === null) continue;
-      const score = fit + (asked(row) ? ON_THEME : 0) - fatigue(row.clue_age);
+      const score = fit + (asked(row) ? ON_THEME : 0) - stale(row.clue_age);
       if (score > (best.get(row.grid)?.score ?? -Infinity)) best.set(row.grid, { row, score });
     }
+    // O dia não distingue quem saiu há uma rodada de quem saiu há dez; a fila de saída, sim.
+    const since = new Map([...best.values()].filter((b) => b.row.word_age !== null).sort((a, b) => a.row.word_age! - b.row.word_age!).map((b, k) => [b.row.grid, k]));
     const chosen = [...best.values()]
-      .map(({ row: { word_age, clue_age: _, ...e } }) => ({ ...e, fit: FIT[level][e.level]! - fatigue(word_age) }))
+      .map(({ row: { word_age, clue_age: _, ...e } }) => ({ ...e, fit: FIT[level][e.level]! - (fatigue(word_age) * HALF) / (HALF + (since.get(e.grid) ?? 0)) }))
       .sort((a, b) => b.fit - a.fit);
     if (!mix) return { main: chosen.filter(asked), filler: chosen.filter((e) => !asked(e)) };
     const craft = (e: Entry) => CRAFT_THEMES.includes(e.theme);
