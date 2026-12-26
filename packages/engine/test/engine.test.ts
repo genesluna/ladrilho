@@ -86,14 +86,10 @@ describe('motor de diretas', () => {
         }
       });
 
-  it('com poucas palavras, prefere não fechar a devolver a borda sem alternar', () => {
-    // Seis respostas com a mesma inicial já fizeram a primeira linha sair com duas dicas seguidas.
-    const main = ['PIP', 'PIA', 'PIPPI', 'PA', 'PP', 'PAPA'].map((grid) => ({ grid, answer: grid, clue: 'Teste', theme: 'teste' }));
-    let g: Layout | undefined;
-    try {
-      g = generate({ main, filler: [] }, { w: 5, h: 3 }, seeded(1));
-    } catch { /* não fechar também serve: o que não pode é sair grade errada */ }
-    if (g) audit(g);
+  it('alterna a primeira linha mesmo quando todas as respostas começam pela mesma letra', () => {
+    // Com uma inicial só, a busca não tem duas letras para pôr no lugar da dica: saía #P##P na primeira linha.
+    const main = ['PPPPP', 'PABC', 'PPP', 'PA', 'PPB', 'PC', 'PB', 'PPC'].map((grid) => ({ grid, answer: grid, clue: 'Teste', theme: 'teste' }));
+    audit(generate({ main, filler: [] }, { w: 5, h: 3 }, seeded(1)));
   });
 
   it('aceita outros formatos', () => {
