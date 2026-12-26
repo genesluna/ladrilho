@@ -10,8 +10,12 @@ export const FLOOR = 0.05;
 /** Papel da página, na mesma cor em tudo o que é impresso. */
 export const PAPER = '#e8dfc6';
 /** Altura do que está na mesa: a tábua escavada ou, na revista, uma folha quase sem espessura. */
-export const deck = { h: BOARD_H, paper: { value: 0 }, book: { value: 0 }, tin: { value: 0 } };
-export function setPaper(on: boolean) {
+export const deck = { h: BOARD_H, paper: { value: 0 }, cover: { value: 0 } };
+const COVERS = ['wood', 'paper', 'book', 'tin', 'steel'] as const;
+export type Cover = (typeof COVERS)[number];
+export function setCover(cover: Cover) {
+  const on = cover === 'paper';
+  deck.cover.value = COVERS.indexOf(cover);
   deck.paper.value = on ? 1 : 0;
   deck.h = on ? 0.062 : BOARD_H;
 }
@@ -145,16 +149,15 @@ export function boardMaterial() {
   m.onBeforeCompile = (s) => {
     s.uniforms.uPaper = deck.paper;
     s.uniforms.uSheet = { value: new THREE.Color(PAPER) };
-    s.uniforms.uBook = deck.book;
-    s.uniforms.uTin = deck.tin;
+    s.uniforms.uCover = deck.cover;
     s.vertexShader = s.vertexShader
       .replace('#include <common>', `#include <common>\nattribute vec2 aGrid; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>\nvGrid = aGrid; vAt = position.xz + aGrid * .5; vUp = normal.y; vHigh = position.y;`);
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>\nuniform float uPaper, uBook, uTin; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
+      .replace('#include <common>', `#include <common>\nuniform float uPaper; uniform int uCover; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
       .replace('#include <color_fragment>', `#include <color_fragment>
         float gilt = 0., wet = 0.;
-        if (uTin > .5 && vUp > .6) {
+        if (uCover == ${COVERS.indexOf('tin')} && vUp > .6) {
           vec2 past = max(-vAt, vAt - vGrid);
           float rim = max(past.x, past.y);
           // Esmalte gasto na beirada, onde a mão pega.
@@ -174,7 +177,36 @@ export function boardMaterial() {
             wet = max(wet, on);
           }
         }
-        if (uBook > .5) {
+        if (uCover == ${COVERS.indexOf('steel')} && vUp > .6) {
+          vec2 past = max(-vAt, vAt - vGrid);
+          float rim = max(past.x, past.y);
+          float px = max(fwidth(vAt.x) + fwidth(vAt.y), 1e-4) * .5;
+          // Régua gravada em volta da grade: um traço por décimo, maior a cada meia casa e a cada casa.
+          if (min(past.x, past.y) < .001) {
+            float along = past.x > past.y ? vAt.y : vAt.x;
+            float n = floor(along * 10. + .5);
+            float tall = mod(n, 10.) < .5 ? .17 : mod(n, 5.) < .5 ? .125 : .075;
+            float cut = 1. - smoothstep(.007, .007 + px, abs(along - n / 10.));
+            // De longe, os traços miúdos se juntariam numa faixa cinza.
+            if (tall < .1) cut *= smoothstep(.03, .012, px);
+            cut *= step(.03, rim) * (1. - smoothstep(.03 + tall, .03 + tall + px, rim));
+            diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.42, .50, .56), cut * .8);
+          }
+          // Fio azul anodizado, junto à beirada.
+          float blue = 1. - smoothstep(.012, .012 + px, abs(rim - .335));
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.01, .16, .36), blue * .9);
+          // Parafusos nas quinas.
+          vec2 bolt = past - .17;
+          float r = length(bolt);
+          if (r < .13) {
+            float head = 1. - smoothstep(.095, .095 + px, r);
+            float hexa = max(abs(bolt.x) * .866 + abs(bolt.y) * .5, abs(bolt.y));
+            vec3 steel = vec3(.20, .23, .26) * (1. + 2.4 * dot(bolt, vec2(-1., 1.)));
+            steel = mix(steel, vec3(.03), 1. - smoothstep(.045, .045 + px, hexa));
+            diffuseColor.rgb = mix(diffuseColor.rgb * mix(.45, 1., smoothstep(.095, .13, r)), steel, head);
+          }
+        }
+        if (uCover == ${COVERS.indexOf('book')}) {
           // Quanto cada ponto passa da grade, para os filetes acompanharem a moldura.
           vec2 past = max(-vAt, vAt - vGrid);
           float rim = max(past.x, past.y);

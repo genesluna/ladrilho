@@ -2,6 +2,7 @@ import type { SceneryId } from '@ladrilho/shared';
 import { useFrame, useThree } from '@react-three/fiber';
 import { useLayoutEffect, useMemo, useRef, type ReactNode } from 'react';
 import * as THREE from 'three';
+import { Circuit, Duck, Flask, Lens } from './lab.tsx';
 import { Books, Dust, Inkwell, Lamp, Spine, Watch } from './library.tsx';
 import { gridPage, puzzlePage } from './newsprint.ts';
 import { Beer, Bottle, Calabresa, Coffee, Coxinhas, Glasses, Magazine, Napkins, Pen, Pencil, Rubber } from './props.tsx';
@@ -75,6 +76,16 @@ const PROPS: Partial<Record<SceneryId, { left: Prop[]; right: Prop[] }>> = {
       { what: <Fan />, play: [3.1, 5.7, -0.08], wait: [-0.8, -1.15, 0] },
     ],
   },
+  laboratorio: {
+    left: [
+      { what: <Flask />, play: [-2.9, -4], wait: [1, -1.75] },
+      { what: <Lens />, play: [-3.1, 3.4, 0.5] },
+    ],
+    right: [
+      { what: <Circuit />, play: [3.2, -3.8, -0.14], wait: [-0.7, -2.1, -0.14] },
+      { what: <Duck />, play: [2.8, 3.6, -2.5] },
+    ],
+  },
 };
 
 interface Placed {
@@ -136,7 +147,8 @@ function Pages({ boards }: { boards: Placed[] }) {
 export function Decor({ boards, playing }: { boards: Placed[]; playing: boolean }) {
   const gl = useThree((s) => s.gl);
   const props = PROPS[useScenery()];
-  const { paper, book } = useLook();
+  const { cover } = useLook();
+  const paper = cover === 'paper';
   const rest = paper ? SHEET_Y : 0;
   const right = useRef<THREE.Group>(null);
   const first = boards[0];
@@ -170,7 +182,7 @@ export function Decor({ boards, playing }: { boards: Placed[]; playing: boolean 
   return (
     <group dispose={null}>
       {paper && <Pages boards={boards} />}
-      {book && boards.map((b, k) => <Bound key={k} of={b} />)}
+      {cover === 'book' && boards.map((b, k) => <Bound key={k} of={b} />)}
       <group position={[from, rest, top]}>{place(props.left)}</group>
       <group ref={right} position={[trip.current.t < 1 ? trip.current.from : goal, rest, top]}>{place(props.right)}</group>
     </group>

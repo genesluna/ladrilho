@@ -1,8 +1,8 @@
 import type { SceneryId } from '@ladrilho/shared';
 import * as THREE from 'three';
-import { PAPER } from './tile.ts';
+import { PAPER, type Cover } from './tile.ts';
 import { activeScenery, useStore } from '../game/store.ts';
-import { bakeBar, bakeDesk, bakeFormica, bakeKraft, bakeSand, bakeWood, lampMask, leafMask, palmMask, PATCH, type Wood } from './textures.ts';
+import { bakeBar, bakeBench, bakeDesk, bakeFormica, bakeKraft, bakeSand, bakeWood, lampMask, leafMask, palmMask, PATCH, type Wood } from './textures.ts';
 
 /** Caixa de luz do ambiente que o esmalte reflete: cor, força, posição e tamanho. */
 type Lamp = [color: string, power: number, pos: [number, number, number], size: [number, number, number]];
@@ -18,12 +18,8 @@ interface Look {
   bump: number;
   roughness: number;
   board: Wood;
-  /** O tabuleiro é uma folha impressa, em vez de uma tábua escavada. */
-  paper?: boolean;
-  /** O tabuleiro é um livro antigo: couro com filetes dourados e, de lado, as folhas. */
-  book?: boolean;
-  /** O tabuleiro é um estojo de aquarela: lata esmaltada, com tinta seca na moldura. */
-  tin?: boolean;
+  /** O que o tabuleiro é, quando não é uma tábua de madeira. */
+  cover?: Exclude<Cover, 'wood'>;
   /** Fundo das casas, em repouso e na palavra ativa. */
   well: [rest: THREE.Color, lit: THREE.Color];
   sun: string;
@@ -109,7 +105,7 @@ export const LOOKS: Record<SceneryId, Look> = {
     bump: 0,
     roughness: 0.55,
     board: { size: 64, planks: 1, dark: PAPER, mid: PAPER, light: PAPER, seam: 0 },
-    paper: true,
+    cover: 'paper',
     // Papel em branco e, na palavra ativa, marca-texto.
     well: [new THREE.Color(PAPER), new THREE.Color('#f2d95c')],
     sun: '#fff1da',
@@ -131,7 +127,7 @@ export const LOOKS: Record<SceneryId, Look> = {
     roughness: 0.4,
     // Verde de encadernação, que nenhum outro tabuleiro usa.
     board: { size: 2048, planks: 1, dark: '#04160d', mid: '#0f3a26', light: '#2b6a4a', seam: 0 },
-    book: true,
+    cover: 'book',
     well: [new THREE.Color(0.01, 0.028, 0.019), new THREE.Color(0.78, 0.6, 0.34)],
     sun: '#fff4e2',
     shade: new THREE.Color(0.27, 0.17, 0.11),
@@ -154,7 +150,7 @@ export const LOOKS: Record<SceneryId, Look> = {
     roughness: 0.94,
     // Grafite: neutro, para as cores em volta aparecerem.
     board: { size: 1024, planks: 1, dark: '#14161a', mid: '#25282f', light: '#3b404a', seam: 0 },
-    tin: true,
+    cover: 'tin',
     well: [new THREE.Color(0.021, 0.023, 0.028), new THREE.Color(0.78, 0.6, 0.34)],
     sun: '#fff5e6',
     shade: new THREE.Color(0.38, 0.4, 0.46),
@@ -167,6 +163,27 @@ export const LOOKS: Record<SceneryId, Look> = {
       // Janelão de ateliê, de fora a fora.
       ...[-7.6, -3.8, 0, 3.8].map((x): Lamp => ['#f6f8ff', 9, [x, 6, -10.5], [3.2, 5.4, 0.2]]),
       ['#eef2fc', 1.8, [0, 10.8, 3], [9, 0.1, 6]],
+    ],
+  },
+  laboratorio: {
+    ground: (gl) => bakeBench(gl, { size: 2048, dark: '#0f1518', mid: '#1b2328', light: '#34414a' }),
+    repeat: 144 / PATCH,
+    bump: 0,
+    roughness: 0.6,
+    // Aço escurecido: claro, disputaria com as plaquinhas de dica.
+    board: { size: 1024, planks: 1, dark: '#2f363c', mid: '#434c53', light: '#59636b', seam: 0 },
+    cover: 'steel',
+    well: [new THREE.Color(0.014, 0.02, 0.026), new THREE.Color(0.78, 0.6, 0.34)],
+    sun: '#eef3fb',
+    shade: new THREE.Color(0.22, 0.28, 0.36),
+    leaves: lampMask,
+    indoors: false,
+    sky: '#e2ebf5',
+    bounce: '#525e68',
+    walls: '#333d45',
+    lamps: [
+      // Uma lâmpada tubular, só na lateral: sobre a mesa, o reflexo dela cobriria a tinta das dicas.
+      ['#eef5ff', 6, [10, 7, 0], [0.2, 0.6, 13]],
     ],
   },
 };

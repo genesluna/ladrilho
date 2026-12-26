@@ -1,7 +1,7 @@
 // Uso: node scenery.mjs <pasta> [cenário...] — fotografa cada cenário na espera e em jogo, com as doze cores na mesa, no computador e no celular.
 import { chromium } from '@playwright/test';
 const [out, ...picked] = process.argv.slice(2);
-const list = picked.length ? picked : ['madeira', 'praia', 'boteco', 'revista', 'biblioteca', 'atelie'];
+const list = picked.length ? picked : ['madeira', 'praia', 'boteco', 'revista', 'biblioteca', 'atelie', 'laboratorio'];
 const browser = await chromium.launch({ channel: 'chrome', args: ['--use-gl=angle', '--enable-gpu', '--ignore-gpu-blocklist'] });
 const sizes = { mesa: { viewport: { width: 1440, height: 860 } }, celular: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true } };
 let bad = 0;

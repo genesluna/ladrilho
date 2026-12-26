@@ -89,12 +89,12 @@ retirado do sorteio: sem as curtas, nenhuma grade fecha. Por isso as de até 5 l
 A mesa escolhe o cenário na sala de espera; no automático, vence o que tem mais temas marcados (`sceneryOf`). Um
 cenário novo precisa de um item em `SCENERIES`, em `packages/shared`, da aparência em `LOOKS`, em
 `apps/web/src/scene/scenery.ts`, e, no `styles.css`, das cores `--ground` e `--cast` e da amostra `.swatch`. Os objetos
-em volta das grades são opcionais: modelos em `props.tsx` (os da Biblioteca, em `library.tsx`, e os do Ateliê, em
-`studio.tsx`) e lugares em `Decor.tsx`.
+em volta das grades são opcionais: modelos em `props.tsx` (os da Biblioteca, em `library.tsx`, os do Ateliê, em
+`studio.tsx`, e os do Laboratório, em `lab.tsx`) e lugares em `Decor.tsx`. O `cover` diz do que é feito o tabuleiro.
 
-- Com `book`, o tabuleiro vira a capa de um livro, em `boardMaterial`, com a lombada em `Decor.tsx`; com `tin`, uma
-  lata esmaltada com respingos na moldura.
-- Com `paper`, vira uma folha impressa (as páginas saem de `newsprint.ts`) e a letra é escrita à mão na casa, em
+- `book` é a capa de um livro, com a lombada em `Decor.tsx`; `tin`, uma lata esmaltada; `steel`, uma chapa de aço com
+  régua. A moldura é desenhada em `boardMaterial`, e o acabamento está em `FINISH`, em `Boards.tsx`.
+- `paper` é uma folha impressa (as páginas saem de `newsprint.ts`) e a letra é escrita à mão na casa, em
   `wellMaterial`: a lápis no palpite e a caneta, com a casa tingida, depois da conferência. O som também muda:
   `public/sounds/pencil.wav`, recortado em `sound.ts`.
 

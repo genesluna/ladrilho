@@ -327,6 +327,65 @@ export function bakeLeather(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRender
       }`);
 }
 
+/** Aço escovado: riscos finos e longos, todos no mesmo sentido. */
+export function bakeSteel(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
+  return bake(gl, s.size, tones(s), /* glsl */ `
+      varying vec2 vUv; uniform vec3 dark, mid, light;
+      ${NOISE}
+      void main() {
+        float hair = pnoise(vec2(vUv.x * 9., vUv.y * 900.), vec2(9., 900.)) * .6 + pnoise(vec2(vUv.x * 30., vUv.y * 420.), vec2(30., 420.)) * .4;
+        vec3 c = mix(dark, light, smoothstep(.15, .85, hair));
+        gl_FragColor = vec4(mix(c, mid, .45), 1.);
+      }`);
+}
+
+/** Bancada de resina, escura e lisa, com contas rabiscadas a caneta branca. */
+export function bakeBench(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
+  return bake(gl, s.size, tones(s), /* glsl */ `
+      varying vec2 vUv; uniform vec3 dark, mid, light;
+      ${NOISE}
+      ${DECOR}
+      void ink(inout vec3 c, float off, float strong) {
+        float dry = .55 + .45 * pnoise(vUv * 700., vec2(700.));
+        c = mix(c, vec3(.60, .72, .78), smoothstep(.034, .012, abs(off)) * dry * strong);
+      }
+      float seg(vec2 p, vec2 a, vec2 b) { vec2 d = b - a; return length(p - a - d * clamp(dot(p - a, d) / dot(d, d), 0., 1.)); }
+      float hexa(vec2 p, float r) { p = abs(p); return max(p.x * .866 + p.y * .5, p.y) - r; }
+      void ring(inout vec3 c, vec2 p, float r) {
+        ink(c, hexa(p, r), .6);
+        // Ligações duplas em lados alternados.
+        for (int k = 0; k < 3; k++) {
+          float a = float(k) * 2.0944 + .5236;
+          vec2 n = vec2(cos(a), sin(a)), t = vec2(-n.y, n.x);
+          ink(c, seg(p, n * r * .78 - t * r * .36, n * r * .78 + t * r * .36), .6);
+        }
+      }
+      void main() {
+        vec3 c = mix(dark, mid, .45 + .4 * pfbm(vUv * 5., vec2(5.)));
+        c = mix(c, light, smoothstep(.74, .95, pnoise(vUv * 1100., vec2(1100.))) * .16);
+        // Marcas de pano úmido.
+        c = mix(c, light, smoothstep(.55, .8, pfbm(vec2(vUv.x * 4. + vUv.y * 3., vUv.y * 22.), vec2(4., 22.))) * .07);
+        vec2 m = from(vec2(9.4, 6.9), .2);
+        ring(c, m, .52);
+        ring(c, m - vec2(.9, .52), .52);
+        ink(c, seg(m, vec2(-.6, -.0), vec2(-1.1, -.3)), .6);
+        vec2 w = from(vec2(-8.9, .1), -.08);
+        if (abs(w.x) < 1.7) ink(c, (w.y - .55 * sin(w.x * 4.6) * exp(-.35 * (w.x + 1.7))) * .55, .6);
+        ink(c, seg(w, vec2(-1.8, 0.), vec2(1.9, 0.)), .4);
+        ink(c, seg(w, vec2(-1.8, -.8), vec2(-1.8, .9)), .4);
+        vec2 o = from(vec2(9.2, .1), .3);
+        for (int k = 0; k < 3; k++) {
+          float a = float(k) * 1.0472;
+          vec2 q = mat2(cos(a), -sin(a), sin(a), cos(a)) * o;
+          ink(c, (length(q * vec2(1., 2.7)) - 1.05) * .5, .5);
+        }
+        ink(c, length(o) - .07, .7);
+        // O de perto do centro aparece na espera e fica sob o tabuleiro durante a partida.
+        ring(c, from(vec2(3.2, -2.7), .1), .32);
+        gl_FragColor = vec4(c, 1.);
+      }`);
+}
+
 /** Fórmica lisa, só com o salpicado miúdo. */
 export function bakeFormica(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
   return bake(gl, s.size, tones(s), /* glsl */ `
