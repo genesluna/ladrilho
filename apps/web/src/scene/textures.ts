@@ -230,6 +230,82 @@ export function bakeDesk(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTar
       void main() { gl_FragColor = vec4(wood(vUv * 2.), 1.); }`);
 }
 
+/** Papel pardo de forrar mesa: fibras, vincos, fita crepe, respingos de tinta e riscos de compasso. */
+export function bakeKraft(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
+  return bake(gl, s.size, tones(s), /* glsl */ `
+      varying vec2 vUv; uniform vec3 dark, mid, light;
+      ${NOISE}
+      ${DECOR}
+      void drop(inout vec3 c, vec2 d, float r, float seed, vec3 tint) {
+        float ang = atan(d.y, d.x);
+        float edge = r * (1. + .07 * sin(ang * 3. + seed) + .05 * sin(ang * 5. + seed * 2.3) + .03 * sin(ang * 9. + seed * 4.1));
+        float len = length(d);
+        // A tinta seca fica mais escura na beirada.
+        vec3 body = tint * mix(1.06, .74, smoothstep(edge * .72, edge * .97, len)) * (.94 + .12 * pnoise(d * 9. + 40., vec2(400.)));
+        c = mix(c, body, smoothstep(edge + .015, edge - .015, len) * .93);
+      }
+      void splat(inout vec3 c, vec2 at, float r, float seed, vec3 tint) {
+        vec2 d = from(at, seed);
+        for (int k = 0; k < 13; k++) {
+          float a = hash(vec2(float(k), seed)) * 6.2832;
+          float far = r * (1.15 + 1.7 * hash(vec2(seed, float(k) + 3.)));
+          drop(c, d - vec2(cos(a), sin(a)) * far, r * (.05 + .13 * pow(hash(vec2(float(k) + 7., seed)), 2.)), seed + float(k), tint);
+        }
+        drop(c, d, r * .62, seed, tint);
+      }
+      void tape(inout vec3 c, vec2 at, vec2 half_, float turn) {
+        for (int k = 0; k < 2; k++) {
+          vec2 d = from(at + (k == 0 ? vec2(CAST.x, -CAST.y) * .5 : vec2(0.)), turn);
+          // As pontas são rasgadas à mão.
+          float torn = .10 * (pnoise(vec2(d.y * 9. + 30., 2.), vec2(400.)) - .5) + .05 * (pnoise(vec2(d.y * 31. + 30., 5.), vec2(900.)) - .5);
+          float in_ = smoothstep(.02, -.02, max(abs(d.x) + torn - half_.x, abs(d.y) - half_.y));
+          if (k == 0) { c *= 1. - .22 * in_; continue; }
+          float crepe = .93 + .10 * pnoise(vec2(d.x * 26. + 60., d.y * 3. + 60.), vec2(900.));
+          c = mix(c, vec3(.80, .72, .52) * crepe, in_ * .9);
+        }
+      }
+      void line(inout vec3 c, float off) {
+        float grain = .55 + .45 * pnoise(vUv * 900., vec2(900.));
+        c = mix(c, vec3(.16, .15, .16), smoothstep(.028, .008, abs(off)) * grain * .55);
+      }
+      void main() {
+        // Fibras curtas em toda direção: num sentido só, viraria madeira.
+        float cloud = pfbm(vUv * 7. + 1.3, vec2(7.));
+        float pulp = pfbm(vUv * 160. + 3.1, vec2(160.));
+        vec3 c = mix(mid, light, smoothstep(.2, .8, cloud) * .25 + smoothstep(.4, .7, pulp) * .35);
+        float hair = smoothstep(.80, .95, pnoise(vec2(vUv.x * 520., vUv.y * 190.), vec2(520., 190.))) + smoothstep(.80, .95, pnoise(vec2(vUv.x * 190. + 9., vUv.y * 520.), vec2(190., 520.)));
+        c = mix(c, dark, min(hair, 1.) * .22);
+        c = mix(c, light * 1.15, smoothstep(.86, .97, pnoise(vUv * 420. + 5., vec2(420.))) * .5);
+        // Dobras de quem veio em pacote: um lado pega luz, o outro faz sombra.
+        vec2 fold = from(vec2(-7.4, 3.6), .0);
+        fold.x += .05 * (pnoise(vUv * 30., vec2(30.)) - .5);
+        fold.y += .05 * (pnoise(vUv * 30. + 7., vec2(30.)) - .5);
+        for (int k = 0; k < 2; k++) {
+          float f = k == 0 ? -fold.x : fold.y;
+          c *= 1. - .24 * smoothstep(.16, 0., f) * step(0., f) + .16 * smoothstep(-.12, 0., f) * step(f, 0.);
+        }
+        // Estudo a compasso, ao lado da grade.
+        vec2 q = from(vec2(9.3, 1.2), .12);
+        line(c, length(q) - 1.5);
+        line(c, length(q - vec2(.75, 0.)) - .75);
+        line(c, length(q + vec2(.75, 0.)) - .75);
+        if (abs(q.x) < 2.1) line(c, q.y);
+        if (abs(q.y) < 1.9) line(c, q.x);
+        splat(c, vec2(-8.6, -.5), .85, 1.7, vec3(.012, .045, .24));
+        splat(c, vec2(9.9, 7.1), .8, 4.2, vec3(.42, .035, .012));
+        splat(c, vec2(-10.1, 7.4), .6, 7.9, vec3(.58, .27, .008));
+        splat(c, vec2(8.1, -6.9), .55, 2.6, vec3(.004, .14, .12));
+        splat(c, vec2(-7., 5.9), .3, 5.5, vec3(.36, .018, .075));
+        tape(c, vec2(-8.6, -7.4), vec2(1.25, .3), .6);
+        tape(c, vec2(7.9, 6.2), vec2(1., .3), -.5);
+        // Os de perto do centro aparecem na espera e ficam sob o tabuleiro durante a partida.
+        splat(c, vec2(3.1, -2.7), .32, 3.3, vec3(.36, .018, .075));
+        splat(c, vec2(-2.5, -1.15), .22, 8.1, vec3(.012, .045, .24));
+        tape(c, vec2(.9, -2.9), vec2(.6, .16), -.35);
+        gl_FragColor = vec4(c, 1.);
+      }`);
+}
+
 /** Couro: gomos miúdos e irregulares, gastos nos altos. */
 export function bakeLeather(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
   return bake(gl, s.size, tones(s), /* glsl */ `
