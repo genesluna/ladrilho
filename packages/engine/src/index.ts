@@ -270,8 +270,10 @@ function* search(deal: Deal, w: number, h: number, size: number, rnd: () => numb
 
       // Dica nesta casa.
       dica: {
-        // Na primeira coluna, dica embaixo de dica quebra a alternância: uma grade em pé em cada cinco saía assim.
+        // Na borda, dica ao lado de dica quebra a alternância. Na primeira coluna, uma grade em pé em cada cinco saía assim;
+        // na primeira linha, só com um banco minúsculo, mas o custo da dica não é garantia.
         if (!c && r && !v) break dica;
+        if (!r && c && !hn) break dica;
         let down = -1;
         const vd = depth[v];
         if (vd >= 2) {

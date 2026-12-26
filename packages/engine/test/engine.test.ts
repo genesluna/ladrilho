@@ -86,6 +86,16 @@ describe('motor de diretas', () => {
         }
       });
 
+  it('com poucas palavras, prefere não fechar a devolver a borda sem alternar', () => {
+    // Seis respostas com a mesma inicial já fizeram a primeira linha sair com duas dicas seguidas.
+    const main = ['PIP', 'PIA', 'PIPPI', 'PA', 'PP', 'PAPA'].map((grid) => ({ grid, answer: grid, clue: 'Teste', theme: 'teste' }));
+    let g: Layout | undefined;
+    try {
+      g = generate({ main, filler: [] }, { w: 5, h: 3 }, seeded(1));
+    } catch { /* não fechar também serve: o que não pode é sair grade errada */ }
+    if (g) audit(g);
+  });
+
   it('aceita outros formatos', () => {
     for (const [w, h] of [[7, 7], [8, 6], [13, 9], [9, 13]]) audit(generate(pick('mistura'), { w, h }, seeded(3)));
   }, 30_000); // confere a validade, não a pressa: cada mudança no banco troca o sorteio, e alguns demoram
