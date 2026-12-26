@@ -15,7 +15,8 @@ const got = <T extends ServerMsg['t']>(to: string, t: T) =>
 beforeEach(() => {
   log = [];
   finished = [];
-  room = new Room('MESA', {
+  // Um código que nunca é resposta: MESA está no banco e passaria por solução vazada.
+  room = new Room('XKQZ', {
     send: (to, msg) => log.push({ to, msg: structuredClone(msg) }),
     deal: async () => deal,
     onFinished: (m) => finished.push(m),
