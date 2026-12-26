@@ -33,6 +33,7 @@
 :root[data-scenery='boteco'] { --ground: #4a2a1b; --cast: 22 10 6; }
 :root[data-scenery='revista'] { --ground: #6d7a75; --cast: 28 34 32; }
 :root[data-scenery='biblioteca'] { --ground: #4a2214; --cast: 24 10 6; }
+:root[data-scenery='atelie'] { --ground: #94785a; --cast: 44 32 20; }
 * { box-sizing: border-box; margin: 0; }
 html, body, #root { height: 100%; overflow: hidden; overscroll-behavior: none; }
 body { background: var(--ground); -webkit-tap-highlight-color: transparent; }
@@ -222,7 +223,8 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .swatch[data-of='boteco'] { --top: #4a3122; --board: #8a2c42; }
 .swatch[data-of='revista'] { --top: #6d7a75; --board: #e8dfc6; }
 .swatch[data-of='biblioteca'] { --top: #5c2a18; --board: #1f5a3c; }
-.swatch[data-of='auto'] { background: conic-gradient(#d09a5c 0 20%, #2b5a70 0 40%, #8a2c42 0 60%, #e8dfc6 0 80%, #1f5a3c 0); }
+.swatch[data-of='atelie'] { --top: #ab8c67; --board: #30343c; }
+.swatch[data-of='auto'] { background: conic-gradient(#d09a5c 0 60deg, #2b5a70 0 120deg, #8a2c42 0 180deg, #e8dfc6 0 240deg, #1f5a3c 0 300deg, #30343c 0); }
 .scenery small { color: var(--ink-2); font-size: 0.88rem; }
 .themes { display: grid; gap: 12px; }
 .themes h3 { margin: 0 0 6px; font: 600 0.84rem 'Figtree Variable'; color: var(--ink-2); }

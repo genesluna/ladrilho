@@ -2,7 +2,7 @@ import type { SceneryId } from '@ladrilho/shared';
 import * as THREE from 'three';
 import { PAPER } from './tile.ts';
 import { activeScenery, useStore } from '../game/store.ts';
-import { bakeBar, bakeDesk, bakeFormica, bakeSand, bakeWood, lampMask, leafMask, palmMask, PATCH, type Wood } from './textures.ts';
+import { bakeBar, bakeDesk, bakeFormica, bakeKraft, bakeSand, bakeWood, lampMask, leafMask, palmMask, PATCH, type Wood } from './textures.ts';
 
 /** Caixa de luz do ambiente que o esmalte reflete: cor, força, posição e tamanho. */
 type Lamp = [color: string, power: number, pos: [number, number, number], size: [number, number, number]];
@@ -22,6 +22,8 @@ interface Look {
   paper?: boolean;
   /** O tabuleiro é um livro antigo: couro com filetes dourados e, de lado, as folhas. */
   book?: boolean;
+  /** O tabuleiro é um estojo de aquarela: lata esmaltada, com tinta seca na moldura. */
+  tin?: boolean;
   /** Fundo das casas, em repouso e na palavra ativa. */
   well: [rest: THREE.Color, lit: THREE.Color];
   sun: string;
@@ -143,6 +145,28 @@ export const LOOKS: Record<SceneryId, Look> = {
       ['#ffe2b0', 5, [-7.5, 6.5, -5], [2.6, 1.4, 2.6]],
       ...[-6, 0, 6].map((x): Lamp => ['#ffcf90', 11, [x, 6, -10.5], [1, 1.5, 0.2]]),
       ['#f3ead8', 2, [0, 10.8, 3], [7, 0.1, 5]],
+    ],
+  },
+  atelie: {
+    ground: (gl) => bakeKraft(gl, { size: 2048, dark: '#5c4630', mid: '#86694a', light: '#a78a67' }),
+    repeat: 144 / PATCH,
+    bump: 0.25,
+    roughness: 0.94,
+    // Grafite: neutro, para as cores em volta aparecerem.
+    board: { size: 1024, planks: 1, dark: '#14161a', mid: '#25282f', light: '#3b404a', seam: 0 },
+    tin: true,
+    well: [new THREE.Color(0.021, 0.023, 0.028), new THREE.Color(0.78, 0.6, 0.34)],
+    sun: '#fff5e6',
+    shade: new THREE.Color(0.38, 0.4, 0.46),
+    leaves: leafMask,
+    indoors: true,
+    sky: '#e6ebf2',
+    bounce: '#7d6c58',
+    walls: '#a39a8e',
+    lamps: [
+      // Janelão de ateliê, de fora a fora.
+      ...[-7.6, -3.8, 0, 3.8].map((x): Lamp => ['#f6f8ff', 9, [x, 6, -10.5], [3.2, 5.4, 0.2]]),
+      ['#eef2fc', 1.8, [0, 10.8, 3], [9, 0.1, 6]],
     ],
   },
 };

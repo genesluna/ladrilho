@@ -11,7 +11,7 @@ import { Decor } from './Decor.tsx';
 import { useLook } from './scenery.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
 import { table, type Table } from './table.ts';
-import { bakeLeather, bakeWood, glyphAtlas } from './textures.ts';
+import { bakeFormica, bakeLeather, bakeWood, glyphAtlas } from './textures.ts';
 import { boardMaterial, deck, glaze, MARGIN, ringGeometry, setPaper, tileMaterial, wellMaterial } from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
@@ -109,11 +109,12 @@ export function Boards() {
   // Trocar de cenário repinta os mesmos materiais: as grades na mesa não são refeitas.
   const look = useLook();
   useLayoutEffect(() => {
-    const wood = (look.book ? bakeLeather : bakeWood)(gl, look.board);
+    const wood = (look.book ? bakeLeather : look.tin ? bakeFormica : bakeWood)(gl, look.board);
     wood.texture.repeat.setScalar(1 / 17);
     setPaper(!!look.paper);
     deck.book.value = look.book ? 1 : 0;
-    Object.assign(mats.board, { map: wood.texture, bumpMap: look.paper ? null : wood.texture, roughness: look.paper ? 0.95 : look.book ? 0.72 : 0.52, needsUpdate: true });
+    deck.tin.value = look.tin ? 1 : 0;
+    Object.assign(mats.board, { map: wood.texture, bumpMap: look.paper || look.tin ? null : wood.texture, roughness: look.paper ? 0.95 : look.book ? 0.72 : look.tin ? 0.44 : 0.52, needsUpdate: true });
     mats.colors.forEach((c, i) => c.copy(look.well[i]));
     return () => wood.dispose();
   }, [gl, mats, look]);

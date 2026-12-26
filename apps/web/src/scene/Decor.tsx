@@ -7,6 +7,7 @@ import { gridPage, puzzlePage } from './newsprint.ts';
 import { Beer, Bottle, Calabresa, Coffee, Coxinhas, Glasses, Magazine, Napkins, Pen, Pencil, Rubber } from './props.tsx';
 import { useLook, useScenery } from './scenery.ts';
 import { MARGIN } from './tile.ts';
+import { Fan, Jar, Notes, Palette, Tubes } from './studio.tsx';
 import { calm } from './view.ts';
 
 type Spot = [x: number, z: number, turn?: number];
@@ -61,6 +62,17 @@ const PROPS: Partial<Record<SceneryId, { left: Prop[]; right: Prop[] }>> = {
     right: [
       { what: <Inkwell />, play: [2.4, -2.2], wait: [-1.5, -2, 0] },
       { what: <Watch />, play: [2.7, 3, 0.3], wait: [-0.2, -1.5, 0.3] },
+    ],
+  },
+  atelie: {
+    left: [
+      { what: <Jar />, play: [-2.6, -4.2], wait: [1, -1.8] },
+      { what: <Palette />, play: [-3.5, 3, 0.25] },
+    ],
+    right: [
+      { what: <Notes />, play: [3, -5, -0.12] },
+      { what: <Tubes />, play: [2.9, 0, 0.35] },
+      { what: <Fan />, play: [3.1, 5.7, -0.08], wait: [-0.8, -1.15, 0] },
     ],
   },
 };

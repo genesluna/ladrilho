@@ -10,7 +10,7 @@ export const FLOOR = 0.05;
 /** Papel da página, na mesma cor em tudo o que é impresso. */
 export const PAPER = '#e8dfc6';
 /** Altura do que está na mesa: a tábua escavada ou, na revista, uma folha quase sem espessura. */
-export const deck = { h: BOARD_H, paper: { value: 0 }, book: { value: 0 } };
+export const deck = { h: BOARD_H, paper: { value: 0 }, book: { value: 0 }, tin: { value: 0 } };
 export function setPaper(on: boolean) {
   deck.paper.value = on ? 1 : 0;
   deck.h = on ? 0.062 : BOARD_H;
@@ -146,13 +146,34 @@ export function boardMaterial() {
     s.uniforms.uPaper = deck.paper;
     s.uniforms.uSheet = { value: new THREE.Color(PAPER) };
     s.uniforms.uBook = deck.book;
+    s.uniforms.uTin = deck.tin;
     s.vertexShader = s.vertexShader
       .replace('#include <common>', `#include <common>\nattribute vec2 aGrid; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>\nvGrid = aGrid; vAt = position.xz + aGrid * .5; vUp = normal.y; vHigh = position.y;`);
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>\nuniform float uPaper, uBook; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
+      .replace('#include <common>', `#include <common>\nuniform float uPaper, uBook, uTin; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
       .replace('#include <color_fragment>', `#include <color_fragment>
-        float gilt = 0.;
+        float gilt = 0., wet = 0.;
+        if (uTin > .5 && vUp > .6) {
+          vec2 past = max(-vAt, vAt - vGrid);
+          float rim = max(past.x, past.y);
+          // Esmalte gasto na beirada, onde a mão pega.
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.34, .35, .37), smoothstep(.36, .43, rim) * .6);
+          if (rim > .0) for (int x = -1; x <= 1; x++) for (int y = -1; y <= 1; y++) {
+            vec2 id = floor(vAt * 1.15) + vec2(x, y);
+            vec3 h = fract(sin(vec3(dot(id, vec2(127.1, 311.7)), dot(id, vec2(269.5, 183.3)), dot(id, vec2(419.2, 371.9)))) * 43758.5453);
+            if (h.x > .46) continue;
+            vec2 d = vAt - (id + .15 + .7 * h.yz) / 1.15;
+            float ang = atan(d.y, d.x);
+            float r = (.05 + .17 * h.y * h.y) * (1. + .08 * sin(ang * 3. + h.z * 20.) + .05 * sin(ang * 5. + h.y * 20.));
+            float k = fract(h.x * 41.);
+            vec3 ink = k < .2 ? vec3(.02, .07, .34) : k < .4 ? vec3(.48, .05, .015) : k < .6 ? vec3(.62, .30, .01) : k < .8 ? vec3(.006, .18, .16) : vec3(.42, .025, .10);
+            float len = length(d);
+            float on = smoothstep(r, r - max(fwidth(len), .012), len) * smoothstep(.0, .03, rim);
+            diffuseColor.rgb = mix(diffuseColor.rgb, ink * mix(1.05, .75, smoothstep(r * .6, r, len)), on);
+            wet = max(wet, on);
+          }
+        }
         if (uBook > .5) {
           // Quanto cada ponto passa da grade, para os filetes acompanharem a moldura.
           vec2 past = max(-vAt, vAt - vGrid);
@@ -186,7 +207,7 @@ export function boardMaterial() {
           if (any(lessThan(vAt, vec2(-.04))) || any(greaterThan(vAt, vGrid + .04))) discard;
           diffuseColor.rgb = mix(uSheet, vec3(.045, .04, .036), max(on.x, on.y) * .85);
         }`)
-      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>\n roughnessFactor = mix(roughnessFactor, .34, gilt);`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>\n roughnessFactor = mix(mix(roughnessFactor, .34, gilt), .6, wet);`)
       .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>\n metalnessFactor = mix(metalnessFactor, .55, gilt);`)
       // Papel não tem borda escavada: tudo recebe a luz como se fosse plano.
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
