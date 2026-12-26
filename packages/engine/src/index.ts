@@ -188,6 +188,14 @@ interface Child {
 }
 
 /**
+ * Casas em que a dica não cabe. Na borda, ao lado de outra dica, ela quebra a alternância: na primeira coluna, uma
+ * grade em pé em cada cinco saía assim; na primeira linha, só com um banco minúsculo, mas o custo da dica não é
+ * garantia. Na última coluna, só serve à palavra que desce, e ela pede duas casas.
+ */
+const noClue = (r: number, c: number, v: number, hn: number, right: number, below: number): boolean =>
+  (c === 0 && r > 0 && v === 0) || (r === 0 && c > 0 && hn === 0) || (right === 0 && below < 2);
+
+/**
  * Busca em feixe, da esquerda para a direita e de cima para baixo. Em cada casa entra
  * uma letra ou uma dica, e só sobrevive a grade em que toda sequência aberta ainda pode
  * virar palavra. Garantias, por construção:
@@ -270,10 +278,6 @@ function* search(deal: Deal, w: number, h: number, size: number, rnd: () => numb
 
       // Dica nesta casa.
       dica: {
-        // Na borda, dica ao lado de dica quebra a alternância. Na primeira coluna, uma grade em pé em cada cinco saía assim;
-        // na primeira linha, só com um banco minúsculo, mas o custo da dica não é garantia.
-        if (!c && r && !v) break dica;
-        if (!r && c && !hn) break dica;
         let down = -1;
         const vd = depth[v];
         if (vd >= 2) {
@@ -292,7 +296,7 @@ function* search(deal: Deal, w: number, h: number, size: number, rnd: () => numb
           if (below < (c > 1 ? 2 : 1)) break dica;
           f1 |= NEED;
         }
-        if (!right && below < 2) break dica;
+        if (noClue(r, c, v, hn, right, below)) break dica;
         push(HASH, 0, 0, right ? 0 : NEED, f1, f2, across, down, 2.4);
       }
 
