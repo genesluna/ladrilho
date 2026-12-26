@@ -4,7 +4,7 @@ Câmera|Encará-la é quebrar a quarta parede|1
 Ação|Grito do diretor, ou gênero de explosões|1
 Lente|Olho de vidro da câmera|1
 Foco|Nitidez da imagem ou da reunião|1
-Luz|Primeira parte de "câmera, ação"|1
+Luz|Vem antes de "câmera, ação"|1
 Filtro|Suaviza a luz, o café e o Instagram|1
 Grua|Guindaste que faz a câmera voar|1
 Trilho|Ferrovia particular da câmera|1
@@ -66,7 +66,7 @@ Maquete|Cidade pronta para Godzilla destruir|1
 Miniatura|Nave enorme que cabe na mesa|1
 Chroma|Fundo verde que vira qualquer lugar|2
 Verde|Cor do fundo que some na pós-produção|1
-Efeito|Especial, feito no computador|1
+Efeito|Especial, criado no computador|1
 Truque|Herança do mágico Méliès|1
 Animação|Desenho que ganha vida, ou entusiasmo|1
 Massinha|Matéria-prima de Wallace e Gromit|1
@@ -241,7 +241,7 @@ Graal|Cálice de Indiana Jones e do Monty Python|1
 Cobra|Terror de Indiana Jones|1
 Caveira|De cristal, no quarto Indiana Jones|1
 Templo|O (?) da Perdição tem carrinho de mina|2
-Mina|Trilhos malucos de Indiana Jones|2
+Mina|Tem trilhos malucos em Indiana Jones|2
 Bicicleta|Roubada em Roma, voadora com o ET|1
 Dedo|Brilha na ponta em ET|1
 Dinossauro|Renasceu do âmbar no parque de Spielberg|1
@@ -262,13 +262,13 @@ Cavalo|Cabeça na cama em O Poderoso Chefão|1
 Cannoli|Leve o doce, deixe a arma|3
 Padrinho|Vito Corleone, no original|1
 Máfia|Família que resolve tudo em família|1
-Gato|Colo de Vito Corleone na primeira cena|1
+Gato|Ocupa o colo de Vito Corleone na abertura|1
 Táxi|Escritório noturno de Travis Bickle|2
 Espelho|Travis Bickle conversava com ele|1
 Moicano|Corte de cabelo de Travis Bickle|2
 Ringue|Local de trabalho de Rocky|1
 Escadaria|Rocky a sobe em festa na Filadélfia|1
-Luva|Par vermelho de Rocky|1
+Luva|Rocky calça uma vermelha em cada mão|1
 Filadélfia|Cidade de Rocky e filme de Tom Hanks|1
 Banco|Forrest Gump senta num e conta a vida|1
 Bombom|Vida em caixa, para a mãe de Forrest|1
@@ -310,7 +310,7 @@ Kylo|Ren, neto problemático de Vader|3
 Anakin|Vader antes da máscara|2
 Padmé|Mãe de Luke e Leia|3
 Tatooine|Planeta de dois sóis|3
-Boba|Fett, caçador de recompensas|3
+Boba|Fett, caçador de recompensas|2
 Grogu|O bebê verde de The Mandalorian|3
 Darth|Título de Vader e de Maul|2
 Kenobi|Obi-Wan, mestre de Anakin|2
@@ -351,7 +351,7 @@ Oz|Mágico que era só um homem atrás da cortina|1
 Dorothy|Não estava mais no Kansas|1
 Kansas|Estado sem cores de Dorothy|1
 Totó|Cachorro de Dorothy, ou cineasta mirim|1
-Tara|Fazenda de Scarlett O'Hara|3
+Tara|Fazenda de Scarlett O'Hara|2
 Cortina|Virou vestido de Scarlett O'Hara|2
 Vento|Levou tudo com Clark Gable|1
 
@@ -440,7 +440,7 @@ Stalker|Guia da Zona em Tarkovski|3
 Zona|Lugar proibido de Stalker|2
 
 # Atores e atrizes
-Audrey|Hepburn, boneca de luxo|2
+Audrey|Hepburn, bonequinha de luxo|2
 Hepburn|Audrey do pretinho ou Katharine dos 4 Oscars|2
 Marilyn|Loura de Quanto Mais Quente Melhor|1
 Monroe|Cantou parabéns ao presidente|1
@@ -485,7 +485,7 @@ Denzel|Washington de Dia de Treinamento|2
 Morgan|Freeman, voz de Deus e de pinguins|2
 Freeman|Morgan de Um Sonho de Liberdade|2
 Samuel|L. Jackson, de Tarantino à Marvel|2
-Hanks|Tom do táxi espacial, do banco e da ilha|1
+Hanks|Tom da Apollo 13, do banco e da ilha|1
 Cruise|Faz as próprias cenas de risco|2
 Pitt|Brad de Clube da Luta|1
 Brad|Pitt, para os íntimos|1
@@ -505,7 +505,7 @@ Rambo|Veterano de faixa na cabeça|1
 Stallone|Escreveu Rocky para ele mesmo viver|1
 Meryl|Streep, recordista de indicações|2
 Streep|Meryl de saltos e Prada|2
-Prada|O diabo veste, e a estagiária sofre|1
+Prada|O diabo veste, e a assistente sofre|1
 Diabo|Veste Prada|1
 Cate|Blanchett, elfa e Bob Dylan|3
 Blanchett|Cate de Tár e Blue Jasmine|3
@@ -563,7 +563,7 @@ Chan|Jackie que quebra os próprios ossos|2
 Jet|Li das artes marciais, jato em inglês|2
 Ledger|Coringa de Oscar póstumo|2
 Joaquin|Phoenix que dançou na escada|3
-Phoenix|Joaquin apaixonado por um sistema, em Ela|3
+Phoenix|Joaquin apaixonado por um sistema, em Ela|2
 Ela|Voz de sistema operacional no filme de Jonze|2
 Barbie|Boneca que fez dupla com Oppenheimer|1
 Ken|Descobre o patriarcado e os cavalos|1
@@ -581,10 +581,10 @@ Marion|Rouba 40 mil e para no motel errado|3
 Travis|Motorista insone de Taxi Driver|2
 Montana|Tony, o Scarface|2
 Scarface|Digam olá ao amiguinho dele|2
-Sonny|Corleone que parou no pedágio errado|3
+Sonny|Corleone que parou no pedágio errado|2
 Fredo|O irmão fraco dos Corleone|3
 Pedágio|Fim da linha para Sonny Corleone|2
-Jules|Recita Ezequiel antes de atirar|3
+Jules|Recita Ezequiel antes de atirar|2
 Vega|Vincent de Pulp Fiction|3
 Marsellus|Wallace, o chefão de Pulp Fiction|3
 Landa|Coronel que pede leite em Bastardos Inglórios|3
@@ -657,12 +657,12 @@ Gladiador|Maximus, por força do ofício|1
 Maximus|General que virou escravo que virou gladiador|2
 Coliseu|Local de trabalho do gladiador Maximus|1
 Areia|Maximus a esfrega nas mãos antes da luta|1
-Biga|Corrida mais famosa de Ben-Hur|2
+Biga|Carro da corrida mais famosa de Ben-Hur|2
 Ben-Hur|Charlton Heston de biga|1
 Espártaco|Todos dizem ser ele|2
 Lawrence|T. E. no deserto, de olhos azuis|2
 Zelig|Homem-camaleão de Woody Allen|3
-Annie|Hall, noiva neurótica|3
+Annie|Hall, noiva nervosa|3
 Manhattan|Ilha em preto e branco de Woody Allen|2
 Hulot|Senhor de cachimbo e capa de Tati|3
 Gelsomina|Palhacinha de A Estrada da Vida|3
@@ -711,7 +711,7 @@ Batata|Colheita de Matt Damon em Marte|1
 Pinguim|Imperador em marcha, ou vilão de Gotham|1
 Marcha|Dos pinguins, em documentário francês|1
 Babe|Porquinho que queria ser cão pastor|2
-Free Willy|Orca que salta sobre o menino|1
+Free Willy|Filme da orca que salta sobre o menino|1
 Orca|Willy, por espécie|1
 Lassie|Collie que sempre volta para casa|1
 Hachiko|Cachorro que esperava na estação|2
@@ -723,7 +723,7 @@ Anêmona|Casa de Nemo, difícil de pronunciar|1
 Wall-E|Robô que compacta lixo e coleciona trecos|1
 Eva|Paixão branca e flutuante de Wall-E|2
 Carl|Viúvo que voou de casa com balões|2
-Ellie|Grande amor do velhinho de Up|3
+Ellie|Grande amor do velhinho de Up|2
 Sulley|Monstro azul de bolinhas roxas|2
 Boo|Menina que não teme os monstros da Pixar|2
 Rex|Tiranossauro inseguro de Toy Story|2
@@ -732,7 +732,7 @@ Andy|Nome escrito na sola da bota de Woody|2
 Garfo|Vira brinquedo em Toy Story 4|2
 Bo Peep|Pastora de porcelana de Toy Story|3
 Merida|Ruiva do arco em Valente|3
-Riley|Menina com cinco emoções na cabeça|3
+Riley|Menina com cinco emoções na cabeça|2
 Tristeza|Azul e indispensável em Divertida Mente|1
 Raiva|Vermelho que pega fogo em Divertida Mente|1
 Medo|Roxo e magrelo em Divertida Mente|1
@@ -744,7 +744,7 @@ Ratatouille|Prato que devolveu a infância a um crítico|1
 Bela|Leitora presa com uma fera|1
 Fera|Tem castelo, rosa e mau humor|1
 Gaston|Caçador que ama o próprio espelho|2
-Candelabro|Mordomo luminoso de A Bela e a Fera|1
+Candelabro|Anfitrião luminoso de A Bela e a Fera|1
 Bule|Mãe de Zip em A Bela e a Fera|2
 Aladdin|Ladrão de pão que ganhou três desejos|1
 Lâmpada|Apartamento apertado do Gênio|1
@@ -768,13 +768,13 @@ Pinta|Marca registrada de cento e um cães|1
 Cinderela|Perde o prazo, a carruagem e o sapato|1
 Abóbora|Carruagem até a meia-noite|1
 Malévola|Não foi convidada para o batizado|1
-Maçã|Presente envenenada da rainha má|1
+Maçã|Presente envenenado da rainha má|1
 Dunga|Anão sem fala, xará do capitão do tetra|1
 Zangado|Anão que nunca acorda bem|1
 Soneca|Anão que cochila no expediente|1
 Anão|São sete, com mina própria|1
 Dengoso|Anão que fica vermelho|1
-Tiana|Princesa que beijou o sapo e virou uma|3
+Tiana|Princesa que beijou o sapo e virou rã|3
 Rapunzel|Usa frigideira e solta os cabelos na torre|1
 Frigideira|Arma de Rapunzel em Enrolados|1
 Stitch|Alienígena azul adotado no Havaí|1
@@ -800,7 +800,7 @@ Banguela|Dragão preto de Soluço|2
 Soluço|Viking franzino que treina dragões|2
 Scrat|Persegue uma noz pela Era do Gelo|3
 Noz|Obsessão do esquilo da Era do Gelo|1
-Manny|Mamute ranzinza da Era do Gelo|3
+Manny|Mamute ranzinza da Era do Gelo|2
 Mamute|Manny, na Era do Gelo|1
 Blu|Arara carioca que não sabia voar|2
 Arara|Ave azul do filme Rio|1
@@ -841,7 +841,7 @@ Bedrock|Cidade da Idade da Pedra|3
 Dino|Bicho de estimação dos Flintstones|2
 Pedrita|Filha do Fred, osso no cabelo|2
 Barney|Vizinho do Fred, bêbado do Moe ou Stinson|2
-Rosie|Robô doméstica dos Jetsons|3
+Rosie|Robô doméstica dos Jetsons|2
 Catatau|Ursinho sensato de Zé Colmeia, ou Leminski|2
 Colmeia|Sobrenome do urso ladrão de cestas|1
 Smurf|Azul que mora em cogumelo|1
@@ -852,7 +852,7 @@ He-Man|Tinha a força e o cabelo chanel|1
 Esqueleto|Vilão de Eternia com risada fina|1
 Gorpo|Mago atrapalhado que não mostra o rosto|3
 Lion|Líder dos Thundercats|2
-Uni|Unicórnia que impede a volta para casa|3
+Uni|Mascote de Bobby na Caverna do Dragão|3
 Tiamat|Dragão de cinco cabeças do desenho|3
 Esponja|Mora num abacaxi no fundo do mar|1
 Abacaxi|Casa de Bob Esponja|1
@@ -881,7 +881,7 @@ Garibaldo|Passarão da Vila Sésamo|2
 Gunther|Garçom que amava Rachel em silêncio|3
 Janice|Oh, meu Deus: a risada de Friends|3
 Elaine|Dança pior que todos em Seinfeld|3
-Dwight|Vende papel e cultiva beterraba|3
+Dwight|Vende papel e cultiva beterraba|2
 Pam|Recepcionista de The Office|3
 Scranton|Cidade da papelaria de The Office|3
 Penny|Vizinha de Leonard e Sheldon|2
@@ -892,10 +892,10 @@ Hurley|Milionário azarado de Lost|3
 Sayid|Iraquiano de Lost|3
 Escotilha|Mistério de metal na selva de Lost|2
 Cuddy|Chefe do doutor House|3
-Meredith|Grey da anatomia|3
+Meredith|Grey da anatomia|2
 Grey|Anatomia de Shonda Rhimes|2
-Jesse|Aprendiz de Heisenberg|3
-Hank|Cunhado da DEA em Breaking Bad|3
+Jesse|Aprendiz de Heisenberg|2
+Hank|Cunhado da DEA em Breaking Bad|2
 Skyler|Senhora Heisenberg|3
 Heisenberg|Chapéu preto de Walter White|2
 Gus|Frango frito e metanfetamina|3
@@ -914,7 +914,7 @@ Drogo|Khal que coroou o cunhado com ouro|3
 Daenerys|Mãe dos dragões|2
 Westeros|Continente de verões longos|2
 Trono|De ferro, desconfortável e disputado|1
-Cooper|Agente que ama café e torta em Twin Peaks|3
+Cooper|Agente que ama café e torta em Twin Peaks|2
 Café|Bom demais, para o agente Cooper|1
 Arquivo|X de Mulder e Scully|1
 Uhura|Oficial de comunicações da Enterprise|3
@@ -924,7 +924,7 @@ Borg|Resistir é inútil|3
 Data|Androide da Enterprise, no calendário|2
 Tardis|Cabine azul maior por dentro|3
 Sherlock|Cumberbatch em Baker Street|1
-Shelby|Thomas de Birmingham|3
+Shelby|Thomas de Birmingham|2
 Boina|Esconde a lâmina em Peaky Blinders|2
 Dustin|Menino sem dentes de Stranger Things|3
 Hawkins|Cidade do Mundo Invertido|3
@@ -941,7 +941,7 @@ Nairóbi|Falsificadora de La Casa de Papel|3
 Tóquio|Narradora de La Casa de Papel|2
 Professor|Cérebro do assalto em La Casa de Papel|1
 Vermelho|Cor do macacão de La Casa de Papel|1
-Mando|Mercenário que adota o bebê verde|3
+Mando|Mercenário que adota o bebê verde|2
 Wandinha|Addams de tranças e nenhum sorriso|1
 Mortícia|Corta as flores e guarda os caules|2
 Addams|Família de mansão e mãozinha|1

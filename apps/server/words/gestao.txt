@@ -101,13 +101,13 @@ Cirillo|Francesco do tomate cronometrado|3
 Pomodoro|Tomate de 25 minutos|2
 Hawthorne|Efeito de render mais por ser observado|3
 Hofstadter|Sua lei conta com ela mesma e ainda atrasa|3
-Peter|Princípio que promove até a incompetência|3
+Peter|Princípio que promove até a incompetência|2
 Dilbert|Tirinha do escritório e do chefe de topete|2
 Murphy|O que pode dar errado fica por conta dele|2
 Price|Deu metade da obra à raiz quadrada do time|3
 Dunbar|Número de cerca de 150 amigos possíveis|3
 Eisenhower|General da matriz de urgente e importante|2
-Moore|Gordon que dobrou os transistores|3
+Moore|Gordon que dobrou os transistores|2
 Amdahl|Limitou o ganho de paralelizar|3
 Occam|Frade da navalha|2
 Hanlon|Navalha que troca maldade por burrice|3
@@ -193,7 +193,7 @@ Urso|Bicho do mercado em baixa|2
 Bolsa|A (?) de valores sobe, a de mão pesa|1
 Juro|Aluguel do dinheiro|1
 Lucro|O que sobra depois de tudo|1
-Ágio|O que se paga acima do valor|1
+Ágio|O que se paga acima do valor|2
 Custo|O (?) afundado não deveria pesar na decisão|2
 Renda|Fixa ou variável, na carteira|1
 Preço|Na etiqueta, sempre termina em 99|1
@@ -215,7 +215,7 @@ Real|Moeda que nasceu em 1994|1
 Dólar|Moeda apelidada de verdinha|1
 Euro|Moeda de Lisboa e Berlim|1
 Libra|Moeda inglesa ou signo|1
-Iene|Moeda dos cartões do kanban|3
+Iene|Moeda do país que inventou o kanban|2
 Ouro|Lastro que Nixon aposentou|2
 Taxa|Letra miúda do banco|2
 Multa|Preço do atraso previsto em contrato|1
@@ -251,7 +251,7 @@ Assunto|Campo que chega com "RES: RES: ENC:"|1
 Agenda|Mostra que não há horário livre até maio|1
 Convite|Bloqueia a agenda alheia|1
 Call|Reunião que ficou chique|1
-Mudo|"Você está no...", refrão da pandemia|1
+Mudo|"Você está no (?)", refrão da pandemia|1
 Câmera|Fechada na reunião das oito|1
 Reunião|Forma prática de adiar decisões|1
 Atraso|Primeiro se nega, depois se replaneja|2
@@ -307,7 +307,7 @@ Truste|Rockefeller montou um de petróleo|2
 Cartel|Concorrentes que combinam o preço|1
 Dumping|Vender barato para quebrar o rival|2
 Monopólio|Um só vende, no mercado e no tabuleiro|1
-Oligopólio|Poucos vendem, muitos pagam|1
+Oligopólio|Poucos vendem, muitos pagam|2
 Franquia|Loja clonada, ou a parte que o seguro não paga|1
 Filial|Empresa fora de casa|1
 Matriz|Sede da empresa ou tabela da álgebra|1
@@ -365,7 +365,7 @@ Auditor|Procura o recibo que falta|1
 Fiscal|Confere a obra ou a prova|1
 Cliente|Muda de ideia depois da homologação|2
 Usuário|Aparece no começo da história, com "como"|2
-Persona|"Como", no início da história de usuário|3
+Persona|Vem depois do "como" na história de usuário|3
 História|Como fulano, quero algo, para um motivo|2
 Tarefa|Menor que a história, maior que o tempo|2
 Ticket|Número que transforma pedido em fila|2
@@ -404,7 +404,7 @@ Escalar|Levar o problema um andar acima|2
 Escalada|Subida do conflito até a diretoria|2
 Ritmo|O (?) sustentável não pede hora extra|2
 Cadência|Regularidade das entregas e do tambor|2
-Tambor|Marca o ritmo na teoria das restrições|1
+Tambor|Marca o ritmo na teoria das restrições|2
 Restrição|O elo mais fraco, para Goldratt|3
 Eficiência|Fazer certo as coisas, para Drucker|2
 Eficácia|Fazer as coisas certas, para Drucker|2
@@ -675,7 +675,7 @@ Bronca|Feedback em volume alto|1
 Silêncio|Resposta para "alguma dúvida?"|1
 Escuta|Ativa no bom líder, ilegal no espião|1
 Depende|Resposta padrão do consultor|2
-Talvez|Não educado|2
+Talvez|Um "não" dito com educação|2
 Não|Resposta que salva o escopo|1
 Sim|Palavra que enche a agenda|1
 Quórum|Mínimo de presentes para valer|1
@@ -707,7 +707,7 @@ Networking|Conhecer gente com cartão na mão|1
 Proativo|Adjetivo obrigatório do currículo|1
 Holístico|Abordagem do todo, no jargão|2
 Escalável|Cresce sem quebrar, no pitch|2
-Robusto|Sistema forte ou café de menos fama|2
+Robusto|Sistema que aguenta o tranco sem cair|1
 Paradigma|Kuhn o quebrou antes dos consultores|2
 LinkedIn|Rede em que todos estão gratos|2
 Currículo|Vida em duas páginas|1
@@ -772,7 +772,7 @@ Cavalo|O (?) de Troia foi entrega sem inspeção|1
 Troia|Aceitou a entrega sem inspecionar|1
 Babel|Torre que parou por falha de comunicação|1
 Pinguim|Trabalha de terno todo dia|2
-Cobra|Dava recompensa, e a criaram, em Délhi|3
+Cobra|Em Délhi, a recompensa fez criarem mais dela|3
 Incentivo|Muda o comportamento, nem sempre como se quis|2
 Cenoura|Incentivo oposto ao chicote|1
 Chicote|Gestão à moda antiga|1
@@ -796,7 +796,7 @@ Ordem|Vem antes do progresso|1
 Progresso|Barra que para em 99%|1
 Avanço|Porcentagem otimista do relatório|2
 Recuo|Volta tática|2
-Parada|Projeto sem verba|2
+Parada|Pausa forçada do projeto sem verba|2
 Retomada|Volta do projeto engavetado|1
 Gaveta|Destino do plano que não teve verba|1
 Verba|Acaba em dezembro e ressuscita em janeiro|1
@@ -812,7 +812,7 @@ Bom|O ótimo é inimigo dele|1
 Ótimo|No (?) de Pareto, um só ganha se outro perde|2
 Limite|O (?) do WIP evita começar demais|2
 Estoico|Sêneca, na estante do executivo|2
-Sêneca|Sem saber o porto, nenhum vento ajuda|2
+Sêneca|Para ele, sem porto nenhum vento ajuda|2
 Vento|Sem rumo, nenhum é favorável|1
 Barco|Estamos todos no mesmo, diz o RH|1
 Remo|Todos puxam juntos, no cartaz motivacional|1
@@ -851,7 +851,7 @@ Síndico|Gestor sem salário de projeto sem fim|1
 Assembleia|Reunião de condomínio com nome solene|1
 
 # Reforço
-Aceito|"Li e...", mentira de um clique|1
+Aceito|"Li e (?)", mentira de um clique|1
 Adesão|Contrato que se assina sem negociar|2
 Adendo|O que o contrato ganha depois de pronto|2
 Acuado|Negociador sem plano B|2

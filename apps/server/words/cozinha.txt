@@ -109,7 +109,7 @@ Malagueta|Pimenta pequena de fama grande|1
 Dedo-de-moça|Pimenta delicada só no nome|1
 Biquinho|Pimenta que não arde e manha de criança|1
 Jalapeño|Pimenta mexicana com til|1
-Habanero|Pimenta que faz o valente suar|2
+Habanero|Pimenta do Yucatán que humilha a jalapeño|2
 Caiena|Pimenta com nome de capital vizinha|2
 Tabasco|Estado mexicano em vidrinho ardido|2
 Curry|Mistura que o indiano chama de masala|1
@@ -182,7 +182,7 @@ Laranja|Fruta que empresta o nome à cor e ao CPF|1
 Tangerina|Mexerica, bergamota ou ponkan|1
 Bergamota|Mexerica do gaúcho|1
 Mexerica|Fruta que o elevador inteiro percebe|1
-Pera|A bela Helena vem com chocolate|2
+Pera|A (?) bela Helena vem com chocolate|2
 Maçã|Caiu na cabeça de Newton, dizem|1
 Banana|Amadurece toda de uma vez, na quinta-feira|1
 Mamão|Fruta com açúcar, na expressão|1
@@ -267,7 +267,7 @@ Broto|Moço bonito de feijão|2
 Azeitona|Caroço traiçoeiro da empada|1
 Picles|Pepino que entrou em conserva|1
 Chucrute|Repolho alemão que azedou|1
-Cuxá|Arroz maranhense de vinagreira|2
+Cuxá|Molho maranhense de vinagreira e gergelim|2
 Salada|Prato que a dieta serve todo dia|1
 Sopa|Mafalda detesta|1
 Caldo|Dizem que o de galinha não faz mal|1
@@ -289,7 +289,7 @@ Codorna|Ave do ovinho de boteco|1
 Ganso|Fornecedor de foie gras|1
 Coelho|Entrega ovos, mas vai à caçarola|1
 Cordeiro|Animal de Deus com hortelã|1
-Carneiro|Buchada dá trabalho a ele|1
+Carneiro|Marido da ovelha e signo de Áries|1
 Cabrito|O bom (?) não berra|1
 Bode|Carne nordestina que expia culpas|1
 Javali|Porco de Obélix|1
@@ -310,7 +310,7 @@ Surubim|Bagre pintado do moqueado|2
 Pacu|Peixe pantaneiro de dentes humanos|2
 Dourado|Peixe que é o rei do rio|2
 Anchova|Peixinho salgado da pizza|1
-Arenque|Peixe que o holandês engole pelo rabo|2
+Arenque|Peixe que o holandês segura pelo rabo e come|2
 Hadoque|Peixe quase xará do capitão do Tintim|2
 Enguia|Peixe em forma de cobra no unagi|2
 Cação|Tubarão disfarçado no cardápio|1
@@ -328,7 +328,7 @@ Vieira|Concha de Santiago e molusco caro|2
 Sururu|Molusco alagoano, ou confusão|2
 Lagostim|Crustáceo de rio com pinças finas|2
 Escargot|Caracol que exige pinça|1
-Ova|Uma "pinoia", ou o ovo do peixe|1
+Ova|Uma "pinoia", ou caviar em potencial|1
 Caviar|Zeca só ouviu falar|1
 Massago|Ovas laranja do sushi|3
 Picanha|Corte com capa de gordura|1
@@ -398,7 +398,7 @@ Feta|Queijo da salada grega|2
 Grana|Padano na Itália, dinheiro no Brasil|2
 Prato|Queijo brasileiro que se põe à mesa vazio|1
 Minas|Queijo frescal de um estado inteiro|1
-Frescal|Queijo mineiro que não envelheceu|1
+Frescal|Queijo mineiro que não envelheceu|2
 Canastra|Queijo mineiro de serra famosa|1
 Serro|Queijo e cidade mineira|2
 Ricota|Queijo feito do soro, segredo da dieta|1
@@ -527,7 +527,7 @@ Tapas|Porções que o espanhol não dá, serve|1
 Tortilla|Omelete de batata em Madri|2
 Gaspacho|Sopa fria andaluza de tomate|2
 Jamón|Presunto ibérico de bolota|2
-Crepe|Panqueca bretã de trigo ou moda|1
+Crepe|Panqueca bretã ou tecido enrugado|1
 Quiche|Torta aberta da Lorena|2
 Lorraine|Quiche de bacon e creme|2
 Omelete|Não se faz sem quebrar ovos|1
@@ -617,7 +617,7 @@ Burrito|Jumentinho mexicano enrolado|1
 Nacho|Triângulo de milho com queijo|1
 Guacamole|Abacate que não vira vitamina|1
 Quesadilla|Tortilha dobrada com queijo|2
-Chilli|Carne texana com feijão e ardência|2
+Chilli|Carne tex-mex com feijão e ardência|2
 Mole|Molho mexicano de chocolate e pimenta|3
 Tamale|Pamonha mexicana|2
 Pozole|Sopa mexicana de milho|3
@@ -635,7 +635,7 @@ Matzá|Pão sem fermento do Êxodo|3
 Gefilte|Bolinho de peixe da ceia judaica|3
 Hot dog|Salsicha no pão, au-au em inglês|1
 Bacalhoada|Peixe de Páscoa em camadas|1
-Alheira|Embutido português que enganou a Inquisição|3
+Alheira|Embutido que teria enganado a Inquisição|3
 Francesinha|Sanduíche do Porto afogado em molho|2
 Açorda|Sopa de pão alentejana|3
 Caldo verde|Sopa portuguesa de couve|1
@@ -693,10 +693,10 @@ Gelato|Sorvete na terra de Dante|1
 Sorvete|Cai no chão sempre na primeira lambida|1
 Sorbet|Gelado sem leite|2
 Picolé|Gelado que termina em palito premiado|1
-Sacolé|Geladinho no saquinho carioca|2
-Affogato|Sorvete afogado em espresso|2
+Sacolé|Geladinho, para o carioca|2
+Affogato|Sorvete que encara um espresso quente|2
 Sundae|Taça de sorvete que lembra domingo|1
-Petit gâteau|Bolinho cujo erro de forno virou recheio|1
+Petit gâteau|Bolinho cujo recheio seria erro de forno|1
 Brownie|Bolo americano que não cresceu|1
 Cookie|Biscoito que o navegador também aceita|1
 Muffin|Bolinho que não admite cobertura|2
@@ -776,7 +776,7 @@ Grapa|Destilado italiano do bagaço|2
 Pisco|Destilado que Peru e Chile disputam|2
 Absinto|Fada verde|2
 Saquê|Arroz fermentado em copinho quadrado|1
-Vermute|Metade amarga do negroni|2
+Vermute|Vinho com ervas, um terço do negroni|2
 Campari|Vermelho amargo do negroni|2
 Aperol|Laranja do spritz|2
 Spritz|Drinque laranja de Veneza|2
@@ -887,7 +887,7 @@ Tábua|Palco da faca|1
 Pilão|Soca paçoca e tempero|1
 Moedor|Transforma grão em pó|1
 Funil|Boca larga, saída estreita|1
-Abridor|Encrenca da lata|1
+Abridor|Vence a lata e a tampinha da garrafa|1
 Saca-rolhas|Abre vinho girando|1
 Mandolina|Fatia legumes e, com descuido, dedos|2
 Cutelo|Faca do açougueiro|1
@@ -919,7 +919,7 @@ Balança|Dá o peso exato da farinha|1
 Timer|Apita quando o bolo está pronto|1
 Air fryer|Fritadeira que nem frita|1
 Micro-ondas|Estoura pipoca e reaquece marmita|1
-Torradeira|Pão que salta|1
+Torradeira|Faz o pão saltar de manhã|1
 Batedeira|Faz a massa do bolo e acorda o vizinho|1
 Mixer|Liquidificador de mão|1
 Maçarico|Doura o crème brûlée|1
@@ -937,7 +937,7 @@ Fritar|Mergulhar em óleo quente|1
 Cozer|Usar a panela, não a agulha|1
 Cozinhar|Pôr em fogo, ou enrolar alguém|1
 Ferver|Chegar aos cem graus|1
-Dourar|Dar cor de ouro à cebola|1
+Dourar|Fritar a cebola só até ganhar cor|1
 Selar|Fechar o bife na chapa, sem carta|1
 Untar|Passar manteiga na forma|1
 Sovar|Bater na massa por amor|1
@@ -952,11 +952,11 @@ Rechear|Pôr o melhor por dentro|1
 Empanar|Vestir de ovo e farinha|1
 Gratinar|Criar casquinha dourada no forno|1
 Refogar|Começar por cebola e alho|1
-Saltear|Fazer pular na frigideira|1
+Saltear|Fazer pular na frigideira|2
 Temperar|Pôr sal, alho e personalidade|1
 Salgar|Errar a mão no tempero|1
 Curar|Amadurecer queijo ou sarar|1
-Defumar|Dar gosto de fumaça|1
+Defumar|Dar ao bacon o gosto da lenha queimada|1
 Grelhar|Marcar com listras de ferro|1
 Marinar|Deixar de molho em vinho e alho|1
 Bater|Transformar clara em neve|1

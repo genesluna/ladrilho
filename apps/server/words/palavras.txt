@@ -33,7 +33,7 @@ Etimologia|Genealogia das palavras|1
 Eufemismo|"Reestruturação", no lugar de demissão|1
 Pleonasmo|"Subir para cima" é um|1
 Vicissitude|Revés que a vida alterna com a sorte|2
-Anacrônico|Fora do tempo, como relógio em Roma antiga|1
+Anacrônico|Fora do tempo, como relógio em Roma antiga|2
 Taciturno|De poucas palavras e cara fechada|2
 Loquaz|Fala pelos cotovelos|2
 Ínterim|Meio-tempo que muitos pronunciam errado|2
@@ -59,9 +59,9 @@ Apto|Pronto para a função|1
 Ardil|Armadilha de astuto|2
 Árduo|Difícil de dar suor|1
 Áureo|Feito de ouro, como certos tempos|1
-Avaro|Conta até os palitos|1
+Avaro|Conta até os palitos|2
 Ávido|Sedento por mais|1
-Azo|Ocasião, motivo: dar a algo|3
+Azo|Ocasião, motivo: dar (?) a algo|3
 Báculo|Cajado de bispo|3
 Balda|Defeito habitual, mania|3
 Bardo|Poeta celta, ou apelido de Shakespeare|2
@@ -156,7 +156,7 @@ Ingente|Enorme, desmedido|3
 Insólito|Fora do habitual|1
 Insosso|Faltou sal|1
 Ira|Pecado capital de Aquiles|1
-Irrisório|Tão pouco que dá riso|1
+Irrisório|Tão pouco que parece piada|2
 Jactância|Mania de se gabar|2
 Jocoso|Que faz rir|2
 Jugo|Canga, domínio|2
@@ -190,7 +190,7 @@ Mote|Tema que a glosa desenvolve|2
 Mor|Maior, reduzido, junto de altar|2
 Módico|Preço que não assusta|2
 Mordaz|Crítica que tira pedaço|2
-Moroso|Lento, como certos processos|1
+Moroso|Lento, como certos processos|2
 Nababo|Vive na opulência|2
 Néscio|Ignorante, tolo|2
 Nexo|Ligação entre causa e efeito|1
@@ -241,7 +241,7 @@ Réprobo|Condenado, malvado|3
 Rês|Boi no singular do matadouro|2
 Rito|Cerimônia com regras|1
 Ríspido|Áspero no trato|1
-Roaz|Que rói|3
+Roaz|Destruidor como dente de rato|3
 Roto|Rasgado que ri do esfarrapado|1
 Rude|Sem polimento|1
 Rubor|Vergonha estampada na cara|1
@@ -254,7 +254,7 @@ Senda|Caminho estreito|2
 Sestro|Cacoete, ou lado esquerdo|3
 Sevo|Cruel, desumano|3
 Sina|Destino já traçado|1
-Sisudo|Não ri nem de piada boa|1
+Sisudo|Não ri nem de piada boa|2
 Soez|Baixo, vulgar|3
 Sói|Costuma, no português do bacharel|3
 Soturno|Sombrio e calado|2
@@ -269,7 +269,7 @@ Tosco|Feito sem capricho|1
 Tredo|Traiçoeiro|3
 Trôpego|Anda cambaleando|2
 Truão|Bobo da corte|3
-Turvo|Água em que se pesca mal|1
+Turvo|Rio barrento, onde o esperto pesca|1
 Ufano|Orgulhoso demais|2
 Úbere|Fértil, ou teta da vaca|2
 Umbral|Soleira da porta e do além|2
@@ -310,7 +310,7 @@ Adágio|Ditado popular, ou andamento lento|2
 Adepto|Seguidor de uma ideia|1
 Adrede|De propósito|3
 Adunco|Curvo como nariz de bruxa|2
-Advérbio|Modifica o verbo e não varia|1
+Advérbio|Classe do "não", do "já" e do "talvez"|1
 Aedo|Cantor da Grécia antiga|3
 Afável|Trata bem até o vendedor insistente|1
 Aforismo|Frase curta com ambição de verdade|2
@@ -339,7 +339,7 @@ Amargo|Gosto de quem perdeu|1
 Amealhar|Juntar moeda por moeda|2
 Ameno|Clima ou conversa agradável|1
 Amiúde|Com frequência|2
-Amorfo|Sem forma definida|1
+Amorfo|Sem forma definida|2
 Anáfora|Repetição no início dos versos|3
 Anátema|Excomunhão, maldição|2
 Anelo|Desejo intenso|3
@@ -372,7 +372,7 @@ Arrimo|Muro ou parente que sustenta|2
 Arrivista|Quer subir a qualquer preço|2
 Arrebol|Vermelhidão do pôr do sol|2
 Arroubo|Êxtase, entusiasmo súbito|2
-Artífice|Quem faz com arte|2
+Artífice|Mestre de ofício, ou autor do plano|2
 Asceta|Renuncia aos prazeres|2
 Ascese|Disciplina de monge|2
 Assaz|Bastante, à moda antiga|2
@@ -383,7 +383,7 @@ Astuto|Raposa, nas fábulas|1
 Atávico|Herdado dos antepassados distantes|2
 Ateu|Não vê ninguém lá em cima|1
 Átimo|Instante mínimo|2
-Átono|Sem acento tônico|1
+Átono|Pronunciado sem força, como o "me"|2
 Atroz|De crueldade extrema|1
 Audaz|A sorte o ajuda, diz o provérbio|1
 Augúrio|Presságio tirado do voo das aves|2
@@ -405,10 +405,10 @@ Barganha|Troca com pechincha|1
 Basbaque|Olha tudo de boca aberta|2
 Bastião|Fortaleza, ou defensor|2
 Bazófia|Vanglória de fanfarrão|2
-Belicoso|Sempre pronto para a guerra|1
+Belicoso|Sempre pronto para a guerra|2
 Beligerante|País em guerra|1
 Benesse|Vantagem, nem sempre merecida|2
-Benévolo|De boa vontade|1
+Benévolo|De boa vontade|2
 Bisonho|Inexperiente, acanhado|2
 Blandícia|Carinho, afago|3
 Blasé|Já viu de tudo e boceja|2
@@ -428,14 +428,14 @@ Cacófato|"Boca dela" esconde um|2
 Caduco|Perdeu o prazo ou o juízo|1
 Cadafalso|Palco do carrasco|2
 Calão|Gíria baixa|2
-Calhamaço|Livro que serve de peso de porta|1
+Calhamaço|Livro que serve de peso de porta|2
 Calhorda|Sujeito desprezível|1
 Calidez|Qualidade do que aquece|2
 Calúnia|Acusação falsa de crime|1
 Candor|Inocência, pureza|2
 Canhestro|Desajeitado|2
 Canoro|Que canta bem, como certos pássaros|2
-Capcioso|Pergunta com armadilha|1
+Capcioso|Argumento com armadilha dentro|2
 Capitoso|Vinho que sobe à cabeça|3
 Carcoma|Inseto que rói a madeira|3
 Carola|Não sai da igreja|1
@@ -461,7 +461,7 @@ Clichê|Frase batida como coração partido|1
 Coalhado|Cheio, como o mar de velas|2
 Coibir|Impedir, reprimir|2
 Colóquio|Conversa, ou evento acadêmico|2
-Comedido|Não passa da medida|1
+Comedido|Sabe parar no segundo brigadeiro|2
 Compungido|Com pesar estampado no rosto|2
 Conciso|Diz tudo em pouco|1
 Concórdia|Paz entre os envolvidos|1
@@ -476,7 +476,7 @@ Corifeu|Regente do coro grego|3
 Corja|Bando de malfeitores|2
 Coruscar|Brilhar como relâmpago|3
 Crápula|Canalha de marca maior|1
-Crédulo|Acredita em corrente de mensagem|1
+Crédulo|Engole qualquer corrente de mensagem|1
 Crepúsculo|Fim do dia, ou vampiros adolescentes|1
 Crível|Dá para acreditar|1
 Cruento|Banhado de sangue|2
@@ -575,7 +575,7 @@ Facécia|Dito engraçado|3
 Facínora|Criminoso cruel|2
 Factótum|Faz-tudo com nome latino|3
 Facúndia|Eloquência|3
-Famélico|Morto de fome|1
+Famélico|Morto de fome|2
 Fanal|Farol, guia luminoso|3
 Fanfarrão|Conta vantagem que não tem|1
 Farândola|Dança provençal, bando de maltrapilhos|3
@@ -586,7 +586,7 @@ Fatídico|Dia que ninguém esquece, pelo pior|1
 Fecundo|Autor de muitas obras|2
 Felino|Relativo a gatos|1
 Ferino|Comentário que machuca|2
-Férreo|Vontade feita de metal|1
+Férreo|Feito do metal dos trilhos e das vontades|2
 Fero|Selvagem, em verso|3
 Férula|Palmatória|3
 Fímbria|Franja, borda|3
@@ -595,14 +595,14 @@ Flébil|Choroso, lacrimoso|3
 Flanar|Passear sem rumo por Paris|2
 Florete|Espada de esgrima|2
 Fluido|Corre sem travar|1
-Fonema|Som que distingue "pata" de "bata"|1
+Fonema|Som que distingue "pata" de "bata"|2
 Fosco|Sem brilho|1
 Frêmito|Tremor de emoção|2
 Frenesi|Agitação de fã na grade|1
 Frívolo|Leve demais para ser levado a sério|1
 Fugidio|Que escapa facilmente|2
 Fulgor|Brilho intenso|1
-Fúlgido|Sol da liberdade em raios assim|2
+Fúlgido|Cada raio do sol da liberdade, no hino|2
 Fulo|Furioso da vida|1
 Funesto|Que traz morte ou desgraça|2
 Furor|Causa quem arrebata plateias|1
@@ -655,16 +655,16 @@ Húbris|Desmedida que perde o herói grego|3
 Idílico|Perfeito como férias no campo|2
 Idioma|O português é o nosso|1
 Idiota|Romance de Dostoiévski, com artigo|2
-Ignóbil|Sem nobreza alguma|2
+Ignóbil|Baixo, sem grandeza de caráter|2
 Ignoto|Desconhecido|2
 Iguaria|Prato fino|1
-Ilibado|Reputação sem mancha|2
+Ilibado|Sem mancha, como o nome do bom juiz|2
 Imane|Desmedido, enorme|3
-Imberbe|Ainda sem barba|1
+Imberbe|Ainda sem barba|2
 Imbróglio|Confusão à italiana|2
 Imbuir|Impregnar de ideias|2
 Imolar|Oferecer em sacrifício|2
-Impávido|Colosso sem medo no hino|1
+Impávido|Colosso sem medo no hino|2
 Impasse|Ninguém cede, nada anda|1
 Ímpeto|Impulso súbito|1
 Impigem|Coceira na pele|3
@@ -677,7 +677,7 @@ Incólume|Escapou sem dano|2
 Incúria|Falta de cuidado|3
 Indelével|Tinta que não se apaga|1
 Índole|Boa ou má, vem de berço|1
-Indômito|Que não se deixa domar|2
+Indômito|Espírito que não aceita rédea|2
 Inefável|Não cabe em palavras|2
 Inércia|O sofá em pleno domingo|1
 Inexorável|Não cede, como o tempo|2
@@ -688,7 +688,7 @@ Ingênuo|Cai na mesma pegadinha|1
 Inglório|Esforço sem reconhecimento|2
 Iníquo|Injusto e perverso|2
 Insigne|Notável, ilustre|2
-Insípido|Água, segundo a escola|1
+Insípido|Faz trio com inodoro e incolor, na escola|1
 Insone|Conta carneiros até amanhecer|1
 Instar|Pedir com insistência|2
 Ínsua|Ilhota de rio|3
@@ -722,7 +722,7 @@ Largueza|Generosidade|2
 Latente|Existe, mas ainda não apareceu|2
 Láurea|Coroa do vencedor|2
 Lazer|Folga bem aproveitada|1
-Léxico|O vocabulário inteiro de uma língua|1
+Léxico|O vocabulário inteiro de uma língua|2
 Leal|Cão, por fama|1
 Lema|Frase do brasão|1
 Lenitivo|Alívio para a dor|2
@@ -757,7 +757,7 @@ Matreiro|Raposa velha|2
 Mavioso|Canto doce e suave|2
 Mazela|Ferida ou problema crônico|2
 Medrar|Crescer, prosperar|2
-Melífluo|Fala que escorre como mel|2
+Melífluo|Doce e suave, como tom de bajulador|2
 Mesquinho|Divide a conta até o centavo|1
 Mester|Ofício, arte|3
 Meta|Prefixo do que fala de si|2
@@ -792,8 +792,8 @@ Nobre|Título ou gás que não se mistura|1
 Nobreza|Obriga, segundo os franceses|2
 Nocivo|Faz mal à saúde|1
 Nômade|Endereço incerto, tenda certa|1
-Notívago|Só funciona depois da meia-noite|1
-Nuança|Diferença sutil|1
+Notívago|Só funciona depois da meia-noite|2
+Nuança|Diferença sutil|2
 Núncio|Embaixador do papa|2
 Nugas|Ninharias|3
 Nupérrimo|Recentíssimo, para gramáticos|3
@@ -807,7 +807,7 @@ Odor|Cheiro que o perfume disfarça|1
 Olvido|Esquecimento|2
 Olente|Perfumado, em poesia|3
 Opaco|Vidro que não deixa ver|1
-Opulento|Rico de transbordar|1
+Opulento|Rico de transbordar|2
 Oráculo|Delfos tinha um, ambíguo|1
 Orbe|Globo, mundo|2
 Orago|Santo padroeiro da igreja|3
@@ -818,7 +818,7 @@ Outorgar|Conceder por documento|2
 Pacato|Cidadão que não faz barulho|1
 Pachorra|Calma irritante|2
 Paladino|Cavaleiro defensor de causas|2
-Palavrório|Muita conversa, nenhum conteúdo|1
+Palavrório|Muita conversa, nenhum conteúdo|2
 Pálido|Quem viu fantasma|1
 Palerma|Tolo, bobo|1
 Pândega|Farra alegre|2
@@ -827,7 +827,7 @@ Panegírico|Discurso de elogio|2
 Parvo|Tolo, em Gil Vicente|2
 Parônimo|"Cumprimento" para "comprimento"|2
 Patife|Sem-vergonha|1
-Pávido|Apavorado|2
+Pávido|Medroso, ao contrário do colosso do hino|2
 Paúra|Medo de sotaque italiano|2
 Pecha|Defeito que gruda na fama|2
 Pecúlio|Dinheiro juntado aos poucos|2
@@ -836,7 +836,7 @@ Pélago|Mar profundo|3
 Penúria|Miséria extrema|1
 Penumbra|Quase sombra|1
 Peremptório|"Não" sem apelação|2
-Perjuro|Quebrou o juramento|2
+Perjuro|Mentiu depois de pôr a mão na Bíblia|2
 Petiz|Criança pequena|2
 Píncaro|Ponto mais alto do monte|2
 Piegas|Sentimental demais|1
@@ -860,7 +860,7 @@ Presto|Rápido, na partitura|2
 Prodígio|Criança como Mozart|1
 Proêmio|Prefácio com nome grego|3
 Profícuo|Que rende bons frutos|2
-Prófugo|Fugitivo|3
+Prófugo|Desertor que anda errante|3
 Prolepse|Antecipação da objeção|3
 Prosaico|Banal, sem poesia|2
 Prosápia|Linhagem, ou orgulho dela|3
@@ -907,7 +907,7 @@ Rufião|Brigão de taverna|2
 Rusga|Briguinha de casal|2
 Sáfico|Relativo à poeta de Lesbos|2
 Safo|Livrou-se da encrenca|2
-Salobro|Água quase salgada|2
+Salobro|Como o gosto da água do mangue|2
 Sanar|Curar ou corrigir a falha|1
 Sandeu|Tolo, idiota|3
 Sândalo|Perfuma o machado que o fere|2
@@ -964,7 +964,7 @@ Temerário|Arriscado além da conta|2
 Tenro|Macio como broto|2
 Tépido|Nem quente, nem frio|2
 Tertúlia|Reunião literária entre amigos|2
-Tese|Vem antes da antítese|1
+Tese|O doutorando a defende diante da banca|1
 Tétrico|De dar calafrios|2
 Tez|Pele do rosto|2
 Tíbio|Morno, sem convicção|2
@@ -989,7 +989,7 @@ Túmido|Inchado|3
 Tunante|Vadio trapaceiro|3
 Turba|Multidão em desordem|2
 Turíbulo|Balança o incenso na missa|2
-Ufanismo|Orgulho exagerado da pátria|1
+Ufanismo|Orgulho exagerado da pátria|2
 Ultraje|Ofensa grave, a rigor na banda|1
 Úmbrio|Natural da região de Assis|3
 Ungir|Untar com óleo sagrado|2
@@ -1002,15 +1002,15 @@ Vacante|Cargo sem ocupante|2
 Vagar|Andar sem rumo|1
 Vaidade|Tudo é isso, diz o Eclesiastes|1
 Valhacouto|Esconderijo de bandidos|3
-Vândalo|Povo que saqueou Roma|1
+Vândalo|Saqueou Roma em 455, hoje picha muro|1
 Vanglória|Orgulho sem motivo|2
 Vaticínio|Previsão de profeta|2
 Veleidade|Vontade passageira|2
 Vendeta|Vingança de família corsa|2
 Vênia|Licença pedida no tribunal|2
-Verborrágico|Fala sem parar|1
+Verborrágico|Fala sem parar|2
 Verdugo|Carrasco|2
-Vereda|Caminho estreito do grande sertão|1
+Vereda|Caminho estreito do grande sertão|2
 Vergel|Pomar, jardim|3
 Vernáculo|A língua da terra|2
 Verossímil|Parece verdade|1
@@ -1030,7 +1030,7 @@ Visgo|Cola natural de prender pássaro|2
 Vítreo|Olhar sem vida, transparente|2
 Vitupério|Insulto violento|3
 Vizinho|Dono da grama mais verde|1
-Vocativo|Chama: "Ó, de casa!"|2
+Vocativo|Chama: "Ó de casa!"|2
 Vogal|Cinco letras, mais sons|1
 Volição|Ato da vontade|3
 Volúpia|Prazer dos sentidos|2
@@ -1085,14 +1085,14 @@ Artigo|Pode ser definido, de lei ou de jornal|1
 Numeral|Dois, para o gramático|1
 Pronome|Está no lugar do substantivo|1
 Próclise|"Me dá um cigarro", de Oswald|2
-Ênclise|"Dá-me um cigarro", diz a gramática|2
+Ênclise|"Dê-me um cigarro", diz a gramática|2
 Mesóclise|Encaixa o pronome no meio do futuro|2
 Oxítona|"Café", pela última sílaba|1
 Dígrafo|Duas letras, um som só, como em "ninho"|2
 Coesão|Costura do texto|2
 Regência|Exige que se assista ao filme|2
 Radical|Raiz da palavra, ou esporte de risco|1
-Afixo|Prefixo ou sufixo|2
+Afixo|Gruda no radical, na frente ou atrás|2
 Gíria|Envelhece mais rápido que a moda|1
 Bordão|Frase de humorista, ou cajado|1
 Jura|Promessa de amor|1
@@ -1112,7 +1112,7 @@ Hieróglifo|Escrita que Champollion decifrou|1
 Runa|Letra viking|2
 Exegese|Interpretação minuciosa do texto|2
 Digressão|Desvio do assunto principal|2
-Errata|Pede desculpas pelos erros do livro|1
+Errata|Lista das falhas que o livro confessa|1
 Glifo|Desenho de cada letra|2
 Vocábulo|Unidade de dicionário|1
 Poliglota|Pede café em cinco línguas|1
@@ -1129,8 +1129,8 @@ Arrostar|Encarar o perigo|3
 Olvidar|Esquecer, com elegância|2
 Encetar|Começar, dar início|2
 Anelar|Desejar muito, ou dedo da aliança|2
-Fruir|Desfrutar|2
-Aturdir|Atordoar|2
+Fruir|Aproveitar, no vocabulário do jurista|2
+Aturdir|Deixar tonto de espanto|2
 Adular|Puxar o saco|1
 Lograr|Conseguir, ou passar a perna|2
 Esboroar|Desfazer em pó|3
@@ -1171,11 +1171,11 @@ Atiçar|Mexer na brasa|2
 Atolar|Ficar preso no barro|1
 Babado|Fofoca, ou enfeite de saia|1
 Bairro|Mooca, Copacabana ou Savassi|1
-Barulho|Shakespeare fez muito por nada|3
+Barulho|Shakespeare fez muito por nada|2
 Bedelho|Mete-o quem não foi chamado|1
 Bélico|Próprio da guerra|2
 Betume|Asfalto em estado natural|3
-Biruta|Maluco, ou vento do aeroporto|2
+Biruta|Maluco, ou dedo-duro do vento na pista|2
 Bocado|Tanto que se come de uma vez|2
 Bocejo|Abertura contagiosa|1
 Boêmio|Volta para casa com o leiteiro|2
@@ -1207,7 +1207,7 @@ Certeza|Só da morte e dos impostos|2
 Cerzir|Remendar sem deixar marca|3
 Cessar|Verbo que pede fogo, na trégua|2
 Chaminé|Entrada do Papai Noel|1
-Chegar|Último ato da viagem|1
+Chegar|Encerrar a viagem e tocar a campainha|1
 Chorar|Inútil sobre o leite derramado|1
 Chover|Cair canivete, no exagero|2
 Cidade|São Paulo é, e também estado|1
@@ -1292,7 +1292,7 @@ Galera|Turma, ou barco a remo|2
 Galgar|Subir os degraus da carreira|3
 Garoar|Chover à paulistana|2
 Garupa|Lugar do carona na moto|1
-Gelado|Sorvete, em Lisboa|3
+Gelado|Sorvete, em Lisboa|2
 Gemada|Ovo batido da vovó|2
 Gentil|Mãe assim, no Hino Nacional|2
 Geração|Perdida, para Gertrude Stein|3
@@ -1307,7 +1307,7 @@ Jantar|Refeição à luz de velas|1
 Jazigo|Imóvel para a eternidade|2
 Jejuar|Preparar-se para o exame de sangue|1
 Joelho|Dobra-se para pedir a mão|1
-Jogador|Herói de Dostoiévski na roleta|3
+Jogador|Herói de Dostoiévski na roleta|2
 Julgar|Bater o martelo|2
 Juntar|O que se faz com os trapinhos|2
 Ladrar|O cão que faz isto não morde|1
@@ -1324,7 +1324,7 @@ Maroto|Como o sorriso de quem aprontou|2
 Matraz|Balão de vidro do químico|3
 Mendigo|Disfarce de Ulisses em Ítaca|3
 Menina|A (?) dos olhos é a preferida|1
-Menino|O Maluquinho, de Ziraldo|1
+Menino|O (?) Maluquinho, de Ziraldo|1
 Milênio|Virou em 2001, não em 2000|2
 Minuto|O (?) de silêncio homenageia|1
 Míssil|Voa com endereço e não volta|2
@@ -1358,7 +1358,7 @@ Peludo|Como o Chewbacca|1
 Pensar|Verbo que vem antes do logo existo|1
 Pequeno|Como o Príncipe de Saint-Exupéry|1
 Pescar|Melhor ensinar isto que dar o peixe|1
-Picada|Trilha no mato, ou do mosquito|2
+Picada|Trilha no mato, ou obra do mosquito|2
 Pinote|Salto de cavalo xucro|2
 Pintar|Verbo do sete, para as crianças|1
 Piscar|Fechar um olho em cumplicidade|1
@@ -1405,7 +1405,7 @@ Suéter|Presente de tia no inverno|2
 Sumiço|O (?) da meia na máquina é mistério|1
 Também|Resposta ao eu te amo|1
 Tardar|O que a justiça faz, mas sem falhar|2
-Telhado|Quem tem o de vidro não atira pedra|1
+Telhado|Quem tem (?) de vidro não atira pedra|1
 Tender|O presunto do Natal|1
 Tímido|Fica vermelho à toa|1
 Tingir|Esconder os brancos|2

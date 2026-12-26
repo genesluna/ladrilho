@@ -2,7 +2,7 @@ Kerning|Ajuste entre letras que, malfeito, tira o sono|3
 Serifa|Pezinho que a Helvetica dispensa|2
 Helvetica|Tipo suíço que ganhou documentário próprio|2
 Gestalt|Escola que vê o todo antes das partes|2
-Grade|Estrutura invisível que o leitor nunca vê|2
+Grade|Estrutura que alinha a página sem aparecer|2
 Contraste|O que falta ao cinza-claro sobre branco|1
 Paleta|Do pintor ou do produto, põe limite nas cores|2
 Matiz|O nome da cor, antes de saturação e brilho|2
@@ -16,7 +16,7 @@ Figma|Onde quarenta cursores discutem um botão|3
 Vetor|Escala sem perder a forma|2
 Pixel|Quadradinho mínimo das maiores discussões|1
 Bauhaus|Escola alemã de cadeiras tubulares|2
-Minimalismo|Menos é mais, inclusive no orçamento do texto|1
+Minimalismo|Menos é mais, levado ao pé da letra|2
 Hierarquia|Faz o olho saber por onde começar|2
 Ícone|O disquete sobrevive como um|2
 Disquete|Morto na vida real, vivo no botão de salvar|1
@@ -174,13 +174,13 @@ Guache|Aquarela opaca de criança e ilustrador|2
 Zoom|Duzentos por cento para achar o pixel torto|1
 Camada|O Photoshop as empilha, o bolo também|1
 Layer|A camada, no menu em inglês|2
-Alfa|Canal da transparência|3
+Alfa|Canal da transparência|2
 Filtro|Embeleza a foto e coa o café|1
 Máscara|Esconde sem apagar, na camada e no baile|1
 Degradê|Cor que muda de ideia no caminho|2
 Âncora|Ponto que segura a curva de Bézier|2
 Bézier|Engenheiro da Renault por trás das curvas|3
-Curva|A reta de Niemeyer|2
+Curva|O que Niemeyer preferia ao ângulo reto|1
 Nó|Ponto do vetor, ou da gravata|2
 Azul|Klein registrou uma fórmula só dele|2
 Rosa|Schiaparelli tinha um choque desta cor|3
@@ -258,7 +258,7 @@ Lautrec|Cartazista do Moulin Rouge|2
 Cassandre|Cartazista do transatlântico Normandie|3
 Lissitzky|Russo da cunha vermelha|3
 Rodchenko|Construtivista das fotos em diagonal|3
-Mondrian|Vestiu as retas e as cores primárias|2
+Mondrian|Pintor de retas pretas e cores primárias|1
 Stijl|O estilo, em holandês, com "De" na frente|3
 Dada|Movimento que assinou um mictório|2
 Kitsch|Pinguim de geladeira em alemão|2
@@ -311,7 +311,7 @@ Corte|Desenho que fatia o prédio|2
 Fachada|Rosto do prédio, ou só aparência|1
 Maquete|Cidade onde ninguém passa de dois centímetros|2
 Escada|A (?) de Escher sobe para sempre|1
-Rampa|Subida gentil com rodas|1
+Rampa|Subida gentil com quem anda de rodas|1
 Porta|Se precisa de placa, o design falhou|2
 Janela|Abertura na parede ou no Windows|1
 Telha|Moldada na coxa, diz a lenda|1
@@ -570,7 +570,7 @@ Luva|Diz-se do que serve perfeitamente|1
 Meia|Some uma de cada par na lavagem|1
 Colete|Peça sem mangas do terno e do fotógrafo|1
 Colar|Verbo e joia de pescoço|1
-Anel|Um para todos dominar|1
+Anel|Um para a todos governar, em Tolkien|1
 Brinco|De pérola, no quadro de Vermeer|1
 Look|Visual do dia, em inglês|1
 Brechó|Loja em que o velho vira achado|1
@@ -657,7 +657,7 @@ Plágio|Inspiração sem crédito|1
 Cópia|A segunda via de tudo|1
 Detalhe|Deus mora nele, dizia o ditado de Mies|2
 Menos|É mais, no lema minimalista|1
-Mais|É igual a menos, no lema minimalista|2
+Mais|Menos é (?), no lema minimalista|1
 Musa|Inspirava antes do Pinterest|2
 Dom|Talento que dispensa horas de treino, dizem|2
 Olhar|O (?) do designer se treina|2
@@ -765,7 +765,7 @@ Flat|Design sem sombra nem relevo|3
 Aqua|Visual de balas molhadas do primeiro Mac OS X|3
 Metrópolis|Cidade retrofuturista de Fritz Lang|2
 Neumorfismo|Botões que parecem inflados no fundo|3
-Skeumorfismo|Agenda digital com costura de couro|3
+Esqueumorfismo|Agenda digital com costura de couro|3
 Interface|Fronteira entre a pessoa e a máquina|1
 Interação|Conversa entre gesto e resposta|2
 Ergonomia|Estudo que evita a dor nas costas|1
@@ -943,7 +943,7 @@ Aquarela|Pintura de água e música de Toquinho|1
 Têmpera|Tinta com gema de ovo|2
 Afresco|Pintura que entra no reboco úmido|2
 Gravura|Imagem que nasce em série|2
-Xilogravura|Matriz de madeira do cordel|1
+Xilogravura|Matriz de madeira do cordel|2
 Litografia|Impressão a partir da pedra|2
 Buril|Ferramenta do gravador de metal|3
 Goiva|Ferramenta que cava a madeira da matriz|3
@@ -969,7 +969,7 @@ Easing|Aceleração suave da animação|3
 Loop|Animação que não acaba|2
 Quadro-chave|Marco da animação na linha do tempo|3
 Pixar|Estúdio da luminária saltitante|1
-Luxo|Luminária mascote da Pixar|3
+Luxo|Luminária mascote da Pixar|2
 Disney|Criou o rato antes do mouse|1
 Tron|Filme de linhas de neon dentro do computador|3
 Bond|James das aberturas de Maurice Binder|2

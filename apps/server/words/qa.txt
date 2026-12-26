@@ -179,7 +179,7 @@ Rastro|O log deixa, o criminoso tenta apagar|1
 Lupa|Ferramenta de Holmes e ícone da busca|1
 Holmes|Elimina o impossível e fica com a verdade|2
 Watson|Médico que anota os casos do detetive|2
-Doyle|Pai de Holmes que acreditava em fadas|3
+Doyle|Pai de Holmes que acreditava em fadas|2
 Poirot|Belga de bigode e pequenas células cinzentas|2
 Marple|Solteirona que resolve crimes tricotando|3
 Agatha|Rainha do crime, a Christie|1
@@ -291,7 +291,7 @@ Ockham|Frade franciscano da navalha|3
 Navalha|A (?) de Ockham corta hipóteses de sobra|2
 Gato|O (?) de Schrödinger passa e falha de uma vez|2
 Monty|Apresentador das três portas do paradoxo|3
-Bode|Está atrás de duas das três portas|3
+Bode|Está atrás de duas das três portas|2
 Teste cego|Provador não sabe o que bebe|1
 Placebo|Pílula de farinha que faz efeito|1
 Controle|Grupo que não recebe o remédio|2
@@ -318,7 +318,7 @@ Azar|Risco sem planilha|2
 Sorte|Estratégia de teste não recomendada|2
 Aposta|Risco que se corre por gosto|1
 Roleta|Teste russo que ninguém deve repetir|2
-Moeda|Teste de dois resultados possíveis|2
+Moeda|Lançada, é um teste de dois resultados|2
 Seguro|Vende tranquilidade por apólice|1
 Apólice|Contrato de quem calcula riscos|1
 Perigo|Risco que já mostra os dentes|2
@@ -413,15 +413,15 @@ Rede|Embaixo do trapézio e da refatoração|2
 Trapézio|Arte que pede rede de segurança|2
 Capacete|Obrigatório na obra e no crash test|1
 Colete|À prova de balas, alguém teve de testar|1
-Cinto|Airbag sozinho não basta|2
-Airbag|Teste que ninguém quer fazer duas vezes|2
+Cinto|Sem ele, o airbag sozinho não basta|2
+Airbag|Bolsa que só se testa batendo o carro|2
 Freio|Testa-se antes da ladeira|1
 Ladeira|Mau lugar para testar o freio|1
 Pneu|O estepe raramente é testado|1
 Estepe|Descobre-se vazio no pior momento|1
 Extintor|Quebre o vidro em caso de incêndio|1
 Incêndio|O dev apaga um por dia, figuradamente|1
-Fogo|Prova que o metal nobre aguenta|2
+Fogo|A prova de (?) separa o ouro do resto|2
 Bombeiro|Apaga incêndio e não o causou|1
 Simulado|Ensaio do vestibular ou da evacuação|1
 Simular|Fingir falta ou falha|1
@@ -755,7 +755,7 @@ Igual|O que o assert espera do resultado|1
 Diferente|Assim veio o resultado, e o teste acusou|1
 Esperado|Par do obtido no relato de defeito|2
 Obtido|O resultado que decepcionou o esperado|2
-Real|O caso de uso que ninguém previu|2
+Real|Mundo onde o usuário faz o que ninguém previu|2
 Verídico|Baseado em fatos|1
 Sincero|Dá feedback sem anestesia|1
 Honesto|Diógenes o procurava de lanterna|2

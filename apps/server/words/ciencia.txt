@@ -51,7 +51,7 @@ Rim|Filtro que trabalha em dupla|1
 Fêmur|O osso mais longo do corpo|1
 Tíbia|Osso da canela, e flauta romana|2
 Ulna|Nome atual do antigo cúbito|2
-Rádio|Osso do antebraço que Marie Curie descobriu|3
+Rádio|Osso do antebraço que Marie Curie descobriu|2
 Úmero|Osso que vai do ombro ao cotovelo|2
 Costela|Matéria-prima de Eva|1
 Crânio|Hamlet conversou com um|1
@@ -87,7 +87,7 @@ DNA|Hélice dupla da herança (sigla)|1
 RNA|Mensageiro de fita única (sigla)|2
 ATP|Moeda de energia da célula (sigla)|3
 Núcleo|Sede do DNA na célula|1
-Célula|Robert Hooke a batizou ao olhar cortiça|1
+Célula|Robert Hooke a batizou ao olhar cortiça|2
 Neuro|Prefixo dos assuntos nervosos|1
 Axônio|Cabo de saída do neurônio|2
 Glia|Células que dão suporte aos neurônios|3
@@ -242,9 +242,9 @@ Coração|Bomba de quatro câmaras|1
 Umbigo|Cicatriz que todo mundo tem|1
 Átomo|Indivisível, até Rutherford dividir|2
 Íon|Átomo que perdeu ou ganhou elétron|1
-Ânion|Íon de carga negativa|2
-Cátion|Íon de carga positiva|2
-Elétron|Partícula que J. J. Thomson descobriu|1
+Ânion|Átomo que ganhou elétron e ficou negativo|2
+Cátion|Átomo que perdeu elétron e ficou positivo|2
+Elétron|Partícula que J. J. Thomson descobriu|2
 Próton|Define o número atômico|2
 Nêutron|Partícula sem carga que Chadwick achou|1
 Múon|Primo pesado do elétron|3
@@ -325,7 +325,7 @@ Bromo|Único não metal líquido|3
 Iodo|Vai no sal para evitar o bócio|1
 Astato|Halogênio raríssimo e radioativo|3
 Hélio|Descoberto no Sol antes da Terra|2
-Neônio|Letreiro luminoso de Las Vegas|2
+Neônio|Gás nobre que acende Las Vegas|2
 Neon|Gás que acende o letreiro do bar|1
 Argônio|Gás nobre com nome de preguiçoso|3
 Xenônio|Gás nobre do farol, estranho em grego|3
@@ -549,7 +549,7 @@ Arquimedes|Gritou eureca no banho|1
 Eureca|Grito de banheira|1
 Alavanca|Com ela Arquimedes moveria o mundo|1
 Roldana|Divide o esforço de puxar o balde|2
-Pêndulo|Vai e vem do relógio de Foucault|1
+Pêndulo|Vai e vem do relógio, ou prova de Foucault|1
 Mola|Obedece à lei de Hooke|1
 Onda|Leva energia sem levar matéria|2
 Crista|Ponto alto da onda|2
@@ -563,9 +563,9 @@ Prisma|Quebra a luz branca em sete cores|1
 Lente|Convergente ou divergente|1
 Espelho|Devolve a imagem invertida|1
 Refração|Entorta o canudo no copo|1
-Reflexão|Ângulo que volta igual ao que chegou|2
+Reflexão|Nela, o ângulo volta igual ao que chegou|2
 Difração|Onda que contorna o obstáculo|3
-Miopia|Só vê bem de perto|1
+Miopia|Mal de quem só vê bem de perto|1
 Óptica|Parte da física que estuda a luz|1
 Espectro|Do vermelho ao violeta, ou fantasma|2
 Fluido|Líquido ou gás, para o físico|2
@@ -599,7 +599,7 @@ Zero|Invenção indiana que não vale nada|1
 Um|Neutro na multiplicação|1
 Dois|O único par entre os primos|1
 Sete|Primo dos dias da semana|2
-Nove|Prova real de quem não tem calculadora|2
+Nove|A prova dos (?) dispensa a calculadora|2
 Dez|Base do nosso sistema numérico|1
 Onze|Primeiro primo de dois algarismos|1
 Mil|Dez ao cubo|1
@@ -608,7 +608,7 @@ Bilhão|Nove zeros no Brasil, doze em Portugal|1
 Googol|Um seguido de cem zeros, quase buscador|3
 Pi|Irracional e celebrado em 14 de março|1
 Fi|Letra da proporção áurea|3
-Áurea|Proporção divina, ou princesa da lei|2
+Áurea|Proporção divina, ou lei da princesa Isabel|2
 Número|Pitágoras via um em tudo|2
 Par|Assim é a soma de dois ímpares|1
 Ímpar|Sobra um quando se divide por dois|1
@@ -632,7 +632,7 @@ Octaedro|Dado de oito faces|2
 Dodecaedro|Doze pentágonos, cosmo de Platão|3
 Icosaedro|Dado de vinte faces do RPG|3
 Polígono|Figura fechada de lados retos|1
-Triângulo|Seus ângulos somam 180 graus|1
+Triângulo|Amoroso, das Bermudas ou isósceles|1
 Quadrado|Lados iguais, ou pessoa careta|1
 Losango|Forma do amarelo na bandeira|1
 Rombo|Losango, ou prejuízo no caixa|2
@@ -684,7 +684,7 @@ Variável|Letra que espera um valor|1
 Incógnita|Fica isolada quando se resolve a equação|1
 Equação|Igualdade com um mistério dentro|1
 Fórmula|Bhaskara decorada na escola|1
-Bhaskara|Só o Brasil dá a ele a do segundo grau|1
+Bhaskara|Só o Brasil dá a ele a do segundo grau|2
 Parábola|Curva da bola, ou história de Jesus|1
 Hipérbole|Curva de dois ramos, ou exagero|2
 Logaritmo|Expoente que Napier domesticou|2
@@ -742,11 +742,11 @@ Kuhn|Trocou o paradigma da ciência|3
 Bacon|Filósofo do método, delícia no prato|2
 Descartes|Pensava, logo existia|1
 Darwin|Voltou do Beagle com uma ideia perigosa|1
-Beagle|Navio de Darwin, cão do Snoopy|2
+Beagle|Navio de Darwin, raça do Snoopy|2
 Wallace|Chegou à seleção natural junto com Darwin|3
 Lamarck|Esticou o pescoço da girafa|2
 Lineu|Deu nome e sobrenome aos seres vivos|2
-Pasteur|Fervura do leite leva seu nome|1
+Pasteur|Aquecer o leite sem ferver leva seu nome|1
 Koch|Bacilo da tuberculose é dele|3
 Jenner|Tirou da vaca a primeira vacina|3
 Sabin|Vacina em gotinhas|2
@@ -909,7 +909,7 @@ Etologia|Lorenz seguido por gansos a consagrou|3
 Lorenz|Pai adotivo de gansos, Nobel de 1973|3
 Geologia|Lê a história nas pedras|1
 Geólogo|Bate martelo em pedra e escreve tese|1
-Sismo|Tremor de terra|1
+Sismo|Tremor de terra|2
 Sismógrafo|Desenha terremotos|1
 Richter|Escala de terremotos|1
 Epicentro|Bem em cima do foco do terremoto|1
@@ -1018,7 +1018,7 @@ Fulereno|Bola de futebol com 60 carbonos|3
 Isômero|Mesma fórmula, outro arranjo|3
 Orgânica|Química do carbono|1
 Valência|Camada do átomo e cidade da paella|2
-Iônica|Ligação entre íons, e ordem de coluna|2
+Iônica|Ligação química do sal de cozinha|2
 Redox|Um perde elétron, outro ganha|3
 Alcalino|Tem pH acima de sete|2
 Soda|Cáustica no ralo, limonada no copo|1

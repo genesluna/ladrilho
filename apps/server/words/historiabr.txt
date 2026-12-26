@@ -51,13 +51,13 @@ Papagaio|Ave que batizou a terra em mapas antigos|2
 Bula|O papa repartiu o mundo com uma|2
 Papa|Alexandre VI, árbitro do mundo em 1493|1
 Castela|A outra parte em Tordesilhas|2
-Mata|A Atlântica viu as caravelas chegarem|1
+Mata|A (?) Atlântica viu as caravelas chegarem|1
 # Povos originários
 Sambaqui|Monte de conchas com milhares de anos|2
 Luzia|Liberal do Império ou fóssil mais célebre|2
 Lund|Dinamarquês das grutas de Lagoa Santa|3
 Niéde|Guidon, guardiã da Serra da Capivara|3
-Marajoara|Cerâmica da ilha dos búfalos|1
+Marajoara|Cerâmica da ilha dos búfalos|2
 Geoglifo|Desenho no chão que só se vê do alto, no Acre|2
 Rupestre|Arte das paredes da Serra da Capivara|1
 Tapuia|Quem não falava a língua do litoral|3
@@ -109,7 +109,7 @@ Itamaracá|Ilha que já foi capitania|2
 Bertioga|Praia do forte São João, contra os tamoios|3
 Iperoig|Praia onde Anchieta ficou refém|3
 Antártica|França que durou pouco no Rio|2
-Guanabara|Estado que foi uma cidade só até 1975|1
+Guanabara|Estado que foi uma cidade só até 1975|2
 Villegagnon|Francês que virou ilha na baía do Rio|3
 Léry|Calvinista da "Viagem à Terra do Brasil"|3
 Thevet|Frade francês que descreveu o Rio de 1555|3
@@ -177,7 +177,7 @@ Ladino|Africano que já falava português|2
 # Açúcar, gado e outras riquezas
 Açúcar|Primeira doçura da economia colonial|1
 Cana|Mudou da Ásia para Pernambuco|1
-Moenda|Espremia a cana e, às vezes, a mão|1
+Moenda|Espremia a cana e, às vezes, a mão|2
 Melaço|Sobra escura e pegajosa do engenho|1
 Rapadura|É doce, mas não é mole|1
 Bagaço|O que resta depois da moenda|1
@@ -187,7 +187,7 @@ Alambique|Destila o que a moenda espremeu|1
 Caldeira|Vivia no fogo, na casa do engenho|2
 Tacho|Panela de cobre do engenho|1
 Purga|Etapa em que o açúcar clareava|3
-Mascavo|Açúcar que não passou pela purga|1
+Mascavo|Açúcar que a purga não conseguiu clarear|1
 Trapiche|Armazém do cais e dos Capitães da Areia|2
 Latifúndio|Muita terra para um dono só|1
 Massapê|Solo escuro que a cana adora|2
@@ -262,12 +262,12 @@ Chica|Da Silva que mandou no Tejuco|1
 Capitação|Imposto por cabeça nas minas|3
 Santo|O (?) do pau oco levava ouro escondido|1
 Oco|Assim era o pau do santo contrabandista|1
-Estrada|A Real ligava Minas ao mar|1
+Estrada|A (?) Real ligava Minas ao mar|1
 Registro|Alfândega no meio da Estrada Real|2
 Assumar|Conde que esmagou a revolta de 1720|3
 Vila Rica|Onde os poetas conspiravam em 1789|1
 Gonzaga|Tomás, apaixonado por Marília|1
-Dirceu|Pastor fictício que amava Marília|1
+Dirceu|Pastor fictício que amava Marília|2
 Cláudio|Manuel, poeta morto na prisão em 1789|2
 Glauceste|Pastor fictício de Cláudio Manuel|3
 Critilo|Assina as "Cartas Chilenas"|3
@@ -275,7 +275,7 @@ Chilenas|Cartas satíricas de Vila Rica|2
 Arcádia|Paraíso de pastores dos poetas mineiros|2
 Alvarenga|Peixoto, inconfidente e poeta|2
 Bárbara|Heliodora ou de Alencar, ambas rebeldes|2
-Silvério|Joaquim dos Reis, delator de 1789|1
+Silvério|Joaquim dos Reis, delator de 1789|2
 Barbacena|Visconde que suspendeu a derrama|3
 Forca|Fim do alferes|1
 Réu|Tiradentes, em 1792|2
@@ -343,7 +343,7 @@ Quimbundo|Deu-nos moleque, caçula e cafuné|2
 Batuque|Festa negra que os senhores temiam|1
 Calundu|Rito africano na colônia|3
 Irmandade|Confraria que comprava alforrias|2
-Rosário|Santa dos homens pretos, no nome da igreja|2
+Rosário|Nossa Senhora do (?) dos Homens Pretos|2
 Tia Ciata|Dona da casa onde o samba cresceu|2
 Dragão do Mar|Jangadeiro que parou o tráfico no Ceará|2
 Redenção|Cidade cearense que aboliu antes, em 1883|3
@@ -353,7 +353,7 @@ Camélia|Flor dos abolicionistas|2
 Firmina|Maria, autora de "Úrsula"|3
 Úrsula|Romance abolicionista de 1859|3
 Ventre|Livre desde 1871|1
-Sexagenário|Livre, no papel, pela lei de 1885|1
+Sexagenário|Livre, no papel, pela lei de 1885|2
 Abolição|Chegou num domingo de 1888|1
 Maio|Mês da Lei Áurea|1
 Balangandã|Penca de berloques da baiana|2
@@ -364,7 +364,7 @@ Dom|Tratamento de João e dos dois Pedros|1
 Regente|Dom João antes de virar rei|1
 Rei|João VI, aclamado no Rio em 1818|1
 Carlota|Joaquina que sacudiu a poeira dos sapatos|1
-Joaquina|Carlota que detestou o Rio|1
+Joaquina|Carlota que detestou o Rio|2
 Maria|Primeira rainha, chamada de louca|1
 Rainha|Carlota, muito a contragosto|2
 Infante|Filho de rei que não herda o trono|2
@@ -383,7 +383,7 @@ Braziliense|Correio que Hipólito fazia em Londres|2
 Hipólito|José da Costa, jornalista em Londres|2
 Botânico|Jardim que Dom João mandou plantar|1
 Palmeira|A (?) imperial foi plantada por Dom João|1
-Debret|Francês que desenhou as ruas do Rio|1
+Debret|Francês que desenhou as ruas do Rio|2
 Rugendas|Alemão da "Viagem Pitoresca"|2
 Montigny|Grandjean, arquiteto da Missão Francesa|3
 Taunay|Família de artistas e da retirada da Laguna|3
@@ -391,7 +391,7 @@ Reino|Unido a Portugal em 1815|1
 Beija-mão|Fila diante de Dom João|2
 Quinta|A (?) da Boa Vista era a casa do rei|1
 São Cristóvão|Bairro do palácio que virou museu|1
-Museu|O Nacional ardeu em 2018|1
+Museu|O (?) Nacional ardeu em 2018|1
 Paço|Palácio onde se disse o Fico|2
 Rossio|Nome antigo da praça Tiradentes|3
 Coche|Carruagem de rei|2
@@ -450,10 +450,10 @@ Abril|Mês da frota, da forca e da abdicação|2
 Tutor|Bonifácio, para Pedro II menino|2
 Feijó|Padre que governou o Império|2
 Batina|Roupa do regente Feijó|2
-Guarda|A Nacional fabricava coronéis|2
+Guarda|A (?) Nacional fabricava coronéis|2
 Ato|Adicional em 1834, Institucional em 1964|2
 Província|Estado, nos tempos do Império|1
-Maioridade|Golpe que coroou um rapaz de 14 anos|1
+Maioridade|Golpe que deu o poder a um rapaz de 14 anos|1
 Golpe|O (?) da Maioridade foi obra de liberais|1
 Trono|Pedro II ganhou o dele aos 14 anos|1
 Saquarema|Conservador do Império e praia do surfe|2
@@ -485,7 +485,7 @@ Vintém|Moeda da revolta dos bondes, em 1880|2
 Magnânimo|Cognome de Pedro II|2
 Bragança|Família dos dois Pedros|1
 Habsburgo|Família de Leopoldina|2
-Dinastia|A (?) dos Bragança acabou em 1889|1
+Dinastia|A (?) dos Bragança reinou aqui até 1889|1
 Teresa|Cristina, imperatriz discreta|2
 Conde|D'Eu, marido de Isabel|1
 Eu|Título do conde que casou com Isabel|2
@@ -504,8 +504,8 @@ Telefone|Invento que espantou Pedro II em 1876|1
 Ferrez|Marc que fotografou o Rio imperial|3
 Florence|Hercule, que inventou a foto em Campinas|3
 Daguerreótipo|Retrato em placa de prata do Império|2
-Pantufa|Calçado de visita no Museu Imperial|1
-Senador|Mandato até a morte, no Império|2
+Pantufa|Calçado de visita no Museu Imperial|2
+Senador|Só a morte lhe tirava a cadeira no Império|2
 Duque|Título de Caxias|1
 Nobreza|A (?) do café comprava o título|2
 Fidalgo|"Filho de algo", na origem|2
@@ -514,7 +514,7 @@ Varnhagen|Visconde historiador do Império|3
 Café|Pintou de verde o Vale do Paraíba|1
 Cafezal|Mar verde dos barões|1
 Palheta|Trouxe da Guiana as mudas de café|3
-Paraíba|Rio do vale dos barões|1
+Paraíba|Rio do vale dos barões|2
 Saca|Sessenta quilos de café|1
 Baroneza|Primeira locomotiva do Brasil, com Z|2
 Locomotiva|São Paulo, para quem via vagões no resto|2
@@ -532,7 +532,7 @@ Alfândega|Maior fonte de renda do Império|2
 Vergueiro|Senador dono da fazenda Ibicaba|3
 Ibicaba|Fazenda paulista da revolta dos suíços|3
 Suíço|Colono rebelde de Ibicaba|2
-Friburgo|A Nova nasceu suíça|1
+Friburgo|A Nova nasceu suíça|2
 Terra|Só por compra, desde a lei de 1850|2
 Posseiro|Ocupa, mas não tem escritura|1
 Grileiro|Envelhece escritura com inseto|2
@@ -562,9 +562,9 @@ Teófilo|Otoni dos lenços brancos|3
 Agostini|Italiano da caricatura no Império|3
 Nhô Quim|Caipira pioneiro dos quadrinhos|3
 Censo|O primeiro (?) do país foi em 1872|1
-Cedro|Açude de Quixadá, obra do Império|3
+Cedro|Açude de Quixadá encomendado por Pedro II|3
 Açude|Obra que o sertão espera desde o Império|1
-Ilha|A Fiscal recebeu o último baile|1
+Ilha|A (?) Fiscal recebeu o último baile|1
 Fiscal|Ilha do último baile do Império|1
 Baile|O último (?) do Império foi numa ilha|1
 Bendegó|Meteorito levado do sertão ao Rio|2
@@ -584,10 +584,10 @@ Azulejo|Enfeite português de igreja e fachada|1
 Muxarabi|Treliça de ver sem ser vista|3
 Rótula|Janela mourisca que a corte mandou tirar|3
 Taipa|Parede de barro socado dos paulistas|2
-Pique|Pau da parede de barro|2
+Pique|Pau a (?), parede de barro e varas|2
 Adobe|Tijolo cru, muito antes do Photoshop|2
 Telha|Era feita nas coxas, diz a lenda|1
-Rua|A Direita costumava ser torta|2
+Rua|A (?) Direita costumava ser torta|2
 Chafariz|Água pública da cidade colonial|1
 Bica|Ponto de encontro das lavadeiras|2
 Aqueduto|O (?) da Carioca virou passagem de bonde|1
@@ -665,7 +665,7 @@ Novembro|Mês da República e da Consciência Negra|1
 Quinze|Dia de novembro da troca de regime|1
 Marechal|Posto de Deodoro e de Floriano|1
 Banir|Expulsar, como fizeram com Pedro II|2
-Positivismo|Doutrina francesa do lema da bandeira|1
+Positivismo|Doutrina francesa do lema da bandeira|2
 Comte|Filósofo por trás de "Ordem e Progresso"|2
 Lema|Ordem e Progresso, por exemplo|1
 Estrela|Cada estado tem a sua na bandeira|1
@@ -700,7 +700,7 @@ Campos|Sales da política dos governadores|2
 Rodrigues|Alves, presidente do bota-abaixo|2
 Pereira|Passos, prefeito do bota-abaixo|2
 Passos|Demoliu o Rio velho para abrir avenidas|2
-Avenida|A Central nasceu do bota-abaixo|2
+Avenida|A (?) Central nasceu do bota-abaixo|2
 Cabeça de porco|Cortiço carioca demolido em 1893|3
 Rato|Oswaldo Cruz comprava por unidade|2
 Peste|A (?) bubônica trouxe Oswaldo Cruz ao cargo|1
@@ -735,7 +735,7 @@ Barracão|Armazém que endividava o seringueiro|2
 Aviamento|Crédito que prendia o seringueiro|3
 Wickham|Inglês que levou sementes de seringueira|3
 Plácido|De Castro, na conquista do Acre|3
-Galvez|Espanhol que se fez imperador do Acre|3
+Galvez|Espanhol que proclamou a República do Acre|3
 Bolívia|Vendeu o Acre no Tratado de Petrópolis|1
 Mamoré|Rio no nome da Ferrovia do Diabo|2
 Diabo|Dono, no apelido, da Madeira-Mamoré|2
@@ -762,7 +762,7 @@ Luz|Estação paulistana de sotaque inglês|1
 Viaduto|O (?) do Chá já cobrou pedágio|1
 Morro|O (?) do Castelo foi demolido no Rio|2
 Aterro|O (?) do Flamengo engoliu um morro|1
-Teatro|O Municipal do Rio imita o de Paris|1
+Teatro|O (?) Municipal do Rio imita o de Paris|1
 Guinle|Família do Copacabana Palace|2
 Vedete|Estrela do teatro de revista|2
 Revista|Teatro da praça Tiradentes|2
@@ -798,11 +798,11 @@ Cavaleiro|Prestes, o da Esperança|2
 Padim|Cícero, na boca do romeiro|2
 Cícero|Padre e primeiro prefeito de Juazeiro|1
 Sedição|A (?) de Juazeiro derrubou um governador|3
-Volante|Tropa que caçava Lampião|3
+Volante|Tropa que caçava Lampião|2
 Corisco|Diabo Loiro do cangaço|2
 Dadá|Companheira de Corisco|3
 Bonita|Maria do capitão Virgulino|1
-Virgulino|Lampião, no batismo|1
+Virgulino|Lampião, no batismo|2
 Angico|Grota onde Lampião caiu|3
 Grota|Último esconderijo de Lampião|2
 Coiteiro|Dava abrigo a cangaceiro|3
@@ -831,7 +831,7 @@ Anauê|Saudação dos camisas-verdes|3
 Plínio|Salgado, chefe dos camisas-verdes|2
 Cohen|Plano falso que serviu ao golpe de 1937|2
 Polaca|Constituição de 1937|2
-Estado|O Novo ficou velho em 1945|1
+Estado|O (?) Novo ficou velho em 1945|1
 DIP|Fazia a propaganda de Vargas (sigla)|2
 Voz|A (?) do Brasil abre com "O Guarani"|1
 Cadeia|De rádio, para Brizola em 1961|2
@@ -877,7 +877,7 @@ Corvo|Apelido maldoso de Lacerda|2
 Tonelero|Rua do atentado contra Lacerda|3
 Gregório|Fortunato, guarda-costas de Vargas|2
 Lama|Mar do governo Vargas, para a oposição|2
-Catete|Palácio da última noite de Vargas|1
+Catete|Palácio da última noite de Vargas|2
 Pijama|O (?) de Vargas está no museu, com o furo|2
 Tiro|No peito, em 24 de agosto de 1954|1
 Agosto|Mês do tiro no Catete|1
@@ -905,7 +905,7 @@ Biquíni|Traje que Jânio quis longe da praia|1
 Rinha|Briga de galo proibida por Jânio|1
 Renúncia|Gesto de Jânio em agosto de 1961|1
 Legalidade|Campanha gaúcha pela posse de Jango|2
-Brizola|Governador que garantiu a posse do cunhado|1
+Brizola|Governador que garantiu a posse do cunhado|2
 Plebiscito|Devolveu os poderes a Jango em 1963|1
 Reforma|De base, no programa de Jango|1
 Comício|O (?) da Central inflamou março de 1964|1
@@ -920,7 +920,7 @@ Ranieri|Mazzilli, presidente interino duas vezes|3
 Branco|Castelo, primeiro presidente da ditadura|1
 Costa|E Silva, presidente do AI-5|1
 Médici|General do milagre e do tricampeonato|1
-Geisel|General da distensão lenta|1
+Geisel|General da distensão lenta|2
 Figueiredo|Preferia o cheiro dos cavalos|2
 Golbery|Bruxo da abertura|2
 Aleixo|Vice civil barrado pelos militares|3
@@ -964,13 +964,13 @@ Mobral|Alfabetização dos anos 70 (sigla)|2
 Transamazônica|Estrada militar que a chuva engole|1
 Pau de arara|Caminhão de retirante|1
 Ludwig|Magnata do Projeto Jari|3
-Embraer|Nasceu em 1969 com o avião Bandeirante|1
+Embraer|Nasceu em 1969 com o avião Bandeirante|2
 Panair|Companhia aérea cassada em 1965|3
 Varig|Estrela brasileira do Natal na TV|2
 Gurgel|Carro nacional que quase deu certo|2
 Arena|Partido oficial da ditadura|1
 Novembrada|Vaia a Figueiredo em Florianópolis|3
-ABC|Berço paulista das greves de 1978|1
+ABC|Berço paulista das greves de 1978 (sigla)|1
 Riocentro|Lá a bomba explodiu no colo errado|2
 Abdias|Nascimento, do Teatro Experimental do Negro|3
 Lélia|Gonzalez do "pretuguês"|3
@@ -1012,7 +1012,7 @@ Raízes|As (?) do Brasil são de Sérgio Buarque|1
 Cordial|Homem de Sérgio Buarque, nada gentil|2
 Faoro|Raymundo de "Os Donos do Poder"|3
 Florestan|Fernandes da sociologia paulista|2
-Arquivo|O Nacional guarda a Lei Áurea|1
+Arquivo|O (?) Nacional guarda a Lei Áurea|1
 Revolta|Vacina, Chibata ou Armada|1
 Motim|Levante a bordo|1
 Levante|Rebelião que parece ordem de acordar|2
@@ -1035,7 +1035,7 @@ Cera|Matéria da vela de rico|1
 Esteira|Cama de muita gente na colônia|2
 Catre|Cama tosca de antigamente|2
 Arca|Guardava o enxoval da noiva|2
-Cerca|A Real do Macaco protegia Palmares|2
+Cerca|A (?) Real do Macaco protegia Palmares|2
 Elite|Poucos que mandavam em muitos|1
 Posse|A (?) de Tancredo não chegou a acontecer|1
 Vice|Sarney, Café Filho ou Floriano|1
@@ -1087,7 +1087,7 @@ Censor|Lia o jornal antes do leitor|1
 Asilo|Pediram em embaixadas, depois de 1964|1
 Refém|Elbrick, por três dias de 1969|1
 Tanoeiro|Fazia barris para o cais|2
-Escola|A Normal formava professoras|1
+Escola|A (?) Normal formava professoras|1
 Saúva|Ou o Brasil acaba com ela, dizia-se|2
 Trégua|Pausa entre farrapos e imperiais|1
 Rapto|Jeito de casar sem licença do pai|2
@@ -1122,9 +1122,9 @@ Pau-brasil|Batizou o país e a poesia de Oswald|1
 Cabral|Chegou em 22 de abril de 1500|1
 Caminha|Escrivão da carta que elogiou a terra|1
 Anchieta|Jesuíta que escreveu poema na areia|1
-Nóbrega|Jesuíta de São Paulo, e um dos primeiros|2
+Nóbrega|Manuel que chefiou os primeiros jesuítas|2
 Mem|Governador-geral de sobrenome Sá|2
-Estácio|Fundou o Rio e virou escola de samba|1
+Estácio|Fundou o Rio e virou escola de samba|2
 Nassau|Conde holandês do Recife|1
 Calabar|Traidor ou herói na guerra holandesa|2
 Capitania|Fatia hereditária da colônia|1
@@ -1165,11 +1165,11 @@ Rebouças|Engenheiro abolicionista, avenida e túnel|2
 Deodoro|Marechal que proclamou a República|1
 Floriano|Marechal de Ferro|1
 Prudente|Moraes, primeiro presidente civil|2
-Rondon|Marechal do "morrer se preciso, matar nunca"|1
+Rondon|Marechal do "morrer se preciso, matar nunca"|2
 Oswaldo|Cruz da vacina e da revolta|1
 Vacina|Motivo de revolta no Rio de 1904|1
 Chibata|Castigo que João Cândido combateu|1
-Contestado|Guerra entre Paraná e Santa Catarina|2
+Contestado|Guerra na divisa de Paraná e Santa Catarina|2
 Conselheiro|Antônio de Canudos|1
 Jagunço|Homem armado de coronel|1
 Coronel|Mandão do sertão sem quartel|1
@@ -1182,7 +1182,7 @@ Olga|Benário entregue aos nazistas|1
 Pracinha|Soldado brasileiro na Itália|1
 Cobra|Fumou, no símbolo da FEB|1
 Juscelino|Cinquenta anos em cinco|1
-Candango|Operário que ergueu Brasília|1
+Candango|Operário que ergueu Brasília|2
 Jânio|Vassoura, bilhetinhos e renúncia|1
 Jango|João Goulart no apelido|1
 Lott|Marechal que garantiu a posse de JK|3
@@ -1194,11 +1194,11 @@ Tancredo|Eleito que não tomou posse|1
 Cruzado|Moeda do plano ou cavaleiro medieval|1
 URV|Moeda virtual que preparou o real (sigla)|2
 Tordesilhas|Tratado que riscou o mundo em dois|1
-Caravela|Nau de três velas do descobrimento|1
-Degredado|Condenado que vinha morar na colônia|1
-Donatário|Recebia capitania de presente do rei|1
+Caravela|Barco ágil de vela latina dos navegadores|1
+Degredado|Condenado que vinha morar na colônia|2
+Donatário|Recebia capitania de presente do rei|2
 Garimpo|Busca de ouro em Serra Pelada|1
-Bateia|Peneira do ouro|2
+Bateia|Bacia de garimpeiro que gira o cascalho|2
 Charqueada|Fazenda de carne salgada em Pelotas|2
 Tropeiro|Condutor de mulas que batiza um feijão|1
 Mascate|Vendedor ambulante de outrora|1

@@ -90,7 +90,7 @@ Drible|Mentira contada com os pés|1
 Finta|Promete ir e não vai|1
 Carretilha|Lambreta por cima do marcador|2
 Embaixadinha|Conta-se sem deixar cair|1
-Letra|Gol de calcanhar com perna cruzada|2
+Letra|Chute com uma perna cruzada atrás da outra|2
 Calcanhar|Assinatura de Sócrates|2
 Bola|Rola, quica e não entra|1
 Capotão|Bola pesada de couro costurado|2
@@ -155,7 +155,7 @@ Regulamento|Debaixo do braço de quem empata|1
 Embaixada|Controle de bola com sede diplomática|2
 Marra|Pose de Romário|2
 Raça|Suor exigido pela torcida|1
-Garra|A charrua é uruguaia|1
+Garra|A (?) charrua é uruguaia|1
 Marcação|Homem a homem ou por zona|1
 Sobra|Bola que ninguém quis e alguém chutou|2
 Rebote|Segunda chance debaixo da tabela|1
@@ -171,7 +171,7 @@ Secar|Torcer contra|1
 Pé-frio|Torcedor que dá azar|1
 Pé-quente|Talismã na arquibancada|1
 Mandinga|Trabalho de Pai Santana no vestiário|2
-Futsal|Modalidade de Falcão, o do bigode|1
+Futsal|Modalidade de Falcão, o camisa 12|1
 Showbol|Futebol de veteranos com paredes|2
 Botão|Futebol de mesa e palheta|1
 Pebolim|Totó, em São Paulo|1
@@ -244,7 +244,7 @@ Dinamite|Roberto, maior artilheiro do Vasco|2
 Raí|Irmão de Sócrates, ídolo no Morumbi|1
 Müller|Atacante do São Paulo ou bombardeiro Gerd|2
 Branco|Lateral da falta contra a Holanda em 94|2
-Aldair|Zagueiro de prata da Roma e do tetra|2
+Aldair|Zagueiro do tetra, ídolo na Roma|2
 Mazinho|Embalou o bebê ao lado de Bebeto|3
 Zinho|Enceradeira de 1994|3
 Viola|Entrou na prorrogação da final de 1994|3
@@ -304,7 +304,7 @@ Figo|Trocou o Barça pelo Real e ouviu vaias|2
 Fontaine|Marcou treze gols numa só Copa|3
 Kopa|Francês com nome de mundial|3
 Platini|Dez da França e da Juventus|2
-Zidane|Maestro careca de duas Copas do Mundo|1
+Zidane|Maestro careca de duas finais de Copa|1
 Henry|Atacante francês do Arsenal invicto|2
 Thuram|Lateral que fez dois na semifinal de 98|3
 Cantona|Francês da gola levantada em Manchester|3
@@ -324,7 +324,7 @@ Neeskens|Bateu pênalti no início da final de 74|3
 Rep|Johnny da Holanda dos anos 70|3
 Gullit|Holandês de tranças do Milan|2
 Van Basten|Voleio impossível na Euro de 1988|2
-Rijkaard|Trio holandês do Milan, com Gullit|3
+Rijkaard|Completava o trio holandês do Milan|3
 Bergkamp|Holandês com medo de avião|3
 Robben|Cortava para a esquerda, e todos sabiam|2
 Kaiser|Beckenbauer, por apelido|2
@@ -387,7 +387,7 @@ Colo-Colo|Clube chileno com nome de cacique|2
 Benfica|Águias de Lisboa|1
 Porto|Dragões portugueses|1
 Sporting|Leões verdes de Lisboa|2
-Belenenses|Azul do bairro de Belém, em Lisboa|3
+Belenenses|Clube azul do Restelo, em Lisboa|3
 Celtic|Verde e branco de Glasgow|2
 Arsenal|Canhão londrino|2
 Chelsea|Azul rico de Londres|2
@@ -442,7 +442,7 @@ Anfield|Gramado inglês dos Reds|3
 Camp Nou|Casa do Barcelona|2
 San Siro|Teto dividido por Milan e Inter|2
 Bernabéu|Santiago que hospeda o Real Madrid|2
-Sarriá|Tragédia de 1982 em Barcelona|3
+Sarriá|Estádio da tragédia de 1982 em Barcelona|3
 Vila|Belmiro, o alçapão santista|1
 Gávea|Sede do Flamengo|1
 Laranjeiras|Sede tricolor no Rio|2
@@ -475,7 +475,7 @@ Willie|Leão mascote da Copa de 1966|3
 Zakumi|Leopardo mascote da Copa de 2010|3
 Footix|Galo mascote da Copa de 1998|3
 Ciao|Mascote italiano de 1990, sem rosto|3
-Jabulani|Bola que enlouqueceu goleiros em 2010|1
+Jabulani|Bola que enlouqueceu goleiros em 2010|2
 Telstar|Bola de gomos pretos e brancos de 1970|3
 Brazuca|Bola da Copa de 2014|1
 Panini|Editora das figurinhas da Copa|1
@@ -517,7 +517,7 @@ Sydney|Cidade da ópera e dos Jogos de 2000|1
 Munique|Sede olímpica marcada pela tragédia de 72|2
 Montreal|Sede em que Nadia tirou dez|2
 Helsinque|Lá Zatopek ganhou três ouros|3
-Antuérpia|Porto belga dos primeiros ouros do Brasil|3
+Antuérpia|Porto belga do primeiro ouro do Brasil|3
 Paraense|Guilherme do primeiro ouro brasileiro|3
 Atleta|Dorme cedo por profissão|1
 Delegação|Desfila atrás da bandeira|1
@@ -538,21 +538,21 @@ Obstáculo|Tem poço d'água na corrida dos 3000|1
 Salto|Em altura, distância ou ornamentais|1
 Triplo|Salto de Adhemar e de João do Pulo|1
 Vara|Ergue o saltador ou pega o peixe|1
-Sarrafo|Cai se o saltador encostar|1
+Sarrafo|Cai se o saltador encostar|2
 Caixa|De areia, recebe quem salta em distância|2
 Dardo|Lança que voa mais de oitenta metros|1
 Disco|Míron esculpiu quem o lançava|2
 Peso|Bola de ferro que se arremessa do pescoço|1
 Martelo|Bola presa a um cabo, apesar do nome|1
 Marcha|Atlética, um pé sempre no chão|1
-Fundista|Corredor de longa distância|1
+Fundista|Corredor de longa distância|2
 Velocista|Resolve tudo em dez segundos|1
 Cronômetro|Inimigo do corredor|1
 Centésimo|Fração que separa o ouro da prata|1
 Fôlego|Falta na subida|1
 Cãibra|Trava a perna no pior momento|1
 Decatlo|Dez provas em dois dias|1
-Pentatlo|Cinco provas, a moderna tem esgrima|1
+Pentatlo|Cinco provas, e o moderno tem esgrima|1
 Triatlo|Nada, pedala e corre|1
 Adhemar|Ferreira da Silva, bicampeão do triplo|2
 João do Pulo|Recordista do triplo em 1975|2
@@ -586,7 +586,7 @@ Costas|Nado de quem olha para o teto|1
 Crawl|Nado mais rápido|1
 Medley|Quatro nados numa prova só|1
 Braçada|Uma após a outra, até a borda|1
-Pernada|Motor de popa do nadador|1
+Pernada|Motor de popa do nadador|2
 Borda|O nadador bate nela para vencer|1
 Mergulho|Entrada de cabeça|1
 Apneia|Prender o ar por esporte|1
@@ -594,7 +594,7 @@ Trampolim|Balança antes do salto|1
 Plataforma|Dez metros acima da piscina|1
 Cloro|Perfume da piscina|1
 Boia|Marca a raia ou salva a criança|1
-Cielo|Cesar mais rápido dos 50 metros|1
+Cielo|Cesar do ouro nos 50 metros em Pequim|1
 Xuxa|Scherer das piscinas|3
 Borges|Gustavo de quatro medalhas na natação|3
 Prado|Ricardo, prata nos 400 medley em 1984|3
@@ -639,7 +639,7 @@ Cabo|Corda, a bordo|2
 Nó|Laço e velocidade do barco|1
 Cambar|Virar de bordo cruzando o vento|3
 Barlavento|Lado de onde sopra|2
-Sotavento|Lado para onde o vento vai|2
+Sotavento|A bordo, o lado para onde a brisa sopra|2
 Calmaria|Terror do velejador|1
 Rajada|Vento que faz o veleiro inclinar|1
 Timoneiro|Quem manda no rumo|1
@@ -665,7 +665,7 @@ Caiaque|Barco de origem inuíte|1
 Canoagem|Modalidade de Isaquias|1
 Isaquias|Baiano de muitas medalhas em canoa|2
 Oito|Barco grande do remo, com timoneiro|2
-Vara de pesca|Equipamento do pescador esportivo|1
+Vara de pesca|Caniço com linha, anzol e paciência|1
 Isca|Convite que o peixe não devia aceitar|1
 Pesca|Esporte de paciência e exagero|1
 Anzol|Ponto de interrogação do pescador|1
@@ -676,7 +676,7 @@ Argola|Aparelho de Zanetti|2
 Zanetti|Arthur, ouro em Londres|2
 Solo|Aparelho sem aparelho|2
 Paralelas|Barras que nunca se encontram|1
-Alça|Tem o cavalo da ginástica|2
+Alça|O cavalo da ginástica tem duas|2
 Cavalo|Com alças, não galopa|1
 Mortal|Salto que não mata|1
 Parafuso|Giro no eixo durante o salto|2
@@ -708,7 +708,7 @@ Sensei|Mestre, no tatame|1
 Dojo|Sala de treino das artes marciais|2
 Oss|Saudação de quem usa quimono|3
 Aurélio|Miguel, ouro em Seul|3
-Sarah|Menezes, ouro no judô em Londres|3
+Sarah|Menezes, ouro no judô em Londres|2
 Mayra|Aguiar de três bronzes olímpicos|2
 Riner|Teddy, gigante francês do judô|3
 Caratê|Mãos vazias, em japonês|1
@@ -798,7 +798,7 @@ Gambito|Sacrifício na abertura, ou o da rainha|2
 Abertura|Começo decorado da partida|1
 Siciliana|Defesa que responde ao peão do rei|2
 Afogado|Rei sem lance e sem xeque|2
-Garfo|Cavalo que ataca duas peças|2
+Garfo|Ataque duplo do xadrez, com nome de talher|2
 Cravada|Peça que não pode sair da frente|3
 Pastor|Mate em quatro lances|2
 Blitz|Partida de poucos minutos|2
@@ -836,7 +836,7 @@ Asa|Aqui ela segura o carro no chão|2
 Aerofólio|Pressiona o carro contra a pista|1
 Chicane|Curva em ziguezague|2
 Curva|Onde se ganha ou se perde a corrida|1
-Brita|Caixa que segura carro desgovernado|2
+Brita|Enche a caixa que segura carro desgovernado|2
 Muro|Dos campeões, em Montreal|3
 Vácuo|Carona no ar do carro da frente|2
 Volta|A (?) mais rápida rende manchete|1
@@ -857,17 +857,17 @@ Clark|Jim, escocês voador da Lotus|3
 Stewart|Jackie que lutou pela segurança|3
 Rindt|Campeão póstumo de 1970|3
 Lauda|Voltou às pistas seis semanas após o fogo|2
-Hunt|Rival playboy de Lauda|3
+Hunt|Rival playboy de Lauda|2
 Prost|Professor e rival de Senna|1
 Mansell|Leão inglês do bigode|2
-Hill|Pai e filho campeões, Graham e Damon|3
+Hill|Pai e filho campeões, Graham e Damon|2
 Berger|Austríaco parceiro de Senna na McLaren|3
 Villeneuve|Gilles, ídolo ferrarista, ou Jacques|2
 Schumacher|Sete títulos, cinco na Ferrari|1
 Hamilton|Inglês fã declarado de Senna|1
 Räikkönen|Homem de Gelo finlandês|2
 Ayrton|Prenome do dono do capacete amarelo|1
-Wilson|Fittipaldi, irmão de Emerson|3
+Wilson|Fittipaldi, irmão de Emerson|2
 Copersucar|Marca de açúcar na equipe Fittipaldi|3
 Pace|José Carlos, nome de Interlagos|3
 Moco|Apelido de José Carlos Pace|3
@@ -976,7 +976,7 @@ Naismith|Pendurou cestos de pêssego no ginásio|3
 Wlamir|Marques, Diabo Loiro do basquete|3
 Amaury|Pasos do basquete bicampeão|3
 Ubiratan|Pivô brasileiro no Hall da Fama|3
-Janeth|Cestinha brasileira campeã em 1994|3
+Janeth|Arcain, tetracampeã da WNBA em Houston|3
 Cestinha|Maior pontuador do jogo|1
 Globetrotters|Malabaristas do Harlem|2
 # Vôlei e praia
@@ -1097,7 +1097,7 @@ Adversário|Sem ele não há jogo|1
 Revanche|Segunda chance de quem perdeu|1
 Desafio|O (?) do vôlei pede o vídeo|2
 Garrincha|Anjo das pernas tortas|1
-Maracanazo|O silêncio de 16 de julho de 1950|1
+Maracanazo|O silêncio de 16 de julho de 1950|2
 Fuleco|Tatu-bola da Copa|2
 Futevôlei|Rede, areia e nada de mãos|1
 Pacaembu|Estádio paulistano que abriga museu|1
@@ -1106,7 +1106,7 @@ Zico|Galinho de Quintino|1
 Romário|Baixinho de 1994|1
 Bebeto|Embalou o filho em plena Copa|1
 Dunga|Capitão do tetra com nome de anão|1
-Cafu|Único a jogar três finais de Copa|1
+Cafu|Capitão do penta que saudou o Jardim Irene|1
 Ronaldo|Fenômeno do corte Cascão|1
 Rivaldo|Craque de pernas arqueadas de 2002|1
 Kaká|Bola de Ouro de 2007|1
@@ -1155,10 +1155,10 @@ Fiel|Torcida corintiana|1
 Verdão|Palmeiras no aumentativo|1
 Grêmio|Imortal tricolor gaúcho|1
 Inter|Colorado, para os íntimos|1
-Ibis|Pior time do mundo, com orgulho|2
+Íbis|Pior time do mundo, com orgulho|2
 Sport|Leão da Ilha do Retiro|2
 Náutico|Timbu do Recife|2
-Santa|A Cruz do Arruda|2
+Santa|A (?) Cruz do Arruda|2
 Remo|Rival do Paysandu|2
 Papão|Da Curuzu, em Belém|2
 Chape|Clube catarinense que comoveu o mundo|1

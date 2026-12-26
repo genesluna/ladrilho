@@ -13,7 +13,7 @@ Eufrates|Rio que banhava a Babilônia|2
 Acádia|Império de Sargão|3
 Sargão|Fundou o império da Acádia|3
 Hamurabi|Olho por olho em pedra negra|2
-Talião|Pena do olho por olho|1
+Talião|Pena do olho por olho|2
 Estela|Pedra em que Hamurabi publicou o código|3
 Babilônia|Cidade dos jardins que ninguém achou|1
 Assíria|Império de Nínive e dos touros alados|2
@@ -59,7 +59,7 @@ Aton|Disco solar de Akhenaton|3
 Amarna|Capital efêmera de Akhenaton|3
 Hatshepsut|Mulher que reinou como faraó|3
 Cleópatra|Última dos Ptolomeus a reinar no Egito|1
-Áspide|Picada lendária do fim de Cleópatra|2
+Áspide|Cobra lendária do fim de Cleópatra|2
 Ptolomeu|General de Alexandre que ficou com o Egito|3
 Pirâmide|Túmulo com ponta|1
 Múmia|Corpo que pagou pela eternidade|1
@@ -115,7 +115,7 @@ Maratona|Batalha que virou corrida|1
 Salamina|Batalha naval vencida num estreito|3
 Plateia|Derrota persa em terra, ou o público|3
 Temístocles|Apostou nos navios em Salamina|3
-Trirreme|Navio grego de três filas de remos|2
+Trirreme|Navio de guerra grego de três andares|2
 Remo|Motor da trirreme, ou irmão de Rômulo|1
 Péricles|Deu nome ao século de Atenas|2
 Partenon|Já foi templo, igreja, mesquita e paiol|2
@@ -135,7 +135,7 @@ Delos|Ilha da liga de Atenas|3
 Liga|De Delos, ou hanseática|2
 Tirano|Governante grego, nem sempre malvado|2
 Olímpia|Berço dos jogos|2
-Jogos|Trégua sagrada dos gregos|1
+Jogos|Motivo da trégua sagrada dos gregos|1
 Trégua|Pausa que os jogos impunham|1
 Dracma|Moeda grega aposentada pelo euro|2
 Óbolo|Moedinha paga a Caronte|3
@@ -228,7 +228,7 @@ Bizâncio|Nome de Istambul antes de Constantinopla|2
 Bizantino|Império que discutia o sexo dos anjos|2
 Ravena|Cidade italiana dos mosaicos bizantinos|3
 Belisário|General de Justiniano|3
-Ícone|Imagem que o iconoclasta quebrava|2
+Ícone|Imagem sagrada que Bizâncio quis quebrar|2
 Iconoclasta|Quebrador de imagens em Bizâncio|2
 Cisma|Rompeu Roma e Constantinopla em 1054|2
 Papa|Já houve três ao mesmo tempo|1
@@ -308,8 +308,8 @@ Iluminura|Ilustração do livro medieval|2
 Palimpsesto|Pergaminho raspado e reescrito|3
 Pena|De ganso, escrevia tratados|1
 Guilda|Sindicato medieval de mestres|2
-Burgo|Cidade murada que gerou a burguesia|2
-Burguês|Morador do burgo que ficou rico|1
+Burgo|Cidade murada dos mercadores medievais|2
+Burguês|Nem nobre nem servo: rico de cidade|1
 Feira|Champagne tinha as mais famosas|2
 Hansa|Liga de cidades do Báltico|3
 Lübeck|Rainha da liga hanseática|3
@@ -325,7 +325,7 @@ Arsenal|Estaleiro veneziano que montava galés|3
 Galé|Navio de remo e de castigo|2
 Polo|Marco que voltou da China com histórias|2
 Cruzada|Expedição que prometia o céu|1
-Cruzado|Guerreiro de cruz no peito|1
+Cruzado|Guerreiro da Terra Santa, ou moeda de 1986|1
 Urbano|Papa que pregou a primeira cruzada|3
 Clermont|Concílio que lançou a primeira cruzada|3
 Templário|Monge guerreiro e banqueiro|2
@@ -579,7 +579,7 @@ Potosí|Montanha de prata da Bolívia|2
 Prata|O que Potosí deu e a Espanha gastou|1
 Nazca|Povo das linhas vistas do alto|2
 Mochica|Povo peruano dos vasos com retrato|3
-Chavín|Cultura andina anterior aos incas|3
+Chavín|Cultura andina do templo de Huántar|3
 Tiahuanaco|Ruína andina perto do Titicaca|3
 Chimú|Povo de Chan Chan|3
 Tupac|Amaru que nomeou rebeldes e rapper|3
@@ -603,7 +603,7 @@ Vespúcio|Américo que batizou um continente|2
 Sagres|Ponta do Infante navegador|2
 Ceuta|Primeira conquista portuguesa na África|2
 Goa|Capital da Índia portuguesa|2
-Malaca|Estreito tomado por Albuquerque|3
+Malaca|Cidade do estreito, tomada por Albuquerque|3
 Ormuz|Estreito do petróleo e dos portugueses|3
 Mina|Castelo português na costa do ouro|3
 Tordesilhas|Dividiu o mundo entre dois reinos|1
@@ -648,14 +648,14 @@ Bartolomeu|Santo da noite do massacre de 1572|3
 Henrique|Casou seis vezes e rompeu com o papa|1
 Bolena|Perdeu a cabeça por ordem do marido|2
 Ana|Bolena, mãe de Elisabeth I|2
-Moro|Thomas, decapitado por fidelidade ao papa|3
+Moro|Thomas, decapitado por fidelidade ao papa|2
 Tyndale|Traduziu a Bíblia e morreu por isso|3
 Elisabeth|Rainha virgem dos Tudor|2
-Drake|Corsário que deu a volta ao mundo|3
+Drake|Corsário que deu a volta ao mundo|2
 Corsário|Pirata com carteira assinada|1
 Pirata|Corsário sem licença do rei|1
 Armada|Invencível até o canal da Mancha|2
-Stuart|Dinastia de Maria, rainha da Escócia|3
+Stuart|Dinastia de Maria, rainha da Escócia|2
 Escócia|Uniu-se à Inglaterra em 1707|2
 Fawkes|Guy da conspiração e da máscara|3
 Cromwell|Lorde protetor que dispensou o rei|3
@@ -725,7 +725,7 @@ Carrasco|Tinha a última palavra no cadafalso|1
 Termidor|Mês do fim de Robespierre|3
 Brumário|Mês do golpe de Napoleão|3
 Germinal|Mês revolucionário das sementes|3
-Floreal|Mês de maio, no calendário da Revolução|3
+Floreal|Mês revolucionário que ia de abril a maio|3
 Fouché|Chefe de polícia que serviu a todos|3
 Diretório|Cinco no poder antes de Napoleão|2
 Marselhesa|Hino que nasceu em Estrasburgo|2
@@ -759,13 +759,13 @@ Lexington|Primeiros tiros da independência americana|3
 Franklin|Empinou pipa e assinou a independência|2
 Washington|General que recusou ser rei|2
 Jefferson|Redigiu a Declaração de 1776|2
-Hamilton|Morreu em duelo e virou musical|3
+Hamilton|Morreu em duelo e virou musical|2
 Burr|Vice-presidente que matou Hamilton|3
 Yorktown|Rendição britânica em 1781|3
 Lafayette|Marquês francês das duas revoluções|3
 Revere|Cavalgou de noite para avisar dos ingleses|3
-Lincoln|Morreu no teatro|1
-Booth|Ator que matou Lincoln|3
+Lincoln|Foi ao teatro e não viu o fim da peça|1
+Booth|Ator que matou Lincoln|2
 Gettysburg|Batalha e discurso de Lincoln|3
 Lee|General do Sul rendido em Appomattox|3
 Grant|General do Norte na nota de cinquenta|3
@@ -851,8 +851,8 @@ Eiffel|Assinou uma torre que devia ser provisória|2
 Berlim|Conferência que retalhou a África|2
 Rhodes|Cecil que deu nome a um país|3
 Fachoda|Quase guerra entre França e Inglaterra|3
-Livingstone|Doutor, eu presumo?|3
-Stanley|Achou o doutor Livingstone|3
+Livingstone|Doutor (?), eu presumo?|3
+Stanley|Achou o doutor Livingstone|2
 Darwin|Embarcou no Beagle|1
 Sissi|Imperatriz austríaca morta em Genebra|2
 Áustria|Casava enquanto os outros guerreavam|2
@@ -952,7 +952,7 @@ Pearl Harbor|Ataque surpresa de dezembro de 1941|1
 Iwo Jima|Ilha da foto da bandeira|3
 Dia D|Desembarque de 6 de junho de 1944|1
 Omaha|Praia mais sangrenta da Normandia|3
-Normandia|Praia do Dia D|1
+Normandia|Região das praias do Dia D|1
 Overlord|Codinome da invasão da Normandia|3
 Arnhem|Uma ponte longe demais|3
 Ardenas|Última ofensiva alemã no Ocidente|3
@@ -981,7 +981,7 @@ Sputnik|Bipe que assustou os americanos em 1957|2
 Laika|Primeira cadela em órbita|1
 Gagarin|Viu que a Terra era azul|1
 Apollo|Programa que levou gente à Lua|1
-Lua|Pegada de 1969|1
+Lua|Ganhou pegadas em 1969|1
 Khruschov|Teria batido o sapato na ONU|3
 Sapato|Argumento de Khruschov na ONU, dizem|2
 Nagy|Líder húngaro de 1956|3
