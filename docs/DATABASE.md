@@ -1,0 +1,104 @@
+# Banco de dados
+
+Postgres (17, no `compose.yaml`) e, em desenvolvimento sem `DATABASE_URL`, um Postgres embutido (pglite) em
+`apps/server/.data`. Não há ORM: o SQL fica em `apps/server/src/db/db.ts` (tabelas) e
+`apps/server/src/words/words.service.ts` (consultas).
+
+O banco guarda **as palavras e o histórico das partidas terminadas**. Mesas, jogadores e partidas em andamento ficam na
+memória do servidor.
+
+## Tabelas
+
+```mermaid
+erDiagram
+    matches ||--o{ match_players : "quem jogou"
+    matches ||--o{ match_topics : "desempenho por tema"
+
+    words {
+        serial id PK
+        text theme
+        text answer
+        text grid
+        text clue
+        text origin
+        boolean active
+        smallint level
+        timestamptz last_used_at
+        timestamptz clue_used_at
+    }
+    matches {
+        serial id PK
+        text room
+        text theme
+        text pages
+        smallint level
+        integer elapsed_ms
+        timestamptz finished_at
+    }
+    match_players {
+        integer match_id FK
+        text who
+        text name
+        integer color
+        integer avatar
+        integer score
+        integer words
+        integer assists
+        integer misses
+        boolean won
+    }
+    match_topics {
+        integer match_id FK
+        text who
+        text theme
+        integer points
+        integer words
+        integer misses
+    }
+```
+
+A tabela `migrations` guarda o número das migrações já aplicadas. Apagar uma partida apaga também as linhas dela em
+`match_players` e `match_topics`.
+
+### O que o nome da coluna não conta
+
+| Coluna | O que saber |
+| --- | --- |
+| `words.answer` e `words.grid` | a mesma resposta como se escreve (`Açaí`) e como vai à grade (`ACAI`) |
+| `words.origin` | `arquivo` acompanha `words/*.txt`; `manual` nunca é sobrescrita pela carga |
+| `words.active` | `false` tira a linha do sorteio. É o que acontece com o que saiu do arquivo |
+| `words.last_used_at` | última vez que a **palavra** foi à mesa, com qualquer dica e em qualquer tema |
+| `words.clue_used_at` | última vez que **esta dica** foi à mesa |
+| `matches.theme` e `matches.pages` | listas unidas por `+`: `dev+qa`, `inteira+dividida` |
+| `match_players.who` | o nome sem acento e em maiúsculas. É o que identifica a pessoa no ranking |
+| `match_players.color` e `avatar` | posição em `GLAZES` e em `ANIMALS` |
+| `match_topics.theme` | o tema da palavra, que pode não ser um dos pedidos. Inclui `curtas`, que não aparece no ranking |
+
+- `words` é única por tema, `grid` e dica: a mesma resposta pode estar em vários temas e ter várias dicas.
+- Os temas não têm tabela. Eles são os de `THEMES`, em `packages/shared`.
+- `match_topics` e `match_players` se relacionam por `match_id` e `who`, sem chave estrangeira. Duas pessoas com o mesmo
+  nome na mesma partida têm o mesmo `who`, e por isso esse par não é único.
+
+## Migrações
+
+Elas ficam na lista `MIGRATIONS`, em `db.ts`, e rodam sozinhas quando o servidor sobe. Para mudar o banco, **acrescente
+um item ao fim da lista**. Nunca edite, remova ou reordene um que já existe: a posição é o identificador gravado no
+banco.
+
+- **Só acrescente.** Durante o deploy, a versão antiga e a nova usam o mesmo banco por alguns segundos, e a antiga
+  continua se a nova falhar. Coluna nova precisa de `default` ou aceitar nulo; apagar ou renomear fica para um deploy
+  seguinte.
+- **Um `;` sempre termina o comando.** O texto é cortado em cada um, então ele não pode aparecer dentro de uma string
+  nem de uma função.
+- **Não há transação em volta.** Se um comando falha no meio, os anteriores ficam aplicados e a migração inteira roda de
+  novo na próxima subida. Prefira migrações curtas e, onde der, `if not exists`.
+
+Os testes de `apps/server/test/words.test.ts` aplicam todas as migrações num banco vazio. Para experimentar numa cópia
+local, rode `pnpm dev`; apagar `apps/server/.data` recomeça do zero.
+
+## Consultas
+
+- Valores sempre por parâmetro (`$1`), nunca colados no texto.
+- Use só SQL que rode no Postgres e no pglite.
+- Listas vão numa consulta só, com `unnest`, em vez de uma por linha.
+- Gravar o histórico é secundário: passa por `quietly`, que registra a falha e deixa a partida seguir.
