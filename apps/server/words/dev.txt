@@ -1,0 +1,48 @@
+Recursão|Para entendê-la, é preciso primeiro entendê-la
+Cache|Invalidá-lo é um dos dois problemas difíceis da computação
+Ponteiro|Em C, sabe o endereço, mas não garante que haja alguém em casa
+Refatorar|Mudar tudo por dentro jurando que nada mudou por fora
+Legado|Herança que ninguém disputa e todo mundo mantém
+Monolito|Kubrick o cultua; a arquitetura moderna insiste em fatiá-lo
+Deploy|Evento que a prudência proíbe às sextas
+Rollback|Marcha a ré de quem publicou com fé demais
+Compilador|Crítico implacável que lê tudo antes da estreia
+Closure|Função que leva na mala o escopo onde nasceu
+Herança|Em orientação a objetos, costuma perder para a composição
+Polimorfismo|Um mesmo chamado, muitas respostas
+Interface|Contrato que promete sem explicar como
+Mutex|Chave de banheiro das threads
+Deadlock|Impasse de dois processos que insistem em "depois de você"
+Latência|Espera que mais largura de banda não resolve
+Webhook|"Não me ligue, eu ligo para você", na versão HTTP
+Token|Crachá que expira no meio da sessão
+Kernel|Miolo do sistema operacional
+Shell|Concha por onde se conversa com o sistema
+Regex|Quem a usa para resolver um problema passa a ter dois
+Commit|Compromisso que se assume com uma mensagem, às vezes só "ajustes"
+Rebase|Reescreve a história em nome da linearidade
+Branch|Galho onde se trabalha sem derrubar a árvore
+Idempotente|Diz-se da operação que, repetida, dá no mesmo
+Assíncrono|Promete agora, entrega depois
+Booleano|Tipo que deve o nome a um lógico inglês e não admite talvez
+Heap|Monte onde a memória dinâmica se acumula
+Pilha|Estrutura em que o último a chegar é o primeiro a sair
+Grafo|O que Euler enxergou nas pontes de Königsberg
+Hash|Digestão sem volta de um dado
+Índice|Acelera a leitura e cobra na escrita
+Middleware|Intermediário que vê toda requisição passar
+Linter|Implica com ponto e vírgula por profissão
+Docker|Baleia que aposentou o "na minha máquina funciona"
+Lambda|Letra grega que batiza função sem nome
+Turing|Imaginou uma fita infinita e um jogo de imitação
+Lovelace|Condessa, filha de Byron, que programou antes do computador
+Hopper|Contra-almirante ligada ao COBOL e à mariposa no relé
+Dijkstra|Achou o caminho mínimo e considerou o GOTO nocivo
+Torvalds|Deu o próprio nome a um sistema e um insulto a um versionador
+Backend|Parte do sistema que só é lembrada quando cai
+Sintaxe|Com erro nela, o programa nem começa a rodar
+Semáforo|Sinal de trânsito que Dijkstra instalou entre processos
+Fila|O Kafka organiza, o brasileiro fura
+Kafka|Autor de pesadelos burocráticos que virou plataforma de mensagens
+Gambiarra|Solução provisória com vocação para eterna
+Overflow|Transbordamento que batizou um site de respostas copiadas

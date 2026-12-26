@@ -1,0 +1,40 @@
+Sprint|Corrida curta que se repete até virar maratona
+Backlog|Lista que cresce mesmo quando se trabalha
+Kanban|Cartão japonês que limita o trabalho em andamento
+Scrum|Saiu do rúgbi para as salas de reunião
+Retrospectiva|Reunião que olha para trás para tropeçar menos adiante
+Escopo|Cresce em silêncio quando ninguém diz não
+Prazo|Douglas Adams adorava o zunido que ele faz ao passar
+Estimativa|Palpite que o cliente anota como promessa
+Burndown|Gráfico que deveria descer
+Épico|História grande demais para uma iteração, ou para Homero
+Gargalo|Limita a garrafa e a vazão da equipe
+Stakeholder|Parte interessada que aparece na véspera
+Gantt|Engenheiro das barras que atrasam juntas
+Marco|Ponto de controle do cronograma, xará de Polo
+Risco|Só vira problema quando acontece
+Mitigar|Abrandar antes que vire incêndio
+Parkinson|Sua lei diz que o trabalho se expande até ocupar todo o tempo
+Brooks|Avisou que pôr gente em projeto atrasado o atrasa mais
+Conway|Sua lei faz o sistema copiar o organograma
+Pareto|Italiano dos oitenta e vinte
+Goodhart|Sua lei arruína toda métrica que vira meta
+Fibonacci|Sequência de coelhos adotada pelo planning poker
+Velocidade|Média de pontos que não serve para comparar times
+Daily|Quinze minutos em pé que duram quarenta sentados
+Impedimento|No futebol, anula o gol; na equipe, trava a tarefa
+Contingência|Plano B com verba
+Requisito|Estava claro, até alguém perguntar
+Ata|Memória da reunião que ninguém relê
+Pauta|Sem ela, a reunião vira conversa
+Roadmap|Mapa de um futuro sujeito a alterações
+Kickoff|Pontapé inicial com apresentação de slides
+Orçamento|Costuma acabar antes do projeto
+Consenso|Acordo em que ninguém sai feliz, mas todos saem
+Delegar|Passar a tarefa sem largar a responsabilidade
+Resiliência|Voltar à forma depois da pressão, na física e no RH
+Autonomia|Promete-se ao time e mede-se no carro elétrico
+Cronograma|Obra de ficção ordenada por datas
+Priorizar|Dizer não com método
+Pivotar|Mudar de rumo sem admitir o erro
+Métrica|O que não a tem, dizem, não se gerencia

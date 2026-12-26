@@ -1,0 +1,269 @@
+# Palavras de 2 a 4 letras: a argamassa da grade. Entram em qualquer tema.
+Ré|Marcha de quem se arrependeu
+Mi|Corda mais grave do violão
+Fá|Nota que, sem acento, admira
+Si|Última nota da escala
+Lá|Nota do diapasão
+Dó|Nota que também tem pena
+Pá|Ferramenta do coveiro de Hamlet
+Pé|Medida de uns 30 centímetros
+Fé|Dizem que remove montanhas
+Ir|Deixar o lugar
+PC|Micro de mesa (sigla)
+IP|Endereço da máquina na rede
+IA|Escreve código e inventa fontes
+UX|Experiência em duas letras
+UI|Interface, ou grito de dor
+QA|Acha o que o dev escondeu
+PO|Dono do backlog (sigla)
+PM|Produto, ou depois do meio-dia
+PR|Pedido de revisão (sigla)
+CI|Integração contínua (sigla)
+CD|Aposentou o vinil e se aposentou
+HD|Disco rígido (sigla)
+Go|Linguagem com mascote roedor
+JS|Linguagem feita em dez dias
+TS|JavaScript de terno e gravata
+SP|Estado da Pinacoteca (sigla)
+RJ|Estado do Maracanã (sigla)
+MG|Estado de Ouro Preto (sigla)
+BA|Estado de Jorge Amado (sigla)
+RN|Estado de Mossoró (sigla)
+AM|Estado de Parintins (sigla)
+Pi|Razão que nunca termina
+Au|Ouro do químico
+Ag|Prata do químico
+Na|Sódio do químico
+He|Hélio do químico
+Li|Lítio do químico
+Ne|Neônio do químico
+Se|Conjunção da hipótese
+Ou|Conjunção da alternativa
+Oi|Cumprimento informal
+Eu|Único livro de Augusto dos Anjos
+Tu|Você, para o gaúcho
+Nó|Medida de velocidade do marinheiro
+Só|Sem companhia
+Rá|Deus egípcio do sol
+Io|Lua vulcânica de Júpiter
+OK|Aprovação em duas letras
+BR|Rodovia federal (sigla)
+ET|Queria telefonar para casa
+Om|Sílaba da meditação
+Lê|Percorre as páginas
+Vi|Avô do Vim
+Ar|O da graça é de quem aparece
+Ás|Carta mais alta, ou craque
+Uá|Interjeição mineira de espanto
+Ana|A Karenina de Tolstói
+Asa|A de Ícaro era de cera
+Ave|Saudação romana que também voa
+Axé|Energia que virou gênero baiano
+Bit|Zero ou um
+API|Por ela os sistemas conversam
+App|Programa do celular
+CSS|Centraliza a div, em teoria
+DOM|Árvore dentro do navegador
+DNS|Catálogo de endereços da internet
+Era|Período que cabe num verbo
+Eco|Ninfa condenada a repetir
+Elo|Argola da corrente
+Eva|Provou primeiro
+Fim|Palavra final do filme
+Fio|Ariadne deu um a Teseu
+Git|Lembra quem quebrou o código
+GPS|Recalcula a rota sem reclamar
+Giz|Pó que sobra da aula
+GNU|Antílope do software livre
+IDE|Editor com superpoderes (sigla)
+Ira|O pecado de Aquiles
+Íon|Átomo com carga
+KPI|Indicador-chave (sigla)
+Lar|Casa com afeto
+Lei|A de Murphy nunca falha
+Luz|Onda e partícula
+Log|Diário de bordo do servidor
+Mãe|A placa principal do computador
+MVP|Produto mínimo, às vezes demais
+Não|Palavra que protege o escopo
+Neo|Tomou a pílula vermelha
+Ode|Poema de exaltação
+ORM|Traduz tabelas em objetos
+Par|Divisível por dois
+PHP|Linguagem do elefante azul
+PDF|Formato avesso a edição
+RAM|Memória que esquece ao desligar
+Rei|Peça que nunca é capturada
+RNA|Mensageiro da célula
+ROI|Retorno do investimento (sigla)
+Rua|Via que João do Rio tinha por alma
+SQL|Língua das tabelas (sigla)
+SSH|Porta 22 (sigla)
+Sim|Última palavra do Ulisses de Joyce
+SLA|Promessa de disponibilidade
+SOS|Três pontos, três traços, três pontos
+Tao|O caminho de Lao-Tsé
+TDD|Primeiro o teste, depois o código
+Tom|Jobim, para os íntimos
+Uva|Estava verde, disse a raposa
+USB|Só encaixa na terceira tentativa
+URL|Endereço da página
+UML|Caixinhas e setas do projeto
+Vim|Editor de onde é difícil sair
+VAR|Revisor polêmico do futebol
+Véu|Salomé dançou com sete
+Via|A Láctea é uma
+Voz|Falta a quem está rouco
+XML|Marcação cheia de colchetes angulares
+Zen|Budismo de poucas palavras
+Zip|Pasta espremida
+Xis|A incógnita, por extenso
+CEO|Quem manda, em inglês (sigla)
+RPG|Jogo de fichas, dados e mestre
+Réu|Ocupa o banco menos desejado
+Rês|Cabeça de gado
+Gás|Estado sem forma nem volume próprios
+Nau|A Catarineta tinha muito que contar
+Paz|A que Tolstói pôs depois da guerra
+Pia|Batismal ou cheia de louça
+Rol|Lista antiga de roupas
+Sul|Lado oposto da agulha da bússola
+Voo|O da galinha é curto
+Uno|Fiat que virou folclore
+Cós|Parte da calça onde passa o cinto
+Lua|Pink Floyd visitou o lado escuro
+Mês|Fevereiro é o menor
+Nós|Primeira do plural
+Oca|Casa indígena
+Raí|Craque irmão de Sócrates
+Rim|Filtro em dose dupla
+Rum|Bebida de pirata
+Som|Não se propaga no vácuo
+Tua|Possessivo da segunda pessoa
+Abel|Primeira vítima da Bíblia
+Ágil|Adjetivo que virou manifesto
+Alfa|Letra do lobo dominante
+Aura|A obra perde na reprodução, diz Benjamin
+Azar|Sexta-feira 13 leva a fama
+Beta|Versão que pede paciência
+Buda|Despertou sob uma figueira
+Caos|Uma borboleta basta para começar
+Caim|Perguntou se era guarda do irmão
+Coda|Trecho final da música
+Cron|Agenda do Linux
+Dado|Einstein negava que Deus jogasse
+Diff|Mostra o que mudou no código
+Duna|Planeta de areia de Frank Herbert
+Éden|Jardim com uma única proibição
+Egeu|Mar com nome de pai de Teseu
+Elfo|Legolas é um
+Enum|Tipo de valores contados
+Eros|O cupido dos gregos
+Etna|Vulcão da Sicília
+Fado|Destino cantado em Lisboa
+Faro|O que o cão tem de melhor
+Gaia|A Terra dos gregos
+Grep|Acha a agulha no palheiro do log
+HTML|Esqueleto da página (sigla)
+HTTP|Responde 404 quando não acha
+Hugo|Victor dos miseráveis
+Íbis|Pior time do mundo, com orgulho
+Java|Ilha, café e linguagem
+Jazz|Nasceu em Nova Orleans
+JSON|Chaves, aspas e vírgula sobrando
+Jira|Onde as tarefas vão envelhecer
+Join|Casamento entre tabelas
+Lego|Dói quando pisado descalço
+Loop|Não acaba se faltar condição
+Lupa|Acessório de Sherlock Holmes
+Miró|Catalão de estrelas e pássaros
+Moda|O valor que mais aparece
+Musa|São nove, na mitologia
+Nasa|Agência que foi à Lua
+Nero|Levou a culpa pelo incêndio
+Node|JavaScript fora do navegador
+Nulo|O erro de um bilhão de dólares
+Odin|Deu um olho pela sabedoria
+Ogro|Shrek é um
+Oito|Infinito de pé
+Onda|O surfista espera por ela
+Orca|Baleia que é golfinho
+Ping|Resposta do pong
+Pipe|Barra vertical do terminal
+Pisa|Torre que não se endireita
+Puma|Também é onça-parda
+Push|Envia os commits
+Roma|Não se fez em um dia
+Root|Usuário que pode tudo
+Ruby|Linguagem dos trilhos
+Rust|Linguagem do caranguejo
+Seda|Rota de Marco Polo
+Sino|Dobra sem ter joelho
+Sudo|Palavra mágica do terminal
+Swap|Troca, em inglês
+Tabu|Assunto proibido, ou jogo
+Teia|Rede da aranha
+Teor|O alcoólico vem no rótulo
+Thor|Filho de Odin com martelo
+Unix|Avô do Linux e do macOS
+Ursa|A Maior guia o navegante
+Urna|Guarda votos ou cinzas
+Veia|Leva o sangue de volta ao coração
+Viés|Inclinação que contamina a pesquisa
+Xale|Agasalho de avó de romance
+Ioga|Prática que saúda o sol
+Zeus|Trovejava no Olimpo
+Zoom|Reunião com "você está no mudo"
+Ócio|Pai da filosofia, segundo os antigos
+Oásis|Refresco do deserto
+Aves|Descendem dos dinossauros
+Aço|Ferro com carbono
+Área|Base vezes altura
+Alma|Machado contava duas em cada pessoa
+Alce|Cervo de chifres largos
+Amém|Assim seja
+Anel|Um para a todos governar
+Ária|Solo da ópera
+Asno|O de Buridan morreu de dúvida
+Atlas|Carregava o céu nos ombros
+Avós|Pais em segunda edição
+Bode|Expiatório de toda equipe
+Boia|Flutua, ou é marmita
+Cais|Pessoa dizia que é saudade de pedra
+Cera|Vela, ouvido e enrolação
+Cisne|O negro é imprevisível, diz Taleb
+Clã|Família escocesa
+Crer|Verbo de São Tomé, depois de ver
+Data|O formato dela divide nações
+Eixo|O x e o y
+Erro|O 404 é o mais famoso
+Foca|Repórter iniciante
+Fuso|A Bela Adormecida se espetou num
+Gume|O fio da faca
+Hino|O nosso começa às margens de um riacho
+Iate|Barco de quem não olha o preço
+Idem|O mesmo, em latim
+Lira|A de Orfeu amansava feras
+Loja|Lugar de vender ou de maçons
+Mapa|Não é o território
+Nove|Prova que confere a conta
+Nuvem|Computador dos outros
+Obra|Sempre atrasa
+Ópio|A religião do povo, para Marx
+Osso|Duro de roer
+Pena|Escreve, voa ou castiga
+Pele|Maior órgão do corpo
+Poro|Buraquinho da pele
+Rapa|Apreende a mercadoria do camelô
+Rito|Sequência que o Scrum tem de sobra
+Rosa|Guimarães, ou a de Hiroshima
+Saga|História comprida de vikings
+Sara|Mulher de Abraão
+Sela|Assento do cavaleiro
+Sete|Conta do mentiroso
+Soma|Droga do Admirável Mundo Novo
+Tese|Precisa de antítese
+Tiro|O que saiu pela culatra
+Trem|Qualquer coisa, em Minas
+Vale|Fica entre montanhas, ou é do Silício
+Zelo|Cuidado de quem ama

@@ -1,0 +1,227 @@
+import { onFx, WAVE } from './fx.ts';
+
+/**
+ * Efeitos sintetizados na hora: cerâmica, madeira e uma marimba. Sem arquivos para
+ * baixar, e cada toque sai um pouco diferente do anterior, como peças de verdade.
+ */
+const KEY = 'ladrilho.som';
+const stored = JSON.parse(localStorage.getItem(KEY) ?? 'null') as { volume: number; muted: boolean } | null;
+let prefs = stored ?? { volume: 0.7, muted: false };
+const watchers = new Set<() => void>();
+
+let ctx: AudioContext | null = null;
+let master: GainNode;
+let room: GainNode;
+let hiss: AudioBuffer;
+
+function boot(): AudioContext | null {
+  if (ctx) return ctx;
+  // Navegadores só liberam áudio depois do primeiro gesto.
+  if (!navigator.userActivation?.hasBeenActive && navigator.userActivation) return null;
+  ctx = new AudioContext({ latencyHint: 'interactive' });
+  const limiter = ctx.createDynamicsCompressor();
+  limiter.threshold.value = -10;
+  limiter.ratio.value = 6;
+  limiter.connect(ctx.destination);
+  master = ctx.createGain();
+  master.connect(limiter);
+  master.gain.value = level();
+
+  const rate = ctx.sampleRate;
+  hiss = ctx.createBuffer(1, rate, rate);
+  hiss.getChannelData(0).forEach((_, i, d) => (d[i] = Math.random() * 2 - 1));
+
+  // Reverberação curta de sala com móveis: dá corpo sem embolar.
+  const tail = ctx.createBuffer(2, rate * 0.9, rate);
+  for (let c = 0; c < 2; c++)
+    tail.getChannelData(c).forEach((_, i, d) => (d[i] = (Math.random() * 2 - 1) * Math.exp((-6.5 * i) / d.length)));
+  const verb = ctx.createConvolver();
+  verb.buffer = tail;
+  const warm = ctx.createBiquadFilter();
+  warm.type = 'lowpass';
+  warm.frequency.value = 3200;
+  room = ctx.createGain();
+  room.gain.value = 0.16;
+  room.connect(verb).connect(warm).connect(master);
+  return ctx;
+}
+
+const level = () => (prefs.muted ? 0 : prefs.volume ** 1.6);
+
+export const sound = {
+  get prefs() {
+    return prefs;
+  },
+  set(next: Partial<typeof prefs>) {
+    prefs = { ...prefs, ...next };
+    localStorage.setItem(KEY, JSON.stringify(prefs));
+    if (boot()) master.gain.setTargetAtTime(level(), ctx!.currentTime, 0.02);
+    watchers.forEach((w) => w());
+  },
+  watch(w: () => void) {
+    watchers.add(w);
+    return () => void watchers.delete(w);
+  },
+  sample() {
+    tile(0, 1);
+  },
+  press() {
+    if (boot()) knock(0, 0.12, 520);
+  },
+};
+
+const vary = (v: number, by = 0.06) => v * (1 + (Math.random() * 2 - 1) * by);
+
+function out(gain: number, wet = 1): GainNode {
+  const g = ctx!.createGain();
+  g.gain.value = gain;
+  g.connect(master);
+  if (wet) g.connect(room);
+  return g;
+}
+
+function tone(at: number, freq: number, dur: number, gain: number, to: AudioNode, type: OscillatorType = 'sine', bend = 1) {
+  const o = ctx!.createOscillator();
+  const g = ctx!.createGain();
+  o.type = type;
+  o.frequency.setValueAtTime(freq, at);
+  if (bend !== 1) o.frequency.exponentialRampToValueAtTime(freq * bend, at + dur);
+  g.gain.setValueAtTime(0, at);
+  g.gain.linearRampToValueAtTime(gain, at + 0.002);
+  g.gain.exponentialRampToValueAtTime(0.0001, at + dur);
+  o.connect(g).connect(to);
+  o.start(at);
+  o.stop(at + dur + 0.02);
+}
+
+function noise(at: number, freq: number, q: number, dur: number, gain: number, to: AudioNode, type: BiquadFilterType = 'bandpass') {
+  const s = ctx!.createBufferSource();
+  const f = ctx!.createBiquadFilter();
+  const g = ctx!.createGain();
+  s.buffer = hiss;
+  f.type = type;
+  f.frequency.value = freq;
+  f.Q.value = q;
+  g.gain.setValueAtTime(gain, at);
+  g.gain.exponentialRampToValueAtTime(0.0001, at + dur);
+  s.connect(f).connect(g).connect(to);
+  s.start(at, Math.random() * 0.8, dur + 0.02);
+}
+
+/** Azulejo assentando na madeira: estalo vítreo, corpo cerâmico e o baque do tabuleiro. */
+function tile(delay: number, gain: number) {
+  if (!boot()) return;
+  const t = ctx!.currentTime + delay;
+  const g = out(gain);
+  const p = vary(1);
+  noise(t, 4200 * p, 1.2, 0.022, 0.5, g);
+  tone(t, 2150 * p, 0.05, 0.16, g);
+  tone(t, 3380 * p, 0.035, 0.1, g);
+  tone(t, 5230 * p, 0.022, 0.05, g);
+  tone(t, 210 * p, 0.07, 0.5, g, 'sine', 0.6);
+  // Quique minúsculo, como uma peça que se acomoda.
+  noise(t + 0.055, 3900 * p, 1.5, 0.012, 0.14, g);
+  tone(t + 0.055, 2300 * p, 0.025, 0.05, g);
+}
+
+/** Risco rápido de grafite na peça crua. */
+function pencil(delay: number, gain: number) {
+  if (!boot()) return;
+  const t = ctx!.currentTime + delay;
+  const g = out(gain, 0);
+  noise(t, vary(3000, 0.2), 1.1, 0.05, 0.5, g);
+  noise(t + 0.055, vary(2300, 0.2), 1.3, 0.06, 0.4, g);
+}
+
+/** Nó de dedo na madeira. */
+function knock(delay: number, gain: number, freq = 190) {
+  const t = ctx!.currentTime + delay;
+  const g = out(gain);
+  tone(t, vary(freq, 0.03), 0.11, 0.9, g, 'sine', 0.55);
+  tone(t, vary(freq * 2.7, 0.03), 0.05, 0.25, g, 'triangle', 0.8);
+  noise(t, 900, 0.8, 0.025, 0.4, g);
+}
+
+/** Barra de marimba: fundamental, o quarto harmônico típico e a baqueta. */
+function marimba(delay: number, freq: number, gain: number, dur = 0.7) {
+  const t = ctx!.currentTime + delay;
+  const g = out(gain, 1);
+  tone(t, freq, dur, 0.6, g);
+  tone(t, freq * 3.99, dur * 0.28, 0.16, g);
+  tone(t, freq * 9.2, 0.05, 0.05, g);
+  noise(t, 1500, 0.9, 0.012, 0.16, g);
+}
+
+const SCALE = [0, 2, 4, 7, 9];
+const note = (step: number, root = 261.63) => root * 2 ** ((SCALE[((step % 5) + 5) % 5] + 12 * Math.floor(step / 5)) / 12);
+
+onFx((fx) => {
+  if (!boot()) return;
+  switch (fx.t) {
+    case 'place':
+      pencil(0, fx.mine ? 0.34 : 0.12);
+      return tile(fx.mine ? 0.12 : 0.13, fx.mine ? 0.42 : 0.16);
+    case 'erase': {
+      const g = out(fx.mine ? 0.3 : 0.12);
+      noise(ctx!.currentTime, 2400, 0.7, 0.06, 0.5, g, 'highpass');
+      return tone(ctx!.currentTime, vary(880), 0.05, 0.25, g, 'sine', 1.6);
+    }
+    case 'nudge':
+      return tile(0, 0.16);
+    case 'solve': {
+      const gain = fx.mine ? 0.42 : 0.28;
+      // Uma nota por letra, junto com a onda; termina sempre em repouso.
+      fx.cells.forEach((_, k) => {
+        marimba(0.12 + k * WAVE, note(k + (fx.color % 3)), gain);
+        tile(0.12 + k * WAVE + 0.42, gain * 0.3);
+      });
+      const end = 0.16 + fx.cells.length * WAVE;
+      [5, 7, 10].forEach((n) => marimba(end, note(n), gain * 0.7, 1.3));
+      return;
+    }
+    case 'wrong':
+      // Duas batidas secas e uma escorregada cômica: errar também faz parte da festa.
+      knock(0, 0.5);
+      knock(0.13, 0.42, 160);
+      marimba(0.3, note(3), 0.26, 0.35);
+      return marimba(0.46, note(3) * 0.94, 0.26, 0.6);
+    case 'vote':
+      marimba(0, note(5), 0.3, 0.6);
+      return marimba(0.13, note(7), 0.3, 0.8);
+    case 'suspense':
+      // Dedos tamborilando na mesa, cada vez mais rápido.
+      for (let k = 0, t = 0; k < 12; k++, t += 0.17 * 0.9 ** k) knock(t, 0.12 + k * 0.022, 150 + k * 5);
+      return;
+    case 'hint': {
+      [9, 7, 11].forEach((n, k) => marimba(k * 0.07, note(n), 0.22, 1));
+      return tile(0.2, 0.4);
+    }
+    case 'help':
+      marimba(0, note(7), 0.36, 0.9);
+      return marimba(0.16, note(9), 0.36, 1.1);
+    case 'arrive': {
+      // Xícara pousando no pires.
+      const t = ctx!.currentTime + 0.32;
+      const g = out(0.3);
+      [1870, 2790, 4310].forEach((f, k) => tone(t, vary(f, 0.02), 0.5 - k * 0.12, 0.3 / (k + 1), g));
+      noise(t, 5200, 1, 0.02, 0.3, g);
+      return tone(t + 0.07, 1930, 0.2, 0.1, g);
+    }
+    case 'depart':
+      return tone(ctx!.currentTime, 520, 0.3, 0.3, out(0.3), 'sine', 0.7);
+    case 'message':
+      noise(ctx!.currentTime, 1800, 2, 0.02, 0.4, out(0.3));
+      return tone(ctx!.currentTime, 740, 0.12, 0.35, out(0.3), 'sine', 1.25);
+    case 'finish': {
+      const start = 1.1;
+      [0, 2, 4, 5, 7, 9, 10, 12, 14, 15].forEach((n, k) => marimba(start + k * 0.09, note(n), 0.34, 1.2));
+      [0, 5, 7, 9].forEach((n) => marimba(start + 1.15, note(n), 0.32, 2.6));
+      return;
+    }
+  }
+});
+
+// O navegador pode suspender o áudio ao trocar de aba.
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && ctx?.state === 'suspended') void ctx.resume();
+});

@@ -1,0 +1,220 @@
+import { useFrame, useThree } from '@react-three/fiber';
+import { useEffect, useRef } from 'react';
+import * as THREE from 'three';
+import { onFx } from '../game/fx.ts';
+import { get, useStore } from '../game/store.ts';
+import { board, tap } from './Boards.tsx';
+import { BOARD_H } from './tile.ts';
+import { calm, clampView, view } from './view.ts';
+
+const FOV = 26;
+const TAN = Math.tan(THREE.MathUtils.degToRad(FOV / 2));
+
+/** Enquadra o tabuleiro na área livre da interface e cuida dos gestos. */
+export function Rig() {
+  const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
+  const dom = useThree((s) => s.gl.domElement);
+  const playing = useStore((s) => !!s.game);
+  const now = useRef<{ hw: number; hh: number; cx: number; cz: number; top: number; elev: number; sx: number; sy: number; px: number; py: number } | null>(null);
+
+  useFrame(({ size }, raw) => {
+    const dt = Math.min(raw, 0.05);
+    const { stage } = view;
+    const roomy = stage.w > 560 && stage.h > 420;
+    const goal = {
+      hw: view.hw / view.zoom,
+      hh: view.hh / view.zoom,
+      cx: view.cx,
+      cz: view.cz,
+      // Com espaço sobrando, as xícaras entram no quadro.
+      top: view.zoom < 1.05 && (roomy || !playing) ? 2.1 : 0,
+      elev: playing ? 1.16 : 0.9,
+      sx: stage.x + stage.w / 2,
+      sy: stage.y + stage.h / 2,
+      px: calm.matches ? 0 : view.pointer.x,
+      py: calm.matches ? 0 : view.pointer.y,
+    };
+    if (!now.current) now.current = { ...goal };
+    const n = now.current;
+    const k = calm.matches ? 1 : 1 - Math.exp(-dt * 6);
+    for (const key of Object.keys(goal) as (keyof typeof goal)[]) n[key] += (goal[key] - n[key]) * (key[0] === 'p' ? k * 0.4 : k);
+
+    const aspect = size.width / size.height;
+    const hx = Math.max(0.1, stage.w / size.width);
+    const hy = Math.max(0.1, stage.h / size.height);
+    const dist = frame(camera, n, aspect, hx, hy);
+    view.fitPx = (size.height / 2 / (dist * TAN)) / view.zoom;
+
+    if (camera.fov !== FOV) camera.fov = FOV;
+    camera.aspect = aspect;
+    camera.near = 1;
+    camera.far = 200;
+    camera.setViewOffset(size.width, size.height, size.width / 2 - n.sx, size.height / 2 - n.sy, size.width, size.height);
+  });
+
+  useEffect(() => gestures(dom, camera), [dom, camera]);
+  useEffect(() => floaters(camera), [camera]);
+  return null;
+}
+
+const target = new THREE.Vector3();
+const v = new THREE.Vector3();
+
+/** Posiciona a câmera para a região caber em (hx, hy) da tela; devolve a distância. */
+function frame(
+  camera: THREE.PerspectiveCamera,
+  n: { hw: number; hh: number; cx: number; cz: number; top: number; elev: number; px: number; py: number },
+  aspect: number,
+  hx: number,
+  hy: number,
+): number {
+  const e = n.elev;
+  const dir = [0, Math.sin(e), Math.cos(e)];
+  target.set(n.cx, 0, n.cz);
+  let dist = 24;
+  const pts = [
+    [n.cx - n.hw, 0, n.cz + n.hh], [n.cx + n.hw, 0, n.cz + n.hh],
+    [n.cx - n.hw, BOARD_H, n.cz - n.hh], [n.cx + n.hw, BOARD_H, n.cz - n.hh],
+    [n.cx, n.top * 0.5, n.cz - n.hh - n.top],
+  ];
+  for (let it = 0; it < 9; it++) {
+    let x0 = 9, x1 = -9, y0 = 9, y1 = -9;
+    for (const [px, py, pz] of pts) {
+      v.set(px, py, pz).sub(target);
+      const depth = dist - (v.y * dir[1] + v.z * dir[2]);
+      const x = v.x / (depth * TAN * aspect);
+      const y = (v.y * dir[2] - v.z * dir[1]) / (depth * TAN);
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+    }
+    target.x += ((x0 + x1) / 2) * dist * TAN * aspect;
+    target.z -= (((y0 + y1) / 2) * dist * TAN) / Math.sin(e);
+    dist *= Math.max((x1 - x0) / 2 / hx, (y1 - y0) / 2 / hy);
+  }
+  const az = n.px * 0.05;
+  const el = e - n.py * 0.03;
+  camera.position.set(
+    target.x + Math.sin(az) * Math.cos(el) * dist,
+    Math.sin(el) * dist,
+    target.z + Math.cos(az) * Math.cos(el) * dist,
+  );
+  camera.lookAt(target);
+  return dist;
+}
+
+const ray = new THREE.Raycaster();
+const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -BOARD_H);
+const hit = new THREE.Vector3();
+
+function gestures(dom: HTMLElement, camera: THREE.Camera) {
+  const active = new Map<number, { x: number; y: number }>();
+  let start = { x: 0, y: 0 };
+  let dragging = false;
+  let spread = 0;
+  const px = () => view.fitPx * view.zoom;
+
+  const world = (e: PointerEvent) => {
+    const r = dom.getBoundingClientRect();
+    ray.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2), camera);
+    return ray.ray.intersectPlane(plane, hit);
+  };
+  // Letra pequena demais na peça? Parar o mouse em cima mostra a dica inteira.
+  const card = document.createElement('div');
+  card.className = 'peek';
+  document.getElementById('labels')?.append(card);
+  const peek = (e: PointerEvent) => {
+    const { game, phase } = get();
+    const over = e.pointerType === 'mouse' && e.target === dom && game && phase === 'playing' && world(e);
+    const id = over ? (board.current?.clueUnder(over.x, over.z) ?? null) : null;
+    dom.style.cursor = id !== null || (over && board.current?.at(over.x, over.z) != null) ? 'pointer' : '';
+    card.classList.toggle('on', id !== null);
+    if (id === null) return;
+    const w = game!.puzzle.words[id];
+    card.textContent = `${w.clue} (${w.answer ?? `${w.len} letras`})`;
+    card.style.left = `${Math.min(innerWidth - 150, Math.max(150, e.clientX))}px`;
+    card.style.top = `${e.clientY}px`;
+  };
+
+  const down = (e: PointerEvent) => {
+    card.classList.remove('on');
+    active.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    dom.setPointerCapture(e.pointerId);
+    if (active.size === 1) {
+      start = { x: e.clientX, y: e.clientY };
+      dragging = false;
+    } else dragging = true;
+    spread = 0;
+    (document.activeElement as HTMLElement | null)?.blur?.();
+  };
+  const move = (e: PointerEvent) => {
+    if (e.pointerType === 'mouse') view.pointer = { x: (e.clientX / innerWidth) * 2 - 1, y: (e.clientY / innerHeight) * 2 - 1 };
+    const p = active.get(e.pointerId);
+    if (!p) return peek(e);
+    const dx = e.clientX - p.x;
+    const dy = e.clientY - p.y;
+    p.x = e.clientX;
+    p.y = e.clientY;
+    if (active.size === 2) {
+      const [a, b] = [...active.values()];
+      const d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (spread) {
+        view.zoom *= d / spread;
+        view.manual = true;
+      }
+      spread = d;
+    }
+    if (!dragging && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 9) dragging = true;
+    if (dragging) {
+      view.cx -= dx / px() / active.size;
+      view.cz -= dy / px() / active.size;
+      clampView();
+    }
+  };
+  const up = (e: PointerEvent) => {
+    if (active.size === 1 && !dragging && e.type === 'pointerup') {
+      const at = world(e);
+      if (at) tap(at.x, at.z);
+    }
+    active.delete(e.pointerId);
+    spread = 0;
+  };
+  const wheel = (e: WheelEvent) => {
+    e.preventDefault();
+    view.zoom *= Math.exp(-e.deltaY * 0.0014);
+    view.manual = true;
+    clampView();
+  };
+  dom.addEventListener('pointerdown', down);
+  window.addEventListener('pointermove', move);
+  dom.addEventListener('pointerup', up);
+  dom.addEventListener('pointercancel', up);
+  dom.addEventListener('wheel', wheel, { passive: false });
+  return () => {
+    card.remove();
+    dom.removeEventListener('pointerdown', down);
+    window.removeEventListener('pointermove', move);
+    dom.removeEventListener('pointerup', up);
+    dom.removeEventListener('pointercancel', up);
+    dom.removeEventListener('wheel', wheel);
+  };
+}
+
+/** Pontos que sobem da palavra resolvida. */
+function floaters(camera: THREE.Camera) {
+  return onFx((fx) => {
+    const model = board.current;
+    if (fx.t !== 'solve' || !model || !fx.points) return;
+    const mid = model.cells.get(fx.cells[Math.floor(fx.cells.length / 2)]);
+    if (!mid) return;
+    setTimeout(() => {
+      v.set(mid.x, BOARD_H + 0.9, mid.z).project(camera);
+      const el = document.createElement('div');
+      el.className = 'floater';
+      el.textContent = `+${fx.points}`;
+      el.style.setProperty('--glaze', `var(--glaze-${fx.color})`);
+      el.style.left = `${((v.x + 1) / 2) * innerWidth}px`;
+      el.style.top = `${((1 - v.y) / 2) * innerHeight}px`;
+      el.onanimationend = () => el.remove();
+      document.getElementById('labels')?.append(el);
+    }, 260 + fx.cells.length * 40);
+  });
+}

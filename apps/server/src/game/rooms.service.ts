@@ -1,0 +1,121 @@
+import { randomBytes, randomInt } from 'node:crypto';
+import { Inject, Injectable } from '@nestjs/common';
+import type { ClientMsg, ServerMsg } from '@ladrilho/shared';
+import type { WebSocket } from 'ws';
+import { WordsService } from '../words/words.service.ts';
+import { Room } from './room.ts';
+
+/** Tempo para voltar depois de perder a conexão sem perder o lugar nem os pontos. */
+const GRACE = { lobby: 25_000, playing: 5 * 60_000, finished: 60_000 };
+const EMPTY_ROOM_TTL = 10 * 60_000;
+const CODE_LETTERS = 'ABCDEFGHJKLMNPQRSTUVXZ';
+
+interface Seat {
+  room: Room;
+  id: string;
+  token: string;
+  socket: WebSocket | null;
+  timer?: NodeJS.Timeout;
+}
+
+@Injectable()
+export class RoomsService {
+  private readonly rooms = new Map<string, Room>();
+  private readonly seats = new Map<string, Seat>(); // por id do jogador
+  private readonly bySocket = new Map<WebSocket, Seat>();
+
+  constructor(@Inject(WordsService) private readonly words: WordsService) {}
+
+  join(socket: WebSocket, msg: Extract<ClientMsg, { t: 'join' }>) {
+    if (this.bySocket.has(socket)) return;
+    const back = typeof msg.token === 'string' ? [...this.seats.values()].find((s) => s.token === msg.token) : undefined;
+    if (back && (!msg.code || back.room.code === msg.code)) return this.resume(back, socket);
+
+    let room: Room | undefined;
+    if (msg.code !== undefined) {
+      room = this.rooms.get(String(msg.code).toUpperCase());
+      if (!room) return deliver(socket, { t: 'error', code: 'not-found', text: 'Não encontramos essa mesa. Confira o código.' });
+      if (room.full) return deliver(socket, { t: 'error', code: 'full', text: 'Essa mesa já está completa.' });
+    } else room = this.open();
+
+    const seat: Seat = { room, id: randomBytes(6).toString('hex'), token: randomBytes(18).toString('base64url'), socket };
+    this.seats.set(seat.id, seat);
+    this.bySocket.set(socket, seat);
+    room.add(seat.id, msg.name, msg.color);
+    this.welcome(seat);
+  }
+
+  handle(socket: WebSocket, msg: ClientMsg) {
+    const seat = this.bySocket.get(socket);
+    if (!seat) return;
+    if (msg.t === 'leave') {
+      this.bySocket.delete(socket);
+      return this.vacate(seat);
+    }
+    seat.room.handle(seat.id, msg);
+  }
+
+  drop(socket: WebSocket) {
+    const seat = this.bySocket.get(socket);
+    if (!seat) return;
+    this.bySocket.delete(socket);
+    seat.socket = null;
+    seat.room.setOnline(seat.id, false);
+    seat.timer = setTimeout(() => this.vacate(seat), GRACE[seat.room.phase]);
+    seat.timer.unref();
+  }
+
+  private resume(seat: Seat, socket: WebSocket) {
+    clearTimeout(seat.timer);
+    if (seat.socket) {
+      this.bySocket.delete(seat.socket);
+      seat.socket.close(4001, 'aberto em outra janela');
+    }
+    seat.socket = socket;
+    this.bySocket.set(socket, seat);
+    seat.room.setOnline(seat.id, true);
+    this.welcome(seat);
+  }
+
+  private vacate(seat: Seat) {
+    clearTimeout(seat.timer);
+    this.seats.delete(seat.id);
+    seat.room.remove(seat.id);
+    const { room } = seat;
+    if (room.players.size === 0)
+      setTimeout(() => room.players.size === 0 && this.rooms.delete(room.code), EMPTY_ROOM_TTL).unref();
+  }
+
+  private open(): Room {
+    let code: string;
+    do code = Array.from({ length: 4 }, () => CODE_LETTERS[randomInt(CODE_LETTERS.length)]).join('');
+    while (this.rooms.has(code));
+    const room = new Room(code, {
+      send: (id, msg) => {
+        const socket = this.seats.get(id)?.socket;
+        if (socket) deliver(socket, msg);
+      },
+      deal: (theme) => this.words.deal(theme),
+      onDealt: (grids) => void this.words.touch(grids),
+      onFinished: (match) => void this.words.record(match),
+    });
+    this.rooms.set(code, room);
+    return room;
+  }
+
+  private welcome(seat: Seat) {
+    deliver(seat.socket!, { t: 'welcome', you: seat.id, token: seat.token, room: seat.room.view(), ice: iceServers() });
+  }
+}
+
+/** STUN público por padrão. Um TURN próprio cobre redes que bloqueiam conexão direta. */
+function iceServers(): RTCIceServer[] {
+  const { STUN_URL = 'stun:stun.l.google.com:19302', TURN_URL, TURN_USERNAME, TURN_CREDENTIAL } = process.env;
+  const list: RTCIceServer[] = STUN_URL ? [{ urls: STUN_URL }] : [];
+  if (TURN_URL) list.push({ urls: TURN_URL.split(','), username: TURN_USERNAME, credential: TURN_CREDENTIAL });
+  return list;
+}
+
+function deliver(socket: WebSocket, msg: ServerMsg) {
+  if (socket.readyState === socket.OPEN) socket.send(JSON.stringify(msg));
+}

@@ -1,0 +1,41 @@
+Regressão|Teste que procura o que quebrou depois de pronto
+Bug|Inseto que o desenvolvedor chama de comportamento inesperado
+Flaky|Diz-se do teste que passa ou falha conforme o humor
+Mock|Dublê que confere se foi chamado do jeito combinado
+Stub|Dublê humilde: só devolve a resposta pronta
+Fixture|Cenário montado antes que o teste suba ao palco
+Asserção|Afirmação que, se falsa, pinta tudo de vermelho
+Cobertura|Percentual que tranquiliza o gerente e engana o analista
+Fumaça|Teste rápido para saber se algo pega fogo ao ligar
+Sanidade|Teste breve, e o que se perde na véspera da entrega
+Heurística|Regra prática do testador, falível por definição
+Oráculo|Em Delfos ou no teste, diz qual é o resultado certo
+Severidade|Mede o estrago, não a pressa
+Prioridade|Mede a pressa, não o estrago
+Homologação|Ambiente onde o cliente descobre o que realmente queria
+Produção|Ambiente em que o usuário testa de graça
+Evidência|Captura de tela que encerra a discussão
+Reproduzir|O que ninguém consegue fazer com o defeito depois de aberto o chamado
+Gherkin|Pepino em conserva que fala Dado, Quando e Então
+Cucumber|Vegetal que executa especificações
+Cypress|Árvore de cemitério, em inglês, que testa no navegador
+Selenium|Elemento de número 34 que automatiza navegadores
+Mutante|Código alterado de propósito para ver se os testes percebem
+Exploratório|Teste sem roteiro, mas com método
+Carga|Teste que simula a Black Friday antes da Black Friday
+Estresse|Teste que empurra o sistema até quebrar, e o estado de quem assiste
+Borda|Caso que mora no limite e ninguém previu
+Partição|Classe de equivalência em que um valor responde por todos
+Pesticida|Paradoxo do teste que, de tão repetido, deixa de achar defeitos
+Pirâmide|De faraós ou de testes, tem base larga
+Falha|Sintoma visível de um defeito
+Defeito|Nasce do erro humano e pode dormir anos no código
+Rastreável|Qualidade do requisito que deixa pistas até o teste
+Usabilidade|Atributo que Nielsen avalia por dez heurísticas
+Auditoria|Visita que faz a documentação aparecer
+Snapshot|Fotografia que o teste compara e todos atualizam sem olhar
+Canário|Avisava do gás na mina; hoje avisa do deploy ruim
+Chamado|Nasce aberto e morre "não reproduzido"
+Bloqueante|Defeito que cancela o fim de semana
+Validar|Perguntar se construímos o produto certo
+Verificar|Perguntar se construímos certo o produto

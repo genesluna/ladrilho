@@ -1,0 +1,42 @@
+Kerning|Ajuste entre duas letras que, malfeito, tira o sono
+Serifa|Pezinho que a Helvetica dispensa
+Helvetica|Tipo suíço que ganhou documentário próprio
+Gestalt|Escola que vê o todo antes das partes
+Grade|Estrutura invisível venerada por Müller-Brockmann
+Contraste|O que falta ao cinza-claro sobre branco
+Paleta|Do pintor ou do produto, limita as cores para dar sentido
+Matiz|O nome da cor, antes de saturação e brilho
+Saturação|Quando zera, sobra o cinza
+Affordance|Qualidade da maçaneta que pede para ser girada
+Wireframe|Esqueleto de tela que o cliente toma por produto feio
+Protótipo|Finge ser produto para errar barato
+Persona|Usuário fictício com foto de banco de imagens
+Empatia|Primeira etapa do design thinking, última a chegar na reunião
+Figma|Onde quarenta cursores discutem um botão
+Vetor|Escala sem perder a forma
+Pixel|Quadradinho mínimo, motivo das maiores discussões
+Bauhaus|Escola alemã cuja cadeira ainda está na sala de espera
+Minimalismo|Menos é mais, inclusive no orçamento do texto
+Hierarquia|Faz o olho saber por onde começar
+Ícone|O disquete sobrevive como um
+Disquete|Extinto na vida real, eterno no botão de salvar
+Hambúrguer|Três tracinhos que escondem o menu
+Carrossel|Banner giratório que quase ninguém vê além do primeiro
+Modal|Janela que sequestra a tela até você responder
+Tooltip|Balãozinho que socorre o ícone incompreensível
+Onboarding|Boas-vindas que o usuário pula
+Acessível|Produto que o leitor de tela também entende
+Briefing|Documento curto de onde nasce a longa discussão
+Mockup|Maquete de aparência fiel e funcionamento nenhum
+Fitts|Sua lei diz que alvo grande e próximo é mais fácil de acertar
+Norman|Batiza as portas que confundem quem empurra
+Rams|Dieter dos dez princípios do bom design
+Entrelinha|Respiro vertical do texto, onde também mora o não dito
+Itálico|Letra inclinada de nascimento veneziano
+Ligadura|União tipográfica de "f" e "i"
+Moodboard|Colagem que tenta explicar uma sensação
+Iteração|Volta que não é retrocesso
+Feedback|Presente que chega como "dá para deixar mais moderno?"
+Proximidade|Princípio que faz o vizinho parecer parente
+Responsivo|Layout que cabe no relógio e na televisão
+Microcopy|Texto miúdo do botão que decide a conversão
