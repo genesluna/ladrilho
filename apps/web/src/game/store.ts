@@ -71,6 +71,7 @@ interface State {
   pages: PageKind[];
   level: Level;
   scenery: SceneryPick;
+  draw: number;
   allowHints: boolean;
   dealing: boolean;
   players: Player[];
@@ -99,6 +100,7 @@ export const useStore = create<State>(() => ({
   pages: PAGES_DEFAULT,
   level: LEVEL_DEFAULT,
   scenery: 'auto',
+  draw: 0,
   allowHints: true,
   dealing: false,
   players: [],
@@ -159,7 +161,7 @@ export function activeGrid(s: Pick<State, 'game' | 'sel' | 'reveal'>): number {
 }
 
 /** Cenário em cena. Fora de uma mesa vale a madeira, a cara do jogo. */
-export const activeScenery = (s: Pick<State, 'code' | 'scenery' | 'themes'>): SceneryId => (s.code ? sceneryOf(s.scenery, s.themes) : 'madeira');
+export const activeScenery = (s: Pick<State, 'code' | 'scenery' | 'themes' | 'draw'>): SceneryId => (s.code ? sceneryOf(s.scenery, s.themes, s.draw) : 'madeira');
 
 export const player = (id: string | null) => get().players.find((p) => p.id === id);
 
@@ -174,7 +176,7 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const same = before.me === you && before.game && game && JSON.stringify(before.game.puzzle.words.map((w) => w.clue)) === JSON.stringify(game.puzzle.words.map((w) => w.clue)) && before.sel && game.cells[before.sel.cell];
   set({
     conn: 'open', error: null, me: you, code: room.code, host: room.host, phase: room.phase,
-    themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, allowHints: room.allowHints, players: room.players, chat: room.chat, dealing: false,
+    themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, draw: room.draw, allowHints: room.allowHints, players: room.players, chat: room.chat, dealing: false,
     unread: 0, ice, game: game && same ? { ...game, id: before.game!.id } : game,
     sel: same ? before.sel : game ? firstOpen(game) : null, reveal: null, vote: room.game ? localVote(room.game.vote) : null,
   });
@@ -294,7 +296,7 @@ export function apply(msg: ServerMsg) {
     case 'host':
       return set({ host: msg.id });
     case 'options':
-      return set({ themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery, allowHints: msg.allowHints });
+      return set({ themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery, draw: msg.draw, allowHints: msg.allowHints });
     case 'dealing':
       return set({ dealing: msg.on });
     case 'game': {
