@@ -101,7 +101,7 @@ Fortunato|Sádico de A Causa Secreta|3
 Cosme|Santo do bairro Velho de Machado|2
 Academia|Machado foi o primeiro presidente|1
 Imortal|Título de quem toma chá na Academia|1
-Fardão|Traje de gala dos imortais|1
+Fardão|Traje de gala dos imortais|2
 Chá|Bebida das quintas na Academia|1
 Cadeira|Cada imortal ocupa a sua|1
 Trianon|Petit palácio da Academia no Rio|3
@@ -198,7 +198,7 @@ Jubiabá|Pai de santo que intitula Jorge Amado|3
 Balduíno|Herói de Jubiabá|3
 Berro|Quincas o deu ao beber água por engano|2
 Tenda|A (?) dos milagres é de Jorge Amado|1
-Teresa|Batista cansada de guerra|2
+Teresa|Castro Alves cantou o adeus dela|2
 Zélia|Gattai, anarquista graças a Deus|2
 Cacau|Romance de Jorge Amado que dá chocolate|1
 Suor|Romance de Jorge Amado que pinga|1
@@ -377,9 +377,9 @@ Fúria|Persegue Orestes, ou acompanha o som|2
 Morfeu|Deus em cujos braços se dorme|1
 Delfos|Endereço do oráculo de Apolo|2
 Oráculo|Édipo o consultou e entendeu mal|1
-Freia|Deusa nórdica que emprestou nome à sexta|3
+Freia|Deusa nórdica do carro puxado por gatos|3
 Edda|Coletânea dos mitos islandeses|3
-Valhala|Banquete eterno dos guerreiros mortos|2
+Valhala|Salão do banquete dos guerreiros mortos|2
 Fenrir|Lobo que devora Odin no fim de tudo|3
 Runa|Letra que Odin pagou caro para aprender|2
 Siegfried|Matou o dragão e banhou-se no sangue|3
@@ -391,7 +391,7 @@ Artur|Tirou a espada da pedra|1
 Excalibur|Espada devolvida à Dama do Lago|1
 Lancelot|Amou a rainha do melhor amigo|2
 Guinevere|Rainha dividida entre Artur e Lancelot|2
-Graal|Cálice que cavaleiros nunca devolvem|1
+Graal|Cálice mais procurado da távola redonda|1
 Camelot|Corte da távola redonda|2
 Távola|Mesa sem cabeceira, por democracia|1
 Avalon|Ilha de brumas para onde vai Artur|2
@@ -401,9 +401,9 @@ Percival|Viu o cálice e esqueceu de perguntar|3
 Mordred|Traidor da corte de Artur|3
 Beowulf|Herói que arrancou o braço de Grendel|3
 Grendel|Monstro que odiava festa no salão|3
-Gilgamesh|Rei que buscou a imortalidade em Uruk|2
+Gilgamesh|Rei de Uruk que buscou a imortalidade|2
 Enkidu|Amigo selvagem de Gilgamesh|3
-Rama|Príncipe do Ramayana|3
+Rama|Príncipe do épico hindu que resgata Sita|3
 Sita|Esposa raptada do Ramayana|3
 Arjuna|Hesita antes da batalha, e Krishna fala|3
 Golem|Gigante de barro da lenda de Praga|2
@@ -517,7 +517,7 @@ Wells|Inventou a máquina do tempo em livro|2
 Marciano|Invasor derrotado por micróbios em Wells|1
 Morlock|Habita o subsolo do futuro em Wells|3
 Moreau|Doutor da ilha dos homens-bicho|3
-Silver|Pirata de perna de pau de Stevenson|2
+Silver|Pirata de uma perna só em Stevenson|2
 Lestrade|Inspetor que Holmes sempre humilha|3
 Baker|Rua do inquilino mais famoso de Londres|2
 Lupa|Instrumento de trabalho de Holmes|1
@@ -540,7 +540,7 @@ Edwiges|Coruja branca de Harry|2
 Lewis|Autor de Nárnia ou prenome de Carroll|2
 Chapeleiro|Anfitrião do chá maluco|1
 Lagarta|Fuma narguilé e faz perguntas a Alice|1
-Copas|A rainha que manda cortar cabeças|1
+Copas|Naipe da rainha que manda cortar cabeças|1
 Yeats|Irlandês que navegou para Bizâncio|3
 Dedalus|Stephen de Joyce|3
 Molly|Fecha Ulisses com um longo "sim"|3
@@ -561,9 +561,9 @@ Fleming|Criador do agente 007|2
 Smiley|Espião discreto de John le Carré|3
 Ishiguro|Autor de Vestígios do Dia|3
 Rushdie|Autor de Os Filhos da Meia-Noite|2
-Adams|Douglas do guia do mochileiro|3
+Adams|Douglas do guia do mochileiro|2
 Toalha|Item indispensável ao mochileiro galáctico|2
-Marvin|Androide paranoide do Guia do Mochileiro|3
+Marvin|Androide paranoide do Guia do Mochileiro|2
 Vogon|Autor da terceira pior poesia do universo|3
 Gaiman|Neil de Coraline e Deuses Americanos|2
 Coraline|Achou outra mãe com olhos de botão|2
@@ -658,7 +658,7 @@ Gregor|Samsa, atrasado para o trabalho|2
 Praga|Cidade de Kafka e do Golem|1
 Processo|Kafka não terminou, e o réu nunca o leu|1
 Castelo|Agrimensor de Kafka nunca entrou nele|2
-Inseto|Acordou Gregor Samsa|1
+Inseto|Forma em que Gregor Samsa acordou|1
 Brod|Amigo que desobedeceu Kafka e o publicou|3
 Heidi|Menina dos Alpes de Johanna Spyri|1
 Ende|Michael da História sem Fim|3
@@ -787,7 +787,7 @@ Vallejo|Poeta peruano de Trilce|3
 Carpentier|Cubano do real maravilhoso|3
 Padura|Cubano de O Homem que Amava os Cachorros|3
 Remedios|A bela que subiu ao céu com os lençóis|3
-Melquíades|Cigano que levou o gelo a Macondo|3
+Melquíades|Cigano dos pergaminhos de Macondo|3
 Gelo|Descoberta de Aureliano, levado pelo pai|2
 Fermina|Fez Florentino esperar meio século|3
 Fierro|Martín, gaúcho em verso argentino|3
@@ -868,7 +868,7 @@ Décima|Estrofe de dez do repentista|2
 Balada|Poema narrativo, ou noite de dançar|1
 Sextina|Forma obsessiva de Arnaut Daniel|3
 Epigrama|Verso curto com ferrão|2
-Acróstico|Poema que esconde um nome na vertical|1
+Acróstico|Poema que esconde um nome na vertical|2
 Madrigal|Galanteio breve em verso|3
 Gazel|Poema de amor em árabe e persa|3
 Tanka|Haicai com dois versos de brinde|3
@@ -891,7 +891,7 @@ Livre|Verso que Whitman soltou|1
 Estrambote|Rabicho de versos depois do soneto|3
 Heroico|Decassílabo com acento na sexta|3
 Lira|Forma de Gonzaga para Marília|2
-Lirismo|Bandeira estava farto do comedido|2
+Lirismo|Bandeira estava farto do (?) comedido|2
 Canto|Divisão de epopeia|2
 Gesta|Canção medieval de feitos|3
 Trovador|Cantava a dama que não podia ter|1
@@ -911,7 +911,7 @@ Dístico|Estrofe de dois|2
 Monóstico|Estrofe de um verso só|3
 Quintilha|Cinco versos numa estrofe|2
 Cancioneiro|Coletânea medieval de cantigas|2
-Poética|Tratado de Aristóteles|2
+Poética|Tratado de Aristóteles sobre a tragédia|2
 Estilo|É o homem, disse Buffon|2
 # Prosa e gêneros
 Folhetim|Romance em pedaços no rodapé do jornal|1
@@ -926,14 +926,14 @@ Anônimo|Autor de Lazarilho de Tormes|2
 Fluxo|O (?) da consciência corre em Joyce|2
 Foco|O (?) narrativo pode ser em primeira pessoa|1
 Digressão|Hábito de Brás Cubas e de Sterne|2
-Desfecho|Dostoiévski o escrevia sob dívida|2
+Desfecho|O spoiler o entrega antes da hora|2
 Suspense|Poe o servia em conta-gotas|1
 Terror|Gênero de Stephen King|1
 Policial|Gênero com cadáver no primeiro capítulo|1
 Gótica|Literatura de castelo, porão e ventania|2
 Fantasia|Gênero de mapas nas primeiras páginas|1
 Ficção|Mentira combinada com o leitor|1
-Fanfic|O fã assume o enredo|1
+Fanfic|O admirador assume o enredo|1
 Novela|Maior que conto, menor que romance|1
 Apólogo|Fábula com objetos, como em Machado|2
 Parábola|História de sentido oculto ou curva|1
@@ -966,10 +966,10 @@ Lombada|Costas do livro na estante|1
 Miolo|Tudo o que fica entre as capas|1
 Folha|Duas páginas, ou parte da árvore|1
 Página|Virá-la também é superar|1
-Sobrecapa|Casaco do livro|1
+Sobrecapa|Casaco do livro|2
 Colofão|Últimas linhas, com dados da impressão|3
 Prefácio|Visita que fala antes do dono da casa|1
-Posfácio|Explicação para quem já terminou|1
+Posfácio|Explicação para quem já terminou|2
 Índice|Mapa do livro|1
 Sumário|Diz em que página está cada parte|1
 Dedicatória|"Para fulano", na folha de rosto|1
@@ -982,7 +982,7 @@ Volume|Livro, ou botão do rádio|1
 Brochura|Livro de capa mole|2
 Tiragem|Quantos saíram da gráfica|1
 Edição|A primeira (?) vale mais no sebo|1
-Prelo|No, prestes a sair|2
+Prelo|No (?), prestes a sair|2
 Prensa|Gutenberg adaptou a do vinho|1
 Gutenberg|Imprimiu a Bíblia de 42 linhas|1
 Tipo|Letra de chumbo|2
@@ -999,7 +999,7 @@ Tinteiro|Lutero teria jogado o dele no diabo|1
 Tinta|Sangue da caneta|1
 Lápis|Escreve e aceita arrependimento|1
 Borracha|Dá segunda chance ao lápis|1
-Máquina|Remington de Macabéa|1
+Máquina|Macabéa ganhava a vida batendo nela|1
 Rascunho|Versão que ninguém deveria ver|1
 Manuscrito|Bulgákov disse que não queima|1
 Original|Texto que o autor manda à editora|1
@@ -1026,7 +1026,7 @@ Bolso|Formato de livro para ônibus|1
 Antologia|Buquê de textos, na raiz grega|1
 Coletânea|Reunião de textos em um volume|1
 Fac-símile|Cópia que imita até a mancha|2
-Autógrafo|Fila no lançamento do livro|1
+Autógrafo|Motivo da fila no lançamento do livro|1
 Encalhe|Pesadelo do editor|2
 Best-seller|Campeão de vendas, em inglês|1
 Inédito|Ainda na gaveta|1
@@ -1058,7 +1058,7 @@ Quincas|Borba ou Berro d'Água, eis o prenome|2
 Iracema|Virgem dos lábios de mel e anagrama de América|1
 Policarpo|Quaresma de triste fim|1
 Itabira|Virou retrato na parede de Drummond|2
-Pasárgada|Lá Bandeira era amigo do rei|1
+Pasárgada|Lá Bandeira era amigo do rei|2
 Ariano|Primeiro nome do criador de Chicó e João Grilo|2
 Lobato|Dono literário do Sítio do Picapau Amarelo|1
 Cora|Primeiro nome da poeta doceira de Goiás|1
@@ -1079,10 +1079,10 @@ Moreninha|Romance de Macedo na ilha|1
 Escrava|A Isaura de Bernardo Guimarães|1
 Isaura|Escrava que virou novela exportada|1
 Cortiço|Romance de Aluísio ou moradia coletiva|1
-Ateneu|Internato de Raul Pompeia|1
+Ateneu|Internato de Raul Pompeia|2
 Euclides|Autor de "Os Sertões"|1
 Lima|Barreto de Policarpo Quaresma|1
-Bilac|Príncipe dos poetas que ouvia estrelas|1
+Bilac|Príncipe dos poetas que ouvia estrelas|2
 Castro Alves|Poeta dos escravizados e do navio negreiro|1
 Augusto|Dos Anjos, autor de um livro só|2
 Cruz|E Sousa, o poeta simbolista de Desterro|2
@@ -1103,26 +1103,26 @@ Graciliano|Pai literário de Fabiano e Baleia|1
 Fabiano|Vaqueiro de "Vidas Secas"|1
 Baleia|Cachorra que sonhava com preás|1
 Vidas Secas|Família de retirantes em treze capítulos|1
-Riobaldo|Jagunço que conta tudo no "Grande Sertão"|1
+Riobaldo|Jagunço que conta tudo no "Grande Sertão"|2
 Rosa|Guimarães de Cordisburgo|1
 Sagarana|Estreia de Rosa em contos|2
 Matraga|Augusto que teve sua hora e vez|2
 Veredas|Caminhos d'água no título de Rosa|1
 Amado|Jorge da Bahia|1
 Gabriela|Cravo e canela na pele|1
-Nacib|Dono do bar Vesúvio e marido de Gabriela|1
+Nacib|Dono do bar Vesúvio e marido de Gabriela|2
 Tieta|Do Agreste, voltou rica|1
 Dona Flor|Teve dois maridos, um deles defunto|1
 Vadinho|Marido fantasma de Dona Flor|2
 Pedro Bala|Chefe dos Capitães da Areia|2
-Érico|Pai do "Tempo e o Vento"|2
+Erico|Pai do "Tempo e o Vento"|2
 Verissimo|Pai Erico ou filho Luis Fernando|1
 Rubem|Braga da crônica ou Fonseca do crime|2
 Sabino|Fernando do "Grande Mentecapto"|2
 Leminski|Curitibano de bigode e haicai|2
 Melo Neto|Sobrenome de João Cabral|1
 Severino|Retirante de João Cabral, de morte e vida|1
-Suassuna|Paraibano da "Pedra do Reino"|1
+Suassuna|Paraibano da "Pedra do Reino"|2
 Compadecida|Auto que virou filme de João Grilo|1
 Grilo|João que engana todo mundo no "Auto"|1
 Gullar|Autor do "Poema Sujo"|2
@@ -1140,7 +1140,7 @@ Cuca|Jacaré loira do Sítio|1
 Nastácia|Tia cozinheira do Sítio|1
 Benta|Avó de Pedrinho|1
 Jeca|Tatu de pés descalços|1
-Haicai|Poema de dezessete sílabas|1
+Haicai|Poema de dezessete sílabas|2
 Soneto|Dois quartetos e dois tercetos|1
 Oximoro|"Silêncio ensurdecedor" é um|2
 Metáfora|Comparação que dispensou o "como"|1
@@ -1215,7 +1215,7 @@ Troia|Cidade que aceitou presente de grego|1
 Circe|Feiticeira que fez da tripulação uma vara|2
 Calipso|Ninfa que segurou Ulisses por sete anos|2
 Ciclope|Polifemo, de vista única|1
-Sereia|Canto perigoso para marinheiros|1
+Sereia|Cantora perigosa para marinheiros|1
 Cila|Monstro diante de Caríbdis|3
 Orfeu|Músico que olhou para trás|2
 Eurídice|Perdida porque o marido se virou|2
@@ -1388,7 +1388,7 @@ Páramo|Pedro procurado em Comala|3
 Buendía|Família de cem anos de solidão|2
 Aureliano|Coronel que fazia peixinhos de ouro|2
 Gabo|Apelido do pai de Macondo|2
-Camões|Salvou o manuscrito a nado, diz a lenda|1
+Camões|Salvou o manuscrito a nado, diz a lenda|2
 Adamastor|Gigante do Cabo em Os Lusíadas|2
 Inês|É tarde para ela, a de Castro|1
 Pessoa|Um só poeta, muitos nomes|1
@@ -1493,7 +1493,7 @@ Dodô|Ave extinta que organiza corrida em Alice|2
 Peter|Pan que não quis crescer|1
 Wendy|Costurou a sombra de Peter Pan|2
 Gancho|Capitão com medo de crocodilo|1
-Pinóquio|Nariz que denunciava|1
+Pinóquio|Boneco cujo nariz denunciava|1
 Gepeto|Marceneiro que virou pai|1
 Harry|Bruxo que dormia sob a escada|1
 Hermione|A mais estudiosa de Hogwarts|1

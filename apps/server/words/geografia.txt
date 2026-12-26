@@ -176,7 +176,7 @@ Praia|Capital de Cabo Verde, com pé na areia|2
 Bagdá|Cidade das mil e uma noites|1
 Teerã|Capital ao pé dos montes Elburz|2
 Cabul|Capital afegã no alto|2
-Déli|A Nova é capital da Índia|2
+Déli|A Nova (?) é capital da Índia|2
 Daca|Capital de Bangladesh|2
 Lima|Capital onde quase nunca chove|2
 Quito|Capital a poucos passos da linha|2
@@ -326,7 +326,7 @@ Lev|Moeda búlgara antes do euro|3
 Kuna|Moeda croata antes do euro|3
 Dinar|Dinheiro de Belgrado e de Argel|2
 Dirrã|Moeda de Marrocos e dos Emirados|3
-Rial|Moeda iraniana com uma letra a mais que rir|2
+Rial|Moeda iraniana, quase igual à brasileira|2
 Rand|Dinheiro com os cinco grandes animais|3
 Naira|Dinheiro de Nollywood|3
 Birr|Paga o café em Adis Abeba|3
@@ -380,7 +380,7 @@ Amur|Rio entre a Rússia e a China|3
 Neva|Rio de São Petersburgo que cai do céu|2
 Elba|Rio alemão ou exílio de Napoleão|2
 Oder|Rio da fronteira entre Alemanha e Polônia|3
-Ródano|Rio de Lyon a Marselha|2
+Ródano|Rio de Lyon e da ponte de Avignon|2
 Loire|Rio francês dos castelos|2
 Garona|Rio de Toulouse e Bordeaux|3
 Ganges|Rio sagrado de Varanasi|1
@@ -400,7 +400,7 @@ Mississippi|Rio de Tom Sawyer e de muitos esses|2
 Missouri|Rio e estado de Mark Twain|2
 Colorado|Rio que cavou o Grand Canyon|2
 Hudson|Rio que já serviu de pista de pouso|2
-Yukon|Rio da corrida do ouro no Alasca|3
+Yukon|Rio da corrida do ouro, do Canadá ao Alasca|3
 Zambeze|Rio que despenca em Vitória|2
 Limpopo|Rio do elefante de Kipling|3
 Okavango|Rio que não chega a mar nenhum|3
@@ -464,19 +464,19 @@ Zanzibar|Ilha das especiarias e do Freddie|2
 Man|Ilha dos gatos sem rabo|3
 Aruba|Ilha holandesa com sol o ano todo|2
 Curaçao|Ilha do licor azul|2
-Tobago|Metade menor de Trinidad|2
+Tobago|Ilha sócia minoritária de Trinidad|2
 Martinica|Ilha caribenha que é França|2
 Bermudas|Triângulo ou calça curta|1
 Malvinas|Falklands, para os argentinos|2
 Ceilão|Sri Lanka, no pacote de chá|2
 Maldivas|País mais baixo do mundo|2
-Reunião|Ilha francesa que podia ser um e-mail|3
+Reunião|Ilha francesa que podia ser um e-mail|2
 Honshu|Ilha de Tóquio|3
 Okinawa|Ilha dos centenários|2
 Cozumel|Ilha mexicana de mergulho|3
 Manhattan|Ilha comprada por bugigangas|2
 Sentinela|Ilha do Norte que não quer visitas|3
-Ilhéu|Ilha que não chegou a crescer|2
+Ilhéu|Terra cercada de água que não cresceu|2
 Bananal|Maior ilha fluvial do mundo, sem cacho|2
 Cardoso|Ilha paulista do parque em Cananeia|3
 Mel|Ilha doce do litoral paranaense|2
@@ -535,14 +535,14 @@ Onda|Sobe, quebra e volta|1
 Corrente|A (?) do Golfo aquece a Europa|2
 Humboldt|Corrente fria que refresca o Peru|2
 Coral|Animal que constrói barreira|1
-Barreira|A Grande de Corais fica na Austrália|2
+Barreira|A Grande (?) de Corais fica na Austrália|2
 Abissal|Fundo onde a luz não chega|2
 Fossa|Vala submarina, ou esgoto sem rede|2
 Marianas|Ilhas da fossa mais funda|2
 Plataforma|Continental, antes do abismo|2
 Talude|Rampa depois da plataforma continental|3
 Salinidade|Quase dez vezes maior no Mar Morto|2
-Salina|Colhe-se branco em Mossoró|2
+Salina|Lavoura branca de Mossoró|2
 Farol|Pisca na costa para ninguém bater|1
 Atracar|Encostar o navio no cais|1
 Tsunami|Onda de porto, em japonês|1
@@ -581,7 +581,7 @@ Sonora|Deserto mexicano que soa bem|3
 Patagônia|Terra de pés grandes e ventos maiores|2
 Tibete|Terra dos monges e dos iaques|2
 Decã|Planalto do sul da Índia|3
-Altiplano|Planície nas alturas da Bolívia|2
+Altiplano|Mesa andina do Titicaca e do Salar de Uyuni|2
 Serrania|Conjunto de montes em fila|2
 Cordilheira|Montanhas de mãos dadas|1
 Cume|Onde o alpinista tira a foto|1
@@ -599,7 +599,7 @@ Vertente|Lado por onde a água desce|2
 Escarpa|Degrau gigante do relevo|2
 Penhasco|Beira perigosa de desenho animado|1
 Platô|Mesa alta do relevo|2
-Planalto|O Central abriga Brasília|1
+Planalto|O (?) Central abriga Brasília|1
 Planície|Relevo que não cansa o ciclista|1
 Depressão|Terreno mais baixo que o entorno|2
 Cuesta|Relevo de Botucatu, em espanhol|3
@@ -631,7 +631,7 @@ Caldeira|Vulcão que afundou em si mesmo|2
 Gêiser|Fonte que pontualmente explode|2
 Cinza|Fecha aeroporto quando o vulcão quer|2
 Basalto|Lava fria que deu a terra roxa|2
-Granito|Rocha do Pão de Açúcar e da pia|1
+Granito|Rocha da pia da cozinha e da lápide|1
 Gnaisse|Rocha do Corcovado, parente do granito|3
 Arenito|Rocha de Vila Velha|2
 Calcário|Rocha das cavernas e do cimento|2
@@ -656,7 +656,7 @@ Húmus|Matéria escura que engorda a terra|2
 Terra roxa|Solo vermelho que italiano batizou|2
 Loess|Solo amarelo trazido pelo vento na China|3
 Turfa|Carvão que ainda não chegou lá|3
-Aquífero|O Guarani fica debaixo dos nossos pés|2
+Aquífero|O (?) Guarani fica debaixo dos nossos pés|2
 Lençol|O (?) freático não se estende na cama|2
 Nascente|Berço do rio|1
 Olho-d'água|Onde o rio abre a pálpebra|2
@@ -755,7 +755,7 @@ Paralelo|Linha deitada do globo|2
 Latitude|Distância até a linha do Equador|2
 Longitude|Problema que o relógio de Harrison resolveu|2
 Hemisfério|Metade do mundo|2
-Polo|O Sul é mais frio|1
+Polo|O (?) Sul é mais frio que o Norte|1
 Eixo|A Terra gira nele, inclinada|2
 Coordenada|Par de números que acha qualquer lugar|2
 Norte|Direção do ímã|1
@@ -805,7 +805,7 @@ Lombardia|Região de Milão|2
 Baviera|Estado alemão da Oktoberfest|2
 Prússia|Reino do azul e do Kaiser|2
 Saxônia|Terra alemã de Leipzig e Dresden|2
-Galícia|Fala galego e fica no noroeste espanhol|2
+Galícia|Noroeste espanhol de Santiago de Compostela|2
 Catalunha|Terra de Gaudí e de Dalí|2
 Aragão|Reino espanhol de Fernando|2
 Castela|Metade do casamento de Isabel e Fernando|2
@@ -930,11 +930,11 @@ Tabatinga|Cidade amazonense vizinha de Letícia|3
 Cametá|Cidade paraense no baixo Tocantins|3
 Bragança|Cidade paraense da farinha|3
 Alter do Chão|Praia de rio em Santarém|2
-Oriximiná|Cidade paraense de cinco sílabas|3
+Oriximiná|Cidade paraense da bauxita do Trombetas|3
 Balsas|Cidade maranhense da soja|3
 Barreirinhas|Porta dos Lençóis|3
 Sinop|Cidade mato-grossense com nome de sigla|3
-Sorriso|Capital da soja com nome alegre|3
+Sorriso|Capital da soja com nome alegre|2
 Cáceres|Cidade do Pantanal mato-grossense|3
 Dourados|Cidade sul-mato-grossense e peixes de rio|2
 Aquidauana|Portal do Pantanal sul|3
@@ -952,15 +952,15 @@ Paranaguá|Porto da soja, perto da Ilha do Mel|2
 Morretes|Cidade paranaense do barreado|3
 Suape|Porto pernambucano|3
 Pecém|Porto cearense|3
-Tubarão|Porto capixaba do minério ou peixe com fama|3
-Megalópole|Metrópoles emendadas|2
+Tubarão|Porto capixaba do minério ou peixe com fama|2
+Megalópole|Cidades gigantes que viraram uma só mancha|2
 Conurbação|Cidades que cresceram até se encostar|2
 Subúrbio|Onde o trem para|2
 Periferia|Longe do centro, perto do mundo|1
 Êxodo|O (?) rural encheu as cidades|2
 Migrante|Muda de lugar levando a mala|1
 Município|São mais de cinco mil no país|1
-Distrito|O Federal não tem prefeito|1
+Distrito|O (?) Federal não tem prefeito|1
 Capital|Cuida do governo ou do dinheiro|1
 Povoado|Lugar pequeno demais para ter prefeito|2
 # Mais nomes curtos
@@ -976,11 +976,11 @@ Pólder|Terra que a Holanda tirou do mar|3
 Eclusa|Elevador de navio do Panamá|2
 Moinho|Silhueta holandesa que gira|1
 Rota|A (?) da Seda ligava a China a Roma|2
-Seda|Rota de Marco Polo|1
+Seda|Fio de casulo que deu nome a uma rota|1
 Trilha|Inca, até Machu Picchu|2
 Marco Polo|Veneziano que contou a China|1
 Amundsen|Chegou ao Polo Sul antes de Scott|2
-Scott|Perdeu a corrida do Polo Sul|3
+Scott|Perdeu a corrida do Polo Sul|2
 Hillary|Neozelandês no topo do Everest em 1953|2
 Tenzing|Xerpa que subiu o Everest com Hillary|3
 Xerpa|Povo que carrega a fama dos alpinistas|2
@@ -1044,7 +1044,7 @@ Campo Grande|Cidade Morena, capital do sobá|2
 São Luís|Capital fundada por franceses|1
 João Pessoa|Capital da Ponta do Seixas|1
 Porto Alegre|Capital do pôr do sol no Guaíba|1
-Bahia|Tem de Todos-os-Santos no nome da baía|1
+Bahia|Estado do acarajé e de todos os santos|1
 Goiás|Terra do pequi e da viola sertaneja|1
 Pará|Estado do carimbó e do tecnobrega|1
 Minas|Estado que tem gerais e perdeu o mar|1
@@ -1065,7 +1065,7 @@ Corumbá|Cidade Branca, à beira do Pantanal|2
 Lençóis|Os (?) maranhenses têm dunas e lagoas|1
 Alcântara|Base de foguetes no Maranhão|1
 Petrolina|Polo das uvas no sertão pernambucano|2
-Abrolhos|Berçário baiano das jubartes|1
+Abrolhos|Berçário baiano das jubartes|2
 Itaparica|Ilha em frente a Salvador|1
 Noronha|Arquipélago dos golfinhos-rotadores|1
 Atol|O (?) das Rocas é o único do Atlântico Sul|1
@@ -1081,7 +1081,7 @@ Solimões|Nome do Amazonas antes de Manaus|1
 Madeira|Rio de Rondônia que dá móveis|1
 Purus|Rio que passa pelo Acre rumo ao Solimões|2
 Juruá|Rio acriano de curvas sem fim|3
-Tapajós|Rio de Alter do Chão|1
+Tapajós|Rio de Alter do Chão|2
 Araguaia|Rio de praias e de uma guerrilha|1
 Tietê|Corre do mar para o interior|1
 Paraná|Rio de Itaipu|1
@@ -1100,7 +1100,7 @@ Sobradinho|Represa que faz o sertão virar mar|2
 Neblina|Pico mais alto do país, quase sempre encoberto|1
 Roraima|Monte do "Mundo Perdido"|2
 Caparaó|Parque do Pico da Bandeira|2
-Mantiqueira|Serra que chora, em tupi|1
+Mantiqueira|Serra que chora, em tupi|2
 Canastra|Serra do queijo e jogo de cartas|1
 Araripe|Chapada cearense dos fósseis|2
 Veadeiros|Chapada goiana de cristais e cachoeiras|1
@@ -1112,7 +1112,7 @@ Caatinga|Mata branca, em tupi|1
 Cerrado|Bioma de troncos tortos e raízes fundas|1
 Pampa|Bioma de um estado só|1
 Jalapão|Fervedouros e dunas no Tocantins|1
-Carajás|Serra do minério no Pará|1
+Carajás|Serra do minério no Pará|2
 Igapó|Floresta sempre alagada|2
 Várzea|Futebol amador na beira do rio|1
 Igarapé|Caminho de canoa, em tupi|1
@@ -1122,7 +1122,7 @@ Coxilha|Ondulação do campo gaúcho|2
 Serra|Pelada do ouro ou Gaúcha do vinho|1
 Chapada|Diamantina ou dos Veadeiros|1
 Pororoca|Onda que sobe o rio|1
-Dunas|Atração móvel de Genipabu|1
+Dunas|Atrações móveis de Genipabu|1
 Falésia|Paredão de Canoa Quebrada|1
 Enseada|A (?) de Botafogo tem o Pão de Açúcar ao fundo|1
 Corcovado|Morro de braços abertos|1

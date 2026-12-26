@@ -31,6 +31,10 @@ As curtas voltam sempre, porque toda grade depende delas. O sorteio escolhe a di
 então cada uma deve partir de outro sentido ou referência; trocar palavras de lugar não vale. As que não são de um
 tema ficam em `curtas.txt`. Meta: seis dicas para as de 2 letras, cinco para as de 3 e três para as de 4 mais usadas.
 
+As de 2 letras são as que mais voltam: a grade usa umas quatro, e o banco tem menos de duzentas. Resposta nova de
+2 letras vale mais que dica nova para uma que já existe. Ela precisa de ao menos uma dica de nível 1 ou 2, ou fica
+fora da partida leve.
+
 ## Nível
 A nota é do par resposta e dica, para quem resolve revista e não é especialista no tema. Sem nível, vale 2.
 - **1, leve:** resposta de uso comum e dica que leva direto a ela. `Forno|Sai pão, entra pizza|1`

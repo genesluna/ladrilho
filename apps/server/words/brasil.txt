@@ -1,5 +1,5 @@
 Abaporu|O comedor de gente que Tarsila pintou em 1928|1
-Inhotim|Museu a céu aberto em Brumadinho|1
+Inhotim|Museu a céu aberto em Brumadinho|2
 Aleijadinho|Esculpiu os profetas de Congonhas|1
 Cangaço|Banditismo sertanejo de chapéu de couro|1
 Lampião|Virgulino, par de Maria Bonita|1
@@ -82,7 +82,7 @@ Mooca|Bairro paulistano de sotaque italiano|1
 Bixiga|Bairro paulistano das cantinas|1
 Liberdade|Bairro oriental de São Paulo|1
 Paulista|Avenida do Masp|1
-Augusta|Rua paulistana que se desce a 120 por hora|2
+Augusta|Rua paulistana onde se entra a 120 por hora|2
 Pelourinho|Centro histórico cujo nome lembra castigo|1
 Savassi|Região boêmia de Belo Horizonte|2
 Lourdes|Bairro elegante de BH, com nome de santa|2
@@ -91,10 +91,10 @@ Sertão|Está em toda parte, segundo Riobaldo|1
 Pajeú|Rio do sertão dos cantadores|3
 Mangue|Lama que virou beat no Recife|1
 Cariri|Região cearense de reisados e romeiros|2
-Recôncavo|Berço baiano do samba de roda|1
+Recôncavo|Berço baiano do samba de roda|2
 Lagoa|Cartão-postal do Rio com pista de corrida|1
 Pedra|A (?) da Gávea olha para o mar|1
-Piracema|Subida dos peixes que fecha a pesca|1
+Piracema|Subida dos peixes que fecha a pesca|2
 Seca|Estação de Graciliano|2
 Garoa|Chuva fina que apelidou São Paulo|1
 Ipê|Árvore que floresce sem folhas|1
@@ -108,7 +108,7 @@ Pitanga|Fruta de "chorar" muito|1
 Jabuticaba|Só dá no Brasil, dizem, agarrada ao tronco|1
 Guaraná|Olhos de um menino na lenda sateré-mawé|1
 Mandacaru|Quando flora na seca, anuncia chuva|1
-Seringa|Árvore ou agulha|2
+Seringa|Dá borracha na mata e injeção no posto|2
 Araucária|Pinheiro de braços para cima|1
 Imbuia|Madeira nobre dos móveis do Sul|2
 Peroba|Madeira do óleo e do cara de pau|2
@@ -121,12 +121,12 @@ Gal|A Costa do "Fa-tal"|1
 Bethânia|Irmã de Caetano que pisa descalça no palco|1
 Chico|Buarque que viu a banda passar|1
 Tom|Jobim do piano e do assobio|1
-Vinicius|Poetinha do "eterno enquanto dure"|1
+Vinicius|Poetinha do "Soneto de Fidelidade"|1
 Nara|Leão da bossa e do apartamento famoso|1
 Elza|Soares que veio do planeta fome|1
 Rita|Lee que lançou perfume|1
 Raul|Seixas da metamorfose ambulante|1
-Tim|Maia que chamou o síndico|1
+Tim|Maia, o síndico chamado por Jorge Ben|1
 Jorge|Ben que morava num país tropical|1
 Cazuza|Exagerado do Barão Vermelho|1
 Renato|Russo da Legião Urbana|1
@@ -208,7 +208,7 @@ Novos|Baianos de "Acabou Chorare"|1
 Pepeu|Gomes da guitarra dos Novos Baianos|2
 Secos|Parceiros dos Molhados|1
 Ney|Matogrosso do vira-vira do lobisomem|1
-Titãs|Banda que comia comida, diversão e arte|1
+Titãs|Banda que pedia comida, diversão e arte|1
 Skank|Mineiros de "Garota Nacional"|1
 Sepultura|Metal mineiro de "Roots"|1
 Paralamas|Banda de Herbert, Bi e Barone|1
@@ -233,8 +233,8 @@ Tulipa|Ruiz da canção "Efêmera"|3
 Céu|Cantora paulistana ou morada de anjo|2
 Anitta|Rebolou de Honório Gurgel para o mundo|1
 Ludmilla|Funkeira que foi MC Beyoncé|2
-Alok|DJ de óculos e batidas globais|1
-Marília|Mendonça ou a Dirceu dos poemas|1
+Alok|DJ goiano de batidas globais|1
+Marília|Mendonça ou a musa de Dirceu|1
 Sofrência|Dor de amor com sanfona e cerveja|1
 Sertanejo|Gênero que ganhou diploma universitário|1
 Tonico|Metade caipira de Tinoco|1
@@ -285,7 +285,7 @@ Hino|Começa com o Ipiranga e as margens|1
 Ordem|Vem antes do progresso|1
 Progresso|Fecha o lema da bandeira|1
 Losango|Forma amarela da bandeira|1
-Nisei|Filho brasileiro de japoneses|1
+Nisei|Filho brasileiro de japoneses|2
 # Literatura e arte
 Quaresma|Jejum de carne depois do carnaval|1
 Ziraldo|Mineiro do menino da panela na cabeça|1
@@ -298,8 +298,8 @@ Bidu|Cachorro azul de Mauricio, bom de adivinhar|1
 Sansão|Coelho azul de Mônica|1
 Pelezinho|Rei em versão gibi|1
 Graúna|Ave da caatinga desenhada por Henfil|2
-Henfil|Cartunista irmão do Betinho|1
-Pasquim|Jornal alternativo de Ipanema|1
+Henfil|Cartunista irmão do Betinho|2
+Pasquim|Jornal alternativo de Ipanema|2
 Tarsila|Pintou "Operários" e a Negra|1
 Malfatti|Anita que expôs em 1917 e irritou Lobato|2
 Portinari|Pintor de Brodowski, dos retirantes|1
@@ -315,7 +315,7 @@ Kobra|Muralista paulistano com nome de serpente|2
 Romero|Britto das cores de Miami|2
 Niemeyer|Arquiteto que preferia a curva|1
 Lúcio|Costa do Plano Piloto|1
-Burle|Marx dos jardins ondulados|1
+Burle|Marx dos jardins ondulados|2
 Athos|Bulcão dos azulejos de Brasília|2
 Vitalino|Mestre dos bonecos de barro|2
 Salgado|Sebastião das fotos em preto e branco|1
@@ -365,7 +365,7 @@ Mula|Sem cabeça, por namorar padre|1
 Negrinho|Do pastoreio, acha o que se perdeu|1
 Pastoreio|Ofício do negrinho da lenda gaúcha|1
 Mapinguari|Monstro amazônico de boca na barriga|3
-Uirapuru|Ave que cala a mata inteira|1
+Uirapuru|Ave que cala a mata inteira|2
 Mani|Menina que deu origem à mandioca na lenda|2
 Naiá|Apaixonada pela Lua, virou vitória-régia|3
 Simpatia|Mágica caseira que é também gentileza|1
@@ -388,7 +388,7 @@ Congada|Festa de coroação do rei negro|2
 Reisado|Festa dos Magos no Nordeste|2
 Folia|Bagunça ou visita dos Reis|2
 Cavalhada|Mouros e cristãos em Pirenópolis|2
-Bumba|Meu boi, em três batidas|1
+Bumba|(?) meu boi, festa junina do Maranhão|1
 Catirina|Quis comer a língua do boi|3
 Boi|Morre e ressuscita no bumba|1
 Caprichoso|Boi azul de Parintins|2
@@ -412,10 +412,10 @@ Guia|Colar do terreiro ou mostra o caminho|2
 Gira|Sessão de umbanda que roda|2
 Caboclo|Entidade da umbanda, de cocar|2
 # Povos indígenas
-Tupi|"Or not", completou Oswald|1
+Tupi|"Or not", completou Oswald|2
 Ianomâmi|Povo de Davi Kopenawa|1
 Caiapó|Povo do cacique Raoni|2
-Raoni|Cacique do disco no lábio|1
+Raoni|Cacique do disco no lábio|2
 Krenak|Povo de Ailton na Academia|2
 Ailton|Krenak que adia o fim do mundo|2
 Kaingang|Povo indígena do Sul de língua jê|3
@@ -436,13 +436,13 @@ Ocara|Praça no meio da aldeia|3
 Cacique|Chefe que também é bloco de Ramos|1
 Pajé|Médico e sacerdote da aldeia|1
 Cocar|Coroa de penas|1
-Tacape|Porrete indígena|1
+Tacape|Porrete indígena|2
 Zarabatana|Sopro que caça|1
 Urucum|Vermelho da pele e do colorau|1
 Jenipapo|Tinta azul-escura da pintura corporal|2
 Tanga|Traje mínimo da aldeia à praia|1
 Rede|Cama que balança|1
-Muiraquitã|Amuleto de sapo que Macunaíma perdeu|3
+Muiraquitã|Amuleto verde que Macunaíma perdeu|3
 Mingau|Papa grossa do café da manhã nortista|1
 Tupã|Trovão dos tupis|1
 Jaci|A lua, em tupi|2
@@ -502,7 +502,7 @@ Fuzuê|Confusão festiva|1
 Furdunço|Festa barulhenta|1
 Auê|Tumulto de três vogais|1
 Bafafá|Confusão que gagueja|1
-Fuá|Desordem nordestina, ou cabelo dela|2
+Fuá|Desordem nordestina, ou cabelo desgrenhado|2
 Ziriguidum|Batuque transformado em palavra|1
 Borogodó|Atrativo que não se explica|1
 Fofoca|Notícia que corre a vila|1
@@ -519,7 +519,7 @@ Sacoleira|Viajava a Ciudad del Este|1
 Orelhão|Cabine telefônica oval|1
 Fusca|Carro que Itamar ressuscitou|1
 Kombi|Perua que levava a feira e a banda|1
-Capiau|Caipira|1
+Capiau|Caipira|2
 Matuto|Homem do interior, nada bobo|1
 Gaúcho|Cavaleiro do pampa|1
 Carioca|Casa de branco em tupi, nascido no Rio|1
@@ -528,7 +528,7 @@ Capixaba|Dono da moqueca sem dendê|1
 Paulistano|Nasce na capital, não no interior|1
 Baiano|Não nasce, estreia|1
 Peão|Trabalha na obra, no rodeio e no xadrez|1
-Tapera|Casa abandonada|1
+Tapera|Casa abandonada|2
 Tapioca|Goma que virou café da manhã|1
 # Televisão e rádio
 Chacrinha|Não veio para explicar, veio para confundir|1
@@ -602,7 +602,7 @@ Balão|Transporte Mágico de Simony|2
 Simony|Menina do Balão Mágico|2
 Fofão|Bochechudo do Balão Mágico|2
 Casseta|Metade do Planeta|2
-Seu Creysson|Garantia "soy yo" das Organizações Tabajara|3
+Seu Creysson|Dono do bordão "Eu agarantiu" no Casseta|3
 Porchat|Fábio do Porta dos Fundos|2
 Adnet|Marcelo das imitações|2
 Tatá|Werneck do "Lady Night"|2
@@ -615,7 +615,7 @@ Bloco|Multidão atrás do trio|1
 Trio|Elétrico de Dodô e Osmar|1
 Dodô|Par de Osmar na fobica|2
 Abadá|Camiseta que vale ingresso|1
-Cordão|Do Bola Preta ou do umbigo|2
+Cordão|Da Bola Preta ou do umbigo|2
 Marchinha|"Mamãe Eu Quero", por exemplo|1
 Confete|Papel picado, ou elogio que se joga|1
 Serpentina|Rolo de papel ou resfriador de chope|1
@@ -635,7 +635,7 @@ Joãosinho|Trinta, mestre do luxo na avenida|2
 Mestre-sala|Corteja a porta-bandeira|1
 Bateria|Coração da escola ou fonte do celular|1
 Quarta|De cinzas|1
-Cinzas|Quarta-feira que acaba com a folia|1
+Cinzas|Dão nome à quarta que encerra a folia|1
 Folião|Só para na quarta-feira|1
 Fantasia|Roupa de quem sonha na avenida|1
 São João|Santo da fogueira|1
@@ -666,7 +666,7 @@ Facão|Abre caminho no mato|1
 Peixeira|Faca de cangaceiro|1
 Gibão|Casaco de couro do vaqueiro|2
 Embornal|Bolsa de lona do cangaceiro|3
-Jangada|Vela triangular de Mucuripe|1
+Jangada|Barco de vela triangular do Mucuripe|1
 Saveiro|Barco baiano e picape|1
 Canoa|Quando furada, não embarque|1
 Moringa|Mantém a água fresca|1
@@ -777,7 +777,7 @@ Orixá|Cada cabeça tem o seu, no candomblé|2
 Pemba|Giz dos pontos riscados na umbanda|3
 Peraí|Um minutinho, dito às pressas|1
 Porre|Rende amnésia e dor de cabeça|1
-Posto|O Nove é ponto de encontro em Ipanema|2
+Posto|O (?) Nove é ponto de encontro em Ipanema|2
 Quina|Quase uma sena|2
 Raspa|A (?) do tacho é o último filho|2
 Sarro|Quem zomba tira|1
@@ -834,7 +834,7 @@ Xexéu|Ave preta e amarela que imita as outras|3
 Caçuá|Cesto no lombo do jegue|3
 Krahô|Povo do Tocantins que corre com toras|3
 Tatuí|Bichinho que se enterra na beira do mar|2
-Thomé|São das Letras, em Minas mística|2
+Thomé|São (?) das Letras, em Minas mística|2
 Rural|Programa da Globo que madruga no domingo|2
 Fulni-ô|Povo pernambucano que preserva o iatê|3
 Arreda|Sai para lá, em Minas|2

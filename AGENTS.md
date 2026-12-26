@@ -48,6 +48,7 @@ pnpm test                                       # todos os testes
 pnpm --filter @ladrilho/server test room        # só os arquivos de teste com "room" no nome
 pnpm --filter @ladrilho/server words dev qa     # confere as dicas desses temas
 pnpm --filter @ladrilho/server levels dev qa    # o que cada dificuldade põe na grade
+pnpm --filter @ladrilho/server repeat dev 2 20  # quanto as palavras se repetem em 20 rodadas seguidas
 pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal
 pnpm --filter @ladrilho/engine bench dev 11 15  # taxa de sucesso e tempo do gerador
 pnpm build                                      # cliente e servidor
@@ -80,9 +81,12 @@ Cada entrada tem um nível de 1 a 3. A dificuldade da partida (`LEVELS`) pesa os
 `FIT`, em `words.service.ts`. Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais expulsa
 as palavras do tema.
 
-A palavra que vai à mesa perde preferência e a recupera em 30 dias (`TIRED` e `REST_DAYS`, no mesmo arquivo). Nada é
-retirado do sorteio: sem as curtas, nenhuma grade fecha. Por isso as de até 5 letras aceitam várias dicas, e
-`WordsService.deal` escolhe a menos usada.
+A palavra que vai à mesa perde preferência e a recupera em 30 dias, a que saiu há mais tempo antes da mais recente
+(`TIRED`, `REST_DAYS` e `HALF`, no mesmo arquivo). Nada é retirado do sorteio: sem as curtas, nenhuma grade fecha,
+e tirar à força as que saíram há pouco já deixou grades sem fechar. Por isso as de até 5 letras aceitam várias dicas, e
+`WordsService.deal` escolhe a que está há mais tempo sem sair. Mexeu no rodízio ou no custo das palavras de duas
+e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o `repeat` de antes e depois. Acrescentou muitas
+curtas? Compare também: resposta nova ainda não saiu, o rodízio a prefere, e a grade passa a usar mais palavras pequenas.
 
 ## Cenários
 

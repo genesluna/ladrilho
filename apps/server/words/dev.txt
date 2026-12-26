@@ -24,7 +24,7 @@ Rebase|Reescreve a história em nome da linearidade|3
 Branch|Galho onde se trabalha sem derrubar a árvore|2
 Idempotente|Diz-se da operação que, repetida, dá no mesmo|3
 Assíncrono|Promete agora, entrega depois|2
-Booleano|Tipo de lógico inglês que não admite talvez|2
+Booleano|Tipo que não admite talvez|2
 Heap|Monte onde a memória dinâmica se acumula|3
 Pilha|O último a chegar é o primeiro a sair|2
 Grafo|O que Euler enxergou nas pontes de Königsberg|3
@@ -49,7 +49,7 @@ Overflow|Transbordamento que batizou site de respostas|3
 Java|Ilha que serve café compilado|2
 Ruby|Gema japonesa que corre sobre trilhos|3
 Rust|Ferrugem que zela pela memória|3
-Perl|Pérola manca, famosa pela ilegibilidade|3
+Perl|Pérola sem "a", famosa pela ilegibilidade|3
 Lua|Satélite de programação nascido na PUC-Rio|2
 Scala|Teatro de Milão que roda na JVM|3
 Kotlin|Ilha russa que conquistou o Android|3
@@ -144,7 +144,7 @@ Double|Boia com o dobro da precisão|3
 Char|Um caractere e nada mais|3
 String|Fio de caracteres|3
 Long|Inteiro comprido|3
-Byte|Oito de uma vez|2
+Byte|Oito bits que andam juntos|2
 Bit|Só conhece dois estados|1
 Bool|Verdade ou mentira, abreviadas|3
 Bubble|Ordenação que sobe como espuma, e devagar|3
@@ -356,7 +356,7 @@ Cursor|Percorre linhas, ou pisca na tela|1
 ACID|Propriedades corrosivas da transação|3
 Transação|Ou tudo, ou nada|2
 Atômico|Aquilo que não se faz pela metade|2
-Isolamento|O I de ACID, e o de 2020|2
+Isolamento|O I de ACID, e a rotina de 2020|2
 Durável|Sobrevive à queda de energia após o commit|2
 Redis|Memória rápida usada como banco e como cache|3
 Mongo|Guarda documentos em vez de linhas|3
@@ -401,7 +401,7 @@ UUID|Identidade de 128 bits (sigla)|3
 Serial|Número que o banco incrementa sozinho|3
 Vacuum|Aspirador do Postgres|3
 Explain|Pede ao banco o plano da consulta|3
-Plano|O B costuma ser o que vai para produção|2
+Plano|O (?) B costuma ser o que vai para produção|2
 Lock|Trava que segura a linha|3
 Trava|Impede dois de mexer no mesmo dado|2
 Pool|Piscina de conexões à espera|2
@@ -578,7 +578,7 @@ Snowden|Contou ao mundo o que a NSA ouvia|2
 Owasp|Publica os dez maiores riscos da web (sigla)|3
 Pentest|Invasão com contrato assinado|3
 Auditar|Conferir com desconfiança profissional|1
-Anonimizar|Tirar o nome do dado|1
+Anonimizar|Tirar o nome do dado|2
 LGPD|Lei que protege seus dados (sigla)|1
 Merge|Une duas linhas do tempo, com ou sem briga|3
 Conflito|Dois mexeram na mesma linha|2
@@ -772,7 +772,7 @@ Alarme|Tocou tanto que ninguém mais ouve|1
 Plantão|Fim de semana ao lado do celular|1
 Uptime|Tempo de pé do servidor, em inglês|3
 Queda|Toda a internet nota, menos o painel de status|2
-Caos|Macaco da Netflix que desliga servidores|2
+Caos|O macaco da Netflix o semeia nos servidores|2
 Macaco|A Netflix soltou um para semear o caos|2
 Vertical|Escala que troca a máquina por outra maior|2
 Horizontal|Escala que põe mais máquinas lado a lado|2
@@ -796,7 +796,7 @@ Mariposa|Inseto colado no diário do Mark II|3
 Núcleo|Uma CPU moderna tem vários|1
 Relógio|Dá o ritmo do processador em gigahertz|1
 Clock|Bate bilhões de vezes por segundo|2
-Hertz|Físico que mede o ritmo da CPU|2
+Hertz|Físico cujo nome mede o ritmo da CPU|2
 Registrador|Memória mais próxima do processador|3
 Opcode|Número que manda o processador agir|3
 Barramento|Via por onde os dados andam na placa|2
@@ -843,7 +843,7 @@ Backus|Liderou o Fortran e assina a notação BNF|3
 Naur|Peter que divide a BNF com Backus|3
 Wirth|Suíço que fez o Pascal e o Modula|3
 Stallman|Barbudo que fundou o GNU|3
-Linus|Finlandês, ou o amigo de cobertor do Snoopy|2
+Linus|Finlandês do kernel, ou o menino do cobertor|2
 Guido|Ditador benevolente aposentado do Python|3
 Gosling|James, pai do Java|3
 Eich|Escreveu o JavaScript às pressas|3
@@ -883,7 +883,7 @@ Quarenta e dois|Resposta para a vida e tudo o mais|2
 Toalha|Item essencial do mochileiro das galáxias|2
 Pato|De borracha, escuta e resolve o bug|2
 Café|Combustível que o programador vira em código|1
-Pizza|Duas devem bastar para o time inteiro|1
+Pizza|Duas devem alimentar o time, diz a Amazon|2
 Bug do milênio|Pânico de dois dígitos em 1999|1
 Fóton|Partícula que leva dados pela fibra|2
 Qubit|Está em zero e um até alguém olhar|3
@@ -914,7 +914,7 @@ Licença|A MIT cabe em poucos parágrafos|2
 Biblioteca|Reúne livros ou funções|1
 Framework|É ele quem chama você|3
 Dependência|Vício que se instala com um comando|2
-Versionar|Dar número a cada mudança|1
+Versionar|Dar número a cada mudança|2
 Função|Recebe, faz e devolve|1
 Método|Função que tem dono|2
 Classe|Molde de objeto, ou sala de aula|1
