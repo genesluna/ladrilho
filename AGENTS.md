@@ -94,10 +94,12 @@ A mesa escolhe o cenário na sala de espera; no automático, vence o que tem mai
 cenário novo precisa de um item em `SCENERIES`, em `packages/shared`, da aparência em `LOOKS`, em
 `apps/web/src/scene/scenery.ts`, e, no `styles.css`, das cores `--ground` e `--cast` e da amostra `.swatch`. Os objetos
 em volta das grades são opcionais: modelos em `props.tsx` (os da Biblioteca, em `library.tsx`, os do Ateliê, em
-`studio.tsx`, e os do Laboratório, em `lab.tsx`) e lugares em `Decor.tsx`. O `cover` diz do que é feito o tabuleiro.
+`studio.tsx`, os do Laboratório, em `lab.tsx`, e os do Palco, em `stage.tsx`) e lugares em `Decor.tsx`. O `cover` diz
+do que é feito o tabuleiro.
 
 - `book` é a capa de um livro, com a lombada em `Decor.tsx`; `tin`, uma lata esmaltada; `steel`, uma chapa de aço com
-  régua. A moldura é desenhada em `boardMaterial`, e o acabamento está em `FINISH`, em `Boards.tsx`.
+  régua; `marquee`, um letreiro de lâmpadas. A moldura é desenhada em `boardMaterial`, e o acabamento está em
+  `FINISH`, em `Boards.tsx`.
 - `paper` é uma folha impressa (as páginas saem de `newsprint.ts`) e a letra é escrita à mão na casa, em
   `wellMaterial`: a lápis no palpite e a caneta, com a casa tingida, depois da conferência. O som também muda:
   `public/sounds/pencil.wav`, recortado em `sound.ts`.

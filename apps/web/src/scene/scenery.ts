@@ -2,7 +2,7 @@ import type { SceneryId } from '@ladrilho/shared';
 import * as THREE from 'three';
 import { PAPER, type Cover } from './tile.ts';
 import { activeScenery, useStore } from '../game/store.ts';
-import { bakeBar, bakeBench, bakeDesk, bakeFormica, bakeKraft, bakeSand, bakeWood, lampMask, leafMask, palmMask, PATCH, type Wood } from './textures.ts';
+import { bakeBar, bakeBench, bakeDesk, bakeFormica, bakeKraft, bakeSand, bakeStage, bakeWood, lampMask, leafMask, palmMask, PATCH, type Wood } from './textures.ts';
 
 /** Caixa de luz do ambiente que o esmalte reflete: cor, força, posição e tamanho. */
 type Lamp = [color: string, power: number, pos: [number, number, number], size: [number, number, number]];
@@ -184,6 +184,28 @@ export const LOOKS: Record<SceneryId, Look> = {
     lamps: [
       // Uma lâmpada tubular, só na lateral: sobre a mesa, o reflexo dela cobriria a tinta das dicas.
       ['#eef5ff', 6, [10, 7, 0], [0.2, 0.6, 13]],
+    ],
+  },
+  palco: {
+    ground: (gl) => bakeStage(gl, { size: 2048, planks: 12, dark: '#1a1215', mid: '#33242a', light: '#553c40', seam: 1 }),
+    repeat: 144 / PATCH,
+    bump: 0.5,
+    roughness: 0.7,
+    // Roxo de laca, que nenhum outro tabuleiro usa.
+    board: { size: 1024, planks: 1, dark: '#2a1040', mid: '#3d1a5a', light: '#54297a', seam: 0 },
+    cover: 'marquee',
+    well: [new THREE.Color(0.022, 0.012, 0.036), new THREE.Color(0.78, 0.6, 0.34)],
+    sun: '#fff6ea',
+    shade: new THREE.Color(0.36, 0.3, 0.42),
+    leaves: lampMask,
+    indoors: false,
+    sky: '#ece6f2',
+    bounce: '#4d3a48',
+    walls: '#3a2c3a',
+    lamps: [
+      // Refletores da coxia, só na lateral: de cima, o reflexo cobriria a tinta das dicas.
+      ['#ffe2b8', 6, [10, 7, -2], [0.2, 1.6, 1.6]],
+      ['#ffe2b8', 6, [10, 7, 3], [0.2, 1.6, 1.6]],
     ],
   },
 };

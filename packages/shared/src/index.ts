@@ -116,6 +116,7 @@ export const SCENERIES = [
   { id: 'biblioteca', name: 'Biblioteca', themes: ['filosofia', 'historiabr', 'historia', 'literatura'] },
   { id: 'atelie', name: 'Ateliê', themes: ['arte', 'design', 'gestao'] },
   { id: 'laboratorio', name: 'Laboratório', themes: ['ciencia', 'dev', 'qa'] },
+  { id: 'palco', name: 'Palco', themes: ['musica', 'cinema'] },
 ] as const satisfies readonly Scenery[];
 export type SceneryId = (typeof SCENERIES)[number]['id'];
 /** A escolha da mesa: um cenário ou deixar que os temas decidam. */
