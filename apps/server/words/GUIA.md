@@ -44,4 +44,12 @@ A nota é do par resposta e dica, para quem resolve revista e não é especialis
 A partida leve não usa palavra de nível 3. Por isso todo tema precisa de boa parte das curtas nos níveis 1 e 2.
 
 ## Conferir
-`pnpm --filter @ladrilho/server words <tema>` aponta repetição, tamanho e dica que entrega a resposta.
+`pnpm --filter @ladrilho/server words <tema>` mostra o arquivo e a linha de cada caso. Com um tema, ele ainda compara com o
+banco inteiro; sem tema, confere tudo.
+
+- **Problema (`!`), que reprova:** repetição, tamanho, dica que entrega a resposta e a mesma dica para duas respostas do
+  mesmo tamanho, ainda que em temas diferentes.
+- **Aviso (`?`), que você decide:** o mesmo par com níveis diferentes, e a resposta de 4 letras ou mais dentro de outra
+  palavra da dica. `Coxa` em "sobrecoxa" entrega; `Riga` em "não é briga" é a graça.
+
+Sem aviso não quer dizer dica boa: fato errado e outra resposta possível só aparecem na leitura.
