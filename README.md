@@ -92,6 +92,15 @@ docker compose pull && docker compose up -d --no-build
 
 Se usa o perfil `https`, inclua `--profile https` nos dois comandos.
 
+### Deploy automático
+
+Cada mudança na `main` passa pelos testes e vai para <https://ladrilho.genesluna.dev>, pelo
+[workflow](.github/workflows/ci.yml) e pelo [job do Nomad](deploy/nomad.hcl). A versão nova só assume quando
+responde em `/health`; se não responder, a atual continua. A troca encerra as partidas em andamento.
+
+Durante a troca, as duas versões usam o mesmo banco por alguns segundos, e a antiga continua com ele se a nova
+falhar. Por isso, uma migração só acrescenta: apagar ou renomear fica para um deploy seguinte.
+
 ### Backup do Postgres
 
 No servidor, na pasta do projeto:
