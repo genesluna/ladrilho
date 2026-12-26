@@ -157,3 +157,17 @@ Comece por [CONTRIBUTING.md](docs/CONTRIBUTING.md). Os outros documentos são pa
 | [DATABASE.md](docs/DATABASE.md) | Tabelas, relações e migrações |
 | [CONVENTIONS.md](docs/CONVENTIONS.md) | Nomes, idioma, datas e testes |
 | [AGENTS.md](AGENTS.md) | Regras que nenhuma mudança pode quebrar, e instruções para agentes de código |
+
+## Licença
+
+Copyright (C) 2026 Genes Luna. O Ladrilho é software livre, sob a [GNU AGPL, versão 3](LICENSE): dá para usar, estudar,
+mudar e redistribuir. Quem distribui uma versão modificada, ou a deixa no ar para outras pessoas jogarem, precisa oferecer
+a elas o código dessa versão, sob a mesma licença.
+
+O que veio de fora mantém a licença própria:
+
+| O quê | De onde | Licença |
+| --- | --- | --- |
+| Figuras dos bichos | [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), da Microsoft | [MIT](apps/web/public/avatars/LICENSE.txt) |
+| Som do lápis | "Pencil Sounds", do OpenGameArt | CC0 |
+| Fontes | Figtree, Barlow Condensed, Patrick Hand e Young Serif, pelo Fontsource | SIL OFL 1.1 |

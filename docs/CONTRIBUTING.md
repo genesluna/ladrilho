@@ -77,6 +77,15 @@ português: `feat: faz o teclado recolher`.
   fazer sentido.
 - Não edite à mão o `CHANGELOG.md`, a versão do `package.json` da raiz nem o `.release-please-manifest.json`.
 
+## Licença do que você envia
+
+O Ladrilho está sob a [AGPL-3.0](../LICENSE), e a sua contribuição entra sob a mesma licença. Você continua com os
+direitos sobre ela.
+
+Envie só o que é seu ou o que tem licença compatível, como MIT, CC0 e, para fontes, OFL. Trouxe imagem, som ou fonte de
+fora? Diga no PR de onde veio e acrescente à tabela da [licença, no README](../README.md#licença). Dica de cruzadas copiada
+de revista ou de outro jogo não entra.
+
 ## O que acontece com o PR
 
 Para entrar, ele precisa de uma aprovação e destas verificações:
