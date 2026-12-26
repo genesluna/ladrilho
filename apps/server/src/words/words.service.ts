@@ -15,8 +15,16 @@ const FIT: Record<Level, Record<Level, number | null>> = {
   3: { 1: 0, 2: 4, 3: 8 },
 };
 
-/** Até este tamanho uma palavra pode voltar em toda partida. */
-const SHORT = 5;
+/** Quanto uma palavra perde de preferência ao sair, e em quantos dias recupera tudo. */
+const TIRED = 12;
+const REST_DAYS = 30;
+
+/** Na escolha da dica, quanto vale ela ser de um dos temas pedidos. */
+const ON_THEME = 6;
+
+/** Dias desde o último uso, ou nulo para o que nunca saiu. */
+type Row = Entry & { word_age: number | null; clue_age: number | null };
+const fatigue = (age: number | null) => (age === null ? 0 : TIRED * Math.max(0, 1 - age / REST_DAYS));
 
 @Injectable()
 export class WordsService implements OnModuleInit {
@@ -32,17 +40,20 @@ export class WordsService implements OnModuleInit {
   /** Alinha o banco com os arquivos, sem tocar no que foi editado à mão no Postgres. */
   async seed(files: Record<string, Entry[]>): Promise<number> {
     for (const [theme, list] of Object.entries(files)) {
-      const cols = [list.map((e) => e.answer), list.map((e) => e.grid), list.map((e) => e.clue), list.map((e) => e.level)];
+      const cols = [list.map((e) => e.grid), list.map((e) => e.clue), list.map((e) => e.answer), list.map((e) => e.level)];
+      const byHand = `(select grid from words where theme = $1 and origin = 'manual')`;
       await this.db.query(
-        `insert into words (theme, answer, grid, clue, level, origin)
-         select distinct on (g) $1, a, g, c, l, 'arquivo' from unnest($2::text[], $3::text[], $4::text[], $5::int[]) as t(a, g, c, l)
-         on conflict (theme, grid) do update set answer = excluded.answer, clue = excluded.clue, level = excluded.level, active = true
-         where words.origin = 'arquivo'`,
+        `insert into words (theme, grid, clue, answer, level, origin)
+         select distinct on (g, c) $1, g, c, a, l, 'arquivo' from unnest($2::text[], $3::text[], $4::text[], $5::int[]) as t(g, c, a, l)
+         where g not in ${byHand}
+         on conflict (theme, grid, clue) do update set answer = excluded.answer, level = excluded.level, active = true`,
         [theme, ...cols],
       );
+      // Sai o que deixou o arquivo e o que alguém reescreveu à mão.
       await this.db.query(
-        `update words set active = false where theme = $1 and origin = 'arquivo' and active and not (grid = any($2::text[]))`,
-        [theme, cols[1]],
+        `update words w set active = false where theme = $1 and origin = 'arquivo' and active
+         and (grid in ${byHand} or not exists (select from unnest($2::text[], $3::text[]) as t(g, c) where g = w.grid and c = w.clue))`,
+        [theme, cols[0], cols[1]],
       );
     }
     const { rows } = await this.db.query<{ n: number }>('select count(*)::int as n from words where active');
@@ -50,42 +61,48 @@ export class WordsService implements OnModuleInit {
   }
 
   /**
-   * Candidatas para uma partida: as dos temas escolhidos têm preferência na grade, as
-   * demais fecham os cruzamentos. A Mistura leva um terço de palavras do ofício.
+   * Candidatas para uma partida, uma dica por palavra: as dos temas escolhidos têm
+   * preferência na grade, as demais fecham os cruzamentos. A Mistura leva um terço de
+   * palavras do ofício.
    *
-   * Só as longas descansam depois de sair. As curtas ficam sempre à disposição: são
-   * poucas, toda grade depende delas, e sem elas nenhuma fecha.
+   * O que saiu há pouco perde a preferência e a recupera aos poucos, mas nada é
+   * retirado: toda grade depende das curtas, e sem elas nenhuma fecha.
    */
   async deal(themes: ThemeId[], level: Level = LEVEL_DEFAULT): Promise<Deal> {
-    const { rows } = await this.db.query<Entry & { recent: boolean }>(
-      `select answer, grid, clue, theme, level, coalesce(last_used_at > now() - interval '3 days', false) as recent
+    const { rows } = await this.db.query<Row>(
+      `select answer, grid, clue, theme, level,
+              (extract(epoch from now() - last_used_at) / 86400)::float8 as word_age,
+              (extract(epoch from now() - clue_used_at) / 86400)::float8 as clue_age
        from words where active order by random()`,
     );
-    // Da mesma palavra em dois temas vale a primeira: que seja a de dica mais adequada ao nível.
-    const fitting = rows
-      .flatMap((e) => (FIT[level][e.level] === null ? [] : [{ ...e, fit: FIT[level][e.level]! }]))
+    const mix = themes.includes('mistura');
+    const asked = (e: Entry) => !mix && (themes as string[]).includes(e.theme);
+    const best = new Map<string, { row: Row; score: number }>();
+    for (const row of rows) {
+      const fit = FIT[level][row.level];
+      if (fit === null) continue;
+      const score = fit + (asked(row) ? ON_THEME : 0) - fatigue(row.clue_age);
+      if (score > (best.get(row.grid)?.score ?? -Infinity)) best.set(row.grid, { row, score });
+    }
+    const chosen = [...best.values()]
+      .map(({ row: { word_age, clue_age: _, ...e } }) => ({ ...e, fit: FIT[level][e.level]! - fatigue(word_age) }))
       .sort((a, b) => b.fit - a.fit);
-    const long = new Map<string, number>();
-    for (const e of fitting) if (e.grid.length > SHORT) long.set(e.theme, (long.get(e.theme) ?? 0) + 1);
-    const resting = new Map<string, number>();
-    const awake = fitting.filter((e) => {
-      if (!e.recent || e.grid.length <= SHORT) return true;
-      const n = (resting.get(e.theme) ?? 0) + 1;
-      resting.set(e.theme, n);
-      return n > long.get(e.theme)! / 2; // quem joga muito não esvazia o tema
-    });
+    if (!mix) return { main: chosen.filter(asked), filler: chosen.filter((e) => !asked(e)) };
     const craft = (e: Entry) => CRAFT_THEMES.includes(e.theme);
-    let main: Entry[];
-    if (themes.includes('mistura')) {
-      const work = awake.filter(craft);
-      main = [...work, ...awake.filter((e) => !craft(e) && e.theme !== 'curtas').slice(0, work.length * 2)];
-    } else main = awake.filter((e) => (themes as string[]).includes(e.theme));
-    const chosen = new Set(main);
-    return { main, filler: awake.filter((e) => !chosen.has(e)) };
+    const work = chosen.filter(craft);
+    const main = new Set([...work, ...chosen.filter((e) => !craft(e) && e.theme !== 'curtas').slice(0, work.length * 2)]);
+    return { main: [...main], filler: chosen.filter((e) => !main.has(e)) };
   }
 
-  async touch(grids: string[]) {
-    await this.quietly(this.db.query('update words set last_used_at = now() where grid = any($1::text[])', [grids]));
+  /** Marca o que foi à mesa: a palavra descansa em todos os temas, e a dica, onde estiver. */
+  async touch(used: { grid: string; clue: string }[]) {
+    await this.quietly(
+      this.db.query(
+        `update words w set last_used_at = now(), clue_used_at = case when w.clue = t.clue then now() else w.clue_used_at end
+         from unnest($1::text[], $2::text[]) as t(grid, clue) where w.grid = t.grid`,
+        [used.map((u) => u.grid), used.map((u) => u.clue)],
+      ),
+    );
   }
 
   async record(m: MatchRecord) {

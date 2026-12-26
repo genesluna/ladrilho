@@ -57,6 +57,11 @@ const MIGRATIONS = [
    alter table matches rename column size to pages;`,
   `alter table words add column level smallint not null default 2;
    alter table matches add column level smallint not null default 2;`,
+  `alter table words drop constraint words_theme_grid_key;
+   alter table words add constraint words_theme_grid_clue_key unique (theme, grid, clue);
+   create index words_grid on words (grid);
+   alter table words add column clue_used_at timestamptz;
+   update words set clue_used_at = last_used_at;`,
 ];
 
 export async function migrate(db: Db) {

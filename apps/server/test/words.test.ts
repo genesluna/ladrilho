@@ -18,9 +18,12 @@ beforeAll(async () => {
   await words.seed(files);
 }, 30_000);
 
+const rested = () => db.query('update words set last_used_at = null, clue_used_at = null');
+
 describe('palavras no Postgres', () => {
   it('carga repetida não duplica e respeita edição manual', async () => {
     const total = Object.values(files).flat().length;
+    expect(await words.seed(files)).toBe(total);
     await db.query(`update words set clue = 'editada', origin = 'manual' where theme = 'dev' and grid = 'CACHE'`);
     expect(await words.seed(files)).toBe(total);
     const { rows } = await db.query(`select clue from words where theme = 'dev' and grid = 'CACHE'`);
@@ -51,28 +54,51 @@ describe('palavras no Postgres', () => {
       return [...main, ...filler] as Entry[];
     };
     expect((await all(1)).some((e) => e.level === 3)).toBe(false);
+    const levels = new Map<string, number[]>();
+    for (const e of Object.values(files).flat()) levels.set(e.grid, [...(levels.get(e.grid) ?? []), e.level]);
     for (const level of [1, 3] as const) {
-      const first = new Map<string, Entry>();
-      for (const e of (await words.deal(['dev'], level)).filler as Entry[]) if (!first.has(e.grid)) first.set(e.grid, e);
-      const best = (e: Entry) => Object.values(files).flat().filter((x) => x.grid === e.grid && x.theme !== 'dev').map((x) => x.level);
-      for (const e of [...first.values()].slice(0, 300)) expect(e.level).toBe(level === 1 ? Math.min(...best(e)) : Math.max(...best(e)));
+      const { filler } = await words.deal(['dev'], level);
+      for (const e of (filler as Entry[]).slice(0, 300)) expect(e.level).toBe((level === 1 ? Math.min : Math.max)(...levels.get(e.grid)!));
     }
   });
 
   it('continua montando grades depois de muitas partidas', async () => {
     // Já aconteceu: as curtas iam para o fim da fila e, da segunda partida em diante, nada fechava.
-    await words.touch(Object.values(files).flat().map((e) => e.grid));
+    await words.touch(Object.values(files).flat());
     for (const themes of [['mistura'], ['dev'], ['arte', 'natureza']] as ThemeId[][])
       expect((await generateSoftly(await words.deal(themes), { w: 11, h: 15 })).words.length).toBeGreaterThan(40);
-    await db.query('update words set last_used_at = null');
+    await rested();
   });
 
-  it('palavra longa descansa depois de sair, e curta não', async () => {
-    const by = (n: number) => files.arte.find((e) => e.grid.length === n)!.grid;
-    await words.touch([by(4), by(9)]);
-    const grids = new Set((await words.deal(['arte'])).main.map((e) => e.grid));
-    expect([grids.has(by(4)), grids.has(by(9))]).toEqual([true, false]);
-    await db.query('update words set last_used_at = null');
+  it('o que saiu perde a preferência e a recupera em um mês, sem sumir da partida', async () => {
+    const word = files.arte.find((e) => e.grid.length === 9)!;
+    const fit = async () => {
+      const { main, filler } = await words.deal(['arte']);
+      return [...main, ...filler].find((e) => e.grid === word.grid)!.fit!;
+    };
+    const before = await fit();
+    await words.touch([word]);
+    const tired = await fit();
+    await db.query(`update words set last_used_at = now() - interval '15 days', clue_used_at = now() - interval '15 days' where grid = $1`, [word.grid]);
+    const halfway = await fit();
+    await db.query(`update words set last_used_at = now() - interval '31 days', clue_used_at = now() - interval '31 days' where grid = $1`, [word.grid]);
+    expect([tired < halfway, halfway < before, await fit()]).toEqual([true, true, before]);
+    await rested();
+  });
+
+  it('palavra que volta traz outra dica, até esgotar todas', async () => {
+    const own: Entry[] = ['Primeira dica', 'Segunda dica', 'Terceira dica'].map((clue) => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme: 'curtas', level: 2 }));
+    await words.seed({ curtas: [...files.curtas, ...own] });
+    const seen = new Set<string>();
+    for (let k = 0; k < own.length; k++) {
+      const all = (await words.deal(['mistura'])).filler.filter((e) => e.grid === 'ZZZ');
+      expect(all).toHaveLength(1);
+      seen.add(all[0].clue);
+      await words.touch(all);
+    }
+    expect(seen.size).toBe(own.length);
+    await words.seed(files);
+    await rested();
   });
 
   it('acumula o ranking geral e por tema, reconhecendo a pessoa pelo nome', async () => {

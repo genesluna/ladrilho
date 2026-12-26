@@ -100,7 +100,7 @@ export class RoomsService {
         if (socket) deliver(socket, msg);
       },
       deal: (themes, level) => this.words.deal(themes, level),
-      onDealt: (grids) => void this.words.touch(grids),
+      onDealt: (used) => void this.words.touch(used),
       onFinished: (match) => void this.words.record(match),
     });
     this.rooms.set(code, room);

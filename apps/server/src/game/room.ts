@@ -83,8 +83,8 @@ export interface RoomDeps {
   send: (playerId: string, msg: ServerMsg) => void;
   /** Sorteia as candidatas de uma partida. */
   deal: (themes: ThemeId[], level: Level) => Promise<Deal>;
-  /** Palavras que entraram na grade, para demorarem a voltar. */
-  onDealt?: (grids: string[]) => void;
+  /** Palavras e dicas que foram à mesa, para demorarem a voltar. */
+  onDealt?: (used: { grid: string; clue: string }[]) => void;
   onFinished?: (match: MatchRecord) => void;
   now?: () => number;
   rnd?: () => number;
@@ -340,7 +340,7 @@ export class Room {
       }
     const { hints, grids } = PAGES[round.pages[page]];
     this.game!.hints += hints * grids;
-    this.deps.onDealt?.(fresh.map((w) => w.grid));
+    this.deps.onDealt?.(fresh.map(({ grid, clue }) => ({ grid, clue })));
   }
 
   /** A página fechou: abre a próxima ou, se era a última, termina a partida. */

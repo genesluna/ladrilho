@@ -17,7 +17,9 @@ describe('banco de palavras', () => {
     expect(problems([e('Rio', 'O rio que passa')])).toHaveLength(1);
     expect(problems([e('Correr', 'O que o corredor faz')])).toHaveLength(1);
     expect(problems([e('Pintura', 'Obra de quem pintou')])).toHaveLength(0);
-    expect(problems([e('Gato', 'Bichano'), e('Gato', 'Mia no telhado')])).toHaveLength(1);
+    expect(problems([e('Pintura', 'Arte de Tarsila'), e('Pintura', 'Tela pronta')])).toHaveLength(1);
+    expect(problems([e('Gato', 'Bichano'), e('Gato', 'Mia no telhado')])).toHaveLength(0);
+    expect(problems([e('Gato', 'Mia no telhado'), e('Gato', 'Mia no telhado')])).toHaveLength(1);
     expect(problems([e('Lua', 'x'.repeat(60))])).toHaveLength(1);
   });
 });
