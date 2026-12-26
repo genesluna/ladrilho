@@ -467,7 +467,7 @@ Pancetti|Marujo que virou pintor do mar|3
 Goeldi|Oswaldo das xilogravuras sombrias|3
 Samico|Gravador dos mitos nordestinos|3
 Vitalino|Mestre dos bonecos de Caruaru|2
-Barro|Matéria-prima de Vitalino|1
+Barro|Matéria-prima de Vitalino|2
 Caruaru|Terra dos bonecos de Vitalino|2
 Brennand|Ceramista da oficina-museu no Recife|3
 Cerâmica|Barro depois do forno|1
@@ -1155,7 +1155,7 @@ Ciclope|X-Men dos raios pelos olhos|1
 Tempestade|X-Men que manda no clima|1
 Logan|Wolverine sem as garras|2
 Deadpool|Mercenário tagarela|1
-Groot|Árvore de uma frase só|1
+Groot|Árvore de uma frase só|2
 Thanos|Estalou os dedos e sumiu com metade|1
 Loki|Irmão traiçoeiro de Thor|1
 Odin|Pai caolho de Thor|1

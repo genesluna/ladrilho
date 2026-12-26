@@ -532,7 +532,7 @@ Preamar|Maré no auge|2
 Baixa-mar|Hora boa de catar siri|2
 Ressaca|Mar bravo ou domingo de manhã|1
 Onda|Sobe, quebra e volta|1
-Corrente|A (?) do Golfo aquece a Europa|2
+Corrente|A (?) do Golfo aquece a Europa|1
 Humboldt|Corrente fria que refresca o Peru|2
 Coral|Animal que constrói barreira|1
 Barreira|A Grande (?) de Corais fica na Austrália|2
@@ -878,7 +878,7 @@ Censo|Pergunta de porta em porta a cada década|1
 Folha|Está na bandeira do Canadá|1
 Dragão|Está na bandeira do Butão|2
 Águia|Pousa na bandeira do México|2
-Cedro|Árvore da bandeira do Líbano|2
+Cedro|Árvore da bandeira do Líbano|1
 Tricolor|Bandeira da França, da Itália e da Irlanda|2
 Listra|A bandeira americana tem treze|1
 Estrela|Cinquenta na bandeira americana|1

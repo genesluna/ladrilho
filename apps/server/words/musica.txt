@@ -489,7 +489,7 @@ Baleiro|Zeca maranhense, de doce nome|2
 Céu|Cantora paulistana de nome lá no alto|2
 Criolo|Não viu amor em SP|3
 Aragão|Jorge de Malandro e do Fundo de Quintal|3
-Beth|Carvalho, madrinha do samba|2
+Beth|Carvalho, madrinha do samba|1
 Carvalho|Beth que não perdia o Cacique de Ramos|2
 Cacique|De Ramos, bloco à sombra da tamarineira|2
 Clara|Nunes, a guerreira do samba|2
@@ -507,7 +507,7 @@ Ismael Silva|Bamba do Estácio e da Deixa Falar|3
 Estácio|Berço da primeira escola de samba|3
 Ataulfo|Alves, saudoso de Amélia|3
 Amélia|Mulher sem vaidade no samba de Mário Lago|1
-Lupicínio|Mestre gaúcho da dor de cotovelo|3
+Lupicínio|Mestre gaúcho da dor de cotovelo|2
 Aurora|Moça insincera de marchinha, ou amanhecer|2
 Jardineira|Triste pela camélia, na marchinha|2
 Camélia|Caiu do galho na marchinha|2
@@ -621,7 +621,7 @@ Marília|Mendonça, rainha da sofrência|1
 Sofrência|Dor de cotovelo sertaneja|1
 Erasmo|Tremendão, parceiro do Rei|1
 Tremendão|Apelido de Erasmo Carlos|2
-Wanderléa|Ternurinha da Jovem Guarda|3
+Wanderléa|Ternurinha da Jovem Guarda|2
 Guarda|Jovem, mandava tudo para o inferno|1
 Detalhes|Miudezas de um amor, segundo Roberto Carlos|2
 Calhambeque|Carro velho do jovem Roberto|1

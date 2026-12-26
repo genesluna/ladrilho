@@ -170,7 +170,7 @@ Hugo|Victor dos miseráveis|1
 Íbis|Pior time do mundo, com orgulho|2
 Java|Ilha, café e linguagem|1
 Jazz|Nasceu em Nova Orleans|1
-JSON|Chaves, aspas e vírgula sobrando|3
+JSON|Chaves, aspas duplas e nenhum comentário|3
 Jira|Onde as tarefas vão envelhecer|3
 Join|Casamento entre tabelas|3
 Lego|Dói quando pisado descalço|1
@@ -336,7 +336,7 @@ Boi|Garantido ou Caprichoso|2
 Bom|Adjetivo do dia que se deseja|1
 Box|Lugar do chuveiro ou do pit stop|1
 Bob|Dylan ou Marley|1
-Ben|Jorge antes de virar Jor|1
+Ben|Jorge antes de virar Jor|2
 Bot|Responde sem ter lido|2
 Bug|Ninguém escreveu, todos encontram|1
 Cal|Pinta o muro e marca o campo|1
@@ -1266,7 +1266,7 @@ Peixe|Morre pela boca|1
 Perna|A mentira tem uma curta|1
 Piada|Perde a graça quando se explica|1
 Piano|Preto no branco, com 88 opções|1
-Pilha|O último a entrar é o primeiro a sair|1
+Pilha|O último a entrar é o primeiro a sair|2
 Pinga|Cachaça, ou torneira mal fechada|1
 Pires|Mora embaixo da xícara|1
 Pista|Detetive segue, avião percorre|1
@@ -3063,7 +3063,7 @@ Lis|Flor na bandeira do Quebec|2
 Lis|Rio que banha Leiria|3
 Lisa|Sem rugas nem dobras|1
 Lisa|Computador da Apple antes do Macintosh|2
-Liso|Sem um tostão no bolso|1
+Liso|Sem grana, ou chão recém-encerado|1
 Liso|Cabelo depois da chapinha|1
 Lisp|Emacs fala um dialeto dela|2
 Lisp|Linguagem de John McCarthy|3

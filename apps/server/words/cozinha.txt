@@ -359,7 +359,7 @@ Língua|Carne que prova a outra|1
 Rim|Miúdo que filtra|1
 Buchada|Estômago de bode costurado e recheado|1
 Asa|Parte do frango disputada no espeto|1
-Coxa|Vem com a sobrecoxa|1
+Coxa|Vai do quadril ao joelho e pode vir frita|1
 Peito|Parte seca do frango|1
 Osso|Fica para o cachorro ou o caldo|1
 Pernil|Coxa de porco do sanduíche de estádio|1

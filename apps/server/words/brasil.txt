@@ -570,7 +570,7 @@ Félix|Salguei a Santa Ceia, dizia|2
 Crô|Mordomo de Tereza Cristina|2
 Jade|Muçulmana do Clone|2
 Clone|Novela de Lucas em dose dupla|2
-Juma|Marruá que vira onça|1
+Juma|Marruá que vira onça|2
 Jove|Filho de José Leôncio que ama Juma|2
 Zé Leôncio|Rei do gado do Pantanal|2
 Viúva|Estado civil fictício de Porcina|2
@@ -704,7 +704,7 @@ Baru|Castanha torrada do cerrado|2
 Bets|Jogo de taco na rua, para o curitibano|2
 Bixo|Calouro com erro de ortografia proposital|1
 Bofe|Homem bonito ou pulmão de boi|2
-Duro|Sem um tostão no bolso|1
+Duro|Sem grana, ou pão de anteontem|1
 Eita|Espanto que serve do susto à fofoca|1
 Embu|Cidade paulista "das Artes"|2
 Gari|Sambou de vassoura na Sapucaí, de laranja|1

@@ -279,7 +279,7 @@ Niemeyer|Curvou o concreto de Brasília|1
 Artigas|Vilanova do prédio da FAU|3
 Reidy|Affonso do MAM carioca|3
 Marx|Burle que pintava com jardins|2
-Athos|Bulcão dos azulejos de Brasília|3
+Athos|Bulcão dos azulejos de Brasília|2
 Aloísio|Magalhães das notas do cruzeiro|3
 Mole|Poltrona gorducha de Sergio Rodrigues|3
 Campana|Irmãos da poltrona Favela|3
@@ -480,7 +480,7 @@ Silhueta|Só o contorno, sem o recheio|1
 Negativo|Espaço da seta escondida na FedEx|2
 Revelar|Fazer a foto surgir no banho químico|1
 Salgado|Sebastião de Serra Pelada em preto e branco|2
-Bresson|Cartier do instante decisivo|3
+Bresson|Cartier do instante decisivo|2
 Nadar|Retratista de Baudelaire, de nome aquático|3
 Atget|Fotografou as ruas vazias da velha Paris|3
 Avedon|Richard da moda com elefantes|3
