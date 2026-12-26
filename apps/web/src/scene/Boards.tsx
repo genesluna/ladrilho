@@ -11,8 +11,8 @@ import { Decor } from './Decor.tsx';
 import { useLook } from './scenery.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
 import { table, type Table } from './table.ts';
-import { bakeFormica, bakeLeather, bakeWood, glyphAtlas } from './textures.ts';
-import { boardMaterial, deck, glaze, MARGIN, ringGeometry, setPaper, tileMaterial, wellMaterial } from './tile.ts';
+import { bakeFormica, bakeLeather, bakeSteel, bakeWood, glyphAtlas } from './textures.ts';
+import { boardMaterial, deck, glaze, MARGIN, ringGeometry, setCover, tileMaterial, wellMaterial, type Cover } from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
 function codeBoard(code: string): BoardSpec {
@@ -93,6 +93,15 @@ export function perch(on: number): { x: number; z: number; width: number } | nul
   return { x: b.x, z: b.z - b.model.spec.h / 2 - MARGIN - 0.85, width: b.model.spec.w + MARGIN * 2 };
 }
 
+/** Do que o tabuleiro é feito. */
+const FINISH = {
+  wood: { bake: bakeWood, bumpy: true, roughness: 0.52, metalness: 0 },
+  paper: { bake: bakeWood, bumpy: false, roughness: 0.95, metalness: 0 },
+  book: { bake: bakeLeather, bumpy: true, roughness: 0.72, metalness: 0 },
+  tin: { bake: bakeFormica, bumpy: false, roughness: 0.44, metalness: 0 },
+  steel: { bake: bakeSteel, bumpy: false, roughness: 0.5, metalness: 0.35 },
+} satisfies Record<Cover, object>;
+
 export function Boards() {
   const gl = useThree((s) => s.gl);
   const mats = useMemo(() => {
@@ -109,12 +118,12 @@ export function Boards() {
   // Trocar de cenário repinta os mesmos materiais: as grades na mesa não são refeitas.
   const look = useLook();
   useLayoutEffect(() => {
-    const wood = (look.book ? bakeLeather : look.tin ? bakeFormica : bakeWood)(gl, look.board);
+    const cover = look.cover ?? 'wood';
+    const { bake, bumpy, ...finish } = FINISH[cover];
+    const wood = bake(gl, look.board);
     wood.texture.repeat.setScalar(1 / 17);
-    setPaper(!!look.paper);
-    deck.book.value = look.book ? 1 : 0;
-    deck.tin.value = look.tin ? 1 : 0;
-    Object.assign(mats.board, { map: wood.texture, bumpMap: look.paper || look.tin ? null : wood.texture, roughness: look.paper ? 0.95 : look.book ? 0.72 : look.tin ? 0.44 : 0.52, needsUpdate: true });
+    setCover(cover);
+    Object.assign(mats.board, { map: wood.texture, bumpMap: bumpy ? wood.texture : null, ...finish, needsUpdate: true });
     mats.colors.forEach((c, i) => c.copy(look.well[i]));
     return () => wood.dispose();
   }, [gl, mats, look]);

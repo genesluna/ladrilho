@@ -327,6 +327,74 @@ export function bakeLeather(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRender
       }`);
 }
 
+/** Aço escovado: riscos finos e longos, todos no mesmo sentido. */
+export function bakeSteel(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
+  return bake(gl, s.size, tones(s), /* glsl */ `
+      varying vec2 vUv; uniform vec3 dark, mid, light;
+      ${NOISE}
+      void main() {
+        float hair = pnoise(vec2(vUv.x * 9., vUv.y * 900.), vec2(9., 900.)) * .6 + pnoise(vec2(vUv.x * 30., vUv.y * 420.), vec2(30., 420.)) * .4;
+        vec3 c = mix(dark, light, smoothstep(.15, .85, hair));
+        gl_FragColor = vec4(mix(c, mid, .45), 1.);
+      }`);
+}
+
+/** Bancada inteiriça, gasta pelo uso, com tiras de pH e pingos de reagente. */
+export function bakeBench(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
+  return bake(gl, s.size, tones(s), /* glsl */ `
+      varying vec2 vUv; uniform vec3 dark, mid, light;
+      ${NOISE}
+      ${DECOR}
+      float box(vec2 p, vec2 r) { vec2 d = abs(p) - r; return length(max(d, 0.)) + min(max(d.x, d.y), 0.); }
+      void drop(inout vec3 c, vec2 at, float r, vec3 tint) {
+        vec2 p = from(at, at.x);
+        float a = atan(p.y, p.x), d = length(p) - r * (1. + .08 * sin(a * 3. + at.y) + .05 * sin(a * 5.));
+        c *= 1. - .25 * smoothstep(.10, -.02, length(p - CAST) - r);
+        c = mix(c, tint * (.75 + .45 * smoothstep(-r, 0., d)), smoothstep(.012, -.012, d) * .9);
+        // Brilho do lado da janela.
+        vec2 q = from(at, 0.) - vec2(-.34, .34) * r;
+        c = mix(c, vec3(1.), smoothstep(r * .24, r * .10, length(q * vec2(1., 1.4))) * .8);
+      }
+      void main() {
+        // Tampo de resina: nuvens largas, grão miúdo e o polimento gasto em faixas.
+        float cloud = pfbm(vUv * 4. + .6 * pfbm(vUv * 7., vec2(7.)), vec2(4.));
+        vec3 c = mix(dark, light, clamp(.5 + 1.5 * (cloud - .5), 0., 1.));
+        c = mix(c, mid, .35);
+        c *= .94 + .12 * pnoise(vUv * 620., vec2(620.));
+        c = mix(c, light, smoothstep(.56, .82, pfbm(vec2(vUv.x * 5. + vUv.y * 4., vUv.y * 26.), vec2(5., 26.))) * .30);
+        // Riscos finos, em duas direções.
+        for (int k = 0; k < 2; k++) {
+          vec2 u = k == 0 ? vec2(vUv.x * 3. + vUv.y * 9., vUv.y * 260. - vUv.x * 40.) : vec2(vUv.y * 4. - vUv.x * 5., vUv.x * 230. + vUv.y * 60.);
+          c = mix(c, light * 1.35, smoothstep(.86, .93, pnoise(u, k == 0 ? vec2(3., 20.) : vec2(1., 10.))) * smoothstep(.5, .7, pfbm(vUv * 6. + float(k) * 3., vec2(6.))) * .5);
+        }
+        // Marcas de fundo de frasco.
+        for (int k = 0; k < 3; k++) {
+          vec2 p = from(k == 0 ? vec2(-7.6, 6.9) : k == 1 ? vec2(10.6, -6.6) : vec2(-1.8, -1.), 0.);
+          c = mix(c, dark, smoothstep(.05, .02, abs(length(p) - .85)) * .75 * pnoise(vUv * 60., vec2(60.)));
+        }
+        // Tiras de pH, do ácido ao básico.
+        for (int k = 0; k < 4; k++) {
+          float f = float(k);
+          vec2 t = from(vec2(6.9 + f * .52, 7.1 + .12 * sin(f * 2.4)), .05 * sin(f * 3.1));
+          c *= 1. - .25 * smoothstep(.08, -.02, box(t - CAST, vec2(.17, 1.05)));
+          if (box(t, vec2(.17, 1.05)) < 0.) {
+            c = vec3(.72, .70, .60);
+            vec3 tint = k == 0 ? vec3(.62, .05, .03) : k == 1 ? vec3(.74, .36, .02) : k == 2 ? vec3(.12, .36, .06) : vec3(.05, .08, .38);
+            if (t.y > .35) c = tint;
+          }
+        }
+        drop(c, vec2(-7.1, -6.9), .30, vec3(.14, .46, .03));
+        drop(c, vec2(-6.75, -6.2), .13, vec3(.14, .46, .03));
+        drop(c, vec2(7.5, -6.7), .26, vec3(.55, .03, .18));
+        drop(c, vec2(8.2, -7.1), .15, vec3(.55, .03, .18));
+        drop(c, vec2(-10.9, 6.6), .28, vec3(.02, .16, .55));
+        // Estes aparecem na espera e ficam sob o tabuleiro durante a partida.
+        drop(c, vec2(-4.6, -1.6), .15, vec3(.14, .46, .03));
+        drop(c, vec2(3.9, .2), .22, vec3(.02, .16, .55));
+        gl_FragColor = vec4(c, 1.);
+      }`);
+}
+
 /** Fórmica lisa, só com o salpicado miúdo. */
 export function bakeFormica(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
   return bake(gl, s.size, tones(s), /* glsl */ `
