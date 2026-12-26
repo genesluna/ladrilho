@@ -136,7 +136,7 @@ function Animal({ id, color, avatar, online, leaving = false }: { id: string; co
   const gl = useThree((s) => s.gl);
   const group = useRef<THREE.Group>(null);
   const body = useRef<THREE.Group>(null);
-  const life = useRef({ t: 0, level: 0, seen: false, joy: Infinity, sad: Infinity, out: 0, phase: (id.charCodeAt(0) * 7 + id.charCodeAt(id.length - 1)) % 10 });
+  const life = useRef({ t: 0, level: 0, seen: false, joy: Infinity, sad: Infinity, out: 0, lift: 0, phase: (id.charCodeAt(0) * 7 + id.charCodeAt(id.length - 1)) % 10 });
   const mats = useMemo(() => {
     const flat = () => new THREE.MeshBasicMaterial({ alphaTest: 0.5, side: THREE.DoubleSide, toneMapped: false, visible: false });
     return { base: new THREE.MeshStandardMaterial({ roughness: 0.25 }), face: flat(), back: flat() };
@@ -182,7 +182,10 @@ function Animal({ id, color, avatar, online, leaving = false }: { id: string; co
     const where = whereabouts();
     const on = where.get(id) ?? 0;
     const mates = !get().code ? crowd : [...where].filter(([, x]) => x === on).map(([k]) => k);
-    const { x: cx, z, width } = perch(on);
+    const spot = perch(on);
+    g.visible = l.seen || !!spot;
+    if (!spot) return;
+    const { x: cx, z, width } = spot;
     // Mesa cheia na espera: a fila cabe na largura do tabuleiro, sem entrar debaixo do painel.
     const room = Math.max(width, mates.length > 6 ? 5 : 6.4);
     const scale = Math.min(1, room / (mates.length * 1.45));
@@ -207,6 +210,9 @@ function Animal({ id, color, avatar, online, leaving = false }: { id: string; co
     l.level += ((levels.get(id) ?? 0) - l.level) * (1 - Math.exp(-dt * 14));
     const u = calm.matches ? 1 : Math.min(1, l.t / 0.55);
     let y = u < 0.55 ? 3 * (1 - (u / 0.55) ** 2) : 0.14 * Math.sin(((u - 0.55) / 0.45) * Math.PI);
+    // Entre duas grades da mesma página o caminho passa por cima do tabuleiro, nunca por dentro.
+    l.lift += (1.1 * Math.min(1, Math.max(0, (far - 0.4) / 1.2)) - l.lift) * (1 - Math.exp(-dt * 30));
+    y += l.lift;
     let squash = 1;
     let lean = 0;
     if (!calm.matches) {

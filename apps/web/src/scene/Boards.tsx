@@ -8,6 +8,7 @@ import { activeGrid, activeWord, cellsOf, get, player, set, useStore, type Game 
 import { emit } from '../game/fx.ts';
 import { BoardModel, type BoardSpec } from './BoardModel.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
+import { table, type Table } from './table.ts';
 import { bakeWood, glyphAtlas } from './textures.ts';
 import { BOARD_H, glaze, MARGIN, ringGeometry, tileMaterial, wellMaterial } from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
@@ -50,14 +51,6 @@ function arrange(grids: Pick<GridView, 'w' | 'h' | 'page'>[]): { x: number; z: n
   return out.map((p) => ({ x: p.x - first.x, z: p.z - first.z }));
 }
 
-interface Table {
-  key: string;
-  group: THREE.Group;
-  /** `born`: quando a grade entrou sozinha, com a mesa já posta; -1 se veio com a mesa. */
-  boards: { model: BoardModel; x: number; z: number; born: number }[];
-}
-export const table: { current: Table | null } = { current: null };
-
 /** Centro, na mesa, de uma casa da rodada. */
 export function cellSpot(cell: number): { x: number; z: number } | null {
   for (const { model, x, z } of table.current?.boards ?? []) {
@@ -91,10 +84,10 @@ export function refocus() {
   if (s.sel && word) focus(activeGrid(s), s.sel.cell, cellsOf(word));
 }
 
-/** Onde os bichos se reúnem: a beirada de cima da grade `on`. */
-export function perch(on: number): { x: number; z: number; width: number } {
+/** Onde os bichos se reúnem: a beirada de cima da grade `on`. Sem mesa posta não há lugar certo. */
+export function perch(on: number): { x: number; z: number; width: number } | null {
   const b = table.current?.boards[on] ?? table.current?.boards[0];
-  if (!b) return { x: 0, z: -4, width: 8 };
+  if (!b) return null;
   return { x: b.x, z: b.z - b.model.spec.h / 2 - MARGIN - 0.85, width: b.model.spec.w + MARGIN * 2 };
 }
 
