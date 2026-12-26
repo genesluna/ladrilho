@@ -1,0 +1,174 @@
+# Specs do jogo
+
+O que o Ladrilho faz e com que números. As regras que nenhuma mudança pode quebrar estão no
+[AGENTS.md](../AGENTS.md#regras-de-jogo-inquebráveis); aqui está o resto do comportamento. Como o código se organiza
+para fazer isso está em [ARCHITECTURE.md](ARCHITECTURE.md).
+
+Mudou uma regra ou um número? Atualize este arquivo no mesmo PR.
+
+## Mesa
+
+- Quem abre a mesa recebe um código de 4 letras, sem `I`, `O`, `W` nem `Y`, e manda o convite (`?mesa=CÓDIGO`).
+- Cabem 12 pessoas (`MAX_PLAYERS`). Dá para entrar com a partida em andamento: a pessoa recebe a grade como está.
+- Cada pessoa tem nome (até 16 caracteres), cor e bicho. Cor e bicho são únicos na mesa e só mudam fora da partida.
+- A primeira pessoa é a anfitriã. Se ela cai ou sai, o papel passa para a próxima que estiver conectada, e não
+  volta quando ela reconecta.
+- Só quem é anfitrião muda as opções, começa a partida e leva a mesa de volta à sala de espera.
+
+| Opção | Valores | Padrão |
+| --- | --- | --- |
+| Temas | um ou mais de `THEMES`; a Mistura anula os outros | Mistura |
+| Páginas | de 1 a 4, cada uma inteira ou dividida | uma inteira e uma dividida |
+| Dificuldade | Leve, Médio ou Difícil | Médio |
+| Cenário | um de `SCENERIES` ou automático | automático |
+| Revelar letras | permitido ou não | permitido |
+
+### Fases
+
+```mermaid
+stateDiagram-v2
+    [*] --> lobby
+    lobby --> playing: start
+    playing --> finished: última página completa
+    playing --> lobby: lobby
+    finished --> playing: start
+    finished --> lobby: lobby
+```
+
+### Queda e volta
+
+Quem perde a conexão mantém o lugar e os pontos por um tempo, que depende da fase (`GRACE`, em `rooms.service.ts`):
+
+| Fase | Tempo para voltar |
+| --- | --- |
+| Sala de espera | 25 segundos |
+| Partida | 5 minutos |
+| Fim de jogo | 1 minuto |
+
+Abrir o mesmo lugar em outra janela derruba a anterior. A mesa vazia some depois de 10 minutos, e todas somem quando o
+servidor reinicia.
+
+## Rodada
+
+| Página | Grades | Casas de cada grade | Letras reveladas a que dá direito |
+| --- | --- | --- | --- |
+| Inteira | 1 | 11 × 15 | 3 |
+| Dividida | 2 | 11 × 7 | 4 (2 por grade) |
+
+- Todas as grades são montadas no começo, mas as páginas abrem uma por vez, quando a atual está toda confirmada.
+- As letras reveladas de cada página se somam às que sobraram. São da mesa, não de cada pessoa.
+- A letra revelada trava a casa e não rende pontos.
+- Todo mundo escreve na mesma grade, com o lápis da sua cor, e pode apagar ou trocar a letra dos outros até a casa
+  travar.
+- A casa trava quando a letra é revelada ou quando uma palavra que passa por ela é confirmada.
+
+## Conferência
+
+É a única hora em que o jogo diz o que está certo. Ela julga as palavras completas ainda não confirmadas, menos as que a
+conferência anterior derrubou e em que ninguém mexeu.
+
+- **Por voto:** alguém pede, e ela acontece quando mais da metade de quem está conectado concorda. O pedido vale por 30
+  segundos (`VOTE_MS`), e a maioria é recontada se alguém cai ou sai.
+- **Sozinha:** com todas as casas das páginas abertas preenchidas, ela acontece depois de 4 segundos (`FULL_MS`). Trocar
+  uma letra nesse meio-tempo recomeça a contagem, e apagar a cancela.
+
+A palavra certa trava, com a cor de quem a resolveu. A errada fica marcada até alguém mexer nela, e o chat conta quem
+jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez; enquanto isso ninguém escreve.
+
+### Pontos
+
+- **Dono do palpite:** quem escreveu mais letras da palavra. No empate, a pessoa cuja primeira letra vem depois na
+  palavra.
+- O dono ganha 10 pontos por letra da palavra, menos as reveladas, inclusive pelas que outra pessoa escreveu.
+- Cada outra pessoa que escreveu letras dela ganha 5 pontos por letra, como assistência.
+- O palpite errado não tira pontos. Conta como erro do dono.
+
+## Ranking
+
+- É o acumulado de todas as partidas terminadas, com as 50 maiores pontuações. A partida abandonada não conta.
+- A pessoa é reconhecida pelo nome, sem acento nem maiúscula: "Ana", "ana" e "Aná" são a mesma. Não há conta nem senha.
+- A cor e o bicho mostrados são os da última partida.
+- Vence quem tem mais pontos. O empate no topo vale para todos, e jogar sozinho não conta como vitória.
+- No ranking por tema valem os pontos, as palavras e os erros nas palavras dele, mas as vitórias são as gerais.
+
+## Chat e voz
+
+- As mensagens têm até 240 caracteres. A mesa guarda as últimas 80, e quem chega as recebe.
+- Pedir ajuda com uma palavra avisa a mesa e a destaca na grade.
+- A voz vai direto de um navegador para o outro. Quem não tem microfone, ou não o libera, entra só para ouvir.
+
+## Palavras
+
+Como escrever respostas e dicas está em [GUIA.md](../apps/server/words/GUIA.md). Aqui está como elas são sorteadas, em
+`WordsService.deal`.
+
+### Origem
+
+Ao subir, o servidor alinha o banco com os arquivos `apps/server/words/*.txt`. O que saiu do arquivo é desativado, não
+apagado, e linhas com `origin = 'manual'` nunca são sobrescritas.
+
+Um tema novo precisa do arquivo `<id>.txt` e de um item em `THEMES`, em `packages/shared`.
+
+### Temas
+
+As palavras dos temas pedidos têm preferência, e as demais fecham os cruzamentos. A Mistura prefere um terço de palavras
+do ofício (Código, Qualidade, Design e Projetos).
+
+### Dificuldade
+
+Cada par de resposta e dica tem um nível de 1 a 3. A dificuldade da partida pesa os níveis pela tabela `FIT`:
+
+| Partida | Palavra de nível 1 | Nível 2 | Nível 3 |
+| --- | --- | --- | --- |
+| Leve | 5 | 0 | não entra |
+| Médio | 0 | 3 | 1 |
+| Difícil | 0 | 4 | 8 |
+
+Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais expulsa as palavras do tema.
+
+### Rodízio
+
+- A palavra que vai à mesa perde preferência e a recupera em 30 dias, a que saiu há mais tempo antes da mais recente
+  (`TIRED`, `REST_DAYS` e `HALF`).
+- **Nada é retirado do sorteio.** Sem as curtas, nenhuma grade fecha, e tirar à força as que saíram há pouco já deixou
+  grades sem fechar.
+- Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair.
+- Conta como saída a página que abriu. As palavras de uma página que a mesa não chegou a ver não se cansam.
+
+Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o
+`repeat` de antes e depois. Acrescentou muitas curtas? Compare também: resposta nova ainda não saiu, o rodízio a
+prefere, e a grade passa a usar mais palavras pequenas.
+
+## Cenários
+
+O cenário muda só o que está em volta das peças e nunca reage ao que se escreve na grade. A exceção é a Revista,
+descrita abaixo, em que mudam também a letra e o som. A tela inicial é sempre a da Madeira, sem objetos.
+
+A mesa escolhe o cenário na sala de espera. No automático, o servidor sorteia entre os que têm mais temas marcados, ou
+entre todos, se nenhum tema marcado tem cenário (`sceneryOf`). O sorteio muda de uma partida para a outra, nunca
+durante.
+
+### Criar um cenário
+
+Um cenário novo precisa de:
+
+1. um item em `SCENERIES`, em `packages/shared`;
+2. a aparência em `LOOKS`, em `apps/web/src/scene/scenery.ts`;
+3. no `styles.css`, as cores `--ground` e `--cast` e a amostra `.swatch`.
+
+Os objetos em volta das grades são opcionais: modelos em `props.tsx` (os da Biblioteca, em `library.tsx`, os do Ateliê,
+em `studio.tsx`, os do Laboratório, em `lab.tsx`, e os do Palco, em `stage.tsx`) e lugares em `Decor.tsx`.
+
+O `cover` diz do que é feito o tabuleiro:
+
+- `book` é a capa de um livro, com a lombada em `Decor.tsx`;
+- `tin`, uma lata esmaltada;
+- `steel`, uma chapa de aço com régua;
+- `marquee`, um letreiro de lâmpadas;
+- `paper`, uma folha impressa. As páginas saem de `newsprint.ts`, e a letra é escrita à mão na casa, em `wellMaterial`:
+  a lápis no palpite e a caneta, com a casa tingida, depois da conferência. O som também muda:
+  `public/sounds/pencil.wav`, recortado em `sound.ts`.
+
+A moldura é desenhada em `boardMaterial`, e o acabamento está em `FINISH`, em `Boards.tsx`.
+
+Confira com `node scenery.mjs <pasta> <id>`, dentro de `e2e`, que fotografa as doze cores no computador e no celular.

@@ -103,7 +103,7 @@ e o título do PR vira o do commit. O caminho até o ar tem dois passos:
 
 1. **PR da `dev` para a `main`**, que só aceita *merge commit*. Ainda não publica: o
    [Release Please](https://github.com/googleapis/release-please) abre, ou atualiza, um PR com a próxima versão e a lista
-   do que mudou, montada pelos [títulos dos commits](AGENTS.md#commits).
+   do que mudou, montada pelos [títulos dos commits](docs/CONTRIBUTING.md#commits).
 2. **PR do Release Please.** Juntá-lo atualiza o `CHANGELOG.md`, cria a versão no GitHub e faz o deploy.
 
 Mudança que não gera versão, como `docs` ou `chore`, espera a próxima. Para publicar sem versão nova, rode o workflow
@@ -145,5 +145,30 @@ docker compose start app
 | `packages/shared` | Protocolo e constantes comuns ao cliente e ao servidor |
 | `e2e` | Roteiros de Playwright |
 | `deploy` | Configuração do Caddy |
+| `docs` | Documentação para quem contribui |
 
-Vai mexer no código? Leia [AGENTS.md](AGENTS.md).
+## Contribuir
+
+Comece por [CONTRIBUTING.md](docs/CONTRIBUTING.md). Os outros documentos são para consulta:
+
+| Documento | Responde |
+| --- | --- |
+| [SPECS.md](docs/SPECS.md) | O que o jogo faz: mesa, conferência, pontos, sorteio das palavras, cenários |
+| [ARCHITECTURE.md](docs/ARCHITECTURE.md) | Como as partes se encaixam e por quê |
+| [DATABASE.md](docs/DATABASE.md) | Tabelas, relações e migrações |
+| [CONVENTIONS.md](docs/CONVENTIONS.md) | Nomes, idioma, datas e testes |
+| [AGENTS.md](AGENTS.md) | Regras que nenhuma mudança pode quebrar, e instruções para agentes de código |
+
+## Licença
+
+Copyright (C) 2026 Genes Luna. O Ladrilho é software livre, sob a [GNU AGPL, versão 3](LICENSE): dá para usar, estudar,
+mudar e redistribuir. Quem distribui uma versão modificada, ou a deixa no ar para outras pessoas jogarem, precisa oferecer
+a elas o código dessa versão, sob a mesma licença.
+
+O que veio de fora mantém a licença própria:
+
+| O quê | De onde | Licença |
+| --- | --- | --- |
+| Figuras dos bichos | [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), da Microsoft | [MIT](apps/web/public/avatars/LICENSE.txt) |
+| Som do lápis | "Pencil Sounds", do OpenGameArt | CC0 |
+| Fontes | Figtree, Barlow Condensed, Patrick Hand e Young Serif, pelo Fontsource | SIL OFL 1.1 |
