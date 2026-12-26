@@ -300,7 +300,7 @@ Viés|Vê o que esperava ver|2
 Correlação|Não é causa, repita comigo|2
 Bayes|Reverendo que atualizava probabilidades|3
 Média|O rio tem meio metro de fundo, segundo ela|2
-Mediana|Valor do meio, com todos em fila por tamanho|2
+Mediana|Centro da fila em ordem de altura|2
 Moda|O valor mais repetido e a roupa também|1
 Desvio|Afastamento da média ou da estrada|1
 Curva|A (?) normal tem forma de sino|1

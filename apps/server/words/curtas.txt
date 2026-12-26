@@ -170,7 +170,7 @@ Hugo|Victor dos miseráveis|1
 Íbis|Pior time do mundo, com orgulho|2
 Java|Ilha, café e linguagem|1
 Jazz|Nasceu em Nova Orleans|1
-JSON|Chaves, aspas duplas e nenhum comentário|3
+JSON|Aspas duplas e zero comentários (sigla)|3
 Jira|Onde as tarefas vão envelhecer|3
 Join|Casamento entre tabelas|3
 Lego|Dói quando pisado descalço|1
@@ -3063,7 +3063,7 @@ Lis|Flor na bandeira do Quebec|2
 Lis|Rio que banha Leiria|3
 Lisa|Sem rugas nem dobras|1
 Lisa|Computador da Apple antes do Macintosh|2
-Liso|Sem grana, ou chão recém-encerado|1
+Liso|Sem grana, ou como chão recém-encerado|1
 Liso|Cabelo depois da chapinha|1
 Lisp|Emacs fala um dialeto dela|2
 Lisp|Linguagem de John McCarthy|3
