@@ -86,7 +86,7 @@ let crowd = ['preview'];
 /** Até quando os bichos dançam. */
 let dance = 0;
 
-/** Na festa da tela inicial, sete bichos completam os oito lugares, um de cada cor, e depois vão embora. */
+/** Na festa da tela inicial, outros bichos completam os lugares, um de cada cor, e depois vão embora. */
 function useGuests(color: number, avatar: number): Guest[] {
   const [guests, setGuests] = useState<Guest[]>([]);
   const me = useRef({ color, avatar });
@@ -183,7 +183,8 @@ function Animal({ id, color, avatar, online, leaving = false }: { id: string; co
     const on = where.get(id) ?? 0;
     const mates = !get().code ? crowd : [...where].filter(([, x]) => x === on).map(([k]) => k);
     const { x: cx, z, width } = perch(on);
-    const room = Math.max(width, 6.4);
+    // Mesa cheia na espera: a fila cabe na largura do tabuleiro, sem entrar debaixo do painel.
+    const room = Math.max(width, mates.length > 6 ? 5 : 6.4);
     const scale = Math.min(1, room / (mates.length * 1.45));
     const gap = Math.min(2, Math.max(1.45 * scale, room / (mates.length + 1)));
     const seat = mates.indexOf(id);

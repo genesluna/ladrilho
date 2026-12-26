@@ -55,7 +55,7 @@ export function Chat({ autoFocus }: { autoFocus?: boolean }) {
           const prev = chat[k - 1];
           const same = prev?.from === m.from && prev.kind === 'chat' && m.kind === 'chat';
           return (
-            <div key={m.id} className={`msg ${m.from === me ? 'mine' : ''} ${m.kind}`} style={glazeVar(m.color)}>
+            <div key={m.id} className={`msg${m.from === me ? ' mine' : ''}${m.kind === 'help' ? ' help' : ''}`} style={glazeVar(m.color)}>
               {!same && m.from !== me && m.kind === 'chat' && <b>{m.name}</b>}
               {m.kind === 'help' ? <p>{m.from === me ? 'Você' : m.name} {m.text} <WordChip id={m.word!} /></p> : <p>{m.text}</p>}
             </div>

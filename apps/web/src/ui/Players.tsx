@@ -35,10 +35,10 @@ export function PlayerList({ scores, children }: { scores?: boolean; children?: 
   const me = useStore((s) => s.me);
   const list = scores ? [...players].sort((a, b) => b.score - a.score) : players;
   return (
-    <ul className="players">
+    <ul className={`players${scores && list.length > 6 ? ' dense' : ''}`}>
       {list.map((p) => (
-        <li key={p.id} className={p.online ? '' : 'away'}>
-          <Avatar p={p} />
+        <li key={p.id} className={p.online ? '' : 'away'} title={scores ? p.name : undefined}>
+          <Avatar p={p} small={scores && list.length > 6} />
           <span className="who">
             <b>{p.name}</b>
             {p.id === me && <small>você</small>}

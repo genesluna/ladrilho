@@ -16,7 +16,7 @@ export function clueSpecs(words: Pick<WordView, 'id' | 'dir' | 'row' | 'col' | '
 
 /**
  * Uma direta de verdade na tela inicial, com as regras do jogo. O nome do jogo a atravessa, e
- * cada letra dele tem a cor de um dos oito lugares.
+ * cada letra dele tem a cor de um dos lugares.
  */
 export const HOME: BoardSpec = (() => {
   const grid: GridView = { w: 9, h: 6, page: 0, at: 0 };
@@ -24,7 +24,7 @@ export const HOME: BoardSpec = (() => {
     ['A', 1, 0, 'TAMOIO', 'Confederação que enfrentou os portugueses'],
     ['A', 1, 7, 'SM', 'Remove impedimentos da sprint (sigla)'],
     ['A', 2, 1, 'LADRILHO', 'Dá nome a este jogo'],
-    ['A', 3, 0, 'OITO', 'Lugares em cada mesa'],
+    ['A', 3, 0, 'OITO', 'Letras no nome deste jogo'],
     ['A', 3, 5, 'AI', 'Quem bate o dedinho diz'],
     ['A', 4, 1, 'AIA', 'Narra o conto de Margaret Atwood'],
     ['A', 4, 5, 'BOOL', 'Só aceita sim ou não'],
