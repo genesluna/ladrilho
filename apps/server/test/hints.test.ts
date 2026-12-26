@@ -37,4 +37,4 @@ it('sem permissão, o servidor não revela letra nem para quem pede direto, e a 
   room.handle('ana', { t: 'hint', cell });
   expect(room.view()).toMatchObject({ allowHints: false, game: { hints: 0 } });
   expect(sent.some((m) => m.t === 'hint')).toBe(false);
-}, 15_000);
+});
