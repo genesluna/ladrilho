@@ -152,7 +152,7 @@ if _selected coverage; then
   command -v pnpm >/dev/null 2>&1 || _die "pnpm não encontrado no PATH" \
     "A lane de cobertura roda as suítes com o pnpm do projeto." \
     "" \
-    "Ative com  ${b}corepack enable${n}  e rode de novo."
+    "Ative com  ${b}npm install -g corepack && corepack enable${n}  e rode de novo."
 fi
 
 _rule
