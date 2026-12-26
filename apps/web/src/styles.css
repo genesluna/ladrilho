@@ -327,10 +327,12 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .msg.help p, .msg.help.mine p { background: color-mix(in oklab, var(--glaze) 16%, var(--porcelain)); color: var(--ink); }
 .chip { min-height: 32px; padding: 0 11px; border-radius: 9px; font-size: 0.89rem; font-weight: 600; background: #fff; color: var(--cobalt); box-shadow: 0 0 0 1px var(--line) inset, 0 2px 0 var(--line); white-space: nowrap; }
 .chip:active { transform: translateY(2px); box-shadow: 0 0 0 1px var(--line) inset; }
-.quick { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 0 22px 3px 0; margin-right: -4px; mask: linear-gradient(90deg, #000 calc(100% - 30px), transparent); }
-.quick .chip { flex: none; font-weight: 520; color: var(--ink); }
+.quick { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 3px; }
+.quick .chip { flex: 1 0 auto; justify-content: center; text-align: center; padding-inline: 8px; font-weight: 520; color: var(--ink); }
 .say { display: flex; gap: 8px; }
 .say input { height: 44px; font-size: 1rem; }
+/* Sem texto não há o que enviar: o botão só ganha cor quando serve para algo. */
+.say .icon-btn:disabled { background: none; box-shadow: none; color: var(--ink-2); opacity: 0.55; }
 
 /* Partida, tela estreita */
 .play.narrow { display: flex; flex-direction: column; gap: 8px; padding: max(8px, env(safe-area-inset-top)) 8px 0; }

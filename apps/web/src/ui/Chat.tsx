@@ -6,7 +6,8 @@ import { set, useStore } from '../game/store.ts';
 import { Send } from './icons.tsx';
 import { glazeVar } from './Players.tsx';
 
-const QUICK = ['Boa!', 'Essa eu sei', 'Quase lá', 'Não faço ideia'];
+/** Curtas de propósito: as quatro cabem numa linha só, sem corte. */
+const QUICK = ['Boa!', 'Eu sei!', 'Quase lá', 'Sei lá'];
 
 export function WordChip({ id }: { id: number }) {
   const word = useStore((s) => s.game?.puzzle.words[id]);
@@ -38,7 +39,6 @@ export function Chat({ autoFocus }: { autoFocus?: boolean }) {
     if (!t.trim()) return;
     stuck.current = true;
     send({ t: 'chat', text: t });
-    setText('');
   };
 
   return (
@@ -65,7 +65,7 @@ export function Chat({ autoFocus }: { autoFocus?: boolean }) {
       <div className="quick" role="group" aria-label="Respostas rápidas">
         {QUICK.map((q) => <button key={q} className="chip" onClick={() => say(q)}>{q}</button>)}
       </div>
-      <form className="say" onSubmit={(e) => { e.preventDefault(); say(text); }}>
+      <form className="say" onSubmit={(e) => { e.preventDefault(); say(text); setText(''); }}>
         <input
           id="chat-input" value={text} onChange={(e) => setText(e.target.value)} maxLength={CHAT_MAX} placeholder="Escreva para a mesa"
           aria-label="Mensagem" autoComplete="off" enterKeyHint="send" autoFocus={autoFocus}
