@@ -94,6 +94,9 @@ Se usa o perfil `https`, inclua `--profile https` nos dois comandos.
 
 ### Deploy automático
 
+O trabalho se junta na `dev`, o branch padrão, que passa pelos testes sem publicar nada. Cada PR entra nela por *squash*,
+e o título do PR vira o do commit. Para publicar, abra um PR da `dev` para a `main`, que só aceita *merge commit*.
+
 Cada mudança na `main` passa pelos testes e vai para <https://ladrilho.genesluna.dev>, pelo
 [workflow](.github/workflows/ci.yml) e pelo [job do Nomad](deploy/nomad.hcl). A versão nova só assume quando
 responde em `/health`; se não responder, a atual continua. A troca encerra as partidas em andamento.
