@@ -21,5 +21,7 @@ describe('banco de palavras', () => {
     expect(problems([e('Gato', 'Bichano'), e('Gato', 'Mia no telhado')])).toHaveLength(0);
     expect(problems([e('Gato', 'Mia no telhado'), e('Gato', 'Mia no telhado')])).toHaveLength(1);
     expect(problems([e('Lua', 'x'.repeat(60))])).toHaveLength(1);
+    expect(problems([e('Fada', 'A do dente paga por unidade')])).toHaveLength(1);
+    expect(problems([e('Fada', 'A (?) do dente paga por unidade')])).toHaveLength(0);
   });
 });

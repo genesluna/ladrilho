@@ -42,7 +42,7 @@ Verificar|Perguntar se construímos certo o produto|2
 Teste|Mostra que há defeito, nunca que não há|2
 Testar|Duvidar com método|2
 Testador|Pede menos um café ao garçom, só para ver|3
-Caso|O de teste tem passos, o de amor tem riscos|2
+Caso|O (?) de teste tem passos, o de amor, riscos|2
 Suíte|Quarto de hotel cheio de testes|1
 Roteiro|Guia passo a passo do teste ou do filme|1
 Passo|Reproduzir o defeito exige descrever cada um|2
@@ -190,7 +190,7 @@ Columbo|Sempre tinha só mais uma pergunta|3
 Scooby|Cão que desmascara o zelador|1
 Detetive|Jogo em que o culpado estava na biblioteca|1
 Mordomo|Suspeito de sempre, e quase nunca foi ele|1
-Crime|O perfeito não deixa log|1
+Crime|O (?) perfeito não deixa log|1
 Cena|Do crime ou da peça, não se mexe nela|1
 Álibi|Estava em outro lugar, em latim|1
 Motivo|Holmes o procura, a revisão também|2
@@ -205,14 +205,14 @@ Perícia|Exame técnico depois do estrago|1
 Legista|Médico cujos pacientes não reclamam|1
 DNA|Testemunha em dupla hélice (sigla)|1
 Digital|Impressão que fica no copo|1
-Impressão|A digital identifica, a primeira engana|2
+Impressão|A (?) digital identifica, a primeira engana|2
 Pegada|Marca de sapato ou de carbono|1
 Sangue|O luminol o faz brilhar|1
 Luminol|Faz brilhar no escuro o que foi limpo|2
 Arma|Do crime, some sempre no rio|1
 Fato|Aquilo contra o que não há argumento|1
 Relato|Versão de quem viu o defeito|2
-Versão|A do suspeito muda, a do software também|2
+Versão|A (?) do suspeito muda, a do software também|2
 Oitiva|Sessão de ouvir testemunhas|2
 Testemunha|Viu tudo, lembra pela metade|1
 Depor|Contar ao juiz, ou derrubar o rei|1
@@ -229,7 +229,7 @@ Mistério|Enredo de Christie ou defeito intermitente|2
 Enigma|Esfinge propõe, Édipo resolve|1
 Esfinge|Decifra-me ou te devoro|1
 Édipo|Investigou o crime e descobriu ser o culpado|2
-Pergunta|O bom testador faz a que ninguém quis fazer|2
+Pergunta|O bom testador faz a que ninguém fez|2
 Investigar|Puxar o fio até achar a ponta|1
 Deduzir|Ir da regra ao caso, à moda de Holmes|2
 Induzir|Ir de muitos casos à regra|2
@@ -245,7 +245,7 @@ Silogismo|Prova que Sócrates é mortal|2
 Sócrates|Mortal, conforme todo livro de lógica|2
 Mortal|O que Sócrates é, por silogismo|2
 Axioma|Verdade que dispensa prova|2
-Teorema|O de Fermat esperou 358 anos por prova|2
+Teorema|O (?) de Fermat esperou 358 anos por prova|2
 Fermat|Disse ter a prova, mas faltou margem|3
 Lema|Pequeno teorema ou frase de bandeira|2
 Falácia|Argumento que engana com elegância|2
@@ -277,19 +277,19 @@ Flecha|Zenão a deixou parada no ar|2
 Russell|Perguntou quem barbeia o barbeiro|3
 Barbeiro|Paradoxo de Russell com espuma e navalha|2
 Teseu|Dono do navio de peças todas trocadas|2
-Navio|O de Teseu trocou todas as tábuas|2
+Navio|O (?) de Teseu trocou todas as tábuas|2
 Gödel|Provou que nem tudo se prova|3
 Hempel|Viu nos corvos pretos um paradoxo|3
 Corvo|Preto, confirma a hipótese de Hempel|2
-Cisne|O negro derruba a certeza|2
+Cisne|O (?) negro derruba a certeza|2
 Popper|Ciência é o que se pode refutar|3
 Refutar|O que um só cisne negro consegue|2
 Hume|Desconfiou da indução|3
 Pirro|Cético grego, ou rei de vitória cara|3
 Cético|Só acredita rodando na máquina dele|2
 Ockham|Frade franciscano da navalha|3
-Navalha|A de Ockham corta hipóteses de sobra|2
-Gato|O de Schrödinger passa e falha ao mesmo tempo|2
+Navalha|A (?) de Ockham corta hipóteses de sobra|2
+Gato|O (?) de Schrödinger passa e falha de uma vez|2
 Monty|Apresentador das três portas do paradoxo|3
 Bode|Está atrás de duas das três portas|3
 Teste cego|Provador não sabe o que bebe|1
@@ -303,13 +303,13 @@ Média|O rio tem meio metro de fundo, segundo ela|2
 Mediana|Valor do meio da fila|2
 Moda|O valor mais repetido e a roupa também|1
 Desvio|Afastamento da média ou da estrada|1
-Curva|A normal tem forma de sino|1
+Curva|A (?) normal tem forma de sino|1
 Sino|Forma da distribuição normal|2
 Gauss|Dono da curva em forma de sino|3
 Outlier|Ponto fora da curva, em inglês|3
 Quartil|Cada corte dos dados em quatro partes iguais|2
-Percentil|O 95 é o preferido da latência|3
-Taxa|A de falha é medida, a de juro é cobrada|1
+Percentil|O (?) 95 é o preferido da latência|3
+Taxa|A (?) de falha é medida, a de juro é cobrada|1
 Razão|Resultado de divisão, ou o que o cliente tem|2
 Total|Soma que fecha a planilha|1
 Risco|Probabilidade vezes impacto|2
@@ -332,7 +332,7 @@ Mitigar|Tornar o risco suportável|2
 Contingência|Plano para quando o plano falha|2
 Murphy|Se algo pode dar errado, é dele a lei|2
 Torrada|Cai com a manteiga para baixo|1
-Queijo|O suíço de Reason explica acidentes|3
+Queijo|O (?) suíço de Reason explica acidentes|3
 Buraco|Do queijo suíço ou da cobertura|1
 Reason|James do queijo suíço dos acidentes|3
 Titanic|Dispensou botes por excesso de confiança|1
@@ -383,7 +383,7 @@ Rigoroso|Inverno ou auditor|2
 Calibrar|Encher o pneu ou acertar o instrumento|1
 Aferir|O que se faz com a pressão e a balança|2
 Gabarito|Tem as respostas certas da prova|1
-Nota|A do app cai uma estrela por bug|2
+Nota|A (?) do app cai uma estrela por bug|2
 Estrela|Uma só, na avaliação do cliente furioso|1
 Padrão|O ouro já foi um|2
 Ouro|Padrão dos resultados de referência|2
@@ -397,10 +397,10 @@ Rejeitar|Verbo do transplante e do revisor severo|2
 Conferir|Olhar de novo, por via das dúvidas|1
 Checar|Bolton o separa de testar|3
 Revisar|Ler atrás do que os outros não viram|2
-Revisão|A do carro vence por quilometragem|1
+Revisão|A (?) do carro vence por quilometragem|1
 Rever|Olhar de novo, até de trás para a frente|1
-Olhar|O primeiro, sem vício, vale ouro|2
-Olho|O clínico enxerga o defeito de longe|2
+Olhar|O primeiro (?), sem vício, vale ouro|2
+Olho|O (?) clínico enxerga o defeito de longe|2
 Clínico|Olho de quem acha defeito sem procurar|2
 Notar|Dar-se conta do detalhe|1
 Achar|Verbo do detetive sortudo e do palpiteiro|2
@@ -488,7 +488,7 @@ Poka-yoke|Dispositivo japonês à prova de distração|3
 Sigma|Seis dela dão quase zero defeito|2
 Lean|Magro, em inglês, e sem desperdício|2
 PDCA|Planeje, faça, confira, aja (sigla)|3
-Ciclo|O de Deming tem quatro letras|2
+Ciclo|O (?) de Deming tem quatro letras|2
 Norma|Diz como deve ser, em papel timbrado|1
 ISO|Normas que vêm de Genebra (sigla)|2
 IEEE|Engenheiros que publicam normas (sigla)|3
@@ -610,7 +610,7 @@ Cão|Fareja a mala no aeroporto|1
 Toupeira|Espiã infiltrada que mal enxerga|2
 Agulha|Some no palheiro|1
 Palheiro|Log de produção à procura da agulha|1
-Pente|O fino não deixa passar nada|1
+Pente|O (?) fino não deixa passar nada|1
 Peneira|Tapar o sol com ela não funciona|1
 Funil|Muitos chamados entram, poucos saem|1
 Filtro|Separa o ruído do sinal, ou coa o café|1
@@ -675,7 +675,7 @@ Perfeito|Pretérito já concluído, ou sem defeito|1
 Ideal|Mundo onde há tempo para testar|2
 Vacina|Teste em três fases antes do braço|1
 Febre|O termômetro acusa, não causa|1
-Exame|O de sangue pede jejum|1
+Exame|O (?) de sangue pede jejum|1
 Dose|Diferença entre remédio e veneno|1
 Cura|O paliativo não é|2
 Paliativo|Alivia o sintoma e poupa a causa|1
@@ -793,14 +793,14 @@ Sabotar|Quebrar de propósito, sem ser testador|1
 Colisão|Ensaio em que o boneco leva a pior|1
 Queda|Teste que o celular faz sozinho|2
 Impermeável|Celular que passou no teste do balde|1
-Elo|O mais fraco decide a força da corrente|1
+Elo|O (?) mais fraco decide a força da corrente|1
 Corrente|Tão forte quanto seu elo mais fraco|1
 Corda|Arrebenta do lado mais fraco|1
 Nó|Górdio, Alexandre resolveu na espada|2
 Górdio|Nó que Alexandre cortou|2
 Lego|Pecinha que acha o pé descalço no escuro|1
 Legível|Teste que se entende sem o autor|2
-Nome|O bom, no teste, já conta o que falhou|2
+Nome|O bom (?), no teste, já conta o que falhou|2
 Título|Resume o defeito em uma linha|2
 Descrição|"Não funciona" não é uma|2
 Anexo|Print que o relator esqueceu|2
@@ -822,7 +822,7 @@ Chute|Palpite na prova ou bola no gol|1
 Intuição|Experiência que não sabe se explicar|1
 Consenso|Todos concordam, e ninguém testou|1
 Unânime|Toda assim é burra, para Nelson Rodrigues|2
-Senso|O comum é o menos comum deles|1
+Senso|O (?) comum é o menos comum deles|1
 Anzol|Prende o peixe e o clique|1
 Ágil|Time que entrega em pouco tempo|1
 Contagem|Regressiva antes do foguete|1
@@ -844,7 +844,7 @@ Coagir|Arrancar confissão que não vale como prova|2
 Cobrir|O que a suíte tenta fazer com o código|2
 Coleta|Etapa da perícia com luvas e saquinho|1
 Decair|Perder força, como o átomo instável|2
-Degrau|O último, no escuro, engana o pé|1
+Degrau|O último (?), no escuro, engana o pé|1
 Deriva|Perda de rumo do barco e do sensor|2
 Difuso|Sintoma sem endereço certo|2
 Duro|Disco que estala antes de morrer|2
@@ -853,7 +853,7 @@ Evitar|Melhor que corrigir, e ninguém agradece|2
 Faceta|Um dos lados do diamante ou do caso|1
 Farpa|Defeito da madeira que o dedo localiza|1
 Fator|Humano, no relatório do acidente|2
-Feixe|O do Therac saía forte demais|3
+Feixe|O (?) do Therac saía forte demais|3
 Frouxo|Parafuso que a vibração vai cuspir|1
 Furado|Plano, pneu ou cano|1
 Gêmeo|Volta do espaço mais novo que o irmão|2
@@ -865,7 +865,7 @@ Limpo|Código, no título de Robert Martin|3
 Longo|Teste que acaba depois do café|1
 Lotado|Disco que derruba o servidor sem avisar|2
 Macete|Técnica que ninguém documentou|1
-Míssil|O de cruzeiro não leva turista|2
+Míssil|O (?) de cruzeiro não leva turista|2
 Nítido|Retrato em que dá para ler a placa|1
 Noção|Quem perde a do perigo aperta o botão|1
 Óbito|Evento que o legista atesta|1
@@ -885,7 +885,7 @@ Ruir|Verbo do castelo de cartas|1
 Saída|Depende da entrada, se houver determinismo|2
 Sucata|Destino do lote reprovado|1
 Sumiço|Truque do coelho e da meia na máquina|1
-Termo|O de uso, todos aceitam sem ler|1
+Termo|O (?) de uso, todos aceitam sem ler|1
 Tique|Do relógio ou do nervoso|2
 Tombo|Teste de gravidade não planejado|1
 Tonto|Como sai quem testa a montanha-russa|1
@@ -915,12 +915,12 @@ Braess|Paradoxo da rua nova que piora o trânsito|3
 Asno|Indeciso entre dois fenos, morre de fome|3
 Randi|Mágico que desmascarava paranormais|3
 Sagan|Guardava um dragão invisível na garagem|3
-Bule|O de Russell orbita o Sol sem testemunhas|3
+Bule|O (?) de Russell orbita o Sol sem testemunhas|3
 Forer|Efeito do horóscopo que serve a todos|3
 Geller|Uri das colheres tortas|3
 Sully|Comandante que pousou o avião num rio|2
 Hudson|Rio que serviu de pista em 2009|2
-Apollo|A 13 voltou com fita adesiva e sangue-frio|2
+Apollo|A (?) 13 voltou com fita adesiva e sangue-frio|2
 Allure|Encanto, em inglês, que gera relatórios|3
 Tosca|Ópera de Puccini que automatiza testes|3
 Nessus|Nome de centauro, varre vulnerabilidades|3
@@ -930,8 +930,8 @@ Alerta|Toca de madrugada, e era só o disco|2
 Ajuda|Menu que se abre quando tudo falhou|1
 Atrito|Gasta a sola, o pneu e a equipe|1
 Avesso|Lado em que a costura confessa|2
-Botão|O vermelho pede para ser apertado|1
-Casca|A de banana testa o equilíbrio|1
+Botão|O (?) vermelho pede para ser apertado|1
+Casca|A (?) de banana testa o equilíbrio|1
 Chave|No molho, a certa é sempre a última|2
 Cópia|Tem tudo do quadro, menos o preço|1
 Crer|Dispensar a evidência|2
@@ -946,14 +946,14 @@ Fiasco|Demo diante da diretoria|1
 Fluxo|Caminho que o usuário abandona no meio|2
 Fonte|Cite a sua, pede o cético|1
 Fuga|De gás ou de presos, faltou vigilância|1
-Gota|A d'água faz transbordar|1
+Gota|A (?) d'água faz transbordar|1
 Grão|Tire um do monte, e nasce o paradoxo|3
 Ileso|Como sai o dublê, na teoria|1
 Janela|Quadrada no avião, concentra tensão|3
 Juízo|Falta a quem testa em produção|1
 Livre|Queda que mede a gravidade|2
 Lixo|Entra um, sai outro, diz o estatístico|2
-Malha|A fina pega o contribuinte distraído|1
+Malha|A (?) fina pega o contribuinte distraído|1
 Miopia|Defeito que a lente corrige|1
 Mito|Crença que não passou no teste|1
 Molde|Um defeito nele vira mil peças ruins|2
@@ -970,7 +970,7 @@ Ralo|Por onde some o anel|1
 Rótulo|Conta o que há dentro, em letra miúda|1
 Senha|O usuário erra três antes da certa|1
 Sensor|No banheiro, apaga a luz com você dentro|1
-Sonda|A de Marte se perdeu por troca de unidades|2
+Sonda|A (?) de Marte se perdeu por troca de unidades|2
 Sutil|Defeito que só o terceiro revisor vê|2
 Teia|Armadilha para insetos, com dona no centro|1
 Tosco|Protótipo que já responde à pergunta|2

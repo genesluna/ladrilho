@@ -93,7 +93,7 @@ Mangue|Lama que virou beat no Recife|1
 Cariri|Região cearense de reisados e romeiros|2
 Recôncavo|Berço baiano do samba de roda|1
 Lagoa|Cartão-postal do Rio com pista de corrida|1
-Pedra|A da Gávea olha para o mar|1
+Pedra|A (?) da Gávea olha para o mar|1
 Piracema|Subida dos peixes que fecha a pesca|1
 Seca|Estação de Graciliano|2
 Garoa|Chuva fina que apelidou São Paulo|1
@@ -163,13 +163,13 @@ Orlando|Silva, cantor das multidões|2
 Dolores|Duran da noite do meu bem|2
 Maysa|Cantora do mundo que caiu|2
 Ary|Barroso da "Aquarela"|1
-Aquarela|A do Brasil é de Ary Barroso|1
+Aquarela|A (?) do Brasil é de Ary Barroso|1
 Donga|Registrou "Pelo Telefone" em 1916|2
 Chiquinha|Gonzaga que pediu "Ô Abre Alas"|1
 Nazareth|Ernesto do "Odeon" e do "Brejeiro"|2
 Villa|Lobos das "Bachianas"|1
 Bachianas|Villa-Lobos no espírito de um alemão|2
-Trenzinho|O do Caipira apita nas Bachianas|2
+Trenzinho|O (?) do Caipira apita nas Bachianas|2
 Guarani|Ópera de Carlos Gomes e time de Campinas|1
 João|Gilberto do banquinho e do violão|1
 Bossa|Era nova em 1958|1
@@ -190,7 +190,7 @@ Cururu|Sapo da cantiga ou dança do Pantanal|2
 Fandango|Dança caiçara de tamanco|2
 Jongo|Dança de roda ancestral do samba|2
 Lundu|Dança de origem africana, avó do maxixe|2
-Moda|A de viola se canta em dupla|1
+Moda|A (?) de viola se canta em dupla|1
 Toada|Canção dos bois de Parintins|2
 Repente|Verso feito na hora|1
 Embolada|Cantoria de língua enrolada|2
@@ -328,7 +328,7 @@ Betinho|Sociólogo da campanha contra a fome|1
 Chagas|Carlos que descreveu doença, vetor e parasita|1
 Butantan|Instituto paulistano de cobras e vacinas|1
 Fiocruz|Castelo mourisco da ciência carioca|1
-Semana|A de 22 durou três noites|1
+Semana|A (?) de 22 durou três noites|1
 Selton|Mello do "Palhaço"|1
 Fernanda|Montenegro de "Central do Brasil"|1
 Central|Estação do filme de Walter Salles|1
@@ -376,7 +376,7 @@ Arruda|Raminho atrás da orelha|1
 Olho-gordo|Inveja com excesso de peso|1
 Quebranto|Mal que a benzedeira tira|2
 Benzedeira|Reza com galho de planta na mão|1
-Fitinha|A do Bonfim pede três nós|1
+Fitinha|A (?) do Bonfim pede três nós|1
 Bonfim|Igreja baiana lavada em janeiro|1
 Ex-voto|Perna de cera na sala dos milagres|2
 Promessa|Dívida com santo|1
@@ -714,14 +714,14 @@ Ioiô|Vai e volta preso ao dedo|1
 Jeri|Vila cearense de dunas, para os íntimos|1
 Jipe|Leva turista para sacolejar nas dunas|1
 Osga|Lagartixa, no Norte|3
-Papo|O reto dispensa rodeios|1
+Papo|O (?) reto dispensa rodeios|1
 Peji|Altar do candomblé|3
 Pila|Um real, para o gaúcho|1
 Pito|Cachimbo caipira ou bronca|2
 Pitu|Camarão de rio em rótulo de cachaça|2
 Psiu|Pede silêncio ou chama a atenção|1
 Putz|Reação ao lembrar do ferro ligado|1
-Reza|A braba espanta até assombração|2
+Reza|A (?) braba espanta até assombração|2
 Rifa|Vende muitos números para um só ganhar|1
 Susi|Boneca da Estrela, rival da Barbie|2
 Tarô|Cartas que leem você|1
@@ -740,13 +740,13 @@ Miss|Faixa, coroa e sonho de paz mundial|1
 Neca|Nada, de pitibiriba|2
 Peba|Tatu, ou coisa ordinária no Nordeste|3
 Pife|Baralho de trincas e sequências|2
-Rabo|O de galo é drinque de balcão|1
+Rabo|O (?) de galo é drinque de balcão|1
 Rebu|Confusão que já foi título de novela|2
 Vick|Pote azul que a mãe esfrega no peito|1
 Vina|Salsicha do cachorro-quente curitibano|2
 Vôte|Espanto de mato-grossense|3
 Chão|Cama da visita que não avisou|2
-Tapa|O no visual não dói|1
+Tapa|O (?) no visual não dói|1
 Puba|Massa de mandioca fermentada para bolo|2
 Beata|Primeira a chegar à missa|1
 Bebum|Sai do bar trançando as pernas|1
@@ -779,7 +779,7 @@ Peraí|Um minutinho, dito às pressas|1
 Porre|Rende amnésia e dor de cabeça|1
 Posto|O Nove é ponto de encontro em Ipanema|2
 Quina|Quase uma sena|2
-Raspa|A do tacho é o último filho|2
+Raspa|A (?) do tacho é o último filho|2
 Sarro|Quem zomba tira|1
 Sogra|A língua dela apita na festa infantil|2
 Sussa|Tranquilo, para o paulistano|2
@@ -825,7 +825,7 @@ Phebo|Sabonete escuro nascido em Belém|2
 Pitiú|Cheiro forte de peixe, em Belém|3
 Rouge|Blush da vovó e grupo do "Ragatanga"|1
 Sueca|Baralho em dupla ou loira nórdica|2
-Surra|A de beijos não dói|1
+Surra|A (?) de beijos não dói|1
 Tchan|Grupo baiano que mandava segurar e amarrar|1
 Timbu|Gambá, para o pernambucano|3
 Tiziu|Passarinho preto que canta aos pulinhos|2
@@ -846,7 +846,7 @@ Bibelô|Enfeite em que a visita esbarra|1
 Bodega|Venda nordestina que anota o fiado|2
 Boiúna|Serpente dos rios da Amazônia|3
 Bolado|Grilado, no Rio|1
-Boneca|A de milho é brinquedo da roça|1
+Boneca|A (?) de milho é brinquedo da roça|1
 Botija|O flagrado estava com a boca nela|1
 Bróder|Amigo do surfista, com sotaque inglês|1
 Bronco|Papel de Ronald Golias ou sujeito rude|2
@@ -857,7 +857,7 @@ Cancão|De Fogo, malandro do cordel|3
 Caraca|Espanto carioca de três sílabas|1
 Cigana|Lê a mão na praça|1
 Cirilo|Suspirava por Maria Joaquina|2
-Colcha|A de retalhos junta pedaços|1
+Colcha|A (?) de retalhos junta pedaços|1
 Damião|Parceiro de Cosme nos doces de setembro|1
 Dindim|Grana, ou geladinho no Nordeste|2
 Divino|Festa da pomba e do imperador menino|2
@@ -901,7 +901,7 @@ Plumas|Vão com os paetês na fantasia de luxo|1
 Podrão|Sanduíche de rua que salva a madrugada|1
 Pôquer|Carteado de quem sabe fazer cara de nada|1
 Rolimã|Faz o carrinho descer a ladeira|1
-Sacola|A de plástico guarda outras na cozinha|1
+Sacola|A (?) de plástico guarda outras na cozinha|1
 Sapoti|Fruta que apelidou Ângela Maria|2
 Tareco|Biscoitinho pernambucano, par da mariola|3
 Tender|Presunto natalino cravejado|1
@@ -921,7 +921,7 @@ Bitoca|Beijinho que mal encosta|1
 Bituca|Sobra do cigarro ou apelido de Milton|2
 Bolovo|Salgado de carne com gema no miolo|2
 Brotas|Cidade paulista do rafting|2
-Bumbum|O do sortudo nasceu virado para a Lua|1
+Bumbum|O (?) do sortudo nasceu virado para a Lua|1
 Cafifa|Pipa, em Niterói|3
 Cafona|Como o pinguim em cima da geladeira|2
 Capeta|Menino que não para quieto|1

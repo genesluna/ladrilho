@@ -92,7 +92,7 @@ Neuro|Prefixo dos assuntos nervosos|1
 Axônio|Cabo de saída do neurônio|2
 Glia|Células que dão suporte aos neurônios|3
 Nervo|Fio que leva a dor até o cérebro|1
-Tendão|O de Aquiles era fatal|1
+Tendão|O (?) de Aquiles era fatal|1
 Vírus|Só se reproduz na casa dos outros|1
 Fungo|Reino do cogumelo e da frieira|1
 Ameba|Muda de forma para andar|2
@@ -237,7 +237,7 @@ Melanina|Pigmento que protege do sol|1
 Derme|Camada da pele onde a tatuagem fica|2
 Epiderme|Camada externa que se renova todo mês|1
 Tecido|Reunião de células, ou peça do alfaiate|1
-Músculo|O cardíaco nunca tira férias|1
+Músculo|O (?) cardíaco nunca tira férias|1
 Coração|Bomba de quatro câmaras|1
 Umbigo|Cicatriz que todo mundo tem|1
 Átomo|Indivisível, até Rutherford dividir|2
@@ -735,7 +735,7 @@ Método|Francis Bacon e Descartes tinham o seu|2
 Empírico|Conhecimento que vem da observação|2
 Dedução|Do geral ao particular, à moda de Holmes|2
 Indução|Do particular ao geral|2
-Navalha|A de Ockham corta explicações demais|2
+Navalha|A (?) de Ockham corta explicações demais|2
 Ockham|Guilherme que preferia o mais simples|3
 Popper|Ciência tem de poder ser refutada|3
 Kuhn|Trocou o paradigma da ciência|3
@@ -821,7 +821,7 @@ Rubéola|Doença perigosa na gravidez|2
 Varíola|Única doença humana já erradicada|1
 Pólio|Zé Gotinha veio acabar com ela|1
 Coronavírus|Tem espinhos em forma de halo solar|1
-Pandemia|A de 1918 ficou conhecida como espanhola|1
+Pandemia|A (?) de 1918 ficou conhecida como espanhola|1
 Epidemia|Surto que saiu do controle|1
 Surto|Aumento súbito de casos|1
 Contágio|Passa de um para outro, até bocejo|1
@@ -874,7 +874,7 @@ Canino|Dente de vampiro|1
 Incisivo|Dente da frente, ou argumento afiado|1
 Sinovial|Líquido que lubrifica juntas|3
 Menisco|Amortecedor do joelho do jogador|2
-Ligamento|O cruzado é o terror dos atletas|1
+Ligamento|O (?) cruzado é o terror dos atletas|1
 Menarca|Primeira menstruação|2
 Menopausa|Fim dos ciclos férteis|1
 Andropausa|Queda hormonal masculina|2
@@ -998,7 +998,7 @@ Espirro|Reflexo que ganha votos de saúde|1
 Soluço|Diafragma em descompasso|1
 Bócio|Papo que o sal iodado evitou|2
 Catapora|Varicela, para a mãe da gente|1
-Dieta|A cetogênica nasceu contra a epilepsia|2
+Dieta|A (?) cetogênica nasceu contra a epilepsia|2
 Gordura|Rende nove calorias por grama|1
 Caloria|Aquece um grama de água em um grau|1
 Vitamina|Do A ao K, com lacunas|1

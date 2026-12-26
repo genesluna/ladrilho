@@ -11,6 +11,14 @@ export type Fx =
   | { t: 'hint'; cell: number }
   | { t: 'help'; cells: number[]; color: number }
   | { t: 'nudge'; cell: number }
+  /** Alguém brincou com uma peça fora da partida. */
+  | { t: 'touch'; cell: number; note: number }
+  /** Peças que pousaram juntas na chegada do tabuleiro. */
+  | { t: 'land'; count: number; note: number }
+  /** Um segredo da tela inicial: o nome do jogo tocado em ordem ou, em grande, todas as letras. */
+  | { t: 'party'; big: boolean }
+  /** O navegador liberou o som depois de o tabuleiro ter chegado mudo. */
+  | { t: 'wake' }
   | { t: 'finish' }
   /** A página fechou e a próxima está a caminho. */
   | { t: 'page' }
@@ -28,3 +36,5 @@ export function onFx(l: (fx: Fx) => void): () => void {
 
 /** Intervalo entre letras na onda de uma palavra resolvida; som e imagem usam o mesmo. */
 export const WAVE = 0.07;
+/** Duração da festa grande da tela inicial, em segundos. */
+export const PARTY = 8.6;

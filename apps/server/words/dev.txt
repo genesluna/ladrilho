@@ -225,7 +225,7 @@ Del|Apaga no Python e no teclado|2
 New|Chama o construtor ao trabalho|2
 Eval|Executa texto, e é um perigo|3
 Rede|Pega peixe e pacote|1
-Porta|A 80 fica aberta para a web|2
+Porta|A (?) 80 fica aberta para a web|2
 Ponte|Une dois segmentos de rede, ou dois bairros|1
 Roteador|Decide o caminho e pisca no canto da sala|1
 Modem|Cantava ao se conectar nos anos 90|1
@@ -272,7 +272,7 @@ Máscara|Define a sub-rede e esconde a senha|2
 Rota|Caminho do pacote ou da API|1
 Salto|Cada parada que o traceroute revela|2
 Eco|Resposta que o ping espera|1
-Cabo|O de rede é azul e está sempre com mau contato|1
+Cabo|O (?) de rede é azul e tem mau contato|1
 Fibra|Luz que leva internet|1
 Coaxial|Cabo que a rede dividia com a TV|2
 Antena|Orelha do roteador|1
@@ -384,14 +384,14 @@ Seed|Semente que popula o banco de teste|3
 Semente|Ela torna previsível o aleatório|2
 Dump|Despejo do banco inteiro num arquivo|3
 Backup|Só se prova que existe na hora de restaurar|1
-Cópia|A de segurança ninguém testou|1
+Cópia|A (?) de segurança ninguém testou|1
 Restaurar|O teste que todo backup merece|2
 Réplica|Banco gêmeo que só responde leituras|2
 Shard|Caco em que o banco grande foi quebrado|3
 Partição|Fatia do disco, ou da tabela|2
 Consulta|Médica ou em SQL, pode demorar|1
 Query|Pergunta que o banco leva a sério|3
-Dado|O pessoal tem lei, o de jogo tem seis faces|1
+Dado|O (?) pessoal tem lei, o de jogo, seis faces|1
 Metadado|Informação sobre a informação|2
 Lago|Onde se jogam dados crus à espera de uso|3
 ETL|Extrai, transforma e carrega (sigla)|3
@@ -470,7 +470,7 @@ Espaço|Quatro deles valem um tab, dizem|1
 Enter|Tecla de quem tem certeza|1
 Escape|Tecla de quem fugiu do modo de inserção|2
 Tecla|Leva a culpa pelo erro de digitação|1
-Teclado|O mecânico acorda a casa inteira|1
+Teclado|O (?) mecânico acorda a casa inteira|1
 Mouse|Rato que Engelbart apresentou em 1968|1
 Rato|O que os portugueses arrastam na mesa|1
 Driver|Motorista da impressora|2
@@ -537,7 +537,7 @@ DDoS|Multidão que derruba o site (sigla)|3
 XSS|Script que entrou pelo comentário (sigla)|3
 CSRF|Falsifica pedidos em seu nome (sigla)|3
 SSRF|Faz o servidor pedir o que não devia (sigla)|3
-Injeção|A de SQL dispensa seringa|2
+Injeção|A (?) de SQL dispensa seringa|2
 Aspas|Esquecidas, abrem a porta ao SQL alheio|2
 Sanitizar|Limpar a entrada do usuário|3
 Bobby|Menino das tabelas apagadas, no xkcd|3
@@ -609,7 +609,7 @@ Octocat|Gato com tentáculos do GitHub|3
 Gitlab|Raposa que hospeda repositórios|3
 Subversion|Versionava com um servidor só|3
 Mercurial|Rival do git, de humor instável|3
-Versão|A 2.0 promete tudo|1
+Versão|A (?) 2.0 promete tudo|1
 Semver|Maior, menor e correção|3
 Beta|Versão que o usuário testa de graça|1
 Alfa|Vem antes da beta|1
@@ -705,7 +705,7 @@ Nginx|Servidor russo que se lê "engine x"|3
 Apache|Povo indígena que serve páginas|2
 Drupal|Rival belga do WordPress|3
 Wordpress|Sustenta uma boa fatia dos sites|2
-Tema|O escuro é o preferido de quem programa|2
+Tema|O (?) escuro é o preferido de quem programa|2
 Emoji|Carinha que quebra o banco sem utf8mb4|1
 Unicode|Tabela em que cabem todas as escritas|3
 Ascii|Tabela de 128 caracteres que ignora o til|3
@@ -788,7 +788,7 @@ ALU|Faz as contas dentro da CPU (sigla)|3
 Placa|Mãe, de vídeo ou de carro|1
 Chip|Batatinha de silício|1
 Silício|Elemento que dá nome ao vale|1
-Vale|O do Silício fica na Califórnia|1
+Vale|O (?) do Silício fica na Califórnia|1
 Transistor|Aposentou a válvula em 1947|2
 Válvula|Queimava dentro do ENIAC|2
 Relé|Peça onde Hopper achou a mariposa|3
@@ -927,7 +927,7 @@ Público|Aberto a todos, até do outro pacote|1
 Privado|Membro que só a classe enxerga|1
 Escopo|Até onde a variável enxerga|2
 Variável|Muda de valor e costuma se chamar x|1
-Tipo|O estático se confere antes de rodar|2
+Tipo|O (?) estático se confere antes de rodar|2
 Tipagem|Forte, fraca, estática ou de pato|2
 Parâmetro|O que a função espera receber|2
 Argumento|Valor passado à função, ou arma do debate|1
@@ -989,7 +989,7 @@ Cliente|Pede ao servidor e reclama do prazo|1
 Júnior|Pede desculpas ao abrir o PR|2
 Pleno|Entre o júnior e o sênior|1
 Sênior|Apaga mais código do que escreve|2
-Dívida|A técnica também cobra juros|1
+Dívida|A (?) técnica também cobra juros|1
 Prazo|Ontem, segundo o cliente|1
 Remendo|Conserto feito com pressa|1
 Espaguete|Código em que nenhum fio acha o fim|2

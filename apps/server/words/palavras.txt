@@ -304,7 +304,7 @@ Acídia|Preguiça da alma, na lista medieval|3
 Acinte|Provocação de propósito|2
 Acme|Ponto mais alto, e marca do Coiote|2
 Acólito|Ajudante de padre, ou seguidor|2
-Acuidade|O oculista mede a visual|2
+Acuidade|O oculista mede a (?) visual|2
 Acúleo|Espinho da roseira, para o botânico|3
 Adágio|Ditado popular, ou andamento lento|2
 Adepto|Seguidor de uma ideia|1
@@ -1193,7 +1193,7 @@ Caçoar|Fazer pouco dos outros|2
 Caçula|Último a nascer, primeiro a ser mimado|1
 Cadela|Laika, no espaço|1
 Calado|Pelé, quando poeta, segundo Romário|2
-Canção|A de ninar faz dormir|1
+Canção|A (?) de ninar faz dormir|1
 Canhoto|Como Messi e Maradona|1
 Cantar|Quem o faz, seus males espanta|1
 Canudo|Virou papel para salvar a tartaruga|1
@@ -1216,7 +1216,7 @@ Clamar|Gritar por justiça|2
 Cobiça|Olho grande no que é do vizinho|1
 Cócega|Faz rir sem piada|1
 Cochilo|Sono que não se admite|1
-Colcha|A de retalhos conta uma história|2
+Colcha|A (?) de retalhos conta uma história|2
 Colchão|Cofre de quem desconfia do banco|2
 Coldre|Casa do revólver|2
 Colega|Divide a baia e o café|1
@@ -1253,7 +1253,7 @@ Ensino|Básico, médio ou superior|1
 Entrar|Bata antes de fazer isto|1
 Enviar|Apertar o botão e se arrepender|1
 Enxuto|Texto sem gordura|2
-Escolha|A de Sofia foi terrível|2
+Escolha|A (?) de Sofia foi terrível|2
 Escova|Passa pelos dentes três vezes ao dia|1
 Escrita|Invenção dos sumérios|2
 Esguio|Alto e fino, como a girafa|2
@@ -1323,10 +1323,10 @@ Marido|Vadinho, para Dona Flor|2
 Maroto|Como o sorriso de quem aprontou|2
 Matraz|Balão de vidro do químico|3
 Mendigo|Disfarce de Ulisses em Ítaca|3
-Menina|A dos olhos é a preferida|1
+Menina|A (?) dos olhos é a preferida|1
 Menino|O Maluquinho, de Ziraldo|1
 Milênio|Virou em 2001, não em 2000|2
-Minuto|O de silêncio homenageia|1
+Minuto|O (?) de silêncio homenageia|1
 Míssil|Voa com endereço e não volta|2
 Monstro|Frankenstein é o pai, não ele|2
 Morada|Endereço, em Portugal|2
@@ -1335,9 +1335,9 @@ Muleta|Apoio de perna quebrada, ou do toureiro|2
 Neutro|Como o pH 7, ou país sem lado|2
 Nítido|Como a foto em foco|1
 Normal|De perto ninguém é, canta Caetano|2
-Notícia|A ruim chega depressa|1
+Notícia|A (?) ruim chega depressa|1
 Novena|Reza em dias seguidos|2
-Noviça|A rebelde do musical dos Alpes|1
+Noviça|A (?) rebelde do musical dos Alpes|1
 Ocular|Como a testemunha que viu tudo|2
 Oculto|Sujeito que não se mostra na frase|1
 Oitavo|Lugar de agosto no calendário|1
@@ -1345,12 +1345,12 @@ Olaria|Fábrica de tijolos|2
 Oração|Frase com verbo, ou reza|2
 Orador|Cícero, no Senado|2
 Orgulho|Par do preconceito, em Jane Austen|1
-Origem|A das espécies é obra de Darwin|1
+Origem|A (?) das espécies é obra de Darwin|1
 Otário|Vítima do malandro|1
 Ourela|Beirada do tecido|3
 Ousado|Que salta sem rede|2
 Ovação|Aplauso de pé|2
-Paixão|A de Cristo é na sexta|1
+Paixão|A (?) de Cristo é na sexta|1
 Palavra|Peça deste jogo|1
 Paletó|Metade de cima do terno|1
 Patada|Grosseria em forma de resposta|1
@@ -1378,7 +1378,7 @@ Reboco|Esconde o tijolo da parede|2
 Regime|Dieta, ou forma de governo|1
 Render|Dar juros, ou trocar a guarda|2
 Resumo|Livro para véspera de prova|1
-Retiro|O dos Artistas acolhe atores no Rio|3
+Retiro|O (?) dos Artistas acolhe atores no Rio|3
 Riscar|Acender o fósforo|2
 Roncar|Dormir com trilha sonora|1
 Roubar|O que Robin Hood fazia com os ricos|1
@@ -1402,7 +1402,7 @@ Subida|Nela, santo nenhum ajuda|2
 Súbito|De repente|2
 Sucata|Matéria-prima do ferro-velho|1
 Suéter|Presente de tia no inverno|2
-Sumiço|O da meia na máquina é mistério|1
+Sumiço|O (?) da meia na máquina é mistério|1
 Também|Resposta ao eu te amo|1
 Tardar|O que a justiça faz, mas sem falhar|2
 Telhado|Quem tem o de vidro não atira pedra|1

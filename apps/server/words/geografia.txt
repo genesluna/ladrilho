@@ -511,7 +511,7 @@ Ormuz|Estreito por onde passa muito petróleo|2
 Malaca|Estreito asiático ou bengala|3
 Áden|Golfo na saída do Mar Vermelho|3
 Golfo|Baía que cresceu|2
-Baía|A de Fundy tem a maior maré do mundo|2
+Baía|A (?) de Fundy tem a maior maré do mundo|2
 Fiorde|Vale de geleira invadido pelo mar|2
 Ria|Vale de rio afogado pelo mar|3
 Istmo|Fio de terra que segura dois pedaços|2
@@ -519,7 +519,7 @@ Península|Quase ilha|1
 Cabo|Ponta de terra ou o posto antes de sargento|1
 Pontal|Bico de terra avançando na água|2
 Estreito|Aperto entre dois mares|2
-Canal|O do Panamá corta caminho|2
+Canal|O (?) do Panamá corta caminho|2
 Delta|Foz em leque com letra grega|2
 Estuário|Foz larga em que a maré entra|2
 Porto|Fim de viagem do navio|1
@@ -532,7 +532,7 @@ Preamar|Maré no auge|2
 Baixa-mar|Hora boa de catar siri|2
 Ressaca|Mar bravo ou domingo de manhã|1
 Onda|Sobe, quebra e volta|1
-Corrente|A do Golfo aquece a Europa|2
+Corrente|A (?) do Golfo aquece a Europa|2
 Humboldt|Corrente fria que refresca o Peru|2
 Coral|Animal que constrói barreira|1
 Barreira|A Grande de Corais fica na Austrália|2
@@ -613,7 +613,7 @@ Oásis|Parada com água e tâmara|1
 Uádi|Rio seco do deserto|3
 Erg|Mar de areia no Saara|3
 Caverna|Dentro dela há estalactite|1
-Gruta|A de Maquiné encantou Guimarães Rosa|2
+Gruta|A (?) de Maquiné encantou Guimarães Rosa|2
 Dolina|Buraco redondo de terreno calcário|3
 Carste|Relevo de cavernas e sumidouros|3
 Estalactite|Goteja do teto há milênios|2
@@ -639,8 +639,8 @@ Mármore|Calcário que passou por calor e pressão|2
 Xisto|Rocha que se abre em folhas|2
 Argila|Terra que vira tijolo e máscara|2
 Rocha|Assunto do geólogo|1
-Falha|A de San Andreas não tem conserto|2
-Placa|A tectônica anda poucos centímetros por ano|2
+Falha|A (?) de San Andreas não tem conserto|2
+Placa|A (?) tectônica anda centímetros por ano|2
 Tremor|A terra o sente antes da mesa|2
 Sismo|Terremoto, para o jornal português|2
 Terremoto|Treino obrigatório nas escolas japonesas|1
@@ -657,7 +657,7 @@ Terra roxa|Solo vermelho que italiano batizou|2
 Loess|Solo amarelo trazido pelo vento na China|3
 Turfa|Carvão que ainda não chegou lá|3
 Aquífero|O Guarani fica debaixo dos nossos pés|2
-Lençol|O freático não se estende na cama|2
+Lençol|O (?) freático não se estende na cama|2
 Nascente|Berço do rio|1
 Olho-d'água|Onde o rio abre a pálpebra|2
 Afluente|Rio que desiste do nome|2
@@ -668,15 +668,15 @@ Jusante|Para onde o rio vai|2
 Montante|De onde o rio vem, ou quantia|2
 Vazante|Quando o Pantanal seca|2
 Cheia|Metade do ano no Pantanal|2
-Bacia|A do Amazonas não cabe no banheiro|1
-Divisor|O de águas decide o rumo da chuva|2
+Bacia|A (?) do Amazonas não cabe no banheiro|1
+Divisor|O (?) de águas decide o rumo da chuva|2
 Queda|Cascata, ou o que se teme na escada|2
-Salto|O Ángel é o mais alto do mundo|2
+Salto|O (?) Ángel é o mais alto do mundo|2
 Catarata|Vitória, Niágara ou problema de vista|1
 Niágara|Queda que divide EUA e Canadá|1
 Corredeira|Trecho de rio para quem tem capacete|2
 Sete Quedas|Maravilha que o lago de Itaipu cobriu|2
-Lago|O mais fundo é o Baikal|1
+Lago|O (?) mais fundo é o Baikal|1
 Baikal|Lago mais profundo do mundo|2
 Titicaca|Lago mais alto com navio|2
 Ladoga|Lago vizinho de São Petersburgo|3
@@ -713,7 +713,7 @@ Névoa|Visita as serras de manhã|1
 Orvalho|Molha o pasto sem chover|1
 Umidade|Baixa em Brasília em agosto|2
 Estiagem|Seca, em linguagem de meteorologista|2
-Trópico|O de Capricórnio corta São Paulo|2
+Trópico|O (?) de Capricórnio corta São Paulo|2
 Capricórnio|Trópico e signo de dezembro|2
 Câncer|Trópico que cruza o México e o Saara|2
 Polar|Frente que derruba a temperatura|2
@@ -749,7 +749,7 @@ Ptolomeu|Desenhou o mundo sem sair de Alexandria|2
 Cantino|Planisfério de 1502 obtido por espionagem|3
 Portulano|Mapa costeiro dos navegadores medievais|3
 Planisfério|A Terra espichada na parede|2
-Meridiano|O de Greenwich é o zero|2
+Meridiano|O (?) de Greenwich é o zero|2
 Greenwich|Bairro londrino da longitude zero|2
 Paralelo|Linha deitada do globo|2
 Latitude|Distância até a linha do Equador|2
@@ -766,10 +766,10 @@ Oriente|O Médio e o Extremo ficam nele|2
 Ocidente|Lado que se desorienta|2
 Nordeste|Região dos nove estados|2
 Sudeste|Região de quatro estados e muito trânsito|2
-Rosa|A dos ventos não tem espinho|1
+Rosa|A (?) dos ventos não tem espinho|1
 Rumo|Direção, no navio ou na vida|1
 Cota|Número de altura no mapa|2
-Curva|A de nível liga pontos de mesma altura|2
+Curva|A (?) de nível liga pontos de mesma altura|2
 Sextante|Media o Sol do convés|2
 GPS|Recalculando rota (sigla)|1
 Satélite|Fotografa o desmatamento do alto|2
@@ -957,7 +957,7 @@ Megalópole|Metrópoles emendadas|2
 Conurbação|Cidades que cresceram até se encostar|2
 Subúrbio|Onde o trem para|2
 Periferia|Longe do centro, perto do mundo|1
-Êxodo|O rural encheu as cidades|2
+Êxodo|O (?) rural encheu as cidades|2
 Migrante|Muda de lugar levando a mala|1
 Município|São mais de cinco mil no país|1
 Distrito|O Federal não tem prefeito|1
@@ -975,7 +975,7 @@ Dique|Holandês põe o dedo para não vazar|1
 Pólder|Terra que a Holanda tirou do mar|3
 Eclusa|Elevador de navio do Panamá|2
 Moinho|Silhueta holandesa que gira|1
-Rota|A da Seda ligava a China a Roma|2
+Rota|A (?) da Seda ligava a China a Roma|2
 Seda|Rota de Marco Polo|1
 Trilha|Inca, até Machu Picchu|2
 Marco Polo|Veneziano que contou a China|1
@@ -1015,7 +1015,7 @@ Ferro|Minério de Kiruna e de Itabira|1
 Estanho|Metal que a Bolívia exportou|2
 Lítio|Metal dos salares andinos|2
 Níquel|Metal da Nova Caledônia e do troco|2
-Cinturão|O de Fogo contorna o Pacífico|2
+Cinturão|O (?) de Fogo contorna o Pacífico|2
 Azul|Danúbio, para Strauss|1
 Oiapoque|Um extremo da expressão; o outro é o Chuí|1
 Chuí|Arroio do extremo sul|2
@@ -1062,13 +1062,13 @@ Londrina|Homenagem inglesa no norte do Paraná|1
 Cascavel|Cidade paranaense com chocalho|1
 Bonito|Rios cristalinos em Mato Grosso do Sul|1
 Corumbá|Cidade Branca, à beira do Pantanal|2
-Lençóis|Os maranhenses têm dunas e lagoas|1
+Lençóis|Os (?) maranhenses têm dunas e lagoas|1
 Alcântara|Base de foguetes no Maranhão|1
 Petrolina|Polo das uvas no sertão pernambucano|2
 Abrolhos|Berçário baiano das jubartes|1
 Itaparica|Ilha em frente a Salvador|1
 Noronha|Arquipélago dos golfinhos-rotadores|1
-Atol|O das Rocas é o único do Atlântico Sul|1
+Atol|O (?) das Rocas é o único do Atlântico Sul|1
 Ilhabela|Paraíso paulista dos borrachudos|1
 Santarém|Onde o Tapajós encontra o Amazonas|2
 Tefé|Cidade do Médio Solimões|3
@@ -1124,7 +1124,7 @@ Chapada|Diamantina ou dos Veadeiros|1
 Pororoca|Onda que sobe o rio|1
 Dunas|Atração móvel de Genipabu|1
 Falésia|Paredão de Canoa Quebrada|1
-Enseada|A de Botafogo tem o Pão de Açúcar ao fundo|1
+Enseada|A (?) de Botafogo tem o Pão de Açúcar ao fundo|1
 Corcovado|Morro de braços abertos|1
 Dedo de Deus|Pico de Teresópolis que aponta para cima|1
 Minuano|Vento frio do Sul|1

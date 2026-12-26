@@ -45,7 +45,7 @@ Broquéis|Estreia em verso de Cruz e Sousa|3
 Missal|Livro do padre e de Cruz e Sousa|2
 Alphonsus|Guimaraens, o de Ismália|3
 Ismália|Enlouqueceu na torre e quis a lua|2
-Torre|A de marfim abriga poeta alheio ao mundo|1
+Torre|A (?) de marfim abriga poeta alheio ao mundo|1
 Marfim|Material da torre dos poetas distantes|1
 Simbolismo|Escola da névoa, do som e da sinestesia|2
 Romantismo|Escola do amor fatal e da tosse|1
@@ -84,7 +84,7 @@ Casmurro|Apelido que Bento ganhou num trem|1
 Matacavalos|Rua da infância de Bentinho|3
 Seminário|Bentinho entrou por promessa da mãe|1
 Aires|Conselheiro do último romance de Machado|2
-Memorial|O de Aires, ou o do convento|2
+Memorial|O (?) de Aires, ou o do convento|2
 Flora|Indecisa entre os gêmeos Pedro e Paulo|3
 Esaú|Irmão que abre um título de Machado|2
 Jacó|Vem depois de Esaú em Machado|1
@@ -121,7 +121,7 @@ Pirlimpimpim|Pó que transporta a turma do Sítio|1
 João do Rio|Cronista da alma encantadora das ruas|2
 Simões|Lopes Neto dos contos gauchescos|3
 Blau|Vaqueano narrador de Simões Lopes Neto|3
-Salamanca|A do Jarau é lenda gaúcha|3
+Salamanca|A (?) do Jarau é lenda gaúcha|3
 Modernismo|Teve a sua semana em 1922|1
 Pauliceia|Mário de Andrade a viu desvairada|2
 Amar|Verbo intransitivo de Mário de Andrade|1
@@ -136,7 +136,7 @@ Menotti|Del Picchia de Juca Mulato|3
 Gaetaninho|Menino do bonde em Alcântara Machado|3
 Alcântara|Machado de Brás, Bexiga e Barra Funda|3
 Sapo|Coaxou na Semana, por obra de Bandeira|2
-Cinza|A das horas estreou Manuel Bandeira|2
+Cinza|A (?) das horas estreou Manuel Bandeira|2
 Libertinagem|Livro de Bandeira com Pasárgada|2
 Beco|Tudo o que Bandeira via da janela|3
 Irene|Entra no céu sem bater, em Bandeira|2
@@ -197,7 +197,7 @@ Areia|Domínio dos capitães de Jorge Amado|1
 Jubiabá|Pai de santo que intitula Jorge Amado|3
 Balduíno|Herói de Jubiabá|3
 Berro|Quincas o deu ao beber água por engano|2
-Tenda|A dos milagres é de Jorge Amado|1
+Tenda|A (?) dos milagres é de Jorge Amado|1
 Teresa|Batista cansada de guerra|2
 Zélia|Gattai, anarquista graças a Deus|2
 Cacau|Romance de Jorge Amado que dá chocolate|1
@@ -211,10 +211,10 @@ Vento|Par do tempo em Erico Verissimo|1
 Tempo|Perdido em Proust, com vento em Erico|1
 Clarissa|Dalloway, ou menina de Erico|2
 Antares|Cidade dos mortos sem enterro de Erico|2
-Analista|O de Bagé atende com joelhaço|2
+Analista|O (?) de Bagé atende com joelhaço|2
 Joelhaço|Técnica clínica do Analista de Bagé|2
-Encontro|O marcado é de Fernando Sabino|2
-Mentecapto|O grande é de Fernando Sabino|2
+Encontro|O (?) marcado é de Fernando Sabino|2
+Mentecapto|O grande (?) é de Fernando Sabino|2
 Viramundo|Geraldo, o grande mentecapto|3
 Resende|Otto das frases que Nelson citava|3
 Braga|Rubem que escrevia do alto de Ipanema|2
@@ -235,22 +235,22 @@ Dito|Irmão sábio de Miguilim|3
 Manuelzão|Vaqueiro que virou par de Miguilim|2
 Cordisburgo|Terra natal do autor de Sagarana|3
 Estória|Rosa a queria sem H|1
-Margem|A terceira do rio é de Rosa|1
+Margem|A terceira (?) do rio é de Rosa|1
 Canoa|O pai vive nela, no conto de Rosa|1
 Famigerado|Palavra que o jagunço foi perguntar em Rosa|2
 Nhô|Tratamento de Augusto Matraga|2
 Barata|G.H. provou uma, Samsa talvez fosse outra|1
-Laço|Os de Clarice são de família|1
+Laço|De família, une os contos de Clarice|1
 Olímpico|De Jesus, namorado de Macabéa|3
 Glória|Colega que rouba o namorado de Macabéa|3
 Joana|Perto do coração selvagem|3
 Ucrânia|País onde nasceu Clarice|1
 Água|Viva em Clarice, mole no ditado|1
 Galinha|Escapou da panela por um ovo, em Clarice|1
-Felicidade|A de Clarice era clandestina|1
+Felicidade|A (?) de Clarice era clandestina|1
 Hilst|Hilda da obscena senhora D|2
 Telles|Lygia de Ciranda de Pedra|2
-Ciranda|A de pedra é de Lygia Fagundes Telles|2
+Ciranda|A (?) de pedra é de Lygia Fagundes Telles|2
 Trevisan|O Vampiro de Curitiba|2
 Vampiro|Dalton Trevisan fez um em Curitiba|1
 Stanislaw|Ponte Preta carioca ou Lem polonês|3
@@ -265,7 +265,7 @@ Quarup|Romance de Callado no Xingu|2
 Raduan|Nassar de Lavoura Arcaica|3
 Nassar|Trocou os romances pela fazenda|3
 Cólera|Nassar pôs num copo, Gabo no amor|2
-Lavoura|A de Raduan Nassar é arcaica|2
+Lavoura|A (?) de Raduan Nassar é arcaica|2
 Caio|Fernando Abreu|2
 Morango|Mofado em Caio Fernando Abreu|2
 Abreu|Casimiro ou Caio Fernando|2
@@ -281,9 +281,9 @@ Quaderna|Narrador da Pedra do Reino|3
 Porca|Cofre do avarento de Suassuna|2
 Santo|Divide título com a porca em Suassuna|2
 Plínio|Marcos do teatro, Velho da Roma antiga|2
-Vestido|O de noiva é de Nelson Rodrigues|1
+Vestido|O (?) de noiva é de Nelson Rodrigues|1
 Alaíde|Delira em três planos em Nelson|3
-Óbvio|O ululante é de Nelson Rodrigues|1
+Óbvio|O (?) ululante é de Nelson Rodrigues|1
 Suzana|Flag, pseudônimo feminino de Nelson|3
 Hatoum|Autor de Dois Irmãos|2
 Omar|Gêmeo de Yaqub em Milton Hatoum|3
@@ -291,7 +291,7 @@ Dois|Quantos irmãos há em Milton Hatoum|1
 Evaristo|Conceição de Olhos d'Água|2
 Ponciá|Vicêncio, de Conceição Evaristo|3
 Belonísia|Irmã de Bibiana em Torto Arado|3
-Arado|O de Itamar Vieira Junior é torto|1
+Arado|O (?) de Itamar Vieira Junior é torto|1
 Canindé|Favela do diário de Carolina de Jesus|3
 Despejo|Quarto do diário de Carolina de Jesus|1
 Tezza|Cristovão de O Filho Eterno|3
@@ -793,7 +793,7 @@ Fermina|Fez Florentino esperar meio século|3
 Fierro|Martín, gaúcho em verso argentino|3
 Mancha|Terra de fidalgo, num lugar esquecido|2
 Moinho|Gigante, para um certo fidalgo|1
-Elmo|O de Mambrino era bacia de barbeiro|2
+Elmo|O (?) de Mambrino era bacia de barbeiro|2
 Barataria|Ilha que Sancho governou|3
 Alonso|Quijano, nome real do cavaleiro|3
 Lope|De Vega de Fuenteovejuna|3
@@ -923,8 +923,8 @@ Anti-herói|Macunaíma ou Leonardo, por função|2
 Pseudônimo|Voltaire ou George Orwell|1
 Heterônimo|Nome falso com biografia e mapa astral|2
 Anônimo|Autor de Lazarilho de Tormes|2
-Fluxo|O da consciência corre em Joyce|2
-Foco|O narrativo pode ser em primeira pessoa|1
+Fluxo|O (?) da consciência corre em Joyce|2
+Foco|O (?) narrativo pode ser em primeira pessoa|1
 Digressão|Hábito de Brás Cubas e de Sterne|2
 Desfecho|Dostoiévski o escrevia sob dívida|2
 Suspense|Poe o servia em conta-gotas|1
@@ -981,7 +981,7 @@ Tomo|Cada parte física de uma obra longa|1
 Volume|Livro, ou botão do rádio|1
 Brochura|Livro de capa mole|2
 Tiragem|Quantos saíram da gráfica|1
-Edição|A primeira vale mais no sebo|1
+Edição|A primeira (?) vale mais no sebo|1
 Prelo|No, prestes a sair|2
 Prensa|Gutenberg adaptou a do vinho|1
 Gutenberg|Imprimiu a Bíblia de 42 linhas|1
@@ -1035,7 +1035,7 @@ Bloqueio|Mal do escritor diante da página vazia|1
 Censor|Leitor de tesoura na mão|1
 Index|Lista de livros proibidos pela Igreja|2
 Fogueira|Destino de livros em Fahrenheit 451|1
-Direito|O autoral dura setenta anos após a morte|1
+Direito|O (?) autoral dura setenta anos após a morte|1
 Goncourt|Prêmio francês de dez euros e muita glória|3
 Booker|Prêmio britânico de romance|3
 Flip|Festa de Paraty, com tendas|2
@@ -1281,7 +1281,7 @@ Saci|Gorro vermelho e uma perna só|1
 Isaías|Escrivão Caminha de Lima Barreto|3
 Vinicius|Poeta que virou parceiro de Tom|1
 Cabral|João que escreveu a vida severina|1
-Auto|O da Compadecida, por gênero|2
+Auto|O (?) da Compadecida, por gênero|2
 Chicó|Só sabe que foi assim|1
 Andrade|Mário, Oswald e Drummond|1
 Coralina|Poeta da casa velha da ponte|2
@@ -1403,7 +1403,7 @@ Basílio|Primo sedutor de Eça|1
 Amaro|Padre do crime de Eça|2
 Saramago|Nobel que economizava pontos|1
 Blimunda|Vê por dentro no Memorial do Convento|3
-Convento|O de Mafra tem um memorial de Saramago|2
+Convento|O (?) de Mafra tem um memorial de Saramago|2
 Florbela|Espanca dos sonetos portugueses|2
 Bocage|Poeta português de fama picante|2
 Mia|Couto de Terra Sonâmbula|2

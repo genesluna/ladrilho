@@ -65,6 +65,7 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
   const busy = conn === 'connecting';
   const table = useInvitation(invited);
   const closed = table === null;
+  const ready = code.length === 4;
 
   const go = (target?: string) => {
     if (!name.trim()) {
@@ -84,11 +85,15 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
   return (
     <section className="panel side-panel home">
       <header className="panel-head">
-        {invited ? <Invite code={invited} table={table} /> : <h1>Ladrilho <small>Palavras cruzadas a muitas mãos</small></h1>}
+        {invited ? <Invite code={invited} table={table} /> : <h1 className="brand">Ladrilho <small>Palavras cruzadas a muitas mãos</small></h1>}
         <RankingButton />
         <AudioControl />
       </header>
-      <form onSubmit={(e) => { e.preventDefault(); go(closed || !code ? undefined : code); }}>
+      <form
+        onSubmit={(e) => { e.preventDefault(); go(closed || !code ? undefined : code); }}
+        // Com dois campos e nenhum botão de envio, o navegador ignora o Enter.
+        onKeyDown={(e) => { if (e.key === 'Enter' && (e.target as HTMLElement).tagName === 'INPUT') { e.preventDefault(); e.currentTarget.requestSubmit(); } }}
+      >
         <div className="you">
         <LookButton look={look} pick={setLook} />
         <label className="field">
@@ -110,14 +115,14 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
           </>
         ) : (
           <>
-            <button type="button" className="btn primary big" disabled={busy} onClick={() => go()}>{busy ? 'Entrando…' : 'Abrir uma mesa'}</button>
+            <button type="button" className={`btn big ${ready ? 'quiet' : 'primary'}`} disabled={busy} onClick={() => go()}>{busy && !ready ? 'Abrindo…' : 'Abrir uma mesa'}</button>
             <div className="join">
               <label className="field">
-                Tem um código?
+                Recebeu um código?
                 <input id="code" className="code-input" value={code} placeholder="ABCD" autoComplete="off" autoCapitalize="characters" spellCheck={false}
                   onChange={(e) => { setCode(e.target.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4)); setMissing(null); }} aria-invalid={missing === 'code'} aria-describedby="code-err" />
               </label>
-              <button type="button" className="btn quiet" disabled={busy} onClick={() => go(code)}>Entrar</button>
+              <button type="button" className={`btn ${ready ? 'primary' : 'quiet'}`} disabled={busy} onClick={() => go(code)}>{busy && ready ? 'Entrando…' : 'Entrar'}</button>
             </div>
             {missing === 'code' && <small id="code-err" className="err">O código tem quatro letras.</small>}
           </>

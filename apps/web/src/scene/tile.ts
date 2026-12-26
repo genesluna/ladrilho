@@ -71,7 +71,12 @@ export function tileMaterial(glyphs: THREE.Texture) {
         body = mix(body, paint, ink * top);
         diffuseColor.rgb = body;`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
-        roughnessFactor = mix(roughnessFactor, .92, rough);`);
+        roughnessFactor = mix(roughnessFactor, .92, rough);
+        // Tinta fosca: o reflexo da janela fica no esmalte e não apaga a letra.
+        roughnessFactor = mix(roughnessFactor, .95, ink * top);`)
+      // O sol brilha inteiro na quina; no topo, um pouco só, para não lavar a cor.
+      .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
+        reflectedLight.directSpecular *= mix(1., .28, top);`);
   };
   return m;
 }

@@ -1,4 +1,4 @@
-import { onFx, WAVE } from './fx.ts';
+import { emit, onFx, WAVE, type Fx } from './fx.ts';
 
 /**
  * Efeitos sintetizados na hora: cerâmica, madeira e uma marimba. Sem arquivos para
@@ -16,11 +16,23 @@ let master: GainNode;
 let room: GainNode;
 let hiss: AudioBuffer;
 
-function boot(): AudioContext | null {
-  if (ctx) return ctx;
-  // Navegadores só liberam áudio depois do primeiro gesto.
-  if (!navigator.userActivation?.hasBeenActive && navigator.userActivation) return null;
+/** Instante, no relógio do áudio, em que ele voltou a correr; `null` enquanto dorme. */
+let since: number | null = null;
+/** A chegada das peças já foi ouvida, ou já foi repetida com som. */
+let heard = false;
+let queue: { play: () => void; at: number }[] = [];
+/** O começo do que toca com a placa ainda acordando se perde. */
+const WARM = 0.04;
+/** Som mais atrasado que isto já não combina com o que se vê. */
+const STALE = 500;
+
+/** Monta tudo ao abrir a página: no primeiro toque só falta o navegador liberar. */
+function build() {
   ctx = new AudioContext({ latencyHint: 'interactive' });
+  ctx.onstatechange = () => {
+    since = ctx!.state === 'running' ? ctx!.currentTime : null;
+    flush();
+  };
   if (device) void (ctx as Routable).setSinkId?.(device).catch(() => {});
   const limiter = ctx.createDynamicsCompressor();
   limiter.threshold.value = -10;
@@ -46,8 +58,48 @@ function boot(): AudioContext | null {
   room = ctx.createGain();
   room.gain.value = 0.16;
   room.connect(verb).connect(warm).connect(master);
-  return ctx;
+
+  // Um sopro inaudível: com silêncio absoluto o navegador e os fones sem fio desligam a
+  // saída, e o próximo som chegaria cortado.
+  const breath = ctx.createBufferSource();
+  const faint = ctx.createGain();
+  breath.buffer = hiss;
+  breath.loop = true;
+  faint.gain.value = 0.00002;
+  breath.connect(faint).connect(ctx.destination);
+  breath.start();
 }
+
+const awake = () => since !== null && ctx!.currentTime - since > WARM;
+
+/** Toca agora ou, se a placa ainda está acordando, assim que ela puder. */
+function cue(play: () => void) {
+  if (awake()) return play();
+  queue.push({ play, at: performance.now() });
+  flush();
+}
+
+let waiting = 0;
+function flush() {
+  queue = queue.filter((q) => performance.now() - q.at < STALE);
+  if (since === null) return;
+  if (!awake()) {
+    clearTimeout(waiting);
+    waiting = window.setTimeout(flush, 8);
+    return;
+  }
+  const ready = queue;
+  queue = [];
+  ready.forEach((q) => q.play());
+  if (!heard) {
+    heard = true;
+    emit({ t: 'wake' });
+  }
+}
+
+const resume = () => {
+  if (ctx && ctx.state !== 'running') void ctx.resume().catch(() => {});
+};
 
 const level = () => (prefs.muted ? 0 : prefs.volume ** 1.6);
 
@@ -58,7 +110,7 @@ export const sound = {
   set(next: Partial<typeof prefs>) {
     prefs = { ...prefs, ...next };
     localStorage.setItem(KEY, JSON.stringify(prefs));
-    if (boot()) master.gain.setTargetAtTime(level(), ctx!.currentTime, 0.02);
+    master.gain.setTargetAtTime(level(), ctx!.currentTime, 0.02);
     watchers.forEach((w) => w());
   },
   watch(w: () => void) {
@@ -71,10 +123,17 @@ export const sound = {
     void (ctx as Routable | null)?.setSinkId?.(id).catch(() => {});
   },
   sample() {
-    tile(0, 1);
+    cue(() => tile(0, 1));
   },
   press() {
-    if (boot()) knock(0, 0.12, 520);
+    cue(() => knock(0, 0.12, 520));
+  },
+  /** Uma nota para cada cor da mesa. */
+  color(i: number) {
+    cue(() => {
+      marimba(0, note(i + 3), 0.3, 0.7);
+      tile(0, 0.2);
+    });
   },
 };
 
@@ -118,7 +177,6 @@ function noise(at: number, freq: number, q: number, dur: number, gain: number, t
 
 /** Azulejo assentando na madeira: estalo vítreo, corpo cerâmico e o baque do tabuleiro. */
 function tile(delay: number, gain: number) {
-  if (!boot()) return;
   const t = ctx!.currentTime + delay;
   const g = out(gain);
   const p = vary(1);
@@ -134,7 +192,6 @@ function tile(delay: number, gain: number) {
 
 /** Risco rápido de grafite na peça crua. */
 function pencil(delay: number, gain: number) {
-  if (!boot()) return;
   const t = ctx!.currentTime + delay;
   const g = out(gain, 0);
   noise(t, vary(3000, 0.2), 1.1, 0.05, 0.5, g);
@@ -163,8 +220,9 @@ function marimba(delay: number, freq: number, gain: number, dur = 0.7) {
 const SCALE = [0, 2, 4, 7, 9];
 const note = (step: number, root = 261.63) => root * 2 ** ((SCALE[((step % 5) + 5) % 5] + 12 * Math.floor(step / 5)) / 12);
 
-onFx((fx) => {
-  if (!boot()) return;
+build();
+
+function perform(fx: Fx) {
   switch (fx.t) {
     case 'place':
       pencil(0, fx.mine ? 0.34 : 0.12);
@@ -176,6 +234,14 @@ onFx((fx) => {
     }
     case 'nudge':
       return tile(0, 0.16);
+    case 'touch':
+      marimba(0, note(fx.note), 0.34, 0.9);
+      return tile(0, 0.42);
+    case 'land':
+      heard = true;
+      // Peças de verdade nunca batem no mesmo instante; mais de três viram chiado.
+      for (let k = 0; k < Math.min(3, fx.count); k++) tile(k * 0.013 + Math.random() * 0.012, 0.3 - k * 0.07);
+      return marimba(0, note(Math.min(fx.note, 14)), 0.13, 0.6);
     case 'solve': {
       const gain = fx.mine ? 0.42 : 0.28;
       // Na varredura, uma nota por palavra: as ondas inteiras se atropelariam.
@@ -233,6 +299,23 @@ onFx((fx) => {
       noise(t + 0.2, 3100, 0.7, 0.2, 0.5, out(0.24), 'highpass');
       return knock(2.55, 0.4, 130);
     }
+    case 'party': {
+      if (!fx.big) {
+        for (let k = 0; k < 8; k++) marimba(0.3 + k * 0.11, note(k + 3), 0.32, 0.9);
+        return [5, 7, 9, 12].forEach((n) => marimba(1.35, note(n), 0.24, 1.6));
+      }
+      // Uma modinha de quarenta colcheias: melodia, baixo e palmas na madeira.
+      const step = 0.2;
+      const tune = '5.75 8.7. 5.78 a... a.98 7.8. 7535 7... 8.9a c.a.'.replace(/ /g, '');
+      for (let k = 0; k < 40; k++) {
+        const t = 0.35 + k * step;
+        const n = parseInt(tune[k], 36);
+        if (n) marimba(t, note(n), 0.32, 0.7);
+        if (k % 4 === 0) marimba(t, note([0, 3, 1, 2, 0][Math.floor(k / 4) % 5], 130.81), 0.34, 0.8);
+        if (k % 4 === 2) knock(t, 0.16, 420);
+      }
+      return [5, 7, 9, 12].forEach((n) => marimba(0.35 + 40 * step, note(n), 0.26, 2.2));
+    }
     case 'finish': {
       const start = 1.1;
       [0, 2, 4, 5, 7, 9, 10, 12, 14, 15].forEach((n, k) => marimba(start + k * 0.09, note(n), 0.34, 1.2));
@@ -240,9 +323,13 @@ onFx((fx) => {
       return;
     }
   }
-});
+}
 
+onFx((fx) => fx.t !== 'wake' && fx.t !== 'step' && cue(() => perform(fx)));
+
+// O dedo só conta como gesto ao levantar; o mouse, ao apertar. Vale o que vier primeiro.
+for (const e of ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click']) window.addEventListener(e, resume, { capture: true, passive: true });
+// Onde o navegador já confia no site, o som vale desde a chegada das peças.
+resume();
 // O navegador pode suspender o áudio ao trocar de aba.
-document.addEventListener('visibilitychange', () => {
-  if (!document.hidden && ctx?.state === 'suspended') void ctx.resume();
-});
+document.addEventListener('visibilitychange', () => !document.hidden && resume());

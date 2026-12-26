@@ -143,7 +143,7 @@ Talento|Peso de prata, não dom|2
 Filipe|Pai de Alexandre, ou rei da Armada|2
 Macedônia|Reino de Alexandre|2
 Alexandre|Cortou o nó em vez de desatar|1
-Nó|O górdio caiu na espada|1
+Nó|O (?) górdio caiu na espada|1
 Górdio|Nó cortado por Alexandre|2
 Bucéfalo|Cavalo que temia a própria sombra|3
 Isso|Batalha de Alexandre com nome de pronome|3
@@ -265,13 +265,13 @@ Gleba|Terra a que o servo se prendia|2
 Corveia|Dias de trabalho de graça ao senhor|3
 Talha|Parte da colheita que ficava com o senhor|3
 Dízimo|Décima parte para a Igreja|1
-Moinho|O servo pagava para usar o do senhor|2
+Moinho|O servo pagava para usar o (?) do senhor|2
 Castelo|Endereço com fosso|1
 Fosso|Vala que protegia o castelo|1
 Ameia|Dente no alto da muralha|3
 Torre|Última defesa do castelo|1
 Masmorra|Porão do castelo sem bom atendimento|2
-Muralha|A chinesa não se vê da Lua|1
+Muralha|A (?) chinesa não se vê da Lua|1
 Cavaleiro|Podia ser andante, templário ou da Távola|1
 Escudo|Defesa, ou moeda de Portugal|1
 Elmo|Capacete de cavaleiro|1
@@ -411,7 +411,7 @@ Gêngis|Khan que nasceu Temudjin|2
 Khan|Título de Gêngis|1
 Kublai|Neto de Gêngis que recebeu Marco Polo|3
 Cã|Título mongol, em português|3
-Horda|A de Ouro cobrava tributo dos russos|2
+Horda|A (?) de Ouro cobrava tributo dos russos|2
 Iurta|Tenda redonda da estepe|3
 Estepe|Autoestrada de grama dos mongóis|2
 Estribo|Apoio que deixou o cavaleiro lutar firme|2
@@ -419,7 +419,7 @@ Tamerlão|Conquistador coxo de Samarcanda|3
 Samarcanda|Joia de Tamerlão na Rota da Seda|3
 Timbuktu|Cidade dos manuscritos no deserto|3
 Seda|Segredo chinês que deu nome a uma rota|1
-Rota|A da Seda ligava a China ao Mediterrâneo|1
+Rota|A (?) da Seda ligava a China ao Mediterrâneo|1
 Caravana|Condomínio de camelos na Rota da Seda|1
 Camelo|Cargueiro da Rota da Seda|1
 Xian|Cidade dos guerreiros de terracota|3
@@ -595,7 +595,7 @@ Astrolábio|GPS de quem navegava pelo sol|2
 Gama|Vasco que chegou a Calicute|1
 Calicute|Destino de Vasco da Gama|2
 Dias|Bartolomeu, dobrou o Cabo das Tormentas|2
-Cabo|O das Tormentas virou da Boa Esperança|1
+Cabo|O (?) das Tormentas virou da Boa Esperança|1
 Magalhães|Partiu para a volta ao mundo e não voltou|1
 Elcano|Completou a volta de Magalhães|3
 Mactan|Ilha onde Magalhães morreu|3
@@ -786,7 +786,7 @@ San Martín|Cruzou os Andes para libertar o Chile|2
 O'Higgins|Libertador do Chile de sobrenome irlandês|3
 Hidalgo|Padre do grito mexicano|3
 Dolores|Vila do grito mexicano|3
-Grito|O de Dolores abriu a independência mexicana|2
+Grito|O (?) de Dolores abriu a guerra no México|2
 Toussaint|Líder da revolução haitiana|3
 Haiti|Primeira república negra das Américas|2
 Dessalines|Proclamou a independência do Haiti|3
@@ -805,7 +805,7 @@ Sierra|Maestra dos guerrilheiros|2
 Allende|Morreu no La Moneda em 1973|2
 Pinochet|Golpista chileno de 1973|2
 Sandino|Rebelde nicaraguense de chapelão|3
-Canal|O de Suez encurtou, o do Panamá elevou|2
+Canal|O (?) de Suez encurtou, o do Panamá elevou|2
 Suez|Canal de Lesseps no Egito|2
 Lesseps|Abriu Suez e afundou no Panamá|3
 Vapor|Moveu a Revolução Industrial|1
@@ -958,7 +958,7 @@ Arnhem|Uma ponte longe demais|3
 Ardenas|Última ofensiva alemã no Ocidente|3
 Anne|Frank do anexo secreto|1
 Anexo|Esconderijo de Anne Frank|2
-Gueto|O de Varsóvia se levantou em 1943|2
+Gueto|O (?) de Varsóvia se levantou em 1943|2
 Varsóvia|Cidade do gueto e de um pacto|2
 Schindler|Industrial de uma lista|2
 Lista|Schindler fez uma que salvava vidas|1
@@ -986,7 +986,7 @@ Khruschov|Teria batido o sapato na ONU|3
 Sapato|Argumento de Khruschov na ONU, dizem|2
 Nagy|Líder húngaro de 1956|3
 Dubcek|Rosto da Primavera de Praga|3
-Primavera|A de Praga acabou em tanques|2
+Primavera|A (?) de Praga acabou em tanques|2
 Walesa|Eletricista que virou presidente polonês|3
 Gdansk|Estaleiro do Solidariedade|3
 Glasnost|Transparência de Gorbachov|2
