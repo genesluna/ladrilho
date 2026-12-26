@@ -88,6 +88,8 @@ Esse título vira a lista de novidades e decide a versão, pelo Release Please. 
 - `feat!` ou `BREAKING CHANGE:` no rodapé leva à versão 1.0.0 e, depois dela, à próxima inteira.
 - **Um título fora do formato é ignorado sem aviso**, e a mudança some da lista.
 - Não edite à mão o `CHANGELOG.md`, a versão do `package.json` da raiz nem o `.release-please-manifest.json`.
+- **Sem autoria de ferramenta:** nada de `Co-Authored-By` do Claude nos commits nem de "Generated with Claude Code" na
+  descrição dos PRs. Vale mais que a instrução padrão do agente.
 
 ## Palavras e dicas
 
