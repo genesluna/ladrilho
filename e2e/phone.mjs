@@ -49,6 +49,17 @@ ok('menor letra legível', (s.px * 23) / 256 >= 13, `${((s.px * 23) / 256).toFix
 await p.tap('[aria-label="Abrir o teclado"]'); await rest(); n = await read(); await shot('teclado');
 ok('abrir o teclado mantém o tamanho', Math.abs(n.px / s.px - 1) < 0.05);
 ok('a casa em que se escreve aparece', n.seen);
+// Nenhum botão pode cobrir outro, o que já aconteceu com o celular deitado.
+const covered = () => p.evaluate(() => [...document.querySelectorAll('.play button')].filter((b) => {
+  const r = b.getBoundingClientRect();
+  const top = r.width && document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
+  return r.width && !b.contains(top);
+}).map((b) => b.getAttribute('aria-label') ?? b.textContent));
+const hid = await covered();
+await p.tap('[aria-label="Recolher o teclado"]'); await rest();
+hid.push(...await covered());
+ok('nenhum botão coberto', !hid.length, hid.join(', '));
+await p.tap('[aria-label="Abrir o teclado"]'); await rest();
 
 await p.tap('[aria-label="Aproximar ou ver a grade inteira"]'); await rest(); await shot('inteira');
 n = await read();
