@@ -1,6 +1,6 @@
 # Guia para agentes de código
 
-Ladrilho é um jogo cooperativo de cruzadas diretas, com voz e chat. Monorepo pnpm 9, Node 22.12 ou mais
+Ladrilho é um jogo cooperativo de cruzadas diretas, com voz e chat. Monorepo pnpm 9, Node 26.13 ou mais
 novo, TypeScript. Para instalar, rodar e publicar, veja o [README](README.md).
 
 ## Regras de jogo inquebráveis

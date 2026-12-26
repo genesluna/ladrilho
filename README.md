@@ -10,9 +10,10 @@ mundo escreve a lápis na mesma grade, e ninguém sabe se acertou até a mesa pe
 
 ## Desenvolvimento
 
-Precisa de Node 22.12 ou mais novo. O pnpm vem pelo corepack.
+Precisa de Node 26.13 ou mais novo. O pnpm vem pelo corepack, que o Node não traz mais.
 
 ```sh
+npm install -g corepack
 corepack enable
 pnpm install
 pnpm dev
