@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import type { Fx } from '../game/fx.ts';
 import { emit, PARTY, WAVE } from '../game/fx.ts';
 import { clueAtlas, HAND } from './textures.ts';
-import { BOARD_H, boardGeometry, CLUE_H, clueGeometry, clueMaterial, FLOOR, glaze, TILE_H, tileGeometry, wellGeometry } from './tile.ts';
+import { BOARD_H, boardGeometry, CLUE_H, clueGeometry, clueMaterial, deck, FLOOR, glaze, TILE_H, tileGeometry, wellGeometry } from './tile.ts';
 import { calm } from './view.ts';
 
 export interface BoardCell {
@@ -142,6 +142,9 @@ export class BoardModel {
     const wg = wellGeometry.clone();
     wg.setAttribute('aFace', (this.wellFace = attr()));
     wg.setAttribute('aGlow', (this.wellGlow = attr()));
+    wg.setAttribute('aLetter', this.face);
+    wg.setAttribute('aGlaze', this.glazeAttr);
+    wg.setAttribute('aPen', this.penAttr);
     this.wells = new THREE.InstancedMesh(wg, mats.well, n);
     this.wells.receiveShadow = true;
     this.wells.frustumCulled = false;
@@ -350,6 +353,10 @@ export class BoardModel {
       if (p.ring >= 0) landed.set(p.ring, (landed.get(p.ring) ?? 0) + 1);
       p.ring = -1;
     };
+    // Na revista a folha é rasa e as dicas descem até ela.
+    this.board.scale.y = deck.h / BOARD_H;
+    this.board.castShadow = this.tiles.visible = !deck.paper.value;
+    if (this.clues) this.clues.mesh.position.y = deck.paper.value ? deck.h - BOARD_H - 0.042 : 0;
     const { m } = this;
     const ease = 1 - Math.exp(-dt * 16);
     for (const p of this.pieces) {
@@ -358,10 +365,14 @@ export class BoardModel {
       let rx = 0;
       let rz = 0;
       let s = p.shown ? 1 : 0;
+      /** No papel: quanto da letra já foi escrito e quanto ela salta. */
+      let drawn = s;
+      let pop = 0;
       const tick = (t: number, len: number) => (t >= len ? OFF : t + dt);
 
       if (p.drop !== OFF) {
         moving = true;
+        drawn = Math.max(0, p.drop / DROP);
         if (p.drop < 0) s = 0;
         else {
           const u = Math.min(1, p.drop / DROP);
@@ -378,6 +389,7 @@ export class BoardModel {
         const u = Math.min(1, p.leave / LEAVE);
         y += u * 0.7;
         s = 1 - u * u;
+        drawn = 1 - u;
         p.leave = tick(p.leave, LEAVE);
         if (p.leave === OFF) p.shown = false;
       }
@@ -387,6 +399,7 @@ export class BoardModel {
         if (!waiting && !calm.matches) {
           const u = Math.min(1, p.hop / HOP);
           y += Math.sin(Math.PI * u) * 1.05;
+          pop = Math.sin(Math.PI * u) * 0.3;
           rx = -(u * u * (3 - 2 * u)) * Math.PI * 2;
         }
         p.hop = tick(p.hop, HOP);
@@ -407,6 +420,7 @@ export class BoardModel {
           x += Math.sin(u * 26) * 0.06 * (1 - u);
           y += Math.sin(u * Math.PI) * 0.22;
           rz += Math.sin(u * Math.PI * 3) * 0.16 * (1 - u);
+          pop = Math.sin(u * Math.PI * 4) * 0.16 * (1 - u);
         }
         p.shake = tick(p.shake, SHAKE);
       }
@@ -435,8 +449,8 @@ export class BoardModel {
       this.tiles.setMatrixAt(p.k, m.matrix);
 
       // A letra manuscrita vira letra pintada quando o esmalte passa por ela.
-      const hand = p.pen !== null && p.flood < 0.5 ? HAND : 0;
-      this.face.setXYZW(p.k, p.ch ? hand + p.ch.charCodeAt(0) - 65 : p.shown ? this.face.getX(p.k) : -1, 0, p.wrong ? 1 : 0, 0);
+      const hand = deck.paper.value || (p.pen !== null && p.flood < 0.5) ? HAND : 0;
+      this.face.setXYZW(p.k, p.ch ? hand + p.ch.charCodeAt(0) - 65 : p.shown ? this.face.getX(p.k) : -1, Math.min(1, drawn), p.wrong ? 1 : 0, pop);
       const pen = p.pen === null ? null : glaze(p.pen);
       this.penAttr.setXYZW(p.k, pen?.r ?? 0, pen?.g ?? 0, pen?.b ?? 0, pen ? 1 : 0);
       const g = p.color === null ? null : glaze(p.color);
@@ -455,7 +469,7 @@ export class BoardModel {
   }
 
   height(i: number): number {
-    return BOARD_H + (this.cells.get(i)?.glow ?? 0) * 0.02;
+    return deck.h + (this.cells.get(i)?.glow ?? 0) * 0.02;
   }
 
   dispose() {

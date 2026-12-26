@@ -84,6 +84,22 @@ A palavra que vai à mesa perde preferência e a recupera em 30 dias (`TIRED` e 
 retirado do sorteio: sem as curtas, nenhuma grade fecha. Por isso as de até 5 letras aceitam várias dicas, e
 `WordsService.deal` escolhe a menos usada.
 
+## Cenários
+
+A mesa escolhe o cenário na sala de espera; no automático, vence o que tem mais temas marcados (`sceneryOf`). Um
+cenário novo precisa de um item em `SCENERIES`, em `packages/shared`, da aparência em `LOOKS`, em
+`apps/web/src/scene/scenery.ts`, e, no `styles.css`, das cores `--ground` e `--cast` e da amostra `.swatch`. Os objetos
+em volta das grades são opcionais: modelos em `props.tsx` (os da Biblioteca, em `library.tsx`) e lugares em `Decor.tsx`.
+
+- Com `book`, o tabuleiro vira a capa de um livro, em `boardMaterial`, com a lombada em `Decor.tsx`.
+- Com `paper`, vira uma folha impressa (as páginas saem de `newsprint.ts`) e a letra é escrita à mão na casa, em
+  `wellMaterial`: a lápis no palpite e a caneta, com a casa tingida, depois da conferência. O som também muda:
+  `public/sounds/pencil.wav`, recortado em `sound.ts`.
+
+Fora isso, o cenário muda só o que está em volta das peças, nunca reage ao que se escreve na grade e não chega à tela
+inicial, que é sempre a da Madeira sem objetos. Confira com `node scenery.mjs <pasta> <id>`, dentro de `e2e`, que
+fotografa as doze cores no computador e no celular.
+
 ## Vários jogadores na mesma máquina
 
 - **Abas:** abra `http://localhost:5173`, crie a mesa e abra o convite (`?mesa=CÓDIGO`) em outras abas. O

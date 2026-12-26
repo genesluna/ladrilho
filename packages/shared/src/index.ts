@@ -101,6 +101,39 @@ export function themeLabel(ids: readonly ThemeId[]): string {
   return names.length > 2 ? `${names[0]} e mais ${names.length - 1}` : names.join(' e ');
 }
 
+export interface Scenery {
+  id: string;
+  name: string;
+  /** Temas que levam a ele no automático. */
+  themes: readonly ThemeId[];
+}
+/** Cenários da mesa. O primeiro é o padrão: fica com os temas que nenhum outro pediu e com os empates. */
+export const SCENERIES = [
+  { id: 'madeira', name: 'Madeira', themes: [] },
+  { id: 'praia', name: 'Praia', themes: ['geografia', 'natureza'] },
+  { id: 'boteco', name: 'Boteco', themes: ['brasil', 'cozinha', 'esportes'] },
+  { id: 'revista', name: 'Revista', themes: ['palavras'] },
+  { id: 'biblioteca', name: 'Biblioteca', themes: ['filosofia', 'historiabr', 'historia', 'literatura'] },
+] as const satisfies readonly Scenery[];
+export type SceneryId = (typeof SCENERIES)[number]['id'];
+/** A escolha da mesa: um cenário ou deixar que os temas decidam. */
+export type SceneryPick = SceneryId | 'auto';
+
+export function isSceneryPick(v: unknown): v is SceneryPick {
+  return v === 'auto' || SCENERIES.some((s) => s.id === v);
+}
+
+/** No automático vence o cenário com mais temas marcados. */
+export function sceneryOf(pick: SceneryPick, themes: readonly ThemeId[]): SceneryId {
+  return pick === 'auto' ? popular(SCENERIES, themes) : pick;
+}
+
+export function popular<T extends Scenery>(list: readonly T[], themes: readonly ThemeId[]): T['id'] {
+  const votes = list.map((s, i) => themes.filter((t) => (i ? s.themes.includes(t) : !list.some((x) => x.themes.includes(t)))).length);
+  const most = Math.max(...votes);
+  return votes.indexOf(most) === votes.lastIndexOf(most) ? list[votes.indexOf(most)].id : list[0].id;
+}
+
 export interface WordView {
   id: number;
   dir: Dir;
@@ -209,6 +242,7 @@ export interface RoomView {
   themes: ThemeId[];
   pages: PageKind[];
   level: Level;
+  scenery: SceneryPick;
   players: Player[];
   chat: ChatMsg[];
   game: GameView | null;
@@ -228,7 +262,8 @@ export type ClientMsg =
   | { t: 'leave' }
   /** Trocar de bicho ou de cor, fora da partida. */
   | { t: 'look'; color: number; avatar: number }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level }
+  /** Sem `scenery`, o cenário fica como está. */
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick }
   | { t: 'start' }
   | { t: 'lobby' }
   | { t: 'cursor'; cell: number; dir: Dir }
@@ -246,7 +281,7 @@ export type ServerMsg =
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level }
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick }
   | { t: 'dealing'; on: boolean }
   | { t: 'game'; game: GameView }
   /** A página atual fechou: a mesma partida, com a próxima página aberta. */

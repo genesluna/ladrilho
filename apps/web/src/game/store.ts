@@ -3,6 +3,7 @@ import {
   LEVEL_DEFAULT,
   PAGES_DEFAULT,
   plain,
+  sceneryOf,
   wordCells,
   type ChatMsg,
   type Dir,
@@ -13,6 +14,8 @@ import {
   type Player,
   type PuzzleView,
   type RoomView,
+  type SceneryId,
+  type SceneryPick,
   type ServerMsg,
   type ThemeId,
   type Verdict,
@@ -67,6 +70,7 @@ interface State {
   themes: ThemeId[];
   pages: PageKind[];
   level: Level;
+  scenery: SceneryPick;
   dealing: boolean;
   players: Player[];
   chat: ChatMsg[];
@@ -93,6 +97,7 @@ export const useStore = create<State>(() => ({
   themes: ['mistura'],
   pages: PAGES_DEFAULT,
   level: LEVEL_DEFAULT,
+  scenery: 'auto',
   dealing: false,
   players: [],
   chat: [],
@@ -151,6 +156,9 @@ export function activeGrid(s: Pick<State, 'game' | 'sel' | 'reveal'>): number {
   return now ? s.game.puzzle.words[now.word].on : s.sel ? gridOf(s.sel.cell, s.game.puzzle.grids) : 0;
 }
 
+/** Cenário em cena. Fora de uma mesa vale a madeira, a cara do jogo. */
+export const activeScenery = (s: Pick<State, 'code' | 'scenery' | 'themes'>): SceneryId => (s.code ? sceneryOf(s.scenery, s.themes) : 'madeira');
+
 export const player = (id: string | null) => get().players.find((p) => p.id === id);
 
 const localVote = (v: Vote | null) => v && { ids: v.ids, need: v.need, full: v.full, until: Date.now() + v.ms };
@@ -164,7 +172,7 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const same = before.me === you && before.game && game && JSON.stringify(before.game.puzzle.words.map((w) => w.clue)) === JSON.stringify(game.puzzle.words.map((w) => w.clue)) && before.sel && game.cells[before.sel.cell];
   set({
     conn: 'open', error: null, me: you, code: room.code, host: room.host, phase: room.phase,
-    themes: room.themes, pages: room.pages, level: room.level, players: room.players, chat: room.chat, dealing: false,
+    themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, players: room.players, chat: room.chat, dealing: false,
     unread: 0, ice, game: game && same ? { ...game, id: before.game!.id } : game,
     sel: same ? before.sel : game ? firstOpen(game) : null, reveal: null, vote: room.game ? localVote(room.game.vote) : null,
   });
@@ -284,7 +292,7 @@ export function apply(msg: ServerMsg) {
     case 'host':
       return set({ host: msg.id });
     case 'options':
-      return set({ themes: msg.themes, pages: msg.pages, level: msg.level });
+      return set({ themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery });
     case 'dealing':
       return set({ dealing: msg.on });
     case 'game': {

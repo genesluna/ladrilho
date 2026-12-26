@@ -1,12 +1,12 @@
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { useMemo, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef } from 'react';
 import * as THREE from 'three';
 import { Animals } from './Animals.tsx';
 import { Boards } from './Boards.tsx';
 import { Light } from './Light.tsx';
 import { Rig } from './Rig.tsx';
-import { bakeWood } from './textures.ts';
-import { touch } from './view.ts';
+import { useLook, useScenery } from './scenery.ts';
+import { calm, touch } from './view.ts';
 
 export default function Scene({ glaze, avatar }: { glaze: number; avatar: number }) {
   return (
@@ -20,6 +20,7 @@ export default function Scene({ glaze, avatar }: { glaze: number; avatar: number
       role="img"
     >
       <Light />
+      <Backdrop />
       <Table />
       <Boards />
       <Animals glaze={glaze} avatar={avatar} />
@@ -31,17 +32,35 @@ export default function Scene({ glaze, avatar }: { glaze: number; avatar: number
 
 function Table() {
   const gl = useThree((s) => s.gl);
-  const wood = useMemo(() => {
-    const t = bakeWood(gl, { size: 2048, planks: 5, dark: '#7a4a26', mid: '#a8713f', light: '#cf9a5f', seam: 1 });
-    t.repeat.set(9, 9);
-    return t;
-  }, [gl]);
+  const look = useLook();
+  const mat = useRef<THREE.MeshStandardMaterial>(null);
+  useLayoutEffect(() => {
+    const ground = look.ground(gl);
+    ground.texture.repeat.setScalar(look.repeat);
+    Object.assign(mat.current!, { map: ground.texture, bumpMap: ground.texture, bumpScale: look.bump, roughness: look.roughness, needsUpdate: true });
+    return () => ground.dispose();
+  }, [gl, look]);
   return (
     <mesh rotation-x={-Math.PI / 2} receiveShadow>
       <planeGeometry args={[144, 144]} />
-      <meshStandardMaterial map={wood} bumpMap={wood} bumpScale={0.8} roughness={0.62} />
+      <meshStandardMaterial ref={mat} />
     </mesh>
   );
+}
+
+/** O que está fora da cena também muda: as sombras dos painéis e a barra do navegador. Na troca, a mesa reaparece aos poucos. */
+function Backdrop() {
+  const canvas = useThree((s) => s.gl.domElement);
+  const scenery = useScenery();
+  const before = useRef(scenery);
+  useEffect(() => {
+    document.documentElement.dataset.scenery = scenery;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', getComputedStyle(document.body).backgroundColor);
+    if (before.current === scenery) return;
+    before.current = scenery;
+    if (!calm.matches) canvas.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, easing: 'ease-out' });
+  }, [canvas, scenery]);
+  return null;
 }
 
 /** Aparelho sofrendo: baixa a resolução aos poucos, antes de perder fluidez. */

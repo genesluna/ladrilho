@@ -1,16 +1,18 @@
 import { gridOf, wordCells, type GridView } from '@ladrilho/shared';
 import { useFrame, useThree } from '@react-three/fiber';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { openWord, select } from '../game/play.ts';
 import { activeGrid, activeWord, cellsOf, get, player, set, useStore, type Game } from '../game/store.ts';
 import { emit } from '../game/fx.ts';
 import { BoardModel, type BoardSpec } from './BoardModel.ts';
+import { Decor } from './Decor.tsx';
+import { useLook } from './scenery.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
 import { table, type Table } from './table.ts';
-import { bakeWood, glyphAtlas } from './textures.ts';
-import { BOARD_H, glaze, MARGIN, ringGeometry, tileMaterial, wellMaterial } from './tile.ts';
+import { bakeLeather, bakeWood, glyphAtlas } from './textures.ts';
+import { boardMaterial, deck, glaze, MARGIN, ringGeometry, setPaper, tileMaterial, wellMaterial } from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
 function codeBoard(code: string): BoardSpec {
@@ -95,14 +97,26 @@ export function Boards() {
   const gl = useThree((s) => s.gl);
   const mats = useMemo(() => {
     const glyphs = glyphAtlas(gl);
-    const wood = bakeWood(gl, { size: 2048, planks: 1, dark: '#2f1a0f', mid: '#643b20', light: '#8d5a33', seam: 0 });
-    wood.repeat.setScalar(1 / 17);
+    const well = [new THREE.Color(), new THREE.Color()] as const;
     return {
       tile: tileMaterial(glyphs),
-      well: wellMaterial(),
-      board: new THREE.MeshStandardMaterial({ map: wood, bumpMap: wood, bumpScale: 0.6, roughness: 0.52 }),
+      well: wellMaterial(...well, glyphs),
+      board: boardMaterial(),
+      colors: well,
     };
   }, [gl]);
+
+  // Trocar de cenário repinta os mesmos materiais: as grades na mesa não são refeitas.
+  const look = useLook();
+  useLayoutEffect(() => {
+    const wood = (look.book ? bakeLeather : bakeWood)(gl, look.board);
+    wood.texture.repeat.setScalar(1 / 17);
+    setPaper(!!look.paper);
+    deck.book.value = look.book ? 1 : 0;
+    Object.assign(mats.board, { map: wood.texture, bumpMap: look.paper ? null : wood.texture, roughness: look.paper ? 0.95 : look.book ? 0.72 : 0.52, needsUpdate: true });
+    mats.colors.forEach((c, i) => c.copy(look.well[i]));
+    return () => wood.dispose();
+  }, [gl, mats, look]);
 
   const code = useStore((s) => s.code);
   const gameId = useStore((s) => s.game?.id ?? 0);
@@ -241,7 +255,10 @@ export function Boards() {
   return (
     <>
       {slots.map(({ table: t }) => (
-        <primitive key={t.key} object={t.group} />
+        <primitive key={t.key} object={t.group}>
+          {/* A tela inicial fica limpa: os objetos são da mesa de quem joga. */}
+          {t.key !== 'home' && <Decor boards={t.boards.map(({ model, x, z }) => ({ x, z, w: model.spec.w, h: model.spec.h, group: model.group }))} playing={t.key.startsWith('game')} />}
+        </primitive>
       ))}
       <Rings />
     </>
@@ -344,7 +361,7 @@ function Ring({ id }: { id: string }) {
     if (!mesh) return;
     const show = !!spot && Math.abs(table.current!.group.position.x) < 0.5;
     if (show) {
-      const y = BOARD_H + (mine ? 0.012 : 0.004);
+      const y = deck.h + (mine ? 0.012 : 0.004);
       // Perto, desliza; de uma grade para outra, reaparece lá.
       if (!mesh.visible || Math.hypot(spot.x - mesh.position.x, spot.z - mesh.position.z) > 9) mesh.position.set(spot.x, y, spot.z);
       const k = calm.matches ? 1 : 1 - Math.exp(-dt * 22);
@@ -357,7 +374,7 @@ function Ring({ id }: { id: string }) {
     if (label.current) {
       label.current.style.opacity = show ? '1' : '0';
       if (show) {
-        v.set(mesh.position.x, BOARD_H + 0.1, mesh.position.z - 0.56).project(camera);
+        v.set(mesh.position.x, deck.h + 0.1, mesh.position.z - 0.56).project(camera);
         label.current.style.transform = `translate(${((v.x + 1) / 2) * size.width}px, ${((1 - v.y) / 2) * size.height}px) translate(-50%, -100%)`;
       }
     }

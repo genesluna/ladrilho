@@ -13,7 +13,7 @@ const NOISE = /* glsl */ `
     return s;
   }`;
 
-interface Wood {
+export interface Wood {
   size: number;
   planks: number;
   dark: string;
@@ -22,9 +22,9 @@ interface Wood {
   seam: number;
 }
 
-/** Desenha a madeira na placa de vídeo uma única vez, em textura contínua. */
-export function bakeWood(gl: THREE.WebGLRenderer, w: Wood): THREE.Texture {
-  const target = new THREE.WebGLRenderTarget(w.size, w.size, {
+/** Desenha uma textura contínua na placa de vídeo, uma única vez. Quem pede descarta quando não precisar mais. */
+function bake(gl: THREE.WebGLRenderer, size: number, uniforms: Record<string, THREE.IUniform>, fragmentShader: string): THREE.WebGLRenderTarget {
+  const target = new THREE.WebGLRenderTarget(size, size, {
     generateMipmaps: true,
     minFilter: THREE.LinearMipmapLinearFilter,
     magFilter: THREE.LinearFilter,
@@ -35,21 +35,30 @@ export function bakeWood(gl: THREE.WebGLRenderer, w: Wood): THREE.Texture {
     depthBuffer: false,
   });
   const mat = new THREE.ShaderMaterial({
-    uniforms: {
-      planks: { value: w.planks },
-      seam: { value: w.seam },
-      dark: { value: new THREE.Color(w.dark) },
-      mid: { value: new THREE.Color(w.mid) },
-      light: { value: new THREE.Color(w.light) },
-    },
+    uniforms,
     vertexShader: `varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }`,
-    fragmentShader: /* glsl */ `
+    fragmentShader,
+    depthTest: false,
+    depthWrite: false,
+  });
+  draw(gl, mat, target);
+  mat.dispose();
+  return target;
+}
+
+const tones = (t: { dark: string; mid: string; light: string }) => ({
+  dark: { value: new THREE.Color(t.dark) },
+  mid: { value: new THREE.Color(t.mid) },
+  light: { value: new THREE.Color(t.light) },
+});
+
+const WOOD = /* glsl */ `
       varying vec2 vUv; uniform float planks, seam; uniform vec3 dark, mid, light;
       ${NOISE}
-      void main() {
-        float id = floor(vUv.y * planks), fy = fract(vUv.y * planks);
+      vec3 wood(vec2 at) {
+        float id = floor(at.y * planks), fy = fract(at.y * planks);
         float h1 = hash(vec2(id, 3.7)), h2 = hash(vec2(id, 9.1));
-        vec2 uv = vec2(fract(vUv.x + h1), vUv.y);
+        vec2 uv = vec2(fract(at.x + h1), at.y);
         // Veios longos que ondulam em volta de nós.
         float warp = pfbm(vec2(uv.x * 3., uv.y * planks * 2.), vec2(3., planks * 2.));
         float bow = pnoise(vec2(uv.x * 2., uv.y * planks), vec2(2., planks));
@@ -63,14 +72,196 @@ export function bakeWood(gl: THREE.WebGLRenderer, w: Wood): THREE.Texture {
         c *= .86 + .28 * h2;
         float edge = min(fy, 1. - fy) / (planks > 1. ? .012 : 1e-4);
         c *= mix(1., .28, seam * (1. - smoothstep(0., 1., edge)));
+        return c;
+      }`;
+
+export function bakeWood(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarget {
+  return bake(gl, w.size, { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) }, /* glsl */ `
+      ${WOOD}
+      void main() { gl_FragColor = vec4(wood(vUv), 1.); }`);
+}
+
+export interface Sand {
+  size: number;
+  dark: string;
+  mid: string;
+  light: string;
+}
+
+/** Lado, em casas, do pedaço de mesa desenhado antes de repetir. */
+export const PATCH = 24;
+
+/** Para pôr enfeites na mesa, medidos em casas a partir do centro da primeira grade. */
+const DECOR = /* glsl */ `
+      // Ponto da mesa visto a partir de um enfeite, já virado; a textura repete e o enfeite não pode ser cortado.
+      vec2 from(vec2 at, float turn) {
+        vec2 d = (fract(vUv - vec2(at.x, -at.y) / ${PATCH}. + .5) - .5) * ${PATCH}.;
+        return mat2(cos(turn), -sin(turn), sin(turn), cos(turn)) * d;
+      }
+      const vec2 CAST = vec2(.07, -.07);`;
+
+/** Areia seca: ondas do vento, grãos soltos, conchas e estrelas-do-mar. */
+export function bakeSand(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
+  return bake(gl, s.size, tones(s), /* glsl */ `
+      varying vec2 vUv; uniform vec3 dark, mid, light;
+      ${NOISE}
+      float dune(vec2 p) {
+        float warp = pfbm(p * 4., vec2(4.));
+        float wave = .5 + .5 * sin(6.2832 * (p.y * 21. + p.x * 4. + warp * 6.));
+        // As ondas somem em alguns trechos, como areia pisada.
+        float calm = smoothstep(.3, .6, pfbm(p * 3. + 1.7, vec2(3.)));
+        return pow(wave, 1.4) * calm + pfbm(p * 14. + 4.3, vec2(14.)) * 1.3;
+      }
+      ${DECOR}
+      void star(inout vec3 c, vec2 at, float r, float turn, vec3 tint) {
+        for (int k = 0; k < 2; k++) {
+          vec2 d = from(at + (k == 0 ? vec2(CAST.x, -CAST.y) : vec2(0.)), turn);
+          float arm = abs(cos(atan(d.y, d.x) * 2.5));
+          float edge = r * (.36 + .64 * pow(arm, 2.6));
+          float len = length(d);
+          if (k == 0) { c *= 1. - .5 * smoothstep(edge + .06, edge - .06, len); continue; }
+          float dots = smoothstep(.35, .7, pnoise(d * 26. + 50., vec2(400.)));
+          vec3 body = tint * (.72 + .34 * smoothstep(1., .2, len / edge) + .16 * pow(arm, 24.) + .14 * dots);
+          c = mix(c, body, smoothstep(edge, edge - .03, len));
+        }
+      }
+      void fan(inout vec3 c, vec2 at, float r, float turn, vec3 tint) {
+        for (int k = 0; k < 2; k++) {
+          vec2 d = from(at + (k == 0 ? vec2(CAST.x, -CAST.y) * .8 : vec2(0.)), turn) + vec2(0., r * .5);
+          float ang = atan(d.x, d.y);
+          float ribs = cos(ang * 17.);
+          float edge = r * (cos(ang * .72) + .025 * ribs) * smoothstep(1.32, 1.1, abs(ang));
+          float len = length(d);
+          float soft = k == 0 ? .06 : .02;
+          float inside = smoothstep(edge + soft * .5, edge - soft * .5, len);
+          if (k == 0) { c *= 1. - .5 * inside; continue; }
+          vec3 body = tint * (.80 + .16 * ribs * smoothstep(.1, .5, len / r) + .10 * sin(len / r * 22.) - .2 * smoothstep(.35, 0., len / r));
+          c = mix(c, body, inside);
+        }
+      }
+      void main() {
+        // O sol vem de cima e da esquerda da mesa.
+        float e = 1. / 900.;
+        float slope = dune(vUv) - dune(vUv + vec2(-e, e));
+        float tone = pfbm(vUv * 5. + 2.1, vec2(5.));
+        vec3 c = mix(mid, light, smoothstep(.3, .7, tone) * .7);
+        c = mix(c, dark, clamp(slope * 3.4, 0., .6));
+        c = mix(c, light * 1.12, clamp(-slope * 3.4, 0., .7));
+        c *= .90 + .18 * hash(floor(vUv * 2048.) + .5);
+        c = mix(c, dark * .6, smoothstep(.80, .92, pnoise(vUv * 760., vec2(760.))) * .4);
+        // Os de perto do centro aparecem na espera e ficam sob o tabuleiro durante a partida.
+        star(c, vec2(2.9, -2.35), .62, .4, vec3(.74, .22, .09));
+        star(c, vec2(9.6, -3.4), .95, 1.1, vec3(.72, .20, .08));
+        fan(c, vec2(-2.7, -2.1), .5, .5, vec3(.84, .56, .42));
+        fan(c, vec2(-9.3, 3.6), .75, -.6, vec3(.86, .60, .46));
+        fan(c, vec2(-8.2, 4.9), .5, .9, vec3(.88, .76, .62));
+        fan(c, vec2(10.2, 5.8), .6, 2.2, vec3(.84, .54, .44));
         gl_FragColor = vec4(c, 1.);
-      }`,
-    depthTest: false,
-    depthWrite: false,
-  });
-  draw(gl, mat, target);
-  mat.dispose();
-  return target.texture;
+      }`);
+}
+
+/** Mesa de bar: madeira escura e gasta, marcas de copo, tampinhas e amendoim. */
+export function bakeBar(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarget {
+  return bake(gl, w.size, { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) }, /* glsl */ `
+      ${WOOD}
+      ${DECOR}
+      void wet(inout vec3 c, vec2 at, float r, float turn) {
+        vec2 d = from(at, turn);
+        float len = length(d);
+        float ang = atan(d.y, d.x);
+        // O copo não assenta por igual: a marca falha de um lado.
+        float held = smoothstep(-.9, .3, cos(ang)) * (.7 + .3 * pnoise(vec2(ang * 3. + 20., 2.), vec2(400.)));
+        float line = smoothstep(.10, .03, abs(len - r)) * held;
+        float film = smoothstep(r, r - .5, len) * .05;
+        // Na madeira escura a marca fica esbranquiçada.
+        c = mix(c, light * 1.5, line * .34 + film);
+      }
+      void cap(inout vec3 c, vec2 at, float r, float turn, vec3 tint) {
+        for (int k = 0; k < 2; k++) {
+          vec2 d = from(at + (k == 0 ? vec2(CAST.x, -CAST.y) * 1.5 : vec2(0.)), turn);
+          float len = length(d) / r;
+          float teeth = cos(atan(d.y, d.x) * 21.);
+          float edge = 1. + .045 * teeth;
+          if (k == 0) { c *= 1. - .55 * smoothstep(edge + .16, edge - .10, len); continue; }
+          vec2 sun = from(at, 0.) / r;
+          float lit = dot(sun, normalize(vec2(-1., 1.)));
+          // Tampo liso, quina arredondada e a saia de metal pregueada.
+          vec3 metal = vec3(.30, .29, .28) * (.7 + .5 * teeth) * (1. + .5 * lit);
+          vec3 top = tint * (.88 + .22 * lit) + smoothstep(.10, .0, abs(len - .76)) * max(lit, 0.) * .45;
+          top = mix(top, vec3(.80, .74, .62), smoothstep(.03, .0, abs(len - .52) - .03) * .8);
+          vec3 body = mix(top, metal, smoothstep(.80, .86, len));
+          c = mix(c, body, smoothstep(edge, edge - .05, len));
+        }
+      }
+      void nut(inout vec3 c, vec2 at, float r, float turn) {
+        for (int k = 0; k < 2; k++) {
+          vec2 d = from(at + (k == 0 ? vec2(CAST.x, -CAST.y) : vec2(0.)), turn) / r;
+          // Dois gomos com cintura no meio.
+          float body = length(vec2(max(abs(d.x) - .55, 0.), d.y)) - .52 + .10 * smoothstep(.4, 0., abs(d.x));
+          if (k == 0) { c *= 1. - .45 * smoothstep(.16, -.10, body); continue; }
+          float net = pnoise(d * vec2(7., 9.) + 60., vec2(300.));
+          vec3 shell = vec3(.40, .20, .07) * (.72 + .40 * net) * (1.12 - .55 * smoothstep(-.45, 0., body));
+          c = mix(c, shell, smoothstep(.03, -.03, body));
+        }
+      }
+      void main() {
+        vec3 c = wood(vUv * 2.);
+        // Verniz comido pelo uso.
+        float worn = smoothstep(.48, .72, pfbm(vUv * 6. + 2.3, vec2(6.)));
+        c = mix(c, light * (.8 + .4 * pnoise(vUv * vec2(90., 700.), vec2(90., 700.))), worn * .3);
+        // Os de perto do centro aparecem na espera e ficam sob o tabuleiro durante a partida.
+        cap(c, vec2(.9, -3.1), .3, .3, vec3(.36, .02, .015));
+        wet(c, vec2(-8.6, .2), 1.05, 2.4);
+        wet(c, vec2(9.6, 5.9), 1.05, .5);
+        wet(c, vec2(10.4, 6.5), 1.05, 3.6);
+        cap(c, vec2(7.6, 1.5), .5, .9, vec3(.55, .33, .02));
+        cap(c, vec2(-7.4, -1.1), .5, .2, vec3(.36, .02, .015));
+        nut(c, vec2(-7.5, 6.6), .3, .5);
+        nut(c, vec2(-8.4, 7.1), .3, 2.1);
+        nut(c, vec2(7.7, -5.7), .3, 1.2);
+        gl_FragColor = vec4(c, 1.);
+      }`);
+}
+
+/** Escrivaninha: mogno em tábuas largas e polidas, sem fresta. */
+export function bakeDesk(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarget {
+  return bake(gl, w.size, { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) }, /* glsl */ `
+      ${WOOD}
+      void main() { gl_FragColor = vec4(wood(vUv * 2.), 1.); }`);
+}
+
+/** Couro: gomos miúdos e irregulares, gastos nos altos. */
+export function bakeLeather(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
+  return bake(gl, s.size, tones(s), /* glsl */ `
+      varying vec2 vUv; uniform vec3 dark, mid, light;
+      ${NOISE}
+      void main() {
+        const float n = 430.;
+        vec2 p = vUv * n, i = floor(p), f = fract(p);
+        float a = 9., b = 9.;
+        for (int x = -1; x <= 1; x++) for (int y = -1; y <= 1; y++) {
+          vec2 o = vec2(x, y), id = mod(i + o, n);
+          float d = length(o + .15 + .7 * vec2(hash(id), hash(id + 17.3)) - f);
+          if (d < a) { b = a; a = d; } else b = min(b, d);
+        }
+        float bump = smoothstep(.0, .32, b - a);
+        float worn = smoothstep(.45, .75, pfbm(vUv * 7., vec2(7.)));
+        vec3 c = mix(mix(dark, mid, .45), mid, bump * (.75 + .25 * pfbm(vUv * 20., vec2(20.))));
+        gl_FragColor = vec4(mix(c, light, worn * bump * .4), 1.);
+      }`);
+}
+
+/** Fórmica lisa, só com o salpicado miúdo. */
+export function bakeFormica(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
+  return bake(gl, s.size, tones(s), /* glsl */ `
+      varying vec2 vUv; uniform vec3 dark, mid, light;
+      ${NOISE}
+      void main() {
+        vec3 c = mid * (.96 + .08 * pfbm(vUv * 6., vec2(6.)));
+        c = mix(c, dark, smoothstep(.70, .95, pnoise(vUv * 520., vec2(520.))) * .22);
+        c = mix(c, light, smoothstep(.70, .95, pnoise(vUv * 470. + 9., vec2(470.))) * .22);
+        gl_FragColor = vec4(c, 1.);
+      }`);
 }
 
 const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2));
@@ -259,6 +450,68 @@ export function leafMask(): THREE.Texture {
   }
   const tex = new THREE.CanvasTexture(canvas);
   tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  tex.colorSpace = THREE.NoColorSpace;
+  return tex;
+}
+
+/** Copas de coqueiro vistas de cima, uma à esquerda e outra embaixo, à direita: a sombra pega só a beira da grade. */
+export function palmMask(): THREE.Texture {
+  const s = 512;
+  const canvas = document.createElement('canvas');
+  canvas.width = canvas.height = s;
+  const c = canvas.getContext('2d')!;
+  c.fillStyle = '#fff';
+  c.fillRect(0, 0, s, s);
+  c.strokeStyle = '#000';
+  c.lineCap = 'round';
+  let seed = 11;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  for (const [x0, y0] of [[0.743, 0.764], [0.485, 0.17]]) {
+    for (let f = 0; f < 11; f++) {
+      let a = (f / 11) * 6.2832 + rnd() * 0.3;
+      const bend = (rnd() < 0.5 ? -1 : 1) * (0.012 + rnd() * 0.02);
+      const steps = 22 + Math.floor(rnd() * 7);
+      let [x, y] = [x0 * s, y0 * s];
+      for (let k = 0; k < steps; k++) {
+        const u = k / steps;
+        const next = [x + Math.cos(a) * 4.4, y + Math.sin(a) * 4.4];
+        c.lineWidth = 3 - 2 * u;
+        c.beginPath();
+        c.moveTo(x, y);
+        c.lineTo(next[0], next[1]);
+        c.stroke();
+        [x, y] = next;
+        a += bend;
+        // Folíolos separados: juntos, a sombra viraria uma mancha.
+        if (k < 3 || k % 2) continue;
+        const len = 27 * Math.sin(Math.PI * Math.min(1, 0.18 + u * 0.8)) + 4;
+        c.lineWidth = 4;
+        for (const side of [-1, 1]) {
+          const b = a + side * (0.95 - u * 0.4) + (rnd() - 0.5) * 0.12;
+          c.beginPath();
+          c.moveTo(x, y);
+          c.lineTo(x + Math.cos(b) * len, y + Math.sin(b) * len);
+          c.stroke();
+        }
+      }
+    }
+  }
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.NoColorSpace;
+  return tex;
+}
+
+/** Lâmpada pendurada sobre a mesa: a grade no claro e o resto do bar na penumbra. */
+export function lampMask(): THREE.Texture {
+  const s = 256;
+  const canvas = document.createElement('canvas');
+  canvas.width = canvas.height = s;
+  const c = canvas.getContext('2d')!;
+  const glow = c.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+  for (const [at, v] of [[0, 255], [0.42, 250], [0.6, 190], [0.8, 95], [1, 40]]) glow.addColorStop(at, `rgb(${v},${v},${v})`);
+  c.fillStyle = glow;
+  c.fillRect(0, 0, s, s);
+  const tex = new THREE.CanvasTexture(canvas);
   tex.colorSpace = THREE.NoColorSpace;
   return tex;
 }

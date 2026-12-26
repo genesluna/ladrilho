@@ -3,6 +3,7 @@ import {
   ANIMALS,
   CHAT_MAX,
   GLAZES,
+  isSceneryPick,
   MAX_PLAYERS,
   NAME_MAX,
   PAGES,
@@ -23,6 +24,7 @@ import {
   type Phase,
   type Player,
   type RoomView,
+  type SceneryPick,
   type ServerMsg,
   type ThemeId,
   type Verdict,
@@ -101,6 +103,7 @@ export class Room {
   themes: ThemeId[] = ['mistura'];
   pages: PageKind[] = PAGES_DEFAULT;
   level: Level = LEVEL_DEFAULT;
+  scenery: SceneryPick = 'auto';
   private chat: ChatMsg[] = [];
   private chatId = 0;
   private game: Game | null = null;
@@ -208,6 +211,7 @@ export class Room {
       themes: this.themes,
       pages: this.pages,
       level: this.level,
+      scenery: this.scenery,
       players: [...this.players.values()],
       chat: this.chat,
       game: this.gameView(),
@@ -232,7 +236,8 @@ export class Room {
         this.themes = tidyThemes(msg.themes);
         this.pages = [...msg.pages];
         if (LEVELS.some((l) => l.id === msg.level)) this.level = msg.level;
-        return this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level });
+        if (isSceneryPick(msg.scenery)) this.scenery = msg.scenery;
+        return this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level, scenery: this.scenery });
       case 'start':
         if (id === this.host && this.phase !== 'playing') void this.start();
         return;
