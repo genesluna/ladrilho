@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/genesluna/ladrilho/compare/v0.2.0...v0.2.1) (2026-12-26)
+
+
+### chore
+
+* leva o Node 26 e a documentação para a main ([#31](https://github.com/genesluna/ladrilho/issues/31)) ([195bdc6](https://github.com/genesluna/ladrilho/commit/195bdc6c5fc9d2c7df0020654e3e021f49584185))
+
 ## [0.2.0](https://github.com/genesluna/ladrilho/compare/v0.1.0...v0.2.0) (2026-12-26)
 
 
