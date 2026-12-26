@@ -100,6 +100,7 @@ const FINISH = {
   book: { bake: bakeLeather, bumpy: true, roughness: 0.72, metalness: 0 },
   tin: { bake: bakeFormica, bumpy: false, roughness: 0.44, metalness: 0 },
   steel: { bake: bakeSteel, bumpy: false, roughness: 0.5, metalness: 0.35 },
+  marquee: { bake: bakeWood, bumpy: false, roughness: 0.68, metalness: 0 },
 } satisfies Record<Cover, object>;
 
 export function Boards() {
@@ -226,6 +227,7 @@ export function Boards() {
   );
 
   useFrame((_, raw) => {
+    if (!calm.matches) deck.time.value += Math.min(raw, 0.1);
     const dt = Math.min(raw, 0.05);
     clock.current += dt;
     let moving = false;

@@ -35,6 +35,7 @@
 :root[data-scenery='biblioteca'] { --ground: #4a2214; --cast: 24 10 6; }
 :root[data-scenery='atelie'] { --ground: #94785a; --cast: 44 32 20; }
 :root[data-scenery='laboratorio'] { --ground: #25605d; --cast: 4 26 28; }
+:root[data-scenery='palco'] { --ground: #2a1f24; --cast: 8 4 8; }
 * { box-sizing: border-box; margin: 0; }
 html, body, #root { height: 100%; overflow: hidden; overscroll-behavior: none; }
 body { background: var(--ground); -webkit-tap-highlight-color: transparent; }
@@ -237,7 +238,8 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .swatch[data-of='biblioteca'] { --top: #5c2a18; --board: #1f5a3c; }
 .swatch[data-of='atelie'] { --top: #ab8c67; --board: #30343c; }
 .swatch[data-of='laboratorio'] { --top: #2b6c67; --board: #8d979f; }
-.swatch[data-of='auto'] { background: conic-gradient(#d09a5c 0 51deg, #2b5a70 0 103deg, #8a2c42 0 154deg, #e8dfc6 0 206deg, #1f5a3c 0 257deg, #30343c 0 309deg, #2b8a83 0); }
+.swatch[data-of='palco'] { --top: #3a2a30; --board: #6b3490; }
+.swatch[data-of='auto'] { background: conic-gradient(#d09a5c 0 45deg, #2b5a70 0 90deg, #8a2c42 0 135deg, #e8dfc6 0 180deg, #1f5a3c 0 225deg, #30343c 0 270deg, #2b8a83 0 315deg, #6b3490 0); }
 .scenery small { color: var(--ink-2); font-size: 0.88rem; }
 .themes { display: grid; gap: 12px; }
 .themes h3 { margin: 0 0 6px; font: 600 0.84rem 'Figtree Variable'; color: var(--ink-2); }

@@ -260,6 +260,7 @@ const NECK = new THREE.CylinderGeometry(0.1, 0.1, 0.5, 16).rotateX(Math.PI / 2);
 const GRIP = lathe([[0, 0], [0.17, 0.02], [0.2, 0.2], [0.16, 0.9], [0.23, 2], [0.2, 2.25], [0, 2.32]], 28).rotateX(Math.PI / 2);
 const SHELL = new THREE.SphereGeometry(1, 36, 20, 0, Math.PI * 2, 0, Math.PI / 2);
 const DOT = new THREE.CircleGeometry(1, 20);
+const SHADE = new THREE.CircleGeometry(1, 32).rotateX(-Math.PI / 2);
 const LEG = new THREE.CapsuleGeometry(0.022, 0.26, 4, 8).rotateX(Math.PI / 2);
 
 /** Pinta colada na casca: o ponto e a direção para onde a casca aponta ali. */
@@ -276,6 +277,8 @@ export function Lens() {
   const legs = useRef<THREE.Group>(null);
   const clock = useRef(0);
   const gone = useRef(0.6);
+  // As sombras ficam guardadas, e a dela ficaria para trás: leva uma mancha própria.
+  useLayoutEffect(() => walk.current?.traverse((o) => void (o.castShadow = false)), []);
   useFrame((_, dt) => {
     if (calm.matches || !walk.current || !legs.current) return;
     const step = Math.min(dt, 0.1);
@@ -288,6 +291,7 @@ export function Lens() {
   return (
     <>
       <group ref={walk} rotation-y={0.6}>
+        <mesh geometry={SHADE} position={[0.05, 0.015, 0.54]} scale={[0.66, 1, 0.52]}><meshBasicMaterial color="#020c0d" transparent opacity={0.45} depthWrite={false} /></mesh>
         <group position={[0, 0.06, 0.5]}>
           <Part of={SHELL} color="#c01f17" rough={0.16} scale={[0.5, 0.34, 0.42]} />
           <Part of={CUBE} color="#17181a" rough={0.4} scale={[0.92, 0.02, 0.016]} at={[0, 0.332, 0]} />

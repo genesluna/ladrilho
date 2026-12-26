@@ -10,8 +10,8 @@ export const FLOOR = 0.05;
 /** Papel da página, na mesma cor em tudo o que é impresso. */
 export const PAPER = '#e8dfc6';
 /** Altura do que está na mesa: a tábua escavada ou, na revista, uma folha quase sem espessura. */
-export const deck = { h: BOARD_H, paper: { value: 0 }, cover: { value: 0 } };
-const COVERS = ['wood', 'paper', 'book', 'tin', 'steel'] as const;
+export const deck = { h: BOARD_H, paper: { value: 0 }, cover: { value: 0 }, time: { value: 0 } };
+const COVERS = ['wood', 'paper', 'book', 'tin', 'steel', 'marquee'] as const;
 export type Cover = (typeof COVERS)[number];
 export function setCover(cover: Cover) {
   const on = cover === 'paper';
@@ -150,13 +150,40 @@ export function boardMaterial() {
     s.uniforms.uPaper = deck.paper;
     s.uniforms.uSheet = { value: new THREE.Color(PAPER) };
     s.uniforms.uCover = deck.cover;
+    s.uniforms.uTime = deck.time;
     s.vertexShader = s.vertexShader
       .replace('#include <common>', `#include <common>\nattribute vec2 aGrid; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>\nvGrid = aGrid; vAt = position.xz + aGrid * .5; vUp = normal.y; vHigh = position.y;`);
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>\nuniform float uPaper; uniform int uCover; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
+      .replace('#include <common>', `#include <common>\nuniform float uPaper, uTime; uniform int uCover; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
       .replace('#include <color_fragment>', `#include <color_fragment>
         float gilt = 0., wet = 0.;
+        vec3 lamp = vec3(0.);
+        if (uCover == ${COVERS.indexOf('marquee')} && vUp > .6) {
+          vec2 past = max(-vAt, vAt - vGrid);
+          float rim = max(past.x, past.y);
+          float px = max(fwidth(vAt.x) + fwidth(vAt.y), 1e-4) * .5;
+          gilt = max(1. - smoothstep(.022, .022 + px, abs(rim - .395)), 1. - smoothstep(.012, .012 + px, abs(rim - .065)));
+          if (rim > 0.) {
+            // Lâmpadas de meia em meia casa, e uma em cada quina.
+            bool side = past.x > past.y;
+            float along = side ? vAt.y : vAt.x, end = side ? vGrid.y : vGrid.x;
+            float n = clamp(floor(along * 2.), 0., end * 2. - 1.);
+            vec2 d = vec2(along - (n + .5) * .5, rim - .23);
+            if (min(past.x, past.y) > .0) {
+              vec2 corner = past - .23;
+              if (length(corner) < length(d)) d = corner, n = -1.;
+            }
+            float r = length(d);
+            // Uma onda lenta corre pela moldura. Não depende de nada que se escreve na grade.
+            float glow = .62 + .38 * sin(uTime * 1.1 - (n + (side ? 3. : 0.)) * 1.0472);
+            float bulb = 1. - smoothstep(.078, .078 + px, r);
+            diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.42, .25, .07), (1. - smoothstep(.10, .10 + px, r)) * .9);
+            diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.80, .46, .12), bulb);
+            lamp = vec3(1., .46, .09) * glow * (bulb * (.55 + .75 * smoothstep(.07, .0, r)) + .20 * exp(-r * r * 60.) * step(.0, rim));
+          }
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.66, .36, .07), gilt);
+        }
         if (uCover == ${COVERS.indexOf('tin')} && vUp > .6) {
           vec2 past = max(-vAt, vAt - vGrid);
           float rim = max(past.x, past.y);
@@ -240,6 +267,7 @@ export function boardMaterial() {
           diffuseColor.rgb = mix(uSheet, vec3(.045, .04, .036), max(on.x, on.y) * .85);
         }`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>\n roughnessFactor = mix(mix(roughnessFactor, .34, gilt), .6, wet);`)
+      .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>\n totalEmissiveRadiance += lamp;`)
       .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>\n metalnessFactor = mix(metalnessFactor, .55, gilt);`)
       // Papel não tem borda escavada: tudo recebe a luz como se fosse plano.
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>

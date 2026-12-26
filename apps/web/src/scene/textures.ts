@@ -339,6 +339,19 @@ export function bakeSteel(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTa
       }`);
 }
 
+/** Tablado pintado de preto, gasto onde se pisa. */
+export function bakeStage(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarget {
+  return bake(gl, w.size, { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) }, /* glsl */ `
+      ${WOOD}
+      void main() {
+        vec3 c = wood(vUv);
+        // A tinta preta resiste em manchas compridas, no sentido das tábuas.
+        float paint = pfbm(vec2(vUv.x * 5., vUv.y * 30.), vec2(5., 30.));
+        c = mix(c, dark * .8, smoothstep(.40, .62, paint) * .6);
+        gl_FragColor = vec4(c, 1.);
+      }`);
+}
+
 /** Bancada inteiriça, gasta pelo uso, com tiras de pH e pingos de reagente. */
 export function bakeBench(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
   return bake(gl, s.size, tones(s), /* glsl */ `

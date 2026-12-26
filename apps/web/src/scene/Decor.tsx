@@ -8,6 +8,7 @@ import { gridPage, puzzlePage } from './newsprint.ts';
 import { Beer, Bottle, Calabresa, Coffee, Coxinhas, Glasses, Magazine, Napkins, Pen, Pencil, Rubber } from './props.tsx';
 import { useLook, useScenery } from './scenery.ts';
 import { MARGIN } from './tile.ts';
+import { Clapper, Gel, Microphone, Popcorn, Turntable } from './stage.tsx';
 import { Fan, Jar, Notes, Palette, Tubes } from './studio.tsx';
 import { calm } from './view.ts';
 
@@ -84,6 +85,18 @@ const PROPS: Partial<Record<SceneryId, { left: Prop[]; right: Prop[] }>> = {
     right: [
       { what: <Circuit />, play: [3.2, -3.8, -0.14], wait: [-0.7, -2.1, -0.14] },
       { what: <Microscope />, play: [2.9, 4.1, 0.35] },
+    ],
+  },
+  palco: {
+    left: [
+      { what: <Gel color="#f0307c" phase={0} />, play: [-3.4, -2.6], wait: [1.2, -1.9] },
+      { what: <Popcorn />, play: [-2.8, -4], wait: [1, -1.7] },
+      { what: <Clapper />, play: [-3.1, 3.4, 0.16] },
+    ],
+    right: [
+      { what: <Gel color="#2f7dff" phase={2.4} />, play: [3.6, 2.4], wait: [-1.2, -1.8] },
+      { what: <Turntable />, play: [3.1, -3.6, -0.1], wait: [-0.7, -2, -0.1] },
+      { what: <Microphone />, play: [2.8, 3.2, 0.5] },
     ],
   },
 };
