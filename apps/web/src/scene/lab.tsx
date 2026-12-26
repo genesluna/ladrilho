@@ -20,7 +20,7 @@ const SIDE = new THREE.CylinderGeometry(0.875, 1.265, 0.74, 48, 1, true).transla
 const CLEAR = new THREE.ShaderMaterial({
   transparent: true, depthWrite: false, side: THREE.DoubleSide,
   vertexShader: 'varying vec3 vN, vV; void main() { vec4 p = modelViewMatrix * vec4(position, 1.); vN = normalMatrix * normal; vV = -p.xyz; gl_Position = projectionMatrix * p; }',
-  fragmentShader: 'varying vec3 vN, vV; void main() { float side = 1. - abs(dot(normalize(vN), normalize(vV))); gl_FragColor = vec4(.86, .95, 1., .07 + .62 * side * side * side); }',
+  fragmentShader: 'varying vec3 vN, vV; void main() { float side = 1. - abs(dot(normalize(vN), normalize(vV))); gl_FragColor = vec4(mix(vec3(.92, .98, 1.), vec3(.34, .50, .56), side), .10 + .72 * side * side * side); }',
 });
 
 /** Ferve baixinho: as bolhas sobem pela parede e estouram na superfície. */
@@ -64,7 +64,7 @@ export function Flask() {
       <mesh geometry={SIDE} material={rise} renderOrder={1} />
       <mesh geometry={TOP} material={pop} renderOrder={1} />
       <mesh geometry={GLASS} material={CLEAR} renderOrder={2} />
-      <Part of={LIP} color="#e4f4ff" rough={0.05} alpha={0.85} />
+      <Part of={LIP} color="#a9c6d1" rough={0.05} alpha={0.85} />
     </>
   );
 }
@@ -187,60 +187,68 @@ export function Circuit() {
   );
 }
 
-/* Pato de borracha */
+/* Microscópio */
 
-const YELLOW = '#f4c21c';
-/** O corpo afina e sobe na ponta do rabo. */
-const BODY = (() => {
-  const g = new THREE.SphereGeometry(1, 48, 32);
-  const p = g.attributes.position;
-  for (let i = 0; i < p.count; i++) {
-    const [x, y, z] = [p.getX(i), p.getY(i), p.getZ(i)];
-    const tail = Math.max(0, -x - 0.35) / 0.65;
-    p.setXYZ(i, x * 1.35 - tail * 0.12, Math.max(-0.62, y * 0.82) + 0.62 + tail * tail * 0.62, z * (1.02 - 0.78 * tail * tail));
-  }
-  g.computeVertexNormals();
-  return g;
-})();
-const WING = (() => {
-  const g = new THREE.SphereGeometry(1, 28, 18);
-  const p = g.attributes.position;
-  for (let i = 0; i < p.count; i++) {
-    const back = Math.max(0, -p.getX(i));
-    p.setXYZ(i, p.getX(i) * 0.54, p.getY(i) * 0.34 + back * back * 0.16, p.getZ(i) * 0.13 * (1 - 0.4 * back));
-  }
-  g.computeVertexNormals();
-  return g;
-})();
+const WHITE = '#eef1f2';
+const DARK = '#23282d';
+const FOOT = new RoundedBoxGeometry(2.3, 0.3, 1.5, 3, 0.12).translate(0, 0.16, 0);
+/** Achatado de lado, como o braço de ferro fundido. */
+const ARM = new THREE.TubeGeometry(
+  new THREE.CatmullRomCurve3([[-0.72, 0.2], [-0.95, 0.9], [-0.98, 1.6], [-0.7, 2.25], [-0.1, 2.5]].map(([x, y]) => new THREE.Vector3(x, y, 0))), 40, 0.25, 18,
+);
+const HEAD = new RoundedBoxGeometry(0.95, 0.42, 0.72, 3, 0.14);
+const STAGE = new RoundedBoxGeometry(1.35, 0.1, 1.35, 2, 0.04);
+const ROD = new THREE.CylinderGeometry(1, 1, 1, 32);
+const NOSE = lathe([[0, 0], [0.09, 0], [0.12, 0.12], [0.12, 0.42], [0.15, 0.46], [0.15, 0.6]], 24);
 const BALL = new THREE.SphereGeometry(1, 32, 22);
-/** Quem programa explica o problema para ele. De vez em quando, inclina a cabeça para ouvir melhor. */
-export function Duck() {
-  const head = useRef<THREE.Group>(null);
+
+/** De vez em quando alguém acerta o foco: o botão gira e o tubo desce um fio. */
+export function Microscope() {
+  const knob = useRef<THREE.Group>(null);
+  const tube = useRef<THREE.Group>(null);
   const clock = useRef(0);
   useFrame((_, dt) => {
-    if (calm.matches || !head.current) return;
-    const t = (clock.current += Math.min(dt, 0.1));
-    const tilt = Math.sin(t * 0.42);
+    if (calm.matches || !knob.current || !tube.current) return;
+    const t = (clock.current += Math.min(dt, 0.1)) * 0.5;
     // Fica parado a maior parte do tempo.
-    const now = Math.sign(tilt) * Math.max(0, Math.abs(tilt) - 0.55) / 0.45;
-    head.current.rotation.x = 0.32 * now * (2 - Math.abs(now));
+    const now = Math.max(-1, Math.min(1, Math.sin(t) * 2.2));
+    knob.current.rotation.z = now * 0.9;
+    tube.current.position.y = now * 0.05;
   });
   return (
-    <>
-      <Part of={BODY} color={YELLOW} rough={0.28} />
-      {[-1, 1].map((s) => <Part key={s} of={WING} color="#e9b312" rough={0.3} at={[-0.2, 0.74, s * 0.9]} turn={[0, s * -0.22, 0]} />)}
-      <group ref={head} position={[0.68, 1.45, 0]}>
-        <Part of={BALL} color={YELLOW} rough={0.28} scale={0.68} at={[0, 0.22, 0]} />
-        <Part of={BALL} color="#e8641c" rough={0.35} scale={[0.36, 0.1, 0.3]} at={[0.72, 0.16, 0]} />
-        <Part of={BALL} color="#d1540f" rough={0.35} scale={[0.28, 0.08, 0.24]} at={[0.68, 0.04, 0]} />
+    <group scale={[1.4, 1.5, 1.4]}>
+      <Part of={FOOT} color={WHITE} rough={0.3} />
+      <Part of={ARM} color={WHITE} rough={0.3} scale={[1, 1, 1.25]} />
+      <Part of={ROD} color={DARK} rough={0.4} scale={[0.36, 0.14, 0.36]} at={[0.42, 0.36, 0]} />
+      <mesh geometry={ROD} position={[0.42, 0.44, 0]} scale={[0.26, 0.03, 0.26]}><meshStandardMaterial color="#fff6d8" emissive="#ffe9a8" emissiveIntensity={0.9} /></mesh>
+      <Part of={CUBE} color={DARK} rough={0.4} scale={[0.6, 0.16, 0.5]} at={[-0.45, 1.12, 0]} />
+      <Part of={STAGE} color={DARK} rough={0.4} at={[0.35, 1.2, 0]} />
+      <Part of={CUBE} color="#d5ecf5" rough={0.05} scale={[0.36, 0.03, 1.15]} at={[0.5, 1.27, 0]} />
+      <Part of={ROD} color="#d0407c" rough={0.3} scale={[0.12, 0.012, 0.12]} at={[0.5, 1.29, 0]} />
+      <group ref={knob} position={[-0.92, 1.05, 0]}>
         {[-1, 1].map((s) => (
-          <group key={s} position={[0.46, 0.46, s * 0.33]}>
-            <Part of={BALL} color="#16181b" rough={0.1} scale={0.115} />
-            <Part of={BALL} color="#ffffff" rough={0.2} scale={0.035} at={[0.05, 0.095, -0.02]} />
+          <group key={s}>
+            <Part of={ROD} color={DARK} rough={0.45} turn={[Math.PI / 2, 0, 0]} scale={[0.27, 0.22, 0.27]} at={[0, 0, s * 0.45]} />
+            <Part of={ROD} color={STEEL} rough={0.25} metal={0.7} turn={[Math.PI / 2, 0, 0]} scale={[0.15, 0.2, 0.15]} at={[0, 0, s * 0.6]} />
           </group>
         ))}
       </group>
-    </>
+      <group ref={tube}>
+        <Part of={HEAD} color={WHITE} rough={0.3} at={[0.2, 2.6, 0]} />
+        <Part of={ROD} color={STEEL} rough={0.25} metal={0.7} scale={[0.36, 0.16, 0.36]} at={[0.42, 2.32, 0]} />
+        {[0, 1, 2].map((k) => {
+          const a = (k * Math.PI * 2) / 3;
+          return <group key={k} position={[0.42 + Math.cos(a) * 0.17, 2.3, Math.sin(a) * 0.17]} rotation={[Math.sin(a) * -0.3, 0, Math.cos(a) * 0.3]}><group position-y={-0.6}><Part of={NOSE} color={STEEL} rough={0.22} metal={0.75} /><Part of={ROD} color={['#d8342c', '#f0b51f', '#2f7fd6'][k]} rough={0.4} scale={[0.128, 0.05, 0.128]} at={[0, 0.32, 0]} /></group></group>;
+        })}
+        {/* O tubo se inclina para quem olha. */}
+        <group position={[0.1, 2.7, 0]} rotation-z={0.78}>
+          <Part of={ROD} color={WHITE} rough={0.3} scale={[0.24, 0.9, 0.24]} at={[0, 0.45, 0]} />
+          <Part of={ROD} color={STEEL} rough={0.25} metal={0.7} scale={[0.2, 0.3, 0.2]} at={[0, 1.02, 0]} />
+          <Part of={ROD} color={DARK} rough={0.4} scale={[0.28, 0.42, 0.28]} at={[0, 1.35, 0]} />
+          <Part of={ROD} color="#9fc4d6" rough={0.05} scale={[0.17, 0.02, 0.17]} at={[0, 1.565, 0]} />
+        </group>
+      </group>
+    </group>
   );
 }
 

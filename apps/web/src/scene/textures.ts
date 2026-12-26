@@ -339,49 +339,101 @@ export function bakeSteel(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTa
       }`);
 }
 
-/** Bancada de resina, escura e lisa, com contas rabiscadas a caneta branca. */
+/** Bancada inteiriça, gasta pelo uso, com papel milimetrado, tiras de pH e pingos de reagente. Nada escrito: aqui nada pode parecer dica. */
 export function bakeBench(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
   return bake(gl, s.size, tones(s), /* glsl */ `
       varying vec2 vUv; uniform vec3 dark, mid, light;
       ${NOISE}
       ${DECOR}
-      void ink(inout vec3 c, float off, float strong) {
-        float dry = .55 + .45 * pnoise(vUv * 700., vec2(700.));
-        c = mix(c, vec3(.60, .72, .78), smoothstep(.034, .012, abs(off)) * dry * strong);
-      }
+      const vec3 PEN = vec3(.05, .10, .36);
       float seg(vec2 p, vec2 a, vec2 b) { vec2 d = b - a; return length(p - a - d * clamp(dot(p - a, d) / dot(d, d), 0., 1.)); }
+      float box(vec2 p, vec2 r) { vec2 d = abs(p) - r; return length(max(d, 0.)) + min(max(d.x, d.y), 0.); }
       float hexa(vec2 p, float r) { p = abs(p); return max(p.x * .866 + p.y * .5, p.y) - r; }
+      void ink(inout vec3 c, float off) { c = mix(c, PEN, smoothstep(.046, .022, abs(off)) * .95); }
       void ring(inout vec3 c, vec2 p, float r) {
-        ink(c, hexa(p, r), .6);
+        ink(c, hexa(p, r));
         // Ligações duplas em lados alternados.
         for (int k = 0; k < 3; k++) {
           float a = float(k) * 2.0944 + .5236;
           vec2 n = vec2(cos(a), sin(a)), t = vec2(-n.y, n.x);
-          ink(c, seg(p, n * r * .78 - t * r * .36, n * r * .78 + t * r * .36), .6);
+          ink(c, seg(p, n * r * .78 - t * r * .36, n * r * .78 + t * r * .36));
         }
       }
+      float rule(vec2 p, float every, float w) { vec2 g = abs(fract(p / every + .5) - .5) * every; return smoothstep(w + .008, w - .004, min(g.x, g.y)); }
+      bool sheet(inout vec3 c, vec2 p, vec2 r) {
+        c *= 1. - .30 * smoothstep(.22, -.05, box(p - CAST * 1.4, r));
+        if (box(p, r) > 0.) return false;
+        c = vec3(.70, .74, .70) * (.97 + .05 * pfbm(vUv * 9., vec2(9.)));
+        vec3 line = vec3(.20, .58, .62);
+        c = mix(c, line, rule(p, .2, .005) * .34);
+        c = mix(c, line, rule(p, 1., .012) * .62);
+        return true;
+      }
+      void drop(inout vec3 c, vec2 at, float r, vec3 tint) {
+        vec2 p = from(at, at.x);
+        float a = atan(p.y, p.x), d = length(p) - r * (1. + .08 * sin(a * 3. + at.y) + .05 * sin(a * 5.));
+        c *= 1. - .25 * smoothstep(.10, -.02, length(p - CAST) - r);
+        c = mix(c, tint * (.75 + .45 * smoothstep(-r, 0., d)), smoothstep(.012, -.012, d) * .9);
+        // Brilho do lado da janela.
+        vec2 q = from(at, 0.) - vec2(-.34, .34) * r;
+        c = mix(c, vec3(1.), smoothstep(r * .24, r * .10, length(q * vec2(1., 1.4))) * .8);
+      }
       void main() {
-        vec3 c = mix(dark, mid, .45 + .4 * pfbm(vUv * 5., vec2(5.)));
-        c = mix(c, light, smoothstep(.74, .95, pnoise(vUv * 1100., vec2(1100.))) * .16);
-        // Marcas de pano úmido.
-        c = mix(c, light, smoothstep(.55, .8, pfbm(vec2(vUv.x * 4. + vUv.y * 3., vUv.y * 22.), vec2(4., 22.))) * .07);
-        vec2 m = from(vec2(9.4, 6.9), .2);
-        ring(c, m, .52);
-        ring(c, m - vec2(.9, .52), .52);
-        ink(c, seg(m, vec2(-.6, -.0), vec2(-1.1, -.3)), .6);
-        vec2 w = from(vec2(-8.9, .1), -.08);
-        if (abs(w.x) < 1.7) ink(c, (w.y - .55 * sin(w.x * 4.6) * exp(-.35 * (w.x + 1.7))) * .55, .6);
-        ink(c, seg(w, vec2(-1.8, 0.), vec2(1.9, 0.)), .4);
-        ink(c, seg(w, vec2(-1.8, -.8), vec2(-1.8, .9)), .4);
-        vec2 o = from(vec2(9.2, .1), .3);
-        for (int k = 0; k < 3; k++) {
-          float a = float(k) * 1.0472;
-          vec2 q = mat2(cos(a), -sin(a), sin(a), cos(a)) * o;
-          ink(c, (length(q * vec2(1., 2.7)) - 1.05) * .5, .5);
+        // Tampo de resina: nuvens largas, grão miúdo e o polimento gasto em faixas.
+        float cloud = pfbm(vUv * 4. + .6 * pfbm(vUv * 7., vec2(7.)), vec2(4.));
+        vec3 c = mix(dark, light, clamp(.5 + 1.5 * (cloud - .5), 0., 1.));
+        c = mix(c, mid, .35);
+        c *= .94 + .12 * pnoise(vUv * 620., vec2(620.));
+        c = mix(c, light, smoothstep(.56, .82, pfbm(vec2(vUv.x * 5. + vUv.y * 4., vUv.y * 26.), vec2(5., 26.))) * .30);
+        // Riscos finos, em duas direções.
+        for (int k = 0; k < 2; k++) {
+          vec2 u = k == 0 ? vec2(vUv.x * 3. + vUv.y * 9., vUv.y * 260. - vUv.x * 40.) : vec2(vUv.y * 4. - vUv.x * 5., vUv.x * 230. + vUv.y * 60.);
+          c = mix(c, light * 1.35, smoothstep(.86, .93, pnoise(u, k == 0 ? vec2(3., 20.) : vec2(1., 10.))) * smoothstep(.5, .7, pfbm(vUv * 6. + float(k) * 3., vec2(6.))) * .5);
         }
-        ink(c, length(o) - .07, .7);
-        // O de perto do centro aparece na espera e fica sob o tabuleiro durante a partida.
-        ring(c, from(vec2(3.2, -2.7), .1), .32);
+        // Marcas de fundo de frasco.
+        for (int k = 0; k < 3; k++) {
+          vec2 p = from(k == 0 ? vec2(-7.6, 6.9) : k == 1 ? vec2(10.6, -6.6) : vec2(-1.8, -1.), 0.);
+          c = mix(c, dark, smoothstep(.05, .02, abs(length(p) - .85)) * .75 * pnoise(vUv * 60., vec2(60.)));
+        }
+        vec2 l = from(vec2(-9.1, .5), .06);
+        if (sheet(c, l, vec2(2.5, 3.2))) {
+          vec2 w = l + vec2(0., .2);
+          if (w.x > -1.8 && w.x < 1.9) ink(c, (w.y - 1.5 * sin((w.x + 1.8) * 3.6) * exp(-.55 * (w.x + 1.8))) * .42);
+          ink(c, seg(w, vec2(-1.8, 0.), vec2(2., 0.)));
+          ink(c, seg(w, vec2(-1.8, -1.6), vec2(-1.8, 1.8)));
+        }
+        vec2 m = from(vec2(9.2, .4), -.09);
+        if (sheet(c, m, vec2(2.3, 2.6))) {
+          ring(c, m - vec2(-.3, .5), .52);
+          ring(c, m - vec2(.6, 1.02), .52);
+          ink(c, seg(m, vec2(-.9, .2), vec2(-1.4, -.1)));
+          vec2 o = m - vec2(.2, -1.2);
+          for (int k = 0; k < 3; k++) {
+            float a = float(k) * 1.0472;
+            vec2 q = mat2(cos(a), -sin(a), sin(a), cos(a)) * o;
+            ink(c, (length(q * vec2(1., 2.7)) - .85) * .5);
+          }
+          ink(c, length(o) - .05);
+        }
+        // Tiras de pH, do ácido ao básico.
+        for (int k = 0; k < 4; k++) {
+          float f = float(k);
+          vec2 t = from(vec2(6.9 + f * .52, 7.1 + .12 * sin(f * 2.4)), .05 * sin(f * 3.1));
+          c *= 1. - .25 * smoothstep(.08, -.02, box(t - CAST, vec2(.17, 1.05)));
+          if (box(t, vec2(.17, 1.05)) < 0.) {
+            c = vec3(.72, .70, .60);
+            vec3 tint = k == 0 ? vec3(.62, .05, .03) : k == 1 ? vec3(.74, .36, .02) : k == 2 ? vec3(.12, .36, .06) : vec3(.05, .08, .38);
+            if (t.y > .35) c = tint;
+          }
+        }
+        drop(c, vec2(-7.1, -6.9), .30, vec3(.14, .46, .03));
+        drop(c, vec2(-6.75, -6.2), .13, vec3(.14, .46, .03));
+        drop(c, vec2(7.5, -6.7), .26, vec3(.55, .03, .18));
+        drop(c, vec2(8.2, -7.1), .15, vec3(.55, .03, .18));
+        drop(c, vec2(-10.9, 6.6), .28, vec3(.02, .16, .55));
+        // Estes aparecem na espera e ficam sob o tabuleiro durante a partida.
+        drop(c, vec2(-4.6, -1.6), .15, vec3(.14, .46, .03));
+        drop(c, vec2(3.9, .2), .22, vec3(.02, .16, .55));
         gl_FragColor = vec4(c, 1.);
       }`);
 }

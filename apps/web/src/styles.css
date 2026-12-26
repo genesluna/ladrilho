@@ -34,7 +34,7 @@
 :root[data-scenery='revista'] { --ground: #6d7a75; --cast: 28 34 32; }
 :root[data-scenery='biblioteca'] { --ground: #4a2214; --cast: 24 10 6; }
 :root[data-scenery='atelie'] { --ground: #94785a; --cast: 44 32 20; }
-:root[data-scenery='laboratorio'] { --ground: #1c2429; --cast: 4 8 12; }
+:root[data-scenery='laboratorio'] { --ground: #25605d; --cast: 4 26 28; }
 * { box-sizing: border-box; margin: 0; }
 html, body, #root { height: 100%; overflow: hidden; overscroll-behavior: none; }
 body { background: var(--ground); -webkit-tap-highlight-color: transparent; }
@@ -236,8 +236,8 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .swatch[data-of='revista'] { --top: #6d7a75; --board: #e8dfc6; }
 .swatch[data-of='biblioteca'] { --top: #5c2a18; --board: #1f5a3c; }
 .swatch[data-of='atelie'] { --top: #ab8c67; --board: #30343c; }
-.swatch[data-of='laboratorio'] { --top: #232c32; --board: #7d8890; }
-.swatch[data-of='auto'] { background: conic-gradient(#d09a5c 0 51deg, #2b5a70 0 103deg, #8a2c42 0 154deg, #e8dfc6 0 206deg, #1f5a3c 0 257deg, #30343c 0 309deg, #7d8890 0); }
+.swatch[data-of='laboratorio'] { --top: #2b6c67; --board: #8d979f; }
+.swatch[data-of='auto'] { background: conic-gradient(#d09a5c 0 51deg, #2b5a70 0 103deg, #8a2c42 0 154deg, #e8dfc6 0 206deg, #1f5a3c 0 257deg, #30343c 0 309deg, #2b8a83 0); }
 .scenery small { color: var(--ink-2); font-size: 0.88rem; }
 .themes { display: grid; gap: 12px; }
 .themes h3 { margin: 0 0 6px; font: 600 0.84rem 'Figtree Variable'; color: var(--ink-2); }

@@ -2,7 +2,7 @@ import type { SceneryId } from '@ladrilho/shared';
 import { useFrame, useThree } from '@react-three/fiber';
 import { useLayoutEffect, useMemo, useRef, type ReactNode } from 'react';
 import * as THREE from 'three';
-import { Circuit, Duck, Flask, Lens } from './lab.tsx';
+import { Circuit, Flask, Lens, Microscope } from './lab.tsx';
 import { Books, Dust, Inkwell, Lamp, Spine, Watch } from './library.tsx';
 import { gridPage, puzzlePage } from './newsprint.ts';
 import { Beer, Bottle, Calabresa, Coffee, Coxinhas, Glasses, Magazine, Napkins, Pen, Pencil, Rubber } from './props.tsx';
@@ -83,7 +83,7 @@ const PROPS: Partial<Record<SceneryId, { left: Prop[]; right: Prop[] }>> = {
     ],
     right: [
       { what: <Circuit />, play: [3.2, -3.8, -0.14], wait: [-0.7, -2.1, -0.14] },
-      { what: <Duck />, play: [2.8, 3.6, -2.5] },
+      { what: <Microscope />, play: [2.9, 4.1, 0.35] },
     ],
   },
 };
