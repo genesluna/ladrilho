@@ -53,7 +53,7 @@ export function room({ written = {}, solved = {}, hinted = {}, wrong = [] }: Set
   for (const [id, text] of Object.entries(solved)) cellsOfWord(+id).forEach((i, k) => Object.assign(cells.get(i)!, { ch: text[k], locked: true, color: BIA.color }));
   for (const [i, ch] of Object.entries(hinted)) Object.assign(cells.get(+i)!, { ch, locked: true, pen: null });
   return {
-    code: 'MESA', host: 'ana', phase: 'playing', themes: ['dev'], pages: ['inteira', 'dividida'], level: 2, scenery: 'auto', players: [ANA, BIA], chat: [],
+    code: 'MESA', host: 'ana', phase: 'playing', themes: ['dev'], pages: ['inteira', 'dividida'], level: 2, scenery: 'auto', allowHints: true, players: [ANA, BIA], chat: [],
     game: {
       puzzle: { pages: ['inteira', 'dividida'], grids: GRIDS, themes: ['dev'], words: WORDS.map((w) => (solved[w.id] ? { ...w, answer: solved[w.id], color: BIA.color } : w)) },
       cells: [...cells.values()], elapsed: 5000, hints: 3, wrong, vote: null,

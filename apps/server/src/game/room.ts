@@ -104,6 +104,7 @@ export class Room {
   pages: PageKind[] = PAGES_DEFAULT;
   level: Level = LEVEL_DEFAULT;
   scenery: SceneryPick = 'auto';
+  allowHints = true;
   private chat: ChatMsg[] = [];
   private chatId = 0;
   private game: Game | null = null;
@@ -212,6 +213,7 @@ export class Room {
       pages: this.pages,
       level: this.level,
       scenery: this.scenery,
+      allowHints: this.allowHints,
       players: [...this.players.values()],
       chat: this.chat,
       game: this.gameView(),
@@ -237,7 +239,8 @@ export class Room {
         this.pages = [...msg.pages];
         if (LEVELS.some((l) => l.id === msg.level)) this.level = msg.level;
         if (isSceneryPick(msg.scenery)) this.scenery = msg.scenery;
-        return this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level, scenery: this.scenery });
+        if (typeof msg.allowHints === 'boolean') this.allowHints = msg.allowHints;
+        return this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level, scenery: this.scenery, allowHints: this.allowHints });
       case 'start':
         if (id === this.host && this.phase !== 'playing') void this.start();
         return;
@@ -344,7 +347,7 @@ export class Room {
         cells.set(i, c);
       }
     const { hints, grids } = PAGES[round.pages[page]];
-    this.game!.hints += hints * grids;
+    if (this.allowHints) this.game!.hints += hints * grids;
     this.deps.onDealt?.(fresh.map(({ grid, clue }) => ({ grid, clue })));
   }
 
