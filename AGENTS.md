@@ -80,6 +80,10 @@ Cada entrada tem um nível de 1 a 3. A dificuldade da partida (`LEVELS`) pesa os
 `FIT`, em `words.service.ts`. Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais expulsa
 as palavras do tema.
 
+A palavra que vai à mesa perde preferência e a recupera em 30 dias (`TIRED` e `REST_DAYS`, no mesmo arquivo). Nada é
+retirado do sorteio: sem as curtas, nenhuma grade fecha. Por isso as de até 5 letras aceitam várias dicas, e
+`WordsService.deal` escolhe a menos usada.
+
 ## Vários jogadores na mesma máquina
 
 - **Abas:** abra `http://localhost:5173`, crie a mesa e abra o convite (`?mesa=CÓDIGO`) em outras abas. O

@@ -5,15 +5,20 @@ import { readWords, type Entry } from './files.ts';
 
 export const CLUE_MAX = 46;
 export const GRID_MAX = 14;
+/** Até este tamanho a resposta volta sempre, e por isso pode ter várias dicas no mesmo arquivo. */
+export const MANY_CLUES = 5;
 
 /** Problemas de uma lista, em frases prontas para corrigir. */
 export function problems(list: Entry[]): string[] {
   const out: string[] = [];
   const seen = new Map<string, string>();
+  const clues = new Set<string>();
   for (const { answer, grid, clue } of list) {
     const say = (what: string) => out.push(`${answer} | ${clue}: ${what}`);
     if (!/^[A-Z]+$/.test(grid) || grid.length < 2 || grid.length > GRID_MAX) say(`resposta deve ter de 2 a ${GRID_MAX} letras`);
-    if (seen.has(grid)) say(`repetida (já existe "${seen.get(grid)}")`);
+    if (clues.has(`${grid}|${plain(clue)}`)) say('dica repetida');
+    clues.add(`${grid}|${plain(clue)}`);
+    if (seen.has(grid) && grid.length > MANY_CLUES) say(`repetida (já existe "${seen.get(grid)}")`);
     seen.set(grid, clue);
     if (clue.length < 6 || clue.length > CLUE_MAX) say(`dica com ${clue.length} caracteres (de 6 a ${CLUE_MAX})`);
     if (/[.;]$/.test(clue)) say('dica não termina com ponto');
@@ -35,7 +40,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     bad += found.length;
     const sizes = [2, 3, 4, 5, 6, 7, 8].map((n) => `${n}${n === 8 ? '+' : ''}:${list.filter((e) => (n === 8 ? e.grid.length >= 8 : e.grid.length === n)).length}`);
     const levels = LEVELS.map((l) => `${l.name.toLowerCase()} ${list.filter((e) => e.level === l.id).length}`);
-    console.log(`${theme}: ${list.length} palavras (${sizes.join(' ')}; ${levels.join(', ')})`);
+    console.log(`${theme}: ${list.length} entradas (${sizes.join(' ')}; ${levels.join(', ')})`);
     for (const p of found) console.log(`  ! ${p}`);
   }
   const grids = new Set(Object.values(bank).flat().map((e) => e.grid));

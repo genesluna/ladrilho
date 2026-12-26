@@ -828,3 +828,215 @@ Anzol|Prende o peixe e o clique|1
 Contagem|Regressiva antes do foguete|1
 Abortar|Interromper a missão antes da ignição|1
 Lançar|Pôr no ar o foguete ou a versão|1
+
+# Reforço
+Aceso|LED que diz "está ligado", e só isso|2
+Apagão|Teste do gerador que a cidade não pediu|1
+Baixa|Prioridade de quem mora no fim da fila|1
+Balela|"Só mudei um comentário", por exemplo|2
+Bipe|Som do caixa ao ler o código|1
+Borrão|Mancha que Rorschach mandava interpretar|2
+Burlar|Passar pela validação sem ser convidado|2
+Causar|Provocar o estrago que outro vai apurar|2
+Chance|Uma em um milhão, acontece toda terça|2
+Cilada|"É só um testezinho rápido"|1
+Coagir|Arrancar confissão que não vale como prova|2
+Cobrir|O que a suíte tenta fazer com o código|2
+Coleta|Etapa da perícia com luvas e saquinho|1
+Decair|Perder força, como o átomo instável|2
+Degrau|O último, no escuro, engana o pé|1
+Deriva|Perda de rumo do barco e do sensor|2
+Difuso|Sintoma sem endereço certo|2
+Duro|Disco que estala antes de morrer|2
+Estalo|Som da ideia súbita e da viga cansada|2
+Evitar|Melhor que corrigir, e ninguém agradece|2
+Faceta|Um dos lados do diamante ou do caso|1
+Farpa|Defeito da madeira que o dedo localiza|1
+Fator|Humano, no relatório do acidente|2
+Feixe|O do Therac saía forte demais|3
+Frouxo|Parafuso que a vibração vai cuspir|1
+Furado|Plano, pneu ou cano|1
+Gêmeo|Volta do espaço mais novo que o irmão|2
+Inato|Dom que não veio de treino|2
+Irreal|Cadastro de Fulano da Silva, por exemplo|2
+Lasca|Pedacinho que falta na borda do prato|1
+Lesão|Resultado de pular o aquecimento|1
+Limpo|Código, no título de Robert Martin|3
+Longo|Teste que acaba depois do café|1
+Lotado|Disco que derruba o servidor sem avisar|2
+Macete|Técnica que ninguém documentou|1
+Míssil|O de cruzeiro não leva turista|2
+Nítido|Retrato em que dá para ler a placa|1
+Noção|Quem perde a do perigo aperta o botão|1
+Óbito|Evento que o legista atesta|1
+Oculto|Defeito que o vendedor do usado omite|1
+Pane|Seca, deixa o carro na estrada|1
+Piorar|O que o conserto apressado consegue|1
+Piscar|O que o cursor faz enquanto você pensa|1
+Poeira|Entope a ventoinha e revela pegadas|1
+Quieto|Defeito que falha sem deixar log|2
+Quina|Canto da mesa achado pelo dedinho|1
+Raso|Lado da piscina onde não se mergulha|1
+Recuar|Voltar uma versão, com dignidade|2
+Refugo|Peça que o controle de qualidade descarta|2
+Revés|Golpe da sorte em quem não testou|2
+Romper|Verbo do ligamento no último minuto|2
+Ruir|Verbo do castelo de cartas|1
+Saída|Depende da entrada, se houver determinismo|2
+Sucata|Destino do lote reprovado|1
+Sumiço|Truque do coelho e da meia na máquina|1
+Termo|O de uso, todos aceitam sem ler|1
+Tique|Do relógio ou do nervoso|2
+Tombo|Teste de gravidade não planejado|1
+Tonto|Como sai quem testa a montanha-russa|1
+Torcer|Método de teste do time sem automação|2
+Último|Sai e apaga a luz|1
+Único|Índice que não aceita repetido|2
+Válido|Cupom que ainda não venceu|1
+Vigia|Ronda a fábrica enquanto ela dorme|1
+Vista|O ponto dela muda com quem olha|2
+Zerar|Terminar o jogo ou o contador|1
+Lavar|Tirar a mancha e, com ela, a prova|1
+Expor|Pôr o quadro na parede ou a falha no ar|1
+Aclive|Ladeira vista de baixo|2
+Anular|Dedo da aliança, verbo do VAR|1
+Tranco|Partida de carro com bateria morta|1
+Tranca|O ladrão a testa antes do dono|2
+Apurar|Contar votos ou investigar denúncia|1
+Vasa|Navio sueco que afundou na estreia, em 1628|3
+Comet|Jato inglês traído pela fadiga do metal|3
+Knight|Corretora que perdeu milhões num deploy|3
+Hubble|Telescópio que subiu com o espelho errado|2
+Fermi|"Onde está todo mundo?", quis saber dos ETs|3
+Turing|Provou que nem toda parada se prevê|3
+Olbers|Perguntou por que a noite é escura|3
+Jevons|Viu a eficiência gastar mais carvão|3
+Braess|Paradoxo da rua nova que piora o trânsito|3
+Asno|Indeciso entre dois fenos, morre de fome|3
+Randi|Mágico que desmascarava paranormais|3
+Sagan|Guardava um dragão invisível na garagem|3
+Bule|O de Russell orbita o Sol sem testemunhas|3
+Forer|Efeito do horóscopo que serve a todos|3
+Geller|Uri das colheres tortas|3
+Sully|Comandante que pousou o avião num rio|2
+Hudson|Rio que serviu de pista em 2009|2
+Apollo|A 13 voltou com fita adesiva e sangue-frio|2
+Allure|Encanto, em inglês, que gera relatórios|3
+Tosca|Ópera de Puccini que automatiza testes|3
+Nessus|Nome de centauro, varre vulnerabilidades|3
+Lint|Fiapo, em inglês, que aponta deslizes|3
+Trace|Rastro, em inglês, deixado pela requisição|3
+Alerta|Toca de madrugada, e era só o disco|2
+Ajuda|Menu que se abre quando tudo falhou|1
+Atrito|Gasta a sola, o pneu e a equipe|1
+Avesso|Lado em que a costura confessa|2
+Botão|O vermelho pede para ser apertado|1
+Casca|A de banana testa o equilíbrio|1
+Chave|No molho, a certa é sempre a última|2
+Cópia|Tem tudo do quadro, menos o preço|1
+Crer|Dispensar a evidência|2
+Dedo|Aponta o culpado e deixa digital|1
+Drible|Passa pelo zagueiro e pela validação|2
+Escala|Richter fez uma para tremores|2
+Faísca|Pouco fogo, muito estrago|1
+Falta|Cartão amarelo costuma vir depois dela|1
+Farsa|Teste que passa sem testar nada|2
+Fenda|Chave que não é Phillips|1
+Fiasco|Demo diante da diretoria|1
+Fluxo|Caminho que o usuário abandona no meio|2
+Fonte|Cite a sua, pede o cético|1
+Fuga|De gás ou de presos, faltou vigilância|1
+Gota|A d'água faz transbordar|1
+Grão|Tire um do monte, e nasce o paradoxo|3
+Ileso|Como sai o dublê, na teoria|1
+Janela|Quadrada no avião, concentra tensão|3
+Juízo|Falta a quem testa em produção|1
+Livre|Queda que mede a gravidade|2
+Lixo|Entra um, sai outro, diz o estatístico|2
+Malha|A fina pega o contribuinte distraído|1
+Miopia|Defeito que a lente corrige|1
+Mito|Crença que não passou no teste|1
+Molde|Um defeito nele vira mil peças ruins|2
+Nulo|Valor que Hoare chamou de erro bilionário|3
+Óbvio|Ninguém testa, por isso quebra|2
+Opaco|Não deixa passar luz nem explicação|2
+Parede|Tem ouvidos e, às vezes, infiltração|1
+Pedra|Ensaio de impacto do para-brisa|2
+Peça|Sobra uma depois de remontar|1
+Pinça|Ferramenta de quem procura a farpa|1
+Placa|Avisa do piso molhado|1
+Ponta|Solta, incomoda o investigador|2
+Ralo|Por onde some o anel|1
+Rótulo|Conta o que há dentro, em letra miúda|1
+Senha|O usuário erra três antes da certa|1
+Sensor|No banheiro, apaga a luz com você dentro|1
+Sonda|A de Marte se perdeu por troca de unidades|2
+Sutil|Defeito que só o terceiro revisor vê|2
+Teia|Armadilha para insetos, com dona no centro|1
+Tosco|Protótipo que já responde à pergunta|2
+Vácuo|Nele, pena e martelo caem juntos|2
+Vírus|Espalha-se sem pedir revisão|1
+Treino|Simula o jogo sem valer três pontos|1
+Trote|Falso chamado aos bombeiros|1
+Patriot|Antimíssil traído pelo próprio relógio|3
+Pentium|Processador que errava divisões, em 1994|3
+Milênio|Bug que esperou o réveillon de 1999|1
+Columbia|Ônibus espacial ferido por espuma, em 2003|3
+Simpson|Paradoxo da estatística, ou o Homer|2
+Buridan|Filósofo do animal indeciso entre dois fenos|3
+Moravec|Difícil para a máquina é andar, notou|3
+Newcomb|Paradoxo das duas caixas e do adivinho|3
+Dunning|Par de Kruger na confiança sem base|3
+Houston|Ouviu que tínhamos um problema|1
+Concorde|Avião que dá nome ao custo afundado|3
+Mockito|Dublê de Java com nome de drinque|3
+Netflix|Solta um macaco nos próprios servidores|3
+Checagem|Dupla, antes de saltar de paraquedas|2
+Falsear|Pôr a teoria à prova, à moda de Popper|3
+Flagrar|Pegar com a boca na botija|1
+Armadilha|Caso de teste do caçador|2
+Averiguar|Ir lá ver se é isso mesmo|1
+Colapso|Destino da função de onda observada|3
+Comparar|Pôr esperado e obtido lado a lado|1
+Confuso|Relato com três defeitos numa frase|1
+Corrigir|Consertar um e criar dois|2
+Descartar|Eliminar o suspeito com álibi|1
+Desgaste|A sola mostra, o rolamento sofre|2
+Disfarce|Bigode postiço do espião|1
+Errôneo|Equivocado, em traje de gala|2
+Estopim|É curto em quem explode fácil|1
+Estouro|De pilha, de memória ou de boiada|2
+Estrago|O que se mede depois do temporal|1
+Evidente|Salta aos olhos e dispensa perícia|2
+Falível|Toda heurística, por definição|3
+Fragmento|O que sobra do vaso para o arqueólogo|2
+Guincho|Socorro de quem não revisou o carro|1
+Implosão|Queda de prédio que deu certo|2
+Impostor|Dá nome à síndrome de quem se acha fraude|2
+Improvável|Sem o impossível, é o que resta a Holmes|2
+Incerteza|Heisenberg fez dela um princípio|2
+Infalível|Plano do Cebolinha, segundo ele|1
+Inquérito|Fase em que o delegado faz perguntas|1
+Inusitado|Uso que o manual não previu|2
+Inválido|CPF de onze dígitos iguais|2
+Lambança|Deploy sem revisão, em bom português|1
+Manutenção|Atrasa o voo, mas evita a queda|1
+Metódico|Muda uma variável de cada vez|2
+Minúcia|Detalhe da digital que o perito compara|3
+Obsoleto|Teste de função que já foi apagada|2
+Perplexo|Assim fica o dev diante do log|1
+Ricochete|Bala que volta sem ser chamada|1
+Segurança|Margem que o engenheiro soma à conta|2
+Sobrecarga|Muitos aparelhos num só benjamim|1
+Sondagem|Fura o terreno antes da obra|2
+Turbulência|Teste do cinto em pleno voo|1
+Validade|Data impressa na tampa do iogurte|1
+Varredura|Busca que não pula nenhum canto|2
+Vasculhar|Revirar gavetas atrás da pista|1
+Vedação|Permite ao submarino voltar à tona|2
+Vestígio|Resto que o criminoso esqueceu|1
+Voltagem|110 ou 220, descobre-se pela fumaça|1
+Contraprova|Segundo frasco do exame antidoping|2
+Sismógrafo|Escreve quando a terra treme|2
+Altímetro|Diz ao piloto quanto falta para o chão|2
+Paquímetro|Mede a porca por dentro e por fora|3

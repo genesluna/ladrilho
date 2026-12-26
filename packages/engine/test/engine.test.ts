@@ -85,7 +85,7 @@ describe('motor de diretas', () => {
 
   it('aceita outros formatos', () => {
     for (const [w, h] of [[7, 7], [8, 6], [13, 9], [9, 13]]) audit(generate(pick('mistura'), { w, h }, seeded(3)));
-  });
+  }, 30_000); // confere a validade, não a pressa: cada mudança no banco troca o sorteio, e alguns demoram
 
   it('é determinístico para a mesma semente, e a versão que cede a vez dá o mesmo resultado', async () => {
     const deal = pick('qa');

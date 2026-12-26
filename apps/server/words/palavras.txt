@@ -1150,3 +1150,285 @@ Vituperar|Insultar com violência|2
 Aquiescer|Concordar, consentir|2
 Amainar|Diminuir, como a tempestade|2
 Tolher|Impedir os movimentos|2
+
+# Reforço
+Aderir|Entrar na greve, ou colar|2
+Adotar|Dar lar a um vira-lata|1
+Adulto|Quem paga boleto|1
+Aflito|À espera do resultado|1
+Agitar|O que se faz antes de usar o xarope|1
+Airoso|Elegante no andar|3
+Alegre|Porto, quando é gaúcho|1
+Algema|Pulseira que ninguém quer|1
+Aliado|Do lado de Churchill na guerra|2
+Alívio|Sensação de tirar o sapato|1
+Animar|Dar vida ao desenho|2
+Apelar|Recorrer da sentença|2
+Apurar|Contar os votos|2
+Áspero|Como a língua do gato|1
+Atacar|A melhor defesa, em verbo|2
+Atiçar|Mexer na brasa|2
+Atolar|Ficar preso no barro|1
+Babado|Fofoca, ou enfeite de saia|1
+Bairro|Mooca, Copacabana ou Savassi|1
+Barulho|Shakespeare fez muito por nada|3
+Bedelho|Mete-o quem não foi chamado|1
+Bélico|Próprio da guerra|2
+Betume|Asfalto em estado natural|3
+Biruta|Maluco, ou vento do aeroporto|2
+Bocado|Tanto que se come de uma vez|2
+Bocejo|Abertura contagiosa|1
+Boêmio|Volta para casa com o leiteiro|2
+Bolada|Dinheiro da Mega-Sena|1
+Boneca|Emília, por fabricação|1
+Bordar|Desenhar com linha e agulha|1
+Borrão|Mancha que o psicólogo mostra|2
+Broche|Joia espetada na lapela|2
+Bronco|Grosseiro, sem modos|2
+Cabaça|Faz a barriga do berimbau|2
+Cabeça|Perde-se no amor e na guilhotina|1
+Cabelo|Cresce um centímetro por mês|1
+Cacife|Fichas para entrar no jogo|2
+Caçoar|Fazer pouco dos outros|2
+Caçula|Último a nascer, primeiro a ser mimado|1
+Cadela|Laika, no espaço|1
+Calado|Pelé, quando poeta, segundo Romário|2
+Canção|A de ninar faz dormir|1
+Canhoto|Como Messi e Maradona|1
+Cantar|Quem o faz, seus males espanta|1
+Canudo|Virou papel para salvar a tartaruga|1
+Captar|Pegar o sinal no ar|2
+Caroço|A azeitona tem, o azeite não|1
+Carpir|Tirar o mato com a enxada|2
+Caução|Garantia do aluguel|2
+Ceifar|Fazer como a Morte, de foice|2
+Cereal|Café da manhã de caixa|1
+Certeza|Só da morte e dos impostos|2
+Cerzir|Remendar sem deixar marca|3
+Cessar|Verbo que pede fogo, na trégua|2
+Chaminé|Entrada do Papai Noel|1
+Chegar|Último ato da viagem|1
+Chorar|Inútil sobre o leite derramado|1
+Chover|Cair canivete, no exagero|2
+Cidade|São Paulo é, e também estado|1
+Cilada|É isto, Bino!|1
+Clamar|Gritar por justiça|2
+Cobiça|Olho grande no que é do vizinho|1
+Cócega|Faz rir sem piada|1
+Cochilo|Sono que não se admite|1
+Colcha|A de retalhos conta uma história|2
+Colchão|Cofre de quem desconfia do banco|2
+Coldre|Casa do revólver|2
+Colega|Divide a baia e o café|1
+Cólica|Dor que faz o bebê chorar|1
+Começo|Meio caminho andado, se for bom|2
+Compor|Fazer um samba|1
+Coriza|Nariz que não para de correr|2
+Correr|Se o fizer, o bicho pega|1
+Cravar|Acertar o placar do bolão|2
+Creche|Escola de fraldas|1
+Credor|Quem tem a receber|1
+Crescer|O que Peter Pan se recusa a fazer|1
+Crespo|Cabelo de cachinhos|1
+Cruzar|Passar a bola para a área|2
+Cunhado|Irmão que veio com o casamento|1
+Cuspir|Fazer isto no prato é ingratidão|1
+Década|Os anos 80, por exemplo|1
+Decano|O mais velho da academia|3
+Degrau|Unidade de escada|1
+Depois|Resposta preferida do preguiçoso|1
+Descer|Para isto, todo santo ajuda|1
+Desmaio|Queda de donzela de romance|2
+Discar|Girar os números no telefone antigo|2
+Divino|Apelido de Ademir da Guia|3
+Doador|Sangue bom|2
+Dobrar|Fazer como o sino que anuncia morte|2
+Dormir|Fazer oito horas de nada|1
+Dossiê|Pasta de segredos|2
+Embora|Ainda que, ou de partida|2
+Emitir|Soltar a nota fiscal|2
+Engolir|O que se faz com o sapo, a contragosto|1
+Enorme|Como o elefante na sala|1
+Ensino|Básico, médio ou superior|1
+Entrar|Bata antes de fazer isto|1
+Enviar|Apertar o botão e se arrepender|1
+Enxuto|Texto sem gordura|2
+Escolha|A de Sofia foi terrível|2
+Escova|Passa pelos dentes três vezes ao dia|1
+Escrita|Invenção dos sumérios|2
+Esguio|Alto e fino, como a girafa|2
+Esmola|Quando é demais, o santo desconfia|1
+Espiar|Olhar pelo buraco da fechadura|1
+Espiga|O milho antes da pipoca|1
+Esposa|Penélope, para Ulisses|2
+Estaca|Arma contra vampiro|1
+Esteio|Viga, ou quem sustenta a casa|3
+Estojo|Casa dos lápis|1
+Estria|Marca na pele que esticou|2
+Exalar|Soltar perfume|2
+Faceta|Um dos lados do diamante|2
+Farelo|O que sobra do biscoito na cama|1
+Febril|Como quem passa de 38 graus|1
+Feitiço|Às vezes vira contra o autor|1
+Ferida|Aquela em que se põe o dedo|2
+Fértil|Terra em que, se plantando, tudo dá|1
+Fervor|Fé em ebulição|2
+Fiança|Paga-se para sair da cadeia|1
+Finado|Tem seu dia em 2 de novembro|1
+Fingir|Fazer como o poeta, em Pessoa|2
+Físico|Einstein, Newton ou Lattes|1
+Flanco|Lateral do exército|2
+Forjar|Falsificar, ou bater ferro|2
+Franja|Cabelo que mora na testa|1
+Frasco|Casa do perfume|1
+Freada|Deixa marca no asfalto|1
+Frigir|Verbo dos ovos na hora da verdade|3
+Fronha|Roupa do travesseiro|1
+Fulano|Amigo de Sicrano e Beltrano|1
+Futuro|A Deus pertence|1
+Gaiola|Casa de canário|1
+Galeão|Aeroporto do Rio, ou navio de piratas|2
+Galera|Turma, ou barco a remo|2
+Galgar|Subir os degraus da carreira|3
+Garoar|Chover à paulistana|2
+Garupa|Lugar do carona na moto|1
+Gelado|Sorvete, em Lisboa|3
+Gemada|Ovo batido da vovó|2
+Gentil|Mãe assim, no Hino Nacional|2
+Geração|Perdida, para Gertrude Stein|3
+Gostar|Curtir, antes das redes|1
+Hangar|Garagem de avião|1
+Herdar|Ganhar depois do enterro|1
+Imitar|Fazer como o papagaio|1
+Inapto|Reprovado no exame|2
+Íntimo|Amigo que abre a geladeira|1
+Jamais|Nunca, com mais ênfase|1
+Jantar|Refeição à luz de velas|1
+Jazigo|Imóvel para a eternidade|2
+Jejuar|Preparar-se para o exame de sangue|1
+Joelho|Dobra-se para pedir a mão|1
+Jogador|Herói de Dostoiévski na roleta|3
+Julgar|Bater o martelo|2
+Juntar|O que se faz com os trapinhos|2
+Ladrar|O cão que faz isto não morde|1
+Lapela|Lugar do cravo no paletó|2
+Lápide|Pedra com a última frase|2
+Lastro|Peso que firma o navio|3
+Lavabo|Banheiro da visita|1
+Limiar|Soleira de uma nova era|3
+Livrar|Verbo do mal, no fim do pai-nosso|2
+Maciço|Como o ouro sem truque|2
+Madame|Tratamento de Bovary|2
+Marido|Vadinho, para Dona Flor|2
+Maroto|Como o sorriso de quem aprontou|2
+Matraz|Balão de vidro do químico|3
+Mendigo|Disfarce de Ulisses em Ítaca|3
+Menina|A dos olhos é a preferida|1
+Menino|O Maluquinho, de Ziraldo|1
+Milênio|Virou em 2001, não em 2000|2
+Minuto|O de silêncio homenageia|1
+Míssil|Voa com endereço e não volta|2
+Monstro|Frankenstein é o pai, não ele|2
+Morada|Endereço, em Portugal|2
+Morrer|Esticar as canelas|1
+Muleta|Apoio de perna quebrada, ou do toureiro|2
+Neutro|Como o pH 7, ou país sem lado|2
+Nítido|Como a foto em foco|1
+Normal|De perto ninguém é, canta Caetano|2
+Notícia|A ruim chega depressa|1
+Novena|Reza em dias seguidos|2
+Noviça|A rebelde do musical dos Alpes|1
+Ocular|Como a testemunha que viu tudo|2
+Oculto|Sujeito que não se mostra na frase|1
+Oitavo|Lugar de agosto no calendário|1
+Olaria|Fábrica de tijolos|2
+Oração|Frase com verbo, ou reza|2
+Orador|Cícero, no Senado|2
+Orgulho|Par do preconceito, em Jane Austen|1
+Origem|A das espécies é obra de Darwin|1
+Otário|Vítima do malandro|1
+Ourela|Beirada do tecido|3
+Ousado|Que salta sem rede|2
+Ovação|Aplauso de pé|2
+Paixão|A de Cristo é na sexta|1
+Palavra|Peça deste jogo|1
+Paletó|Metade de cima do terno|1
+Patada|Grosseria em forma de resposta|1
+Peludo|Como o Chewbacca|1
+Pensar|Verbo que vem antes do logo existo|1
+Pequeno|Como o Príncipe de Saint-Exupéry|1
+Pescar|Melhor ensinar isto que dar o peixe|1
+Picada|Trilha no mato, ou do mosquito|2
+Pinote|Salto de cavalo xucro|2
+Pintar|Verbo do sete, para as crianças|1
+Piscar|Fechar um olho em cumplicidade|1
+Planar|Voar sem motor|2
+Planeta|O que Plutão deixou de ser|1
+Poeira|Sacode-se antes da volta por cima|1
+Ponche|Bebida de baile americano|2
+Postal|Cartão que diz estive aqui|1
+Poupar|Encher o porquinho|1
+Pranto|Choro de letra de samba|2
+Prédio|Tem síndico e elevador|1
+Prever|Fazer como a cartomante|1
+Querer|É poder|1
+Rábano|Parente do nabo e da mostarda|3
+Rapina|Especialidade da águia e do gavião|2
+Reboco|Esconde o tijolo da parede|2
+Regime|Dieta, ou forma de governo|1
+Render|Dar juros, ou trocar a guarda|2
+Resumo|Livro para véspera de prova|1
+Retiro|O dos Artistas acolhe atores no Rio|3
+Riscar|Acender o fósforo|2
+Roncar|Dormir com trilha sonora|1
+Roubar|O que Robin Hood fazia com os ricos|1
+Sábado|Porque hoje é este dia, em Vinicius|2
+Sacola|O supermercado cobra por ela|1
+Saltar|Descer do ônibus, no Rio|2
+Segundo|O primeiro a perder|2
+Seleto|Como o grupo de poucos e bons|2
+Sentir|O que o coração faz se os olhos veem|2
+Serrar|Cortar madeira, ou filar cigarro|2
+Sétimo|Como o selo de Bergman|3
+Severo|Prenome do professor Snape|2
+Sobrar|Ficar para o almoço de amanhã|1
+Sofrer|O verbo do torcedor|1
+Soldado|Ryan, para Spielberg|2
+Sondar|Perguntar como quem não quer nada|2
+Sonhar|Fazer como Martin Luther King|1
+Soprar|Apagar a vela do bolo|1
+Sorrir|Obedecer ao fotógrafo|1
+Subida|Nela, santo nenhum ajuda|2
+Súbito|De repente|2
+Sucata|Matéria-prima do ferro-velho|1
+Suéter|Presente de tia no inverno|2
+Sumiço|O da meia na máquina é mistério|1
+Também|Resposta ao eu te amo|1
+Tardar|O que a justiça faz, mas sem falhar|2
+Telhado|Quem tem o de vidro não atira pedra|1
+Tender|O presunto do Natal|1
+Tímido|Fica vermelho à toa|1
+Tingir|Esconder os brancos|2
+Tipoia|Rede para o braço quebrado|2
+Tombar|Cair, ou virar patrimônio|2
+Torcer|Vestir a camisa na arquibancada|1
+Torrar|Gastar todo o salário|1
+Trança|Escada de Rapunzel|1
+Trecho|Pedaço de estrada ou de livro|2
+Túmulo|Boca de quem guarda segredo|2
+Turista|Mochila, mapa e selfie|1
+Tutela|Guarda legal do menor|2
+Último|Posição de quem ri melhor|2
+Vagido|Choro de recém-nascido|3
+Valise|Mala pequena e elegante|3
+Varrer|Pôr a sujeira debaixo do tapete|1
+Veneta|Impulso que dá de repente|3
+Vergar|Curvar como o bambu|3
+Vingar|Dar o troco, ou dar certo|2
+Virgem|Signo de setembro|1
+Visita|Vassoura atrás da porta a espanta|1
+Vitela|Carne de bezerro|2
+Xereta|Abre a gaveta dos outros|1
+Zarpar|Levantar âncora|2
+Zinabre|Verde do cobre velho|3
+Zoeira|Não tem limites, na internet|1

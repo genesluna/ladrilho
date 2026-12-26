@@ -849,3 +849,195 @@ Gestão|Troca de quatro em quatro anos na prefeitura|2
 Mandato|Prazo de validade do síndico|1
 Síndico|Gestor sem salário de projeto sem fim|1
 Assembleia|Reunião de condomínio com nome solene|1
+
+# Reforço
+Aceito|"Li e...", mentira de um clique|1
+Adesão|Contrato que se assina sem negociar|2
+Adendo|O que o contrato ganha depois de pronto|2
+Acuado|Negociador sem plano B|2
+Afago|Elogio que antecede o pedido|2
+Afiado|Discurso ensaiado ou faca de churrasco|1
+Afinco|Dedicação que o chefe elogia sem pagar|2
+Afoito|Promete a data antes de ver o escopo|2
+Ajuste|Fiscal, começa cortando o cafezinho|2
+Alheio|Trabalho que se estima com facilidade|2
+Alívio|O que se sente quando cancelam a reunião|1
+Antes|Quando o risco deveria ser levantado|1
+Apego|Mantém vivo o projeto que já morreu|2
+Aperto|De mão ou de cinto, conforme a verba|1
+Apoio|O moral não paga hora extra|2
+Aporte|Cheque do investidor à empresa|2
+Arcar|Ficar com a conta e as consequências|2
+Bancar|Pagar a conta ou fazer-se de valente|2
+Birra|Negociação da criança no mercado|1
+Briga|Reunião sem pauta e sem modos|1
+Cacife|O que falta a quem blefa alto|2
+Chão|O de fábrica é onde o gemba acontece|2
+Chavão|"Pensar fora da caixa", por exemplo|1
+Ciente|Resposta seca ao memorando|1
+Começo|A parte mais otimista do projeto|1
+Comitê|Grupo que decide, em conjunto, nada decidir|2
+Camelo|Cavalo desenhado por um comitê|3
+Compra|Pede três orçamentos no setor público|2
+Credor|Tem memória melhor que a do devedor|1
+Debate|Reunião com cronômetro e réplica|1
+Depois|Quando tudo vai ser documentado|1
+Dobrar|Fazer com a estimativa, por garantia|2
+Dobro|Quanto custa o que era para ontem|1
+Ensejo|Aproveita-se no fim do ofício|3
+Enxuto|O time depois de três cortes|1
+Estafa|Burnout no tempo da vovó|2
+Expert|Chamam-no para dizer sim ao cliente|2
+Fácil|Adjetivo de quem não vai executar|1
+Fardo|Peso que o gerente chama de oportunidade|2
+Faxina|Falta uma no backlog e na geladeira|1
+Firma|Empresa que também é assinatura|1
+Fixo|Preço que ignora a mudança de escopo|2
+Freela|Bico com nota fiscal|2
+Fulano|Responsável por tarefa sem responsável|2
+Futuro|Onde o roadmap tem certeza|1
+Gerir|Fazer o que o PMBOK ensina|2
+Guichê|Janelinha que manda pegar outra senha|1
+Hábil|Assim é o tempo que basta, no juridiquês|3
+Impor|Decidir sem consultar o time|1
+Jogada|De mestre, depois que deu certo|1
+Junta|A comercial registra a empresa|2
+Lábia|Talento do vendedor que não vai no CRM|2
+Lastro|Garantia por trás da moeda|2
+Mandar|Verbo do chefe, não do líder|1
+Manter|Verbo com menos glamour que criar|2
+Mediar|Ficar entre dois diretores|1
+Mérito|Do chefe, quando dá certo|1
+Minuta|Contrato em fase de rascunho|2
+Morno|Café e interesse no fim da reunião|1
+Negar|Primeira reação ao atraso|2
+Orçar|Pôr preço no que ninguém definiu|1
+Pago|Estado feliz do boleto|1
+Papo|Reto, dispensa slides|1
+Parar|A parte difícil do projeto sem futuro|2
+Pedido|Vira exigência no segundo e-mail|1
+Podar|Cortar galho ou escopo|1
+Pouco|Falta sempre isso, diz o otimista|1
+Prever|Adivinhar com planilha|1
+Ratear|Dividir a despesa entre os setores|2
+Reagir|Administrar sem planejar|2
+Receio|Motivo calado de quem não deu a data|2
+Rombo|Buraco no caixa|1
+Setor|Cada um culpa o outro pelo atraso|1
+Sobrar|Verbo raro para tempo e verba|1
+Tardio|Aviso de risco na véspera|2
+Tenso|Clima da reunião com o RH presente|1
+Vencer|O que fazem o campeão e o boleto|1
+Viável|O "V" do MVP, já traduzido|2
+Viagem|Reunião de uma hora, dois dias fora|1
+Visita|O cliente a faz, e a mesa fica arrumada|1
+Acesso|Pede-se no primeiro dia, chega no trigésimo|1
+Amigo|Cliente que quer desconto e prioridade|1
+Anuir|Concordar, em tom de cartório|3
+Bomba|Estoura na mão do gerente novo|1
+Canal|O Slack tem um para cada assunto morto|2
+Choque|De gestão, promete o diretor novo|2
+Cúpula|Reunião de chefes de Estado|1
+Folha|A de pagamento pesa mais que papel|1
+Força|Abre a FOFA, antes da oportunidade|2
+Frente|Quem abre várias não avança em nenhuma|2
+Ganho|Os dois lados o têm no bom acordo|2
+Grupo|Nele todos visualizam, ninguém responde|1
+Humor|O do chefe define o da reunião|1
+Ideia|Vale pouco sem execução|1
+Jargão|Dialeto do consultor|1
+Lanche|Atrai o time para a reunião das seis|1
+Legado|Herança que ninguém quer manter|1
+Linha|A do tempo vai do sonho ao atraso|2
+Método|Cada consultoria vende o seu|1
+Moroso|Trâmite de repartição|2
+Obra|Projeto com tapume e atraso|1
+Ócio|O criativo é de Domenico De Masi|3
+Ônus|O da prova cabe a quem acusa|2
+Porta|A da chefia está sempre aberta, dizem|1
+Praxe|Faz-se assim porque sempre se fez|2
+Refém|Empresa de um só fornecedor|2
+Sonho|É grande no livro sobre Lemann e sócios|3
+Status|Pergunta-se por ele, responde-se "quase"|1
+Suor|Vence a inspiração por 99 a 1, para Edison|2
+Tempo|É dinheiro, segundo Franklin|1
+Útil|Dia que conta no prazo|1
+Kano|Professor dos requisitos que encantam|3
+Miro|Quadro branco que dispensa apagador|3
+Gall|Sistema complexo nasce de um simples, disse|3
+Boyd|Piloto que observa, orienta, decide e age|3
+Moltke|Viu que o plano não sobrevive ao inimigo|3
+Ansoff|Matriz de produtos e mercados|3
+Belbin|Listou nove papéis numa equipe|3
+Lewin|Descongelar, mudar, recongelar|3
+Kotter|Oito passos para mudar a empresa|3
+Sinek|Comece pelo porquê, aconselha|3
+Obeya|Sala grande da Toyota, em japonês|3
+Capex|Gasto que vira patrimônio (sigla)|3
+Opex|Gasto do dia a dia da operação (sigla)|3
+Ebitda|Lucro antes de quase tudo (sigla)|3
+Churn|Taxa de clientes que dão tchau|3
+Canvas|Modelo de negócio em nove blocos|3
+Abilene|Viagem que ninguém queria e todos aprovaram|3
+Stigler|Diz que lei nenhuma leva o nome do autor|3
+Zeigarnik|Notou que tarefa inacabada não sai da cabeça|3
+Ringelmann|Em grupo, cada um puxa menos a corda, viu|3
+McGregor|Douglas das teorias X e Y|3
+Herzberg|Separou higiene de motivação|3
+Goleman|Popularizou a inteligência emocional|3
+Schwaber|Ken, um dos pais do Scrum|3
+Timebox|Caixa em que só cabem minutos|3
+Agilizar|Pedir pressa com verbo de reunião|1
+Aguardar|Fazer o que pede a musiquinha do SAC|1
+Apresentar|Ler em voz alta o que já está no slide|1
+Arredondar|Passar de 7,6 para 8 na estimativa|1
+Assumir|Tomar posse ou admitir a culpa|1
+Bagunça|Organização que só o dono entende|1
+Calendário|Só ele não aceita renegociar|2
+Canetada|Decisão de um só, sem debate|2
+Cobrança|"Só passando para saber..."|2
+Comissão|Percentual do corretor|1
+Complexo|Nele a causa só se vê depois, no Cynefin|3
+Compromisso|A agenda o marca, o noivo o assume|1
+Concluir|O verbo mais raro do cronograma|2
+Conclave|Reunião que acaba em fumaça branca|1
+Confiança|Leva anos e se perde num e-mail|1
+Consórcio|Sorteia o carro entre os que pagam|1
+Convocar|Convidar sem opção de recusa|1
+Decolar|O que o projeto fará quando sair a verba|2
+Desculpa|Trânsito, chuva ou internet|1
+Desistir|Decisão que o custo afundado atrapalha|2
+Diretriz|Ordem em tom de sugestão|2
+Embargo|Paralisa a obra e a exportação|2
+Empenho|Dedicação, ou reserva de verba pública|3
+Encargo|Peso da folha além do salário|2
+Encurtar|Melhor coisa a fazer com a reunião|2
+Endosso|Assinatura no verso do cheque|3
+Engavetar|Arquivar sem dizer que acabou|1
+Enrolar|Falar meia hora sem dar a data|1
+Estorno|Dinheiro que volta à fatura|2
+Exigente|Cliente difícil, em versão educada|2
+Extrato|De tomate ou da conta|1
+Holofote|Ilumina quem apresenta, não quem fez|2
+Inadiável|Reunião remarcada só três vezes|2
+Interino|Chefe até segunda ordem|2
+Inventário|Conta o estoque ou reparte a herança|2
+Logística|Faz o caminhão chegar antes da falta|2
+Melhoria|É contínua na cartilha do kaizen|2
+Objetivo|O OKR começa por ele|2
+Otimismo|Método de estimativa mais difundido|2
+Parceiro|Fornecedor, quando se quer desconto|2
+Pendência|Item que passa de ata em ata|2
+Pontual|Chega na hora e espera os outros|1
+Prometer|Verbo do vendedor que o time cumpre|2
+Prorrogar|Esticar o prazo com elegância|1
+Protelar|Empurrar com a barriga, em tom culto|2
+Provisório|Adjetivo do que vai ficar para sempre|1
+Quinzena|Duração comum da sprint|2
+Reembolso|Volta do táxi, com recibo|1
+Recesso|Férias do Congresso|1
+Renunciar|Deixar o cargo por vontade própria|1
+Ressalva|"Aprovado, mas..."|2
+Sobreaviso|Plantão em casa, de celular na mão|2
+Trâmite|Passeio do processo pelas mesas|2
+Votação|Decide quando a conversa não decide|1

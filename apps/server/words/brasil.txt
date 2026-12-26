@@ -697,3 +697,365 @@ Tuiuiú|Ave símbolo do Pantanal|1
 Jacu|Ave que rende café caro|2
 Vira-lata|Caramelo sem pedigree|1
 Caramelo|Vira-lata que virou símbolo|1
+
+# Reforço
+Arre|Interjeição de quem já se irritou|2
+Baru|Castanha torrada do cerrado|2
+Bets|Jogo de taco na rua, para o curitibano|2
+Bixo|Calouro com erro de ortografia proposital|1
+Bofe|Homem bonito ou pulmão de boi|2
+Duro|Sem um tostão no bolso|1
+Eita|Espanto que serve do susto à fofoca|1
+Embu|Cidade paulista "das Artes"|2
+Gari|Sambou de vassoura na Sapucaí, de laranja|1
+Goró|Bebida de quem já está alto|2
+Gude|Bolinha de vidro disputada no chão de terra|1
+Ioiô|Vai e volta preso ao dedo|1
+Jeri|Vila cearense de dunas, para os íntimos|1
+Jipe|Leva turista para sacolejar nas dunas|1
+Osga|Lagartixa, no Norte|3
+Papo|O reto dispensa rodeios|1
+Peji|Altar do candomblé|3
+Pila|Um real, para o gaúcho|1
+Pito|Cachimbo caipira ou bronca|2
+Pitu|Camarão de rio em rótulo de cachaça|2
+Psiu|Pede silêncio ou chama a atenção|1
+Putz|Reação ao lembrar do ferro ligado|1
+Reza|A braba espanta até assombração|2
+Rifa|Vende muitos números para um só ganhar|1
+Susi|Boneca da Estrela, rival da Barbie|2
+Tarô|Cartas que leem você|1
+Tazo|Disquinho que vinha no salgadinho|2
+Toré|Dança ritual de povos indígenas do Nordeste|3
+Txai|Companheiro indígena e disco de Milton|3
+Vish|Lá vem problema, em quatro letras|1
+Xará|Atende pelo mesmo nome que você|1
+Zoar|Fazer graça com a cara da turma|1
+Bata|Blusa solta da baiana de acarajé|2
+Bidê|Vizinho do vaso nos banheiros da vovó|1
+Bisa|Mãe da vó|1
+Ludo|Tabuleiro de dado e peões de quatro cores|1
+Meme|Vira figurinha do grupo no mesmo dia|1
+Miss|Faixa, coroa e sonho de paz mundial|1
+Neca|Nada, de pitibiriba|2
+Peba|Tatu, ou coisa ordinária no Nordeste|3
+Pife|Baralho de trincas e sequências|2
+Rabo|O de galo é drinque de balcão|1
+Rebu|Confusão que já foi título de novela|2
+Vick|Pote azul que a mãe esfrega no peito|1
+Vina|Salsicha do cachorro-quente curitibano|2
+Vôte|Espanto de mato-grossense|3
+Chão|Cama da visita que não avisou|2
+Tapa|O no visual não dói|1
+Puba|Massa de mandioca fermentada para bolo|2
+Beata|Primeira a chegar à missa|1
+Bebum|Sai do bar trançando as pernas|1
+Bicão|Come na festa sem conhecer o dono|1
+Birra|Show da criança no chão do mercado|1
+Buquê|Voa da noiva para as solteiras|1
+Butiá|Fruta que cai do bolso do gaúcho espantado|2
+Carão|Bronca que se leva no Nordeste|2
+Causo|História que o caipira jura ser verdade|2
+Ceasa|Onde o feirante se abastece (sigla)|2
+Cerol|Cola com vidro, proibida na pipa|1
+Chapa|Amigo, ou onde o pão ganha manteiga|1
+Chibé|Farinha com água do ribeirinho|3
+Crush|Paixonite da era dos aplicativos|1
+Cueca|Quando é virada, vira doce frito no Sul|2
+Cuité|Fruto que, seco, serve de vasilha no sertão|3
+Dogão|Salsicha com purê às três da manhã|1
+Ekedi|Cuida do orixá em transe, sem incorporar|3
+Engov|Um antes, outro depois da bebedeira|1
+Genro|Convidado que a sogra avalia|1
+Grude|Cola caseira ou namoro sem respiro|2
+Ibeji|Os gêmeos entre os orixás|3
+Irado|Muito legal, sem nenhuma raiva|1
+Logun|Edé, filho de Oxum e Oxóssi|3
+Migué|Desculpa esfarrapada que se dá|1
+Omolu|Orixá coberto de palha|2
+Orixá|Cada cabeça tem o seu, no candomblé|2
+Pemba|Giz dos pontos riscados na umbanda|3
+Peraí|Um minutinho, dito às pressas|1
+Porre|Rende amnésia e dor de cabeça|1
+Posto|O Nove é ponto de encontro em Ipanema|2
+Quina|Quase uma sena|2
+Raspa|A do tacho é o último filho|2
+Sarro|Quem zomba tira|1
+Sogra|A língua dela apita na festa infantil|2
+Sussa|Tranquilo, para o paulistano|2
+Tchau|Adeus que herdamos dos italianos|1
+Terço|Reza-se conta por conta|1
+Treco|Objeto sem nome ou mal súbito|1
+Trevo|Com quatro folhas, dá sorte|1
+Trapo|Quem vai morar com o amor junta o seu|2
+Urutu|Cobra da cruz na testa|2
+Uvaia|Fruta amarela e azeda da Mata Atlântica|3
+Valeu|Obrigado entre amigos|1
+Varal|Estende roupa e também cordel|1
+Zorra|Era total nos sábados da Globo|1
+Fiapo|Fica no dente depois da manga|1
+Baita|Enorme, no Sul|1
+Banzé|Algazarra com nome de filhote da Disney|2
+Batom|Denuncia o beijo no colarinho|1
+Bazar|Venda beneficente da paróquia|1
+Bedel|Vigia do corredor da escola|2
+Beiço|Quem dá não paga a conta|2
+Binga|Isqueiro do caipira|3
+Bisca|Jogo de cartas ou pessoa que não presta|2
+Bobes|Rolinhos no cabelo de Dona Hermínia|1
+Bulir|Mexer onde não deve, no Nordeste|2
+Capaz|"Imagina!", no Rio Grande do Sul|2
+Chulé|Perfume de tênis sem meia|1
+Dinda|Título carinhoso de quem batiza|1
+Dodói|Machucado que sara com beijinho|1
+Frisa|Lugar na Sapucaí rente à pista|2
+Gelol|"Não basta ser pai", dizia o anúncio|2
+Gumex|Fixador do topete do vovô|3
+Halls|Bala preta que refresca até a alma|1
+Jirau|Estrado de varas da casa sertaneja|3
+Laquê|Spray que segura o penteado da madrinha|1
+Lomba|Ladeira, para o porto-alegrense|2
+Maués|Cidade amazonense do guaraná|3
+Neném|Dorme antes que a Cuca venha pegar|1
+Paiol|Onde o sitiante guarda o milho|2
+Pança|Barriga de quem não dispensa o torresmo|1
+Penal|Estojo escolar em Curitiba|2
+Perua|Kombi escolar ou dama espalhafatosa|1
+Phebo|Sabonete escuro nascido em Belém|2
+Pitiú|Cheiro forte de peixe, em Belém|3
+Rouge|Blush da vovó e grupo do "Ragatanga"|1
+Sueca|Baralho em dupla ou loira nórdica|2
+Surra|A de beijos não dói|1
+Tchan|Grupo baiano que mandava segurar e amarrar|1
+Timbu|Gambá, para o pernambucano|3
+Tiziu|Passarinho preto que canta aos pulinhos|2
+Toddy|Achocolatado de vaquinhas no comercial|1
+Xexéu|Ave preta e amarela que imita as outras|3
+Caçuá|Cesto no lombo do jegue|3
+Krahô|Povo do Tocantins que corre com toras|3
+Tatuí|Bichinho que se enterra na beira do mar|2
+Thomé|São das Letras, em Minas mística|2
+Rural|Programa da Globo que madruga no domingo|2
+Fulni-ô|Povo pernambucano que preserva o iatê|3
+Arreda|Sai para lá, em Minas|2
+Azarar|Paquerar, na gíria do surfista|2
+Babado|Fofoca fresca ou enfeite da saia|1
+Baiana|Tem ala na escola e tabuleiro na rua|1
+Bailão|Dança do interior no fim de semana|1
+Bibelô|Enfeite em que a visita esbarra|1
+Bodega|Venda nordestina que anota o fiado|2
+Boiúna|Serpente dos rios da Amazônia|3
+Bolado|Grilado, no Rio|1
+Boneca|A de milho é brinquedo da roça|1
+Botija|O flagrado estava com a boca nela|1
+Bróder|Amigo do surfista, com sotaque inglês|1
+Bronco|Papel de Ronald Golias ou sujeito rude|2
+Cabaça|Vira caixa do berimbau ou cantil|2
+Caçula|Herda a roupa dos irmãos|1
+Cafofo|Lar pequeno e querido do solteiro|1
+Cancão|De Fogo, malandro do cordel|3
+Caraca|Espanto carioca de três sílabas|1
+Cigana|Lê a mão na praça|1
+Cirilo|Suspirava por Maria Joaquina|2
+Colcha|A de retalhos junta pedaços|1
+Damião|Parceiro de Cosme nos doces de setembro|1
+Dindim|Grana, ou geladinho no Nordeste|2
+Divino|Festa da pomba e do imperador menino|2
+Doutor|Tratamento dado a quem usa gravata|2
+Espora|Fica no calcanhar do peão|1
+Flerte|Troca de olhares no salão|1
+Fobica|Calhambeque que foi o primeiro trio|2
+Fulano|Amigo de beltrano e sicrano|1
+Fuxico|Flor de retalho ou disse me disse|2
+Gaiola|Prende canário ou navega o São Francisco|2
+Galera|Turma animada ou navio antigo|1
+Galpão|Abriga o fogo de chão do gaúcho|2
+Geleca|Gosma verde de brinquedo|1
+Genius|Brinquedo de repetir cores e sons|2
+Glu-glu|Bordão de peru de Sérgio Mallandro|2
+Gringo|Paga caro pela canga em Copacabana|1
+Jerico|É dele a ideia sem pé nem cabeça|1
+Joelho|Salgado carioca que também dobra|2
+Jujuba|Bala de goma colorida|1
+Jurema|Árvore e bebida ritual do sertão|2
+Karajá|Povo das bonecas ritxoko|3
+Lacrar|Arrasar na internet ou fechar a carta|1
+Lafond|Jorge, a Vera Verão|2
+Licuri|Coquinho do sertão baiano|3
+Litrão|Cerveja do boteco para dividir|1
+Macuxi|Povo de Raposa Serra do Sol|3
+Maruim|Mosquitinho que ataca no mangue|2
+Mesada|Salário de criança|1
+Milhar|Aposta de quatro números no bicho|2
+Moquém|Grelha indígena de assar carne|3
+Novena|Reza que dura mais de uma semana|1
+Olaria|Faz tijolos e batiza bairro carioca|2
+Oleiro|Artesão de mãos no barro|1
+Padoca|Pão na chapa e média, em bom paulistanês|1
+Paixão|Dá nome à sexta-feira sem carne|1
+Partiu|Legenda de quem está de saída|1
+Patota|Turma, na gíria dos anos 70|2
+Peleja|Duelo de cantadores no cordel|2
+Penedo|Distrito fluminense que tem Papai Noel|2
+Plumas|Vão com os paetês na fantasia de luxo|1
+Podrão|Sanduíche de rua que salva a madrugada|1
+Pôquer|Carteado de quem sabe fazer cara de nada|1
+Rolimã|Faz o carrinho descer a ladeira|1
+Sacola|A de plástico guarda outras na cozinha|1
+Sapoti|Fruta que apelidou Ângela Maria|2
+Tareco|Biscoitinho pernambucano, par da mariola|3
+Tender|Presunto natalino cravejado|1
+Tipoia|Rede para criança ou braço quebrado|2
+Tralha|Lota o porta-malas na ida à praia|1
+Tranca|Jogo de cartas que fecha a porta|1
+Traque|Estalo junino que não assusta ninguém|2
+Tucumã|Recheia o x-caboquinho em Manaus|2
+Vacilo|Bobeira que o mano não perdoa|1
+Xaveco|Cantada ou amigo do Cebolinha|2
+Xucuru|Povo da Serra do Ororubá, em Pernambuco|3
+Zoeira|Não tem limites, segundo a internet|1
+Anágua|Vai por baixo da saia rodada|2
+Avexar|Apressar, no Nordeste|2
+Balela|Conversa sem fundamento|1
+Bitoca|Beijinho que mal encosta|1
+Bituca|Sobra do cigarro ou apelido de Milton|2
+Bolovo|Salgado de carne com gema no miolo|2
+Brotas|Cidade paulista do rafting|2
+Bumbum|O do sortudo nasceu virado para a Lua|1
+Cafifa|Pipa, em Niterói|3
+Cafona|Como o pinguim em cima da geladeira|2
+Capeta|Menino que não para quieto|1
+Chimia|Geleia de passar no pão, no Sul|2
+Cucuia|Para onde vai o que se perdeu|2
+Escopa|Jogo de cartas que soma quinze|2
+Fajuto|Falso e mal-acabado|1
+Franja|Corte feito em casa que gera remorso|1
+Inhaca|Fedor que não larga|2
+Juriti|Pombinha de canto triste da mata|2
+Jururu|Tristonho, de cabeça baixa|1
+Ki-Suco|Refresco em pó que pintava a língua|1
+Kitnet|Cama, fogão e sala num cômodo só|1
+Lapada|Dose de cachaça virada, no Nordeste|2
+Madame|Tem chofer e cachorrinho no colo|1
+Mamona|Assassina, no plural, em banda de Guarulhos|2
+Marafo|Cachaça, na umbanda|3
+Miriti|Palmeira dos brinquedos de Abaetetuba|3
+Mullet|Cabelo curto na frente e longo atrás|1
+Muxoxo|Estalo de desdém com a boca|2
+Nescau|Pó que prometia "energia que dá gosto"|1
+Patati|Palhaço de dupla infantil quase homônima|1
+Piriri|Castigo da maionese ao sol|1
+Potoca|Mentira, no Nordeste|2
+Rabeta|Motor que empurra a canoa amazônica|2
+Sapeca|Criança que apronta e ri|1
+Sarado|Curado ou cheio de músculos|1
+Sovaco|Axila sem cerimônia|1
+Textão|Desabafo de rede social que poucos terminam|1
+Topete|Cabelo erguido, ou atrevimento|1
+Viçosa|Cidade mineira do doce de leite|2
+Zunzum|Boato que corre em voz baixa|1
+Abaeté|Lagoa escura de Itapuã|2
+Joelma|Ex-Calypso que bate o cabelo|1
+Pablo|"Qual é a música?", perguntava-lhe Silvio|2
+Cuca|Bruxa loira do Sítio ou bolo de farofa|1
+Siri|Anda de lado e vira casquinha|1
+Sagu|Bolinhas no vinho, sobremesa gaúcha|1
+Chita|Tecido florido da quadrilha|1
+Judas|Malhado no Sábado de Aleluia|1
+Pastel|Vento frito na feira|1
+Xepa|Fim de feira com preço baixo|1
+Peteca|Quem vacila deixa cair|1
+Pião|Dança na ponta do prego, puxado por fieira|1
+Galo|Da Madrugada, no Recife|1
+Vatapá|Creme de dendê que recheia o acarajé|1
+Caruru|Quiabo na festa de Cosme|2
+Coxinha|Gota empanada de frango|1
+Paçoca|Amendoim que esfarela na festa junina|1
+Pamonha|Vem no carro de som, direto de Piracicaba|1
+Quindim|Amarelo de gema, brilha na vitrine|1
+Carranca|Careta na proa do São Francisco|2
+Rapadura|É doce, mas não é mole|1
+Abayomi|Boneca de pano sem cola nem costura|3
+Adoleta|Brincadeira de bater as mãos em roda|2
+Armazém|Secos e molhados de antigamente|1
+Bambolê|Gira na cintura|1
+Barraco|Quem arma um briga em público|1
+Bermuda|Calça que parou no joelho|1
+Bodoque|Arma de menino contra passarinho|2
+Bombril|Mil e uma utilidades, até na antena|1
+Botijão|Veste capa de crochê na cozinha|1
+Bufunfa|Dinheiro que enche o bolso, na gíria|1
+Cafundó|Fim de mundo onde Judas perdeu as botas|1
+Caiçara|Morador tradicional do litoral paulista|2
+Catuaba|Casca dita afrodisíaca que virou bebida|2
+Caxambu|Cidade mineira das águas gasosas|2
+Cochilo|Sono curto depois da feijoada|1
+Comadre|Vizinha promovida no batizado|1
+Corujão|Filme da Globo para quem tem insônia|1
+Cunhado|Vem de brinde com o casamento|1
+Curumim|Menino da aldeia|1
+Fedelho|Criança metida a adulto|2
+Footing|Paquera a pé em volta do coreto|3
+Fazenda|Reality show de famosos no curral|1
+Glitter|Folia que só sai da pele na Páscoa|1
+Jaraqui|Quem come não sai mais de Manaus|3
+Jerimum|Abóbora, no Nordeste|1
+Lapinha|Presépio nordestino|2
+Magrela|Bicicleta, na gíria|1
+Mancada|Fora que se dá sem querer|1
+Mariola|Doce de banana em barrinha|2
+Matinta|Velha que assobia à noite e pede tabaco|2
+Merreca|Quantia ridícula|1
+Moleque|O pé dele é doce de amendoim|1
+Motoboy|Leva a pizza costurando o trânsito|1
+Padeiro|Acorda cedo para a massa crescer|1
+Papangu|Mascarado do carnaval de Bezerros|2
+Paquera|Olhares antes do pedido de namoro|1
+Penetra|Convidado de si mesmo|1
+Pileque|Efeito de umas a mais|1
+Pitomba|Fruta de rua que se chupa até o caroço|2
+Pochete|Bolsa de cintura que a moda perdoou|1
+Rabiola|Cauda da pipa|1
+Ratinho|Apresentador de bigode do SBT|1
+Salinas|Cidade mineira da cachaça|2
+Samburá|Cesto do pescador|2
+Supimpa|Excelente, no tempo do vovô|1
+Tarrafa|Rede de pesca lançada à mão|2
+Teleton|Maratona do SBT pela AACD|1
+Vidente|Lê o futuro com hora marcada|1
+Visagem|Assombração, no Norte|3
+Cacimba|Poço raso do sertão|2
+Carniça|Brincadeira de pular as costas do outro|2
+Cascudo|Peixe de fundo ou golpe na cabeça|2
+Chalana|Barco do Pantanal que virou canção|2
+Fogaréu|Procissão de encapuzados em Goiás|2
+Fricote|Manha, ou sucesso de Luiz Caldas|2
+Garnisé|Galo pequeno e brigão|2
+Gincana|Tarefas malucas entre equipes da escola|1
+Kichute|Tênis preto amarrado na canela|2
+Melissa|Sandália de plástico cheirosa|1
+Mutreta|Trapaça combinada às escondidas|2
+Quixadá|Cidade cearense da Galinha Choca|3
+Resta um|Tabuleiro em que se joga sozinho|1
+Selinho|Beijo no sofá da Hebe|1
+Tramela|Tranca de madeira da porta da roça|2
+Tubaína|Refrigerante do interior paulista|1
+Varanda|Lugar da rede e da prosa|1
+Adedonha|Stop, em outros cantos do país|2
+Apoteose|Praça no fim da Sapucaí|1
+Bate-bola|Mascarado do subúrbio carioca|2
+Bernunça|Engole crianças no boi de mamão|3
+Bilboquê|Bola furada que procura o pino|2
+Borocoxô|Desanimado, sem viço|2
+Camburão|Viatura em que ninguém quer carona|1
+Micareta|Carnaval fora de época|1
+Pindaíba|Falta total de dinheiro|1
+Ver-o-Peso|Mercado de Belém|1
+Varginha|Cidade mineira do ET|1
+Fliperama|Casa de fichas e joysticks|1
+Globeleza|Vinheta sambista de fevereiro|1
+Réveillon|Roupa branca e sete ondas|1
+Piripaque|Deixava o Chaves duro e curvado|1
+Tecnobrega|Som das aparelhagens do Pará|2
+Flanelinha|Dono da rua na hora de estacionar|1
+Chupa-cabra|Terror dos sítios nos anos 90|1

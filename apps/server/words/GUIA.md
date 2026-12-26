@@ -8,7 +8,7 @@ acostumado às cruzadas diretas de revista. A dica aparece dentro de uma casa pe
 ## Resposta
 - De 2 a 14 letras depois de tirar acentos, espaços e hifens. Escreva com a grafia correta (`Açaí`).
 - Uma palavra só, sempre que der. Expressões e nomes compostos só quando são muito conhecidos.
-- Sem repetição dentro do arquivo. Nada de plural ou conjugação só para fazer volume.
+- Sem repetição dentro do arquivo, salvo as de até 5 letras, que podem ter várias dicas (veja abaixo). Nada de plural ou conjugação só para fazer volume.
 - A grade é um retângulo cheio, com muitos cruzamentos. Por isso, **ao menos metade das entradas
   deve ter de 3 a 6 letras**, com letras comuns (A, E, O, I, R, S, T, N, L, M). O resto, de 7 a 11.
 
@@ -22,6 +22,11 @@ acostumado às cruzadas diretas de revista. A dica aparece dentro de uma casa pe
 - Não contém a resposta, nem o mesmo radical.
 - Sem ofensa a grupos, sem baixaria, sem política partidária atual.
 - Varie a forma: não comece várias seguidas do mesmo jeito.
+
+## Várias dicas para a mesma resposta
+As curtas voltam sempre, porque toda grade depende delas. O sorteio escolhe a dica que está há mais tempo sem sair,
+então cada uma deve partir de outro sentido ou referência; trocar palavras de lugar não vale. As que não são de um
+tema ficam em `curtas.txt`. Meta: seis dicas para as de 2 letras, cinco para as de 3 e três para as de 4 mais usadas.
 
 ## Nível
 A nota é do par resposta e dica, para quem resolve revista e não é especialista no tema. Sem nível, vale 2.
