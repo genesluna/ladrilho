@@ -1,3 +1,4 @@
+import { GLAZES } from '@ladrilho/shared';
 import * as THREE from 'three';
 import type { Fx } from '../game/fx.ts';
 import { emit, PARTY, WAVE } from '../game/fx.ts';
@@ -330,7 +331,7 @@ export class BoardModel {
   /** Todas as cores da mesa correm o tabuleiro em ondas; no fim ele volta a ser a capa. */
   party(from: number) {
     const mid = this.spec.at + Math.floor(this.spec.h / 2) * this.spec.w + Math.floor(this.spec.w / 2);
-    const hue = (n: number) => ((Math.round(n) % 8) + 8) % 8;
+    const hue = (n: number) => ((Math.round(n) % GLAZES.length) + GLAZES.length) % GLAZES.length;
     this.acts = [
       { wait: 0.35, run: () => this.wave(from, (p) => hue(p.x + p.z), true) },
       { wait: 2.2, run: () => this.wave(null, (p) => hue(p.x - p.z + 3), true) },

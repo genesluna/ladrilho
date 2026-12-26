@@ -5,7 +5,7 @@ export type VoiceState = 'off' | 'on' | 'muted';
 export type PageKind = 'inteira' | 'dividida';
 export type Phase = 'lobby' | 'playing' | 'finished';
 
-export const MAX_PLAYERS = 8;
+export const MAX_PLAYERS = 12;
 export const NAME_MAX = 16;
 export const CHAT_MAX = 240;
 
@@ -19,6 +19,10 @@ export const GLAZES = [
   { name: 'Anil', hex: '#3a5bc7' },
   { name: 'Rosa', hex: '#cc4f85' },
   { name: 'Ardósia', hex: '#56636f' },
+  { name: 'Céu', hex: '#2b95d6' },
+  { name: 'Uva', hex: '#5b2fa8' },
+  { name: 'Cereja', hex: '#a3122f' },
+  { name: 'Carvão', hex: '#2a2d36' },
 ] as const;
 
 /** Os bichos que cada pessoa pode ser. O índice trafega na rede e dá nome à figura em `avatars/`: só acrescente ao fim. */

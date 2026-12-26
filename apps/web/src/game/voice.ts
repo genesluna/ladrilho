@@ -5,7 +5,7 @@ import { bindVoice, send } from './net.ts';
 import { get as room, player, useStore } from './store.ts';
 
 /**
- * Voz direta entre os navegadores (WebRTC em malha, até 8 pessoas). O servidor só
+ * Voz direta entre os navegadores (WebRTC em malha: cada um fala direto com todos os outros). O servidor só
  * repassa a negociação. Em cada par, quem tem o menor id faz a oferta.
  */
 type Signal =

@@ -1,7 +1,7 @@
 import { gridOf, plain, themeLabel, wordCells, type Dir, type WordView } from '@ladrilho/shared';
 import { useEffect, useRef, useState } from 'react';
 import { arrow, askCheck, askHelp, cycle, erase, openGrid, openWord, reveal, turn, type as typeLetter } from '../game/play.ts';
-import { activeGrid, activeWord, hasGuess, set, useStore } from '../game/store.ts';
+import { activeGrid, activeWord, hasGuess, player, set, useStore } from '../game/store.ts';
 import { toggleMute } from '../game/voice.ts';
 import { toggleZoom } from '../scene/view.ts';
 import { useBack } from './back.ts';
@@ -296,11 +296,31 @@ function ChatToast({ open }: { open: () => void }) {
   );
 }
 
+const SHEETS = { chat: 'Conversa', clues: 'Dicas', people: 'À mesa' };
+
+/** No celular cabem você, com os seus pontos, e uns poucos dos outros; o toque abre a lista inteira. */
+const FACES = 2;
+function Faces({ open }: { open: () => void }) {
+  const players = useStore((s) => s.players);
+  const mine = useStore((s) => player(s.me));
+  const others = players.filter((p) => p !== mine).sort((a, b) => b.score - a.score);
+  // Um lugar a mais só para dizer "+1" seria desperdício: mostra a pessoa.
+  const shown = others.length <= FACES + 1 ? others : others.slice(0, FACES);
+  return (
+    <button type="button" className="faces" onClick={open} aria-label={`Ver os pontos de todos. ${players.length} na mesa, você tem ${mine?.score ?? 0}`}>
+      {mine && <><Avatar p={mine} small /><b>{mine.score}</b></>}
+      <span className="stack">
+        {shown.map((p) => <Avatar key={p.id} p={p} small />)}
+        {others.length > shown.length && <span className="more">+{others.length - shown.length}</span>}
+      </span>
+    </button>
+  );
+}
+
 export function Play({ wide }: { wide: boolean }) {
   const theme = useStore((s) => themeLabel(s.game!.puzzle.themes));
-  const players = useStore((s) => s.players);
   const unread = useStore((s) => s.unread);
-  const [sheet, setSheet] = useState<'chat' | 'clues' | null>(null);
+  const [sheet, setSheet] = useState<'chat' | 'clues' | 'people' | null>(null);
   const [tab, setTab] = useState<'chat' | 'clues'>('chat');
   const revealing = useStore((s) => !!s.reveal);
   const keys = useStore((s) => s.keys);
@@ -352,9 +372,7 @@ export function Play({ wide }: { wide: boolean }) {
   return (
     <main className="play narrow">
       <header className="topbar panel">
-        <div className="faces">
-          {players.map((p) => <span key={p.id} title={p.name}><Avatar p={p} small /><small>{p.score}</small></span>)}
-        </div>
+        <Faces open={() => setSheet('people')} />
         <Timer />
         <VoiceControl compact />
         <AudioControl />
@@ -377,13 +395,13 @@ export function Play({ wide }: { wide: boolean }) {
       {keys && <Keyboard />}
       {sheet && (
         <div className="scrim" onClick={(e) => e.target === e.currentTarget && setSheet(null)}>
-          <section className="panel sheet" role="dialog" aria-label={sheet === 'chat' ? 'Conversa' : 'Dicas'}>
+          <section className={`panel sheet${sheet === 'people' ? ' short' : ''}`} role="dialog" aria-label={SHEETS[sheet]}>
             <header className="panel-head">
-              <h2>{sheet === 'chat' ? 'Conversa' : theme}</h2>
-              {sheet === 'chat' && <Invite compact />}
+              <h2>{sheet === 'clues' ? theme : SHEETS[sheet]}</h2>
+              {sheet !== 'clues' && <Invite compact />}
               <button className="icon-btn" onClick={() => setSheet(null)} aria-label="Fechar"><Close /></button>
             </header>
-            {sheet === 'chat' ? <Chat /> : <Clues onPick={() => (setSheet(null), set({ keys: true }))} />}
+            {sheet === 'chat' ? <Chat /> : sheet === 'people' ? <PlayerList scores /> : <Clues onPick={() => (setSheet(null), set({ keys: true }))} />}
           </section>
         </div>
       )}

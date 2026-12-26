@@ -92,7 +92,7 @@ retirado do sorteio: sem as curtas, nenhuma grade fecha. Por isso as de até 5 l
   mesa" para liberar. No celular, o lugar é sempre retomado, mesmo com o jogo antigo aberto.
 - **Lugares preenchidos por script:** o Node já traz `WebSocket`. Conecte em `ws://localhost:3001/ws` e envie
   `{"t":"join","name":"Bia","color":1,"avatar":2,"code":"ABCD"}`; o jogador fica na mesa enquanto a conexão
-  durar. `e2e/crowd.mjs` faz isso para encher a mesa.
+  durar. `e2e/crowd.mjs` faz isso para encher a mesa, e `node voices.mjs` põe doze pessoas na voz de uma vez.
 - **Celular na mesma rede:** `http://IP-DA-MÁQUINA:5173` funciona para jogar, mas sem microfone, que exige
   HTTPS fora do `localhost`.
 - **Assistir a uma partida:** `node watch.mjs`, dentro de `e2e`, abre duas janelas visíveis e joga devagar uma

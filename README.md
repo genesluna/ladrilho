@@ -1,6 +1,6 @@
 # Ladrilho
 
-Cruzadas diretas, no padrão das revistas brasileiras, para resolver em grupo: até 8 pessoas na mesma
+Cruzadas diretas, no padrão das revistas brasileiras, para resolver em grupo: até 12 pessoas na mesma
 mesa, com voz e chat. Quem abre a mesa escolhe a dificuldade, os temas e as páginas da rodada e manda o convite. As páginas
 abrem uma por vez: a próxima só chega quando a atual está completa. Todo
 mundo escreve a lápis na mesma grade, e ninguém sabe se acertou até a mesa pedir a conferência.
