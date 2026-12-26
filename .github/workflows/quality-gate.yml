@@ -1,0 +1,87 @@
+name: Quality gate
+
+# Chamado pelo ci.yml nos PRs para a dev, depois que as suítes rodaram e mediram a cobertura. Um job só
+# roda as outras lanes (o mesmo script do `pnpm qg`), junta tudo, comenta no PR e dá o veredito no
+# último passo. Os ajustes ficam em quality-gate.properties; a variável de repositório
+# QUALITY_GATE_ENFORCE, quando existe, vale mais que o `qualitygate.enforce`.
+
+on:
+  workflow_call:
+    inputs:
+      cobertura:
+        type: string
+        required: true
+      relatorio:
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  quality-gate:
+    name: quality-gate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pull-requests: write
+    env:
+      QG_TARGET: ${{ github.event.pull_request.base.sha }}
+      QG_REPO: ${{ github.repository }}
+      QG_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: .github/quality-gate/sonar-lint/package-lock.json
+      - name: Code smells, duplicação e segurança
+        id: lanes
+        continue-on-error: true
+        run: bash scripts/qg.sh static
+      - run: node .github/quality-gate/load-config.mjs --github-env
+      # Os nomes são os que o build-comment.mjs procura. O texto vem de variável, nunca de dentro do script.
+      - name: Juntar os relatórios
+        if: always()
+        env:
+          RELATORIO: ${{ inputs.relatorio }}
+        run: |
+          mkdir -p reports
+          printf '%s' "$RELATORIO" > reports/report-coverage.md
+          for lane in coverage sonar jscpd semgrep; do
+            [ -s "reports/report-$lane.md" ] || printf '> [!WARNING]\n> A lane terminou antes de gerar o relatório. Veja os logs do job.\n' > "reports/report-$lane.md"
+          done
+      - name: Montar o resumo
+        id: gate
+        if: always()
+        continue-on-error: true
+        env:
+          ENFORCE_VAR: ${{ vars.QUALITY_GATE_ENFORCE }}
+          RESULT_COVERAGE: ${{ inputs.cobertura }}
+          RESULT_SONAR: ${{ steps.lanes.outputs.result_smells || 'failure' }}
+          RESULT_JSCPD: ${{ steps.lanes.outputs.result_duplication || 'failure' }}
+          RESULT_SEMGREP: ${{ steps.lanes.outputs.result_security || 'failure' }}
+        run: node .github/quality-gate/build-comment.mjs --enforce "${ENFORCE_VAR:-$QG_ENFORCE}" --out reports/summary.md
+      # O PR de um fork só tem leitura: não conseguir comentar não reprova.
+      - name: Comentar no PR
+        if: always()
+        continue-on-error: true
+        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88 # v3.0.5
+        with:
+          header: quality-gate
+          path: reports/summary.md
+      - if: always()
+        run: cat reports/summary.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Veredito
+        if: always()
+        env:
+          RESULTADO: ${{ steps.gate.outcome }}
+        run: |
+          [ "$RESULTADO" = success ] && exit 0
+          echo "::error::O quality gate reprovou. Veja o comentário no PR ou o resumo desta execução."
+          exit 1

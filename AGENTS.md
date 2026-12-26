@@ -52,9 +52,12 @@ pnpm --filter @ladrilho/server repeat dev 2 20  # quanto as palavras se repetem 
 pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal
 pnpm --filter @ladrilho/engine bench dev 11 15  # taxa de sucesso e tempo do gerador
 pnpm build                                      # cliente e servidor
+pnpm qg                                         # quality gate do que está commitado, contra a origin/dev
 ```
 
-Antes de entregar, rode `pnpm check` e `pnpm test`. Mudou o gerador? Compare o `bench` de antes e depois.
+Antes de entregar, rode `pnpm check` e `pnpm test`. O PR para a `dev` passa também pelo
+[quality gate](.github/quality-gate/README.md): code smells, duplicação e segurança bloqueiam, e a cobertura só avisa.
+Mudou o gerador? Compare o `bench` de antes e depois.
 
 ## Convenções
 
