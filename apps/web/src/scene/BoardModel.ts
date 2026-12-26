@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import type { Fx } from '../game/fx.ts';
-import { WAVE } from '../game/fx.ts';
+import { emit, PARTY, WAVE } from '../game/fx.ts';
 import { clueAtlas, HAND } from './textures.ts';
 import { BOARD_H, boardGeometry, CLUE_H, clueGeometry, clueMaterial, FLOOR, glaze, TILE_H, tileGeometry, wellGeometry } from './tile.ts';
 import { calm } from './view.ts';
@@ -52,6 +52,10 @@ interface Piece {
   hop: number;
   shake: number;
   nudge: number;
+  /** Nota que soa quando a peça pousa; -1 pousa calada. */
+  ring: number;
+  /** Cor que a peça ganha quando pular. */
+  next?: number | null;
   flood: number;
   glow: number;
   glowT: number;
@@ -148,13 +152,14 @@ export class BoardModel {
         i, k, x, z,
         yaw: (((i * 7919) % 13) / 13 - 0.5) * 0.035,
         ch: c.ch, color: c.color, pen: c.locked === false ? (c.pen ?? null) : null, wrong: false, shown: !!c.ch,
-        drop: OFF, dropFrom: 1.3, leave: OFF, hop: OFF, shake: OFF, nudge: OFF,
+        drop: OFF, dropFrom: 1.3, leave: OFF, hop: OFF, shake: OFF, nudge: OFF, ring: -1,
         flood: c.color === null ? 0 : 1, glow: 0, glowT: 0, lift: 0, pulse: OFF, pulseColor: new THREE.Color(),
       };
       if (p.shown && !calm.matches) {
         // Peças que já existem chegam caindo, em diagonal.
         p.drop = -(dealFrom + step * 0.045);
         p.dropFrom = 4;
+        p.ring = step;
       }
       this.pieces.push(p);
       this.cells.set(i, p);
@@ -247,6 +252,7 @@ export class BoardModel {
       p.dropFrom = p.shown ? 0.55 : 1.25;
       p.shown = true;
       p.ch = ch;
+      p.ring = -1;
     } else {
       p.ch = '';
       p.leave = 0;
@@ -284,6 +290,7 @@ export class BoardModel {
           p.pulseColor.copy(glaze(fx.color));
         });
       case 'nudge':
+      case 'touch':
         return each([fx.cell], (p) => (p.nudge = 0));
       case 'page':
       case 'finish':
@@ -292,8 +299,56 @@ export class BoardModel {
     }
   }
 
+  /** Todas as peças pulam em onda, a partir de uma casa ou do canto de cima. */
+  wave(from: number | null, paint?: (p: { i: number; x: number; z: number }) => number | null, quiet = false) {
+    const o = (from !== null && this.cells.get(from)) || { x: -(this.spec.w - 1) / 2, z: -(this.spec.h - 1) / 2 };
+    for (const p of this.pieces) {
+      if (paint) p.next = paint(p);
+      const far = Math.hypot(p.x - o.x, p.z - o.z);
+      p.hop = calm.matches ? 0 : -(0.1 + far * 0.075);
+      p.ring = quiet || calm.matches ? -1 : Math.round(far);
+    }
+  }
+
+  private acts: { wait: number; run: () => void }[] = [];
+  /** Há uma festa em andamento. */
+  get busy() {
+    return this.acts.length > 0;
+  }
+
+  /** O nome do jogo salta letra por letra e recupera as cores. */
+  spell(cells: number[]) {
+    cells.forEach((i, k) => {
+      const p = this.cells.get(i)!;
+      p.next = this.spec.cells[i].color;
+      p.ring = -1;
+      p.hop = calm.matches ? 0 : -(0.3 + k * 0.11);
+    });
+    this.acts = [{ wait: 1.8, run: () => {} }];
+  }
+
+  /** Todas as cores da mesa correm o tabuleiro em ondas; no fim ele volta a ser a capa. */
+  party(from: number) {
+    const mid = this.spec.at + Math.floor(this.spec.h / 2) * this.spec.w + Math.floor(this.spec.w / 2);
+    const hue = (n: number) => ((Math.round(n) % 8) + 8) % 8;
+    this.acts = [
+      { wait: 0.35, run: () => this.wave(from, (p) => hue(p.x + p.z), true) },
+      { wait: 2.2, run: () => this.wave(null, (p) => hue(p.x - p.z + 3), true) },
+      { wait: 4.1, run: () => this.wave(mid, (p) => hue(Math.hypot(p.x, p.z) * 1.4), true) },
+      { wait: 5.9, run: () => this.wave(from, (p) => hue(p.x * 2 + p.z * 3), true) },
+      { wait: PARTY - 0.4, run: () => this.wave(null, (p) => this.spec.cells[p.i].color) },
+    ];
+  }
+
   update(dt: number) {
+    for (const a of this.acts) if ((a.wait -= dt) <= 0) a.run();
+    this.acts = this.acts.filter((a) => a.wait > 0);
     let moving = false;
+    const landed = new Map<number, number>();
+    const land = (p: Piece) => {
+      if (p.ring >= 0) landed.set(p.ring, (landed.get(p.ring) ?? 0) + 1);
+      p.ring = -1;
+    };
     const { m } = this;
     const ease = 1 - Math.exp(-dt * 16);
     for (const p of this.pieces) {
@@ -313,6 +368,7 @@ export class BoardModel {
           y += fall(u) * p.dropFrom;
           rz = tilt * 0.22 * (p.i % 2 ? 1 : -1);
           rx = tilt * 0.16;
+          if (u >= 0.45) land(p);
         }
         p.drop = tick(p.drop, DROP);
       }
@@ -333,6 +389,12 @@ export class BoardModel {
           rx = -(u * u * (3 - 2 * u)) * Math.PI * 2;
         }
         p.hop = tick(p.hop, HOP);
+        if (p.hop === OFF) land(p);
+      }
+      if (!waiting && p.next !== undefined) {
+        p.color = p.next;
+        p.flood = 0;
+        p.next = undefined;
       }
       // O esmalte só corre quando a peça já está no ar.
       if (p.color === null) p.flood = 0;
@@ -385,6 +447,7 @@ export class BoardModel {
       this.wellGlow.setXYZW(p.k, hot.r, hot.g, hot.b, Math.max(pulse, isCursor ? p.glow * 0.42 : 0));
     }
     this.moving = moving;
+    for (const [note, count] of landed) emit({ t: 'land', count, note });
     this.warmClues(ease);
     this.tiles.instanceMatrix.needsUpdate = true;
     for (const a of [this.face, this.penAttr, this.glazeAttr, this.glowAttr, this.wellFace, this.wellGlow]) a.needsUpdate = true;

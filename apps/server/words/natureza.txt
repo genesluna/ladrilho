@@ -17,7 +17,7 @@ Micélio|Rede subterrânea dos fungos|2
 Simbiose|Convivência íntima entre espécies|2
 Mimetismo|Arte de parecer outro para não virar almoço|2
 Camuflagem|Some sem sair do lugar|1
-Migração|A das andorinhas não derruba o banco de dados|2
+Migração|A (?) das andorinhas não derruba o banco|2
 Hibernar|Passar o inverno em modo de economia|1
 Crisálida|Fase em que a lagarta se refaz|2
 Ecdise|Troca de pele da cigarra, em termo técnico|3
@@ -48,7 +48,7 @@ Puma|Suçuarana de tênis|2
 Leão|Rei da savana e do imposto de renda|1
 Leoa|Caça enquanto o rei dorme|1
 Tigre|Listras até na pele|1
-Lobo|O guará gosta de fruta|1
+Lobo|O (?) guará gosta de fruta|1
 Guará|Lobo de pernas longas na nota de duzentos|1
 Raposa|Desdenhou as uvas que não alcançou|1
 Urso|Panda, polar ou de pelúcia|1
@@ -92,7 +92,7 @@ Alpaca|Lã andina e metal de talher|2
 Vicunha|A lã mais cara dos Andes|2
 Alce|Galhada mais larga do hemisfério norte|1
 Rena|Rudolph tem nariz vermelho|1
-Cervo|O do Pantanal tem casco de brejo|2
+Cervo|O (?) do Pantanal tem casco de brejo|2
 Veado|Bambi, entre nós|1
 Bisão|Quase sumiu das pradarias|2
 Búfalo|Dá muçarela e domina Marajó|1
@@ -101,7 +101,7 @@ Boi|Ruminante de bandeira e bumbá|1
 Vaca|Quatro câmaras no estômago|1
 Cabra|Sobe onde ninguém sobe|1
 Bode|Leva culpa como expiatório|1
-Ovelha|A negra saiu do rebanho de Rita Lee|1
+Ovelha|A (?) negra saiu do rebanho de Rita Lee|1
 Porco|Transpira pouco, daí a lama|1
 Javali|Invasor bravo, avô do porco|1
 Cavalo|Dorme em pé e come o peão no xadrez|1
@@ -234,7 +234,7 @@ Crocodilo|Chora lágrimas falsas|1
 Jabuti|Tartaruga de terra firme que virou troféu|1
 Cágado|Sem acento, vira vexame|1
 Tartaruga|Venceu a lebre e mora na nota de dois|1
-Dragão|O de Komodo existe|1
+Dragão|O (?) de Komodo existe|1
 Sapo|Nunca lava o pé|1
 Rã|Salta e aparece no cardápio francês|1
 Perereca|Anfíbio com ventosas nos dedos|1
@@ -426,7 +426,7 @@ Peroba|Madeira dos móveis e do óleo que os lustra|2
 Imbuia|Parente da canela que vira armário no Sul|3
 Angico|Árvore de casca que curte couro|3
 Aroeira|Dá a pimenta que não é pimenta|2
-Cajueiro|O de Natal parece um bosque|1
+Cajueiro|O (?) de Natal parece um bosque|1
 Embaúba|Árvore da preguiça e das formigas|2
 Figueira|Árvore que Buda e Judas conheceram|2
 Seringueira|Chora borracha|1
@@ -609,7 +609,7 @@ Caatinga|Bioma que só existe no Brasil|1
 Pampa|Campo do gaúcho a cavalo|1
 Pantanal|Maior planície alagada do mundo|1
 Amazônia|Bioma com rios voadores|1
-Deserto|O do Atacama é o mais seco|1
+Deserto|O (?) do Atacama é o mais seco|1
 Oásis|Água no meio da areia, briga de irmãos|1
 Duna|Morro que o vento muda de lugar|1
 Pradaria|Onde a casa dos Ingalls ficava|2
@@ -695,7 +695,7 @@ Ilha|Nenhum homem é uma, dizia Donne|1
 Arquipélago|Reunião de ilhas|1
 Istmo|Panamá é um, cortado|2
 Península|Quase ilha, como a Ibérica|1
-Cabo|O da Boa Esperança já foi das Tormentas|1
+Cabo|O (?) da Boa Esperança já foi das Tormentas|1
 Baía|Guanabara é uma|1
 Golfo|Mar que entrou na terra|1
 Enseada|Curva do mar em Botafogo|2
@@ -710,7 +710,7 @@ Ressaca|Mar bravo, ou domingo bravo|1
 Marola|Onda que não assusta surfista|1
 Espuma|Fim da onda, começo do chope|1
 Tsunami|Onda de porto, em japonês|1
-Corrente|A do Golfo aquece a Europa|1
+Corrente|A (?) do Golfo aquece a Europa|1
 Abissal|Onde o peixe leva a própria lanterna|2
 Pélago|Alto-mar, em palavra de poeta|3
 Sargaço|Alga que dá nome a um mar|2
@@ -723,7 +723,7 @@ Igarapé|Riacho estreito da Amazônia|1
 Nascente|Onde o rio começa e o Sol aparece|1
 Foz|Fim do rio, cidade das Cataratas|1
 Leito|Cama do rio|1
-Margem|A terceira é de Guimarães Rosa|2
+Margem|A terceira (?) é de Guimarães Rosa|2
 Afluente|Rio que entrega suas águas a outro|1
 Meandro|Curva do rio preguiçoso|2
 Cachoeira|Água que resolveu pular|1
@@ -802,13 +802,13 @@ Alvorada|Dia nascendo, palácio de Brasília|1
 Poente|Lado para onde o Sol se vai|1
 Ocaso|Sol em despedida|2
 Crepúsculo|Luz que resta, com vampiros|1
-Luar|O do sertão não tem igual|1
+Luar|O (?) do sertão não tem igual|1
 Noite|Turno da coruja|1
 Dia|Uma volta da Terra|1
 Céu|Azul por causa de Rayleigh|1
 Sol|Quando nasce é para todos|1
 Lua|Cheia para o lobisomem|1
-Estrela|A de Belém guiou três reis|1
+Estrela|A (?) de Belém guiou três reis|1
 Terra|Planeta que é quase todo água|1
 Ar|Mistura invisível que o vento leva|1
 Água|Mole em pedra dura|1
@@ -891,7 +891,7 @@ Silvestre|Do mato, e corrida de fim de ano|1
 Selvagem|Sem coleira|1
 Fera|Bicho bravo, par da Bela|1
 Bicho|Animal ou jogo de contravenção|1
-Animal|O homem é um político, disse Aristóteles|1
+Animal|O homem é um (?) político, para Aristóteles|1
 Mamífero|Tem pelo e tomou leite|1
 Ave|Tem pena e bota ovo|1
 Réptil|Sangue frio e escamas|1
@@ -937,7 +937,7 @@ Siamês|Gato de olhos azuis|1
 Angorá|Gato, coelho e cabra de pelo longo|2
 Hamster|Corre na rodinha sem sair do lugar|1
 Chinchila|Roedor andino de pelo denso|2
-Porquinho|O da Índia veio dos Andes|1
+Porquinho|O (?) da Índia veio dos Andes|1
 Mangusto|Encara a naja e vence|2
 Civeta|Come o café antes de você|3
 Ocelote|Outro nome da jaguatirica|3
@@ -963,7 +963,7 @@ Narval|Unicórnio dos mares gelados|2
 Beluga|Baleia branca do caviar que não é dela|2
 Dugongo|Primo marinho do peixe-boi|3
 Wombat|Marsupial de fezes em cubos|3
-Diabo|O da Tasmânia gira no desenho|1
+Diabo|O (?) da Tasmânia gira no desenho|1
 Quokka|Marsupial que sorri na selfie|3
 Colibri|Beija-flor com sotaque caribenho|1
 Martim|Pescador de penas, par de Iracema|3

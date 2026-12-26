@@ -107,14 +107,14 @@ Tapete|Vermelho, na noite de gala|1
 Pipoca|Sustenta o cinema mais que o ingresso|1
 Bala|Barulho de papel na sessão, ou tiro|1
 Poltrona|Tem número e fileira|1
-Fileira|A primeira dá torcicolo|1
+Fileira|A primeira (?) dá torcicolo|1
 Sala|De projeção ou de espera|1
 Lanterninha|Achava seu lugar no escuro|1
 Bilhete|Entrada do cinema, ou recado na geladeira|1
 Bilheteria|Avatar lidera a mundial|1
 Fila|Começa na pipoca e termina no trailer|1
 Matinê|Sessão da tarde, à francesa|1
-Sessão|A da Tarde reprisava A Lagoa Azul|1
+Sessão|A (?) da Tarde reprisava A Lagoa Azul|1
 Reprise|Já vi, e vejo de novo|1
 Cineclube|Projeção seguida de debate interminável|1
 Cinemateca|Guarda filmes para que não virem pó|1
@@ -201,7 +201,7 @@ Navalha|Abre o olho em Buñuel|2
 Lua|Levou um foguete no olho em 1902|2
 Foguete|Acertou o olho da Lua|2
 Bengala|Acessório de Carlitos|1
-Bigode|O de Groucho era pintado|1
+Bigode|O (?) de Groucho era pintado|1
 Bota|Jantar de Chaplin em Busca do Ouro|2
 Pão|Dançou espetado em garfos por Chaplin|2
 Relógio|Harold Lloyd ficou pendurado num|1
@@ -210,7 +210,7 @@ Motel|Doze quartos, doze vagas, um Norman|2
 Mãe|A melhor amiga de Norman Bates|1
 Mamãe|Norman a mantém no porão|2
 Pássaros|Atacam Bodega Bay em Hitchcock|1
-Janela|A indiscreta tem vista para o crime|1
+Janela|A (?) indiscreta tem vista para o crime|1
 Binóculo|Lazer de James Stewart com a perna quebrada|1
 Gesso|Prende James Stewart à janela indiscreta|2
 Baú|Mesa de jantar com cadáver em Festim Diabólico|3
@@ -240,7 +240,7 @@ Arca|Perdida para Indiana, lotada para Noé|1
 Graal|Cálice de Indiana Jones e do Monty Python|1
 Cobra|Terror de Indiana Jones|1
 Caveira|De cristal, no quarto Indiana Jones|1
-Templo|O da Perdição tem carrinho de mina|2
+Templo|O (?) da Perdição tem carrinho de mina|2
 Mina|Trilhos malucos de Indiana Jones|2
 Bicicleta|Roubada em Roma, voadora com o ET|1
 Dedo|Brilha na ponta em ET|1
@@ -334,7 +334,7 @@ Roma|Cidade aberta de Rossellini, bairro de Cuarón|1
 Vespa|Moto de A Princesa e o Plebeu|2
 Tiffany|Joalheria do café da manhã de Audrey|2
 Croissant|Café da manhã diante da vitrine da Tiffany|2
-Vestido|O branco de Marilyn voou no metrô|1
+Vestido|O (?) branco de Marilyn voou no metrô|1
 Piscina|Começa com um morto em Crepúsculo dos Deuses|2
 Crepúsculo|Dos Deuses para Wilder, dos vampiros em 2008|1
 Apartamento|Jack Lemmon emprestava o seu ao chefe|2
@@ -630,7 +630,7 @@ Torrance|Só trabalho, sem diversão, enlouqueceu|3
 Danny|Filho iluminado de Jack Torrance|2
 Jigsaw|Quer jogar um jogo|3
 Myers|Michael da máscara branca no Halloween|3
-Bruxa|A de Blair ninguém vê|1
+Bruxa|A (?) de Blair ninguém vê|1
 Blair|Bruxa filmada com câmera na mão|2
 Vampiro|Nosferatu ou Edward|1
 Edward|Tem mãos de tesoura, ou brilha ao sol|1
@@ -647,7 +647,7 @@ Replicante|Androide de Blade Runner|2
 Unicórnio|Origami em Blade Runner|2
 Origami|Dobradura deixada para Deckard|2
 Morpheus|Oferece duas pílulas a Neo|2
-Pílula|A vermelha acorda, a azul adormece|1
+Pílula|A (?) vermelha acorda, a azul adormece|1
 Colher|Não existe, ensina o menino em Matrix|2
 Smith|Agente que se multiplica em Matrix|2
 Truman|Vivia num estúdio sem saber|2

@@ -170,7 +170,7 @@ Rococó|Barroco com excesso de confeito|2
 Gótico|Estilo de catedral e de adolescente|1
 Pop|Arte de Warhol, música de Madonna|1
 Arte|É longa, e a vida é breve|1
-Art|A déco e a nouveau|2
+Art|(?) déco ou (?) nouveau|2
 Déco|Estilo do Cristo Redentor e do Chrysler|2
 Nouveau|Estilo francês de linhas de planta|2
 Tropicália|Obra de Oiticica que batizou movimento|2
@@ -271,7 +271,7 @@ Ingres|Pintou A Grande Odalisca|3
 David|Pintou Marat morto na banheira|2
 Marat|Morto na banheira, na tela de David|2
 Géricault|Levou à tela os náufragos da Medusa|3
-Balsa|A da Medusa é um naufrágio de Géricault|2
+Balsa|A (?) da Medusa é um naufrágio de Géricault|2
 Delacroix|Pôs a Liberdade guiando o povo|2
 Liberdade|Guia o povo na tela de Delacroix|1
 Courbet|Realista de A Origem do Mundo|3
@@ -399,12 +399,12 @@ Leite|A criada de Vermeer o derrama|1
 Criada|Derrama leite para Vermeer|2
 Brinco|Joia da moça de Vermeer|1
 Delft|Cidade de Vermeer e da louça azul|2
-Ronda|A noturna é de Rembrandt|1
+Ronda|A (?) noturna é de Rembrandt|1
 Saskia|Mulher e modelo de Rembrandt|3
 Anatomia|Lição do Dr. Tulp|2
 Tulp|Doutor da lição de Rembrandt|3
 Babel|Torre que Bruegel empilhou|1
-Jardim|O das Delícias é de Bosch|1
+Jardim|O (?) das Delícias é de Bosch|1
 Delícias|Dão nome ao jardim delirante de Bosch|2
 Arnolfini|Casal de Van Eyck com cãozinho|3
 Espelho|Reflete o casal real em As Meninas|1
@@ -446,7 +446,7 @@ Ceschiatti|Esculpiu A Justiça em Brasília|3
 Brecheret|Esculpiu o Monumento às Bandeiras|2
 Bandeiras|Monumento apelidado de empurra-empurra|2
 Meirelles|Victor da Primeira Missa no Brasil|2
-Missa|A primeira virou quadro de Victor Meirelles|1
+Missa|A primeira (?) virou tela de Victor Meirelles|1
 Américo|Pedro que pintou o grito do Ipiranga|2
 Ipiranga|Riacho do quadro de Pedro Américo|1
 Caipira|Pica fumo na tela de Almeida Júnior|1
@@ -500,7 +500,7 @@ Manto|Veste bordada de Bispo do Rosário|2
 Nise|Da Silveira, médica dos ateliês|2
 Osgemeos|Dupla dos personagens amarelos|2
 Amarelo|Cor da gente que Osgemeos pintam|2
-Beco|O do Batman é galeria a céu aberto|1
+Beco|O (?) do Batman é galeria a céu aberto|1
 Jaider|Esbell, artista macuxi|3
 Athos|Bulcão dos azulejos de Brasília|2
 Bulcão|Azulejou Brasília com Niemeyer|3
@@ -587,7 +587,7 @@ Abóbada|Teto curvo de pedra|2
 Pórtico|Entrada com colunas|2
 Átrio|Pátio de entrada romano|2
 Claustro|Pátio cercado dos monges|2
-Torre|A de Pisa não sabe ficar reta|1
+Torre|A (?) de Pisa não sabe ficar reta|1
 Eiffel|Engenheiro que Paris levou a mal|2
 Muxarabi|Treliça árabe para ver sem ser visto|3
 Taipa|Parede de barro socado|3
@@ -613,7 +613,7 @@ Linhaça|Óleo que amacia a tinta do pintor|2
 Gesso|Prepara a tela e conserta o braço|1
 Lápis|Primeiro instrumento do artista|1
 Borracha|Apaga o arrependimento do desenhista|1
-Papel|O do ator se decora, o da aquarela se molha|1
+Papel|O (?) do ator se decora, o da carta se dobra|1
 Sanguínea|Giz avermelhado de Leonardo|3
 Empaste|Tinta grossa em relevo, à Van Gogh|3
 Veladura|Camada fina e transparente de tinta|3
@@ -648,7 +648,7 @@ Ready-made|Objeto pronto promovido a arte|2
 Mictório|Fonte de Duchamp|1
 Fonte|Mictório assinado por R. Mutt|1
 Bigode|Duchamp desenhou um na Gioconda|2
-Roda|A de bicicleta é obra de Duchamp|2
+Roda|A (?) de bicicleta é obra de Duchamp|2
 Frottage|Esfregar lápis sobre uma textura|3
 Trompe l'oeil|Pintura que engana o olho|3
 Anamorfose|Imagem que só se entende de lado|3
@@ -681,7 +681,7 @@ Siena|Cidade toscana que virou marrom|2
 Klein|Batizou um azul com o próprio nome|2
 Azul|Fase triste de Picasso|1
 Rosa|Fase de Picasso com arlequins|2
-Fase|A de Picasso foi azul, depois rosa|1
+Fase|A (?) de Picasso foi azul, depois rosa|1
 Pomba|Picasso ajudou a torná-la símbolo da paz|1
 Touro|Picasso fez um de selim e guidão|2
 Avignon|Endereço das senhoritas de Picasso|2
@@ -694,7 +694,7 @@ Olímpia|Nua de Manet que encara o público|2
 Almoço|Piquenique escandaloso de Manet|2
 Ninfeia|Flor aquática de Monet|1
 Giverny|Vila do jardim de Monet|2
-Ponte|A japonesa fica no jardim de Monet|2
+Ponte|A (?) japonesa fica no jardim de Monet|2
 Sol|Nascente que batizou o impressionismo|2
 Rouen|Catedral que Monet pintou a toda hora|3
 Bailarina|Obsessão de Degas|1
@@ -855,7 +855,7 @@ Pensador|Bronze de queixo na mão|1
 Queixo|Apoia-se na mão do Pensador|2
 Calais|Cidade dos burgueses de Rodin|3
 Claudel|Escultora de A Valsa e amante de Rodin|2
-Ceia|A última tem treze à mesa|1
+Ceia|A última (?) tem treze à mesa|1
 Milão|Cidade da Última Ceia|2
 Judas|Derruba o sal na Última Ceia|2
 Arminho|Bicho no colo da dama de Leonardo|3
@@ -924,7 +924,7 @@ Pirueta|Giro num pé só|1
 Fouetté|Giro com chicotada da perna|3
 Jeté|Salto de uma perna à outra|3
 Relevé|Subir na meia-ponta|3
-Pas|No balé, o de deux é a dois|2
+Pas|No balé, (?) de deux é dança a dois|2
 Barra|Apoio do bailarino na aula|1
 Ponta|Onde a bailarina sofre|1
 Collant|Segunda pele da bailarina|1
@@ -1008,7 +1008,7 @@ Tchekhov|Autor de A Gaivota|2
 Gaivota|Ave de Tchekhov no palco|2
 Stanislavski|Mestre russo dos atores|2
 Brecht|Rompeu a quarta parede em Berlim|2
-Parede|A quarta separa ator e público|1
+Parede|A quarta (?) separa ator e público|1
 Beckett|Nos deixou esperando Godot|2
 Godot|Nunca chega|1
 Ionesco|Autor de A Cantora Careca|3
@@ -1041,12 +1041,12 @@ Fernanda|Montenegro, dama do teatro|1
 Procópio|Ferreira, pai de Bibi|3
 Pena|Martins da comédia de costumes|3
 Dercy|Gonçalves, comediante desbocada|1
-Auto|O da Compadecida, ou carro|1
+Auto|O (?) da Compadecida, ou carro|1
 Chicó|Só sabe que foi assim|1
 Grilo|João que enganou até o diabo|1
 Abdias|Fundou o Teatro Experimental do Negro|3
 Municipal|Teatro da Semana de 22|1
-Semana|A moderna aconteceu em fevereiro de 1922|1
+Semana|A (?) de Arte Moderna foi em 1922|1
 Guaíra|Grande teatro de Curitiba|3
 Scala|Teatro de ópera em Milão|1
 Garnier|Ópera parisiense do fantasma|3

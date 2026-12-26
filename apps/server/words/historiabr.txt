@@ -12,7 +12,7 @@ Duarte|Pacheco que pode ter vindo em 1498|3
 Manuel|Rei que recebeu a carta de Caminha|1
 Venturoso|Cognome do rei sortudo de 1500|3
 Frei|Título de Henrique, o da primeira missa|2
-Missa|A primeira daqui virou tela de Meirelles|1
+Missa|A primeira (?) daqui virou tela de Meirelles|1
 Meirelles|Victor que levou ao quadro a missa de 1500|2
 Miçanga|Conta de vidro que comprava simpatia|1
 Escambo|Comércio de machado por madeira|1
@@ -32,13 +32,13 @@ Tejo|Rio de onde partiam as caravelas|1
 Sagres|Escola náutica que talvez nem tenha havido|2
 Ceuta|Primeira conquista portuguesa na África|2
 Lisboa|Tremeu em 1755 e viu a corte fugir em 1807|1
-Esquadra|A de 1500 saiu com treze navios|1
+Esquadra|A (?) de 1500 saiu com treze navios|1
 Escorbuto|Tirava dentes e vidas em alto-mar|1
 Grumete|Aprendiz de bordo, quase criança|2
 Marujo|Trabalhava com enjoo e sem laranja|2
 Arcabuz|Arma que fazia mais barulho que estrago|2
 Náufrago|O que Caramuru era ao chegar|2
-Bacharel|O de Cananeia ninguém sabe quem foi|3
+Bacharel|O (?) de Cananeia ninguém sabe quem foi|3
 Cananeia|Porto paulista de um bacharel misterioso|3
 Vespúcio|Navegador que virou nome de continente|1
 Loronha|Primeiro arrendatário do pau-brasil|3
@@ -68,7 +68,7 @@ Tipiti|Espreme a mandioca-brava|3
 Igaçaba|Pote de barro que guardava água ou mortos|3
 Tembetá|Enfeite de lábio dos tupis|3
 Maracá|Chocalho nas mãos do pajé|2
-Manto|O tupinambá voltou da Dinamarca em 2024|2
+Manto|O (?) tupinambá voltou da Dinamarca em 2024|2
 Coivara|Roça aberta a fogo|3
 Puri|Povo originário do Vale do Paraíba|3
 Botocudo|Nome colonial dos povos do rio Doce|3
@@ -118,7 +118,7 @@ Gândavo|Publicou a primeira história do Brasil|3
 Jesuíta|Soldado de Cristo em missão na colônia|1
 Loyola|Santo fundador da ordem de Anchieta|2
 Colégio|Construção jesuíta que deu em São Paulo|2
-Pátio|O do Colégio viu nascer São Paulo|1
+Pátio|O (?) do Colégio viu nascer São Paulo|1
 Catequese|Ensino com hóstia e cartilha|1
 Missão|Aldeamento de padre, ou tarefa difícil|1
 Redução|Aldeamento guarani que não era diminuição|2
@@ -136,13 +136,13 @@ Vieira|Padre que pregou aos peixes|1
 Sermão|Arma do padre Vieira|1
 Antonil|Jesuíta de "Cultura e Opulência do Brasil"|3
 Fé|Faltava ao tupi, com lei e rei|2
-Lei|A de 1831 era para inglês ver|1
+Lei|A (?) de 1831 era para inglês ver|1
 Inglês|Ele veria a lei que ninguém cumpria|1
 Ibérica|União que pôs Portugal sob a Espanha|1
 Filipe|Rei espanhol que mandou em Portugal|1
 Metrópole|Lisboa, vista daqui|2
 Colônia|Brasil até 1815, ou perfume leve|1
-Pacto|O colonial só favorecia um lado|1
+Pacto|O (?) colonial só favorecia um lado|1
 Monopólio|Só a Coroa vendia|1
 Estanco|Exclusividade régia sobre sal e tabaco|3
 Sal|Monopólio régio que ardia no bolso|2
@@ -162,7 +162,7 @@ Marquês|Título de Pombal|1
 Órfã|Vinha de Lisboa para casar na colônia|2
 Dote|Preço que a noiva pagava|1
 Freira|Destino de filha sem casamento à vista|2
-Roda|A dos expostos recebia bebês à noite|2
+Roda|A (?) dos expostos recebia bebês à noite|2
 Exposto|Bebê deixado na roda do convento|2
 Compadre|Parentesco de pia e de política|2
 Capelão|Padre particular da casa-grande|2
@@ -199,7 +199,7 @@ Gado|Abriu o sertão a passos lentos|2
 Vaqueiro|Desbravador de couro da cabeça aos pés|1
 Curral|Cercado de boi e de eleitor|1
 Couro|Nomeou uma época, segundo Capistrano|2
-Drogas|As do sertão eram cravo e cacau|2
+Drogas|As (?) do sertão eram cravo e cacau|2
 Cacau|Riqueza dos coronéis de Ilhéus|1
 Salitre|Ingrediente da pólvora caçado no sertão|2
 Eito|Roça de trabalho forçado|3
@@ -210,7 +210,7 @@ Alqueire|Medida que muda de tamanho em cada estado|2
 Vara|Medida de pano ou lugar de juiz|2
 Erva|Riqueza verde das Missões, tomada quente|2
 Cal|Vinha de concha de sambaqui moída|2
-Óleo|O de baleia acendia o Rio|1
+Óleo|O (?) de baleia acendia o Rio|1
 # Holandeses
 Holanda|Invasora de Olinda ou sobrenome de Sérgio|1
 Maurício|Prenome do conde de Nassau|1
@@ -222,7 +222,7 @@ Vidal|De Negreiros, herói de Guararapes|3
 Post|Frans que pintou o Nordeste holandês|3
 Frans|Prenome do paisagista de Nassau|3
 Eckhout|Retratou os povos do Brasil holandês|3
-Companhia|A das Índias Ocidentais tomou Olinda|2
+Companhia|A (?) das Índias Ocidentais tomou Olinda|2
 Voador|Boi que Nassau exibiu na ponte|2
 Florim|Moeda do Recife holandês|3
 Ponte|Nassau cobrou ingresso para inaugurar a sua|2
@@ -260,7 +260,7 @@ Tejuco|Arraial de Chica da Silva|2
 Arraial|Povoado antes de ser vila|2
 Chica|Da Silva que mandou no Tejuco|1
 Capitação|Imposto por cabeça nas minas|3
-Santo|O do pau oco levava ouro escondido|1
+Santo|O (?) do pau oco levava ouro escondido|1
 Oco|Assim era o pau do santo contrabandista|1
 Estrada|A Real ligava Minas ao mar|1
 Registro|Alfândega no meio da Estrada Real|2
@@ -303,7 +303,7 @@ Navio|Negreiro, no poema de Castro Alves|1
 Tumbeiro|Nome fúnebre do navio do tráfico|3
 Porão|Onde viajavam os africanos sequestrados|1
 Valongo|Cais da memória africana no Rio|2
-Cais|O do Valongo é patrimônio mundial|1
+Cais|O (?) do Valongo é patrimônio mundial|1
 Luanda|Porto africano de onde mais saíram cativos|2
 Guiné|Nome antigo da costa africana do tráfico|2
 Daomé|Reino africano, hoje Benim|2
@@ -370,26 +370,26 @@ Rainha|Carlota, muito a contragosto|2
 Infante|Filho de rei que não herda o trono|2
 Aia|Dama que cuidava das princesas|2
 Aio|Preceptor de príncipe|2
-Abertura|A dos portos ou a lenta e gradual|1
+Abertura|A (?) dos portos ou a lenta e gradual|1
 Cairu|Visconde que defendeu a abertura dos portos|3
 Inglaterra|Escoltou a corte em 1808 e cobrou depois|1
 Napoleão|Empurrou a corte para o Rio|1
 Junot|General que ficou a ver navios em Lisboa|3
-Banco|O do Brasil nasceu em 1808|1
+Banco|O (?) do Brasil nasceu em 1808|1
 Pólvora|Produto da fábrica real do Jardim Botânico|2
 Imprensa|Só chegou oficialmente em 1808|1
 Gazeta|Jornal oficial da corte no Rio|2
 Braziliense|Correio que Hipólito fazia em Londres|2
 Hipólito|José da Costa, jornalista em Londres|2
 Botânico|Jardim que Dom João mandou plantar|1
-Palmeira|A imperial descende da que Dom João plantou|1
+Palmeira|A (?) imperial foi plantada por Dom João|1
 Debret|Francês que desenhou as ruas do Rio|1
 Rugendas|Alemão da "Viagem Pitoresca"|2
 Montigny|Grandjean, arquiteto da Missão Francesa|3
 Taunay|Família de artistas e da retirada da Laguna|3
 Reino|Unido a Portugal em 1815|1
 Beija-mão|Fila diante de Dom João|2
-Quinta|A da Boa Vista era a casa do rei|1
+Quinta|A (?) da Boa Vista era a casa do rei|1
 São Cristóvão|Bairro do palácio que virou museu|1
 Museu|O Nacional ardeu em 2018|1
 Paço|Palácio onde se disse o Fico|2
@@ -428,7 +428,7 @@ Pirajá|Batalha baiana do toque de corneta trocado|3
 Julho|Mês da independência baiana|2
 Felipa|Maria que enfrentou navios em Itaparica|3
 Libra|Moeda em que se pagou a Independência|2
-Dívida|A externa nasceu quase junto com o país|2
+Dívida|A (?) externa nasceu quase junto com o país|2
 # Primeiro Reinado e Regência
 Imperador|Cargo de Pedro, duas vezes|1
 Imperial|Museu de Petrópolis|1
@@ -454,7 +454,7 @@ Guarda|A Nacional fabricava coronéis|2
 Ato|Adicional em 1834, Institucional em 1964|2
 Província|Estado, nos tempos do Império|1
 Maioridade|Golpe que coroou um rapaz de 14 anos|1
-Golpe|O da Maioridade foi obra de liberais|1
+Golpe|O (?) da Maioridade foi obra de liberais|1
 Trono|Pedro II ganhou o dele aos 14 anos|1
 Saquarema|Conservador do Império e praia do surfe|2
 Liberal|Luzia, na gíria do Império|2
@@ -485,14 +485,14 @@ Vintém|Moeda da revolta dos bondes, em 1880|2
 Magnânimo|Cognome de Pedro II|2
 Bragança|Família dos dois Pedros|1
 Habsburgo|Família de Leopoldina|2
-Dinastia|A dos Bragança acabou em 1889|1
+Dinastia|A (?) dos Bragança acabou em 1889|1
 Teresa|Cristina, imperatriz discreta|2
 Conde|D'Eu, marido de Isabel|1
 Eu|Título do conde que casou com Isabel|2
 Princesa|Assinou a lei com pena de ouro|1
 Redentora|Cognome de Isabel|2
 Herdeira|Isabel, que nunca reinou|1
-Coroa|A de Pedro II está em Petrópolis|1
+Coroa|A (?) de Pedro II está em Petrópolis|1
 Cetro|Bastão de ouro do imperador|1
 Tucano|Seu papo enfeitava o manto de Pedro II|2
 Verde|Da casa de Bragança, não das matas|2
@@ -507,7 +507,7 @@ Daguerreótipo|Retrato em placa de prata do Império|2
 Pantufa|Calçado de visita no Museu Imperial|1
 Senador|Mandato até a morte, no Império|2
 Duque|Título de Caxias|1
-Nobreza|A do café comprava o título|2
+Nobreza|A (?) do café comprava o título|2
 Fidalgo|"Filho de algo", na origem|2
 Súdito|Obedece ao rei|1
 Varnhagen|Visconde historiador do Império|3
@@ -522,7 +522,7 @@ Trilho|Caminho de ferro do café|1
 Ferro|Marcava gado e castigava gente|1
 Vapor|Moveu os trens de Mauá|1
 Gás|Acendeu as ruas do Rio em 1854|1
-Cabo|O submarino ligou o Império à Europa|2
+Cabo|O (?) submarino ligou o Império à Europa|2
 Bonde|Andava a burro antes da eletricidade|1
 Selo|Pedro II lançou o olho de boi em 1843|1
 Olho de boi|Primeiro da filatelia brasileira|1
@@ -556,17 +556,17 @@ Pátria|Mãe gentil|1
 Zuavo|Soldado negro baiano de calça bufante|3
 Jovita|Cearense que se alistou vestida de homem|3
 Néri|Ana, enfermeira da guerra do Paraguai|2
-Retirada|A da Laguna foi contada por Taunay|2
+Retirada|A (?) da Laguna foi contada por Taunay|2
 Rosas|Caudilho argentino vencido em Caseros|3
 Teófilo|Otoni dos lenços brancos|3
 Agostini|Italiano da caricatura no Império|3
 Nhô Quim|Caipira pioneiro dos quadrinhos|3
-Censo|O primeiro do país foi em 1872|1
+Censo|O primeiro (?) do país foi em 1872|1
 Cedro|Açude de Quixadá, obra do Império|3
 Açude|Obra que o sertão espera desde o Império|1
 Ilha|A Fiscal recebeu o último baile|1
 Fiscal|Ilha do último baile do Império|1
-Baile|O último do Império foi numa ilha|1
+Baile|O último (?) do Império foi numa ilha|1
 Bendegó|Meteorito levado do sertão ao Rio|2
 Spix|Par de Martius na viagem pelo Brasil|3
 Martius|Par de Spix e das palmeiras|3
@@ -579,7 +579,7 @@ Burton|Explorador inglês que foi cônsul em Santos|3
 # Cotidiano de época
 Sobrado|Casa urbana, par do mocambo em Freyre|2
 Solar|Casarão da marquesa de Santos em São Paulo|2
-Casa|A grande do engenho|1
+Casa|A (?) grande do engenho|1
 Azulejo|Enfeite português de igreja e fachada|1
 Muxarabi|Treliça de ver sem ser vista|3
 Rótula|Janela mourisca que a corte mandou tirar|3
@@ -590,7 +590,7 @@ Telha|Era feita nas coxas, diz a lenda|1
 Rua|A Direita costumava ser torta|2
 Chafariz|Água pública da cidade colonial|1
 Bica|Ponto de encontro das lavadeiras|2
-Aqueduto|O da Carioca virou passagem de bonde|1
+Aqueduto|O (?) da Carioca virou passagem de bonde|1
 Pilão|Socava milho, café e paçoca|1
 Monjolo|Pilão movido a água|2
 Gamela|Vasilha escavada num pedaço de pau|2
@@ -601,7 +601,7 @@ Cincerro|Sino da mula que guia a tropa|3
 Madrinha|Mula que guia a tropa|2
 Pouso|Parada de tropeiro, hoje Alegre em Minas|2
 Rancho|Abrigo de tropeiro|2
-Feira|A de Sorocaba vendia mulas|2
+Feira|A (?) de Sorocaba vendia mulas|2
 Cubatão|Serra que castigava tropas e jesuítas|2
 Carro de boi|Canta pela roda|2
 Diligência|Carruagem de linha, ou zelo|2
@@ -651,7 +651,7 @@ Cobre|Metal do vintém e do tacho|2
 Carestia|Preço alto, em linguagem de avô|2
 Paróquia|Onde se votava no Império|2
 Vigário|Conto dele é golpe|1
-Capitão|O do mato caçava gente|1
+Capitão|O (?) do mato caçava gente|1
 Capanga|Segurança de coronel|1
 Navalha|Arma do capoeira carioca|1
 Malta|Bando de capoeiras no Rio imperial|3
@@ -703,8 +703,8 @@ Passos|Demoliu o Rio velho para abrir avenidas|2
 Avenida|A Central nasceu do bota-abaixo|2
 Cabeça de porco|Cortiço carioca demolido em 1893|3
 Rato|Oswaldo Cruz comprava por unidade|2
-Peste|A bubônica trouxe Oswaldo Cruz ao cargo|1
-Febre|A amarela afugentava navios do Rio|1
+Peste|A (?) bubônica trouxe Oswaldo Cruz ao cargo|1
+Febre|A (?) amarela afugentava navios do Rio|1
 Mosquito|Alvo das brigadas de Oswaldo Cruz|1
 Lutz|Adolfo que virou instituto, pai de Bertha|2
 Bertha|Lutz, do voto feminino|2
@@ -751,7 +751,7 @@ Greve|Parou São Paulo em 1917|1
 Operário|Grevista de 1917|1
 Anarquista|Não queria patrão nem Estado em 1917|1
 Espanhola|Gripe que levou a culpa de um país neutro|1
-Gripe|A de 1918 matou um presidente eleito|1
+Gripe|A (?) de 1918 matou um presidente eleito|1
 Italiano|Trocou o Vêneto pelo cafezal|1
 Hospedaria|Primeira cama do recém-chegado em SP|2
 Matarazzo|Conde das fábricas paulistas|2
@@ -759,9 +759,9 @@ Delmiro|Gouveia, da linha e da hidrelétrica|3
 Fábrica|Proibida em 1785, incentivada por Vargas|2
 Light|Canadense que iluminou Rio e São Paulo|2
 Luz|Estação paulistana de sotaque inglês|1
-Viaduto|O do Chá já cobrou pedágio|1
-Morro|O do Castelo foi demolido no Rio|2
-Aterro|O do Flamengo engoliu um morro|1
+Viaduto|O (?) do Chá já cobrou pedágio|1
+Morro|O (?) do Castelo foi demolido no Rio|2
+Aterro|O (?) do Flamengo engoliu um morro|1
 Teatro|O Municipal do Rio imita o de Paris|1
 Guinle|Família do Copacabana Palace|2
 Vedete|Estrela do teatro de revista|2
@@ -787,7 +787,7 @@ Dúvida|Rio que Roosevelt percorreu com Rondon|3
 Roosevelt|Ex-presidente que virou rio amazônico|2
 Jahu|Hidroavião paulista que cruzou o Atlântico|3
 Zepelim|Pousava no Recife dos anos 30|1
-Dezoito|Os do Forte, em 1922|1
+Dezoito|Os (?) do Forte, em 1922|1
 Copacabana|Praia da marcha dos tenentes em 1922|1
 Siqueira|Campos, sobrevivente dos 18 do Forte|2
 Tenente|Rebelde de farda dos anos 20|1
@@ -797,7 +797,7 @@ Miguel|Costa, esquecido no nome da Coluna|3
 Cavaleiro|Prestes, o da Esperança|2
 Padim|Cícero, na boca do romeiro|2
 Cícero|Padre e primeiro prefeito de Juazeiro|1
-Sedição|A de Juazeiro derrubou um governador|3
+Sedição|A (?) de Juazeiro derrubou um governador|3
 Volante|Tropa que caçava Lampião|3
 Corisco|Diabo Loiro do cangaço|2
 Dadá|Companheira de Corisco|3
@@ -812,14 +812,14 @@ Punhal|Lâmina comprida do cangaceiro|1
 Cabeleira|Cangaceiro que virou romance de Távora|3
 Tocaia|Emboscada de jagunço|1
 # Era Vargas
-Era|A de Vargas durou quinze anos|1
+Era|A (?) de Vargas durou quinze anos|1
 Pessoa|João, assassinado no Recife em 1930|2
 Dantas|João que matou João Pessoa|3
 Nego|Palavra da bandeira da Paraíba|2
 Obelisco|Gaúchos amarraram cavalos nele em 1930|2
-Crise|A de 1929 encalhou o café|1
+Crise|A (?) de 1929 encalhou o café|1
 Queima|Destino do café encalhado nos anos 30|2
-Revolução|A de 30 foi, para muitos, um golpe|1
+Revolução|A (?) de 30 foi, para muitos, um golpe|1
 Interventor|Governador escolhido por Vargas|2
 Juarez|Távora, tenente cearense de 1930|3
 Aranha|Oswaldo, na Assembleia da ONU em 1947|2
@@ -833,7 +833,7 @@ Cohen|Plano falso que serviu ao golpe de 1937|2
 Polaca|Constituição de 1937|2
 Estado|O Novo ficou velho em 1945|1
 DIP|Fazia a propaganda de Vargas (sigla)|2
-Voz|A do Brasil abre com "O Guarani"|1
+Voz|A (?) do Brasil abre com "O Guarani"|1
 Cadeia|De rádio, para Brizola em 1961|2
 Rádio|Móvel que reunia a família às oito|1
 Filinto|Müller, chefe da polícia de Vargas|3
@@ -841,8 +841,8 @@ Alzira|Filha e conselheira de Getúlio|3
 Virgínia|Lane, vedete preferida de Getúlio|3
 Capanema|Ministro do palácio modernista do Rio|2
 CLT|Carteira, férias e jornada (sigla)|1
-Carteira|A de trabalho nasceu em 1932|1
-Salário|O mínimo surgiu com Vargas|1
+Carteira|A (?) de trabalho nasceu em 1932|1
+Salário|O (?) mínimo surgiu com Vargas|1
 Sindicato|Vargas o queria por perto e manso|1
 Pelego|Couro de carneiro ou sindicalista manso|2
 Vadio|Podia ser preso por não ter emprego|2
@@ -878,7 +878,7 @@ Tonelero|Rua do atentado contra Lacerda|3
 Gregório|Fortunato, guarda-costas de Vargas|2
 Lama|Mar do governo Vargas, para a oposição|2
 Catete|Palácio da última noite de Vargas|1
-Pijama|O de Vargas está no museu, com o furo|2
+Pijama|O (?) de Vargas está no museu, com o furo|2
 Tiro|No peito, em 24 de agosto de 1954|1
 Agosto|Mês do tiro no Catete|1
 Café Filho|Vice que assumiu em 1954|2
@@ -908,8 +908,8 @@ Legalidade|Campanha gaúcha pela posse de Jango|2
 Brizola|Governador que garantiu a posse do cunhado|1
 Plebiscito|Devolveu os poderes a Jango em 1963|1
 Reforma|De base, no programa de Jango|1
-Comício|O da Central inflamou março de 1964|1
-Marcha|A da Família encheu São Paulo em 1964|2
+Comício|O (?) da Central inflamou março de 1964|1
+Marcha|A (?) da Família encheu São Paulo em 1964|2
 # Ditadura e abertura
 Ditadura|Durou vinte e um anos|1
 Quartel|De onde os tanques saíram em 1964|1
@@ -936,7 +936,7 @@ SNI|Ouvido do regime militar (sigla)|2
 Herzog|Vladimir, jornalista morto em 1975|2
 Edson|Luís, estudante morto em 1968|3
 Calabouço|Restaurante estudantil do Rio, em 1968|3
-Passeata|A dos Cem Mil foi no Rio, em 1968|1
+Passeata|A (?) dos Cem Mil foi no Rio, em 1968|1
 UNE|Congresso desfeito em Ibiúna (sigla)|2
 Ibiúna|Cidade paulista do congresso de 1968|3
 Antônia|Maria, rua da batalha estudantil|3
@@ -945,7 +945,7 @@ Márcio|Moreira Alves do discurso de 1968|3
 Dezembro|Mês do AI-5|2
 Marighella|Baiano, poeta e guerrilheiro|2
 Lamarca|Capitão que trocou de lado|2
-Guerrilha|A do Araguaia ficou anos em segredo|1
+Guerrilha|A (?) do Araguaia ficou anos em segredo|1
 Osvaldão|Gigante da guerrilha do Araguaia|3
 Elbrick|Embaixador trocado por quinze presos|3
 Zuzu|Angel, estilista que procurou o filho|2
@@ -958,7 +958,7 @@ Receita|De bolo, no lugar da notícia proibida|1
 Tesoura|Ferramenta do censor|1
 Vandré|Cantou que quem sabe faz a hora|2
 Opinião|Show de Nara e jornal de oposição|2
-Milagre|O econômico acabou com o petróleo caro|1
+Milagre|O (?) econômico acabou com o petróleo caro|1
 Bolo|Tinha de crescer antes de ser dividido|2
 Mobral|Alfabetização dos anos 70 (sigla)|2
 Transamazônica|Estrada militar que a chuva engole|1
@@ -1008,7 +1008,7 @@ Vicente|Frei do Salvador, historiador pioneiro|3
 Capistrano|De Abreu, historiador do sertão|3
 Boris|Fausto da "História do Brasil"|3
 Caio|Prado Júnior, historiador|2
-Raízes|As do Brasil são de Sérgio Buarque|1
+Raízes|As (?) do Brasil são de Sérgio Buarque|1
 Cordial|Homem de Sérgio Buarque, nada gentil|2
 Faoro|Raymundo de "Os Donos do Poder"|3
 Florestan|Fernandes da sociologia paulista|2
@@ -1017,15 +1017,15 @@ Revolta|Vacina, Chibata ou Armada|1
 Motim|Levante a bordo|1
 Levante|Rebelião que parece ordem de acordar|2
 # Curtas de época
-Asa|A do 14 Bis parecia pipa de caixa|1
-Voo|O do 14 Bis durou segundos|1
+Asa|A (?) do 14 Bis parecia pipa de caixa|1
+Voo|O (?) do 14 Bis durou segundos|1
 Obá|Dom que reinava nas ruas do Rio imperial|3
 Rio|De Janeiro, por engano de navegador|1
 Mar|Nele acabavam o ouro e a Estrada Real|2
 Baú|Guarda-roupa de quem viajava de mula|2
 Selva|Venceu a Madeira-Mamoré no fim|2
 Aldear|Juntar indígenas à sombra da cruz|3
-Rota|A de 1500 deveria terminar na Índia|2
+Rota|A (?) de 1500 deveria terminar na Índia|2
 Areia|Papel de Anchieta em Iperoig|2
 Tributo|Derrama, capitação ou quinto|1
 Sela|Assento de quem vivia na estrada|1
@@ -1037,7 +1037,7 @@ Catre|Cama tosca de antigamente|2
 Arca|Guardava o enxoval da noiva|2
 Cerca|A Real do Macaco protegia Palmares|2
 Elite|Poucos que mandavam em muitos|1
-Posse|A de Tancredo não chegou a acontecer|1
+Posse|A (?) de Tancredo não chegou a acontecer|1
 Vice|Sarney, Café Filho ou Floriano|1
 Faixa|Figueiredo não quis passá-la a Sarney|1
 Fuzil|Arma de Canudos e dos pracinhas|1
@@ -1048,7 +1048,7 @@ Fogo|Morto, no engenho que parou de moer|2
 Carne|Com farinha, causa de motim baiano em 1858|2
 Ópera|Luxo de Manaus no auge do látex|2
 Vitrola|Móvel que tocava 78 rotações|1
-Hora|A do Brasil foi apelidada "fala sozinho"|2
+Hora|A (?) do Brasil foi apelidada "fala sozinho"|2
 Lote|Pedaço de mata entregue ao colono no Sul|2
 Alemão|Colono de São Leopoldo em 1824|1
 Vêneto|Região de muito bisavô gaúcho|2
@@ -1066,7 +1066,7 @@ Queluz|Palácio em que Pedro I nasceu e morreu|3
 Paris|Cidade em que Pedro II morreu|2
 Açores|Ilhas de muitos povoadores do Sul|2
 Minho|Região de muito colono português|2
-Fuga|A da corte, em novembro de 1807|1
+Fuga|A (?) da corte, em novembro de 1807|1
 Luto|Vestiu as ruas num domingo de 1992|2
 Muda|De café, chegou da Guiana às escondidas|2
 Grão|Vinha antes do Pará e dentro da saca|2
@@ -1078,7 +1078,7 @@ Tamanco|Calçado barulhento do dono da venda|1
 Venda|Mercearia de beira de estrada|1
 Xale|Agasalho de ombros do Império|1
 Roça|O contrário da corte, em Martins Pena|2
-Juiz|O de paz da comédia de Martins Pena|2
+Juiz|O (?) de paz da comédia de Martins Pena|2
 Nação|Origem africana anotada nos registros|2
 Cela|Última morada de Frei Caneca|2
 Ator|João Caetano, no palco do Império|2
@@ -1202,7 +1202,7 @@ Bateia|Peneira do ouro|2
 Charqueada|Fazenda de carne salgada em Pelotas|2
 Tropeiro|Condutor de mulas que batiza um feijão|1
 Mascate|Vendedor ambulante de outrora|1
-Ama|A de leite criava filho dos outros|1
+Ama|A (?) de leite criava filho dos outros|1
 Sinhá|Senhora da casa-grande|1
 Mucama|Criada da casa-grande|2
 Feitor|Capataz da fazenda escravista|1

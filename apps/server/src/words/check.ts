@@ -22,6 +22,8 @@ export function problems(list: Entry[]): string[] {
     seen.set(grid, clue);
     if (clue.length < 6 || clue.length > CLUE_MAX) say(`dica com ${clue.length} caracteres (de 6 a ${CLUE_MAX})`);
     if (/[.;]$/.test(clue)) say('dica não termina com ponto');
+    // "O de Aquiles…": sem a lacuna, o artigo solto parece letra ou símbolo.
+    if (/^(O|A|Os|As) (d[aeo]s?|em|n[ao]s?|com|sem) /.test(clue)) say('marque com (?) o lugar da resposta');
     // Entrega a resposta: a própria palavra ou, nas maiores, o mesmo radical.
     const stem = grid.length >= 6 ? grid.slice(0, 5) : grid;
     for (const word of clue.split(/[^\p{L}\d]+/u).map(plain))

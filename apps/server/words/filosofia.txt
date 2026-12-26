@@ -60,8 +60,8 @@ Ideia|Em Platão, mais real que a coisa|2
 Forma|Par da matéria em Aristóteles|2
 Matéria|Pede uma forma, em Aristóteles|2
 Eidos|Forma platônica, em grego|3
-Jarro|O de barro ilustra matéria e forma|2
-Barco|O de Teseu trocou todas as tábuas|1
+Jarro|O (?) de barro ilustra matéria e forma|2
+Barco|O (?) de Teseu trocou todas as tábuas|1
 Teseu|Dono do navio que ainda é o mesmo?|2
 Tábua|Rasa em Locke, trocada em Teseu|1
 Navio|Cabe a pergunta: ainda é o de Teseu?|1
@@ -106,7 +106,7 @@ Método|Título do discurso de Descartes|1
 Gênio|Maligno, enganava Descartes por hipótese|2
 Cera|Derrete na mão de Descartes|2
 Pineal|Glândula onde Descartes alojou a alma|3
-Glândula|A pineal seria o ponto da alma|2
+Glândula|A (?) pineal seria o ponto da alma|2
 Estufa|Descartes pensou ao lado de uma|3
 Cristina|Rainha sueca aluna de Descartes|3
 Elisabeth|Princesa que questionou Descartes por carta|3
@@ -115,7 +115,7 @@ Lente|Espinosa polia para viver|2
 Conatus|Esforço de perseverar no ser, em Espinosa|3
 Natura|Deus, sive, em Espinosa|3
 Sive|O "ou" entre Deus e a natureza|3
-Ética|A de Espinosa tem teoremas|2
+Ética|A (?) de Espinosa tem teoremas|2
 Leibniz|Vivia no melhor dos mundos possíveis|2
 Mônada|Unidade sem janelas de Leibniz|3
 Janela|A mônada não tem|3
@@ -128,9 +128,9 @@ Pangloss|Doutor para quem tudo vai bem|3
 Jardim|Escola de Epicuro, conselho de Voltaire|2
 Rousseau|Bom selvagem, mau pai|1
 Emílio|Aluno imaginário de Rousseau|2
-Contrato|O social ninguém lembra de ter assinado|1
-Selvagem|O bom é de Rousseau|1
-Cerca|A primeira fundou a sociedade, em Rousseau|2
+Contrato|O (?) social ninguém lembra de ter assinado|1
+Selvagem|O bom (?) é de Rousseau|1
+Cerca|A primeira (?) fundou a sociedade, em Rousseau|2
 Diderot|Editou a Enciclopédia com D'Alembert|2
 Pascal|Apostou em Deus fazendo as contas|2
 Aposta|Argumento de Pascal pela fé|1
@@ -263,7 +263,7 @@ Adorno|Detestava jazz e indústria cultural|2
 Horkheimer|Dividiu com Adorno a Dialética|3
 Benjamin|Lamentou a aura perdida|2
 Aura|O que a cópia tira da obra, em Benjamin|2
-Anjo|O da história olha para trás, em Benjamin|3
+Anjo|O (?) da história olha para trás, em Benjamin|3
 Klee|Pintor do anjo de Walter Benjamin|3
 Ruína|O que o anjo da história enxerga|3
 Marcuse|Homem unidimensional foi crítica sua|3
@@ -284,13 +284,13 @@ Garrafa|Prisão da mosca de Wittgenstein|3
 Escada|Suba e jogue fora, diz Wittgenstein|3
 Besouro|Cada um tem o seu na caixa|3
 Caixa|Guarda o besouro de Wittgenstein|3
-Jogo|O de linguagem é de Wittgenstein|2
+Jogo|O (?) de linguagem é de Wittgenstein|2
 Tijolo|Pedido no jogo de linguagem do pedreiro|3
 Tractatus|Livro numerado de Wittgenstein|3
 Russell|Perguntou pelo conjunto dos conjuntos|2
 Bule|Orbita o Sol no argumento de Russell|3
 Barbeiro|Quem faz a barba dele?|2
-Barba|O paradoxo é quem faz a do barbeiro|1
+Barba|O paradoxo é quem faz a (?) do barbeiro|1
 Frege|Recebeu a má notícia de Russell por carta|3
 Vênus|Estrela da manhã e da tarde em Frege|2
 Sentido|Difere da referência em Frege|3
@@ -300,7 +300,7 @@ Carnap|Queria superar a metafísica pela lógica|3
 Schlick|Animava o Círculo de Viena|3
 Viena|Cidade do Círculo positivista|2
 Popper|Ciência é o que se pode falsear|2
-Cisne|O negro derruba a indução|2
+Cisne|O (?) negro derruba a indução|2
 Corvo|Preto no paradoxo de Hempel|3
 Hempel|Corvos pretos e sapatos brancos são dele|3
 Peru|Indutivista até a véspera do Natal|2
@@ -476,7 +476,7 @@ Aporia|Beco sem saída do raciocínio|3
 Beco|Sem saída, é a aporia|2
 Maiêutica|Sócrates aprendeu com a mãe parteira|2
 Parteira|Mãe de Sócrates, por ofício|2
-Parto|O das ideias tinha Sócrates na ajuda|2
+Parto|O (?) das ideias tinha Sócrates na ajuda|2
 Moscardo|Inseto com que Sócrates se comparava|3
 Tavão|Inseto que Sócrates dizia ser para Atenas|3
 Galo|Dívida de Sócrates com Asclépio|3
@@ -537,7 +537,7 @@ Creta|Ilha de Epimênides e do paradoxo|2
 Epimênides|Cretense que chamou cretenses de mentirosos|3
 Batalha|Naval e de amanhã, em Aristóteles|3
 Amanhã|Dia da batalha naval de Aristóteles|3
-Asno|O de Buridan morre entre dois fenos|2
+Asno|O (?) de Buridan morre entre dois fenos|2
 Buridan|Dono do asno indeciso|3
 Feno|Duas pilhas iguais matam o asno|2
 Fome|Fim do asno que não escolhe|1
@@ -549,8 +549,8 @@ Ombro|De gigante, faz ver mais longe|1
 Crepúsculo|Hora dos ídolos em Nietzsche|2
 Aurora|Livro matinal de Nietzsche|3
 Gaia|Ciência alegre de Nietzsche|2
-Retorno|O eterno pergunta se você repetiria|2
-Eterno|O retorno, em Nietzsche|2
+Retorno|O eterno (?) pergunta se você repetiria|2
+Eterno|O (?) retorno, em Nietzsche|2
 Apolo|Forma e medida em Nietzsche|2
 Dioniso|Embriaguez que Nietzsche opôs a Apolo|2
 Wagner|Amigo que Nietzsche passou a atacar|2
@@ -574,7 +574,7 @@ Prática|Razão da segunda crítica de Kant|2
 Juízo|Tema da terceira crítica de Kant|2
 Crítica|Kant escreveu três|2
 Dever|Kant age por ele, não por gosto|2
-Lei|A moral está dentro de mim, em Kant|2
+Lei|A (?) moral está dentro de mim, em Kant|2
 Estrela|Céu sobre Kant, moral dentro dele|2
 Imperativo|Categórico, manda sem negociar|2
 Categórico|Ordena sem "se", em Kant|2
@@ -627,7 +627,7 @@ Palha|Recheio do argumento espantalho|2
 Sofisma|Erro com intenção de enganar|2
 Ad hominem|Ataca quem fala, não o que diz|2
 Petição|De princípio, já supõe o que quer provar|2
-Escocês|O verdadeiro não põe açúcar no mingau|3
+Escocês|O verdadeiro (?) não põe açúcar no mingau|3
 Ladeira|Escorregadia, vira argumento|2
 Tautologia|Chove ou não chove|2
 Contradição|Chove e não chove|1
@@ -640,7 +640,7 @@ Falso|Um dos dois valores da lógica clássica|1
 Modus ponens|Se P então Q; ora, P|3
 Modus tollens|Se P então Q; ora, não Q|3
 Quadrado|Lógico, opõe todo a nenhum|2
-Tabela|A de verdade faz a conta do "ou"|2
+Tabela|A (?) de verdade faz a conta do "ou"|2
 Boole|Fez da lógica uma álgebra|2
 Venn|Lógico dos círculos que se cruzam|2
 Órganon|Conjunto lógico de Aristóteles|3
@@ -751,7 +751,7 @@ Mimese|Imitação que Platão via com suspeita|3
 Catarse|Limpeza pela tragédia|2
 Poeta|Platão o convida a sair da cidade|2
 Cama|Platão conta três: ideia, móvel e pintura|3
-Anel|O de Giges dá invisibilidade|2
+Anel|O (?) de Giges dá invisibilidade|2
 Giges|Pastor do anel que o tornava invisível|3
 Er|Voltou dos mortos no fim da República|3
 Atlântida|Ilha afundada que Platão contou|2
@@ -878,7 +878,7 @@ Bar|Garçom, má-fé e Sartre|2
 Má-fé|Mentir para si mesmo, em Sartre|2
 Liberdade|Sartre: estamos condenados a ela|1
 Condenado|O homem a ser livre, em Sartre|1
-Olhar|O do outro me transforma em coisa, em Sartre|2
+Olhar|O (?) do outro me faz coisa, em Sartre|2
 Porta|Entre ela e a parede, a peça de Sartre|3
 Chave|Espiar pelo buraco dela dá vergonha a Sartre|3
 Vergonha|Sentimento de quem é visto pelo outro|2
@@ -908,7 +908,7 @@ Magritte|Trocou cartas com Foucault sobre um cachimbo|2
 Cachimbo|Foucault escreveu que isto não é um|2
 Las Meninas|Tela que abre As Palavras e as Coisas|3
 Sexo|Foucault contou a história dele em volumes|2
-Nau|A dos loucos, no começo de Foucault|3
+Nau|A (?) dos loucos, no começo de Foucault|3
 Louco|Anuncia a morte de Deus na praça|2
 Deus|Morreu, avisou o louco de Nietzsche|1
 Mercado|Lugar onde o louco anuncia a morte de Deus|3
@@ -969,12 +969,12 @@ Iena|Hegel viu Napoleão a cavalo ali|3
 Rosa|A razão a vê na cruz do presente, em Hegel|3
 Noite|Em que todas as vacas são pretas, diz Hegel|3
 Vaca|Preta como todas na noite de Hegel|3
-Astúcia|A da razão usa os heróis, em Hegel|3
+Astúcia|A (?) da razão usa os heróis, em Hegel|3
 Cachorro|Diógenes se apresentava como um|2
 Moeda|Diógenes foi acusado de falsificar|3
 Cavaleiro|Da fé ou da resignação, em Kierkegaard|3
 Isaac|Quase sacrificado pela fé|2
-Diário|O do Sedutor é de Kierkegaard|3
+Diário|O (?) do Sedutor é de Kierkegaard|3
 Sedutor|Tem diário em Kierkegaard|3
 Copenhague|Cidade de Kierkegaard|3
 Haia|Última morada de Espinosa|3
@@ -1003,7 +1003,7 @@ Sapato|Branco, confirma que corvos são pretos|3
 Astrologia|Não falseável, para Popper|2
 Hipótese|Ockham corta a que sobra|2
 Newcomb|Paradoxo de duas caixas e um vidente|3
-Demônio|O de Laplace sabe todo o futuro|2
+Demônio|O (?) de Laplace sabe todo o futuro|2
 Laplace|Dispensou a hipótese de Deus|3
 Violinista|Ligado a você no ensaio de Judith Thomson|3
 Bote|Salva-vidas de dilema moral|2

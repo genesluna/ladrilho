@@ -126,7 +126,7 @@ Intervalo|Quinze minutos de bronca|1
 Prorrogação|Trinta minutos a mais de sofrimento|1
 Mata-mata|Quem perde volta para casa|1
 Chave|De braço no tatame, da Copa no sorteio|1
-Grupo|O da morte assusta no sorteio|1
+Grupo|O (?) da morte assusta no sorteio|1
 Final|Decisão com hora marcada|1
 Semifinal|A um passo da decisão|1
 Rachão|Treino de brincadeira na véspera|2
@@ -137,7 +137,7 @@ Túnel|O time sai dele para o barulho|1
 Rodada|Jogos do fim de semana|1
 Turno|Metade do campeonato|1
 Returno|Todos se reencontram com mando trocado|1
-Série|A é elite, B é purgatório|1
+Série|Na (?) A, a elite; na B, o purgatório|1
 Acesso|Festa de quem sobe de divisão|1
 Lanterna|Último colocado que ilumina a tabela|1
 Degola|Rebaixamento, no jargão sangrento|2
@@ -160,7 +160,7 @@ Marcação|Homem a homem ou por zona|1
 Sobra|Bola que ninguém quis e alguém chutou|2
 Rebote|Segunda chance debaixo da tabela|1
 Bate-pronto|Chute no instante em que a bola quica|2
-Ligação|A direta pula o meio de campo|2
+Ligação|A (?) direta pula o meio de campo|2
 Sola|Entrada que dá cartão|2
 Cera|Demora de quem está ganhando|1
 Cai-cai|Atacante que desaba com o vento|1
@@ -274,7 +274,7 @@ Pretinha|Atacante pioneira da seleção feminina|3
 # Craques do mundo
 Maradona|Fez dois gols famosos contra a Inglaterra|1
 Diego|Nome do dono da mão de Deus|1
-Mão|A de Deus marcou em 1986|1
+Mão|A (?) de Deus marcou em 1986|1
 Messi|Canhoto de Rosário|1
 Kempes|Artilheiro da Copa de 1978|3
 Ardiles|Argentino de 78 que foi para o Tottenham|3
@@ -533,7 +533,7 @@ Largada|Queima quem sai antes do tiro|1
 Queimar|Sair antes do tiro|1
 Bloco|Apoio do pé do velocista|2
 Tiro curto|Corrida de quem não economiza|2
-Reta|A final é a mais longa|2
+Reta|A (?) final é a mais longa|2
 Obstáculo|Tem poço d'água na corrida dos 3000|1
 Salto|Em altura, distância ou ornamentais|1
 Triplo|Salto de Adhemar e de João do Pulo|1
@@ -828,7 +828,7 @@ Grid|Fila de carros antes da largada|1
 Pit stop|Troca de pneus em dois segundos|1
 Pneu|Macio, médio ou duro|1
 Slick|Pneu sem sulcos|2
-Capacete|O de Senna era amarelo|1
+Capacete|O (?) de Senna era amarelo|1
 Macacão|Roupa à prova de fogo do piloto|1
 Cockpit|Escritório apertado do piloto|1
 Motor|Coração do carro|1
@@ -839,7 +839,7 @@ Curva|Onde se ganha ou se perde a corrida|1
 Brita|Caixa que segura carro desgovernado|2
 Muro|Dos campeões, em Montreal|3
 Vácuo|Carona no ar do carro da frente|2
-Volta|A mais rápida rende manchete|1
+Volta|A (?) mais rápida rende manchete|1
 Padoque|Área VIP dos boxes|2
 Piloto|Corre sentado|1
 Copiloto|Lê o caminho no rali|1
@@ -1095,7 +1095,7 @@ Fair play|Jogo limpo, em inglês|1
 Time|Joga junto e perde junto|1
 Adversário|Sem ele não há jogo|1
 Revanche|Segunda chance de quem perdeu|1
-Desafio|O do vôlei pede o vídeo|2
+Desafio|O (?) do vôlei pede o vídeo|2
 Garrincha|Anjo das pernas tortas|1
 Maracanazo|O silêncio de 16 de julho de 1950|1
 Fuleco|Tatu-bola da Copa|2
