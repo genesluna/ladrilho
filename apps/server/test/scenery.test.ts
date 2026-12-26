@@ -1,4 +1,4 @@
-import { popular, sceneryOf, type Scenery, type ServerMsg } from '@ladrilho/shared';
+import { fitting, SCENERIES, sceneryOf, type Scenery, type ServerMsg, type ThemeId } from '@ladrilho/shared';
 import { describe, expect, it } from 'vitest';
 import { Room } from '../src/game/room.ts';
 
@@ -8,20 +8,24 @@ const list: Scenery[] = [
   { id: 'b', name: 'B', themes: ['dev', 'qa'] },
 ];
 
+const ids = (themes: ThemeId[]) => fitting(list, themes).map((s) => s.id);
+
 describe('cenário automático', () => {
   it('escolhe o cenário com mais temas marcados', () => {
-    expect(popular(list, ['geografia'])).toBe('a');
-    expect(popular(list, ['geografia', 'dev', 'qa'])).toBe('b');
+    expect(ids(['geografia'])).toEqual(['a']);
+    expect(ids(['geografia', 'dev', 'qa'])).toEqual(['b']);
+    expect(ids(['geografia', 'cozinha', 'mistura'])).toEqual(['a']);
   });
 
-  it('fica no padrão com a Mistura, com tema sem cenário e no empate', () => {
-    expect(popular(list, ['mistura'])).toBe('padrao');
-    expect(popular(list, ['cozinha'])).toBe('padrao');
-    expect(popular(list, ['geografia', 'dev'])).toBe('padrao');
+  it('sorteia entre os empatados, e entre todos com a Mistura ou com tema sem cenário', () => {
+    expect(ids(['geografia', 'dev'])).toEqual(['a', 'b']);
+    expect(ids(['mistura'])).toEqual(['padrao', 'a', 'b']);
+    expect(ids(['cozinha'])).toEqual(['padrao', 'a', 'b']);
+    expect(new Set(SCENERIES.map((_, draw) => sceneryOf('auto', ['mistura'], draw))).size).toBe(SCENERIES.length);
   });
 
   it('a escolha da mesa vale mais que os temas', () => {
-    expect(sceneryOf('madeira', ['geografia'])).toBe('madeira');
+    expect(sceneryOf('madeira', ['geografia'], 3)).toBe('madeira');
   });
 });
 

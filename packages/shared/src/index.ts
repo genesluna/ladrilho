@@ -126,15 +126,18 @@ export function isSceneryPick(v: unknown): v is SceneryPick {
   return v === 'auto' || SCENERIES.some((s) => s.id === v);
 }
 
-/** No automático vence o cenário com mais temas marcados. */
-export function sceneryOf(pick: SceneryPick, themes: readonly ThemeId[]): SceneryId {
-  return pick === 'auto' ? popular(SCENERIES, themes) : pick;
+/** No automático vale o sorteio da mesa, entre os cenários que mais combinam com os temas. */
+export function sceneryOf(pick: SceneryPick, themes: readonly ThemeId[], draw: number): SceneryId {
+  if (pick !== 'auto') return pick;
+  const fit = fitting(SCENERIES, themes);
+  return fit[draw % fit.length].id;
 }
 
-export function popular<T extends Scenery>(list: readonly T[], themes: readonly ThemeId[]): T['id'] {
-  const votes = list.map((s, i) => themes.filter((t) => (i ? s.themes.includes(t) : !list.some((x) => x.themes.includes(t)))).length);
+/** Os cenários com mais temas marcados. Se nenhum tema tem cenário, como na Mistura, servem todos. */
+export function fitting<T extends Scenery>(list: readonly T[], themes: readonly ThemeId[]): T[] {
+  const votes = list.map((s) => themes.filter((t) => s.themes.includes(t)).length);
   const most = Math.max(...votes);
-  return votes.indexOf(most) === votes.lastIndexOf(most) ? list[votes.indexOf(most)].id : list[0].id;
+  return list.filter((_, i) => votes[i] === most);
 }
 
 export interface WordView {
@@ -246,6 +249,8 @@ export interface RoomView {
   pages: PageKind[];
   level: Level;
   scenery: SceneryPick;
+  /** Número sorteado pelo servidor: no automático, decide o cenário da mesa. */
+  draw: number;
   /** Se a partida dá letras reveladas. */
   allowHints: boolean;
   players: Player[];
@@ -286,7 +291,7 @@ export type ServerMsg =
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; allowHints: boolean }
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; draw: number; allowHints: boolean }
   | { t: 'dealing'; on: boolean }
   | { t: 'game'; game: GameView }
   /** A página atual fechou: a mesma partida, com a próxima página aberta. */

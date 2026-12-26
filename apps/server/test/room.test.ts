@@ -1,4 +1,4 @@
-import type { ServerMsg } from '@ladrilho/shared';
+import { SCENERIES, type ServerMsg } from '@ladrilho/shared';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { Room, type MatchRecord } from '../src/game/room.ts';
 import { readWords } from '../src/words/files.ts';
@@ -49,6 +49,26 @@ describe('sala', () => {
     // Montar a grade passa de um segundo, o limite padrão, numa máquina lenta.
     await vi.waitFor(() => expect(room.phase).toBe('playing'), { timeout: 10_000 });
   }, 15_000);
+
+  it('sorteia o cenário na criação da mesa e entre as partidas, nunca durante', async () => {
+    const drawn = room.view().draw;
+    await room.start();
+    expect(room.view().draw).toBe(drawn);
+    finishPage(0);
+    expect(room.phase).toBe('finished');
+    expect(room.view().draw).toBe(drawn);
+
+    room.handle('ana', { t: 'lobby' });
+    const next = room.view().draw;
+    expect(next % SCENERIES.length).not.toBe(drawn % SCENERIES.length);
+    expect(got('bia', 'options').at(-1)!.draw).toBe(next);
+
+    await room.start();
+    expect(room.view().draw).toBe(next);
+    finishPage(0);
+    await room.start();
+    expect(room.view().draw).not.toBe(next);
+  }, 20_000);
 
   it('nunca envia a solução ao cliente', async () => {
     await room.start();

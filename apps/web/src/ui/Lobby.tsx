@@ -190,7 +190,7 @@ function SceneryField({ scenery, change }: { scenery: SceneryPick; change: (s: S
           </ul>
         )}
       </div>
-      <small>{scenery === 'auto' ? `Segue os temas. Agora: ${SCENERIES.find((s) => s.id === now)!.name}` : 'Vale para a mesa toda, até alguém trocar'}</small>
+      <small>{scenery === 'auto' ? `Combina com os temas, ou sorteia. Agora: ${SCENERIES.find((s) => s.id === now)!.name}` : 'Vale para a mesa toda, até alguém trocar'}</small>
     </fieldset>
   );
 }

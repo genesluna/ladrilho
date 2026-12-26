@@ -105,8 +105,10 @@ curtas? Compare também: resposta nova ainda não saiu, o rodízio a prefere, e 
 
 ## Cenários
 
-A mesa escolhe o cenário na sala de espera; no automático, vence o que tem mais temas marcados (`sceneryOf`). Um
-cenário novo precisa de um item em `SCENERIES`, em `packages/shared`, da aparência em `LOOKS`, em
+A mesa escolhe o cenário na sala de espera; no automático, o servidor sorteia entre os que têm mais temas marcados, ou
+entre todos, se nenhum tema marcado tem cenário (`sceneryOf`). O sorteio muda de uma partida para a outra, nunca durante.
+
+Um cenário novo precisa de um item em `SCENERIES`, em `packages/shared`, da aparência em `LOOKS`, em
 `apps/web/src/scene/scenery.ts`, e, no `styles.css`, das cores `--ground` e `--cast` e da amostra `.swatch`. Os objetos
 em volta das grades são opcionais: modelos em `props.tsx` (os da Biblioteca, em `library.tsx`, os do Ateliê, em
 `studio.tsx`, os do Laboratório, em `lab.tsx`, e os do Palco, em `stage.tsx`) e lugares em `Decor.tsx`. O `cover` diz
