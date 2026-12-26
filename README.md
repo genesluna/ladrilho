@@ -1,6 +1,3 @@
-<img width="1917" height="956" alt="image" src="https://github.com/user-attachments/assets/cee5d1b4-cf8b-43c5-9f37-48f056322b8a" />
-
-
 # Ladrilho
 
 Cruzadas diretas, no padrão das revistas brasileiras, para resolver em grupo: até 12 pessoas na mesma
