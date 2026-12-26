@@ -5,7 +5,7 @@ Dica nova, correção de bug, cenário, documentação: tudo é bem-vindo. Para 
 
 ## Preparar
 
-Siga [Desenvolvimento](../README.md#desenvolvimento), no README. São três comandos, e não é preciso instalar banco.
+Siga [Desenvolvimento](../README.md#desenvolvimento), no README. Não é preciso instalar banco.
 
 Sem permissão de escrita no repositório? Faça um fork, clone-o e ligue o original:
 
