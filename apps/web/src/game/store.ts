@@ -79,6 +79,8 @@ interface State {
   /** Revelação em andamento: a mesa inteira assiste junta. */
   reveal: Reveal | null;
   ice: RTCIceServer[];
+  /** Teclado da tela aberto; `null` onde ele não existe, na tela larga. */
+  keys: boolean | null;
 }
 
 export const useStore = create<State>(() => ({
@@ -101,6 +103,7 @@ export const useStore = create<State>(() => ({
   vote: null,
   reveal: null,
   ice: [],
+  keys: null,
 }));
 export const get = useStore.getState;
 export const set = useStore.setState;

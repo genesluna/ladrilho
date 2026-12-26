@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { openWord, select } from '../game/play.ts';
-import { activeGrid, activeWord, cellsOf, get, player, useStore, type Game } from '../game/store.ts';
+import { activeGrid, activeWord, cellsOf, get, player, set, useStore, type Game } from '../game/store.ts';
 import { emit } from '../game/fx.ts';
 import { BoardModel, type BoardSpec } from './BoardModel.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
@@ -82,6 +82,13 @@ function focus(on: number, cell?: number, word: number[] = []) {
     if (q) keepInView(q.x, q.z);
   }
   clampView();
+}
+
+/** Traz de volta para a tela a casa em que se escreve. */
+export function refocus() {
+  const s = get();
+  const word = activeWord(s);
+  if (s.sel && word) focus(activeGrid(s), s.sel.cell, cellsOf(word));
 }
 
 /** Onde os bichos se reúnem: a beirada de cima da grade `on`. */
@@ -266,11 +273,18 @@ let touched: number | null = null;
 let secrets: { of: BoardModel; count: Secrets } | null = null;
 
 export function tap(x: number, z: number) {
-  const { game, phase } = get();
+  const { game, phase, keys, sel, reveal } = get();
   const hit = pick(x, z);
-  if (!hit || !game || phase !== 'playing') return;
-  if (hit.clue !== null) openWord(game.puzzle.words[hit.clue]);
-  else select(hit.cell!);
+  if (!game || phase !== 'playing') return;
+  // Tocar na mesa, fora da grade, guarda o teclado da tela.
+  if (!hit) return void (keys && set({ keys: false }));
+  if (hit.clue !== null) return openWord(game.puzzle.words[hit.clue]);
+  if (keys === false && !reveal) {
+    set({ keys: true });
+    // O primeiro toque só chama o teclado; virar a direção fica para o próximo.
+    if (sel?.cell === hit.cell) return;
+  }
+  select(hit.cell!);
 }
 
 /** Fora da partida as peças são um brinquedo: cada casa tem uma nota e, na tela inicial, ganha a sua cor. */

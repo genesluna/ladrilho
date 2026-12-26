@@ -1,12 +1,12 @@
 import { gridOf, plain, themeLabel, wordCells, type Dir, type WordView } from '@ladrilho/shared';
 import { useEffect, useRef, useState } from 'react';
 import { arrow, askCheck, askHelp, cycle, erase, openGrid, openWord, reveal, turn, type as typeLetter } from '../game/play.ts';
-import { activeGrid, activeWord, hasGuess, useStore } from '../game/store.ts';
+import { activeGrid, activeWord, hasGuess, set, useStore } from '../game/store.ts';
 import { toggleMute } from '../game/voice.ts';
 import { toggleZoom } from '../scene/view.ts';
 import { Chat } from './Chat.tsx';
 import { LeaveButton, ShortcutsButton, AudioControl, VoiceControl } from './Controls.tsx';
-import { Backspace, Chat as ChatIcon, Check, Close, Expand, Hand, Left, List, Lock, Reveal, Right } from './icons.tsx';
+import { Backspace, Chat as ChatIcon, Check, Close, Expand, Hand, Keys, KeysDown, Left, List, Lock, Reveal, Right } from './icons.tsx';
 import { Invite } from './Lobby.tsx';
 import { Avatar, glazeVar, PlayerList, portrait } from './Players.tsx';
 import { Stage } from './Stage.tsx';
@@ -235,6 +235,7 @@ function Keyboard() {
     <div className="keyboard" role="group" aria-label="Teclado">
       {ROWS.map((row, i) => (
         <div key={row}>
+          {i === 2 && <button className="wide" aria-label="Recolher o teclado" onClick={() => set({ keys: false })}><KeysDown /></button>}
           {[...row].map((k) => <button key={k} onPointerDown={(e) => hit(e, () => typeLetter(k))} onClick={(e) => e.detail === 0 && typeLetter(k)}>{k}</button>)}
           {i === 2 && <button className="wide" aria-label="Apagar" onPointerDown={(e) => hit(e, erase)} onClick={(e) => e.detail === 0 && erase()}><Backspace /></button>}
         </div>
@@ -301,9 +302,17 @@ export function Play({ wide }: { wide: boolean }) {
   const [sheet, setSheet] = useState<'chat' | 'clues' | null>(null);
   const [tab, setTab] = useState<'chat' | 'clues'>('chat');
   const revealing = useStore((s) => !!s.reveal);
+  const keys = useStore((s) => s.keys);
+  // Na tela estreita a partida começa com o tabuleiro grande: o teclado vem quando se toca numa casa.
   useEffect(() => {
-    if (revealing) setSheet(null);
-  }, [revealing]);
+    set({ keys: wide ? null : false });
+    return () => set({ keys: null });
+  }, [wide]);
+  useEffect(() => {
+    if (!revealing) return;
+    setSheet(null);
+    if (!wide) set({ keys: false });
+  }, [revealing, wide]);
   useKeys(() => {
     if (!wide) return setSheet('chat');
     setTab('chat');
@@ -354,6 +363,7 @@ export function Play({ wide }: { wide: boolean }) {
         <ChatToast open={() => setSheet('chat')} />
         <VoteCard />
         <div className="float-tools">
+          {!keys && !revealing && <button className="icon-btn raised" onClick={() => set({ keys: true })} aria-label="Abrir o teclado"><Keys /></button>}
           <button className="icon-btn raised" onClick={toggleZoom} aria-label="Aproximar ou ver a grade inteira"><Expand /></button>
           <button className="icon-btn raised" onClick={() => setSheet('clues')} aria-label="Lista de dicas"><List /></button>
           <button className="icon-btn raised" onClick={() => setSheet('chat')} aria-label={unread ? `Conversa, ${unread} novas` : 'Conversa'}>
@@ -362,7 +372,7 @@ export function Play({ wide }: { wide: boolean }) {
         </div>
       </Stage>
       {revealing ? <RevealBar /> : <ClueBar />}
-      <Keyboard />
+      {keys && <Keyboard />}
       {sheet && (
         <div className="scrim" onClick={(e) => e.target === e.currentTarget && setSheet(null)}>
           <section className="panel sheet" role="dialog" aria-label={sheet === 'chat' ? 'Conversa' : 'Dicas'}>
@@ -371,7 +381,7 @@ export function Play({ wide }: { wide: boolean }) {
               {sheet === 'chat' && <Invite compact />}
               <button className="icon-btn" onClick={() => setSheet(null)} aria-label="Fechar"><Close /></button>
             </header>
-            {sheet === 'chat' ? <Chat /> : <Clues onPick={() => setSheet(null)} />}
+            {sheet === 'chat' ? <Chat /> : <Clues onPick={() => (setSheet(null), set({ keys: true }))} />}
           </section>
         </div>
       )}
