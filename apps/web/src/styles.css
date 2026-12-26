@@ -30,7 +30,8 @@ button { cursor: pointer; border: 0; background: none; touch-action: manipulatio
 button:disabled { cursor: default; }
 fieldset { border: 0; padding: 0; min-width: 0; }
 ul, ol { list-style: none; padding: 0; }
-h1, h2 { font-family: 'Young Serif', serif; font-weight: 400; color: var(--cobalt); text-wrap: balance; }
+/* A Young Serif é a letra pintada nas peças: fica só no que se escreve na grade, no teclado e no código da mesa. */
+h1, h2 { font-weight: 800; letter-spacing: -0.01em; color: var(--cobalt); text-wrap: balance; }
 h1 { font-size: 1.6rem; line-height: 1.15; }
 h2 { font-size: 1.12rem; line-height: 1.25; }
 :focus-visible { outline: 3px solid var(--cobalt); outline-offset: 2px; }
@@ -171,7 +172,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .avatar.speaking { box-shadow: 0 0 0 2.5px var(--glaze) inset, 0 0 0 2px var(--porcelain), 0 0 0 5px color-mix(in oklab, var(--glaze) 75%, #fff); }
 
 .setup { display: grid; gap: 18px; }
-.setup legend { padding: 0; font: 1.12rem 'Young Serif', serif; color: var(--cobalt); margin-bottom: 10px; }
+.setup legend { padding: 0; font: 800 1.12rem 'Figtree Variable', system-ui, sans-serif; letter-spacing: -0.01em; color: var(--cobalt); margin-bottom: 10px; }
 .levels { display: grid; gap: 8px; }
 .levels label { position: relative; display: grid; cursor: pointer; }
 .levels input { position: absolute; opacity: 0; }
@@ -204,7 +205,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .leaf i { border-radius: 2px; background: repeating-linear-gradient(0deg, transparent 0 3px, rgb(255 255 255 / 0.75) 3px 4px), repeating-linear-gradient(90deg, transparent 0 3px, rgb(255 255 255 / 0.75) 3px 4px), #7f90c4; }
 .pages input:checked + span .leaf { background: #fff; }
 .waiting { padding: 16px; border-radius: 12px; background: var(--bisque); text-align: center; font-weight: 600; }
-.talk summary { cursor: pointer; font: 1.12rem 'Young Serif', serif; color: var(--cobalt); padding: 6px 0; }
+.talk summary { cursor: pointer; font: 800 1.12rem 'Figtree Variable', system-ui, sans-serif; letter-spacing: -0.01em; color: var(--cobalt); padding: 6px 0; }
 .talk .chat { height: 260px; }
 
 .lead { font-size: 1.1rem; }
@@ -277,7 +278,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 
 .cluebar { display: flex; align-items: center; gap: 4px; padding: 10px 8px; }
 .cluebar .now { flex: 1; min-width: 0; text-align: left; padding: 2px 8px; border-radius: 10px; display: grid; gap: 1px; }
-.cluebar .where { font: 0.98rem 'Young Serif', serif; color: var(--cobalt); }
+.cluebar .where { font: 800 0.98rem 'Figtree Variable', system-ui, sans-serif; color: var(--cobalt); }
 .cluebar .where small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-left: 5px; }
 .cluebar .text { font-size: 1.16rem; line-height: 1.28; font-weight: 560; text-wrap: pretty; }
 .acts { display: flex; gap: 8px; }
@@ -291,7 +292,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .stack .avatar + .avatar { margin-left: -9px; }
 .play.wide .stage { position: relative; }
 .reveal { min-height: 78px; padding: 12px 18px !important; gap: 4px 18px; flex-wrap: wrap; }
-.reveal .lead-in { font: 1.35rem 'Young Serif', serif; color: var(--cobalt); margin: auto; }
+.reveal .lead-in { font: 800 1.35rem 'Figtree Variable', system-ui, sans-serif; color: var(--cobalt); margin: auto; }
 .reveal .text { flex: 1 1 220px; }
 .guess-line { display: grid; justify-items: end; gap: 1px; }
 .guess-line strong { font: 1.7rem/1.1 'Patrick Hand', cursive; letter-spacing: 0.09em; color: color-mix(in oklab, var(--glaze) 78%, #101830); }
