@@ -206,6 +206,16 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .levels input:focus-visible + span { outline: 3px solid var(--cobalt); outline-offset: 3px; }
 .levels small { color: var(--ink-2); font-size: 0.88rem; }
 @media (hover: hover) { .levels input:not(:checked) + span:hover { color: var(--ink); background: rgb(255 255 255 / 0.6); } }
+.hints label { position: relative; display: flex; align-items: center; gap: 14px; min-height: 58px; padding: 8px 14px; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px var(--line) inset, 0 2px 0 var(--line); cursor: pointer; }
+.hints span { flex: 1; display: grid; }
+.hints b { font-weight: 620; }
+.hints small { color: var(--ink-2); font-size: 0.88rem; }
+.hints input { position: absolute; opacity: 0; }
+.hints i { flex: none; width: 46px; height: 28px; padding: 3px; border-radius: 14px; background: #a9b1b8; transition: background 0.18s; }
+.hints i::before { content: ''; display: block; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / 0.35); transition: translate 0.18s cubic-bezier(0.3, 1.5, 0.5, 1); }
+.hints input:checked + i { background: var(--cobalt); }
+.hints input:checked + i::before { translate: 18px; }
+.hints input:focus-visible + i { outline: 3px solid var(--cobalt); outline-offset: 3px; }
 .scenery { display: grid; gap: 8px; }
 .scenery > div { position: relative; }
 .scenery button, .scenery li { display: flex; align-items: center; gap: 11px; width: 100%; min-height: 46px; padding: 0 14px; border-radius: 12px; text-align: left; }

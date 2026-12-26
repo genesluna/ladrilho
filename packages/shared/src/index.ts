@@ -243,6 +243,8 @@ export interface RoomView {
   pages: PageKind[];
   level: Level;
   scenery: SceneryPick;
+  /** Se a partida dá letras reveladas. */
+  allowHints: boolean;
   players: Player[];
   chat: ChatMsg[];
   game: GameView | null;
@@ -262,8 +264,8 @@ export type ClientMsg =
   | { t: 'leave' }
   /** Trocar de bicho ou de cor, fora da partida. */
   | { t: 'look'; color: number; avatar: number }
-  /** Sem `scenery`, o cenário fica como está. */
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick }
+  /** Sem `scenery` ou `allowHints`, eles ficam como estão. */
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick; allowHints?: boolean }
   | { t: 'start' }
   | { t: 'lobby' }
   | { t: 'cursor'; cell: number; dir: Dir }
@@ -281,7 +283,7 @@ export type ServerMsg =
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick }
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; allowHints: boolean }
   | { t: 'dealing'; on: boolean }
   | { t: 'game'; game: GameView }
   /** A página atual fechou: a mesma partida, com a próxima página aberta. */

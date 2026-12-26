@@ -127,6 +127,7 @@ export function Clues({ onPick }: { onPick?: () => void }) {
 function ClueBar() {
   const word = useStore(activeWord);
   const hints = useStore((s) => s.game?.hints ?? 0);
+  const allowed = useStore((s) => s.allowHints);
   const wrong = useStore((s) => !!word && !!s.game?.wrong.includes(word.id));
   const ready = useStore(hasGuess);
   const asked = useStore((s) => !!s.vote);
@@ -140,7 +141,7 @@ function ClueBar() {
       </button>
       <span className="acts">
         <button className="btn quiet" onClick={askHelp} disabled={!!word.answer} aria-label="Pedir ajuda com esta palavra" title="Chamar a mesa para esta palavra (3)"><Hand /></button>
-        <button className="btn quiet" onClick={reveal} disabled={!hints || !!word.answer} aria-label={`Revelar a letra desta casa, restam ${hints}`} title="Revelar a letra desta casa (2)"><Reveal /><b>{hints}</b></button>
+        {allowed && <button className="btn quiet" onClick={reveal} disabled={!hints || !!word.answer} aria-label={`Revelar a letra desta casa, restam ${hints}`} title="Revelar a letra desta casa (2)"><Reveal /><b>{hints}</b></button>}
         <button className="btn primary check" onClick={askCheck} disabled={!ready || asked} title="Propor que a mesa confira os palpites (4)"><Check /><span>Conferir</span></button>
       </span>
       <button className="icon-btn" onClick={() => cycle(1)} aria-label="Próxima palavra"><Right /></button>

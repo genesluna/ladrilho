@@ -71,6 +71,7 @@ interface State {
   pages: PageKind[];
   level: Level;
   scenery: SceneryPick;
+  allowHints: boolean;
   dealing: boolean;
   players: Player[];
   chat: ChatMsg[];
@@ -98,6 +99,7 @@ export const useStore = create<State>(() => ({
   pages: PAGES_DEFAULT,
   level: LEVEL_DEFAULT,
   scenery: 'auto',
+  allowHints: true,
   dealing: false,
   players: [],
   chat: [],
@@ -172,7 +174,7 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const same = before.me === you && before.game && game && JSON.stringify(before.game.puzzle.words.map((w) => w.clue)) === JSON.stringify(game.puzzle.words.map((w) => w.clue)) && before.sel && game.cells[before.sel.cell];
   set({
     conn: 'open', error: null, me: you, code: room.code, host: room.host, phase: room.phase,
-    themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, players: room.players, chat: room.chat, dealing: false,
+    themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, allowHints: room.allowHints, players: room.players, chat: room.chat, dealing: false,
     unread: 0, ice, game: game && same ? { ...game, id: before.game!.id } : game,
     sel: same ? before.sel : game ? firstOpen(game) : null, reveal: null, vote: room.game ? localVote(room.game.vote) : null,
   });
@@ -292,7 +294,7 @@ export function apply(msg: ServerMsg) {
     case 'host':
       return set({ host: msg.id });
     case 'options':
-      return set({ themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery });
+      return set({ themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery, allowHints: msg.allowHints });
     case 'dealing':
       return set({ dealing: msg.on });
     case 'game': {

@@ -174,6 +174,7 @@ const SHORTCUTS: [string, string][] = [
 ];
 
 export function ShortcutsButton() {
+  const allowed = useStore((s) => s.allowHints);
   const dialog = useRef<HTMLDialogElement>(null);
   return (
     <>
@@ -181,7 +182,7 @@ export function ShortcutsButton() {
       <dialog ref={dialog} className="dialog" onClick={(e) => e.target === dialog.current && dialog.current?.close()}>
         <h2>Atalhos do teclado</h2>
         <dl className="shortcuts">
-          {SHORTCUTS.map(([k, v]) => <div key={k}><dt><kbd>{k}</kbd></dt><dd>{v}</dd></div>)}
+          {SHORTCUTS.filter(([k]) => allowed || k !== '2').map(([k, v]) => <div key={k}><dt><kbd>{k}</kbd></dt><dd>{v}</dd></div>)}
         </dl>
         <div className="row end"><button className="btn primary" onClick={() => dialog.current?.close()}>Entendi</button></div>
       </dialog>

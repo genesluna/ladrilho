@@ -119,6 +119,21 @@ function LevelField({ level, change }: { level: Level; change: (l: Level) => voi
   );
 }
 
+/** As letras que a lâmpada revela, não as definições da grade. */
+function HintsField({ on, pages, change }: { on: boolean; pages: PageKind[]; change: (on: boolean) => void }) {
+  const total = pages.reduce((n, k) => n + PAGES[k].hints * PAGES[k].grids, 0);
+  return (
+    <fieldset className="hints">
+      <legend>Dicas</legend>
+      <label>
+        <span><b>Permitir revelar letras</b><small>{on ? `${total} na rodada, para a mesa toda` : 'Ninguém revela nada: só os palpites valem'}</small></span>
+        <input type="checkbox" role="switch" checked={on} onChange={(e) => change(e.target.checked)} />
+        <i aria-hidden="true" />
+      </label>
+    </fieldset>
+  );
+}
+
 /** A mesa inteira joga no mesmo lugar. A lista mostra a cor de cada mesa, o que um `select` comum não faz. */
 function SceneryField({ scenery, change }: { scenery: SceneryPick; change: (s: SceneryPick) => void }) {
   const now = useStore(activeScenery);
@@ -185,20 +200,21 @@ export function Setup() {
   const pages = useStore((s) => s.pages);
   const level = useStore((s) => s.level);
   const scenery = useStore((s) => s.scenery);
+  const allowHints = useStore((s) => s.allowHints);
   const isHost = useStore((s) => s.host === s.me);
   const dealing = useStore((s) => s.dealing);
   const error = useStore((s) => s.error);
   const again = useStore((s) => s.phase === 'finished');
   const host = useStore((s) => player(s.host)?.name);
-  const pick = (next: { themes?: ThemeId[]; pages?: PageKind[]; level?: Level; scenery?: SceneryPick }) => {
+  const pick = (next: { themes?: ThemeId[]; pages?: PageKind[]; level?: Level; scenery?: SceneryPick; allowHints?: boolean }) => {
     sound.press();
-    send({ t: 'options', themes, pages, level, scenery, ...next });
+    send({ t: 'options', themes, pages, level, scenery, allowHints, ...next });
   };
   if (!isHost) {
     const names = themes.map((id) => THEMES.find((t) => t.id === id)!);
     return (
       <div className="setup">
-        <p className="chosen"><b>{names.map((t) => t.name).join(', ')}</b>{names.length === 1 && ` ${names[0].blurb}`}. Nível {LEVELS.find((l) => l.id === level)!.name.toLowerCase()}, {summary(pages)}.</p>
+        <p className="chosen"><b>{names.map((t) => t.name).join(', ')}</b>{names.length === 1 && ` ${names[0].blurb}`}. Nível {LEVELS.find((l) => l.id === level)!.name.toLowerCase()}, {allowHints ? '' : 'sem revelar letras, '}{summary(pages)}.</p>
         <p className="waiting" role="status">{dealing ? 'Montando a grade…' : `Esperando ${host ?? 'alguém'} começar`}</p>
       </div>
     );
@@ -206,6 +222,7 @@ export function Setup() {
   return (
     <div className="setup">
       <LevelField level={level} change={(next) => pick({ level: next })} />
+      <HintsField on={allowHints} pages={pages} change={(next) => pick({ allowHints: next })} />
       <ThemesField themes={themes} change={(next) => pick({ themes: next })} />
       <SceneryField scenery={scenery} change={(next) => pick({ scenery: next })} />
       <PagesField pages={pages} change={(next) => pick({ pages: next })} />
