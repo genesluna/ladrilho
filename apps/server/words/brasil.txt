@@ -1,17 +1,6 @@
-Macunaíma|Herói sem nenhum caráter|1
-Capitu|Dona dos olhos de ressaca|1
-Diadorim|Neblina de Riobaldo|2
-Quincas|Borba ou Berro d'Água, eis o prenome|2
-Iracema|Virgem dos lábios de mel e anagrama de América|1
-Policarpo|Quaresma de triste fim|1
-Itabira|Virou retrato na parede de Drummond|2
-Pasárgada|Lá Bandeira era amigo do rei|1
 Abaporu|O comedor de gente que Tarsila pintou em 1928|1
 Inhotim|Museu a céu aberto em Brumadinho|1
 Aleijadinho|Esculpiu os profetas de Congonhas|1
-Canudos|Arraial de Antônio Conselheiro|1
-Palmares|Quilombo da Serra da Barriga|1
-Zumbi|Líder lembrado em 20 de novembro|1
 Cangaço|Banditismo sertanejo de chapéu de couro|1
 Lampião|Virgulino, par de Maria Bonita|1
 Maxixe|Dança escandalosa que também vai à panela|2
@@ -25,73 +14,19 @@ Elis|Regina que cantou o bêbado e a equilibrista|1
 Tropicália|Movimento de Caetano, Gil e Mutantes|1
 Glauber|Rocha de câmera na mão e ideia na cabeça|1
 Bacurau|Vilarejo fictício que some do mapa no cinema|2
-Garrincha|Anjo das pernas tortas|1
-Maracanazo|O silêncio de 16 de julho de 1950|1
-Oiapoque|Um extremo da expressão; o outro é o Chuí|1
-Chuí|Arroio do extremo sul|2
 Pampulha|Lagoa mineira onde Niemeyer curvou uma igreja|1
-Marajó|Ilha de búfalos na foz do Amazonas|1
-Ariano|Primeiro nome do criador de Chicó e João Grilo|2
-Sesmaria|Lote de terra distribuído pela Coroa|2
-Bandeirante|Sertanista paulista de fama revista|1
-Inconfidente|Conspirador mineiro de 1789|1
-Alforria|Carta que libertava|1
-Lobato|Dono literário do Sítio do Picapau Amarelo|1
-Cora|Primeiro nome da poeta doceira de Goiás|1
-Dumont|Contornou a Torre Eiffel num dirigível|1
 Jeitinho|Norma informal que contorna a formal|1
 Cafuné|Carinho na cabeça, difícil de traduzir|1
 Saudade|Presença da ausência|1
 # Cidades e estados
-Acre|Existe, sim, e faz divisa com o Peru|1
-Belém|Cidade do Círio e do Ver-o-Peso|1
-Natal|Capital potiguar que cai em dezembro|1
-Recife|Capital de pontes, rios e tubarões|1
 Olinda|Ladeiras, bonecos gigantes e frevo|1
-Salvador|Capital com elevador entre duas cidades|1
-Manaus|Ergueu uma ópera no auge da borracha|1
-Macapá|Seu estádio tem um gol em cada hemisfério|2
-Palmas|Capital caçula que pede aplauso|1
-Goiânia|Capital art déco do Cerrado|2
-Cuiabá|Capital verde, quente e do rasqueado|2
-Vitória|Capital em ilha que todo time quer|1
-Teresina|Única capital nordestina longe do mar|1
-Aracaju|Capital da Orla de Atalaia|2
-Maceió|Capital das piscinas de Pajuçara|1
-Fortaleza|Capital da Praia do Futuro|1
-Curitiba|Capital das capivaras do Barigui|1
-Brasília|Plano Piloto em forma de avião|1
-Boa Vista|Única capital toda ao norte do Equador|2
-Porto Velho|Capital às margens do Rio Madeira|1
-Rio Branco|Capital que é também barão da diplomacia|1
-Campo Grande|Cidade Morena, capital do sobá|2
-São Luís|Capital fundada por franceses|1
-João Pessoa|Capital da Ponta do Seixas|1
-Porto Alegre|Capital do pôr do sol no Guaíba|1
 Floripa|Apelido íntimo da Ilha da Magia|1
 Sampa|Cidade em que Caetano estranhou o avesso|1
 Santos|Porto do café e do Rei|1
-Bahia|Tem de Todos-os-Santos no nome da baía|1
-Goiás|Terra do pequi e da viola sertaneja|1
-Pará|Estado do carimbó e do tecnobrega|1
-Minas|Estado que tem gerais e perdeu o mar|1
-Ceará|Terra da luz, das jangadas e dos humoristas|1
-Piauí|Estado das pinturas da Capivara|1
-Sergipe|Menor estado do país|1
-Alagoas|Estado de Graciliano e de Djavan|1
-Amapá|Estado do Oiapoque|1
-Tocantins|Rio e estado mais novo da federação|1
-Rondônia|Estado que homenageia um marechal|1
-Ubatuba|Litoral paulista de fama chuvosa|1
 Paraty|Cidade da Flip e das pedras tortas|1
 Búzios|Onde Brigitte Bardot virou estátua|1
 Niterói|Lá pousou o disco voador de Niemeyer|1
-Petrópolis|Refúgio de verão de Pedro II|1
-Ouro Preto|Já foi Vila Rica|1
-Mariana|Primeira cidade de Minas|2
 Sabará|Cidade mineira e tipo de jabuticaba|2
-Diamantina|Terra de JK e de Chica da Silva|1
-Tiradentes|Mártir de 21 de abril e cidade mineira|1
 Congonhas|Cidade dos profetas ou aeroporto paulistano|1
 Araxá|Terra de Dona Beja|2
 Uberaba|Capital do gado zebu|2
@@ -100,7 +35,6 @@ Bauru|Cidade paulista que virou sanduíche|1
 Itu|Cidade onde até o orelhão é gigante|1
 Jaú|Bagre enorme e cidade paulista do calçado|2
 Campinas|Terra de Carlos Gomes, do "Guarani"|1
-Sorocaba|Parada dos tropeiros em São Paulo|2
 Franca|Cidade do basquete e do sapato masculino|2
 Barretos|Capital da Festa do Peão|1
 Aparecida|Padroeira achada por pescadores|1
@@ -108,26 +42,16 @@ Taubaté|Cidade da grávida mais famosa e mais falsa|1
 Osasco|Cidade paulista do cachorro-quente|2
 Blumenau|Sede da Oktoberfest brasileira|1
 Joinville|Única cidade com Bolshoi fora da Rússia|1
-Itajaí|Porto e rio catarinense|2
 Lages|Capital catarinense do pinhão|3
-Laguna|Cidade natal de Anita Garibaldi|2
 Gramado|Serra gaúcha do Kikito|1
 Canela|Especiaria vizinha de Gramado|1
 Pelotas|Cidade gaúcha dos doces portugueses|1
 Bagé|Terra do analista de Verissimo|2
-Torres|Cidade gaúcha dos balões e das falésias|2
-Londrina|Homenagem inglesa no norte do Paraná|1
 Maringá|Cidade paranaense que nasceu de uma canção|2
-Cascavel|Cidade paranaense com chocalho|1
-Bonito|Rios cristalinos em Mato Grosso do Sul|1
-Corumbá|Cidade Branca, à beira do Pantanal|2
-Lençóis|Os maranhenses têm dunas e lagoas|1
-Alcântara|Base de foguetes no Maranhão|1
 Sobral|Onde um eclipse deu razão a Einstein|2
 Crato|Terra natal do Padre Cícero|2
 Canindé|Romaria cearense de São Francisco|3
 Juazeiro|Cidade baiana de João Gilberto|2
-Petrolina|Polo das uvas no sertão pernambucano|2
 Caruaru|Rival de Campina Grande no São João|1
 Garanhuns|Inverno com festival em Pernambuco|2
 Mossoró|Cidade que pôs Lampião para correr|2
@@ -140,24 +64,14 @@ Itacaré|Surfe e cacau no sul da Bahia|2
 Caraíva|Vila baiana de ruas de areia|3
 Cachoeira|Cidade histórica do Recôncavo que despenca|2
 Santo Amaro|Terra de Caetano e Bethânia|2
-Abrolhos|Berçário baiano das jubartes|1
-Itaparica|Ilha em frente a Salvador|1
-Noronha|Arquipélago dos golfinhos-rotadores|1
-Atol|O das Rocas é o único do Atlântico Sul|1
-Ilhabela|Paraíso paulista dos borrachudos|1
 Xapuri|Cidade de Chico Mendes|2
-Santarém|Onde o Tapajós encontra o Amazonas|2
 Parintins|Ilha dividida entre dois bois|1
-Tefé|Cidade do Médio Solimões|3
 Marabá|Cidade paraense e poema de Gonçalves Dias|2
-Altamira|Município paraense maior que muito país|2
-Óbidos|Garganta mais estreita do Amazonas|3
 Codó|Cidade maranhense dos terreiros|3
 Imperatriz|Cidade maranhense com título de nobreza|2
 Exu|Orixá mensageiro e berço de Luiz Gonzaga|1
 Bento|Gonçalves dos vinhos gaúchos|1
 Paquetá|Ilha carioca de "A Moreninha"|1
-Angra|Baía das 365 ilhas, dos Reis|1
 Ipanema|Bairro da garota de Tom e Vinicius|1
 Leblon|Bairro das Helenas de Manoel Carlos|1
 Lapa|Arcos e boemia no Rio|1
@@ -167,80 +81,23 @@ Leme|Vizinho de Copacabana que dirige o barco|1
 Mooca|Bairro paulistano de sotaque italiano|1
 Bixiga|Bairro paulistano das cantinas|1
 Liberdade|Bairro oriental de São Paulo|1
-Pacaembu|Estádio paulistano que abriga museu|1
 Paulista|Avenida do Masp|1
 Augusta|Rua paulistana que se desce a 120 por hora|2
 Pelourinho|Centro histórico cujo nome lembra castigo|1
 Savassi|Região boêmia de Belo Horizonte|2
 Lourdes|Bairro elegante de BH, com nome de santa|2
 # Rios, serras e biomas
-Xingu|Rio e parque dos irmãos Villas-Bôas|1
-Negro|Rio que corre ao lado do Solimões sem misturar|1
-Solimões|Nome do Amazonas antes de Manaus|1
-Madeira|Rio de Rondônia que dá móveis|1
-Purus|Rio que passa pelo Acre rumo ao Solimões|2
-Juruá|Rio acriano de curvas sem fim|3
-Tapajós|Rio de Alter do Chão|1
-Araguaia|Rio de praias e de uma guerrilha|1
-Tietê|Corre do mar para o interior|1
-Ipiranga|Riacho de margens plácidas|1
-Paraná|Rio de Itaipu|1
-Doce|Rio mineiro que amargou a lama em 2015|1
-Una|Rio cujo nome tupi quer dizer escuro|3
-Jari|Rio entre Pará e Amapá, de projeto milionário|2
-Javari|Rio do vale dos povos isolados|2
-Guaíba|Rio ou lago? Porto Alegre discute|1
-Capibaribe|Cão sem plumas de João Cabral|2
-Iriri|Afluente do Xingu ou praia capixaba|3
-Velho Chico|Apelido do rio da integração nacional|1
-Foz|Onde o rio se despede|1
-Iguaçu|Cataratas com vista argentina|1
-Itaipu|Usina de dois donos|1
-Sobradinho|Represa que faz o sertão virar mar|2
-Neblina|Pico mais alto do país, quase sempre encoberto|1
-Roraima|Monte do "Mundo Perdido"|2
-Caparaó|Parque do Pico da Bandeira|2
-Mantiqueira|Serra que chora, em tupi|1
-Canastra|Serra do queijo e jogo de cartas|1
-Araripe|Chapada cearense dos fósseis|2
-Veadeiros|Chapada goiana de cristais e cachoeiras|1
-Guimarães|Chapada mato-grossense ou Rosa mineiro|1
-Borborema|Planalto nordestino de Campina Grande|2
-Agreste|Entre a mata e o sertão|1
 Sertão|Está em toda parte, segundo Riobaldo|1
-Pantanal|Planície alagada que virou novela duas vezes|1
-Caatinga|Mata branca, em tupi|1
-Cerrado|Bioma de troncos tortos e raízes fundas|1
-Pampa|Bioma de um estado só|1
-Jalapão|Fervedouros e dunas no Tocantins|1
-Carajás|Serra do minério no Pará|1
 Pajeú|Rio do sertão dos cantadores|3
-Igapó|Floresta sempre alagada|2
-Várzea|Futebol amador na beira do rio|1
-Igarapé|Caminho de canoa, em tupi|1
 Mangue|Lama que virou beat no Recife|1
-Restinga|Vegetação entre a praia e a mata|2
 Cariri|Região cearense de reisados e romeiros|2
-Seridó|Sertão potiguar e paraibano do algodão|3
 Recôncavo|Berço baiano do samba de roda|1
-Coxilha|Ondulação do campo gaúcho|2
-Serra|Pelada do ouro ou Gaúcha do vinho|1
-Chapada|Diamantina ou dos Veadeiros|1
 Lagoa|Cartão-postal do Rio com pista de corrida|1
 Pedra|A da Gávea olha para o mar|1
-Pororoca|Onda que sobe o rio|1
-Dunas|Atração móvel de Genipabu|1
-Falésia|Paredão de Canoa Quebrada|1
-Enseada|A de Botafogo tem o Pão de Açúcar ao fundo|1
-Corcovado|Morro de braços abertos|1
-Dedo de Deus|Pico de Teresópolis que aponta para cima|1
 Piracema|Subida dos peixes que fecha a pesca|1
 Seca|Estação de Graciliano|2
 Garoa|Chuva fina que apelidou São Paulo|1
-Minuano|Vento frio do Sul|1
-Terral|Vento que sopra do continente|2
 Ipê|Árvore que floresce sem folhas|1
-Pau-brasil|Batizou o país e a poesia de Oswald|1
 Jatobá|Árvore de fruto farinhento e cheiroso|2
 Buriti|Palmeira das veredas de Rosa|2
 Babaçu|Coco quebrado por mulheres do Maranhão|1
@@ -337,7 +194,6 @@ Moda|A de viola se canta em dupla|1
 Toada|Canção dos bois de Parintins|2
 Repente|Verso feito na hora|1
 Embolada|Cantoria de língua enrolada|2
-Cordel|Literatura pendurada no barbante|1
 Modinha|Canção sentimental do Império|2
 Seresta|Cantoria sob a janela|1
 Brega|Gosto duvidoso com público fiel|1
@@ -421,184 +277,17 @@ Gandhy|Filhos de turbante no carnaval baiano|2
 Loa|Verso cantado do maracatu|3
 Cantiga|"Atirei o Pau no Gato", por exemplo|1
 # História
-Cabral|Chegou em 22 de abril de 1500|1
-Caminha|Escrivão da carta que elogiou a terra|1
-Anchieta|Jesuíta que escreveu poema na areia|1
-Nóbrega|Jesuíta de São Paulo, e um dos primeiros|2
-Mem|Governador-geral de sobrenome Sá|2
-Estácio|Fundou o Rio e virou escola de samba|1
-Nassau|Conde holandês do Recife|1
-Calabar|Traidor ou herói na guerra holandesa|2
-Capitania|Fatia hereditária da colônia|1
-Engenho|Fazenda de açúcar que também é talento|1
-Senzala|Par da casa-grande em Freyre|1
-Quilombo|Refúgio que virou território|1
-Dandara|Guerreira de Palmares|2
-Ganga|Zumba que antecedeu Zumbi|2
-Derrama|Cobrança que assustou os inconfidentes|1
-Quinto|Imposto do ouro que mandavam ao inferno|1
-Emboabas|Guerra dos forasteiros nas Minas|2
-Mascates|Guerra pernambucana entre Olinda e Recife|2
-Búzio|Concha que valia dinheiro e lê o futuro|2
-Beckman|Líder da revolta maranhense de 1684|3
-Alfaiates|Conjura baiana de 1798|2
-Malês|Revolta de escravizados muçulmanos em Salvador|2
-Cabanagem|Revolta popular do Grão-Pará|2
-Balaiada|Revolta maranhense com nome de cesto|2
-Sabinada|Revolta baiana de 1837|2
-Farrapos|Dez anos de guerra no Sul|1
-Farroupilha|Revolução celebrada pelos gaúchos em setembro|1
-Anita|Heroína de dois mundos|1
-Pedro|Primeiro ou segundo, imperador|1
-Fico|A palavra de 9 de janeiro de 1822|1
-Leopoldina|Imperatriz da independência e escola de samba|1
-Isabel|Assinou a Lei Áurea|1
-Áurea|Lei de um 13 de maio|1
-Regência|Governo enquanto Pedro II crescia|1
-Mauá|Barão da primeira ferrovia|1
-Caxias|Duque patrono do Exército|1
-Osório|Marquês patrono da Cavalaria|2
-Tamandaré|Patrono da Marinha|2
-Império|Durou de 1822 a 1889|1
-Nabuco|Joaquim abolicionista pernambucano|2
-Patrocínio|Abolicionista José ou verba na camisa do time|2
-Luiz Gama|Advogado abolicionista que libertou centenas|2
-Rebouças|Engenheiro abolicionista, avenida e túnel|2
-Deodoro|Marechal que proclamou a República|1
-Floriano|Marechal de Ferro|1
-Prudente|Moraes, primeiro presidente civil|2
-Rondon|Marechal do "morrer se preciso, matar nunca"|1
-Oswaldo|Cruz da vacina e da revolta|1
-Vacina|Motivo de revolta no Rio de 1904|1
-Chibata|Castigo que João Cândido combateu|1
-Contestado|Guerra entre Paraná e Santa Catarina|2
-Conselheiro|Antônio de Canudos|1
-Jagunço|Homem armado de coronel|1
-Coronel|Mandão do sertão sem quartel|1
-Tenentismo|Rebeldia dos quartéis nos anos 20|2
-Prestes|Coluna que marchou pelo interior|1
-Getúlio|Saiu da vida para entrar na história|1
-Vargas|Getúlio do Estado Novo|1
-Queremismo|Movimento pela permanência de Getúlio|3
-Olga|Benário entregue aos nazistas|1
-Pracinha|Soldado brasileiro na Itália|1
-Cobra|Fumou, no símbolo da FEB|1
-Juscelino|Cinquenta anos em cinco|1
-Candango|Operário que ergueu Brasília|1
-Jânio|Vassoura, bilhetinhos e renúncia|1
-Jango|João Goulart no apelido|1
-Lott|Marechal que garantiu a posse de JK|3
-Censura|Trocava notícia por receita de bolo|1
-Diretas|Já!, pedia a multidão de amarelo|1
-Anistia|Perdão de 1979|1
-Ulysses|Guimarães da Constituição Cidadã|1
-Tancredo|Eleito que não tomou posse|1
-Cruzado|Moeda do plano ou cavaleiro medieval|1
 Cruzeiro|Moeda, navio ou time de Belo Horizonte|1
 Real|Moeda desde 1994 e adjetivo da nobreza|1
-URV|Moeda virtual que preparou o real (sigla)|2
 Tostão|Moeda pequena e craque de 1970|1
-Tordesilhas|Tratado que riscou o mundo em dois|1
-Caravela|Nau de três velas do descobrimento|1
-Degredado|Condenado que vinha morar na colônia|1
-Donatário|Recebia capitania de presente do rei|1
-Garimpo|Busca de ouro em Serra Pelada|1
-Bateia|Peneira do ouro|2
-Charqueada|Fazenda de carne salgada em Pelotas|2
-Tropeiro|Condutor de mulas que batiza um feijão|1
-Mascate|Vendedor ambulante de outrora|1
-Ama|A de leite criava filho dos outros|1
-Sinhá|Senhora da casa-grande|1
-Mucama|Criada da casa-grande|2
-Feitor|Capataz da fazenda escravista|1
-Alferes|Patente de Tiradentes|1
-Marquesa|Título de Domitila, a de Santos|1
-Barão|Título que Pedro II distribuiu aos do café|1
 Brasão|Escudo de família ou de estado|1
 Hino|Começa com o Ipiranga e as margens|1
 Ordem|Vem antes do progresso|1
 Progresso|Fecha o lema da bandeira|1
 Losango|Forma amarela da bandeira|1
-Colono|Imigrante da lavoura de café|1
-Imigrante|Quem chegava pelo porto de Santos|1
-Kasato|Primeiro navio japonês, o Maru|3
 Nisei|Filho brasileiro de japoneses|1
 # Literatura e arte
-Machado|Bruxo do Cosme Velho|1
-Brás|Cubas, defunto autor|1
-Bentinho|Casmurro por ciúme|1
-Escobar|Suposto rival de Bentinho|1
-Alencar|José que escreveu "Senhora"|1
-Peri|Indígena que arrancou uma palmeira em Alencar|1
-Ceci|Loira que Peri venera em "O Guarani"|2
-Senhora|Romance de Alencar ou tratamento respeitoso|1
-Lucíola|Cortesã de Alencar com brilho de inseto|2
-Moreninha|Romance de Macedo na ilha|1
-Escrava|A Isaura de Bernardo Guimarães|1
-Isaura|Escrava que virou novela exportada|1
-Cortiço|Romance de Aluísio ou moradia coletiva|1
-Ateneu|Internato de Raul Pompeia|1
-Euclides|Autor de "Os Sertões"|1
-Lima|Barreto de Policarpo Quaresma|1
-Bilac|Príncipe dos poetas que ouvia estrelas|1
-Castro Alves|Poeta dos escravizados e do navio negreiro|1
-Augusto|Dos Anjos, autor de um livro só|2
-Cruz|E Sousa, o poeta simbolista de Desterro|2
-Oswald|Andrade do Manifesto Antropófago|1
-Mário|Andrade da "Pauliceia Desvairada"|1
-Pagu|Patrícia Galvão na intimidade modernista|2
-Bandeira|Poeta do "Porquinho-da-Índia" e do mastro|1
-Drummond|Tinha uma pedra no meio do caminho|1
-Cecília|Meireles do "Romanceiro da Inconfidência"|1
-Clarice|Lispector da hora da estrela|1
-Macabéa|Nordestina datilógrafa de Clarice|2
-Quintana|Poeta que passarinho, enquanto eles passarão|1
-Adélia|Prado da "Bagagem", em Divinópolis|2
-Hilda|Hilst da Casa do Sol|2
-Lygia|Fagundes Telles de "As Meninas"|2
-Rachel|De Queiroz, primeira na Academia|1
-Graciliano|Pai literário de Fabiano e Baleia|1
-Fabiano|Vaqueiro de "Vidas Secas"|1
-Baleia|Cachorra que sonhava com preás|1
-Vidas Secas|Família de retirantes em treze capítulos|1
-Riobaldo|Jagunço que conta tudo no "Grande Sertão"|1
-Rosa|Guimarães de Cordisburgo|1
-Sagarana|Estreia de Rosa em contos|2
-Matraga|Augusto que teve sua hora e vez|2
-Veredas|Caminhos d'água no título de Rosa|1
-Amado|Jorge da Bahia|1
-Gabriela|Cravo e canela na pele|1
-Nacib|Dono do bar Vesúvio e marido de Gabriela|1
-Tieta|Do Agreste, voltou rica|1
-Dona Flor|Teve dois maridos, um deles defunto|1
-Vadinho|Marido fantasma de Dona Flor|2
-Pedro Bala|Chefe dos Capitães da Areia|2
-Érico|Pai do "Tempo e o Vento"|2
-Verissimo|Pai Erico ou filho Luis Fernando|1
-Rubem|Braga da crônica ou Fonseca do crime|2
-Sabino|Fernando do "Grande Mentecapto"|2
-Leminski|Curitibano de bigode e haicai|2
-Melo Neto|Sobrenome de João Cabral|1
-Severino|Retirante de João Cabral, de morte e vida|1
-Suassuna|Paraibano da "Pedra do Reino"|1
-Compadecida|Auto que virou filme de João Grilo|1
-Grilo|João que engana todo mundo no "Auto"|1
-Gullar|Autor do "Poema Sujo"|2
-Manoel|De Barros, poeta das coisas inúteis|2
-Patativa|Ave e poeta do Assaré|2
-Conceição|Evaristo da "escrevivência"|2
-Carolina|De Jesus do "Quarto de Despejo"|2
-Torto|Arado de Itamar Vieira Junior|1
-Itamar|Autor de "Torto Arado" ou topete presidencial|1
 Quaresma|Jejum de carne depois do carnaval|1
-Emília|Boneca de pano que fala pelos cotovelos|1
-Narizinho|Dona da Emília no Sítio|1
-Visconde|Sábio de sabugo|1
-Rabicó|Marquês porquinho de Lobato|2
-Cuca|Jacaré loira do Sítio|1
-Nastácia|Tia cozinheira do Sítio|1
-Benta|Avó de Pedrinho|1
-Jeca|Tatu de pés descalços|1
 Ziraldo|Mineiro do menino da panela na cabeça|1
 Maluquinho|Menino de panela na cabeça|1
 Mônica|Dentuça de vestido vermelho e coelhinho|1
@@ -634,7 +323,6 @@ Verger|Fotógrafo francês que virou Fatumbi na Bahia|2
 Freyre|Autor de "Casa-Grande & Senzala"|1
 Darcy|Ribeiro de "O Povo Brasileiro"|2
 Paulo|Freire da pedagogia do oprimido|1
-Milton Santos|Geógrafo baiano que pensou a globalização|2
 Nise|Psiquiatra das imagens do inconsciente|2
 Betinho|Sociólogo da campanha contra a fome|1
 Chagas|Carlos que descreveu doença, vetor e parasita|1
@@ -656,127 +344,12 @@ Nascimento|Capitão do cinema ou sobrenome de Pelé|1
 Zé Pequeno|Dadinho, depois de crescer na Cidade de Deus|2
 Aquarius|Filme de Clara contra a construtora|2
 Eunice|Paiva de "Ainda Estou Aqui"|2
-Marcelo|Rubens Paiva do "Feliz Ano Velho"|1
 # Futebol e esporte
-Pelé|Edson que fez mil gols|1
-Zico|Galinho de Quintino|1
-Romário|Baixinho de 1994|1
-Bebeto|Embalou o filho em plena Copa|1
-Dunga|Capitão do tetra com nome de anão|1
-Cafu|Único a jogar três finais de Copa|1
-Ronaldo|Fenômeno do corte Cascão|1
-Rivaldo|Craque de pernas arqueadas de 2002|1
-Kaká|Bola de Ouro de 2007|1
-Neymar|Menino da Vila que foi a Barcelona|1
-Marta|Seis vezes melhor do mundo|1
-Formiga|Jogou sete Copas femininas|2
-Sócrates|Doutor do calcanhar e da Democracia|1
-Casagrande|Centroavante com nome de sede de fazenda|2
-Falcão|Rei de Roma ou do futsal|1
-Taffarel|Sai que é sua!|1
-Didi|Inventou a folha-seca, ou o trapalhão-chefe|2
-Vavá|Peito de aço de 1958 e 1962|2
-Zagallo|Vocês vão ter que me engolir|1
-Telê|Técnico do futebol-arte de 1982|1
-Felipão|Técnico do penta e do sete a um|1
-Tite|Treinador de discursos sobre "treinabilidade"|1
-Feola|Técnico campeão em 1958|3
-Barbosa|Goleiro condenado por 1950|2
-Bellini|Primeiro capitão a erguer a taça|2
-Leônidas|Diamante Negro da bicicleta|2
-Heleno|Craque de gênio ruim, vivido por Santoro|3
-Rogério|Ceni, o goleiro artilheiro|1
-Jairzinho|Furacão de 1970|2
-Gérson|Canhotinha da lei de levar vantagem|2
-Rivelino|Bigode, elástico e patada atômica|2
-Tetra|Título de 1994, no grito de Galvão|1
-Penta|Título de 2002|1
-Tri|Título de 1970, ou "muito" em gaúcho|1
-Hexa|Prefixo que vem depois do penta|1
-Maracanã|Estádio Mário Filho|1
-Mineirão|Palco do sete a um|1
-Morumbi|Bairro e estádio do São Paulo|1
-Beira-Rio|Estádio do Inter às margens do Guaíba|1
-Flamengo|Rubro-negro de regatas da Gávea|1
-Vasco|Da Gama, cruz de malta|1
-Fluminense|Tricolor das Laranjeiras|1
-Botafogo|Estrela solitária|1
-Bangu|Alvirrubro da fábrica de tecidos|2
-Galo|Mascote do Atlético ou bloco da madrugada|1
-Raposa|Mascote do Cruzeiro|1
-Coxa|Alviverde de Curitiba ou parte do frango|1
-Peixe|Apelido do Santos|1
-Porco|Apelido adotado pelo Palmeiras|1
-Timão|Leme do Corinthians|1
-Fiel|Torcida corintiana|1
-Verdão|Palmeiras no aumentativo|1
-Grêmio|Imortal tricolor gaúcho|1
-Inter|Colorado, para os íntimos|1
-Ibis|Pior time do mundo, com orgulho|2
-Sport|Leão da Ilha do Retiro|2
-Náutico|Timbu do Recife|2
-Santa|A Cruz do Arruda|2
-Remo|Rival do Paysandu|2
-Papão|Da Curuzu, em Belém|2
-Chape|Clube catarinense que comoveu o mundo|1
-Fla-Flu|Começou quarenta minutos antes do nada|1
-Clássico|Jogo de rivais|1
-Derby|Corinthians e Palmeiras, à inglesa|1
-Pelada|Jogo sem camisa e sem juiz|1
-Racha|Futebol entre amigos, ou fenda|1
-Gol|Grito de narrador|1
-Placa|O gol de Pelé em 1961 ganhou uma|1
-Bicicleta|Gol de costas para o chão|1
-Trivela|Chute com três dedos|1
-Caneta|Drible entre as pernas que também escreve|1
-Chapéu|Lençol por cima do adversário|1
-Lençol|Drible aéreo ou peça de cama|1
-Janelinha|Drible entre as pernas ou assento disputado|1
-Firula|Enfeite de quem dribla demais|1
-Ginga|Balanço do capoeirista e do craque|1
-Olé|Coro da arquibancada a cada passe|1
-Ola|Onda que levanta o estádio|1
-Geral|Setor popular do velho Maracanã|2
-Frango|Bola fácil que o goleiro engole|1
-Peru|Frango natalino do goleiro|2
-Bandeirinha|Auxiliar do juiz ou enfeite de junho|1
-Perna de pau|Craque às avessas|1
-Craque|Fora de série com a bola|1
-Boleiro|Jogador, no jargão dele|1
-Catimba|Arte de irritar e ganhar tempo|2
-Zebra|Resultado que a loteca não previa|1
-Bicho|Prêmio por vitória ou jogo ilegal|1
-Loteca|Palpites de futebol na Caixa|2
-Senna|Ayrton, chefe em Mônaco|1
-Piquet|Nelson, três vezes campeão na pista|1
-Emerson|Fittipaldi que abriu a pista da F1|1
-Rubinho|Ouviu "hoje não, hoje sim" na Áustria|1
-Interlagos|Autódromo entre represas|1
-Guga|Manezinho do saibro parisiense|1
-Hortência|Rainha do basquete com nome de flor|1
-Oscar|Mão Santa do basquete|1
-Paula|Magic das quadras|2
-Bernardinho|Técnico do vôlei que rói as unhas|1
-Giba|Ponteiro do vôlei dourado de Atenas|1
-Medina|Surfista que voou em Teahupo'o|1
-Italo|Primeiro ouro olímpico do surfe|2
-Rayssa|Fadinha do skate|1
-Rebeca|Andrade do ouro no solo|1
-Daiane|Do duplo twist e do "Brasileirinho"|1
-Maguila|Boxeador de Sergipe com nome de gorila|2
-Popó|Baiano campeão no boxe|1
-Éder|Jofre, galo de ouro|2
 Capoeira|Luta que se disfarça de dança|1
 Angola|Capoeira de Pastinha|2
 Bimba|Mestre da capoeira regional|2
 Pastinha|Mestre da capoeira angola|2
-Meia-lua|Golpe de capoeira ou risco da grande área|1
-Rasteira|Golpe baixo, literal ou não|1
-Frescobol|Esporte de praia em que ninguém perde|1
-Peteca|Não a deixe cair|1
-Bocha|Bolas de madeira dos descendentes de italianos|1
 Truco|Jogo de cartas aos berros|1
-Sinuca|Mesa de Rui Chapéu ou situação difícil|1
 Jogo do bicho|Loteria de 25 animais|1
 Vaquejada|Derrubada de boi pelo rabo|1
 Rodeio|Oito segundos de Barretos|1
@@ -852,16 +425,9 @@ Terena|Povo do Mato Grosso do Sul|3
 Bororo|Povo estudado por Lévi-Strauss|3
 Xavante|Povo do deputado Juruna|2
 Juruna|Deputado indígena do gravador|2
-Tamoio|Confederação que enfrentou os portugueses|2
-Aimoré|Povo temido na Capitania de Ilhéus|3
 Carijó|Indígena do litoral sul ou galinha pintada|2
 Tabajara|Povo que é marca de produto fajuto no Casseta|2
 Potiguar|Quem nasce em Natal, comedor de camarão|1
-Arariboia|Fundador indígena de Niterói|2
-Paraguaçu|Catarina indígena casada com Caramuru|3
-Caramuru|Apelido tupi do náufrago Diogo Álvares|2
-Moema|Morreu nadando atrás de Caramuru|3
-Ubirajara|Senhor da lança, em Alencar|2
 Kuarup|Ritual xinguano em honra aos mortos|2
 Maloca|Casa coletiva, saudosa em Adoniran|1
 Oca|Casa sem paredes internas|1
@@ -1088,7 +654,6 @@ Correio|Elegante, na festa junina|1
 Havaiana|Sandália com tiras que não soltam|1
 Canga|Pano de praia ou madeira do boi|1
 Fio-dental|Biquíni mínimo ou higiene|1
-Futevôlei|Rede, areia e nada de mãos|1
 Cafezinho|Boas-vindas em copinho|1
 Chimarrão|Roda amarga do gaúcho|1
 Cuia|Copo do chimarrão|1
@@ -1123,7 +688,6 @@ Zebu|Boi de corcova|1
 Capivara|Roedor que faz amigos no Barigui|1
 Arara|Azul ou vermelha, cabide de loja|1
 Tatu|Bola que foi mascote de 2014|1
-Fuleco|Tatu-bola da Copa|2
 Onça|Pintada, na nota de cinquenta|1
 Garoupa|Peixe da nota de cem|1
 Mico|Leão-dourado ou vexame|1

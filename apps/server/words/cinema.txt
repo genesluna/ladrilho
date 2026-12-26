@@ -1102,3 +1102,184 @@ Tupi|Primeira emissora de TV do Brasil|1
 Manchete|TV de Pantanal, ou título de jornal|1
 Excelsior|Emissora extinta em 1970|3
 Emissora|Globo, Tupi ou Manchete|1
+Rosebud|Última palavra do cidadão Kane|3
+Hitchcock|Fazia pontas nos próprios filmes de suspense|1
+Kubrick|Dirigiu uma odisseia, um hotel e uma laranja|2
+Kurosawa|Diretor dos sete samurais|2
+Ator|Vive de ser outra pessoa|1
+Atriz|Fernanda Montenegro, por ofício|1
+Roteiro|O filme antes do filme|1
+Elenco|Escalação do filme|1
+Figurino|Roupa do personagem|1
+Cenário|Mobília da ficção|1
+Estreia|Noite de nervos no teatro|1
+Ribalta|Luzes de Chaplin|2
+Cabaré|Casa de Liza Minnelli no cinema|2
+Cinema|Sala escura com pipoca|1
+Filme|Película que virou arquivo|1
+Curta|Metragem de poucos minutos|1
+Longa|Metragem que passa de uma hora|1
+Close|Gloria Swanson estava pronta para o seu|3
+Corte|Grito que encerra a tomada|1
+Tomada|Filma-se de novo, ou liga-se o abajur|1
+Claquete|Bate antes da ação|1
+Dublê|Cai no lugar do galã|1
+Trailer|Conta o filme em dois minutos|1
+Spoiler|Conta o fim sem pedir licença|1
+Noir|Detetive, fumaça e persianas|2
+Western|Gênero de John Ford|2
+Faroeste|Duelo ao meio-dia|1
+Sétima|A arte do cinema|1
+Oscar|Estatueta careca de Hollywood|1
+Cannes|Festival da Palma|1
+Palma|Prêmio de ouro em Cannes|1
+Urso|Prêmio dourado de Berlim|2
+Kikito|Prêmio de Gramado|2
+Gramado|Serra gaúcha que premia filmes|1
+Emmy|Oscar da televisão|1
+Lumière|Irmãos que filmaram a chegada do trem|2
+Méliès|Acertou um foguete no olho da Lua|3
+Chaplin|Vagabundo de bengala e coco|1
+Carlitos|Nome brasileiro do vagabundo de Chaplin|1
+Garoto|Órfão criado por Carlitos|2
+Keaton|Buster, o que nunca ria|3
+Eisenstein|Filmou a escadaria de Odessa|2
+Lang|Diretor de Metrópolis|3
+Metrópolis|Cidade vertical do filme de Fritz Lang|2
+Nosferatu|Vampiro careca de Murnau|2
+Murnau|Dirigiu Nosferatu|3
+Welles|Assustou pelo rádio e filmou Kane|2
+Kane|Cidadão do trenó|2
+Bogart|Sempre teve Paris|2
+Ilsa|Rick a deixa partir em Casablanca|3
+Casablanca|Filme do piano de Sam|2
+Bergman|Pôs um cavaleiro para jogar com a Morte|2
+Fellini|Diretor de A Doce Vida|2
+Fontana|Banheira de Anita Ekberg em Roma|2
+Antonioni|Diretor de Blow-Up|3
+Pasolini|Cineasta e poeta de Teorema|3
+Visconti|Conde que filmou O Leopardo|3
+Leone|Diretor dos bangue-bangues italianos|2
+Morricone|Assobiou para os faroestes de Leone|2
+Buñuel|Cortou um olho em Um Cão Andaluz|2
+Almodóvar|Espanhol de cores fortes e mães|2
+Godard|Ficou acossado na Nouvelle Vague|2
+Truffaut|Dirigiu Os Incompreendidos|2
+Varda|Agnès que filmou catadores|3
+Tati|Pai do Senhor Hulot|3
+Amélie|Parisiense que quebra o crème brûlée|2
+Tarkovski|Diretor de Solaris e Stalker|3
+Solaris|Planeta oceano de Lem|3
+Ozu|Câmera na altura do tatame|3
+Miyazaki|Mestre da viagem de Chihiro|2
+Totoro|Vizinho peludo da floresta|2
+Akira|Moto vermelha em Neo-Tóquio|2
+Rashomon|Um crime, quatro versões|3
+Godzilla|Lagarto que pisa em Tóquio|1
+Parasita|Família coreana no porão alheio|1
+Oldboy|Quinze anos preso sem saber por quê|2
+Scorsese|Diretor de Taxi Driver|2
+Coppola|Filmou os Corleone|2
+Corleone|Faz ofertas irrecusáveis|1
+Vito|O primeiro poderoso chefão|2
+Brando|Marlon de voz de algodão|2
+Pacino|Ator de Scarface|2
+Niro|De quem o espelho ouvia "falou comigo?"|2
+Spielberg|Trouxe o tubarão e o extraterrestre|1
+Tubarão|Duas notas anunciam sua chegada|1
+Lucas|Criador da galáxia muito, muito distante|1
+Yoda|Verde mestre que inverte frases|1
+Vader|Pai de Luke|1
+Luke|Soube tarde quem era o pai|1
+Leia|Princesa rebelde de coques|1
+Jedi|Cavaleiro de sabre de luz|1
+Tarantino|Diretor que enche a tela de sangue|1
+Nolan|Embaralhou o tempo em Amnésia|2
+Lynch|Dirigiu Veludo Azul|2
+Burton|Diretor de Edward Mãos de Tesoura|1
+Wes|Anderson da simetria e tons pastel|2
+Allen|Woody que filmou Manhattan|2
+Coen|Irmãos de Fargo|2
+Fargo|Neve, crime e sotaque dos Coen|2
+Alien|No espaço ninguém ouve você gritar|1
+Ripley|Sobrevivente da Nostromo|2
+Matrix|Pílula azul ou vermelha?|1
+Neo|O escolhido de pílula vermelha|1
+Trinity|Parceira de Neo|2
+Rick|Dono do café, ou caçador de androides|2
+Deckard|Caçador de replicantes|3
+Psicose|Filme do chuveiro|1
+Bates|Dono do motel de Psicose|2
+Vertigo|Um Corpo que Cai, no original|2
+Ghibli|Estúdio de Totoro|2
+Glauber|Uma câmera na mão, uma ideia na cabeça|2
+Rocha|Sobrenome do diretor de Terra em Transe|2
+Central|Estação de Walter Salles|1
+Salles|Diretor de Ainda Estou Aqui|1
+Dora|Escreve cartas em Central do Brasil|2
+Josué|Menino que procura o pai em Central do Brasil|2
+Bacurau|Vilarejo que some do mapa|2
+Coutinho|Documentarista de Edifício Master|3
+Mazzaropi|Jeca do cinema nacional|2
+Chanchada|Comédia da Atlântida|2
+Oscarito|Parceiro de Grande Otelo|2
+Trapalhões|Didi, Dedé, Mussum e Zacarias|1
+Mussum|Cacildis, era um trapalhão|1
+Didi|Trapalhão cearense|1
+Odete|Roitman: quem a matou?|1
+Nazaré|Vilã de escada e meme|2
+Viúva|Porcina, a que foi sem nunca ter sido|2
+Carminha|Vilã de Avenida Brasil|1
+Novela|Vício das nove da noite|1
+Anime|Desenho japonês|1
+Groot|Árvore de uma frase só|2
+Thanos|Estalou os dedos e metade sumiu|1
+Dumbo|Elefante que voa com as orelhas|1
+Bambi|Perdeu a mãe e traumatizou gerações|1
+Simba|Hamlet da savana|1
+Mufasa|Pai de Simba|1
+Scar|Tio traiçoeiro de Simba|2
+Elsa|Rainha que deixou o gelo rolar|1
+Olaf|Boneco de neve que sonha com o verão|1
+Mulan|Foi à guerra no lugar do pai|1
+Moana|Devolveu o coração de Te Fiti|1
+Shrek|Ogro com camadas de cebola|1
+Fiona|Princesa que vira ogra à noite|1
+Woody|Caubói de Toy Story|1
+Buzz|Ao infinito e além|1
+Remy|Rato chef de Ratatouille|2
+Coco|Animação da Pixar sobre o Dia dos Mortos|2
+Homer|Pai de Bart|1
+Bart|Escreve no quadro-negro toda abertura|1
+Marge|Cabelo azul de Springfield|1
+Moe|Atende trotes no bar dos Simpsons|2
+Chaves|Menino do barril|1
+Quico|Bochechudo da vila de Chaves|1
+Chiquinha|Sardenta esperta da vila|1
+Seu|Madruga, devedor de catorze meses|1
+Friends|Seis amigos e um sofá laranja|1
+Joey|Não divide comida em Friends|2
+Chandler|Ninguém sabe em que trabalha em Friends|2
+Ross|Paleontólogo que estava dando um tempo|2
+Phoebe|Canta sobre um gato fedido|2
+Seinfeld|Série sobre nada|2
+Kramer|Vizinho que entra sem bater em Seinfeld|3
+Lost|Ilha, escotilha e muitas perguntas|1
+House|Médico manco: nunca é lúpus|1
+Dexter|Serial killer que só mata culpados|2
+Walter|Professor de química que virou Heisenberg|2
+Saul|Advogado para quem se deve ligar|2
+Arya|Stark com lista de vingança|2
+Jon|Snow que não sabe nada|2
+Tyrion|Lannister que bebe e sabe das coisas|2
+Eleven|Come waffles e move objetos|2
+Spock|Orelhas pontudas e lógica|1
+Kirk|Capitão da Enterprise|2
+Mulder|Agente que quer acreditar|2
+Scully|Parceira cética de Mulder|2
+Sheldon|Tem lugar marcado no sofá|2
+Succession|Filhos disputam o império do pai|2
+Dalek|Inimigo de Doctor Who que extermina|3
+Sitcom|Comédia de sofá e risadas gravadas|2
+Piloto|Primeiro episódio de uma série|1
+Vilão|Explica o plano antes de executar|1

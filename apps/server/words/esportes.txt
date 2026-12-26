@@ -1096,3 +1096,122 @@ Time|Joga junto e perde junto|1
 Adversário|Sem ele não há jogo|1
 Revanche|Segunda chance de quem perdeu|1
 Desafio|O do vôlei pede o vídeo|2
+Garrincha|Anjo das pernas tortas|1
+Maracanazo|O silêncio de 16 de julho de 1950|1
+Fuleco|Tatu-bola da Copa|2
+Futevôlei|Rede, areia e nada de mãos|1
+Pacaembu|Estádio paulistano que abriga museu|1
+Pelé|Edson que fez mil gols|1
+Zico|Galinho de Quintino|1
+Romário|Baixinho de 1994|1
+Bebeto|Embalou o filho em plena Copa|1
+Dunga|Capitão do tetra com nome de anão|1
+Cafu|Único a jogar três finais de Copa|1
+Ronaldo|Fenômeno do corte Cascão|1
+Rivaldo|Craque de pernas arqueadas de 2002|1
+Kaká|Bola de Ouro de 2007|1
+Neymar|Menino da Vila que foi a Barcelona|1
+Marta|Seis vezes melhor do mundo|1
+Formiga|Jogou sete Copas femininas|2
+Sócrates|Doutor do calcanhar e da Democracia|1
+Casagrande|Centroavante com nome de sede de fazenda|2
+Falcão|Rei de Roma ou do futsal|1
+Taffarel|Sai que é sua!|1
+Didi|Inventou a folha-seca, ou o trapalhão-chefe|2
+Vavá|Peito de aço de 1958 e 1962|2
+Zagallo|Vocês vão ter que me engolir|1
+Telê|Técnico do futebol-arte de 1982|1
+Felipão|Técnico do penta e do sete a um|1
+Tite|Treinador de discursos sobre "treinabilidade"|1
+Feola|Técnico campeão em 1958|3
+Barbosa|Goleiro condenado por 1950|2
+Bellini|Primeiro capitão a erguer a taça|2
+Leônidas|Diamante Negro da bicicleta|2
+Heleno|Craque de gênio ruim, vivido por Santoro|3
+Rogério|Ceni, o goleiro artilheiro|1
+Jairzinho|Furacão de 1970|2
+Gérson|Canhotinha da lei de levar vantagem|2
+Rivelino|Bigode, elástico e patada atômica|2
+Tetra|Título de 1994, no grito de Galvão|1
+Penta|Título de 2002|1
+Tri|Título de 1970, ou "muito" em gaúcho|1
+Hexa|Prefixo que vem depois do penta|1
+Maracanã|Estádio Mário Filho|1
+Mineirão|Palco do sete a um|1
+Morumbi|Bairro e estádio do São Paulo|1
+Beira-Rio|Estádio do Inter às margens do Guaíba|1
+Flamengo|Rubro-negro de regatas da Gávea|1
+Vasco|Da Gama, cruz de malta|1
+Fluminense|Tricolor das Laranjeiras|1
+Botafogo|Estrela solitária|1
+Bangu|Alvirrubro da fábrica de tecidos|2
+Galo|Mascote do Atlético ou bloco da madrugada|1
+Raposa|Mascote do Cruzeiro|1
+Coxa|Alviverde de Curitiba ou parte do frango|1
+Peixe|Apelido do Santos|1
+Porco|Apelido adotado pelo Palmeiras|1
+Timão|Leme do Corinthians|1
+Fiel|Torcida corintiana|1
+Verdão|Palmeiras no aumentativo|1
+Grêmio|Imortal tricolor gaúcho|1
+Inter|Colorado, para os íntimos|1
+Ibis|Pior time do mundo, com orgulho|2
+Sport|Leão da Ilha do Retiro|2
+Náutico|Timbu do Recife|2
+Santa|A Cruz do Arruda|2
+Remo|Rival do Paysandu|2
+Papão|Da Curuzu, em Belém|2
+Chape|Clube catarinense que comoveu o mundo|1
+Fla-Flu|Começou quarenta minutos antes do nada|1
+Clássico|Jogo de rivais|1
+Derby|Corinthians e Palmeiras, à inglesa|1
+Pelada|Jogo sem camisa e sem juiz|1
+Racha|Futebol entre amigos, ou fenda|1
+Gol|Grito de narrador|1
+Placa|O gol de Pelé em 1961 ganhou uma|1
+Bicicleta|Gol de costas para o chão|1
+Trivela|Chute com três dedos|1
+Caneta|Drible entre as pernas que também escreve|1
+Chapéu|Lençol por cima do adversário|1
+Lençol|Drible aéreo ou peça de cama|1
+Janelinha|Drible entre as pernas ou assento disputado|1
+Firula|Enfeite de quem dribla demais|1
+Ginga|Balanço do capoeirista e do craque|1
+Olé|Coro da arquibancada a cada passe|1
+Ola|Onda que levanta o estádio|1
+Geral|Setor popular do velho Maracanã|2
+Frango|Bola fácil que o goleiro engole|1
+Peru|Frango natalino do goleiro|2
+Bandeirinha|Auxiliar do juiz ou enfeite de junho|1
+Perna de pau|Craque às avessas|1
+Craque|Fora de série com a bola|1
+Boleiro|Jogador, no jargão dele|1
+Catimba|Arte de irritar e ganhar tempo|2
+Zebra|Resultado que a loteca não previa|1
+Bicho|Prêmio por vitória ou jogo ilegal|1
+Loteca|Palpites de futebol na Caixa|2
+Senna|Ayrton, chefe em Mônaco|1
+Piquet|Nelson, três vezes campeão na pista|1
+Emerson|Fittipaldi que abriu a pista da F1|1
+Rubinho|Ouviu "hoje não, hoje sim" na Áustria|1
+Interlagos|Autódromo entre represas|1
+Guga|Manezinho do saibro parisiense|1
+Hortência|Rainha do basquete com nome de flor|1
+Oscar|Mão Santa do basquete|1
+Paula|Magic das quadras|2
+Bernardinho|Técnico do vôlei que rói as unhas|1
+Giba|Ponteiro do vôlei dourado de Atenas|1
+Medina|Surfista que voou em Teahupo'o|1
+Italo|Primeiro ouro olímpico do surfe|2
+Rayssa|Fadinha do skate|1
+Rebeca|Andrade do ouro no solo|1
+Daiane|Do duplo twist e do "Brasileirinho"|1
+Maguila|Boxeador de Sergipe com nome de gorila|2
+Popó|Baiano campeão no boxe|1
+Éder|Jofre, galo de ouro|2
+Meia-lua|Golpe de capoeira ou risco da grande área|1
+Rasteira|Golpe baixo, literal ou não|1
+Frescobol|Esporte de praia em que ninguém perde|1
+Peteca|Não a deixe cair|1
+Bocha|Bolas de madeira dos descendentes de italianos|1
+Sinuca|Mesa de Rui Chapéu ou situação difícil|1

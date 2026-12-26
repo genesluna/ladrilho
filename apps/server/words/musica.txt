@@ -1035,3 +1035,244 @@ Virada|Passeio do baterista pelos tambores|2
 Contratempo|Imprevisto, ou acento fora da batida forte|2
 Levada|Jeito de tocar o ritmo|2
 Nota só|Samba de uma, em Tom e Newton Mendonça|1
+Contraponto|Melodias independentes que conversam|2
+Fuga|Forma musical em que um tema persegue outro|2
+Síncope|Acento fora do lugar no samba, ou desmaio|2
+Noturno|Peça que Chopin não reservava à madrugada|2
+Bolero|Quinze minutos de crescendo de Ravel|1
+Theremin|Instrumento que se toca sem tocar|3
+Leitmotiv|Tema que anuncia o personagem em Wagner|3
+Metrônomo|Marca o compasso sem nunca se emocionar|1
+Ópera|Ali se morre cantando|1
+Ária|Hora do solo para o tenor|2
+Coro|Muita gente na mesma nota|1
+Solo|Momento em que a banda espera um só|1
+Dueto|Canção a duas vozes|1
+Trio|Elétrico em Salvador, de cordas em Viena|1
+Refrão|Parte da música que todo mundo sabe|1
+Estribilho|O que volta em toda canção|2
+Euterpe|Musa da música|3
+Valquíria|Cavalga na ópera de Wagner|2
+Noel|Rosa do Feitiço da Vila|2
+Bach|Pai da tocata, da fuga e de vinte filhos|1
+Mozart|Compôs a Flauta Mágica no último ano de vida|1
+Salieri|Vilão injustiçado de Amadeus|2
+Beethoven|Compôs a Nona já surdo|1
+Haydn|Fez uma sinfonia de susto|3
+Handel|Compôs o Aleluia do Messias|2
+Vivaldi|Padre ruivo das Quatro Estações|1
+Chopin|Coração em Varsóvia, corpo em Paris|2
+Liszt|Virtuose húngaro que fazia fãs desmaiarem|2
+Brahms|Compôs a canção de ninar mais famosa|2
+Wagner|Precisou de quatro óperas para um anel|2
+Verdi|Autor de Aida e de La Traviata|2
+Aida|Princesa etíope de Verdi|2
+Rigoletto|Bobo da corte de Verdi|2
+Traviata|Violetta, a transviada de Verdi|2
+Puccini|Autor de Tosca e La Bohème|2
+Tosca|Atira-se do castelo no fim da ópera|3
+Turandot|Princesa dos três enigmas de Puccini|3
+Mimì|Tem a mãozinha gelada em La Bohème|3
+Carmen|Cigana de Bizet, que canta o amor rebelde|1
+Bizet|Morreu sem saber do sucesso de Carmen|2
+Rossini|Compositor do Barbeiro de Sevilha|2
+Fígaro|Barbeiro que canta o próprio nome|1
+Papageno|Passarinheiro da Flauta Mágica|3
+Norma|Sacerdotisa de Bellini, ou regra da ABNT|1
+Ravel|Autor de um bolero hipnótico|1
+Debussy|Compositor de Clair de Lune|2
+Satie|Autor das Gymnopédies|3
+Mahler|Compositor que Visconti levou a Veneza|3
+Stravinsky|Sua Sagração causou tumulto em Paris|2
+Tchaikovsky|Pôs canhões de verdade numa abertura|2
+Dvořák|Compôs a Sinfonia do Novo Mundo|3
+Grieg|Musicou o salão do rei da montanha|3
+Holst|Compôs Os Planetas|3
+Cage|Compositor de quatro minutos de silêncio|3
+Glass|Philip do minimalismo musical|3
+Lobos|Villa das Bachianas|1
+Bachianas|Villa-Lobos à moda do mestre alemão|2
+Gomes|Carlos que pôs O Guarani na ópera|2
+Guarani|Ópera de Carlos Gomes, abre a Voz do Brasil|1
+Piano|Tem 88 teclas e um som suave no nome|1
+Violino|Paganini tocava como se possuído|1
+Viola|Caipira de dez cordas|1
+Violão|Seis cordas da bossa nova|1
+Cello|Yo-Yo Ma toca sentado|2
+Harpa|Instrumento de anjo|1
+Flauta|Encantou ratos em Hamelin|1
+Oboé|Dá o lá para a orquestra afinar|2
+Fagote|Grave das madeiras, avô de Pedro e o Lobo|2
+Trompa|Metal enrolado que veio da caça|2
+Tuba|O mais grave dos metais|1
+Sax|Invento do belga Adolphe|2
+Gaita|De boca no blues, de fole na Escócia|1
+Cravo|Teclado que belisca as cordas|2
+Órgão|Instrumento que ocupa a igreja|1
+Banjo|Cordas do bluegrass|2
+Baixo|Ninguém nota até ele parar|2
+Cuíca|Tambor que chora no samba|1
+Surdo|Tambor grave, coração da bateria|1
+Agogô|Duas campânulas de metal|1
+Berimbau|Arco que comanda a roda|1
+Pandeiro|Jackson o levava no nome|1
+Tamborim|Pequeno da bateria, tocado com baqueta|1
+Zabumba|Tambor do forró|1
+Sanfona|Abre e fecha no colo de Gonzaga|1
+Acordeão|Gaita, para o gaúcho|1
+Cavaco|Pequeno de quatro cordas do pagode|1
+Bandolim|Instrumento de Jacob|2
+Alaúde|Cordas de trovador medieval|2
+Cítara|Ravi Shankar a ensinou a um beatle|2
+Rabeca|Prima rústica do violino|2
+Triângulo|Tem três lados e tilinta no baião|1
+Gongo|Bate no fim do round|1
+Sino|Quasímodo ficou surdo com ele|1
+Teclado|Digita acordes ou e-mails|1
+Moog|Sintetizador com nome do inventor|3
+Bateria|Neil Peart cercava-se dela|1
+Arco|Fricciona o violino, ou curva da ponte|1
+Batuta|Varinha sem magia do maestro|1
+Maestro|O único músico que não faz som|1
+Tenor|Pavarotti, pela voz|1
+Soprano|Voz de Callas, ou Tony da máfia|1
+Barítono|Entre o tenor e o que fala grosso|1
+Contralto|A mais grave das vozes femininas|1
+Diva|Callas, com todas as exigências|1
+Callas|Diva greco-americana da ópera|2
+Timbre|Distingue o piano da flauta na mesma nota|1
+Ritmo|O coração tem um|1
+Melodia|O que se assobia da canção|1
+Harmonia|Quesito de escola de samba|2
+Acorde|Três notas juntas, ou ordem de despertador|1
+Escala|Subir de dó a dó|1
+Nota|Musical, fiscal ou de prova|1
+Clave|Desenho no começo da pauta|1
+Pauta|Cinco linhas para notas, uma para reunião|1
+Sustenido|Jogo da velha da partitura|1
+Bemol|Meio tom abaixo|1
+Colcheia|Vale meia semínima|2
+Fermata|Segura a nota até o maestro cansar|3
+Tom|Maior, menor ou Jobim|1
+Rondó|Volta sempre ao tema|2
+Sonata|Peça de Beethoven ao luar|1
+Sinfonia|Schubert deixou uma inacabada|1
+Concerto|Sem conserto se o solista falta|1
+Suíte|Quebra-Nozes, ou quarto com banheiro|1
+Réquiem|Missa que Mozart não terminou|1
+Cantata|Bach dedicou uma ao café|2
+Oratório|Ópera sem cenário, de tema sacro|2
+Prelúdio|Vem antes da fuga|2
+Tocata|Vem com fuga em ré menor|2
+Valsa|Dança em três tempos|1
+Tango|Pensamento triste que se dança|1
+Samba|Agoniza mas não morre|1
+Choro|Pixinguinha tocava sem lágrimas|1
+Baião|Luiz Gonzaga ensinou como se dança|1
+Frevo|Dança de sombrinha|1
+Forró|Arrasta o pé no São João|1
+Xote|Ritmo que pede rosto colado|1
+Maxixe|Dança escandalosa, ou legume do cozido|1
+Lundu|Avô africano do samba|2
+Fado|Amália o cantava de xale preto|1
+Blues|Doze compassos de tristeza|1
+Jazz|Se precisa perguntar, nunca vai saber|2
+Soul|Alma de Aretha|2
+Funk|Groove de James Brown, baile carioca|1
+Reggae|Ritmo jamaicano de Bob Marley|1
+Ska|Pai jamaicano do reggae|2
+Rap|Ritmo e poesia em três letras|1
+Rock|Gênero de topete e guitarra|1
+Punk|Três acordes e um alfinete|1
+Metal|Rock pesado, ou família do trompete|1
+Grunge|Seattle de camisa xadrez|2
+Disco|Febre de sábado à noite|1
+Bossa|Nova de João Gilberto|1
+Jobim|Tom que virou aeroporto|1
+Elis|Pimentinha da música brasileira|1
+Regina|Segundo nome de Elis|1
+Buarque|Sobrenome de quem viu a banda passar|1
+Caetano|Foi sem lenço, sem documento|1
+Gil|Baiano que mandou aquele abraço|1
+Gal|A Costa da Tropicália|1
+Bethânia|Irmã de Caetano|1
+Mutantes|Banda de Rita Lee, Arnaldo e Sérgio|1
+Rita|Lee, a padroeira da ovelha negra|1
+Raul|Metamorfose ambulante|1
+Seixas|Sobrenome do Maluco Beleza|1
+Tim|Maia do Vale Tudo|1
+Djavan|Autor de Oceano e Flor de Lis|1
+Milton|Voz da Travessia|1
+Lô|Borges do Clube da Esquina|2
+Travessia|Canção que lançou Milton Nascimento|1
+Alcione|Marrom do samba|1
+Cartola|Sambista de As Rosas não Falam|1
+Adoniran|Perdeu o Trem das Onze|1
+Pixinguinha|Autor de Carinhoso|1
+Carinhoso|Choro em que o coração bate feliz|1
+Gonzaga|Rei do Baião|1
+Dominguinhos|Sanfoneiro herdeiro de Gonzaga|1
+Dorival|Caymmi, cantor do mar da Bahia|1
+Caymmi|Perguntou o que é que a baiana tem|1
+Miranda|Carmen das frutas na cabeça|1
+Cássia|Eller do Acústico|1
+Cazuza|Exagerado do Barão Vermelho|1
+Renato|Russo da Legião|1
+Legião|Banda de Faroeste Caboclo|1
+Titãs|Banda de Cabeça Dinossauro|1
+Paralamas|Banda de Herbert, Bi e Barone|1
+Skank|Banda mineira de Garota Nacional|1
+Sepultura|Metal mineiro que conquistou o mundo|1
+Racionais|Grupo de Sobrevivendo no Inferno|2
+Emicida|Rapper de AmarElo|2
+Anitta|Funkeira de Envolver|1
+Beatles|Quarteto da faixa de pedestres|1
+Lennon|Imaginou um mundo sem fronteiras|1
+Ringo|Baterista de anéis e bom humor|1
+George|O beatle quieto|2
+Yoko|Artista Ono, viúva de Lennon|1
+Yesterday|Canção que nasceu como "ovos mexidos"|2
+Stones|Pedras que rolam desde 1962|1
+Jagger|Vocalista de lábios famosos|1
+Queen|Banda da rapsódia boêmia|1
+Freddie|Mercury de Wembley|1
+Bowie|Camaleão que caiu na Terra|2
+Ziggy|Alter ego marciano de Bowie|3
+Floyd|Banda Pink do prisma|1
+Prisma|Capa do lado escuro da lua|2
+Hendrix|Pôs fogo na guitarra|1
+Joplin|Janis que pedia um Mercedes|2
+Dylan|Nobel de voz fanhosa|1
+Elvis|Rei do rebolado de Memphis|1
+Sinatra|Fez tudo do jeito dele|2
+Ella|Fitzgerald, rainha do scat|2
+Nina|Simone, voz de Feeling Good|2
+Simone|Beauvoir da filosofia ou Nina do jazz|2
+Billie|Holiday do jazz ou Eilish do pop|2
+Miles|Trompetista de Kind of Blue|2
+Coltrane|Saxofonista de A Love Supreme|3
+Aretha|Soletrou respeito em inglês|2
+Prince|Artista da chuva roxa|2
+Michael|Andou na lua de sapato preto|2
+Thriller|Disco com dança de zumbis|1
+Madonna|Virgem e material, nos anos 80|1
+Cher|Acreditou na vida após o amor|2
+Abba|Suecos que venceram com Waterloo|1
+Bono|Vocalista do U2|1
+Nirvana|Banda do bebê na piscina|1
+Kurt|Cobain do Nirvana|1
+Björk|Islandesa do vestido de cisne|2
+Adele|Britânica que batiza discos com a idade|1
+Beyoncé|Fez limonada em disco|2
+Shakira|Seus quadris não mentem|1
+Piaf|Não se arrependia de nada|2
+Gardel|Rei do tango, morto em Medellín|2
+Piazzolla|Bandoneón que renovou o tango|2
+Valsar|Girar em três por quatro|1
+Bis|A plateia pede no fim|1
+Grammy|Prêmio da música em forma de vitrola|1
+Jongo|Dança de roda, avô do samba|2
+Ciranda|Roda de Lia de Itamaracá|1
+Fandango|Dança gaúcha e paranaense|2
+Flamenco|Dança de palmas, saia e castanhola|1
+Catira|Dança de palmas e botas|2

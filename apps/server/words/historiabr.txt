@@ -1091,7 +1091,7 @@ Escola|A Normal formava professoras|1
 Saúva|Ou o Brasil acaba com ela, dizia-se|2
 Trégua|Pausa entre farrapos e imperiais|1
 Rapto|Jeito de casar sem licença do pai|2
-Duelo|Pinheiro Machado aceitou um em 1906|2
+Duelo|Pinheiro Machado travou um em 1906|2
 Adaga|Lâmina curta de fidalgo|2
 Sesta|Pausa depois do almoço na casa-grande|1
 Oitava|Peso de ouro nas minas, ou nota acima|2
@@ -1102,3 +1102,118 @@ Botina|Calçado do coronel em dia de festa|1
 Rebenque|Chicote do estancieiro|3
 Laçador|Estátua gaúcha que recebe em Porto Alegre|2
 Eleição|Terminava em ata, não em urna, até 1930|1
+Canudos|Arraial de Antônio Conselheiro|1
+Palmares|Quilombo da Serra da Barriga|1
+Zumbi|Líder lembrado em 20 de novembro|1
+Sesmaria|Lote de terra distribuído pela Coroa|2
+Bandeirante|Sertanista paulista de fama revista|1
+Inconfidente|Conspirador mineiro de 1789|1
+Alforria|Carta que libertava|1
+Dumont|Contornou a Torre Eiffel num dirigível|1
+Petrópolis|Refúgio de verão de Pedro II|1
+Ouro Preto|Já foi Vila Rica|1
+Mariana|Primeira cidade de Minas|2
+Diamantina|Terra de JK e de Chica da Silva|1
+Tiradentes|Mártir de 21 de abril e cidade mineira|1
+Sorocaba|Parada dos tropeiros em São Paulo|2
+Laguna|Cidade natal de Anita Garibaldi|2
+Ipiranga|Riacho de margens plácidas|1
+Pau-brasil|Batizou o país e a poesia de Oswald|1
+Cabral|Chegou em 22 de abril de 1500|1
+Caminha|Escrivão da carta que elogiou a terra|1
+Anchieta|Jesuíta que escreveu poema na areia|1
+Nóbrega|Jesuíta de São Paulo, e um dos primeiros|2
+Mem|Governador-geral de sobrenome Sá|2
+Estácio|Fundou o Rio e virou escola de samba|1
+Nassau|Conde holandês do Recife|1
+Calabar|Traidor ou herói na guerra holandesa|2
+Capitania|Fatia hereditária da colônia|1
+Engenho|Fazenda de açúcar que também é talento|1
+Senzala|Par da casa-grande em Freyre|1
+Quilombo|Refúgio que virou território|1
+Dandara|Guerreira de Palmares|2
+Ganga|Zumba que antecedeu Zumbi|2
+Derrama|Cobrança que assustou os inconfidentes|1
+Quinto|Imposto do ouro que mandavam ao inferno|1
+Emboabas|Guerra dos forasteiros nas Minas|2
+Mascates|Guerra pernambucana entre Olinda e Recife|2
+Búzio|Concha que valia dinheiro e lê o futuro|2
+Beckman|Líder da revolta maranhense de 1684|3
+Alfaiates|Conjura baiana de 1798|2
+Malês|Revolta de escravizados muçulmanos em Salvador|2
+Cabanagem|Revolta popular do Grão-Pará|2
+Balaiada|Revolta maranhense com nome de cesto|2
+Sabinada|Revolta baiana de 1837|2
+Farrapos|Dez anos de guerra no Sul|1
+Farroupilha|Revolução celebrada pelos gaúchos em setembro|1
+Anita|Heroína de dois mundos|1
+Pedro|Primeiro ou segundo, imperador|1
+Fico|A palavra de 9 de janeiro de 1822|1
+Leopoldina|Imperatriz da independência e escola de samba|1
+Isabel|Assinou a Lei Áurea|1
+Áurea|Lei de um 13 de maio|1
+Regência|Governo enquanto Pedro II crescia|1
+Mauá|Barão da primeira ferrovia|1
+Caxias|Duque patrono do Exército|1
+Osório|Marquês patrono da Cavalaria|2
+Tamandaré|Patrono da Marinha|2
+Império|Durou de 1822 a 1889|1
+Nabuco|Joaquim abolicionista pernambucano|2
+Patrocínio|Abolicionista José ou verba na camisa do time|2
+Luiz Gama|Advogado abolicionista que libertou centenas|2
+Rebouças|Engenheiro abolicionista, avenida e túnel|2
+Deodoro|Marechal que proclamou a República|1
+Floriano|Marechal de Ferro|1
+Prudente|Moraes, primeiro presidente civil|2
+Rondon|Marechal do "morrer se preciso, matar nunca"|1
+Oswaldo|Cruz da vacina e da revolta|1
+Vacina|Motivo de revolta no Rio de 1904|1
+Chibata|Castigo que João Cândido combateu|1
+Contestado|Guerra entre Paraná e Santa Catarina|2
+Conselheiro|Antônio de Canudos|1
+Jagunço|Homem armado de coronel|1
+Coronel|Mandão do sertão sem quartel|1
+Tenentismo|Rebeldia dos quartéis nos anos 20|2
+Prestes|Coluna que marchou pelo interior|1
+Getúlio|Saiu da vida para entrar na história|1
+Vargas|Getúlio do Estado Novo|1
+Queremismo|Movimento pela permanência de Getúlio|3
+Olga|Benário entregue aos nazistas|1
+Pracinha|Soldado brasileiro na Itália|1
+Cobra|Fumou, no símbolo da FEB|1
+Juscelino|Cinquenta anos em cinco|1
+Candango|Operário que ergueu Brasília|1
+Jânio|Vassoura, bilhetinhos e renúncia|1
+Jango|João Goulart no apelido|1
+Lott|Marechal que garantiu a posse de JK|3
+Censura|Trocava notícia por receita de bolo|1
+Diretas|Já!, pedia a multidão de amarelo|1
+Anistia|Perdão de 1979|1
+Ulysses|Guimarães da Constituição Cidadã|1
+Tancredo|Eleito que não tomou posse|1
+Cruzado|Moeda do plano ou cavaleiro medieval|1
+URV|Moeda virtual que preparou o real (sigla)|2
+Tordesilhas|Tratado que riscou o mundo em dois|1
+Caravela|Nau de três velas do descobrimento|1
+Degredado|Condenado que vinha morar na colônia|1
+Donatário|Recebia capitania de presente do rei|1
+Garimpo|Busca de ouro em Serra Pelada|1
+Bateia|Peneira do ouro|2
+Charqueada|Fazenda de carne salgada em Pelotas|2
+Tropeiro|Condutor de mulas que batiza um feijão|1
+Mascate|Vendedor ambulante de outrora|1
+Ama|A de leite criava filho dos outros|1
+Sinhá|Senhora da casa-grande|1
+Mucama|Criada da casa-grande|2
+Feitor|Capataz da fazenda escravista|1
+Alferes|Patente de Tiradentes|1
+Marquesa|Título de Domitila, a de Santos|1
+Barão|Título que Pedro II distribuiu aos do café|1
+Colono|Imigrante da lavoura de café|1
+Imigrante|Quem chegava pelo porto de Santos|1
+Kasato|Primeiro navio japonês, o Maru|3
+Tamoio|Confederação que enfrentou os portugueses|2
+Aimoré|Povo temido na Capitania de Ilhéus|3
+Arariboia|Fundador indígena de Niterói|2
+Paraguaçu|Catarina indígena casada com Caramuru|3
+Caramuru|Apelido tupi do náufrago Diogo Álvares|2

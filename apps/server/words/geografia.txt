@@ -1017,3 +1017,116 @@ Lítio|Metal dos salares andinos|2
 Níquel|Metal da Nova Caledônia e do troco|2
 Cinturão|O de Fogo contorna o Pacífico|2
 Azul|Danúbio, para Strauss|1
+Oiapoque|Um extremo da expressão; o outro é o Chuí|1
+Chuí|Arroio do extremo sul|2
+Marajó|Ilha de búfalos na foz do Amazonas|1
+Acre|Existe, sim, e faz divisa com o Peru|1
+Belém|Cidade do Círio e do Ver-o-Peso|1
+Natal|Capital potiguar que cai em dezembro|1
+Recife|Capital de pontes, rios e tubarões|1
+Salvador|Capital com elevador entre duas cidades|1
+Manaus|Ergueu uma ópera no auge da borracha|1
+Macapá|Seu estádio tem um gol em cada hemisfério|2
+Palmas|Capital caçula que pede aplauso|1
+Goiânia|Capital art déco do Cerrado|2
+Cuiabá|Capital verde, quente e do rasqueado|2
+Vitória|Capital em ilha que todo time quer|1
+Teresina|Única capital nordestina longe do mar|1
+Aracaju|Capital da Orla de Atalaia|2
+Maceió|Capital das piscinas de Pajuçara|1
+Fortaleza|Capital da Praia do Futuro|1
+Curitiba|Capital das capivaras do Barigui|1
+Brasília|Plano Piloto em forma de avião|1
+Boa Vista|Única capital toda ao norte do Equador|2
+Porto Velho|Capital às margens do Rio Madeira|1
+Rio Branco|Capital que é também barão da diplomacia|1
+Campo Grande|Cidade Morena, capital do sobá|2
+São Luís|Capital fundada por franceses|1
+João Pessoa|Capital da Ponta do Seixas|1
+Porto Alegre|Capital do pôr do sol no Guaíba|1
+Bahia|Tem de Todos-os-Santos no nome da baía|1
+Goiás|Terra do pequi e da viola sertaneja|1
+Pará|Estado do carimbó e do tecnobrega|1
+Minas|Estado que tem gerais e perdeu o mar|1
+Ceará|Terra da luz, das jangadas e dos humoristas|1
+Piauí|Estado das pinturas da Capivara|1
+Sergipe|Menor estado do país|1
+Alagoas|Estado de Graciliano e de Djavan|1
+Amapá|Estado do Oiapoque|1
+Tocantins|Rio e estado mais novo da federação|1
+Rondônia|Estado que homenageia um marechal|1
+Ubatuba|Litoral paulista de fama chuvosa|1
+Itajaí|Porto e rio catarinense|2
+Torres|Cidade gaúcha dos balões e das falésias|2
+Londrina|Homenagem inglesa no norte do Paraná|1
+Cascavel|Cidade paranaense com chocalho|1
+Bonito|Rios cristalinos em Mato Grosso do Sul|1
+Corumbá|Cidade Branca, à beira do Pantanal|2
+Lençóis|Os maranhenses têm dunas e lagoas|1
+Alcântara|Base de foguetes no Maranhão|1
+Petrolina|Polo das uvas no sertão pernambucano|2
+Abrolhos|Berçário baiano das jubartes|1
+Itaparica|Ilha em frente a Salvador|1
+Noronha|Arquipélago dos golfinhos-rotadores|1
+Atol|O das Rocas é o único do Atlântico Sul|1
+Ilhabela|Paraíso paulista dos borrachudos|1
+Santarém|Onde o Tapajós encontra o Amazonas|2
+Tefé|Cidade do Médio Solimões|3
+Altamira|Município paraense maior que muito país|2
+Óbidos|Garganta mais estreita do Amazonas|3
+Angra|Baía das 365 ilhas, dos Reis|1
+Xingu|Rio e parque dos irmãos Villas-Bôas|1
+Negro|Rio que corre ao lado do Solimões sem misturar|1
+Solimões|Nome do Amazonas antes de Manaus|1
+Madeira|Rio de Rondônia que dá móveis|1
+Purus|Rio que passa pelo Acre rumo ao Solimões|2
+Juruá|Rio acriano de curvas sem fim|3
+Tapajós|Rio de Alter do Chão|1
+Araguaia|Rio de praias e de uma guerrilha|1
+Tietê|Corre do mar para o interior|1
+Paraná|Rio de Itaipu|1
+Doce|Rio mineiro que amargou a lama em 2015|1
+Una|Rio cujo nome tupi quer dizer escuro|3
+Jari|Rio entre Pará e Amapá, de projeto milionário|2
+Javari|Rio do vale dos povos isolados|2
+Guaíba|Rio ou lago? Porto Alegre discute|1
+Capibaribe|Cão sem plumas de João Cabral|2
+Iriri|Afluente do Xingu ou praia capixaba|3
+Velho Chico|Apelido do rio da integração nacional|1
+Foz|Onde o rio se despede|1
+Iguaçu|Cataratas com vista argentina|1
+Itaipu|Usina de dois donos|1
+Sobradinho|Represa que faz o sertão virar mar|2
+Neblina|Pico mais alto do país, quase sempre encoberto|1
+Roraima|Monte do "Mundo Perdido"|2
+Caparaó|Parque do Pico da Bandeira|2
+Mantiqueira|Serra que chora, em tupi|1
+Canastra|Serra do queijo e jogo de cartas|1
+Araripe|Chapada cearense dos fósseis|2
+Veadeiros|Chapada goiana de cristais e cachoeiras|1
+Guimarães|Chapada mato-grossense ou Rosa mineiro|1
+Borborema|Planalto nordestino de Campina Grande|2
+Agreste|Entre a mata e o sertão|1
+Pantanal|Planície alagada que virou novela duas vezes|1
+Caatinga|Mata branca, em tupi|1
+Cerrado|Bioma de troncos tortos e raízes fundas|1
+Pampa|Bioma de um estado só|1
+Jalapão|Fervedouros e dunas no Tocantins|1
+Carajás|Serra do minério no Pará|1
+Igapó|Floresta sempre alagada|2
+Várzea|Futebol amador na beira do rio|1
+Igarapé|Caminho de canoa, em tupi|1
+Restinga|Vegetação entre a praia e a mata|2
+Seridó|Sertão potiguar e paraibano do algodão|3
+Coxilha|Ondulação do campo gaúcho|2
+Serra|Pelada do ouro ou Gaúcha do vinho|1
+Chapada|Diamantina ou dos Veadeiros|1
+Pororoca|Onda que sobe o rio|1
+Dunas|Atração móvel de Genipabu|1
+Falésia|Paredão de Canoa Quebrada|1
+Enseada|A de Botafogo tem o Pão de Açúcar ao fundo|1
+Corcovado|Morro de braços abertos|1
+Dedo de Deus|Pico de Teresópolis que aponta para cima|1
+Minuano|Vento frio do Sul|1
+Terral|Vento que sopra do continente|2
+Milton Santos|Geógrafo baiano que pensou a globalização|2
