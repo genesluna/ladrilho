@@ -20,19 +20,22 @@ export const view = {
   manual: false,
 };
 
-export const MAX_ZOOM = 3.2;
+/** Casa que deixa ler até a menor letra de uma dica dupla, em pixels. */
+const READABLE = 170;
+/** O teto vale pelo tamanho na tela: num celular o tabuleiro inteiro é tão pequeno que um múltiplo fixo não basta. */
+export const maxZoom = () => Math.max(3.2, READABLE / view.fitPx);
 /** Menor casa confortável para o toque e a leitura, em pixels. */
 const COMFORT = 40;
 
 export function clampView() {
-  view.zoom = Math.min(MAX_ZOOM, Math.max(1, view.zoom));
+  view.zoom = Math.min(maxZoom(), Math.max(1, view.zoom));
   const mx = view.hw - view.hw / view.zoom;
   const mz = view.hh - view.hh / view.zoom;
   view.cx = Math.min(mx, Math.max(-mx, view.cx));
   view.cz = Math.min(mz, Math.max(-mz, view.cz));
 }
 
-export const comfortZoom = () => (view.fitPx < COMFORT ? Math.min(2.4, (COMFORT + 4) / view.fitPx) : 1);
+export const comfortZoom = () => (view.fitPx < COMFORT ? Math.min(3.6, (COMFORT + 4) / view.fitPx) : 1);
 
 /** Folga, em casas, entre a palavra e a borda do que está visível. */
 const EDGE = 1.6;

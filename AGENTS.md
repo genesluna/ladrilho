@@ -96,6 +96,7 @@ retirado do sorteio: sem as curtas, nenhuma grade fecha. Por isso as de até 5 l
   HTTPS fora do `localhost`.
 - **Assistir a uma partida:** `node watch.mjs`, dentro de `e2e`, abre duas janelas visíveis e joga devagar uma
   rodada de duas páginas. `node pages.mjs <pasta>` faz o mesmo sem janela, depressa, e fotografa a virada. `node verdict.mjs` mostra só a conferência, em cerca de um
-  minuto; `node pace.mjs` a cronometra e `node pinch.mjs` testa o zoom com dois dedos.
+  minuto; `node pace.mjs` a cronometra e `node pinch.mjs` testa o zoom com dois dedos. `node phone.mjs 360x640` confere
+  a leitura das dicas e o teclado que recolhe, num celular desse tamanho.
 - **Maioria:** a conferência pede mais da metade de quem está conectado. Com duas abas, as duas confirmam.
 - **Estado no console:** em desenvolvimento, `window.ladrilho.useStore.getState()`.

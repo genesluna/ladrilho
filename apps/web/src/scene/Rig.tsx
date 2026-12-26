@@ -3,9 +3,9 @@ import { useEffect, useRef } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { get, useStore } from '../game/store.ts';
-import { cellSpot, pick, strum, tap } from './Boards.tsx';
+import { cellSpot, pick, refocus, strum, tap } from './Boards.tsx';
 import { BOARD_H } from './tile.ts';
-import { calm, clampView, MAX_ZOOM, view } from './view.ts';
+import { calm, clampView, maxZoom, view } from './view.ts';
 
 const FOV = 26;
 const TAN = Math.tan(THREE.MathUtils.degToRad(FOV / 2));
@@ -45,7 +45,14 @@ export function Rig({ glaze }: { glaze: number }) {
     // Mede com o tabuleiro inteiro e parado: se dependesse da câmera em movimento, o zoom
     // automático perseguiria a si mesmo e nunca assentaria.
     const whole = frame(camera, { ...goal, hw: view.hw, hh: view.hh, top: roomy || !playing ? 1.7 : 0, px: 0, py: 0 }, aspect, hx, hy);
-    view.fitPx = size.height / 2 / (whole * TAN);
+    const fit = size.height / 2 / (whole * TAN);
+    if (playing && view.manual && Math.abs(fit / view.fitPx - 1) > 0.02) {
+      // O teclado abriu ou fechou: o que se lia continua do mesmo tamanho.
+      view.zoom *= view.fitPx / fit;
+      view.fitPx = fit;
+      clampView();
+      if (get().keys) refocus();
+    } else view.fitPx = fit;
     frame(camera, n, aspect, hx, hy);
 
     if (camera.fov !== FOV) camera.fov = FOV;
@@ -120,7 +127,7 @@ function gestures(dom: HTMLElement, camera: THREE.Camera, color: () => number) {
   const zoomAt = (x: number, y: number, factor: number) => {
     const { stage } = view;
     const before = 1 / px();
-    view.zoom = Math.min(MAX_ZOOM, Math.max(1, view.zoom * factor));
+    view.zoom = Math.min(maxZoom(), Math.max(1, view.zoom * factor));
     view.manual = true;
     const shift = before - 1 / px();
     view.cx += (x - stage.x - stage.w / 2) * shift;

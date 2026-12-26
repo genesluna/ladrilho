@@ -30,6 +30,7 @@ export const Backspace = icon(<path d="M9 5h9.500A1.500 1.500 0 0 1 20 6.500v11a
 export const Expand = icon(<path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6" />);
 export const Exit = icon(<path d="M10 4H6.500A2.500 2.500 0 0 0 4 6.500v11A2.500 2.500 0 0 0 6.500 20H10M15 8l4 4-4 4M19 12H9" />);
 export const Keys = icon(<><rect x="3" y="6" width="18" height="12" rx="2.500" /><path d="M7 10h.01M11 10h.01M15 10h.01M17.500 10h.01M8 14h8" /></>);
+export const KeysDown = icon(<><rect x="3" y="3.500" width="18" height="11" rx="2.500" /><path d="M7 7.500h.01M11 7.500h.01M15 7.500h.01M8.500 11h7M9 18.500l3 2.500 3-2.500" /></>);
 export const Trophy = icon(<><path d="M8 4h8v6a4 4 0 0 1-8 0zM12 14v4M8.500 20.500h7M10 18h4" /><path d="M8 6H4.500v1.500A3.500 3.500 0 0 0 8 11M16 6h3.500v1.500A3.500 3.500 0 0 1 16 11" /></>);
 export const Invite = icon(<><circle cx="10" cy="8" r="3.500" /><path d="M3.500 19.500a6.500 6.500 0 0 1 13 0M19 7.500v6M16 10.500h6" /></>);
 export const Plus = icon(<path d="M12 5v14M5 12h14" />);

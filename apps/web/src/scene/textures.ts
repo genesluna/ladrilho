@@ -130,7 +130,8 @@ export interface ClueText {
 const COLS = 8;
 /** Escreve as dicas nas peças: um azulejo por casa, com uma ou duas dicas e suas setas. */
 export function clueAtlas(gl: THREE.WebGLRenderer, clues: ClueText[]): { tex: THREE.Texture; cols: number; rows: number } {
-  const cell = 256;
+  // O desenho é todo medido em 256; o quadro é maior para a letra seguir nítida no zoom máximo.
+  const cell = 384;
   const rows = Math.max(1, Math.ceil(clues.length / COLS));
   const canvas = document.createElement('canvas');
   canvas.width = cell * COLS;
@@ -144,6 +145,7 @@ export function clueAtlas(gl: THREE.WebGLRenderer, clues: ClueText[]): { tex: TH
   clues.forEach(({ right, down }, i) => {
     c.save();
     c.translate((i % COLS) * cell, Math.floor(i / COLS) * cell);
+    c.scale(cell / 256, cell / 256);
     if (right && down) {
       write(c, right.text, 12, 10, 218, 110);
       write(c, down.text, 14, 134, 228, 94);
