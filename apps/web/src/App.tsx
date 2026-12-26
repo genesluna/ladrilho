@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { useStore } from './game/store.ts';
-import { VoiceNotice } from './ui/Controls.tsx';
+import { guardBack } from './ui/back.ts';
+import { LeaveDialog, VoiceNotice } from './ui/Controls.tsx';
 import { Finish } from './ui/Finish.tsx';
 import { Home, profile } from './ui/Home.tsx';
 import { Lobby } from './ui/Lobby.tsx';
@@ -19,6 +20,7 @@ export function App() {
   const lost = useStore((s) => s.conn === 'lost');
   const hasGame = useStore((s) => !!s.game);
 
+  useEffect(guardBack, []);
   useEffect(() => {
     const on = () => setWide(wideQuery.matches);
     wideQuery.addEventListener('change', on);
@@ -44,6 +46,7 @@ export function App() {
             {!seated ? <Home look={look} setLook={setLook} /> : phase === 'finished' && hasGame ? <Finish /> : <Lobby />}
           </main>
         )}
+        {seated && <LeaveDialog />}
         <div className="banners">
           {lost && <div className="banner" role="alert">Conexão perdida. Voltando para a mesa…</div>}
           <VoiceNotice />

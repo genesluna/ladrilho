@@ -88,7 +88,8 @@ retirado do sorteio: sem as curtas, nenhuma grade fecha. Por isso as de até 5 l
 
 - **Abas:** abra `http://localhost:5173`, crie a mesa e abra o convite (`?mesa=CÓDIGO`) em outras abas. O
   lugar fica no `sessionStorage`, então cada aba é uma pessoa. Não duplique a aba: a cópia leva a sessão
-  e toma o lugar da original.
+  e toma o lugar da original. Fechou uma aba? A próxima que abrir em até 5 minutos volta ao lugar dela; use "Sair da
+  mesa" para liberar. No celular, o lugar é sempre retomado, mesmo com o jogo antigo aberto.
 - **Lugares preenchidos por script:** o Node já traz `WebSocket`. Conecte em `ws://localhost:3001/ws` e envie
   `{"t":"join","name":"Bia","color":1,"avatar":2,"code":"ABCD"}`; o jogador fica na mesa enquanto a conexão
   durar. `e2e/crowd.mjs` faz isso para encher a mesa.
@@ -97,6 +98,7 @@ retirado do sorteio: sem as curtas, nenhuma grade fecha. Por isso as de até 5 l
 - **Assistir a uma partida:** `node watch.mjs`, dentro de `e2e`, abre duas janelas visíveis e joga devagar uma
   rodada de duas páginas. `node pages.mjs <pasta>` faz o mesmo sem janela, depressa, e fotografa a virada. `node verdict.mjs` mostra só a conferência, em cerca de um
   minuto; `node pace.mjs` a cronometra e `node pinch.mjs` testa o zoom com dois dedos. `node phone.mjs 360x640` confere
-  a leitura das dicas e o teclado que recolhe, num celular desse tamanho.
+  a leitura das dicas e o teclado que recolhe, num celular desse tamanho, e `node back.mjs`, o botão de voltar e a
+  volta à mesma mesa depois de fechar o jogo.
 - **Maioria:** a conferência pede mais da metade de quem está conectado. Com duas abas, as duas confirmam.
 - **Estado no console:** em desenvolvimento, `window.ladrilho.useStore.getState()`.
