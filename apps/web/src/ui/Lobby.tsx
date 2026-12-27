@@ -1,4 +1,4 @@
-import { LEVELS, MAX_PLAYERS, PAGES, PAGES_MAX, SCENERIES, THEME_GROUPS, THEMES, tidyThemes, type PageKind, type ThemeId, type Level, type SceneryPick } from '@ladrilho/shared';
+import { LEVELS, MAX_PLAYERS, PAGES, PAGES_MAX, SCENERIES, THEME_GROUPS, THEMES, THEMES_MIN, themesMissing, tidyThemes, type PageKind, type ThemeId, type Level, type SceneryPick } from '@ladrilho/shared';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { send } from '../game/net.ts';
 import { sound } from '../game/sound.ts';
@@ -78,7 +78,7 @@ function PagesField({ pages, change }: { pages: PageKind[]; change: (p: PageKind
   );
 }
 
-/** Quantos temas quiserem. Mistura vale por todos: marcá-la limpa os outros, e escolher um tema a desmarca. */
+/** Três temas ou mais. Mistura vale por todos: marcá-la limpa os outros, e escolher um tema a desmarca. */
 function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeId[]) => void }) {
   const toggle = (id: ThemeId) =>
     change(tidyThemes(id === 'mistura' ? [] : themes.includes(id) ? themes.filter((t) => t !== id) : [...themes.filter((t) => t !== 'mistura'), id]));
@@ -91,6 +91,7 @@ function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeI
   return (
     <fieldset className="themes">
       <legend>Temas</legend>
+      <small>A Mistura, ou {THEMES_MIN} temas ou mais</small>
       {option(THEMES[0], true)}
       {THEME_GROUPS.map((g) => (
         <div key={g.id} role="group" aria-label={g.name}>
@@ -210,6 +211,7 @@ export function Setup() {
     sound.press();
     send({ t: 'options', themes, pages, level, scenery, allowHints, ...next });
   };
+  const missing = themesMissing(themes);
   if (!isHost) {
     const names = themes.map((id) => THEMES.find((t) => t.id === id)!);
     return (
@@ -227,8 +229,8 @@ export function Setup() {
       <SceneryField scenery={scenery} change={(next) => pick({ scenery: next })} />
       <PagesField pages={pages} change={(next) => pick({ pages: next })} />
       {error && <p className="err" role="alert">{error}</p>}
-      <button className="btn primary big" disabled={dealing} onClick={() => send({ t: 'start' })}>
-        {dealing ? 'Montando a grade…' : again ? 'Jogar de novo' : 'Começar'}
+      <button className="btn primary big" disabled={dealing || missing > 0} onClick={() => send({ t: 'start' })}>
+        {dealing ? 'Montando a grade…' : missing === 1 ? 'Falta 1 tema' : missing ? `Faltam ${missing} temas` : again ? 'Jogar de novo' : 'Começar'}
       </button>
     </div>
   );

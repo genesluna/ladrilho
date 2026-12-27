@@ -13,6 +13,8 @@ import {
   PAGES_MAX,
   plain,
   SCENERIES,
+  themesMissing,
+  THEMES_MIN,
   tidyThemes,
   wordCells,
   type ChatMsg,
@@ -251,8 +253,9 @@ export class Room {
         if (typeof msg.allowHints === 'boolean') this.allowHints = msg.allowHints;
         return this.tellOptions();
       case 'start':
-        if (id === this.host && this.phase !== 'playing') void this.start();
-        return;
+        if (id !== this.host || this.phase === 'playing') return;
+        if (themesMissing(this.themes)) return this.send(id, { t: 'error', code: 'deal', text: `Escolha ao menos ${THEMES_MIN} temas, ou a Mistura.` });
+        return void this.start();
       case 'lobby':
         if (id !== this.host || this.phase === 'lobby' || this.dealing) return;
         this.closeVote();

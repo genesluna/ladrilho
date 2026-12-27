@@ -296,7 +296,7 @@ export function apply(msg: ServerMsg) {
     case 'host':
       return set({ host: msg.id });
     case 'options':
-      return set({ themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery, draw: msg.draw, allowHints: msg.allowHints });
+      return set({ error: null, themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery, draw: msg.draw, allowHints: msg.allowHints });
     case 'dealing':
       return set({ dealing: msg.on });
     case 'game': {
