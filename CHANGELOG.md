@@ -1,5 +1,42 @@
 # Changelog
 
+## [0.4.0](https://github.com/genesluna/ladrilho/compare/v0.3.0...v0.4.0) (2026-12-27)
+
+
+### Novidades
+
+* deixa a mesa votar para ver a resposta de uma palavra e opinar sobre as dicas ([#98](https://github.com/genesluna/ladrilho/issues/98)) ([9836998](https://github.com/genesluna/ladrilho/commit/98369987a86bc59432809e263ab0a8799a54a0f9))
+* marca a categoria inteira de temas com um toque ([#76](https://github.com/genesluna/ladrilho/issues/76)) ([a56c44a](https://github.com/genesluna/ladrilho/commit/a56c44a3006122b5fd1b8389622e3d2c6b95e25a))
+* traz 50 palavras curtas novas para Artes, com 101 dicas ([#75](https://github.com/genesluna/ladrilho/issues/75)) ([77bd4fa](https://github.com/genesluna/ladrilho/commit/77bd4fa939210b0c93c15e9f4d0ecb5f65e3e817))
+* traz 50 palavras curtas novas para Brasil, com 100 dicas ([#84](https://github.com/genesluna/ladrilho/issues/84)) ([973fe49](https://github.com/genesluna/ladrilho/commit/973fe495902410c68269fc0a113fcff531696337))
+* traz 50 palavras curtas novas para Ciência, com 102 dicas ([#79](https://github.com/genesluna/ladrilho/issues/79)) ([9f5a0fe](https://github.com/genesluna/ladrilho/commit/9f5a0febad6e86a20fbf41f27e61c890c58027ea))
+* traz 50 palavras curtas novas para Cinema, com 100 dicas ([#86](https://github.com/genesluna/ladrilho/issues/86)) ([a1f4db4](https://github.com/genesluna/ladrilho/commit/a1f4db4524d257716f3e81e9be13bb80e7e99acb))
+* traz 50 palavras curtas novas para Código, com 100 dicas ([#92](https://github.com/genesluna/ladrilho/issues/92)) ([20c60aa](https://github.com/genesluna/ladrilho/commit/20c60aa914a84f7e6feb45c97f9e60e04e27da9e))
+* traz 50 palavras curtas novas para Cozinha, com 101 dicas ([#73](https://github.com/genesluna/ladrilho/issues/73)) ([11c7cf1](https://github.com/genesluna/ladrilho/commit/11c7cf1662038d4aa75f4202aacd09ace1505907))
+* traz 50 palavras curtas novas para Design, com 100 dicas ([#90](https://github.com/genesluna/ladrilho/issues/90)) ([c197bee](https://github.com/genesluna/ladrilho/commit/c197beeaba9ab01efbae391a97a5aeb7df76a23b))
+* traz 50 palavras curtas novas para Esportes, com 100 dicas ([#82](https://github.com/genesluna/ladrilho/issues/82)) ([de40c4b](https://github.com/genesluna/ladrilho/commit/de40c4bc1883814882e3659ded9d95e8ea64a50d))
+* traz 50 palavras curtas novas para Filosofia, com 100 dicas ([#85](https://github.com/genesluna/ladrilho/issues/85)) ([ce85bfc](https://github.com/genesluna/ladrilho/commit/ce85bfcebbdc6e7fa8342131779f74013c7a0068))
+* traz 50 palavras curtas novas para Geografia, com 100 dicas ([#88](https://github.com/genesluna/ladrilho/issues/88)) ([05868f9](https://github.com/genesluna/ladrilho/commit/05868f94a8e4b89a133f54aeb7a5e2691b67434f))
+* traz 50 palavras curtas novas para História do Brasil, com 104 dicas ([#77](https://github.com/genesluna/ladrilho/issues/77)) ([ddc928b](https://github.com/genesluna/ladrilho/commit/ddc928b344716c3bb6b794a5378f8e084e405fd9))
+* traz 50 palavras curtas novas para História Geral, com 100 dicas ([#83](https://github.com/genesluna/ladrilho/issues/83)) ([a630a48](https://github.com/genesluna/ladrilho/commit/a630a48cd9ed55621058a76eaeabc03c261d2ac6))
+* traz 50 palavras curtas novas para Léxico, com 102 dicas ([#80](https://github.com/genesluna/ladrilho/issues/80)) ([2b489f9](https://github.com/genesluna/ladrilho/commit/2b489f9b7a5b1252d63a0a38f3e25010aed9ec34))
+* traz 50 palavras curtas novas para Literatura, com 100 dicas ([#89](https://github.com/genesluna/ladrilho/issues/89)) ([d18a7c9](https://github.com/genesluna/ladrilho/commit/d18a7c938e6f88992ee9d69889d75cbca4d983e8))
+* traz 50 palavras curtas novas para Música, com 100 dicas ([#91](https://github.com/genesluna/ladrilho/issues/91)) ([6fdde32](https://github.com/genesluna/ladrilho/commit/6fdde32f01b60731587b3fc80b69c5ec50291f23))
+* traz 50 palavras curtas novas para Natureza, com 103 dicas ([#78](https://github.com/genesluna/ladrilho/issues/78)) ([706c1e5](https://github.com/genesluna/ladrilho/commit/706c1e5517604bf05981e56924370f0840e6cf90))
+* traz 50 palavras curtas novas para Projetos, com 100 dicas ([#87](https://github.com/genesluna/ladrilho/issues/87)) ([62f7b85](https://github.com/genesluna/ladrilho/commit/62f7b85b070eca388d09f96e88c3654856539b12))
+* traz 50 palavras curtas novas para Qualidade, com 100 dicas ([#81](https://github.com/genesluna/ladrilho/issues/81)) ([b113be2](https://github.com/genesluna/ladrilho/commit/b113be20048b0591566c3787fa8ca5a0d7993075))
+
+
+### Correções
+
+* deixa jogar mesmo com os dados do site bloqueados no navegador ([#93](https://github.com/genesluna/ladrilho/issues/93)) ([ce3ef32](https://github.com/genesluna/ladrilho/commit/ce3ef3287c2face06b91b4365b89ec14cc2b447b))
+* descreve Léxico como ele é e leva mais oito dicas para o tema certo ([b429ed4](https://github.com/genesluna/ladrilho/commit/b429ed4af21449770357fdf1ee0ead85892fded6))
+* diz o que Léxico tem e leva mais oito dicas para o tema certo ([#96](https://github.com/genesluna/ladrilho/issues/96)) ([b429ed4](https://github.com/genesluna/ladrilho/commit/b429ed4af21449770357fdf1ee0ead85892fded6))
+* faz a palavra descansar só para quem já a viu ([#74](https://github.com/genesluna/ladrilho/issues/74)) ([7e4c000](https://github.com/genesluna/ladrilho/commit/7e4c0008b7324883d52856e8bbb7711ca059cf2c))
+* leva cada dica para o tema que ela lembra ([#94](https://github.com/genesluna/ladrilho/issues/94)) ([ae67f9f](https://github.com/genesluna/ladrilho/commit/ae67f9f2d039ace611f4be21d2c44a318645b634))
+* mostra a descrição dos temas marcados e não dá lugar a quem já está saindo ([#97](https://github.com/genesluna/ladrilho/issues/97)) ([6807e66](https://github.com/genesluna/ladrilho/commit/6807e66833c830ae717ca9c0c24554ab316ffa26))
+* só conta como vista a página que chegou a ser enviada ([#95](https://github.com/genesluna/ladrilho/issues/95)) ([0521ed1](https://github.com/genesluna/ladrilho/commit/0521ed1ca3cbadc06b0a231bf569365ac82d61e9))
+
 ## [0.3.0](https://github.com/genesluna/ladrilho/compare/v0.2.1...v0.3.0) (2026-12-27)
 
 
