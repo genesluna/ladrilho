@@ -644,13 +644,13 @@ Placa|A (?) tectônica anda centímetros por ano|2
 Tremor|A terra o sente antes da mesa|2
 Sismo|Terremoto, para o jornal português|2
 Terremoto|Treino obrigatório nas escolas japonesas|1
-Richter|Americano da escala de terremotos|1
+Richter|Cada ponto dele treme dez vezes mais|3
 Epicentro|Alfinete no mapa do sismólogo|2
 Pangeia|Continente único antes da separação|2
 Gondwana|Sul da Pangeia|3
 Laurásia|Norte da Pangeia|3
 Manto|Fica entre a crosta e o núcleo|2
-Crosta|Casca do planeta|1
+Crosta|Fina, flutua sobre o manto|2
 Solo|Chão do agrônomo|2
 Húmus|Matéria escura que engorda a terra|2
 Terra roxa|Solo vermelho que italiano batizou|2
@@ -863,7 +863,7 @@ Mapuche|Povo que resistiu a incas e espanhóis|3
 Maia|Povo de Chichén Itzá|2
 Asteca|Povo de Tenochtitlán|2
 Inca|Povo de Machu Picchu|1
-Taíno|Povo que recebeu Colombo|3
+Taíno|Deu ao mundo a palavra furacão|3
 Catalão|Língua de Gaudí e de Messi menino|2
 Galego|Quase português, com x em tudo|2
 Farsi|Língua de Teerã|2
@@ -900,7 +900,7 @@ Bandeira|Pico do Caparaó|2
 Marumbi|Pico paranaense de montanhistas|3
 Espinhaço|Serra que corre de Minas à Bahia|3
 Cipó|Serra mineira de cachoeiras|3
-Capivara|Serra piauiense das pinturas|2
+Capivara|Serra em São Raimundo Nonato|3
 Ibiapaba|Serra cearense de clima ameno|3
 Ubajara|Gruta e bondinho no Ceará|3
 Bodoquena|Serra vizinha de Bonito|3

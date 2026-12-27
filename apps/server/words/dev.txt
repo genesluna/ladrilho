@@ -102,7 +102,7 @@ JSON|Odeia vírgula sobrando no fim (sigla)|3
 YAML|Um espaço a mais derruba o cluster (sigla)|3
 TOML|Formato do Tom que o Cargo adotou (sigla)|3
 CSV|Vive de vírgulas, até o texto ter uma (sigla)|3
-SVG|Imagem que cresce sem serrilhar (sigla)|3
+SVG|Desenho que o editor de texto abre (sigla)|3
 Markdown|Transforma asterisco em negrito|3
 Latex|Diagrama a tese com cara de borracha|3
 APL|Linguagem que pedia teclado próprio (sigla)|3
@@ -479,7 +479,7 @@ Enter|Tecla de quem tem certeza|1
 Escape|Tecla de quem fugiu do modo de inserção|2
 Tecla|Leva a culpa pelo erro de digitação|1
 Teclado|O (?) mecânico acorda a casa inteira|1
-Mouse|Rato que Engelbart apresentou em 1968|1
+Mouse|O primeiro era de madeira|2
 Mouse|Tinha uma bolinha que juntava sujeira|1
 Rato|O que os portugueses arrastam na mesa|1
 Driver|Motorista da impressora|2
@@ -741,7 +741,7 @@ Carregar|Encher o caminhão ou esperar a página|1
 Acessar|Entrar no sistema com crachá digital|1
 Baixar|Trazer o filme antes da viagem de avião|1
 Subir|Pôr no ar, ou pegar o elevador|1
-Nuvem|Computador dos outros|1
+Nuvem|Chove fatura no fim do mês|2
 Cloud|Céu alugado por hora, em inglês|2
 AWS|Nuvem da livraria (sigla)|3
 Azure|Nuvem azul de Redmond|3

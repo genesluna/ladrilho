@@ -1,6 +1,6 @@
 # Brasil: do barroco ao simbolismo
 Gregório|Matos, o Boca do Inferno|2
-Vieira|Padre que pregou aos peixes|2
+Vieira|Fernando Pessoa o coroou imperador da língua|3
 Sermão|Vieira fez um aos peixes|1
 Boca|Do Inferno, apelido de Gregório de Matos|2
 Marília|Musa de Dirceu|2
@@ -52,7 +52,7 @@ Romantismo|Escola do amor fatal e da tosse|1
 Realismo|Brás Cubas o inaugurou depois de morto|1
 Naturalismo|Escola em que o meio explica tudo|2
 Escarro|Sucede o beijo em Augusto dos Anjos|2
-Eu|Único livro de Augusto dos Anjos|2
+Eu|Pronome do narrador-personagem|2
 Bertoleza|Quitandeira traída em O Cortiço|3
 Romão|João, dono do cortiço|2
 Jerônimo|Português que o cortiço abrasileirou|3
@@ -144,7 +144,7 @@ Porquinho|Da-índia, primeira namorada de Bandeira|2
 Romanceiro|Cecília contou nele a Inconfidência|2
 Murilo|Mendes da poesia ou Rubião dos contos|2
 Jorge|De Lima ou Amado|1
-José|E agora?, perguntou Drummond|1
+José|A festa acabou, a luz apagou|2
 Raimundo|Rima que não seria solução para Drummond|2
 Quadrilha|João amava Teresa nesta de Drummond|1
 Lili|Não amava ninguém na Quadrilha|2
@@ -266,7 +266,7 @@ Raduan|Nassar de Lavoura Arcaica|3
 Nassar|Trocou os romances pela fazenda|3
 Cólera|Nassar pôs num copo, Gabo no amor|2
 Lavoura|A (?) de Raduan Nassar é arcaica|2
-Caio|Fernando Abreu|2
+Caio|Abreu de Morangos Mofados|2
 Morango|Mofado em Caio Fernando Abreu|2
 Abreu|Casimiro ou Caio Fernando|2
 Noll|João Gilberto de Harmada|3
@@ -756,8 +756,8 @@ Jo|A escritora entre as Mulherzinhas|3
 Baum|Inventou um mágico em Oz|3
 Oz|Fim da estrada de tijolos amarelos|1
 Dorothy|Chegou a Oz de tornado|2
-Totó|Cachorro de Dorothy|1
-Espantalho|Queria um cérebro em Oz|1
+Totó|Mordeu a perna da Bruxa Má|2
+Espantalho|Faz plantão no milharal|1
 Percy|Jackson, filho de Poseidon|2
 Bella|Dividida entre vampiro e lobisomem|2
 # América hispânica e Espanha
@@ -982,7 +982,7 @@ Volume|Livro, ou botão do rádio|1
 Brochura|Livro de capa mole|2
 Tiragem|Quantos saíram da gráfica|1
 Edição|A primeira (?) vale mais no sebo|1
-Prelo|No (?), prestes a sair|2
+Prelo|O livro sai dele com cheiro de tinta|3
 Prensa|Gutenberg adaptou a do vinho|1
 Gutenberg|Imprimiu a Bíblia de 42 linhas|1
 Tipo|Letra de chumbo|2
@@ -1222,7 +1222,7 @@ Eurídice|Perdida porque o marido se virou|2
 Édipo|Decifrou a esfinge e não se decifrou|1
 Esfinge|Devora quem não acerta o enigma|1
 Jocasta|Mãe e esposa na peça de Sófocles|2
-Antígona|Enterrou o irmão contra a lei de Creonte|2
+Antígona|Filha e irmã de Édipo|2
 Creonte|Tio de Antígona, rei de Tebas|3
 Tebas|Cidade grega do rei Édipo|2
 Electra|Irmã de Orestes, à espera de vingança|2
@@ -1238,7 +1238,7 @@ Minotauro|Morador do labirinto|1
 Narciso|Eco definhou de amor por ele|2
 Eco|Ninfa que só repetia|2
 Pégaso|Cavalo com asas|1
-Sátiro|Metade homem, metade bode, todo festa|2
+Sátiro|Pés de cabra, flauta e segundas intenções|2
 Fauno|Teve a tarde musicada por Debussy|2
 Ninfa|Divindade de bosques e fontes|1
 Apolo|Deus da lira e chefe das musas|1
@@ -1251,7 +1251,7 @@ Europa|Princesa levada por um touro|2
 Dafne|Virou loureiro para fugir de Apolo|2
 Psique|Amada de Eros que acendeu a lâmpada|2
 Pandora|Abriu o que não devia|1
-Sísifo|Camus o imaginou feliz, rolando a pedra|1
+Sísifo|Enganou a morte e ganhou uma pedra|3
 Tântalo|Fruta e água fugiam dele|3
 Prometeu|Roubou o fogo e pagou com o fígado|1
 Atlas|Titã que carrega o céu|1
@@ -1307,8 +1307,8 @@ Yorick|Dono do crânio que Hamlet segura|3
 Verona|Cidade de Capuletos e Montecchios|1
 Elsinore|Castelo assombrado de Hamlet|3
 Molière|Passou mal em cena no Doente Imaginário|2
-Tartufo|Falso devoto de Molière|2
-Racine|Autor de Fedra|3
+Tartufo|Molière o pôs a rezar de olho na dona da casa|3
+Racine|Rival de Corneille no palco de Luís XIV|3
 Fedra|Apaixonou-se pelo enteado|3
 Cyrano|Nariz enorme, versos maiores ainda|2
 Roxane|Amada por trás dos versos de Cyrano|3

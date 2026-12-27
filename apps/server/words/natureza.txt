@@ -100,7 +100,7 @@ Boi|Ruminante de carro, de piranha e de bumbá|1
 Vaca|Quatro câmaras no estômago|1
 Cabra|Sobe onde ninguém sobe|1
 Bode|Leva culpa como expiatório|1
-Ovelha|A (?) negra saiu do rebanho de Rita Lee|1
+Ovelha|Contada para chegar o sono|1
 Porco|Transpira pouco, daí a lama|1
 Javali|Invasor bravo, avô do porco|1
 Cavalo|Dorme em pé e come o peão no xadrez|1
@@ -147,7 +147,7 @@ Papagaio|Repete fofoca|1
 Jandaia|Canta na carnaúba de Iracema|3
 Periquito|Verde como o Palmeiras|1
 Beija-flor|Voa de marcha à ré|1
-Sabiá|Canta nas palmeiras de Gonçalves Dias|1
+Sabiá|Ave-símbolo do Brasil, de peito laranja|2
 Bem-te-vi|Dedura todo mundo em três sílabas|1
 João-de-barro|Pedreiro com asas|1
 Pardal|Imigrante europeu de toda praça|1
@@ -548,11 +548,11 @@ Avenca|Samambaia delicada que teme vento|2
 Xaxim|Samambaia que virou vaso e quase sumiu|2
 Cavalinha|Planta mais antiga que os dinossauros|3
 Hera|Sobe em universidade e em parede|2
-Cipó|Transporte do Tarzan|1
+Cipó|Estrada de macaco|1
 Trepadeira|Escala sem corda|1
 Liana|Cipó com nome de moça|2
 Erva|Daninha na horta, mate na cuia|1
-Joio|Separa-se do trigo|1
+Joio|Cresce no trigal sem ser convidado|2
 Dioneia|Fecha a boca quando a mosca pousa|3
 Nepente|Jarra que afoga insetos|3
 Mandrágora|Raiz que grita ao ser arrancada|2
@@ -638,7 +638,7 @@ Areia|Quartzo miúdo na sunga|1
 Argila|Barro do oleiro|1
 Barro|Suja a bota e vira telha|1
 Ardósia|Pedra da lousa e do piso|2
-Xisto|Rocha que se abre em folhas|2
+Xisto|Rocha que dá óleo no Paraná|3
 Quartzito|Pedra de São Tomé das Letras|3
 Pedra-pomes|Rocha que boia e lixa calcanhar|1
 Ágata|Pedra em faixas, xará de Christie|2
@@ -694,7 +694,7 @@ Ilha|Nenhum homem é uma, dizia Donne|1
 Arquipélago|Reunião de ilhas|1
 Istmo|Panamá é um, cortado|2
 Península|Quase ilha, como a Ibérica|1
-Cabo|O (?) da Boa Esperança já foi das Tormentas|1
+Cabo|O (?) Frio fica no litoral fluminense|1
 Baía|Guanabara é uma|1
 Golfo|Mar que entrou na terra|1
 Enseada|Curva do mar em Botafogo|2
@@ -747,7 +747,7 @@ Xingu|Rio do parque indígena|2
 Tapajós|Rio que encontra o Amazonas em Santarém|2
 Madeira|Maior afluente do Amazonas|2
 Araguaia|Rio da ilha do Bananal|2
-Paraná|Rio que move Itaipu|1
+Paraná|Rio que engoliu as Sete Quedas|3
 Tietê|Rio que foge do mar|1
 Nilo|Rio que deu o Egito|1
 Clima|O que se espera, tempo é o que se tem|2
@@ -777,7 +777,7 @@ Bruma|Névoa que também é seca|2
 Nuvem|Algodão no céu ou servidor alheio|1
 Cirro|Nuvem alta em fios|2
 Cúmulo|Nuvem de algodão, ou absurdo|2
-Nimbo|Nuvem escura que manda pegar o guarda-chuva|2
+Nimbo|Nuvem que já vem carregada|2
 Estrato|Nuvem em camada, sem ser de banco|2
 Arco-íris|Tem um pote de ouro no fim|1
 Vento|Levou tudo com Scarlett|1
@@ -786,7 +786,7 @@ Alísio|Vento que trouxe as caravelas|2
 Rajada|Vento de repente|1
 Vendaval|Vento que derruba árvore|1
 Furacão|Tem nome próprio e olho|1
-Tufão|Furacão do Pacífico|1
+Tufão|Assusta o Japão no fim do verão|2
 Ciclone|Gira, assusta Santa Catarina e pode ser bomba|1
 Tornado|Levou Dorothy|1
 Redemoinho|Saci viaja nele|1
@@ -810,7 +810,7 @@ Lua|Cheia para o lobisomem|1
 Estrela|A (?) de Belém guiou três reis|1
 Terra|Planeta com nome do que cobre 30% dele|1
 Ar|Mistura invisível que o vento leva|1
-Água|Mole em pedra dura|1
+Água|Sobra tanto que Terra é nome errado|2
 Fogo|Limpa e renova o cerrado, com medida|2
 Queimada|Fumaça na mata, jogo na escola|1
 Cinza|Restou do fogo e da quarta-feira|1
@@ -857,7 +857,7 @@ Hospedeiro|Quem abriga o parasita sem cobrar diária|1
 Colônia|Formigas, corais ou perfume|2
 Metamorfose|Gregor Samsa e a lagarta conhecem|1
 Instinto|Sabe sem ter aprendido|1
-Bote|Ataque da cobra, barco pequeno|1
+Bote|A cascavel avisa antes dele|1
 Tocaia|Espera da onça e do jagunço|2
 Rastro|Pegada que o caçador segue|1
 Pegada|Marca na lama, ou de carbono|1

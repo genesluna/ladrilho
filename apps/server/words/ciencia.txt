@@ -55,7 +55,7 @@ Rádio|Osso do antebraço que Marie Curie descobriu|2
 Úmero|Osso que vai do ombro ao cotovelo|2
 Costela|Matéria-prima de Eva|1
 Crânio|Hamlet conversou com um|1
-Pele|O maior órgão do corpo|1
+Pele|Troca de roupa sem a gente notar|2
 Íris|Dá cor ao olho e nome a mensageira grega|2
 Retina|Tela onde o olho projeta o mundo|1
 Córnea|Janela transparente do olho|1
@@ -617,7 +617,7 @@ Adição|Operação do mais|1
 Subtração|Operação do menos, ou furto elegante|1
 Produto|Resultado da multiplicação|1
 Divisão|Operação que o zero proíbe|1
-Resto|O que sobra da divisão|1
+Resto|É zero quando a conta é exata|1
 Quociente|Resultado da divisão, o Q do QI|1
 Fração|Pedaço com numerador e denominador|1
 Razão|Divisão entre grandezas, e o oposto da emoção|2
@@ -634,14 +634,14 @@ Icosaedro|Dado de vinte faces do RPG|3
 Polígono|Figura fechada de lados retos|1
 Triângulo|Amoroso, das Bermudas ou isósceles|1
 Quadrado|Lados iguais, ou pessoa careta|1
-Losango|Forma do amarelo na bandeira|1
+Losango|Quadrado que se espreguiçou|2
 Rombo|Losango, ou prejuízo no caixa|2
 Trapezoide|Osso do punho com forma de geometria|3
 Pentágono|Cinco lados, e QG militar americano|1
 Hexágono|Forma preferida da abelha|1
 Octógono|Placa de pare e ringue de MMA|1
 Círculo|Vicioso, ou de área πr²|1
-Raio|Metade do diâmetro|1
+Raio|O trovão chega depois dele|1
 Diâmetro|Duas vezes o raio|1
 Corda|Liga dois pontos da circunferência|2
 Arco|Pedaço da circunferência|1
@@ -769,7 +769,7 @@ Watson|Dupla de Crick ou de Holmes|2
 Crick|Parceiro de Watson na hélice|3
 Franklin|A foto 51 era dela, ou a pipa era dele|2
 Goodall|Batizou chimpanzés em Gombe|3
-Oswaldo|Cruz que enfrentou a Revolta da Vacina|1
+Oswaldo|Cruz do castelo mourisco de Manguinhos|3
 Chagas|Descobriu doença, parasita e vetor|2
 Vital Brazil|Pai do soro contra picada de cobra|2
 Nise|Psiquiatra que trocou choque por pincel|3
