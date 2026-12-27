@@ -1406,7 +1406,6 @@ Item|Some do carrinho na hora de pagar|1
 Motor|Unreal ou Unity, para quem faz jogo|2
 Motor|De busca, dispensa gasolina|1
 Paz|Silêncio no canal de incidentes|2
-Paz|Domingo sem alerta no celular|1
 PDF|Juntar dois exige site duvidoso (sigla)|2
 PDF|Currículo vai assim para não desmontar (sigla)|1
 HP|Enche na poção e some no chefão (sigla)|2
