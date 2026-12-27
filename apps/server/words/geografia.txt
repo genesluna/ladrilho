@@ -1169,3 +1169,104 @@ Japão|Lá, o trem pede desculpas por um minuto|1
 Suíça|Neutra, com canivete no bolso|1
 Praia|Mineiro viaja horas por ela|1
 Areia|Volta da viagem dentro do tênis|1
+Mar|Minas tem tudo, menos ele|1
+Fim|Do mundo, para quem chega a Ushuaia|2
+Uva|Pisada com os pés na Serra Gaúcha|1
+Rum|O Caribe em garrafa|2
+Rei|A Suécia tem um, e a França cortou o dela|2
+Via|Expressa, só na madrugada|1
+Voo|Doze horas de joelho espremido até Paris|1
+Ar|Em São Paulo, dá para ver|2
+Taj|(?) Mahal, túmulo feito por amor|1
+Mala|Na volta, nunca fecha como na ida|1
+Fila|Passatempo inglês, por ordem de chegada|2
+Visto|O consulado dá, depois de muita pergunta|1
+Bairro|Em São Paulo, a Liberdade é um|1
+Mirante|Sobe-se até ele para ver de onde se veio|1
+Ponte|Em Veneza, a dos Suspiros dava na cadeia|2
+Cerca|O boi acha o pasto melhor do outro lado dela|1
+Aduana|Quer saber o que você trouxe na mala|2
+Feira|Acorda a rua às cinco da manhã|1
+Banho|De mar, pede sol; de chuva, toalha|1
+Trovão|Assusta o cachorro depois do clarão|1
+Rede|Duas árvores, uma sombra e ela|1
+Onça|Na hora de ela beber água, a coisa é séria|1
+Leão|Cochila enquanto as fêmeas caçam|2
+Zebra|No safári, parece código de barras|1
+Arara|Voa em casal e grita a viagem inteira|1
+Jacaré|Parece tronco boiando, até piscar|1
+Pinguim|Erra a corrente e aparece na praia do Rio|2
+Morsa|Foca de bigode e dentes de elefante|2
+Rena|Na Lapônia, é transporte e também jantar|2
+Canguru|Salta pela Austrália sem dar marcha a ré|1
+Cobra|Não há na Irlanda, e São Patrício leva a fama|2
+Peixe|Cru em Tóquio, moqueca em Vitória|1
+Piranha|Motivo para não pôr o pé na água do Pantanal|1
+Diamante|Vai da mina africana ao dedo da noiva|1
+Sushi|Em Tóquio, come-se com a mão, sem culpa|2
+Queijo|Serro e Canastra disputam o melhor|2
+Tango|Montevidéu jura que também é pai dele|2
+Samba|Nasceu na Bahia ou no Rio, conforme quem conta|1
+Frevo|Olinda inteira no passo, ladeira abaixo|2
+Quimono|Em Quioto, aluga-se por um dia para a foto|2
+Kilt|Mostra o joelho do escocês|2
+Poncho|Cobertor andino com buraco para a cabeça|1
+Chinelo|Sapato social da praia|1
+Barraca|Hotel de lona|1
+Bússola|Aposentada pelo celular, até acabar a bateria|1
+Idioma|A Suíça não se contenta com um: tem quatro|2
+Sotaque|Entrega de onde você é na primeira frase|1
+Navio|Sobe e desce o Panamá por escada de água|2
+Avião|Faz do oceano uma noite mal dormida|1
+Trem|Em Tóquio, tem funcionário para empurrar gente|2
+Ônibus|Na janela dele, o interior passa devagar|1
+Moto|Em Hanói, leva a família inteira|2
+Carro|Em Veneza, não adianta ter|1
+Ciclovia|Faixa vermelha que o pedestre invade|1
+Asfalto|Chega à cidadezinha em ano de eleição|1
+Esquina|Brasília tem fama de não ter|2
+Semáforo|Palco do malabarista|1
+Pedágio|Pausa paga da viagem|1
+Posto|Parada de banheiro e pão de queijo na estrada|1
+Prédio|Em Dubai, faz cócegas nas nuvens|1
+Janela|Poltrona de quem quer ver a paisagem|1
+Relógio|Londres tem um famoso, com nome de sino|2
+Museu|Em dia de chuva, o turista lembra dele|1
+Castelo|Na Escócia, vem com fantasma|1
+Palácio|Versalhes, com mais espelho que banheiro|2
+Convento|Em Portugal, fazia doce com gema de ovo|2
+Horta|Cheiro-verde a dois passos da cozinha|1
+Pomar|Onde a sobremesa ainda está no pé|1
+Pasto|Derrubou mais Amazônia que qualquer serraria|2
+Palmeira|Dá coco ou açaí, conforme a região|1
+Pinheiro|No Paraná, dá pinhão; na sala, pisca|1
+Bambu|Café da manhã, almoço e jantar do panda|1
+Flor|De cerejeira, faz o Japão parar|2
+Raiz|No mangue, fica de fora da lama|2
+Semente|O vento leva, a chuva acorda|1
+Safra|Alegria na lavoura, fila de caminhão no porto|2
+Milho|No México, vira tortilha; no Nordeste, cuscuz|1
+Cacau|A Bahia planta, a Suíça embrulha|1
+Banana|Carmen Miranda a exportou na cabeça|1
+Pimenta|Na Bahia, "quente" quer dizer que tem|1
+Sombra|Em Cuiabá, a vaga boa é a que tem|1
+Lama|Veste o turista no Mar Morto|2
+Poça|Criança pula dentro, adulto pula por cima|1
+Balde|Com pazinha, faz castelo na areia|1
+Bica|Na trilha, mata a sede sem cobrar|2
+Pouso|Merece palmas de quem tem medo de avião|1
+Bagagem|Vai para Lisboa quando você vai para Roma|2
+Fiscal|Procura queijo na mala de quem desembarca|2
+Turista|Paga para ver o que o morador nem olha mais|1
+Gaúcho|Leva a garrafa térmica até para a praia|1
+Pescador|O peixe dele cresce a cada vez que conta|1
+Quatro|Estações do ano, menos em Belém|1
+Janeiro|Completa o nome do Rio e lota as praias|1
+Siesta|Fecha o comércio espanhol depois do almoço|2
+Azeite|Portugal afoga o bacalhau nele|1
+Trenó|Táxi puxado por cachorros|1
+Esqui|O brasileiro aluga em Bariloche e cai dele|1
+Prancha|Vai no teto do carro e volta com areia|1
+Remo|Cansa o braço de quem alugou o caiaque|1
+Iate|Em Mônaco, fica parado para ser visto|2
+Lancha|Passa rápido e balança o barco dos outros|1
