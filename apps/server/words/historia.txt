@@ -1223,22 +1223,18 @@ Pá|Cavou a trincheira e também serviu de arma|2
 Pá|O arqueólogo a troca pelo pincel no fim|2
 Ré|Joana d'Arc, diante do bispo Cauchon|2
 Ré|Napoleão engatou depois de Moscou|2
+Vê|Galileu olha Júpiter e (?) quatro luas|2
+Vê|Chega, (?) e vence, à moda de César|1
 Asa|Os Wright a torciam para fazer curva|3
 Asa|Mercúrio a usava no pé|2
-Mil|Helena lançou (?) navios ao mar, diz o verso|2
-Mil|Garibaldi tomou a Sicília com (?) homens|2
 Oca|Assim era a barriga do cavalo de Troia|1
 Oca|A Terra era assim, para Halley|3
-Verde|Robin Hood o vestia para sumir no mato|1
-Verde|Terra (?), propaganda de Érico sobre o gelo|2
 Globo|Chaplin dançou com um, de bigodinho|2
 Globo|Behaim fez um sem a América em 1492|3
 Hora|Cada cidade tinha a sua, antes do trem|2
 Hora|A romana esticava no verão|3
 Voz|Demóstenes treinou a sua com pedras na boca|2
 Voz|Edison a prendeu num cilindro em 1877|2
-Duelo|Proibido por lei e marcado para o amanhecer|2
-Duelo|Galois passou a noite escrevendo antes do seu|3
 Céu|Cometa nele tirava o sono do rei|1
 Céu|O imperador chinês era filho dele|2
 Dois|Reis de Esparta ao mesmo tempo|2
@@ -1251,16 +1247,12 @@ Noiva|De branco, moda que a rainha Vitória firmou|2
 Noiva|Catarina de Aragão foi, de dois irmãos|3
 Fim|O (?) do começo, disse Churchill em 1942|3
 Fim|Fukuyama decretou o da História em 1989|2
-Vaca|Levou a culpa pelo incêndio de Chicago|3
-Vaca|Sua gordura no cartucho revoltou os sipaios|3
 Pi|Arquimedes o cercou com 96 lados|3
 Pi|Indiana quase o mudou por lei em 1897|2
 Ano|Quatro imperadores num só, depois de Nero|3
 Ano|Não houve o zero no nosso calendário|2
 OK|Nasceu de piada num jornal de Boston em 1839|2
 OK|Van Buren o levou à campanha de 1840|3
-LSD|A CIA o pôs no copo de quem não sabia (sigla)|2
-LSD|Coloria demais o verão de 1967 (sigla)|2
 Visto|Todo mundo em Casablanca esperava um|2
 Visto|Sugihara deu milhares, contra a ordem|3
 VI|George (?), o rei gago do cinema|2
@@ -1275,8 +1267,6 @@ Cera|Tussaud fez nela cabeças de guilhotinados|2
 Cera|Caderno de aluno romano, alisava e repetia|2
 Era|Um monge errou a conta e datou a nossa|3
 Era|A vitoriana tinha espartilho e fumaça|2
-Sul|Polo onde Scott achou a bandeira de Amundsen|2
-Sul|Metade do Vietnã que sumiu em 1975|2
 Casa|Branca, os ingleses a queimaram em 1814|2
 Casa|Dividida, não fica em pé, disse Lincoln|2
 JFK|Prometeu a Lua antes de 1970 (sigla)|1
@@ -1305,3 +1295,13 @@ Ar|Berlim cercada comia o que vinha pelo (?)|2
 Ar|Montgolfier o esquentou para subir|2
 Eu|O Estado sou (?), teria dito Luís XIV|1
 Eu|César contou a guerra da Gália sem usar (?)|3
+Chuva|Encheu de lama o campo de Waterloo|2
+Chuva|De papel picado, recebia herói em Nova York|1
+Areia|Escondeu o corpo da Esfinge por séculos|1
+Areia|Caía no vidro e media o turno do marujo|2
+Cal|Apagou os santos da parede na Reforma|3
+Cal|Com arroz grudento, colou a Muralha da China|3
+Morte|Cromwell foi enforcado depois dela|3
+Morte|Mark Twain chamou a notícia dela de exagero|2
+Água|Da bomba da Broad Street, espalhou cólera|3
+Água|O castelo sitiado se rendia sem ela|1
