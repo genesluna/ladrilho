@@ -1135,7 +1135,7 @@ Raiz|Estilo do churrasco só com sal grosso|1
 Raiz|A que o Pernalonga rói é laranja|1
 Olho|Maior que a barriga, no bufê|1
 Olho|Ovo frito encara você com um amarelo|1
-Bico|Grão-de-(?): homus antes da pasta|1
+Bico|Do pão, disputado na mesa|1
 Bico|Chaleira assobia por ele|1
 Teto|Panqueca lançada alto demais gruda nele|1
 Teto|Ventilador dele faz o guardanapo fugir|1
@@ -1159,8 +1159,8 @@ Banho|De gelo, para o cozimento do brócolis|2
 Banho|O ovo pochê toma um, sem casca|2
 Barra|De cereal, finge que é lanche|1
 Barra|Dez quadradinhos que eram para a semana|1
-Natal|Chester só trabalha nele|1
-Natal|O peru não torce por ele|1
+Natal|Quando a uva-passa invade o arroz|1
+Natal|Panetone estreia em outubro por causa dele|1
 Lasca|De parmesão, coroa a rúcula|1
 Lasca|Ralador tira uma do dedo distraído|1
 Fatia|A última sobra por educação|1
@@ -1187,7 +1187,7 @@ Gole|O primeiro queima a língua|1
 Gole|Um só, e o espresso acaba|1
 Choro|Cebola provoca sem ofender|1
 Choro|Dose extra que o garçom derrama|2
-Tio|Pergunta se é pavê ou pacumê|1
+Tio|Da pamonha, passa de carro e alto-falante|1
 Tio|Do cachorro-quente na porta da escola|1
 Avião|Colher que pousa na boca do bebê|1
 Avião|Tira o gosto da comida a dez mil metros|2
