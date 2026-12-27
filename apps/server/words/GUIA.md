@@ -83,6 +83,9 @@ o que você quer. O roteiro completo, com o que dizer a cada leitor, está na sk
    ideia de outra dica dita com outras palavras.
 5. **Respeito:** está livre de ofensa e de estereótipo de grupo, povo, idade, gênero ou corpo?
 
+**A segunda dica disputa com a primeira.** A mesa vê antes a que ainda não saiu, e uma dica nova mais fraca toma o lugar da
+boa por uma rodada. Se ela só ficar aceitável ao lado da que já existe, não entra.
+
 O primeiro filtro dá sempre o mesmo resultado. O resto depende de leitura: reduz o erro, mas não o elimina.
 
 ### A régua da releitura

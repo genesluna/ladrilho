@@ -89,8 +89,8 @@ Copie as respostas para a pasta do lote sem mudar nada. Se ele abriu outro arqui
 
 Esta é sua, e não de um subagente. Leia `finalistas.txt` ao lado de umas quarenta dicas que o tema já tem e da
 [régua do guia](../../../apps/server/words/GUIA.md#a-régua-da-releitura). Corte o que ficaria abaixo delas na mesma grade, o fato em
-que você não poria a mão no fogo e a que repete a cena de outra do lote. Grave `número|motivo`, um por linha, em `cortes.txt`.
-Se nada cair, grave o arquivo vazio e diga isso no PR.
+que você não poria a mão no fogo, a que repete a cena de outra do lote e a segunda dica mais fraca que a primeira. Grave
+`número|motivo`, um por linha, em `cortes.txt`. Se nada cair, grave o arquivo vazio e diga isso no PR.
 
 ## 4. Incluir
 
