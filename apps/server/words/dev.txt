@@ -1340,3 +1340,12 @@ Vez|Desligue e ligue, só mais uma (?)|1
 Lixo|Coletado sem caminhão, em Java|2
 Sono|Autor de metade dos bugs da madrugada|1
 Avô|Diretório ../.., na família|3
+Fundo|(?) de tela: o filho, o gato ou a praia|1
+Noite|Quando o código flui e o sono some|1
+Peixe|O Babel traduz dentro do ouvido|3
+Vício|Só mais uma partida, às duas da manhã|1
+Nick|Nome de guerra no bate-papo|1
+Teclar|Conversar, no bate-papo dos anos 90|1
+Moto|Tron deixa um rastro de luz com a dele|3
+Pressa|Mãe da gambiarra|1
+Herege|Quem indenta com três espaços|3

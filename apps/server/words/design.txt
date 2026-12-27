@@ -1130,9 +1130,12 @@ Bota|A Chelsea tem elástico do lado|3
 Lona|Vira mochila depois do caminhão, na Freitag|3
 Coca|Garrafa que se reconhece até no escuro|2
 Boca|Virou sofá vermelho com Dalí|2
-Luz|A dourada dura pouco, e o fotógrafo corre|2
 Copo|Americano no nome, paulista de berço|2
 Balde|Cor sólida em um clique, no Paint|1
 Nuvem|Balão de pensamento nos quadrinhos|2
 Vela|Decora, perfuma e fica sem acender|1
-Leque|Abano que os japoneses ensinaram a dobrar|2
+Chapéu|Panamá que nasceu no Equador|2
+Óculos|Redondos, lembram John Lennon|1
+Pijama|Uniforme de quem trabalha em casa|1
+Tatuagem|Desenho que não aceita desfazer|1
+Cabelo|Cortou, pintou, ninguém reparou|1

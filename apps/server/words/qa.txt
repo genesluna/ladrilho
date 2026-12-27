@@ -1135,3 +1135,22 @@ Pneu|O mecânico mede o sulco; o dono, só chuta|1
 Faca|Tomate maduro é o teste dela|1
 Ímã|Se grudar, não é ouro|2
 Café|O provador suga, faz barulho e cospe|2
+Só|O bug aparece (?) quando o cliente olha|1
+Eu|Quem quebrou? Nunca fui (?)|1
+Cabo|Solto, explica metade dos chamados|1
+Lenda|Urbana, ninguém consegue reproduzir|2
+Limbo|Onde vai parar o bug sem prioridade|2
+Marte|Sonda se perdeu lá por confundir unidades|2
+Poço|A pedra jogada mede a fundura dele|2
+Rabo|Fica de fora quando o gato se esconde mal|1
+Telha|Quebrada, só avisa quando chove|1
+Banho|O dedinho testa antes|1
+Sapato|Dá uma volta na loja antes da compra|1
+Melancia|Toc-toc na casca diz se está boa|1
+Autor|O último a ver o próprio erro|2
+Leitor|Acha a vírgula que o revisor perdeu|2
+Olfato|Detector de leite azedo|1
+Dupla|Quatro olhos diante do mesmo código|2
+Bolha|No meio do nível, diz que está reto|2
+Tomate|Aperta-se na feira, para desgosto do feirante|1
+Pipoca|Os piruás são o que falhou|2

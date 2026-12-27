@@ -1155,8 +1155,18 @@ Batata|Quente, passa de mão em mão no projeto|1
 Corda|No pescoço, às vésperas do prazo|1
 Pé|No chão, corta a projeção pela metade|2
 Boca|Livre, atrai mais que a palestra|1
-Faca|Entre os dentes, é o vendedor no dia 30|2
 Bode|Entra na sala só para sair depois|2
 Galo|Acorda antes do CEO das cinco da manhã|1
 Chuva|De ideias, e ninguém traz o rodo|1
 Gelo|Quebra-se com dinâmica de grupo|1
+Eu|Quem fica até tarde hoje? Adivinhe|1
+RH|Marca a conversa para sexta às cinco (sigla)|1
+Pão|De queijo, salva a reunião das nove|1
+Mar|De rosas, na conversa com o investidor|2
+Sino|Toca no escritório a cada venda fechada|1
+Zona|De conforto, inimiga do palestrante|1
+Noite|Virada na véspera da entrega|1
+Sábado|Vira dia útil na semana da entrega|1
+Pires|Mendigo de verba anda com um na mão|2
+Molho|Fica de (?) a proposta sem resposta|2
+Vassoura|Atrás da porta, despacha a visita e a reunião|2
