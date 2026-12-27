@@ -1,4 +1,5 @@
 import type { ClientMsg, ServerMsg } from '@ladrilho/shared';
+import { person } from './person.ts';
 import { dropSeat, keepSeat, seatHere, type Seat } from './seat.ts';
 import { apply, get, set, stopReveal } from './store.ts';
 
@@ -55,7 +56,7 @@ function open(code?: string, token?: string) {
   old?.close();
   if (get().conn !== 'lost') set({ conn: 'connecting' });
 
-  ws.onopen = () => send({ t: 'join', code, token, ...identity });
+  ws.onopen = () => send({ t: 'join', code, token, person: person(), ...identity });
   ws.onmessage = (e) => {
     const msg = JSON.parse(e.data) as ServerMsg;
     if (msg.t === 'signal') return onSignal(msg.from, msg.data);

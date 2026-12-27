@@ -82,12 +82,15 @@ export interface MatchRecord {
 }
 
 /** O que a sala precisa do mundo lá fora. */
+/** Uma palavra que foi à mesa, com a dica que a trouxe. */
+export type Used = { grid: string; clue: string };
+
 export interface RoomDeps {
   send: (playerId: string, msg: ServerMsg) => void;
   /** Sorteia as candidatas de uma partida. */
   deal: (themes: ThemeId[], level: Level) => Promise<Deal>;
   /** Palavras e dicas que foram à mesa, para demorarem a voltar. */
-  onDealt?: (used: { grid: string; clue: string }[]) => void;
+  onDealt?: (used: Used[]) => void;
   onFinished?: (match: MatchRecord) => void;
   now?: () => number;
   rnd?: () => number;
@@ -200,6 +203,11 @@ export class Room {
       this.host = next.id;
       this.all({ t: 'host', id: next.id });
     }
+  }
+
+  /** O que está à vista nas páginas já abertas. Tem as respostas: não sai do servidor. */
+  get shown(): Used[] {
+    return used(this.game?.puzzle.words ?? []);
   }
 
   /** Para quem recebeu o convite saber de quem é a mesa. */
@@ -370,7 +378,7 @@ export class Room {
       }
     const { hints, grids } = PAGES[round.pages[page]];
     if (this.allowHints) this.game!.hints += hints * grids;
-    this.deps.onDealt?.(fresh.map(({ grid, clue }) => ({ grid, clue })));
+    this.deps.onDealt?.(used(fresh));
   }
 
   /** A página fechou: abre a próxima ou, se era a última, termina a partida. */
@@ -615,4 +623,8 @@ function clean(raw: unknown, max: number): string {
   if (typeof raw !== 'string') return '';
   // eslint-disable-next-line no-control-regex
   return [...raw.replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim()].slice(0, max).join('');
+}
+
+function used(words: Used[]): Used[] {
+  return words.map(({ grid, clue }) => ({ grid, clue }));
 }

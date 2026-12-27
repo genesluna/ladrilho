@@ -62,6 +62,13 @@ const MIGRATIONS = [
    create index words_grid on words (grid);
    alter table words add column clue_used_at timestamptz;
    update words set clue_used_at = last_used_at;`,
+  `create table if not exists seen_clues (
+     person text not null,
+     grid text not null,
+     clue text not null,
+     seen_at timestamptz not null default now(),
+     primary key (person, grid, clue)
+   );`,
 ];
 
 export async function migrate(db: Db) {

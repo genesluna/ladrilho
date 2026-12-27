@@ -9,11 +9,14 @@ import { Room } from './room.ts';
 const GRACE = { lobby: 25_000, playing: 5 * 60_000, finished: 60_000 };
 const EMPTY_ROOM_TTL = 10 * 60_000;
 const CODE_LETTERS = 'ABCDEFGHJKLMNPQRSTUVXZ';
+const PERSON = /^[\w-]{16,64}$/;
 
 interface Seat {
   room: Room;
   id: string;
   token: string;
+  /** Código do navegador, para saber o que a pessoa já viu. Não vai para os outros nem para o log. */
+  person: string;
   socket: WebSocket | null;
   timer?: NodeJS.Timeout;
 }
@@ -38,11 +41,17 @@ export class RoomsService {
       if (room.full) return deliver(socket, { t: 'error', code: 'full', text: 'Essa mesa já está completa.' });
     } else room = this.open();
 
-    const seat: Seat = { room, id: randomBytes(6).toString('hex'), token: randomBytes(18).toString('base64url'), socket };
+    const seat: Seat = {
+      room, id: randomBytes(6).toString('hex'), token: randomBytes(18).toString('base64url'), socket,
+      // Sem código, o lugar ganha um: ao menos nesta mesa as palavras não se repetem.
+      person: typeof msg.person === 'string' && PERSON.test(msg.person) ? msg.person : randomBytes(16).toString('hex'),
+    };
     this.seats.set(seat.id, seat);
     this.bySocket.set(socket, seat);
     room.add(seat.id, msg.name, msg.color, msg.avatar);
     this.welcome(seat);
+    // Quem chega no meio também vê o que já está na mesa.
+    if (room.shown.length) void this.words.touch(room.shown, [seat.person]);
   }
 
   invitation(code: string): Invitation | null {
@@ -94,17 +103,22 @@ export class RoomsService {
     let code: string;
     do code = Array.from({ length: 4 }, () => CODE_LETTERS[randomInt(CODE_LETTERS.length)]).join('');
     while (this.rooms.has(code));
-    const room = new Room(code, {
+    const room: Room = new Room(code, {
       send: (id, msg) => {
         const socket = this.seats.get(id)?.socket;
         if (socket) deliver(socket, msg);
       },
-      deal: (themes, level) => this.words.deal(themes, level),
-      onDealt: (used) => void this.words.touch(used),
+      deal: (themes, level) => this.words.deal(themes, level, this.people(room)),
+      onDealt: (used) => void this.words.touch(used, this.people(room)),
       onFinished: (match) => void this.words.record(match),
     });
     this.rooms.set(code, room);
     return room;
+  }
+
+  /** Os códigos de quem tem lugar na mesa. Duas abas do mesmo navegador são um código só. */
+  private people(room: Room): string[] {
+    return [...new Set([...this.seats.values()].filter((s) => s.room === room).map((s) => s.person))];
   }
 
   private welcome(seat: Seat) {
