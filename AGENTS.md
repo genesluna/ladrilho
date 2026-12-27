@@ -59,6 +59,8 @@ pnpm check                                      # tipos em todos os pacotes
 pnpm test                                       # todos os testes
 pnpm --filter @ladrilho/server test room        # só os arquivos de teste com "room" no nome
 pnpm --filter @ladrilho/server words dev qa     # confere as dicas desses temas
+pnpm --filter @ladrilho/server words:new        # as dicas novas repetem a ideia de outra?
+pnpm --filter @ladrilho/server batch dev .data/lotes/dev-1  # passa um lote de candidatas pelos filtros do guia
 pnpm --filter @ladrilho/server levels dev qa    # o que cada dificuldade põe na grade
 pnpm --filter @ladrilho/server repeat dev 2 20 168  # quanto as palavras se repetem em 20 rodadas, uma por semana
 pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal

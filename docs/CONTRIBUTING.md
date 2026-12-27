@@ -53,7 +53,7 @@ Palavras e dicas são o melhor começo: não exigem programar, e o comando `word
 
 | Mexeu em | Compare antes e depois |
 | --- | --- |
-| Palavras e dicas | `pnpm --filter @ladrilho/server words <tema>` não aponta problemas |
+| Palavras e dicas | `pnpm --filter @ladrilho/server words <tema>` não aponta problemas, nem `words:new` |
 | Níveis ou tabela `FIT` | `pnpm --filter @ladrilho/server levels dev qa` |
 | Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/server repeat dev 2 20 2` e `… 168` (horas entre rodadas) |
 | Gerador | `pnpm --filter @ladrilho/engine bench dev 11 15` |
@@ -92,7 +92,7 @@ Para entrar, ele precisa de uma aprovação e destas verificações:
 
 | Verificação | O que confere |
 | --- | --- |
-| `testes` | tipos e testes |
+| `testes` | tipos, testes e se as dicas novas repetem a ideia de outra |
 | `titulo` | se o título segue o formato |
 | `gate / quality-gate` | code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
 

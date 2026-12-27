@@ -16,7 +16,7 @@ export interface Finding {
   what: string;
 }
 
-const wordsOf = (clue: string) => clue.split(/[^\p{L}\d]+/u).map(plain);
+export const wordsOf = (clue: string) => clue.split(/[^\p{L}\d]+/u).map(plain);
 
 /** Entrega a resposta: a própria palavra ou, nas maiores, o mesmo radical. */
 const givesAway = (word: string, grid: string) => word === grid || (grid.length >= 6 && word.startsWith(grid.slice(0, 5)));
@@ -51,7 +51,7 @@ export function problems(list: Source[]): Finding[] {
 }
 
 /** A dica como se lê: sem caixa nem pontuação. Ficam os acentos, os números, os símbolos e a lacuna, que mudam o sentido. */
-const reading = (clue: string) =>
+export const reading = (clue: string) =>
   clue.normalize('NFC').toLowerCase().replaceAll('(?)', '_').replace(/[\s"'“”‘’«».,;:!?()…–—-]+/g, ' ').trim();
 
 /** Grupos de entradas com a mesma chave em que `pick` dá mais de um valor. */

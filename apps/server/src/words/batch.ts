@@ -1,0 +1,148 @@
+/**
+ * `pnpm --filter @ladrilho/server batch <tema> <pasta>` passa um lote de candidatas pelos três filtros do GUIA.md.
+ * O comando é o mesmo nas três vezes: ele olha o que já há na pasta e escreve o arquivo seguinte.
+ */
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { plain } from '@ladrilho/shared';
+import { clashes, doubts, problems } from './check.ts';
+import { echo } from './echo.ts';
+import { entries, readWords, type Source } from './files.ts';
+
+/** Uma palavra cheia em comum já reprova: barra algumas boas, e por isso se escreve com sobra. */
+export const SHARED = 1;
+
+/** As perguntas do GUIA.md, na ordem em que o leitor responde. */
+export const QUESTIONS = ['fato', 'resposta única', 'nível', 'interesse', 'respeito'];
+
+/** O que saiu do lote, e por quê. */
+export interface Out {
+  entry: Source;
+  why: string;
+}
+
+export interface Sorted {
+  kept: Source[];
+  out: Out[];
+}
+
+function sort(list: Source[], fault: (e: Source) => string | undefined): Sorted {
+  const kept: Source[] = [];
+  const out: Out[] = [];
+  for (const entry of list) {
+    const why = fault(entry);
+    if (why) out.push({ entry, why });
+    else kept.push(entry);
+  }
+  return { kept, out };
+}
+
+/** Filtro 1, só com regras: o mesmo lote e o mesmo banco dão sempre o mesmo resultado. */
+export function sift(list: Source[], theme: string, bank: Record<string, Source[]>): Sorted {
+  const all = Object.values(bank).flat();
+  const faults = new Map<Source, string>();
+  const everyone = [...all, ...list];
+  for (const { entries: found, what } of [...problems([...(bank[theme] ?? []), ...list]), ...clashes(everyone), ...doubts(everyone)]) {
+    for (const e of found) if (!faults.has(e)) faults.set(e, what);
+  }
+  const clues = new Map<string, string[]>();
+  const add = (e: Source) => clues.set(e.grid, [...(clues.get(e.grid) ?? []), e.clue]);
+  all.forEach(add);
+  return sort(list, (e) => {
+    const same = echo(e.clue, clues.get(e.grid) ?? [], SHARED);
+    const why = faults.get(e) ?? (same && `parecida com "${same}"`);
+    if (!why) add(e);
+    return why;
+  });
+}
+
+/** Letras que os cruzamentos já teriam dado: uma sim, uma não. Na leve, a dica tem de bastar sozinha. */
+export const crossed = ({ grid, level }: Source) => [...grid].map((c, k) => (level > 1 && k % 2 ? c : '_')).join('');
+
+/** A prova às cegas: tudo o que a mesa vê, e nada da resposta. */
+export const exam = (list: Source[]) => list.map((e) => `${e.line}|${e.clue}|${e.grid.length}|${crossed(e)}`).join('\n');
+
+/** A folha dos critérios, com as dicas que a resposta já tem. */
+export function sheet(list: Source[], bank: Record<string, Source[]>): string {
+  const all = Object.values(bank).flat();
+  return list.map((e) => {
+    const old = all.filter((o) => o.grid === e.grid).map((o) => o.clue);
+    return [`${e.line}|${e.answer}|${e.clue}|${e.level}`, ...new Set(old.map((clue) => `    já tem: ${clue}`))].join('\n');
+  }).join('\n');
+}
+
+/** `número|a, b, c` por linha. */
+function replies(text: string): Map<number, string[]> {
+  const rows = text.split(/\r?\n/).filter((row) => row.includes('|'));
+  return new Map(rows.map((row) => {
+    const [line, said] = row.split('|');
+    return [Number(line), said.split(',').map((part) => part.trim())];
+  }));
+}
+
+/** Filtro 2: quem não viu a resposta tem de chegar a ela, e só a ela. */
+export function solved(list: Source[], text: string): Sorted {
+  const said = replies(text);
+  return sort(list, (e) => {
+    const guesses = said.get(e.line)?.filter(Boolean) ?? [];
+    if (!guesses.length) return 'às cegas, sem resposta';
+    if (plain(guesses[0]) !== e.grid) return `às cegas, deu "${guesses[0]}"`;
+    const other = guesses.find((g) => plain(g) !== e.grid);
+    return other && `às cegas, "${other}" também cabe`;
+  });
+}
+
+/** Filtro 3: só passa quem tem "sim" em tudo. Dúvida, voto faltando ou voto fora do formato reprovam. */
+export function voted(list: Source[], text: string): Sorted {
+  const said = replies(text);
+  return sort(list, (e) => {
+    const votes = said.get(e.line);
+    if (votes?.length !== QUESTIONS.length) return 'sem os cinco votos';
+    const no = QUESTIONS.filter((_, k) => votes[k].toLowerCase() !== 'sim');
+    return no.length ? `critério: ${no.join(', ')}` : undefined;
+  });
+}
+
+const row = (e: Source) => `${e.answer}|${e.clue}|${e.level}`;
+
+/** O que vai na descrição do PR. */
+export function summary(total: number, kept: Source[], stages: [name: string, out: Out[]][]): string {
+  return [
+    `${total} candidatas, ${kept.length} aprovadas.`,
+    ...stages.flatMap(([name, out]) => ['', `## ${name}: ${out.length} fora`, '', ...out.map(({ entry, why }) => `- ${row(entry)} (${why})`)]),
+    '',
+  ].join('\n');
+}
+
+/** Leva o lote até onde os arquivos da pasta permitem e diz o próximo passo. */
+export function advance(theme: string, dir: string, bank: Record<string, Source[]>): string {
+  const at = (name: string) => join(dir, name);
+  const read = (name: string) => (existsSync(at(name)) ? readFileSync(at(name), 'utf8') : undefined);
+  /** Quem já respondeu viu estes números: se a lista mudou, as respostas são de outra. */
+  const freeze = (name: string, text: string) => {
+    if ((read(name) ?? text) !== text) throw new Error(`${name} é de outra versão do lote ou do banco. Comece outra pasta.`);
+    writeFileSync(at(name), text);
+  };
+  const list = entries(theme, readFileSync(at('candidatas.txt'), 'utf8'));
+  const rules = sift(list, theme, bank);
+  freeze('prova.txt', exam(rules.kept));
+  const answers = read('respostas.txt');
+  if (answers === undefined) return `regras: ${rules.kept.length} de ${list.length} passaram. Falta respostas.txt, às cegas, a partir de prova.txt.`;
+  const blind = solved(rules.kept, answers);
+  freeze('leitura.txt', sheet(blind.kept, bank));
+  const votes = read('votos.txt');
+  if (votes === undefined) return `às cegas: ${blind.kept.length} de ${rules.kept.length} passaram. Falta votos.txt, a partir de leitura.txt.`;
+  const judged = voted(blind.kept, votes);
+  writeFileSync(at('aprovadas.txt'), judged.kept.map((e) => `${row(e)}\n`).join(''));
+  writeFileSync(at('resumo.md'), summary(list.length, judged.kept, [['Regras', rules.out], ['Às cegas', blind.out], ['Critérios', judged.out]]));
+  return `critérios: ${judged.kept.length} de ${blind.kept.length} passaram. Veja aprovadas.txt e resumo.md.`;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const [theme, dir] = process.argv.slice(2);
+  const bank = readWords();
+  if (!dir || !bank[theme]) throw new Error('Uso: batch <tema> <pasta com candidatas.txt>');
+  // O pnpm roda o comando dentro do pacote; a pasta é relativa a quem chamou.
+  console.log(advance(theme, resolve(process.env.INIT_CWD ?? '.', dir), bank));
+}

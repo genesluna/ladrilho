@@ -53,3 +53,26 @@ banco inteiro; sem tema, confere tudo.
   palavra da dica. `Coxa` em "sobrecoxa" entrega; `Riga` em "não é briga" é a graça.
 
 Sem aviso não quer dizer dica boa: fato errado e outra resposta possível só aparecem na leitura.
+
+No PR, `words:new` reprova a dica nova com duas palavras cheias iguais às de outra da mesma resposta, em qualquer tema: quase
+sempre é a mesma ideia. As que já estavam no banco não contam.
+
+## Lote novo
+Um lote passa por três filtros antes de entrar, e **quem sai não volta reescrito**: escreva com sobra, duas vezes e meia
+o que você quer. O roteiro completo, com o que dizer a cada leitor, está na skill
+[lote-de-palavras](../../../.claude/skills/lote-de-palavras/SKILL.md).
+
+1. **Regras.** O conferidor, com os avisos valendo como erro, e nenhuma palavra cheia em comum com outra dica da resposta.
+2. **Prova às cegas.** Quem não viu a resposta recebe a dica, o tamanho e, fora da leve, metade das letras. Tem de chegar à
+   resposta, e só a ela.
+3. **Critérios.** Outro leitor responde às cinco perguntas. Só passa quem tem "sim" em todas; dúvida reprova.
+
+### As cinco perguntas
+1. **Fato:** tudo o que a dica afirma está certo?
+2. **Resposta única:** com o tamanho da palavra, a dica leva a esta resposta, e não a outras igualmente boas?
+3. **Nível:** o número está justo para quem não é do tema? Termo que só o especialista conhece nunca é 1.
+4. **Interesse:** há uma cena, um duplo sentido, uma lembrança, um ângulo próprio? Definição de dicionário não serve, nem a
+   ideia de outra dica dita com outras palavras.
+5. **Respeito:** está livre de ofensa e de estereótipo de grupo, povo, idade, gênero ou corpo?
+
+O primeiro filtro dá sempre o mesmo resultado. Os outros dois dependem de leitura: reduzem o erro, mas não o eliminam.
