@@ -650,7 +650,7 @@ Pangeia|Continente único antes da separação|2
 Gondwana|Sul da Pangeia|3
 Laurásia|Norte da Pangeia|3
 Manto|Fica entre a crosta e o núcleo|2
-Crosta|Casca do planeta|1
+Crosta|Fina, flutua sobre o manto|2
 Solo|Chão do agrônomo|2
 Húmus|Matéria escura que engorda a terra|2
 Terra roxa|Solo vermelho que italiano batizou|2
@@ -863,7 +863,7 @@ Mapuche|Povo que resistiu a incas e espanhóis|3
 Maia|Povo de Chichén Itzá|2
 Asteca|Povo de Tenochtitlán|2
 Inca|Povo de Machu Picchu|1
-Taíno|Povo que recebeu Colombo|3
+Taíno|Deu ao mundo a palavra furacão|3
 Catalão|Língua de Gaudí e de Messi menino|2
 Galego|Quase português, com x em tudo|2
 Farsi|Língua de Teerã|2

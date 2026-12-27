@@ -55,7 +55,7 @@ Rádio|Osso do antebraço que Marie Curie descobriu|2
 Úmero|Osso que vai do ombro ao cotovelo|2
 Costela|Matéria-prima de Eva|1
 Crânio|Hamlet conversou com um|1
-Pele|O maior órgão do corpo|1
+Pele|Troca de roupa sem a gente notar|2
 Íris|Dá cor ao olho e nome a mensageira grega|2
 Retina|Tela onde o olho projeta o mundo|1
 Córnea|Janela transparente do olho|1
@@ -617,7 +617,7 @@ Adição|Operação do mais|1
 Subtração|Operação do menos, ou furto elegante|1
 Produto|Resultado da multiplicação|1
 Divisão|Operação que o zero proíbe|1
-Resto|O que sobra da divisão|1
+Resto|É zero quando a conta é exata|1
 Quociente|Resultado da divisão, o Q do QI|1
 Fração|Pedaço com numerador e denominador|1
 Razão|Divisão entre grandezas, e o oposto da emoção|2
@@ -641,7 +641,7 @@ Pentágono|Cinco lados, e QG militar americano|1
 Hexágono|Forma preferida da abelha|1
 Octógono|Placa de pare e ringue de MMA|1
 Círculo|Vicioso, ou de área πr²|1
-Raio|Metade do diâmetro|1
+Raio|O trovão chega depois dele|1
 Diâmetro|Duas vezes o raio|1
 Corda|Liga dois pontos da circunferência|2
 Arco|Pedaço da circunferência|1

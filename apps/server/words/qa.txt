@@ -192,7 +192,7 @@ Detetive|Jogo em que o culpado estava na biblioteca|1
 Mordomo|Suspeito de sempre, e quase nunca foi ele|1
 Crime|O (?) perfeito não deixa log|1
 Cena|Do crime ou da peça, não se mexe nela|1
-Álibi|Estava em outro lugar, em latim|1
+Álibi|O dev estava de férias quando quebrou|2
 Motivo|Holmes o procura, a revisão também|2
 Culpa|O blameless a deixa de fora|2
 Culpado|Volta sempre ao local do crime|1
@@ -617,7 +617,7 @@ Filtro|Separa o ruído do sinal, ou coa o café|1
 Ruído|Atrapalha o sinal e a conversa|1
 Sinal|O que se tenta ouvir no meio do ruído|1
 Joio|Separa-se do trigo na triagem|1
-Trigo|Fica depois de separado o joio|1
+Trigo|Vira pão se o joio não atrapalhar|2
 Crivo|Passar por ele é ser examinado|2
 Labirinto|Minotauro no fim, fio na entrada|1
 Fio|Da meada, é preciso achar a ponta|1
@@ -662,7 +662,7 @@ Cisco|Incomoda no olho e vende roteador|2
 Rasura|Invalida o cheque|1
 Errata|Confissão impressa do editor|1
 Gafe|Defeito social em produção|1
-Lapso|Falha de memória ou espaço de tempo|2
+Lapso|De memória, derruba a senha|2
 Deslize|Erro pequeno que escorregou|1
 Engano|Desculpa de quem ligou errado|1
 Equívoco|Erro com vocabulário melhor|2
@@ -902,12 +902,12 @@ Aclive|Subida na ida, declive na volta|2
 Anular|Dedo da aliança, verbo do VAR|1
 Tranco|Partida de carro com bateria morta|1
 Tranca|O ladrão a testa antes do dono|2
-Apurar|Contar votos ou investigar denúncia|1
+Apurar|Ouvir os dois lados antes de concluir|2
 Vasa|Canhões demais, teste de menos|3
 Comet|Jato inglês traído pela fadiga do metal|3
 Knight|Corretora que perdeu milhões num deploy|3
 Hubble|Telescópio que subiu com o espelho errado|2
-Fermi|"Onde está todo mundo?", quis saber dos ETs|3
+Fermi|Estimou a bomba com papel picado|3
 Turing|Provou que nem toda parada se prevê|3
 Olbers|Perguntou por que a noite é escura|3
 Jevons|Viu a eficiência gastar mais carvão|3

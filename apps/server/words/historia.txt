@@ -116,7 +116,7 @@ Salamina|Batalha naval vencida num estreito|3
 Plateia|Derrota persa em terra, ou o público|3
 Temístocles|Apostou nos navios em Salamina|3
 Trirreme|Navio de guerra grego de três andares|2
-Remo|Motor da trirreme, ou irmão de Rômulo|1
+Remo|Perdeu para o irmão a fundação de Roma|2
 Péricles|Deu nome ao século de Atenas|2
 Partenon|Já foi templo, igreja, mesquita e paiol|2
 Fídias|Acusado de roubar o ouro da deusa|3
@@ -385,7 +385,7 @@ Boabdil|Último rei de Granada, dono do suspiro|3
 Mouro|Muçulmano da Península|1
 Tariq|Deu nome ao rochedo de Gibraltar|3
 Al-Andalus|Península Ibérica dos muçulmanos|3
-Cid|Campeador espanhol|2
+Cid|Ganhou batalha depois de morto, diz a lenda|3
 Valência|Conquista do Cid|3
 Navas|De Tolosa, vitória cristã de 1212|3
 Mameluco|Escravizado que virou sultão no Egito|3
@@ -1079,7 +1079,7 @@ Granadeiro|Soldado alto de Napoleão|2
 Dragão|Soldado montado que não cuspia fogo|3
 Sílex|Pedra que fazia faca e faísca|2
 Mamute|Jantar da Idade do Gelo|1
-Lucy|Fóssil batizado por canção dos Beatles|2
+Lucy|Andava em pé três milhões de anos atrás|3
 Ötzi|Homem do gelo achado nos Alpes|3
 Lascaux|Caverna que cachorro e garotos acharam|3
 Menir|Pedra de pé que Obelix carrega|2

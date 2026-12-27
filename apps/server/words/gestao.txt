@@ -377,7 +377,7 @@ Piloto|Projeto pequeno que abre caminho|1
 Lote|Quanto menor, mais rápido flui|2
 Pilha|De papéis, cresce sozinha na mesa|1
 Lista|Compras, tarefas ou convidados|1
-Item|Linha da lista|1
+Item|O último da pauta fica para a próxima|1
 Etapa|Trecho do processo ou do Tour de France|1
 Fase|O portão separa uma da outra|2
 Portão|Decide se o projeto passa de fase|2
@@ -443,7 +443,7 @@ Edital|Regra do jogo da licitação|1
 Licitação|Concurso para vender ao governo|1
 Pregão|Leilão ao contrário do governo|2
 Leilão|Vence quem levanta a placa por último|1
-Lance|Oferta no leilão ou jogada bonita|1
+Lance|O leiloeiro conta até três depois dele|1
 Martelo|Bate para encerrar o leilão|1
 Inflação|Encolhe o salário sem mexer no número|1
 Deflação|Queda geral dos preços|1

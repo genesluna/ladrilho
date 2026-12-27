@@ -1063,7 +1063,7 @@ Crô|Mordomo fiel de Tereza Cristina|2
 Félix|Jogou a sobrinha na caçamba|2
 Caçamba|Berço improvisado por Félix|1
 Fátima|Maria que vendeu a casa da mãe em Vale Tudo|2
-Lineu|Fiscal sanitário da Grande Família|2
+Lineu|Marido da Nenê e sogro do Agostinho|1
 Agostinho|Taxista de camisa estampada, genro de Lineu|2
 Tuco|Filho folgado de Lineu, ou pistoleiro feio|2
 Nenê|Dona da casa da Grande Família|2
@@ -1078,7 +1078,7 @@ Bozó|Dizia trabalhar na Globo|2
 Jô|Entrevistava com caneca e sexteto|2
 Gordo|Beijo de Jô, ou par do Magro|1
 Magro|Stan Laurel, no Brasil|1
-Nino|Aprendiz de feiticeiro de trezentos anos|2
+Nino|Morava no Castelo Rá-Tim-Bum|1
 Morgana|Bruxa do Castelo Rá-Tim-Bum|2
 Castelo|Rá-Tim-Bum, com porteiro de senhas|1
 Celeste|Cobra cor-de-rosa do Castelo Rá-Tim-Bum|2
@@ -1173,7 +1173,7 @@ Solaris|Planeta oceano de Lem|3
 Ozu|Câmera na altura do tatame|3
 Miyazaki|Mestre da viagem de Chihiro|2
 Totoro|Vizinho peludo da floresta|2
-Akira|Moto vermelha em Neo-Tóquio|2
+Akira|Kurosawa dos sete samurais|2
 Rashomon|Um crime, quatro versões|3
 Godzilla|Lagarto que pisa em Tóquio|1
 Parasita|Família coreana no porão alheio|1

@@ -152,7 +152,7 @@ Dado|Einstein negava que Deus jogasse|2
 Diff|Mostra o que mudou no código|3
 Duna|Planeta de areia de Frank Herbert|2
 Éden|Jardim com uma única proibição|1
-Egeu|Mar com nome de pai de Teseu|2
+Egeu|Banha Santorini e Mikonos|2
 Elfo|Legolas é um|1
 Enum|Tipo de valores contados|3
 Eros|O cupido dos gregos|1
@@ -740,7 +740,7 @@ Galo|O (?) de campina canta, o de Minas joga|1
 Gama|Terceira letra dos gregos|1
 Gana|País africano com muita vontade|1
 Gato|O (?) de Schrödinger está e não está|1
-Gema|Pedra preciosa ou centro do ovo|1
+Gema|Mole, escorre no pão|1
 Gelo|Líquido em estado de greve|1
 Gene|O (?) egoísta é de Richard Dawkins|1
 Giro|Volta da bailarina|1
@@ -846,7 +846,7 @@ Nome|A coisa mais difícil da programação|1
 Nota|Avalia a prova e a melodia|1
 Novo|Adjetivo do carro que ainda cheira bem|1
 Nuca|Parte de trás do pescoço|1
-Oboé|Dá a nota para a orquestra afinar|1
+Oboé|Sopro de palheta dupla e som anasalado|3
 Olho|Por ele, outro, na lei de Talião|1
 Ogum|Orixá da guerra e do ferro|1
 Olga|Benário, ou a mais velha das Três Irmãs|2
@@ -969,7 +969,7 @@ Cuba|Ilha do mojito|1
 Omã|Vizinho dos Emirados|2
 Mali|País de Timbuktu|2
 Togo|Vizinho estreito de Gana|2
-Laos|País do Sudeste Asiático sem mar|2
+Laos|O Mekong o separa da Tailândia|3
 Lombo|Corte do porco, ou as costas do burro|1
 Ruga|Assinatura do tempo no rosto|1
 Ruim|Pior, antes de piorar|1
@@ -1074,16 +1074,16 @@ Cifra|Partitura de quem toca violão na praia|1
 Cinco|Quantidade de anéis olímpicos|1
 Circo|O picadeiro fica nele|1
 Civil|Nem militar nem religioso|1
-Clara|Parte do ovo que vira suspiro|1
+Clara|Separa-se da gema com jeito|1
 Claro|O oposto do escuro, óbvio|1
 Clima|O tempo, a longo prazo|1
-Clone|A ovelha Dolly era um|1
+Clone|O golpista faz um do seu cartão|1
 Cobra|Rasteja, e manda a fatura|2
 Coisa|Palavra que serve para tudo|1
 Conta|O garçom traz depois do cafezinho|1
 Conto|Machado escreveu mais de duzentos|1
 Copia|Faz o Ctrl com o C|1
-Coral|Recife, cobra ou grupo de vozes|1
+Coral|Embranquece quando o mar esquenta|2
 Corda|Dava-se todo dia ao relógio antigo|1
 Corte|Lugar do rei e do alfaiate|1
 Costa|Do Marfim, na África|1
@@ -1109,7 +1109,7 @@ Drama|Exagero de quem perdeu o ônibus|1
 Droga|Farmácia vende, polícia apreende|1
 Ducha|Banho com pressão|1
 Duelo|Pôr do sol, dois homens, duas armas|1
-Duque|Título de Caxias|1
+Duque|De Windsor, trocou a coroa por um amor|3
 Ébano|Madeira escura das teclas do piano|1
 Égide|Escudo de Zeus que virou proteção|2
 Enfim|Vem antes de sós, na lua de mel|1
@@ -1127,7 +1127,7 @@ Fauna|Bichos de uma região|1
 Fauno|O labirinto dele é de Del Toro|1
 Favor|Pede-se por gentileza|1
 Febre|A (?) do ouro levou gente à Califórnia|1
-Feira|Pastel, caldo de cana e verdura|1
+Feira|Vem depois de segunda, terça e quarta|1
 Feliz|Adjetivo do aniversário e do Natal|1
 Fenda|Rachadura, ou tipo de chave|1
 Festa|A (?) no apê é do Latino|1
@@ -1140,7 +1140,7 @@ Fluxo|Desenho cheio de setas e losangos|1
 Folha|Cai no outono, imprime no escritório|1
 Força|Que esteja com você|1
 Forno|Sai pão, entra pizza|1
-Forró|Arrasta-pé de sanfona, zabumba e triângulo|1
+Forró|Junho, sanfona e chinelo gasto|1
 Fosso|O (?) do elevador engole chaves|1
 Freio|Pedal do arrependimento|1
 Fruta|Adão e Eva não resistiram a uma|1
@@ -1307,7 +1307,7 @@ Tango|Dança argentina para dois|1
 Tarde|Antes isso do que nunca|1
 Tempo|Einstein provou que é relativo|1
 Tenor|Voz do galã na ópera|2
-Terra|Terceiro planeta a partir do Sol|1
+Terra|Do Nunca, onde Peter Pan mora|1
 Tigre|Calvin tem um de pelúcia|1
 Tinta|O polvo solta, a impressora cobra caro|1
 Torre|A (?) de Babel terminou em confusão|1

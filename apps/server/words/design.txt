@@ -70,8 +70,8 @@ Uso|O que gasta o objeto e prova o design|2
 Giz|Risca o molde do alfaiate|1
 Fit|Caimento da roupa, no jargão das lojas|2
 Nu|Exercício clássico da aula de desenho|2
-Tag|Assinatura de grafiteiro, ou marcação em HTML|2
-Til|Onda que nasala o "a"|1
+Tag|Etiqueta que espeta a nuca|2
+Til|Chapéu ondulado do não|1
 Pó|Estado do toner antes do papel|2
 Tipo|Letra fundida em chumbo|2
 Fonte|Jorra água ou letras|1
@@ -203,7 +203,7 @@ Carmim|Vermelho extraído de cochonilha|2
 Siena|Cidade italiana que virou tom de terra|2
 Terracota|Barro cozido, cor de telha e de vaso|1
 Malva|Cor da primeira anilina de Perkin|3
-Ébano|Madeira escura do piano e do violino|1
+Ébano|Preto de móvel caro|2
 Marfim|Tecla branca de antigamente|1
 Grafite|Suja a mão do canhoto|2
 Fúcsia|Rosa berrante com nome de flor|2
@@ -273,7 +273,7 @@ Vintage|Velho que voltou a ser caro|2
 Moderno|Adjetivo que nenhum briefing explica|2
 Clean|Limpo em inglês, vago em qualquer briefing|2
 Wollner|Alexandre, pioneiro do design no Brasil|3
-Lina|Bo Bardi do MASP e da cadeira Bowl|2
+Lina|Fez a Casa de Vidro no Morumbi|3
 Costa|Lucio do Plano Piloto|2
 Niemeyer|Curvou o concreto de Brasília|1
 Artigas|Vilanova do prédio da FAU|3
@@ -739,7 +739,7 @@ CSS|Folha de estilo que odeia centralizar (sigla)|3
 LED|Luz que aposentou a lâmpada quente (sigla)|1
 NFT|Macaco digital que já valeu milhões (sigla)|2
 Mac|Computador da estreia dos ícones de Kare|2
-Art|Nouveau ou déco, em francês|2
+Art|Pop, na lata de sopa|2
 Kit|Conjunto de peças prontas da interface|1
 Sol|Luz grátis do fotógrafo na hora dourada|1
 Pão|O (?) de Açúcar é cartão-postal do Rio|1

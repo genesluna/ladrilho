@@ -288,7 +288,7 @@ Milonga|Prima campeira do tango|2
 Guarânia|Gênero paraguaio de Índia|3
 Chula|Dança de homem só, sobre uma lança|3
 Trap|Rap de batida arrastada, armadilha em inglês|2
-Salsa|Dança caribenha, ou tempero verde|1
+Salsa|Celia Cruz gritava açúcar no meio dela|3
 Merengue|Dança dominicana, ou suspiro da torta|1
 Cúmbia|Ritmo que a Colômbia deu à América|2
 Mambo|Pérez Prado o numerava: o 5 pegou|2
@@ -798,7 +798,7 @@ Lauryn|Hill de Doo Wop|3
 Fugees|Trio de Lauryn Hill|3
 Marley|Sobrenome real do reggae|1
 Tosh|Peter que saiu dos Wailers|3
-Bob|Marley ou Dylan|1
+Bob|Dylan que levou o Nobel e faltou à festa|2
 Kingston|Capital do reggae|2
 Fela|Kuti, pai do afrobeat|3
 Makeba|Miriam do Pata Pata|3
@@ -1201,7 +1201,7 @@ Rita|Lee, a padroeira da ovelha negra|1
 Raul|Metamorfose ambulante|1
 Seixas|Sobrenome do Maluco Beleza|1
 Tim|Maia do Vale Tudo|1
-Djavan|Autor de Oceano e Flor de Lis|1
+Djavan|Inventou o verbo caetanear, em Sina|3
 Milton|Bituca, para os amigos|2
 Lô|Compôs O Trem Azul com Ronaldo Bastos|3
 Travessia|Canção que lançou Milton Nascimento|1

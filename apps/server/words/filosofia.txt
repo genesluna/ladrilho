@@ -429,7 +429,7 @@ Tobias|Barreto, líder da Escola do Recife|3
 Farias Brito|Filósofo cearense do espírito|3
 Milton|Geógrafo-filósofo Santos|2
 Antropofagia|Só ela nos une, diz o manifesto|2
-Tupi|Ou não, eis a questão de Oswald|2
+Tupi|Língua em que Anchieta fez gramática|2
 Benedito|Nunes, filósofo paraense que leu Clarice|3
 Newton|Da Costa, lógico da paraconsistência|3
 Rouanet|Defendeu o Iluminismo e batizou lei|3
@@ -615,7 +615,7 @@ Mortal|Sócrates, no silogismo|1
 Todo|Quantificador universal|2
 Algum|Pelo menos um, para o lógico|2
 Nenhum|Todo, com sinal trocado|2
-Logo|Anuncia a conclusão|1
+Logo|Penso, (?) existo|1
 Portanto|Palavra que antecede o veredito lógico|1
 Se|Porta de entrada do condicional|1
 Então|Entrega o que o "se" prometeu|1
@@ -656,7 +656,7 @@ Borboleta|Será que ela sonha que é Zhuangzi?|2
 Sonho|Descartes não o distinguia da vigília|2
 Vigília|Como provar que você está nela agora?|2
 Peixe|Não sabe o que é a água, diz a parábola|2
-Yin|Metade escura do equilíbrio|1
+Yin|Preto, com um pingo de branco|2
 Yang|Metade clara do círculo chinês|1
 Vaso|Útil pelo vazio, diz Lao-Tsé|3
 Roda|Útil pelo furo do meio, no Tao Te Ching|3
@@ -871,7 +871,7 @@ Mundo|É tudo o que é o caso, diz o Tractatus|3
 Caso|O mundo é tudo o que ele é, no Tractatus|3
 Ponte|O homem é isso, e não meta, em Zaratustra|3
 Meta|Prefixo do que vem depois da física|2
-Mapa|Não é o território, avisa Korzybski|2
+Mapa|Em Borges, ficou do tamanho do império|3
 Raiz|Espanta Roquentin no parque de Sartre|3
 Roquentin|Sente náusea no romance de Sartre|3
 Bar|Sede da filosofia de botequim|2
