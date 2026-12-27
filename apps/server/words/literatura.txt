@@ -1599,8 +1599,6 @@ Ovo|Clarice o vê sobre a mesa, de manhã|3
 Ovo|Humpty Dumpty, antes do tombo|2
 Sonho|Kubla Khan nasceu de um, até baterem à porta|3
 Sonho|Alice acorda dele no fim|2
-Erro|O autor só acha depois de impresso|1
-Erro|De português, virou poema de Oswald|3
 Ilha|Deserta, pergunta qual livro você levaria|1
 Ilha|Perdida, na série que a escola mandava ler|2
 Amor|Faz mover o sol, no último verso de Dante|3
@@ -1617,6 +1615,8 @@ Chave|Manchada, denunciou a mulher do Barba Azul|2
 Chave|Ficou na mesa quando Alice encolheu|2
 Fama|Byron acordou com ela, de um dia para outro|3
 Fama|Kafka não estava vivo para ver a sua|2
+Bar|Hemingway ganhou estátua num de Havana|2
+Bar|A Catedral onde se conversa, em Vargas Llosa|3
 Grifo|Dança com a Tartaruga Falsa em Alice|3
 Grifo|Alheio, vem de brinde no livro do sebo|1
 Céu|Última casa da amarelinha|1
@@ -1631,10 +1631,10 @@ Já|(?) li, mente quem só viu o filme|1
 Já|(?) sei quem matou, diz o leitor na página dez|1
 Nó|Com ele, sem papel, os incas faziam registros|2
 Nó|O desfecho do enredo o desata|2
+Bula|Traz indicação, mas não de leitura|1
+Bula|Literatura que o hipocondríaco decora|1
 Clube|Dos Anjos, come até morrer em Verissimo|3
 Clube|Do livro: um lê, os outros levam vinho|1
-Corpo|Aparece na biblioteca, em Agatha Christie|2
-Corpo|O giz contorna, o detetive examina|1
 ABL|Recusou Quintana três vezes (sigla)|2
 ABL|Quarenta cadeiras, vaga só com velório (sigla)|2
 Ódio|Orwell reservou dois minutos por dia a ele|2
@@ -1655,6 +1655,8 @@ Bicho|Bandeira o viu catando comida, e era gente|2
 Bicho|Papão, manda criança dormir|1
 Mão|Lady Macbeth vê sangue na dela até dormindo|2
 Mão|Do canhoto, vai borrando o que escreve|1
+Ego|Murcha quando a oficina lê o seu conto|2
+Ego|Faz o poeta citar a si mesmo na epígrafe|2
 Tédio|Faz contar quantas páginas faltam|1
 Tédio|Levou Emma Bovary às dívidas|2
 Prazo|Vence, e a biblioteca cobra multa|1
@@ -1669,14 +1671,12 @@ Cama|Proust escrevia sem sair dela|2
 Cama|Vinte colchões, uma ervilha e nenhum sono|1
 Má|A Bruxa do Oeste, até ganhar um musical|2
 Má|A única crítica que o autor decora|2
-Maçã|Engasgou Branca de Neve e saiu num tranco|3
-Maçã|Equilibrada no filho de Guilherme Tell|2
 Lei|Javert a ama mais que a qualquer pessoa|2
 Lei|Kafka pôs um porteiro na frente dela|3
+Vó|Primeira contadora de histórias, sem assinar|2
+Vó|Chapeuzinho estranhou os dentes dela|1
 Morte|Fez greve num país de Saramago|2
 Morte|Narra A Menina que Roubava Livros|2
-Beijo|Nelson Rodrigues pôs um no asfalto|2
-Beijo|Acorda a Bela e desencanta o sapo|1
 Cão|Seu silêncio à noite deu a pista a Holmes|3
 Cão|Flush, biografado por Virginia Woolf|3
 Poção|Fez Julieta parecer morta|2
