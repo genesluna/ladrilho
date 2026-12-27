@@ -1040,3 +1040,50 @@ Contraprova|Segundo frasco do exame antidoping|2
 Sismógrafo|Escreve quando a terra treme|2
 Altímetro|Diz ao piloto quanto falta para o chão|2
 Paquímetro|Mede a porca por dentro e por fora|3
+Senso|(?) crítico: não engole qualquer relatório|2
+Édipo|Matou o pai sem saber|1
+Junit|Barra verde que os javeiros amam|3
+Ileso|Assim o boneco de teste nunca sai|1
+Quase|"Na trave!"|1
+Emoji|Conta como dois caracteres no limite|3
+Dupin|Achou a carta roubada à vista de todos|3
+Bonde|Pega andando quem chega no meio do projeto|2
+Crime|Agatha Christie espalha pistas dele|1
+Duro|Teste (?) de roer, sem pista do erro|2
+Dummy|Boneco que vai no carro da batida|3
+Notar|Reparar no corte de cabelo|1
+ISTQB|Selo de prova com quarenta questões (sigla)|3
+Achar|Dar de cara com a chave perdida|1
+Total|Perda (?), diz a seguradora|1
+Nunca|Terra de Peter Pan, do (?)|2
+Regra|(?) de três resolve proporção|1
+Raio-X|A bagagem de mão passa por um|1
+Sumir|Meia na máquina de lavar costuma|1
+Randi|Ofereceu um milhão a quem provasse poderes|3
+Juiz|O VAR sopra no ouvido dele|1
+Comum|Denominador (?), das frações|1
+Teste|"Um, dois, três, som"|1
+Lance|O VAR revê o duvidoso|1
+Cinto|Passou no teste de colisão, salva no banco|1
+Lesão|Tira o craque da Copa|1
+Quilo|Restaurante em que a balança manda|1
+Palmo|A um (?) do nariz e ninguém viu|2
+Teseu|Ariadne lhe deu um novelo|2
+Lista|O Papai Noel confere duas vezes|1
+Ruído|Alerta demais vira isso|2
+Andon|Luz acesa sobre a máquina que falhou|3
+Grave|Acento de quem tem crase|1
+Medir|O carpinteiro faz duas vezes, corta uma|1
+Xeque|Pôr em (?) é duvidar|2
+Juran|Separou os poucos vitais dos muitos triviais|3
+Média|Sete passa, seis fica de recuperação|1
+Multa|Radar manda pelo correio|1
+Grilo|Faz cri-cri quando a piada falha|1
+Placa|"Homens trabalhando" vem escrito numa|1
+Ciclo|Vermelho, verde e refatorar formam um|3
+Todos|"Para (?) os casos", exigência impossível|2
+Lint|Implica com ponto e vírgula|3
+Anzol|A isca esconde|1
+Praga|Gafanhoto no Egito, por exemplo|1
+Vácuo|A embalagem do café é a (?)|1
+Tosca|Mata Scarpia com a faca do jantar|3

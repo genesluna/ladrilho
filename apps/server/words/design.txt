@@ -1008,3 +1008,67 @@ Rasgo|Defeito que encarece a calça|2
 Ripa|Madeira fina que voltou nos painéis|1
 Urna|Tecla verde, bipe e design brasileiro|1
 Zelo|Cuidado com o que ninguém vai notar|2
+Mural|Post-its do workshop moram nele|1
+Praça|Pombo, pipoqueiro e dominó|1
+Vidro|Fachada que assa quem trabalha dentro|1
+Vogue|Capa de setembro, a mais disputada|2
+Berço|Móbile gira em cima dele|1
+Gucci|Casa de Lady Gaga no cinema|2
+Close|Na lágrima, no fim da novela|1
+Punho|Fechado, símbolo de protesto|1
+Punk|Moicano, tachinha e Vivienne Westwood|1
+Copan|Niemeyer com mais de mil apartamentos|2
+Fusca|Volkswagen que virou Herbie|1
+Bolso|Moeda vai para a máquina dentro dele|1
+Bokeh|Luzes de Natal viram bolinhas ao fundo|3
+Moiré|Camisa listrada na televisão|3
+Nike|Deusa grega da vitória, hoje no pé|1
+Couro|Descasca se for sintético|1
+Braun|Fez a calculadora que o iPhone copiou|3
+Paint|Baldinho de tinta do Windows|1
+Molde|Revista de costura trazia um dobrado|1
+Aalto|Alvar do banquinho de três pernas|3
+Corel|Tinha balão na tela de abertura|3
+Gaudí|Morreu atropelado por um bonde|2
+Dada|Zurique, Cabaret Voltaire, 1916|3
+Nudge|Mosquinha pintada no mictório é um|3
+Palha|Italiana, com brigadeiro e biscoito|1
+Bambu|Ecológico, virou escova de dentes|1
+Crepe|Sola de borracha do sapato do beatnik|3
+Adobe|Cobra assinatura mensal do designer|1
+Laje|Niemeyer curvou, o vizinho pôs a caixa-d'água|2
+Aspas|Feitas com os dedos, são ironia|1
+Jeans|Rasgado custa mais|1
+Loft|Tijolo aparente e nenhuma parede|1
+Kobra|Pintou o Beijo da Times Square em Nova York|2
+Totem|Tela de autoatendimento da lanchonete|2
+Toast|"Salvo com sucesso", por três segundos|3
+Trama|A novela das nove enrola a sua|1
+Crase|"À vista" tem uma|1
+Flyer|Distribuído no farol e largado na rua|1
+Grife|Etiqueta para fora, de propósito|2
+Hífen|Micro-ondas ganhou, autoestrada não|2
+Terno|Vai do casamento à entrevista|1
+Canva|Convite de aniversário sai pronto dali|1
+Tênis|Colecionador guarda na caixa|1
+Zíper|Aberto, ninguém tem coragem de avisar|1
+Cruz|Da farmácia, pisca em verde|1
+Toner|Suja a mão de quem troca o cartucho|2
+Clean|Pedido junto com "mas com impacto"|2
+Hadid|Primeira mulher a ganhar o Pritzker sozinha|3
+Figma|Adobe quis comprar e não conseguiu|2
+Flash|Deixa o olho vermelho na foto|1
+Apple|Vende o carregador à parte|1
+Tufte|Declarou guerra ao PowerPoint|3
+Popup|"Espere! Ganhe dez por cento!"|1
+Pinho|Cheiro de desinfetante|1
+Rolex|Pulso de rapper e de executivo|1
+Dyson|Secador que custa um salário|2
+Layer|Vai trancada no Photoshop, por segurança|3
+Trema|Müller conserva, pinguim perdeu|2
+Cromo|Slide fotográfico, antes do arquivo|3
+Maier|Vivian das selfies em vitrines|3
+Nude|Batom que finge não estar ali|1
+Denim|Azul índigo por fora, branco por dentro|3
+Matiz|Gira na roda de cores|3
+Stijl|Mondrian e Rietveld na mesma revista|3

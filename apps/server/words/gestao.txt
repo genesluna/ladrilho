@@ -1041,3 +1041,50 @@ Ressalva|"Aprovado, mas..."|2
 Sobreaviso|Plantão em casa, de celular na mão|2
 Trâmite|Passeio do processo pelas mesas|2
 Votação|Decide quando a conversa não decide|1
+Braço|(?) direito: quem o chefe não dispensa|1
+Musk|Comprou o passarinho e o matou|1
+Afago|Cachorro e ego pedem|2
+Focar|Fechar as outras quarenta abas|1
+Ótimo|Inimigo do bom|1
+Troca|Loja só faz com a etiqueta|1
+Gerir|Tocar o negócio sem quebrar|2
+Copom|Reúne-se a cada 45 dias e o mercado para|2
+Enron|Derrubou junto a Arthur Andersen|3
+Daily|"Ontem fiz, hoje farei", todo dia|2
+Preço|"Só hoje" abaixa|1
+Zumbi|Empresa que só paga os juros|3
+Dólar|Sobe e encarece a nuvem|1
+Scrum|Tem mestre, mas não é faixa preta|2
+Saldo|"Insuficiente", na maquininha|1
+Taleb|Pôs "antifrágil" no vocabulário do chefe|3
+Sócio|Amigo antes, processo depois|1
+Capex|Compra do servidor, antes da nuvem (sigla)|3
+PDCA|Roda de quatro letras que melhora sempre|3
+Caixa|Pensar fora dela virou clichê|1
+Cisão|Um CNPJ vira dois|2
+Excel|Procv, tabela dinâmica e lágrimas|1
+E-mail|"Conforme conversamos", começa|1
+Ford|Pôs o T na linha de montagem|1
+Sinek|Desenhou um círculo dourado no flipchart|3
+Ohno|Desenhava um círculo e mandava observar|3
+Weber|Sua gaiola é de ferro|3
+Hayek|Rival de Keynes, ou a Salma de Frida|2
+Ponzi|Pagava os antigos com o dinheiro dos novos|2
+Coach|Quer que você acorde às cinco|1
+Grove|"Só os paranoicos sobrevivem"|3
+Spike|Prego que fura a dúvida técnica|3
+Pizza|Oito pedaços para nove no plantão|1
+BNDES|Empresta a juro camarada (sigla)|2
+Orçar|Multiplicar por três, por segurança|2
+Vento|De popa, ajuda o negócio|1
+FGTS|Ajuda a dar entrada no apartamento (sigla)|1
+Nicho|Padaria só para cachorros é um|2
+Davos|Neve, jatinhos e discurso sobre o clima|2
+FOFA|Análise estratégica que parece elogio|2
+Selic|Sobe e a prestação vai junto|1
+Touro|Bronze que atrai turista em Wall Street|1
+Marx|Previu o fim do patrão|1
+Líder|Come por último, no livro de Sinek|3
+Porto|Greve nele para a exportação|2
+Churn|Pesadelo de quem vive de assinatura|3
+Bezos|Vendia livros na garagem|1
