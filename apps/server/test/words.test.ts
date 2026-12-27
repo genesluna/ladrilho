@@ -18,7 +18,12 @@ beforeAll(async () => {
   await words.seed(files);
 }, 30_000);
 
-const rested = () => db.query('update words set last_used_at = null, clue_used_at = null');
+/** Quem joga nestes testes, salvo quando o teste diz outra pessoa. */
+const US = ['nós'];
+const rested = async () => {
+  await db.query('delete from seen_clues');
+  await db.query('update words set last_used_at = null, clue_used_at = null');
+};
 
 describe('palavras no Postgres', () => {
   it('carga repetida não duplica e respeita edição manual', async () => {
@@ -65,22 +70,22 @@ describe('palavras no Postgres', () => {
 
   it('continua montando grades depois de muitas partidas', async () => {
     // Já aconteceu: as curtas iam para o fim da fila e, da segunda partida em diante, nada fechava.
-    await words.touch(Object.values(files).flat());
+    await words.touch(Object.values(files).flat(), US);
     for (const themes of [['mistura'], ['dev'], ['arte', 'natureza']] as ThemeId[][])
-      expect((await generateSoftly(await words.deal(themes), { w: 11, h: 15 })).words.length).toBeGreaterThan(40);
+      expect((await generateSoftly(await words.deal(themes, 2, US), { w: 11, h: 15 })).words.length).toBeGreaterThan(40);
     await rested();
   });
 
   it('o que saiu perde a preferência e a recupera em dois meses, sem sumir da partida', async () => {
     const word = files.arte.find((e) => e.grid.length === 9)!;
     const fit = async () => {
-      const { main, filler } = await words.deal(['arte']);
+      const { main, filler } = await words.deal(['arte'], 2, US);
       return [...main, ...filler].find((e) => e.grid === word.grid)!.fit!;
     };
     const before = await fit();
-    await words.touch([word]);
+    await words.touch([word], US);
     const tired = await fit();
-    const age = (days: number) => db.query(`update words set last_used_at = now() - make_interval(days => $2), clue_used_at = now() - make_interval(days => $2) where grid = $1`, [word.grid, days]);
+    const age = (days: number) => db.query(`update seen_clues set seen_at = now() - make_interval(days => $2) where grid = $1`, [word.grid, days]);
     // Cinco semanas: quem joga uma vez por semana ainda se lembra dela.
     await age(35);
     const halfway = await fit();
@@ -97,17 +102,17 @@ describe('palavras no Postgres', () => {
     const [old, recent] = files.palavras.filter((e) => e.grid.length === 9 && e.level === 2 && count.get(e.grid) === 1);
     const between = files.palavras.filter((e) => e.grid.length < 9).slice(0, 500);
     const fit = async (word: Entry) => {
-      const { main, filler } = await words.deal(['palavras']);
+      const { main, filler } = await words.deal(['palavras'], 2, US);
       return [...main, ...filler].find((e) => e.grid === word.grid)!.fit!;
     };
     const rest = await fit(old);
     expect(await fit(recent)).toBe(rest);
-    await words.touch([old]);
-    await words.touch(between);
-    await words.touch([recent]);
+    await words.touch([old], US);
+    await words.touch(between, US);
+    await words.touch([recent], US);
     // O relógio do banco de teste anda de milissegundo em milissegundo: sem afastar as saídas, duas seguidas empatam.
-    await db.query(`update words set last_used_at = now() - interval '2 hours' where grid = $1`, [old.grid]);
-    await db.query(`update words set last_used_at = now() - interval '1 hour' where grid = any($1)`, [between.map((e) => e.grid)]);
+    await db.query(`update seen_clues set seen_at = now() - interval '2 hours' where grid = $1`, [old.grid]);
+    await db.query(`update seen_clues set seen_at = now() - interval '1 hour' where grid = any($1)`, [between.map((e) => e.grid)]);
     const [far, near] = [await fit(old), await fit(recent)];
     expect(far).toBeLessThan(rest);
     expect(rest - far).toBeLessThan((rest - near) * 0.9);
@@ -120,10 +125,10 @@ describe('palavras no Postgres', () => {
     const seen: string[] = [];
     // Duas voltas: na segunda, as dicas saem na mesma ordem, da mais antiga para a mais recente.
     for (let k = 0; k < own.length * 2; k++) {
-      const all = (await words.deal(['mistura'])).filler.filter((e) => e.grid === 'ZZZ');
+      const all = (await words.deal(['mistura'], 2, US)).filler.filter((e) => e.grid === 'ZZZ');
       expect(all).toHaveLength(1);
       seen.push(all[0].clue);
-      await words.touch(all);
+      await words.touch(all, US);
     }
     expect(new Set(seen.slice(0, own.length)).size).toBe(own.length);
     expect(seen.slice(own.length)).toEqual(seen.slice(0, own.length));
@@ -134,10 +139,13 @@ describe('palavras no Postgres', () => {
   it('dica já vista cede a vez à inédita mesmo depois do descanso, mas não à de outro tema', async () => {
     const own = (theme: ThemeId, clue: string): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level: 2 });
     const pick = async () => {
-      const { main, filler } = await words.deal(['dev']);
+      const { main, filler } = await words.deal(['dev'], 2, US);
       return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
     };
-    const usedLongAgo = async (clue: string, days: number) => db.query(`update words set clue_used_at = now() - $2 * interval '1 day' where clue = $1`, [clue, days]);
+    const usedLongAgo = async (clue: string, days: number) => {
+      await words.touch([{ grid: 'ZZZ', clue }], US);
+      await db.query(`update seen_clues set seen_at = now() - $2 * interval '1 day' where clue = $1`, [clue, days]);
+    };
     await words.seed({ dev: [...files.dev, own('dev', 'Vista'), own('dev', 'Inédita')], qa: [...files.qa, own('qa', 'De fora')] });
     await usedLongAgo('Vista', 90);
     // O sorteio embaralha as candidatas: com empate, em doze vezes a já vista sairia ao menos uma.
@@ -145,6 +153,50 @@ describe('palavras no Postgres', () => {
     await usedLongAgo('Inédita', 70);
     for (let k = 0; k < 12; k++) expect(await pick()).toBe('Vista');
     await words.seed(files);
+    await rested();
+  });
+
+  /** Preferência da palavra e a dica escolhida, para quem está na mesa. */
+  const drawn = async (grid: string, people: string[]) => {
+    const { main, filler } = await words.deal(['mistura'], 2, people);
+    const { fit, clue } = [...main, ...filler].find((e) => e.grid === grid)!;
+    return { fit, clue };
+  };
+
+  it('só descansa o que alguém da mesa viu: a partida de estranhos não gasta as palavras de ninguém', async () => {
+    const own: Entry[] = ['Uma', 'Outra'].map((clue) => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme: 'curtas', level: 2 }));
+    await words.seed({ curtas: [...files.curtas, ...own] });
+    const { fit } = await drawn('ZZZ', ['Ana']);
+    await words.touch([own[0]], ['estranho']);
+    expect((await drawn('ZZZ', ['Ana'])).fit).toBe(fit);
+    expect((await drawn('ZZZ', [])).fit).toBe(fit);
+    // Basta uma pessoa ter visto: a palavra cansa, e vem a outra dica.
+    const mixed = await drawn('ZZZ', ['Ana', 'estranho']);
+    expect(mixed.fit).toBeLessThan(fit!);
+    expect(mixed.clue).toBe('Outra');
+    await words.seed(files);
+    await rested();
+  });
+
+  it('com várias pessoas, conta quem viu por último', async () => {
+    const word = files.arte.find((e) => e.grid.length === 9)!;
+    const { fit } = await drawn(word.grid, ['Ana', 'Bia']);
+    await words.touch([word], ['Ana', 'Bia']);
+    const tired = await drawn(word.grid, ['Bia']);
+    await db.query(`update seen_clues set seen_at = now() - interval '61 days' where person = 'Ana'`);
+    expect((await drawn(word.grid, ['Ana'])).fit).toBe(fit);
+    expect((await drawn(word.grid, ['Ana', 'Bia'])).fit).toBeCloseTo(tired.fit!, 2);
+    await rested();
+  });
+
+  it('o histórico de antes dos códigos vale para todos, até vencer', async () => {
+    const word = files.arte.find((e) => e.grid.length === 9)!;
+    const { fit } = await drawn(word.grid, ['Ana']);
+    const old = (days: number) => db.query('update words set last_used_at = now() - make_interval(days => $2), clue_used_at = now() - make_interval(days => $2) where grid = $1', [word.grid, days]);
+    await old(10);
+    expect((await drawn(word.grid, ['Ana'])).fit).toBeLessThan(fit!);
+    await old(61);
+    expect((await drawn(word.grid, ['Ana'])).fit).toBe(fit);
     await rested();
   });
 

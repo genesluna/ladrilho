@@ -20,6 +20,8 @@ await migrate(db);
 const words = new WordsService(db);
 await words.seed(readWords());
 
+/** O grupo que volta sempre: basta uma pessoa. */
+const GROUP = ['grupo'];
 /** Quem joga nota a palavra que volta em poucas rodadas. */
 const SOON = 5;
 /** Tetos das faixas de intervalo, em rodadas. */
@@ -30,7 +32,7 @@ const themed: number[] = [];
 let slowest = 0;
 let failed = 0;
 for (let round = 0; round < +rounds; round++) {
-  const deal = await words.deal(theme.split('+') as ThemeId[], +level as Level);
+  const deal = await words.deal(theme.split('+') as ThemeId[], +level as Level, GROUP);
   const used = new Map<string, string>();
   for (const kind of PAGES_DEFAULT)
     for (let k = 0; k < PAGES[kind].grids; k++) {
@@ -45,12 +47,12 @@ for (let round = 0; round < +rounds; round++) {
       slowest = Math.max(slowest, performance.now() - t);
     }
   const uses = [...used].map(([grid, clue]) => ({ grid, clue }));
-  await words.touch(uses);
+  await words.touch(uses, GROUP);
   const main = new Set(deal.main.map((e) => e.grid));
   history.push(uses);
   themed.push(uses.filter((u) => main.has(u.grid)).length / Math.max(1, uses.length));
   // O relógio anda: o descanso das palavras é contado em dias.
-  await db.query(`update words set last_used_at = last_used_at - $1::interval, clue_used_at = clue_used_at - $1::interval`, [`${gap} hours`]);
+  await db.query(`update seen_clues set seen_at = seen_at - $1::interval`, [`${gap} hours`]);
 }
 
 const seen = new Map<string, Use[]>();

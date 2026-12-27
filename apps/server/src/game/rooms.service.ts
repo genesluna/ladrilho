@@ -1,6 +1,6 @@
 import { randomBytes, randomInt } from 'node:crypto';
 import { Inject, Injectable } from '@nestjs/common';
-import type { ClientMsg, Invitation, ServerMsg } from '@ladrilho/shared';
+import { MAX_PLAYERS, type ClientMsg, type Invitation, type ServerMsg } from '@ladrilho/shared';
 import type { WebSocket } from 'ws';
 import { WordsService } from '../words/words.service.ts';
 import { Room } from './room.ts';
@@ -9,11 +9,16 @@ import { Room } from './room.ts';
 const GRACE = { lobby: 25_000, playing: 5 * 60_000, finished: 60_000 };
 const EMPTY_ROOM_TTL = 10 * 60_000;
 const CODE_LETTERS = 'ABCDEFGHJKLMNPQRSTUVXZ';
+const PERSON = /^[\w-]{16,64}$/;
+/** Quantas pessoas por mesa têm o histórico gravado ao entrar no meio: o código vem do cliente, e trocá-lo em laço encheria o banco. */
+const LATE = 4 * MAX_PLAYERS;
 
 interface Seat {
   room: Room;
   id: string;
   token: string;
+  /** Código do navegador, para saber o que a pessoa já viu. Não vai para os outros nem para o log. */
+  person: string;
   socket: WebSocket | null;
   timer?: NodeJS.Timeout;
 }
@@ -23,6 +28,7 @@ export class RoomsService {
   private readonly rooms = new Map<string, Room>();
   private readonly seats = new Map<string, Seat>(); // por id do jogador
   private readonly bySocket = new Map<WebSocket, Seat>();
+  private readonly late = new WeakMap<Room, Set<string>>();
 
   constructor(@Inject(WordsService) private readonly words: WordsService) {}
 
@@ -38,11 +44,25 @@ export class RoomsService {
       if (room.full) return deliver(socket, { t: 'error', code: 'full', text: 'Essa mesa já está completa.' });
     } else room = this.open();
 
-    const seat: Seat = { room, id: randomBytes(6).toString('hex'), token: randomBytes(18).toString('base64url'), socket };
+    const seat: Seat = {
+      room, id: randomBytes(6).toString('hex'), token: randomBytes(18).toString('base64url'), socket,
+      // Sem código, o lugar ganha um: ao menos nesta mesa as palavras não se repetem.
+      person: typeof msg.person === 'string' && PERSON.test(msg.person) ? msg.person : randomBytes(16).toString('hex'),
+    };
     this.seats.set(seat.id, seat);
     this.bySocket.set(socket, seat);
     room.add(seat.id, msg.name, msg.color, msg.avatar);
     this.welcome(seat);
+    this.catchUp(seat);
+  }
+
+  /** Quem chega no meio também vê o que já está na mesa. */
+  private catchUp({ room, person }: Seat) {
+    if (!room.shown.length) return;
+    const late = this.late.get(room) ?? new Set();
+    if (!late.has(person) && late.size >= LATE) return;
+    this.late.set(room, late.add(person));
+    void this.words.touch(room.shown, [person]);
   }
 
   invitation(code: string): Invitation | null {
@@ -94,17 +114,22 @@ export class RoomsService {
     let code: string;
     do code = Array.from({ length: 4 }, () => CODE_LETTERS[randomInt(CODE_LETTERS.length)]).join('');
     while (this.rooms.has(code));
-    const room = new Room(code, {
+    const room: Room = new Room(code, {
       send: (id, msg) => {
         const socket = this.seats.get(id)?.socket;
         if (socket) deliver(socket, msg);
       },
-      deal: (themes, level) => this.words.deal(themes, level),
-      onDealt: (used) => void this.words.touch(used),
+      deal: (themes, level) => this.words.deal(themes, level, this.people(room)),
+      onDealt: (used) => void this.words.touch(used, this.people(room)),
       onFinished: (match) => void this.words.record(match),
     });
     this.rooms.set(code, room);
     return room;
+  }
+
+  /** Os códigos de quem tem lugar na mesa. Duas abas do mesmo navegador são um código só. */
+  private people(room: Room): string[] {
+    return [...new Set([...this.seats.values()].filter((s) => s.room === room).map((s) => s.person))];
   }
 
   private welcome(seat: Seat) {

@@ -131,13 +131,18 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
 
 ### Rodízio
 
-- A palavra que vai à mesa perde preferência e a recupera em 60 dias, a que saiu há mais tempo antes da mais recente
-  (`TIRED`, `REST_DAYS` e `HALF`).
+- **O descanso é de quem joga, não do servidor.** Só se cansa a palavra que alguém sentado à mesa já viu, mesmo que tenha
+  sido em outra. A partida de desconhecidos não gasta as palavras de ninguém.
+- Essa palavra perde preferência e a recupera em 60 dias, a que saiu há mais tempo antes da mais recente (`TIRED`,
+  `REST_DAYS` e `HALF`). Se várias pessoas a viram, conta a vez mais recente.
+- Não há login: cada navegador guarda um código aleatório (`ladrilho.pessoa`) e o envia ao entrar. Trocar de aparelho, abrir
+  uma aba anônima ou limpar os dados começa outro, sem passado; o que os demais da mesa viram continua valendo.
 - **Nada é retirado do sorteio.** Sem as curtas, nenhuma grade fecha, e tirar à força as que saíram há pouco já deixou
   grades sem fechar.
 - Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair. A que nunca
   saiu passa na frente mesmo das que já descansaram (`SEEN`), mas não tira o lugar da dica do tema pedido.
-- Conta como saída a página que abriu. As palavras de uma página que a mesa não chegou a ver não se cansam.
+- Conta como saída a página que abriu. As palavras de uma página que a mesa não chegou a ver não se cansam. Para
+  quem entra no meio, contam as páginas já abertas.
 
 Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o
 `repeat` de antes e depois. Acrescentou muitas curtas? Compare também: resposta nova ainda não saiu, o rodízio a

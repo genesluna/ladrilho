@@ -113,6 +113,8 @@ As mensagens são JSON com o tipo em `t`. A lista completa são as uniões `Clie
 - As casas são numeradas em sequência por toda a rodada, passando de uma grade para a outra (`GridView.at`).
 - `join` e `leave` são tratados em `RoomsService`, e o resto, em `Room.handle`.
 - O token do `welcome` é o que devolve o lugar a quem reconecta. Quem o tem ocupa o lugar: não o registre em log.
+- O `person` do `join` é o código do navegador, que diz ao sorteio o que a pessoa já viu. Fica em `RoomsService`: `Room` não o
+  conhece, e ele não vai para os outros nem para o log.
 - Mensagem inválida é ignorada, sem resposta. Mensagens demais fecham a conexão com o código 4008, e abrir o mesmo lugar
   em outra janela fecha a antiga com o 4001.
 

@@ -268,7 +268,8 @@ export interface Invitation {
 }
 
 export type ClientMsg =
-  | { t: 'join'; code?: string; name: string; color: number; avatar: number; token?: string }
+  /** `person` é o código aleatório do navegador: diz quais palavras ele já viu, e nunca chega aos outros. */
+  | { t: 'join'; code?: string; name: string; color: number; avatar: number; token?: string; person?: string }
   | { t: 'leave' }
   /** Trocar de bicho ou de cor, fora da partida. */
   | { t: 'look'; color: number; avatar: number }
