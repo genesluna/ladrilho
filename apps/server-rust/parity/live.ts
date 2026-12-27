@@ -188,8 +188,12 @@ async function script(base: string) {
     if (word.id === 0) twin.say({ t: 'rate', word: 0, rating: 'boa' });
   }
   words = solved().size;
-  for (const msg of twin.take()) paths(msg, msg.t, kinds);
-  notes.push(['formatos até o fim', [...kinds].sort()]);
+  // A conferência automática só acontece em algumas partidas: é ela que manda os jogadores outra vez e pinta palavras.
+  for (const msg of twin.take()) if (msg.t !== 'player') paths(msg, msg.t, kinds);
+  notes.push([
+    'formatos até o fim',
+    [...kinds].filter((path) => !/^page\..*color: number$/.test(path)).sort(),
+  ]);
   notes.push(['a mesa viu todas as palavras', words === bia.game!.puzzle.words.length]);
   await pause(300);
   await http('/api/ranking');
