@@ -1,6 +1,6 @@
 import { Inject, Injectable, Logger, type OnModuleInit } from '@nestjs/common';
 import type { Deal } from '@ladrilho/engine';
-import { CRAFT_THEMES, LEVEL_DEFAULT, plain, type Level, type RankRow, type ThemeId } from '@ladrilho/shared';
+import { CRAFT_THEMES, LEVEL_DEFAULT, plain, type Level, type RankRow, type Rating, type ThemeId } from '@ladrilho/shared';
 import { DB, type Db } from '../db/db.ts';
 import type { MatchRecord, Used } from '../game/room.ts';
 import { readWords, type Entry } from './files.ts';
@@ -45,6 +45,15 @@ const stale = (age: number | null) => {
   if (age === null) return 0;
   return age < REST_DAYS ? 100 - age : SEEN + REST_DAYS / (age + REST_DAYS);
 };
+
+/** Uma dica que incomodou alguém, com os arquivos em que ela está hoje. */
+export interface Review {
+  themes: string[];
+  answer: string;
+  clue: string;
+  opened: number;
+  votes: Partial<Record<Rating, number>>;
+}
 
 @Injectable()
 export class WordsService implements OnModuleInit {
@@ -137,6 +146,43 @@ export class WordsService implements OnModuleInit {
         [people, used.map((u) => u.grid), used.map((u) => u.clue)],
       ),
     );
+  }
+
+  /** Um voto por pessoa e dica: votar de novo troca o anterior. */
+  async rate(person: string, word: Used, themes: ThemeId[], rating: Rating) {
+    await this.quietly(
+      this.db.query(
+        `insert into clue_votes (person, grid, clue, themes, rating) values ($1, $2, $3, $4, $5)
+         on conflict (person, grid, clue) do update set rating = excluded.rating, themes = excluded.themes, voted_at = excluded.voted_at`,
+        [person, word.grid, word.clue, themes.join('+'), rating],
+      ),
+    );
+  }
+
+  /** Uma mesa travou nesta dica e pediu a resposta. Só conta: uma linha por vez, e abrir palavras em laço encheria o banco. */
+  async opened(word: Used) {
+    await this.quietly(
+      this.db.query(
+        `insert into opened_clues (grid, clue) values ($1, $2)
+         on conflict (grid, clue) do update set times = opened_clues.times + 1, opened_at = excluded.opened_at`,
+        [word.grid, word.clue],
+      ),
+    );
+  }
+
+  /** As dicas que travaram uma mesa ou receberam voto ruim, das piores para as melhores. A que foi reescrita ou saiu some daqui. */
+  async toReview(): Promise<Review[]> {
+    const { rows } = await this.db.query<Review>(
+      `with votes as (select grid, clue, rating, count(*)::int as n from clue_votes group by grid, clue, rating),
+            tally as (select grid, clue, jsonb_object_agg(rating, n) as votes, coalesce(sum(n) filter (where rating <> 'boa'), 0)::int as bad from votes group by grid, clue)
+       select array_agg(w.theme order by w.theme) as themes, min(w.answer) as answer, w.clue,
+              coalesce(s.times, 0) as opened, coalesce(t.votes, '{}') as votes
+       from words w left join tally t on t.grid = w.grid and t.clue = w.clue left join opened_clues s on s.grid = w.grid and s.clue = w.clue
+       where w.active and (t.bad > 0 or s.times > 0)
+       group by w.grid, w.clue, t.votes, t.bad, s.times
+       order by coalesce(s.times, 0) + coalesce(t.bad, 0) desc, opened desc, w.clue`,
+    );
+    return rows;
   }
 
   async record(m: MatchRecord) {

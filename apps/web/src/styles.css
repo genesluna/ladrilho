@@ -11,6 +11,7 @@
   --glaze-9: #5b2fa8;
   --glaze-10: #a3122f;
   --glaze-11: #2a2d36;
+  --gold: #8a6a24;
   --cobalt: #1d3f9b;
   --cobalt-deep: #142d73;
   --ink: #1b2440;
@@ -211,6 +212,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .levels small { color: var(--ink-2); font-size: 0.88rem; }
 @media (hover: hover) { .levels input:not(:checked) + span:hover { color: var(--ink); background: rgb(255 255 255 / 0.6); } }
 .hints label { position: relative; display: flex; align-items: center; gap: 14px; min-height: 58px; padding: 8px 14px; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px var(--line) inset, 0 2px 0 var(--line); cursor: pointer; }
+.hints label + label { margin-top: 9px; }
 .hints span { flex: 1; display: grid; }
 .hints b { font-weight: 620; }
 .hints small { color: var(--ink-2); font-size: 0.88rem; }
@@ -366,6 +368,24 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .cluebar .text { font-size: 1.16rem; line-height: 1.28; font-weight: 560; text-wrap: pretty; }
 .acts { display: flex; gap: 8px; }
 .acts b { font-variant-numeric: tabular-nums; }
+/* Segundo toque e voto na dica */
+.cluebar .btn.sure { color: var(--alert); box-shadow: 0 0 0 2px var(--alert) inset, 0 3px 0 var(--line); white-space: nowrap; }
+.btn.thumb[aria-pressed='true'] { background: var(--cobalt); color: #fff; box-shadow: 0 2px 3px rgb(0 0 0 / 0.25) inset; transform: translateY(3px); }
+.why { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.why small { flex-basis: 100%; color: var(--ink-2); font-size: 0.88rem; }
+.why .btn { min-height: 40px; padding: 0 12px; }
+.ask { width: min(440px, 100% - 20px); gap: 8px; }
+.ask .why { order: 1; }
+.ask .was { font-family: 'Young Serif', serif; font-weight: 400; color: var(--cobalt); }
+.hardest { display: grid; gap: 4px; }
+.hardest > small { color: var(--ink-2); }
+.hardest ul { display: grid; gap: 14px; margin: 8px 0 10px; }
+.hardest li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.hardest li > div:first-child { flex: 1 1 0; min-width: 150px; display: grid; line-height: 1.3; }
+.hardest li > div:first-child b { font: 1.02rem/1.35 'Young Serif', serif; color: var(--cobalt); }
+.hardest li > div:first-child span { font-size: 0.94rem; }
+.hardest li > div:first-child small { color: var(--ink-2); font-size: 0.85rem; }
+.hardest li .btn { min-height: 42px; padding: 0 11px; }
 /* Conferência */
 .vote { position: absolute; z-index: 2; left: 50%; bottom: 10px; translate: -50% 0; width: max-content; max-width: min(600px, 100% - 20px); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 14px; padding: 12px 16px; }
 .vote p { flex: 1 1 190px; }
@@ -444,6 +464,9 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .narrow .acts { gap: 4px; }
 .narrow .acts .btn { padding: 0 10px; min-height: 42px; }
 .narrow .acts .check span { display: none; }
+/* O botão à espera do segundo toque cresce sobre os vizinhos, e continua debaixo do dedo. */
+.narrow .acts:has(.sure) > :not(.sure, .check) { display: none; }
+@media (max-width: 560px) { .narrow .peek-btn span { display: none; } }
 .narrow .reveal { min-height: 92px; }
 .float-tools { position: absolute; right: 2px; bottom: 6px; display: grid; gap: 9px; }
 .toast { position: absolute; left: 6px; right: 62px; bottom: 8px; padding: 9px 13px; border-radius: 13px 13px 13px 4px; text-align: left; background: var(--porcelain); box-shadow: var(--shadow); animation: settle 0.3s; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }

@@ -4,6 +4,8 @@ import { useStore } from '../game/store.ts';
 import { useVoice } from '../game/voice.ts';
 import { Crown, Headset, MicOff } from './icons.tsx';
 
+/** Ouro velho: a palavra que a mesa abriu não é de ninguém. */
+export const goldVar = { '--glaze': 'var(--gold)' } as React.CSSProperties;
 export const glazeVar = (color: number) => ({ '--glaze': `var(--glaze-${color})` }) as React.CSSProperties;
 
 export const portrait = (avatar: number) => `/avatars/${avatar}.webp`;

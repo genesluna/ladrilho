@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch --clear-screen=false src/main.ts",
-    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --target=node26 --packages=external --alias:@ladrilho/shared=../../packages/shared/src/index.ts --alias:@ladrilho/engine=../../packages/engine/src/index.ts --outfile=dist/main.js",
+    "build": "esbuild src/main.ts src/words/votes.ts --bundle --platform=node --format=esm --target=node26 --packages=external --alias:@ladrilho/shared=../../packages/shared/src/index.ts --alias:@ladrilho/engine=../../packages/engine/src/index.ts --outbase=src --outdir=dist",
     "check": "tsc -p .",
     "test": "vitest run --testTimeout=30000",
     "coverage": "vitest run --coverage --coverage.reporter=lcov --coverage.include=src/** --testTimeout=30000",
@@ -13,7 +13,8 @@
     "words:new": "tsx src/words/fresh.ts",
     "batch": "tsx src/words/batch.ts",
     "levels": "tsx src/words/levels.ts",
-    "repeat": "tsx src/words/repeat.ts"
+    "repeat": "tsx src/words/repeat.ts",
+    "votes": "tsx src/words/votes.ts"
   },
   "dependencies": {
     "@nestjs/common": "^12.7.6",

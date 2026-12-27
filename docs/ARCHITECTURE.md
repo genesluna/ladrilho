@@ -49,7 +49,7 @@ Em produção é um processo só: o servidor também entrega o cliente compilado
 | `GameGateway` | conexões, limite de mensagens, leitura do JSON | mesas e regras |
 | `RoomsService` | quem está em qual mesa, códigos, reconexão, servidores de voz | regras do jogo |
 | `Room` | todas as regras de uma mesa | rede, NestJS e banco |
-| `WordsService` | carga dos arquivos, sorteio, rodízio e ranking | mesas em andamento |
+| `WordsService` | carga dos arquivos, sorteio, rodízio, votos nas dicas e ranking | mesas em andamento |
 | `packages/engine` | montar uma grade com as palavras que recebe | todo o resto |
 
 Os endereços HTTP estão em `main.ts`: `/health`, `/api/ranking` e `/api/mesa/:code`, que diz de quem é o convite.
@@ -113,6 +113,9 @@ As mensagens são JSON com o tipo em `t`. A lista completa são as uniões `Clie
 - As casas são numeradas em sequência por toda a rodada, passando de uma grade para a outra (`GridView.at`).
 - `join` e `leave` são tratados em `RoomsService`, e o resto, em `Room.handle`.
 - O token do `welcome` é o que devolve o lugar a quem reconecta. Quem o tem ocupa o lugar: não o registre em log.
+- `check` e `open` abrem ou apoiam um voto da mesa, e o `vote` diz qual pelo campo `word`. A palavra aberta chega como um
+  `verdict` com `opened`.
+- O `rate` não tem resposta nem vai para os outros: a opinião sobre a dica só chega ao banco.
 - O `person` do `join` é o código do navegador, que diz ao sorteio o que a pessoa já viu. Fica em `RoomsService`: `Room` não o
   conhece, e ele não vai para os outros nem para o log.
 - Mensagem inválida é ignorada, sem resposta. Mensagens demais fecham a conexão com o código 4008, e abrir o mesmo lugar

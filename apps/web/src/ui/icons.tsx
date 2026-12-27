@@ -17,6 +17,7 @@ export const Chat = icon(<path d="M4 6.500A2.500 2.500 0 0 1 6.500 4h11A2.500 2.
 export const List = icon(<path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01" />);
 export const Send = icon(<path d="M4 12 20 4l-5 16-3.500-6.500z" />);
 export const Reveal = icon(<><path d="M9.500 18h5M10.500 21h3" /><path d="M12 3a6 6 0 0 0-3.700 10.700c.7.6 1.200 1.400 1.200 2.300h5c0-.9.5-1.700 1.200-2.300A6 6 0 0 0 12 3z" /></>);
+export const Eye = icon(<><path d="M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z" /><circle cx="12" cy="12" r="3" /></>);
 export const Hand = icon(<path d="M7.500 12V6.500a1.500 1.500 0 0 1 3 0V11V4.500a1.500 1.500 0 0 1 3 0V11V6a1.500 1.500 0 0 1 3 0v7.500M7.500 12v2l-1.800-2.200a1.500 1.500 0 0 0-2.400 1.800l3.200 4.900A6 6 0 0 0 11.500 21H12a6 6 0 0 0 6-6V9" />);
 export const Copy = icon(<><rect x="8.500" y="8.500" width="11.500" height="11.500" rx="2.500" /><path d="M15.500 8.500v-2A2.500 2.500 0 0 0 13 4H6.500A2.500 2.500 0 0 0 4 6.500V13a2.500 2.500 0 0 0 2.500 2.500h2" /></>);
 export const Check = icon(<path d="m5 12.500 4.500 4.500L19 7" />);
@@ -37,3 +38,5 @@ export const Plus = icon(<path d="M12 5v14M5 12h14" />);
 export const Tune = icon(<><path d="M4 7h9M19 7h1M4 17h2M12 17h8" /><circle cx="16" cy="7" r="2.500" /><circle cx="9" cy="17" r="2.500" /></>);
 export const Dice = icon(<><rect x="4" y="4" width="16" height="16" rx="4" /><path d="M8.500 8.500h.01M15.500 8.500h.01M12 12h.01M8.500 15.500h.01M15.500 15.500h.01" /></>);
 export const Crown = icon(<path d="m4 8 4 4 4-7 4 7 4-4-1.500 10h-13z" />);
+export const ThumbUp = icon(<path d="M7.500 11v9H5a1.500 1.500 0 0 1-1.500-1.500v-6A1.500 1.500 0 0 1 5 11zM7.500 11l4-7.500a2.300 2.300 0 0 1 2.300 2.300V9.500H18a2 2 0 0 1 2 2.400l-1.200 6.500a2 2 0 0 1-2 1.600H7.500" />);
+export const ThumbDown = icon(<path d="M16.500 13V4H19a1.500 1.500 0 0 1 1.500 1.500v6A1.500 1.500 0 0 1 19 13zM16.500 13l-4 7.500a2.300 2.300 0 0 1-2.300-2.300v-3.700H6a2 2 0 0 1-2-2.400l1.200-6.500a2 2 0 0 1 2-1.600h9.300" />);

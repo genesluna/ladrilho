@@ -10,7 +10,7 @@ const GRACE = { lobby: 25_000, playing: 5 * 60_000, finished: 60_000 };
 const EMPTY_ROOM_TTL = 10 * 60_000;
 const CODE_LETTERS = 'ABCDEFGHJKLMNPQRSTUVXZ';
 const PERSON = /^[\w-]{16,64}$/;
-/** Quantas pessoas por mesa têm o histórico gravado ao entrar no meio: o código vem do cliente, e trocá-lo em laço encheria o banco. */
+/** Quantas pessoas por mesa têm gravado o histórico de quem entra no meio, ou o voto nas dicas: o código vem do cliente, e trocá-lo em laço encheria o banco. */
 const LATE = 4 * MAX_PLAYERS;
 
 interface Seat {
@@ -31,6 +31,7 @@ export class RoomsService {
   private readonly seats = new Map<string, Seat>(); // por id do jogador
   private readonly bySocket = new Map<WebSocket, Seat>();
   private readonly late = new WeakMap<Room, Set<string>>();
+  private readonly voters = new WeakMap<Room, Set<string>>();
 
   constructor(@Inject(WordsService) private readonly words: WordsService) {}
 
@@ -62,9 +63,7 @@ export class RoomsService {
   /** Quem chega no meio também vê o que já está na mesa. */
   private catchUp({ room, person }: Seat) {
     if (!room.shown.length) return;
-    const late = this.late.get(room) ?? new Set();
-    if (!late.has(person) && late.size >= LATE) return;
-    this.late.set(room, late.add(person));
+    if (!admit(this.late, room, person)) return;
     void this.words.touch(room.shown, [person]);
   }
 
@@ -128,6 +127,11 @@ export class RoomsService {
       deal: (themes, level) => this.words.deal(themes, level, this.people(room)),
       onDealt: (used) => this.dealt(room, used),
       onFinished: (match) => void this.words.record(match),
+      onOpened: (word) => void this.words.opened(word),
+      onRated: (id, word, themes, rating) => {
+        const seat = this.seats.get(id);
+        if (seat && admit(this.voters, room, seat.person)) void this.words.rate(seat.person, word, themes, rating);
+      },
     });
     this.rooms.set(code, room);
     return room;
@@ -155,6 +159,14 @@ function iceServers(): RTCIceServer[] {
   const list: RTCIceServer[] = STUN_URL ? [{ urls: STUN_URL }] : [];
   if (TURN_URL) list.push({ urls: TURN_URL.split(','), username: TURN_USERNAME, credential: TURN_CREDENTIAL });
   return list;
+}
+
+/** Anota a pessoa na lista da mesa; `false` se ela é nova e a lista já encheu. */
+function admit(lists: WeakMap<Room, Set<string>>, room: Room, person: string): boolean {
+  const list = lists.get(room) ?? new Set();
+  if (!list.has(person) && list.size >= LATE) return false;
+  lists.set(room, list.add(person));
+  return true;
 }
 
 const reachable = (socket: WebSocket | null) => !!socket && socket.readyState === socket.OPEN;

@@ -13,14 +13,18 @@ const BIA = 'b'.repeat(32);
 const all: Entry[] = Object.values(readWords()).flat();
 let dealt: string[][];
 let touched: { used: Used[]; people: string[] }[];
+let votes: { person: string; rating: string }[];
 let rooms: RoomsService;
 
 beforeEach(() => {
   dealt = [];
   touched = [];
+  votes = [];
   rooms = new RoomsService({
     deal: async (_themes: unknown, _level: unknown, people: string[]) => (dealt.push(people), { main: [], filler: all }),
     touch: async (used: Used[], people: string[]) => void touched.push({ used, people }),
+    opened: async () => {},
+    rate: async (person: string, _word: Used, _themes: unknown, rating: string) => void votes.push({ person, rating }),
   } as unknown as WordsService);
 });
 
@@ -179,4 +183,22 @@ it('o código de uma pessoa não chega a ninguém', async () => {
   const sent = JSON.stringify([ana.got, bia.got]);
   expect(sent).not.toContain(ANA);
   expect(sent).not.toContain(BIA);
+});
+
+it('o voto na dica leva o código de quem votou, e trocá-lo em laço não enche o banco', async () => {
+  const ana = sit('Ana', ANA);
+  await start(ana.socket);
+  // Sozinha na mesa, o voto dela é a maioria.
+  rooms.handle(ana.socket, { t: 'open', word: 0 });
+  const vote = (socket: WebSocket, rating: 'boa' | 'errada') => rooms.handle(socket, { t: 'rate', word: 0, rating });
+  vote(ana.socket, 'errada');
+  expect(votes).toEqual([{ person: ANA, rating: 'errada' }]);
+  for (let k = 0; k < 200; k++) {
+    const { socket } = sit('Visita', String(k).padStart(32, '0'), ana.code);
+    vote(socket, 'boa');
+    rooms.handle(socket, { t: 'leave' });
+  }
+  expect(votes.length).toBeLessThan(60);
+  vote(ana.socket, 'boa');
+  expect(votes.at(-1)).toEqual({ person: ANA, rating: 'boa' });
 });
