@@ -55,7 +55,7 @@ Palavras e dicas são o melhor começo: não exigem programar, e o comando `word
 | --- | --- |
 | Palavras e dicas | `pnpm --filter @ladrilho/server words <tema>` não aponta problemas |
 | Níveis ou tabela `FIT` | `pnpm --filter @ladrilho/server levels dev qa` |
-| Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/server repeat dev 2 20` |
+| Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/server repeat dev 2 20 2` e `… 168` (horas entre rodadas) |
 | Gerador | `pnpm --filter @ladrilho/engine bench dev 11 15` |
 
 ## Commits
