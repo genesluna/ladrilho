@@ -1356,3 +1356,103 @@ Cancã|Offenbach o pôs no inferno de Orfeu|3
 Araçá|Azul, no disco mais estranho de Caetano|3
 Camarim|Tem espelho com lâmpadas e toalha branca|1
 Camille|Saint-Saëns do Carnaval dos Animais|3
+Lê|Não (?) partitura, e compôs Yesterday|2
+Lê|O pianista faz isso à primeira vista|2
+Pé|Marca o ritmo escondido na barra da calça|2
+Pé|Liga a distorção enquanto os dedos solam|2
+Praia|Garotos dela cantavam surfe em falsete|2
+Praia|O Ultraje avisou que ia invadir a sua|1
+Iê|Triplicado, batizou o rock da Jovem Guarda|1
+Iê|Grito que abre a roda de capoeira|2
+Na|Repetida até virar o tema do Batman|1
+Na|Sílaba do coro que não larga Hey Jude|1
+Vento|Da mudança, no assobio dos Scorpions|2
+Vento|Dylan jura que a resposta está nele|2
+Coco|Harry Nilsson o misturou com limão|3
+Coco|Uma metade em cada mão, e o rádio galopa|2
+Pau|De chuva, soa como temporal de bolso|2
+Pau|Bate em outro e vira maculelê|2
+Amigo|Roberto o cantou para Erasmo|1
+Amigo|Milton o guarda debaixo de sete chaves|1
+Carta|Elvis a recebeu de volta sem abrir|2
+Carta|Os Beatles cobravam uma do carteiro|2
+Rua|Martha Reeves a encheu de gente dançando|3
+Rua|Sem ela, o Carnaval fica trancado no salão|1
+BPM|Playlist de corrida se guia por ele (sigla)|2
+BPM|O DJ iguala o das duas músicas (sigla)|2
+Se|Gil a pôs antes de falar com Deus|2
+Se|Dúvida miúda que virou hit de Djavan|2
+Fogo|Jim Morrison pediu que o acendessem|2
+Fogo|Smoke on the Water nasceu de um, em Montreux|2
+Fim|Os Doors o cantaram por onze minutos|3
+Fim|Aplaudir antes dele, no concerto, dá vergonha|1
+Rosa|O Floyd teria esta cor em português|2
+Rosa|Valsa de Pixinguinha que um mecânico letrou|3
+Eva|A Rádio Táxi a levou embora numa astronave|2
+Eva|Umberto Tozzi a cantou primeiro, em italiano|3
+Nome|Artístico, esconde o da certidão|1
+Nome|Prince trocou o seu por um símbolo|2
+Mesa|De bar, vira pandeiro depois da terceira|1
+Mesa|Tem cem botões e nenhuma comida|2
+Água|Planeta, no piano de Guilherme Arantes|1
+Água|Handel fez o rei ouvir música sobre ela|2
+Ai|Suspiro que abre a saudade de Amélia|2
+Ai|Esticado, vira lamento de flamenco|2
+Natal|Então é, avisa Simone|1
+Natal|Bing Crosby o sonhava branco|2
+Mundo|Louis Armstrong o achou maravilhoso|1
+Mundo|Todos querem mandar nele, em Tears for Fears|2
+Lua|De São Jorge, na canção de Caetano|2
+Lua|Sinatra pediu que o levassem voando até ela|2
+Três|Integrantes do Police e dos Paralamas|2
+Três|Passarinhos na soleira de Bob Marley|2
+Morro|Zé Keti foi a voz dele|2
+Morro|Dois Irmãos, no violão de Chico|3
+Ato|O segundo começa sem quem ficou no bar|2
+Ato|Na ópera, separa-se com champanhe no saguão|2
+Copo|Batuca-se nele com a faca, antes do brinde|1
+Copo|Dedo molhado na borda, e ele canta|1
+Luz|Já foi de isqueiro, hoje é de celular no show|1
+Luz|Acende no teto e avisa: não tem mais bis|1
+Cão|Elvis reclamou de um que só chorava|2
+Cão|Latiu no fim do disco dos Beach Boys|3
+Unha|Dolly Parton batia as suas e compôs 9 to 5|3
+Unha|O violonista lixa, e não é vaidade|2
+Dedo|Um só cata o Parabéns no teclado|1
+Dedo|Sangrou no verão de 69, em Bryan Adams|3
+Mãe|Roberto a chamou de Lady Laura|2
+Mãe|Freddie Mercury lhe confessa um crime|2
+Raiz|Sertanejo de antes do universitário|1
+Raiz|O Sepultura foi buscá-la com os xavantes|2
+Vela|Ao vento, foi de Marilyn e depois de Diana|2
+Vela|Haydn fez cada músico soprar a sua e sair|2
+DVD|Todo sertanejo grava o seu ao vivo|1
+DVD|Toca show do Roupa Nova na churrascaria|1
+Dente|Hendrix solava com ele|2
+Dente|Freddie Mercury tinha quatro a mais|2
+Som|Passa-se horas antes do show|1
+Som|Do silêncio, para Simon e Garfunkel|2
+Leão|Elton John compôs para um que perdeu o pai|2
+Leão|Dorme esta noite, num hit nascido zulu|3
+Raio|Corta o rosto de Bowie na capa do disco|2
+Raio|Separa AC de DC no logotipo|2
+Anel|De fogo, com Johnny Cash caindo dentro|3
+Anel|Beyoncé cobrou: gostou, pusesse um|1
+Noite|Sinatra a passou com estranhos|2
+Noite|Feliz, foi composta na Áustria para violão|2
+Palma|Percussão que todo mundo traz de casa|1
+Palma|Fora do tempo, entrega a plateia|1
+Rei|Morou em Graceland, de macacão branco|1
+Rei|Abre o Carnaval com a chave da cidade|1
+Ir|Dilema do Clash: ficar ou (?)|2
+Ir|Tim Maia às vezes desistia de (?) ao seu show|2
+Verão|Vivaldi pôs tempestade no dele|3
+Verão|Travolta e Olivia contam o seu aos amigos|2
+Amor|Tudo de que você precisa, para os Beatles|1
+Amor|Tina perguntou o que ele tem a ver com isso|2
+TV|Mostrou Elvis só da cintura para cima (sigla)|2
+TV|Roqueiro a jogava da janela do hotel (sigla)|2
+Foto|Na faixa de pedestres, todo fã tira em Londres|1
+Foto|Do ídolo, colada na porta do armário|1
+Conta|Baterista (?) até quatro, e a banda entra|1
+Conta|Do bar, come metade do cachê|1
