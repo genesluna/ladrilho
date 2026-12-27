@@ -1205,3 +1205,103 @@ Bula|Lutero queimou a dele|3
 Ararat|Monte sagrado dos armênios, hoje turco|3
 Capitel|O jônico tem voluta; o coríntio, folhas|3
 Cartel|Medellín teve o de Escobar|2
+Ópera|Verdi fazia dela comício italiano|2
+Ópera|Uma levou os belgas à independência|3
+TV|Pôs o Vietnã na sala de jantar (sigla)|2
+TV|Elisabeth II foi coroada diante dela (sigla)|2
+Livro|Ficava acorrentado na biblioteca medieval|2
+Livro|Vermelho, na mão do guarda de Mao|2
+Bruxa|A mãe de Kepler foi acusada de ser uma|3
+Bruxa|Se boiasse no rio, era uma|2
+Uva|Baco andava com ela na cabeça|1
+Uva|Noé plantou, espremeu e passou da conta|2
+Manto|Raleigh teria forrado a poça com o dele|2
+Manto|São Martinho cortou o seu ao meio|3
+Lã|Por ela, o pasto inglês expulsou o camponês|2
+Lã|Recheio do assento do lorde no Parlamento|3
+Pá|Cavou a trincheira e também serviu de arma|2
+Pá|O arqueólogo a troca pelo pincel no fim|2
+Ré|Joana d'Arc, diante do bispo Cauchon|2
+Ré|Napoleão engatou depois de Moscou|2
+Asa|Os Wright a torciam para fazer curva|3
+Asa|Mercúrio a usava no pé|2
+Mil|Helena lançou (?) navios ao mar, diz o verso|2
+Mil|Garibaldi tomou a Sicília com (?) homens|2
+Oca|Assim era a barriga do cavalo de Troia|1
+Oca|A Terra era assim, para Halley|3
+Verde|Robin Hood o vestia para sumir no mato|1
+Verde|Terra (?), propaganda de Érico sobre o gelo|2
+Globo|Chaplin dançou com um, de bigodinho|2
+Globo|Behaim fez um sem a América em 1492|3
+Hora|Cada cidade tinha a sua, antes do trem|2
+Hora|A romana esticava no verão|3
+Voz|Demóstenes treinou a sua com pedras na boca|2
+Voz|Edison a prendeu num cilindro em 1877|2
+Duelo|Proibido por lei e marcado para o amanhecer|2
+Duelo|Galois passou a noite escrevendo antes do seu|3
+Céu|Cometa nele tirava o sono do rei|1
+Céu|O imperador chinês era filho dele|2
+Dois|Reis de Esparta ao mesmo tempo|2
+Dois|Tiros que Princip acertou em Sarajevo|3
+Eva|Perón, antes do diminutivo|2
+Eva|Levava a culpa no sermão medieval|1
+Osso|De santo, enchia igreja e hospedaria|2
+Osso|O chinês antigo lia a sorte nele|2
+Noiva|De branco, moda que a rainha Vitória firmou|2
+Noiva|Catarina de Aragão foi, de dois irmãos|3
+Fim|O (?) do começo, disse Churchill em 1942|3
+Fim|Fukuyama decretou o da História em 1989|2
+Vaca|Levou a culpa pelo incêndio de Chicago|3
+Vaca|Sua gordura no cartucho revoltou os sipaios|3
+Pi|Arquimedes o cercou com 96 lados|3
+Pi|Indiana quase o mudou por lei em 1897|2
+Ano|Quatro imperadores num só, depois de Nero|3
+Ano|Não houve o zero no nosso calendário|2
+OK|Nasceu de piada num jornal de Boston em 1839|2
+OK|Van Buren o levou à campanha de 1840|3
+LSD|A CIA o pôs no copo de quem não sabia (sigla)|2
+LSD|Coloria demais o verão de 1967 (sigla)|2
+Visto|Todo mundo em Casablanca esperava um|2
+Visto|Sugihara deu milhares, contra a ordem|3
+VI|George (?), o rei gago do cinema|2
+VI|Carlos (?) achava que era feito de vidro|3
+Dança|Da morte: esqueleto e papa de mãos dadas|2
+Dança|Estrasburgo não parou a de 1518|3
+Réu|Formoso, papa julgado depois de morto|3
+Réu|Carlos I, que não tirou o chapéu para o juiz|2
+Mala|Diplomática, ninguém pode abrir|2
+Mala|Nuclear, anda atrás do presidente americano|2
+Cera|Tussaud fez nela cabeças de guilhotinados|2
+Cera|Caderno de aluno romano, alisava e repetia|2
+Era|Um monge errou a conta e datou a nossa|3
+Era|A vitoriana tinha espartilho e fumaça|2
+Sul|Polo onde Scott achou a bandeira de Amundsen|2
+Sul|Metade do Vietnã que sumiu em 1975|2
+Casa|Branca, os ingleses a queimaram em 1814|2
+Casa|Dividida, não fica em pé, disse Lincoln|2
+JFK|Prometeu a Lua antes de 1970 (sigla)|1
+JFK|Marilyn cantou parabéns para ele (sigla)|1
+Rum|Ração diária do marujo inglês até 1970|2
+Rum|Sangue de Nelson, na gíria da marinha|3
+Luva|Jogada no chão, marcava duelo|1
+Luva|Perfumada, teria envenenado uma rainha|3
+Luz|Mais (?), teria pedido Goethe ao morrer|2
+Luz|Londres a apagava de medo da Luftwaffe|2
+Dó|O gladiador caído esperava (?) da arquibancada|1
+Dó|Credor romano sem (?) vendia o devedor|2
+Não|Venceu o plebiscito que tirou Pinochet|2
+Não|De Gaulle o disse duas vezes a Londres|3
+Dez|Um em cada (?) morria na punição da legião|2
+Dez|Dias que abalaram o mundo, para John Reed|2
+Moeda|César pôs o próprio rosto nela em vida|2
+Moeda|De cobre, pesava quase vinte quilos na Suécia|3
+Som|O foguete V-2 chegava antes dele|3
+Som|Yeager passou na frente dele em 1947|2
+Sopa|Luís XIV tomava quatro no mesmo jantar|3
+Sopa|Capone a serviu a desempregados em 1930|2
+Nota|Franklin está na de cem|1
+Nota|Forrou parede na Alemanha de 1923|2
+Ar|Berlim cercada comia o que vinha pelo (?)|2
+Ar|Montgolfier o esquentou para subir|2
+Eu|O Estado sou (?), teria dito Luís XIV|1
+Eu|César contou a guerra da Gália sem usar (?)|3
