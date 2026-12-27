@@ -170,6 +170,8 @@ export interface WordView {
   /** Preenchidos só depois que a conferência confirma a palavra. */
   answer?: string;
   color?: number;
+  /** A mesa desistiu dela e votou para ver a resposta. */
+  opened?: boolean;
 }
 
 export interface GridView {
@@ -199,6 +201,8 @@ export interface CellView {
   color: number | null;
   /** Lápis de quem escreveu a letra. */
   pen: number | null;
+  /** Dada pela lâmpada ou aberta pela mesa. */
+  hint?: boolean;
 }
 
 export interface Player {
@@ -232,6 +236,8 @@ export interface Vote {
   need: number;
   /** A grade encheu: a conferência acontece sozinha se ninguém mudar nada. */
   full: boolean;
+  /** O voto é para ver a resposta desta palavra, e não para conferir. */
+  word?: number;
   /** Tempo restante. */
   ms: number;
 }
@@ -247,7 +253,13 @@ export interface Verdict {
   name: string;
   color: number;
   gains: { id: string; points: number }[];
+  /** A mesa votou para ver a resposta: ninguém acertou. */
+  opened?: boolean;
 }
+
+/** O que se acha de uma dica. `ruim` é sem dizer o motivo; os outros três são motivos. */
+export const RATINGS = ['boa', 'ruim', 'confusa', 'errada', 'tema'] as const;
+export type Rating = (typeof RATINGS)[number];
 
 export interface ChatMsg {
   id: number;
@@ -271,6 +283,8 @@ export interface RoomView {
   draw: number;
   /** Se a partida dá letras reveladas. */
   allowHints: boolean;
+  /** A mesa pode votar para ver a resposta de uma palavra em que travou. */
+  allowOpen: boolean;
   players: Player[];
   chat: ChatMsg[];
   game: GameView | null;
@@ -291,8 +305,8 @@ export type ClientMsg =
   | { t: 'leave' }
   /** Trocar de bicho ou de cor, fora da partida. */
   | { t: 'look'; color: number; avatar: number }
-  /** Sem `scenery` ou `allowHints`, eles ficam como estão. */
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick; allowHints?: boolean }
+  /** Sem `scenery`, `allowHints` ou `allowOpen`, eles ficam como estão. */
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick; allowHints?: boolean; allowOpen?: boolean }
   | { t: 'start' }
   | { t: 'lobby' }
   | { t: 'cursor'; cell: number; dir: Dir }
@@ -300,6 +314,10 @@ export type ClientMsg =
   | { t: 'hint'; cell: number }
   | { t: 'help'; word: number }
   | { t: 'check' }
+  /** Pede, ou apoia, ver a resposta de uma palavra em que a mesa travou. */
+  | { t: 'open'; word: number }
+  /** Opinião sobre a dica de uma palavra já resolvida. Não vai para os outros; votar de novo troca o voto. */
+  | { t: 'rate'; word: number; rating: Rating }
   | { t: 'chat'; text: string }
   | { t: 'voice'; state: VoiceState }
   | { t: 'signal'; to: string; data: unknown };
@@ -310,7 +328,7 @@ export type ServerMsg =
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; draw: number; allowHints: boolean }
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; draw: number; allowHints: boolean; allowOpen: boolean }
   | { t: 'dealing'; on: boolean }
   | { t: 'game'; game: GameView }
   /** A página atual fechou: a mesma partida, com a próxima página aberta. */

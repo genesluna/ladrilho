@@ -1,7 +1,7 @@
 import type { ServerMsg, Verdict } from '@ladrilho/shared';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { erase, select, type } from '../src/game/play.ts';
-import { activeGrid, apply, get, hasGuess, player, useStore } from '../src/game/store.ts';
+import { activeGrid, apply, get, hasGuess, player, troubled, useStore } from '../src/game/store.ts';
 import { AMOR, ANA, bad, BIA, CACA, cell, cellsOfWord, fx, GATO, heard, person, reset, right, room, talk, TEMPO, TIO, TREM, welcome, wordText, WORDS } from './round.ts';
 
 vi.mock('../src/game/net.ts', () => ({ send: vi.fn() }));
@@ -205,6 +205,22 @@ describe('revelação', () => {
     for (const i of cellsOfWord(CACA)) expect(cell(i)).toMatchObject({ locked: true, color: ANA.color });
     expect(cell(7).color).toBe(BIA.color);
     expect(get().game!.puzzle.words[CACA]).toMatchObject({ answer: 'caça', color: ANA.color });
+  });
+
+  it('a palavra que a mesa abriu entra na grade sem dono nem pontos, e a tela pergunta da dica', () => {
+    welcome(room({ written: { [TEMPO]: 'TEMPO', [GATO]: 'GATA' }, wrong: [GATO] }));
+    apply({ t: 'help', word: TREM, by: 'bia' });
+    judge({ ...right(GATO, 'gato'), by: null, gains: [], opened: true });
+    shown(0);
+    expect(get().asking).toBeNull();
+    over();
+    expect(wordText(GATO)).toBe('GATO');
+    for (const i of cellsOfWord(GATO)) expect(cell(i)).toMatchObject({ locked: true, color: null, pen: null });
+    expect(get()).toMatchObject({ asking: GATO, game: { wrong: [] } });
+    expect(player('bia')!.score).toBe(BIA.score);
+    expect(heard('solve')).toEqual([]);
+    // No fim, as abertas vêm antes das que só deram trabalho.
+    expect(troubled(get())).toEqual([GATO, TREM]);
   });
 
   it('a palavra errada entra em wrong e continua editável', () => {

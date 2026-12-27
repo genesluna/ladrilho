@@ -12,6 +12,7 @@ import {
   PAGES_DEFAULT,
   PAGES_MAX,
   plain,
+  RATINGS,
   SCENERIES,
   tidyThemes,
   wordCells,
@@ -24,6 +25,7 @@ import {
   type PageKind,
   type Phase,
   type Player,
+  type Rating,
   type RoomView,
   type SceneryPick,
   type ServerMsg,
@@ -37,6 +39,8 @@ export const POINTS = { letter: 10, assist: 5 };
 const CHAT_KEEP = 80;
 const VOTE_MS = 30_000;
 const FULL_MS = 4_000;
+/** Cor da palavra que ninguém acertou: Ardósia, a mais neutra. */
+const OPENED = 7;
 
 interface Puzzle {
   pages: PageKind[];
@@ -92,6 +96,9 @@ export interface RoomDeps {
   /** Palavras e dicas que foram à mesa, para demorarem a voltar. */
   onDealt?: (used: Used[]) => void;
   onFinished?: (match: MatchRecord) => void;
+  /** A mesa desistiu desta palavra e viu a resposta. */
+  onOpened?: (word: Used, themes: ThemeId[]) => void;
+  onRated?: (playerId: string, word: Used, themes: ThemeId[], rating: Rating) => void;
   now?: () => number;
   rnd?: () => number;
 }
@@ -110,11 +117,12 @@ export class Room {
   scenery: SceneryPick = 'auto';
   private draw: number;
   allowHints = true;
+  allowOpen = true;
   private chat: ChatMsg[] = [];
   private chatId = 0;
   private game: Game | null = null;
   private dealing = false;
-  private vote: { ids: Set<string>; full: boolean; until: number; timer: NodeJS.Timeout } | null = null;
+  private vote: { ids: Set<string>; full: boolean; word?: number; until: number; timer: NodeJS.Timeout } | null = null;
 
   constructor(
     readonly code: string,
@@ -231,6 +239,7 @@ export class Room {
       scenery: this.scenery,
       draw: this.draw,
       allowHints: this.allowHints,
+      allowOpen: this.allowOpen,
       players: [...this.players.values()],
       chat: this.chat,
       game: this.gameView(),
@@ -257,6 +266,7 @@ export class Room {
         if (LEVELS.some((l) => l.id === msg.level)) this.level = msg.level;
         if (isSceneryPick(msg.scenery)) this.scenery = msg.scenery;
         if (typeof msg.allowHints === 'boolean') this.allowHints = msg.allowHints;
+        if (typeof msg.allowOpen === 'boolean') this.allowOpen = msg.allowOpen;
         return this.tellOptions();
       case 'start':
         if (id === this.host && this.phase !== 'playing') void this.start();
@@ -285,6 +295,10 @@ export class Room {
       }
       case 'check':
         return this.askCheck(p);
+      case 'open':
+        return this.askOpen(p, msg.word);
+      case 'rate':
+        return this.rate(p, msg.word, msg.rating);
       case 'chat': {
         const text = clean(msg.text, CHAT_MAX);
         if (text) this.say({ kind: 'chat', from: id, name: p.name, color: p.color, text });
@@ -301,7 +315,7 @@ export class Room {
   }
 
   private tellOptions() {
-    this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level, scenery: this.scenery, draw: this.draw, allowHints: this.allowHints });
+    this.all({ t: 'options', themes: this.themes, pages: this.pages, level: this.level, scenery: this.scenery, draw: this.draw, allowHints: this.allowHints, allowOpen: this.allowOpen });
   }
 
   /** O passo nunca completa a volta: entre todos os cenários, o mesmo não sai duas vezes seguidas. */
@@ -443,13 +457,50 @@ export class Room {
   }
 
   private askCheck(p: Player) {
-    if (this.phase !== 'playing' || this.vote?.full || !this.guesses().length) return;
+    if (this.phase !== 'playing' || this.vote?.full || this.vote?.word !== undefined || !this.guesses().length) return;
     if (!this.vote) this.openVote(false);
     this.vote!.ids.add(p.id);
     this.recount();
   }
 
-  private openVote(full: boolean) {
+  /** Ver a resposta de uma palavra: só com a maioria, porque não tem volta. */
+  private askOpen(p: Player, word: number) {
+    const w = this.allowOpen && this.phase === 'playing' ? this.game!.puzzle.words.find((x) => x.id === word) : undefined;
+    if (!w || this.game!.solved.has(w.id) || (this.vote && this.vote.word !== w.id)) return;
+    if (!this.vote) this.openVote(false, w.id);
+    this.vote!.ids.add(p.id);
+    this.recount();
+  }
+
+  /** Só a palavra já resolvida: antes disso, julgar a dica diria algo sobre a resposta. */
+  private rate(p: Player, word: number, rating: Rating) {
+    const w = this.game?.puzzle.words.find((x) => x.id === word);
+    if (w && this.game!.solved.has(w.id) && RATINGS.includes(rating)) this.deps.onRated?.(p.id, used([w])[0], this.game!.puzzle.themes, rating);
+  }
+
+  /** A mesa desistiu desta: a resposta entra na grade, ninguém pontua por ela, e as letras servem aos cruzamentos. */
+  private openWord(id: number) {
+    const g = this.game!;
+    const w = g.puzzle.words[id];
+    wordCells(w, g.puzzle.grids).forEach((i, k) => {
+      const c = g.cells.get(i)!;
+      if (c.ch !== w.grid[k]) {
+        Object.assign(c, { ch: w.grid[k], by: null, pen: null, hint: true });
+        for (const cross of c.words) g.wrong.delete(cross);
+      }
+      c.locked = true;
+    });
+    g.wrong.delete(id);
+    g.solved.add(id);
+    Object.assign(w, { answer: w.full, opened: true });
+    this.deps.onOpened?.(used([w])[0], g.puzzle.themes);
+    this.all({ t: 'verdict', items: [{ word: id, ok: true, text: w.full, by: null, name: 'A mesa', color: OPENED, gains: [], opened: true }] });
+    this.say({ kind: 'event', from: null, name: 'A mesa', color: 5, text: `quis ver a resposta de "${w.clue}": ${w.full}` });
+    if (g.solved.size === g.puzzle.words.length) this.turnPage();
+    else if ([...g.cells.values()].every((c) => c.ch)) this.openVote(true);
+  }
+
+  private openVote(full: boolean, word?: number) {
     this.closeVote(false);
     const ms = full ? FULL_MS : VOTE_MS;
     const timer = setTimeout(() => {
@@ -457,7 +508,7 @@ export class Room {
       if (full) this.judge();
     }, ms);
     timer.unref();
-    this.vote = { ids: new Set(), full, until: this.now() + ms, timer };
+    this.vote = { ids: new Set(), full, word, until: this.now() + ms, timer };
     if (full) this.all({ t: 'vote', vote: this.voteView() });
   }
 
@@ -472,14 +523,16 @@ export class Room {
     if (!this.vote || this.vote.full) return;
     const yes = [...this.vote.ids].filter((id) => this.players.get(id)?.online).length;
     if (yes >= this.need()) {
+      const { word } = this.vote;
       this.closeVote();
-      this.judge();
+      if (word === undefined) this.judge();
+      else this.openWord(word);
     } else this.all({ t: 'vote', vote: this.voteView() });
   }
 
   private voteView(): Vote | null {
     if (!this.vote) return null;
-    return { ids: [...this.vote.ids], need: this.need(), full: this.vote.full, ms: Math.max(0, this.vote.until - this.now()) };
+    return { ids: [...this.vote.ids], need: this.need(), full: this.vote.full, word: this.vote.word, ms: Math.max(0, this.vote.until - this.now()) };
   }
 
   /** A hora da verdade: confirma as certas, marca as erradas e conta os pontos. */
@@ -583,7 +636,7 @@ export class Room {
         themes: g.puzzle.themes,
         words: g.puzzle.words.map(({ grid: _g, full: _f, topic: _t, ...view }) => view),
       },
-      cells: [...g.cells].map(([i, c]) => ({ i, ch: c.ch, locked: c.locked, color: c.color, pen: c.pen })),
+      cells: [...g.cells].map(([i, c]) => ({ i, ch: c.ch, locked: c.locked, color: c.color, pen: c.pen, hint: c.hint })),
       elapsed: (g.endedAt ?? this.now()) - g.startedAt,
       hints: g.hints,
       wrong: [...g.wrong],

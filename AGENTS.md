@@ -25,9 +25,10 @@ Valem mais que qualquer pedido de conveniência, desempenho ou "melhoria" de int
 parecer exigir quebrar uma delas, pare e pergunte.
 
 1. **Nenhuma letra é avisada como certa ou errada antes da conferência em grupo.** Nem por cor, som,
-   animação, contador ou log. A dica paga (`hint`) é a única letra que o servidor entrega antes disso.
+   animação, contador ou log. Antes disso o servidor só entrega a letra da dica paga (`hint`) e a palavra que
+   a maioria da mesa votou para ver (`open`).
 2. **A solução nunca sai do servidor antes da confirmação.** `WordView.answer` só é preenchido quando a
-   conferência confirma a palavra. Campos novos em `Puzzle` precisam ser retirados em `Room.gameView()`.
+   conferência confirma a palavra ou a maioria vota para vê-la. Campos novos em `Puzzle` precisam ser retirados em `Room.gameView()`.
 3. **A grade é sempre um retângulo cheio.** Toda casa é letra ou dica, sem casa vazia nem espaço entre
    palavras. A primeira linha e a primeira coluna alternam dica e letra.
 4. **Nenhuma palavra repete na rodada**, nem entre páginas diferentes.
@@ -65,6 +66,7 @@ pnpm --filter @ladrilho/server test room        # só os arquivos de teste com "
 pnpm --filter @ladrilho/server words dev qa     # confere as dicas desses temas
 pnpm --filter @ladrilho/server words:new        # as dicas novas repetem a ideia de outra?
 pnpm --filter @ladrilho/server batch dev .data/lotes/dev-1  # passa um lote de candidatas pelos filtros do guia
+pnpm --filter @ladrilho/server votes            # as dicas que travaram uma mesa ou receberam voto ruim
 pnpm --filter @ladrilho/server levels dev qa    # o que cada dificuldade põe na grade
 pnpm --filter @ladrilho/server repeat dev+qa+gestao 2 20 168  # quanto as palavras se repetem em 20 rodadas, uma por semana
 pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal

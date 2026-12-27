@@ -45,6 +45,7 @@ interface Piece {
   color: number | null;
   pen: number | null;
   wrong: boolean;
+  mended: boolean;
   shown: boolean;
   /** Relógios das animações: negativo espera, positivo anda, OFF está parado. */
   drop: number;
@@ -155,7 +156,7 @@ export class BoardModel {
       const p: Piece = {
         i, k, x, z,
         yaw: (((i * 7919) % 13) / 13 - 0.5) * 0.035,
-        ch: c.ch, color: c.color, pen: c.locked === false ? (c.pen ?? null) : null, wrong: false, shown: !!c.ch,
+        ch: c.ch, color: c.color, pen: c.locked === false ? (c.pen ?? null) : null, wrong: false, mended: false, shown: !!c.ch,
         drop: OFF, dropFrom: 1.3, leave: OFF, hop: OFF, shake: OFF, nudge: OFF, ring: -1,
         flood: c.color === null ? 0 : 1, glow: 0, glowT: 0, lift: 0, pulse: OFF, pulseColor: new THREE.Color(),
       };
@@ -263,13 +264,14 @@ export class BoardModel {
     }
   }
 
-  /** Esmalte (confirmada), lápis (palpite) ou nenhum dos dois (revelada). */
-  setFinish(i: number, color: number | null, pen: number | null, wrong: boolean) {
+  /** Esmalte (confirmada), lápis (palpite) ou nenhum dos dois (revelada). `mended`: os veios de ouro da palavra aberta. */
+  setFinish(i: number, color: number | null, pen: number | null, wrong: boolean, mended = false) {
     const p = this.cells.get(i);
     if (!p) return;
     p.color = color;
     if (p.ch || pen !== null) p.pen = pen;
     p.wrong = wrong;
+    p.mended = mended;
   }
 
   setHighlight(h: Highlight) {
@@ -450,7 +452,7 @@ export class BoardModel {
 
       // A letra manuscrita vira letra pintada quando o esmalte passa por ela.
       const hand = deck.paper.value || (p.pen !== null && p.flood < 0.5) ? HAND : 0;
-      this.face.setXYZW(p.k, p.ch ? hand + p.ch.charCodeAt(0) - 65 : p.shown ? this.face.getX(p.k) : -1, Math.min(1, drawn), p.wrong ? 1 : 0, pop);
+      this.face.setXYZW(p.k, p.ch ? hand + p.ch.charCodeAt(0) - 65 : p.shown ? this.face.getX(p.k) : -1, Math.min(1, drawn), p.mended ? 2 : p.wrong ? 1 : 0, pop);
       const pen = p.pen === null ? null : glaze(p.pen);
       this.penAttr.setXYZW(p.k, pen?.r ?? 0, pen?.g ?? 0, pen?.b ?? 0, pen ? 1 : 0);
       const g = p.color === null ? null : glaze(p.color);

@@ -117,6 +117,15 @@ falhar. Por isso, uma migração só acrescenta: apagar ou renomear fica para um
 
 O Release Please depende de *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests*.
 
+### O que acharam das dicas
+
+As dicas que travaram uma mesa ou receberam voto ruim, das piores para as melhores:
+
+```sh
+pnpm --filter @ladrilho/server votes                     # banco de desenvolvimento, com o `pnpm dev` parado
+docker compose exec app node apps/server/dist/words/votes.js   # no servidor
+```
+
 ### Backup do Postgres
 
 No servidor, na pasta do projeto:

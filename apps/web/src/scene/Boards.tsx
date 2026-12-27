@@ -12,7 +12,7 @@ import { useLook } from './scenery.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
 import { table, type Table } from './table.ts';
 import { bakeFormica, bakeLeather, bakeSteel, bakeWood, glyphAtlas } from './textures.ts';
-import { boardMaterial, deck, glaze, MARGIN, ringGeometry, setCover, tileMaterial, wellMaterial, type Cover } from './tile.ts';
+import { boardMaterial, deck, glaze, GOLD, MARGIN, ringGeometry, setCover, tileMaterial, wellMaterial, type Cover } from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
 function codeBoard(code: string): BoardSpec {
@@ -183,17 +183,19 @@ export function Boards() {
       const now = s.reveal?.items[s.reveal.at];
       const word = now ? game.puzzle.words[now.word] : s.reveal || s.phase !== 'playing' ? null : activeWord(s);
       const solved = new Set(game.puzzle.words.filter((w) => w.answer).map((w) => w.id));
+      const mended = new Set(game.puzzle.words.filter((w) => w.opened).flatMap(cellsOf));
       const highlight = {
         id: word?.id ?? null,
         word: new Set(word ? cellsOf(word) : []),
         cursor: word && !now ? s.sel!.cell : null,
-        color: glaze(now ? now.color : (player(s.me)?.color ?? 0)),
+        color: now?.opened ? GOLD : glaze(now ? now.color : (player(s.me)?.color ?? 0)),
       };
       for (const { model } of boards) {
         for (const i of model.cells.keys()) {
           const c = game.cells[i];
           model.setLetter(i, c.ch);
-          model.setFinish(i, c.color, c.locked && c.color === null ? null : c.pen, !c.locked && c.words.some((w) => game.wrong.includes(w)));
+          // A letra da lâmpada não é de ninguém: fica branca mesmo depois da conferência.
+          model.setFinish(i, c.hint && !mended.has(i) ? null : c.color, c.locked && (c.hint || c.color === null) ? null : c.pen, !c.locked && c.words.some((w) => game.wrong.includes(w)), mended.has(i));
         }
         model.setSolved(solved);
         model.setHighlight(highlight);

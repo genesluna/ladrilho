@@ -22,6 +22,7 @@ Mudou uma regra ou um número? Atualize este arquivo no mesmo PR.
 | Dificuldade | Leve, Médio ou Difícil | Médio |
 | Cenário | um de `SCENERIES` ou automático | automático |
 | Revelar letras | permitido ou não | permitido |
+| Ver a resposta | permitido ou não | permitido |
 
 ### Fases
 
@@ -60,7 +61,9 @@ servidor reinicia.
 - A letra revelada trava a casa e não rende pontos.
 - Todo mundo escreve na mesma grade, com o lápis da sua cor, e pode apagar ou trocar a letra dos outros até a casa
   travar.
-- A casa trava quando a letra é revelada ou quando uma palavra que passa por ela é confirmada.
+- A letra revelada fica branca mesmo depois da conferência, sem a cor de quem acertou a palavra.
+- A casa trava quando a letra é revelada ou quando uma palavra que passa por ela é confirmada ou aberta pela mesa.
+- Revelar uma letra e pedir a resposta não têm volta: o botão pede um segundo toque em até 4 segundos (`SURE_MS`).
 
 ## Conferência
 
@@ -75,6 +78,19 @@ conferência anterior derrubou e em que ninguém mexeu.
 A palavra certa trava, com a cor de quem a resolveu. A errada fica marcada até alguém mexer nela, e o chat conta quem
 jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez; enquanto isso ninguém escreve.
 
+### Ver a resposta
+
+É a saída para a palavra em que a mesa travou: sem ela, uma dica ruim impediria a rodada de terminar.
+
+- Alguém pede a resposta de uma palavra, e ela abre quando mais da metade de quem está conectado concorda, com os mesmos 30
+  segundos da conferência. Sozinha na mesa, a pessoa não espera ninguém.
+- Só há um voto por vez. Enquanto ele corre, pedir a conferência ou outra palavra não faz nada; se a grade enche, a
+  conferência automática toma o lugar dele.
+- A resposta entra na grade, trava e fica com veios dourados. **Ninguém pontua por ela**, nem conta como erro.
+- Nas palavras que a cruzam, as letras que a mesa abriu valem como reveladas. A que já estava certa continua de quem a
+  escreveu.
+- Com a opção desligada, uma palavra que ninguém acerte trava a rodada.
+
 ### Pontos
 
 - **Dono do palpite:** quem escreveu mais letras da palavra. No empate, a pessoa cuja primeira letra vem depois na
@@ -82,6 +98,16 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
 - O dono ganha 10 pontos por letra da palavra, menos as reveladas, inclusive pelas que outra pessoa escreveu.
 - Cada outra pessoa que escreveu letras dela ganha 5 pontos por letra, como assistência.
 - O palpite errado não tira pontos. Conta como erro do dono.
+
+## Opinião sobre as dicas
+
+- Quando a mesa vê uma resposta, cada pessoa pode dizer se a dica era boa ou ruim e, se ruim, por quê: confusa, errada ou fora
+  do tema.
+- No fim da rodada a pergunta volta para as palavras abertas e, até completar três, para as que mais deram trabalho: palpites
+  errados, letras reveladas e pedidos de ajuda. Um botão mostra todas as outras.
+- Só dá para votar em palavra já resolvida. O voto não vale pontos, ninguém na mesa o vê, e votar de novo troca o anterior.
+- Só as primeiras 48 pessoas diferentes de cada mesa têm o voto gravado (`LATE`), pelo mesmo motivo do rodízio.
+- `pnpm --filter @ladrilho/server votes` lista as dicas a rever. A que foi reescrita ou saiu do arquivo some da lista.
 
 ## Ranking
 

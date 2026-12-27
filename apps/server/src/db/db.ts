@@ -69,6 +69,21 @@ const MIGRATIONS = [
      seen_at timestamptz not null default now(),
      primary key (person, grid, clue)
    );`,
+  `create table if not exists clue_votes (
+     person text not null,
+     grid text not null,
+     clue text not null,
+     rating text not null,
+     themes text not null,
+     voted_at timestamptz not null default now(),
+     primary key (person, grid, clue)
+   );
+   create table if not exists opened_clues (
+     grid text not null,
+     clue text not null,
+     themes text not null,
+     opened_at timestamptz not null default now()
+   );`,
 ];
 
 export async function migrate(db: Db) {

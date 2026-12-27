@@ -25,6 +25,8 @@ export const CLUE = 0.97;
 export const CLUE_H = 0.1;
 
 export const INK = new THREE.Color('#17368f');
+/** Ouro velho, da palavra que a mesa abriu. O mesmo de `--gold`, na folha de estilos. */
+export const GOLD = new THREE.Color('#8a6a24');
 export const glaze = (i: number) => new THREE.Color(GLAZES[i]?.hex ?? '#17368f');
 
 const GLYPH = /* glsl */ `
@@ -35,6 +37,22 @@ const GLYPH = /* glsl */ `
     vec2 cell = vec2(mod(id, ${ATLAS}.), floor(id / ${ATLAS}.));
     vec2 d = vec2(1. / ${ATLAS}.);
     return textureGrad(uGlyphs, (cell + uv) * d, dFdx(vLocal) * d * uGrad, dFdy(vLocal) * d * uGrad).r;
+  }`;
+
+/** Emenda de kintsugi: três veios saem de um ponto fora do centro, cada peça com os seus. */
+const VEINS = /* glsl */ `
+  float veins(vec2 p, float seed) {
+    vec2 o = (vec2(fract(seed * 7.3), fract(seed * 13.7)) - .5) * .34;
+    float px = max(fwidth(p.x) + fwidth(p.y), 1e-4) * .5, on = 0.;
+    for (int k = 0; k < 3; k++) {
+      float a = seed * 6.283 + float(k) * 2.094 + (fract(seed * (17. + float(k) * 11.)) - .5) * 1.1;
+      vec2 dir = vec2(cos(a), sin(a)), d = p - o;
+      float t = dot(d, dir);
+      float bend = .022 * sin(t * 15. + seed * 40.) + .010 * sin(t * 37. + float(k) * 3.);
+      float w = .015 + .006 * sin(t * 23. + seed * 9.);
+      on = max(on, (1. - smoothstep(w, w + px, abs(dot(d, vec2(-dir.y, dir.x)) + bend * smoothstep(0., .1, t)))) * step(0., t));
+    }
+    return on;
   }`;
 
 /** Azulejo esmaltado: letra pintada e o esmalte que escorre do centro. */
@@ -54,7 +72,7 @@ export function tileMaterial(glyphs: THREE.Texture) {
     s.fragmentShader = s.fragmentShader
       .replace('#include <common>', `#include <common>
         uniform vec3 uInk; uniform float uGrad;
-        varying vec4 vFace, vGlaze, vGlow, vPen; varying vec2 vLocal; varying float vTop; varying float vSeed; ${GLYPH}
+        varying vec4 vFace, vGlaze, vGlow, vPen; varying vec2 vLocal; varying float vTop; varying float vSeed; ${GLYPH} ${VEINS}
         float grain(vec2 p) { return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }`)
       .replace('#include <color_fragment>', `
         float top = smoothstep(.55, .95, vTop);
@@ -74,8 +92,12 @@ export function tileMaterial(glyphs: THREE.Texture) {
         pigment = mix(pigment, pigment * 1.35 + .03, smoothstep(.8, 1., rim) * .5);
         body = mix(body, pigment, wet);
         body = mix(body, vGlow.rgb, vGlow.a * (1. - wet) * .34);
+        // Aberta pela mesa: emendada com ouro, sem apagar a cor de quem já tinha confirmado a casa.
+        float mended = step(1.5, vFace.z);
+        float gilt = mended * max(veins(vLocal, vSeed) * top, smoothstep(.90, .95, rim));
+        body = mix(body, vec3(.70, .44, .11), gilt);
         float ink = glyph(vFace.x, vLocal * uGrad + .5);
-        vec3 paint = mix(uInk * (.92 + .3 * vSeed), vec3(.93, .93, .89), wet);
+        vec3 paint = mix(mix(uInk * (.92 + .3 * vSeed), vec3(.20, .115, .02), mended), vec3(.93, .93, .89), wet);
         // O grafite falha nos poros do barro.
         float rough = raw * (1. - wet);
         paint = mix(paint, vPen.rgb * .55, rough);
@@ -83,9 +105,10 @@ export function tileMaterial(glyphs: THREE.Texture) {
         body = mix(body, paint, ink * top);
         diffuseColor.rgb = body;`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
-        roughnessFactor = mix(roughnessFactor, .92, rough);
+        roughnessFactor = mix(mix(roughnessFactor, .92, rough), .34, gilt);
         // Tinta fosca: o reflexo da janela fica no esmalte e não apaga a letra.
         roughnessFactor = mix(roughnessFactor, .95, ink * top);`)
+      .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>\n metalnessFactor = mix(metalnessFactor, .5, gilt * (1. - ink * top));`)
       // O sol brilha inteiro na quina; no topo, um pouco só, para não lavar a cor.
       .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
         reflectedLight.directSpecular *= mix(1., .28, top);`);
@@ -125,6 +148,11 @@ export function wellMaterial(rest: THREE.Color, lit: THREE.Color, glyphs: THREE.
           float done = vGlaze.a;
           diffuseColor.rgb = mix(diffuseColor.rgb, vGlaze.rgb, done * .36);
           diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.72, .22, .14), vLetter.z * vPen.a * (1. - done) * .3);
+          // Aberta pela mesa: dourada, por cima de qualquer cor.
+          float mended = step(1.5, vLetter.z);
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.80, .56, .20), mended * .4);
+          float edge = max(abs(vLocal.x), abs(vLocal.y));
+          diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.60, .38, .08), mended * smoothstep(.36, .37, edge) * (1. - smoothstep(.40, .41, edge)));
           // Mão de gente: cada letra sai um pouco torta. vLetter.w é o salto da conferência.
           float a = (vSeed - .5) * .16;
           vec2 uv = mat2(cos(a), sin(a), -sin(a), cos(a)) * vLocal * uGrad / (1. + vLetter.w) + .5;
@@ -135,6 +163,7 @@ export function wellMaterial(rest: THREE.Color, lit: THREE.Color, glyphs: THREE.
           float pencil = vPen.a * (1. - done);
           line = mix(max(line, bold), mix(line, bold, .35) * (1. - .26 * grain(vLocal * 90. + 7.)), pencil);
           vec3 pen = mix(mix(uInk, vPen.rgb * .36, vPen.a), vGlaze.rgb * .5, done);
+          pen = mix(pen, vec3(.20, .115, .02), mended * (1. - done));
           // A letra se escreve da esquerda para a direita e se apaga ao contrário.
           float drawn = 1. - smoothstep(vLetter.y * 1.2 - .12, vLetter.y * 1.2, uv.x);
           diffuseColor.rgb = mix(diffuseColor.rgb, pen, line * drawn);

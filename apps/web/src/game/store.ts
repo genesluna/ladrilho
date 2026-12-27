@@ -12,6 +12,7 @@ import {
   type PageKind,
   type Phase,
   type Player,
+  type Rating,
   type PuzzleView,
   type RoomView,
   type SceneryId,
@@ -31,6 +32,8 @@ export interface Cell {
   color: number | null;
   /** Lápis de quem escreveu. */
   pen: number | null;
+  /** Dada pela lâmpada, e não escrita por alguém. */
+  hint?: boolean;
   words: number[];
 }
 
@@ -60,6 +63,13 @@ interface Reveal {
   quick: boolean;
 }
 
+/** Quantas vezes cada coisa aconteceu com a palavra. */
+export interface Trouble {
+  misses: number;
+  hints: number;
+  helps: number;
+}
+
 interface State {
   conn: 'idle' | 'connecting' | 'open' | 'lost';
   error: string | null;
@@ -73,6 +83,7 @@ interface State {
   scenery: SceneryPick;
   draw: number;
   allowHints: boolean;
+  allowOpen: boolean;
   dealing: boolean;
   players: Player[];
   chat: ChatMsg[];
@@ -84,6 +95,14 @@ interface State {
   vote: (Omit<Vote, 'ms'> & { until: number }) | null;
   /** Revelação em andamento: a mesa inteira assiste junta. */
   reveal: Reveal | null;
+  /** O que esta pessoa achou de cada dica da rodada. */
+  ratings: Record<number, Rating>;
+  /** O que deu trabalho em cada palavra da rodada. */
+  trouble: Record<number, Trouble>;
+  /** Palavra que a mesa acabou de abrir, com a pergunta sobre a dica ainda na tela. */
+  asking: number | null;
+  /** Primeiro toque num botão sem volta: a casa da lâmpada ou a palavra da resposta. O segundo confirma. */
+  sure: { what: 'hint' | 'open'; at: number } | null;
   ice: RTCIceServer[];
   /** Teclado da tela aberto; `null` onde ele não existe, na tela larga. */
   keys: boolean | null;
@@ -102,6 +121,7 @@ export const useStore = create<State>(() => ({
   scenery: 'auto',
   draw: 0,
   allowHints: true,
+  allowOpen: true,
   dealing: false,
   players: [],
   chat: [],
@@ -111,6 +131,10 @@ export const useStore = create<State>(() => ({
   sel: null,
   vote: null,
   reveal: null,
+  ratings: {},
+  trouble: {},
+  asking: null,
+  sure: null,
   ice: [],
   keys: null,
 }));
@@ -127,7 +151,7 @@ export function markPending(cell: number) {
 
 function loadGame(view: GameView): Game {
   const cells: Record<number, Cell> = {};
-  for (const c of view.cells) cells[c.i] = { ch: c.ch, locked: c.locked, color: c.color, pen: c.pen, words: [] };
+  for (const c of view.cells) cells[c.i] = { ch: c.ch, locked: c.locked, color: c.color, pen: c.pen, hint: c.hint, words: [] };
   for (const w of view.puzzle.words)
     for (const i of wordCells(w, view.puzzle.grids)) cells[i].words.push(w.id);
   pending.clear();
@@ -165,7 +189,7 @@ export const activeScenery = (s: Pick<State, 'code' | 'scenery' | 'themes' | 'dr
 
 export const player = (id: string | null) => get().players.find((p) => p.id === id);
 
-const localVote = (v: Vote | null) => v && { ids: v.ids, need: v.need, full: v.full, until: Date.now() + v.ms };
+const localVote = (v: Vote | null) => v && { ids: v.ids, need: v.need, full: v.full, word: v.word, until: Date.now() + v.ms };
 
 function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   stopReveal();
@@ -176,7 +200,7 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const same = before.me === you && before.game && game && JSON.stringify(before.game.puzzle.words.map((w) => w.clue)) === JSON.stringify(game.puzzle.words.map((w) => w.clue)) && before.sel && game.cells[before.sel.cell];
   set({
     conn: 'open', error: null, me: you, code: room.code, host: room.host, phase: room.phase,
-    themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, draw: room.draw, allowHints: room.allowHints, players: room.players, chat: room.chat, dealing: false,
+    themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, draw: room.draw, allowHints: room.allowHints, allowOpen: room.allowOpen, players: room.players, chat: room.chat, dealing: false, asking: null, sure: null,
     unread: 0, ice, game: game && same ? { ...game, id: before.game!.id } : game,
     sel: same ? before.sel : game ? firstOpen(game) : null, reveal: null, vote: room.game ? localVote(room.game.vote) : null,
   });
@@ -190,6 +214,8 @@ function firstOpen(game: Game): Selection | null {
 /** O que esperaria e estragaria a surpresa se aparecesse no meio da revelação. */
 const SPOILERS = new Set<ServerMsg['t']>(['cell', 'hint', 'game', 'page', 'lobby', 'finished', 'options', 'dealing', 'vote', 'verdict']);
 const PAGE_PAUSE = 1400;
+/** A resposta que ninguém achou fica na tela o bastante para ser lida. */
+const OPENED_PAUSE = 1800;
 let held: ServerMsg[] = [];
 let stage = 0;
 
@@ -199,7 +225,8 @@ export function stopReveal() {
 }
 
 function release() {
-  set({ reveal: null });
+  const last = get().reveal?.items.at(-1);
+  set({ reveal: null, ...(last?.opened && { asking: last.word }) });
   const queue = held;
   held = [];
   for (const msg of queue) {
@@ -237,7 +264,7 @@ function runReveal(all: Verdict[]) {
     stage = window.setTimeout(() => {
       settle(items[at], quick);
       set({ reveal: { items, at, shown: true, quick } });
-      stage = window.setTimeout(() => step(at + 1), items[at].ok ? pace * 0.6 : pause);
+      stage = window.setTimeout(() => step(at + 1), items[at].opened ? OPENED_PAUSE : items[at].ok ? pace * 0.6 : pause);
     }, pace * 0.4);
   };
   stage = window.setTimeout(() => step(0), 700);
@@ -254,6 +281,17 @@ function settle(v: Verdict, quick: boolean) {
     return emit({ t: 'wrong', cells: at, mine });
   }
   const letters = plain(v.text);
+  if (v.opened) {
+    at.forEach((i, k) => {
+      pending.delete(i);
+      if (game.cells[i].ch !== letters[k]) clearWrong(i);
+      patchCell(i, { ch: letters[k], locked: true, pen: null });
+    });
+    const now = get().game!;
+    const words = now.puzzle.words.map((w) => (w.id === v.word ? { ...w, answer: v.text, opened: true } : w));
+    set({ game: { ...now, wrong: now.wrong.filter((w) => w !== v.word), puzzle: { ...now.puzzle, words } } });
+    return emit({ t: 'hint', cell: at[0] });
+  }
   const cells = { ...game.cells };
   at.forEach((i, k) => {
     pending.delete(i);
@@ -296,12 +334,12 @@ export function apply(msg: ServerMsg) {
     case 'host':
       return set({ host: msg.id });
     case 'options':
-      return set({ error: null, themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery, draw: msg.draw, allowHints: msg.allowHints });
+      return set({ error: null, themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery, draw: msg.draw, allowHints: msg.allowHints, allowOpen: msg.allowOpen });
     case 'dealing':
       return set({ dealing: msg.on });
     case 'game': {
       const game = loadGame(msg.game);
-      return set({ game, phase: 'playing', dealing: false, sel: firstOpen(game), vote: null, error: null });
+      return set({ ratings: {}, trouble: {}, asking: null, sure: null, game, phase: 'playing', dealing: false, sel: firstOpen(game), vote: null, error: null });
     }
     case 'page': {
       // A mesma partida: as grades prontas ficam onde estão e a nova entra ao lado.
@@ -314,7 +352,7 @@ export function apply(msg: ServerMsg) {
       return set({ game, sel: firstOpen(game), vote: null, players: s.players.map((p) => (here(p) ? p : { ...p, cursor: null })) });
     }
     case 'lobby':
-      return set({ phase: 'lobby', game: null, sel: null, vote: null });
+      return set({ phase: 'lobby', game: null, sel: null, vote: null, asking: null });
     case 'cursor':
       return set({ players: s.players.map((p) => (p.id === msg.id ? { ...p, cursor: { cell: msg.cell, dir: msg.dir } } : p)) });
     case 'cell': {
@@ -332,7 +370,8 @@ export function apply(msg: ServerMsg) {
     case 'hint': {
       if (!s.game) return;
       pending.delete(msg.cell);
-      patchCell(msg.cell, { ch: msg.ch, locked: true, pen: null });
+      patchCell(msg.cell, { ch: msg.ch, locked: true, pen: null, hint: true });
+      trouble('hints', s.game.cells[msg.cell]?.words ?? []);
       clearWrong(msg.cell);
       set({ game: { ...get().game!, hints: msg.hints } });
       return emit({ t: 'hint', cell: msg.cell });
@@ -342,6 +381,7 @@ export function apply(msg: ServerMsg) {
       return set({ vote: localVote(msg.vote) });
     }
     case 'verdict':
+      trouble('misses', msg.items.filter((i) => !i.ok).map((i) => i.word));
       return runReveal(msg.items);
     case 'finished':
       if (s.game) set({ phase: 'finished', game: { ...s.game, took: msg.elapsed } });
@@ -350,6 +390,7 @@ export function apply(msg: ServerMsg) {
       const who = player(msg.by);
       // Pode ser de uma página que esta tela ainda não abriu.
       const word = s.game?.puzzle.words[msg.word];
+      if (word) trouble('helps', [word.id]);
       if (word && who) emit({ t: 'help', cells: cellsOf(word), color: who.color });
       return;
     }
@@ -359,6 +400,23 @@ export function apply(msg: ServerMsg) {
       return set({ chat: [...s.chat.slice(-119), msg.msg], unread: talk && !s.chatVisible ? s.unread + 1 : s.unread });
     }
   }
+}
+
+function trouble(kind: keyof Trouble, words: number[]) {
+  const next = { ...get().trouble };
+  for (const w of words) {
+    const old = next[w] ?? { misses: 0, hints: 0, helps: 0 };
+    next[w] = { ...old, [kind]: old[kind] + 1 };
+  }
+  set({ trouble: next });
+}
+
+/** As palavras que a mesa abriu e, até completar três, as que mais deram trabalho. */
+export function troubled(s: Pick<State, 'trouble' | 'game'>): number[] {
+  const opened = s.game!.puzzle.words.filter((w) => w.opened).map((w) => w.id);
+  const sum = (w: number) => Object.values(s.trouble[w]).reduce((a: number, b: number) => a + b, 0);
+  const hard = Object.keys(s.trouble).map(Number).filter((w) => !opened.includes(w)).sort((a, b) => sum(b) - sum(a));
+  return [...opened, ...hard.slice(0, Math.max(0, 3 - opened.length))];
 }
 
 export function clearWrong(cell: number) {
