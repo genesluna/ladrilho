@@ -1179,3 +1179,103 @@ Pasta|Ministro ganha uma e perde no escândalo|2
 Marco|Merece bolo no meio do projeto|2
 Mil|Faz (?) coisas e não entrega uma|1
 Cão|Guarda o pátio e não bate ponto|1
+Pau|O (?) comeu na reunião, e a ata omite|1
+Pau|O (?) da barraca leva chute na sexta|1
+Cama|Sai-se dela às 8h58 para a call das nove|1
+Cama|Estendida só no pedaço que a câmera pega|1
+Gafe|Abraçar quem só estendeu a mão|2
+Gafe|Chamar o cliente pelo nome do rival|2
+Claro|Ficou (?)?, e a sala inteira mente|1
+Claro|Que sim, antes de abrir a agenda|2
+Ex|(?)-chefe: aceita-se no LinkedIn e silencia-se|1
+Ex|(?)-funcionário volta como consultor|1
+Olá|(?), time!, escreve quem traz má notícia|1
+Olá|(?), [NOME]!: falhou a mala direta|1
+Uma|Dormiu com (?) meta, acordou com três|1
+Uma|Só (?) dúvida, diz quem trouxe a lista|1
+Ufa|Dito em coro quando o cliente desliga|1
+Ufa|(?), o RH só queria um documento!|1
+VR|Acaba antes do mês, no restaurante (sigla)|2
+VR|Óculos pesados e reunião no metaverso (sigla)|2
+Senha|Só o colega de férias a sabia|1
+Senha|Vence a cada noventa dias e ganha um 1|1
+Novo|O chefe (?) muda a mesa de lugar|1
+Novo|Sistema (?), problema velho|1
+Cara|De paisagem, quando pedem voluntário|1
+Cara|Reunião (?) a (?): dava para ser online|1
+NF|O PJ emite antes de receber (sigla)|2
+NF|O financeiro a devolve por um dígito (sigla)|2
+Pá|De cal, enterra de vez o projeto|1
+Pá|Um usa a (?), cinco olham o buraco|1
+PS|Onde o e-mail esconde o pedido real (sigla)|2
+PS|Destino da pressão alta no fechamento (sigla)|2
+Fã|Pede selfie ao palestrante|1
+Fã|Do chefe, curte até o post de domingo|1
+Ajuda|De custo, não cobre nem o táxi|1
+Ajuda|Oferecida depois que você terminou|1
+Fez|Quem (?) isso?, e a sala olha o teto|1
+Fez|Deu certo: "a gente (?)"; errado: "ele (?)"|2
+Tela|Duas na mesa, e a planilha nem cabe|2
+Tela|Compartilhada, mostrou o que não devia|1
+PC|Vira avião quando abre o Teams (sigla)|1
+PC|Em 2020, foi para casa no porta-malas (sigla)|2
+Ar|Condicionado, põe a firma em guerra fria|1
+Ar|Fica no (?) quando ninguém anota a decisão|1
+Rede|Caiu, e o escritório foi tomar café|1
+Rede|De contatos, lembrada no desemprego|2
+Sol|Choveu no feriado, voltou na segunda|1
+Sol|Da tarde, bate na parede e apaga o slide|1
+IA|Faz o slide e põe seis dedos na mão (sigla)|1
+IA|Resume a reunião que ninguém ouviu (sigla)|1
+Cor|O cliente só pediu para mudar a (?)|1
+Cor|Três semanas de reunião para a do botão|1
+Pós|No currículo, em andamento desde 2019|2
+Pós|(?)-venda: o sorriso acaba, a fila começa|1
+CV|Nele, todo inglês é fluente (sigla)|1
+CV|O recrutador o lê em segundos (sigla)|2
+Quem|(?) ficou de fazer a ata?|1
+Quem|(?) vai contar ao cliente?|1
+Se|E (?) o cliente quiser em azul?|1
+Se|(?) der tempo, a gente testa|1
+Rabo|Com o (?) do olho, lê a tela do vizinho|1
+Rabo|Entre as pernas, na volta da diretoria|1
+Sei|Só (?) que não fui eu|1
+Sei|Não (?), mas descubro até amanhã|1
+Tá|(?) todo mundo vendo a minha tela?|1
+Tá|(?) quase pronto, jura quem nem abriu|1
+Oi|(?), tudo bem?, e só depois vem o favor|1
+Oi|Só queria dar um (?) e ganhou tarefa|1
+Pena|Vale a (?) ir? Tem coffee break?|1
+Pena|Dá (?) jogar fora, e o projeto continua|1
+DJ|Ignora o pedido de pagode do diretor (sigla)|1
+DJ|Na festa da firma, só ele trabalha (sigla)|1
+Fita|Vermelha, pede tesoura e prefeito|1
+Fita|Isolante, remenda o carregador da firma|2
+Olho|No relógio, desde as cinco e meia|1
+Olho|O (?) do dono engorda o gado e a planilha|1
+Zero|Recomeçar do (?), porque não salvou|1
+Zero|E-mails na caixa de entrada, diz a lenda|2
+Zap|Do chefe, no domingo, dá calafrio|2
+Zap|Áudio de seis minutos chega por ele|1
+Fax|Era o PDF com barulho e bobina|2
+Fax|Enviado, pedia ligação: chegou aí?|2
+Tiro|No pé: cortar o café da equipe|1
+Tiro|No escuro, com nome de estimativa|1
+Beijo|Escapou no fim da ligação com o chefe|2
+Beijo|No rosto: um em São Paulo, dois no Rio|1
+Cá|(?) entre nós: assim começa a fofoca|1
+Cá|Vem (?), é só um minutinho|1
+Fone|Esquecido, leva a reunião ao andar todo|2
+Fone|Cai do ouvido e rola sob a mesa do chefe|1
+Cabo|O (?) da sala nunca encaixa no seu note|1
+Cabo|Levar a (?) o projeto, de preferência vivo|1
+Dedo|Em riste, sobe o tom da reunião|1
+Dedo|O leitor de ponto nunca o reconhece|1
+Nota|De esclarecimento, deixa todos em dúvida|1
+Nota|Fria, esquenta a auditoria|2
+Ao|(?) trabalho!, grita quem já vai embora|1
+Ao|Parabéns (?) time: e o bônus?|1
+Aí|É (?) que o cliente muda tudo|1
+Aí|E (?), saiu aquela planilha?|1
+Nu|Pesadelo: você no palco, de crachá e (?)|1
+Nu|(?) e cru: feedback sem rodeio|1
