@@ -15,9 +15,13 @@ const FIT: Record<Level, Record<Level, number | null>> = {
   3: { 1: 0, 2: 4, 3: 8 },
 };
 
-/** Quanto uma palavra perde de preferência ao sair, e em quantos dias recupera tudo. */
+/**
+ * Quanto uma palavra perde de preferência ao sair, e em quantos dias recupera tudo. Com 30 dias, quem joga uma vez por
+ * semana revia 12% das palavras em até cinco rodadas, quase sempre com a mesma dica; com 60, 1 ou 2%. Mais que isso
+ * tira palavras do tema.
+ */
 const TIRED = 40;
-const REST_DAYS = 30;
+const REST_DAYS = 60;
 /** Quantas palavras precisam ir à mesa depois dela para o cansaço cair à metade: umas quinze rodadas. */
 const HALF = 1500;
 
