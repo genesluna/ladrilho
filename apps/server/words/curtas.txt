@@ -1914,7 +1914,7 @@ CEP|Oito números no fim do endereço (sigla)|1
 CEP|Preenche a rua sozinho no cadastro (sigla)|1
 CEP|Controle estatístico de processo (sigla)|3
 CEP|Comitê de ética em pesquisa (sigla)|3
-Cerf|Evangelista-chefe da internet no Google|3
+Cerf|Foi evangelista-chefe da internet no Google|3
 Cerf|Cervo, em francês|3
 CERN|Tem túnel de 27 km perto de Genebra (sigla)|2
 CERN|Anunciou o bóson de Higgs em 2012 (sigla)|2
