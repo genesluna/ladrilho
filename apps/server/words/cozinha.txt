@@ -1051,3 +1051,58 @@ Bourdain|Anthony do "Cozinha Confidencial"|3
 Remy|Rato chef da Pixar|2
 Gusteau|Dizia que qualquer um pode cozinhar|3
 Adrià|Ferran das espumas do elBulli|3
+Latte|Vem com coração desenhado na espuma|1
+Trufa|Lasca caríssima sobre o tagliolini|3
+Casca|Vai para o lixo, mas a da laranja vira doce|1
+Ralar|Cenoura e joelho sofrem com isso|1
+Beiju|Massa de goma na chapa, em casa de farinha|3
+Bagel|Pão com buraco, cream cheese e salmão|2
+Caldo|De cana, com pastel|1
+Pisco|Sour, com clara de ovo|2
+Quibe|Cru, com cebola e hortelã|1
+Missô|Dissolve-se no dashi, sem ferver|3
+Borra|Fica no filtro e aduba o vaso|1
+Moela|Ensopada, vai de petisco no boteco|1
+Tutu|Vizinho da couve e do torresmo no prato|2
+Bordô|Beterraba deixa a mão assim|2
+Sovar|Exercício de padeiro|1
+Aipim|Vaca atolada leva|2
+Molho|Pão limpa no fim do prato|1
+Óleo|Usado, vai em garrafa PET para reciclar|1
+Chope|Vem da torneira do bar|1
+Mamão|Laxante alaranjado do café da manhã|1
+Nacho|Mergulha no guacamole|1
+Pilão|Mão de (?) amassa o alho|2
+Tábua|De frios, no aniversário|1
+Mochi|Sobremesa japonesa que gruda no céu da boca|2
+Melão|Redondo, amarelo e sem graça fora da época|2
+Ganso|Mais gordo que pato na ceia alemã|3
+Kebab|Matou a fome na saída da balada em Berlim|2
+Pizza|Metade calabresa, metade muçarela|1
+Dendê|Sem ele, moqueca é capixaba|2
+Feta|Mora na salmoura, na Grécia|3
+Janta|Avó pergunta se você já fez a sua|2
+Pirão|Peixada sem ele fica órfã|2
+Louça|Pilha que ninguém assume na pia|1
+Pinot|Uva teimosa do filme Sideways|3
+Tripa|De porco, veste a linguiça|2
+Pequi|Dá cor e cheiro ao arroz goiano|2
+Pudim|Desenforma com reza|1
+Bacon|Estala na frigideira do café inglês|1
+Homus|Pão sírio mergulha nele|1
+Jamón|Fatia-se da perna presa no suporte|3
+Tofu|Branco, mole e sem gosto até o shoyu|1
+Broa|Portuguesa, acompanha caldo verde|2
+Jabá|Desfia e casa com jerimum|2
+Donut|Policial de filme molha no café|1
+Nozes|Do bolo da rainha à salada Waldorf|3
+Jejum|Exame de sangue pede|1
+Canja|Frango, arroz e paciência para o doente|1
+Cupim|Corte gordo que pede horas no papel-alumínio|2
+Tampa|Sumida do pote de plástico|1
+Misto|Chapa, dois pães e pressa|1
+Hashi|Espetado no arroz, dá azar|1
+Tapas|Rodízio de balcão em Sevilha|2
+Sugo|Nhoque de domingo vai ao (?)|2
+Assar|O peru leva a manhã toda para isso|1
+Porco|Feijoada usa da orelha ao rabo|1
