@@ -1223,7 +1223,7 @@ Mão|Escher desenhou uma desenhando a outra|2
 Mão|Tem quatro dedos no Mickey|1
 Pão|(?) e circo: política cultural de Roma|1
 Pão|Dalí o pôs na cabeça de um busto|3
-Mãe|Whistler pintou a dele sentada, de perfil|2
+Mãe|Louise Bourgeois fez da sua uma aranha|3
 Mãe|Bambi a perdeu, e a plateia nunca superou|1
 Mar|Hokusai pôs uma onda dele na frente do Fuji|2
 Mar|Vênus chega por ele, em pé na concha|2
@@ -1246,7 +1246,8 @@ Flor|Esguicha água na lapela do palhaço|1
 Cone|Cézanne via tudo em cilindro, esfera e (?)|3
 Cone|Sutiã de Madonna, por Gaultier|2
 Bola|Foca de circo a equilibrava no nariz|1
-Bola|Charlie Brown nunca consegue chutar|2
+Bola|Picasso pôs uma menina de pé nela|3
+Bola|Kiko sonhava com a quadrada|1
 Lobo|Sopra, sopra, e perde para uma casa de tijolo|1
 Lobo|Vira gente quando amanhece, no filme de terror|2
 Bruxa|Em Oz, derrete com um balde d'água|1
@@ -1254,7 +1255,7 @@ Bruxa|Elphaba, verde de nascença|3
 Corte|Tinha pintor oficial e bobo de plantão|2
 Corte|Do diretor, dura meia hora a mais|2
 Pedra|Medusa transformava visita nisso|1
-Pedra|Jogam na Geni, que salvou a cidade|2
+Pedra|Quem tirou a espada dela virou rei|1
 Carne|Lady Gaga foi vestida dela a um prêmio|2
 Carne|Bacon pintou um papa entre dois pedaços dela|3
 Autor|Desconhecido, na plaquinha do museu|1
@@ -1264,7 +1265,7 @@ Preto|Veste o contrarregra, para ninguém o ver|2
 Barba|Falsa, coça no ator|1
 Barba|Azul, no conto das esposas sumidas|2
 Perna|De pau, faz o artista ficar gigante|1
-Perna|No cancã, sobe até o chapéu do freguês|2
+Perna|Degas a pintou esticada na barra|2
 Tigre|Rousseau o escondeu numa tempestade na selva|3
 Tigre|Pula da boca de um peixe, em Dalí|3
 Vidro|Caco dele vira santo na janela da igreja|1
@@ -1284,7 +1285,7 @@ Trem|Espantou a plateia dos Lumière, diz a lenda|2
 Peixe|Nemo, preso num aquário de dentista|1
 Peixe|Escher o fez virar ave aos poucos|3
 Cobra|Sai do cesto quando a flauta chama|1
-Cobra|Medusa usava no lugar de cada cacho|1
+Cobra|Kaa hipnotiza Mogli com os olhos|2
 Boi|Miolo é quem dança dentro dele|3
 Boi|Da cara preta, nina o bebê na base do medo|1
 Moda|Zuzu Angel a usou contra a ditadura|2
@@ -1295,7 +1296,7 @@ Peso|O bailarino finge que não tem|1
 Peso|O halterofilista do circo traz um de isopor|2
 Prego|Sem ele, a obra-prima fica no chão|1
 Prego|O faquir dorme em cima dele e de mil iguais|2
-Luva|Mickey não tira nem na praia|1
+Luva|Gilda tirou uma, e Hollywood parou|2
 Luva|Michael Jackson usava uma só, com brilho|1
 Robô|Wall-E, faxineiro apaixonado|1
 Robô|Dança em que o braço trava no ar|1
