@@ -1098,3 +1098,104 @@ Hashi|Espetado no arroz, dá azar|1
 Sugo|Nhoque de domingo vai ao (?)|2
 Assar|O peru leva a manhã toda para isso|1
 Porco|Feijoada usa da orelha ao rabo|1
+Mão|De vaca, vira mocotó ou pão-duro|1
+Mão|A avó mede o sal com ela|1
+Aço|Sua palha briga com o arroz queimado|1
+Aço|Faca de cerâmica lasca, a dele enferruja|2
+Mal|Passado assim, o bife ainda sangra|1
+Mal|Come (?) quem almoça em pé na pia|1
+Mil|Folhas do doce, se o confeiteiro não mentiu|1
+Mil|Um rodízio passa de (?) calorias sem piscar|1
+Mãe|Levain é massa (?), e exige ração diária|2
+Mãe|Ela diz que não tem fome e dá o último pedaço|1
+Dia|Prato do (?): o que sobrou de ontem|1
+Dia|O (?) do lixo dá férias à dieta|1
+Gás|Acaba com o feijão no meio do cozimento|1
+Gás|Foge da coca aberta na geladeira|1
+Gás|Caminhão que toca Beethoven o entrega|1
+Sem|(?) glúten, (?) lactose e (?) graça|1
+Sem|(?) cebola, pede quem vai achar uma|1
+Par|O hashi só trabalha em (?)|1
+Par|Um terço de meia dúzia de ovos|1
+Cama|(?) de rúcula: onde a carne se deita|1
+Cama|Café nela deixa farelo no lençol|1
+Cera|Brilho da maçã de supermercado|1
+Cera|Casaco vermelho do queijo edam|2
+Pele|Frango assado sem ela é castigo|1
+Pele|Sai do tomate depois do susto na água quente|2
+Gota|Unidade de medida do adoçante|1
+Gota|Torneira da pia a solta às três da manhã|1
+Lata|Leite condensado cozinha dentro dela|1
+Lata|Abre-se com argola, ou com raiva e faca|1
+Mesa|Posta, espera os convidados atrasados|1
+Mesa|Lugar proibido para cotovelo|1
+Peso|Confeiteiro confia nele, não em xícara|2
+Peso|Na consciência, depois do terceiro bombom|1
+Raiz|Estilo do churrasco só com sal grosso|1
+Raiz|A que o Pernalonga rói é laranja|1
+Olho|Maior que a barriga, no bufê|1
+Olho|Ovo frito encara você com um amarelo|1
+Bico|Do pão, disputado na mesa|1
+Bico|Chaleira assobia por ele|1
+Teto|Panqueca lançada alto demais gruda nele|1
+Teto|Ventilador dele faz o guardanapo fugir|1
+Coroa|O abacaxi a perde antes da casca|1
+Coroa|De cordeiro, é carré em círculo|3
+Comer|Vem antes de rezar e amar, no livro|1
+Comer|Viver para isso, ou o contrário?|1
+Maria|Banho-(?): derrete o chocolate sem susto|1
+Maria|Biscoito redondo que afunda no café|1
+Pedra|Dá nome à sopa que enganou a velha|2
+Pedra|Escondida no feijão, custa um dente|1
+Pinça|Arruma o broto no prato do chef|2
+Pinça|Tira a espinha que o filé escondeu|1
+Prata|Faqueiro que só sai da gaveta no Natal|1
+Prata|Bombom veste, lobisomem teme|1
+Tarde|Almoço de domingo sai sempre assim|1
+Tarde|Sessão dela pede pipoca|1
+Aroma|O sommelier gira a taça para soltá-lo|2
+Aroma|Idêntico ao natural, diz o rótulo|2
+Banho|De gelo, para o cozimento do brócolis|2
+Banho|O ovo pochê toma um, sem casca|2
+Barra|De cereal, finge que é lanche|1
+Barra|Dez quadradinhos que eram para a semana|1
+Natal|Quando a uva-passa invade o arroz|1
+Natal|Panetone estreia em outubro por causa dele|1
+Lasca|De parmesão, coroa a rúcula|1
+Lasca|Ralador tira uma do dedo distraído|1
+Fatia|A última sobra por educação|1
+Fatia|Transparente, no bom presunto cru|2
+Folha|De uva, embrulha o charuto árabe|1
+Folha|De louro, ninguém quer achar no prato|1
+Hora|A (?) do almoço é a reunião mais pontual|1
+Hora|Feliz, tem chope em dobro|1
+Preta|Cerveja que diziam dar leite|2
+Preta|Banana nesse tom vira bolo|1
+Seca|Carne que vira paçoca no pilão|1
+Seca|Um lava, outro (?), ninguém guarda|1
+Sono|Café espanta, leite morno chama|1
+Sono|Peru leva a culpa por ele no Natal|2
+Gato|Churrasquinho suspeito da esquina|1
+Gato|Por lebre, no cardápio desonesto|1
+Fogo|Alto sela, baixo cozinha|1
+Fogo|Brando, mas não Marlon, faz o bom molho|1
+Vazio|Fraldinha, no açougue gaúcho|3
+Vazio|Pastel de vento, por dentro|1
+Dor|De barriga, depois da maionese ao sol|1
+Dor|Sorvete rápido demais a leva à testa|1
+Gole|O primeiro queima a língua|1
+Gole|Um só, e o espresso acaba|1
+Choro|Cebola provoca sem ofender|1
+Choro|Dose extra que o garçom derrama|2
+Tio|Pergunta se é pavê ou pacumê|1
+Tio|Do cachorro-quente na porta da escola|1
+Avião|Colher que pousa na boca do bebê|1
+Avião|Tira o gosto da comida a dez mil metros|2
+Dedo|A faca cega encontra antes da cebola|1
+Dedo|De moça, arde no vinagrete|1
+Erro|Tarte Tatin nasceu de um, conta a lenda|2
+Erro|Abrir o forno para ver se o suflê cresceu|1
+Rei|Dono da coroa de papel na hamburgueria|1
+Rei|Do camarão, da coxinha ou da esfiha, na placa|1
+Galo|Vinho o amacia na panela francesa|2
+Galo|O rabo dele é pinga com vermute|2
