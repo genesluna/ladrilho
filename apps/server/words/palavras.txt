@@ -1432,3 +1432,18 @@ Xereta|Abre a gaveta dos outros|1
 Zarpar|Levantar âncora|2
 Zinabre|Verde do cobre velho|3
 Zoeira|Não tem limites, na internet|1
+Alter|(?) do Chão, praia de rio no Pará|2
+Rogo|Assina-se a (?) de quem não sabe escrever|3
+Runa|Pedrinha de adivinhação nórdica|2
+Lume|Pedido do fumante lisboeta|2
+Juízo|Final, para quem crê|1
+Limbo|Dança por baixo da vara|1
+Praxe|"Como é de (?)", abre o orador|2
+Jura|"(?)? Não acredito!"|1
+Quid|Pro quo o acompanha|2
+Lucro|"Já estou no (?)", diz o otimista|2
+Haste|Cotonete tem uma|1
+Vide|"(?) bula"|1
+Tédio|Fila do cartório sem celular|1
+Urbe|Metrópole, no discurso do prefeito|3
+Crase|Vai "à praia", não vai "a pé"|2
