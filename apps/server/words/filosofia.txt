@@ -197,7 +197,7 @@ Garçom|Em Sartre, exemplo de má-fé no café|3
 Café|Escritório parisiense do existencialismo|2
 Inferno|São os outros, em Sartre|1
 Outros|São o inferno, na peça de Sartre|1
-Beauvoir|Ninguém nasce mulher, escreveu ela|2
+Beauvoir|O Segundo Sexo é dela|2
 Simone|De Beauvoir ou Weil|2
 Mulher|Torna-se, segundo Beauvoir|1
 Camus|Imaginou Sísifo feliz|2
@@ -429,7 +429,7 @@ Tobias|Barreto, líder da Escola do Recife|3
 Farias Brito|Filósofo cearense do espírito|3
 Milton|Geógrafo-filósofo Santos|2
 Antropofagia|Só ela nos une, diz o manifesto|2
-Tupi|Ou não, eis a questão de Oswald|2
+Tupi|Língua em que Anchieta fez gramática|2
 Benedito|Nunes, filósofo paraense que leu Clarice|3
 Newton|Da Costa, lógico da paraconsistência|3
 Rouanet|Defendeu o Iluminismo e batizou lei|3
@@ -615,7 +615,7 @@ Mortal|Sócrates, no silogismo|1
 Todo|Quantificador universal|2
 Algum|Pelo menos um, para o lógico|2
 Nenhum|Todo, com sinal trocado|2
-Logo|Anuncia a conclusão|1
+Logo|Penso, (?) existo|1
 Portanto|Palavra que antecede o veredito lógico|1
 Se|Porta de entrada do condicional|1
 Então|Entrega o que o "se" prometeu|1
@@ -656,7 +656,7 @@ Borboleta|Será que ela sonha que é Zhuangzi?|2
 Sonho|Descartes não o distinguia da vigília|2
 Vigília|Como provar que você está nela agora?|2
 Peixe|Não sabe o que é a água, diz a parábola|2
-Yin|Metade escura do equilíbrio|1
+Yin|Preto, com um pingo de branco|2
 Yang|Metade clara do círculo chinês|1
 Vaso|Útil pelo vazio, diz Lao-Tsé|3
 Roda|Útil pelo furo do meio, no Tao Te Ching|3
@@ -769,7 +769,7 @@ Meleto|Um dos acusadores de Sócrates|3
 Ânito|Político que acusou Sócrates|3
 Júri|Votou a morte de Sócrates|1
 Réu|Sócrates, diante de quinhentos atenienses|1
-Veneno|O (?) de Sócrates foi a cicuta|1
+Veneno|Cicuta, para Sócrates|1
 Xenofonte|Contou outro Sócrates, além de Platão|3
 Laércio|Diógenes das vidas dos filósofos|3
 Escola|Vem do grego para ócio|2
@@ -871,7 +871,7 @@ Mundo|É tudo o que é o caso, diz o Tractatus|3
 Caso|O mundo é tudo o que ele é, no Tractatus|3
 Ponte|O homem é isso, e não meta, em Zaratustra|3
 Meta|Prefixo do que vem depois da física|2
-Mapa|Não é o território, avisa Korzybski|2
+Mapa|Em Borges, ficou do tamanho do império|3
 Raiz|Espanta Roquentin no parque de Sartre|3
 Roquentin|Sente náusea no romance de Sartre|3
 Bar|Sede da filosofia de botequim|2
@@ -1017,7 +1017,7 @@ Medo|Faz a sombra do corredor virar monstro|1
 Vida|Sem exame não vale a pena, disse Sócrates|2
 Tudo|Flui, na conta de Heráclito|2
 Livro|Marcado na página 12 desde janeiro|1
-Sábio|Fala pouco e ouve muito, diz o provérbio|1
+Sábio|Para Sócrates, é quem admite a ignorância|1
 Culpa|Pesa sem ter peso e tira o sono|1
 Exílio|Aristóteles o preferiu à cicuta|2
 Sono|Ataca na página dois do tratado|1
@@ -1083,7 +1083,7 @@ Amigo|Conhece-se no dia da mudança|1
 Sonho|Acaba quando toca o despertador|1
 Peixe|Melhor ensinar a pescar do que dar|1
 Pombo|Joga xadrez, derruba as peças e canta vitória|2
-Ringue|Rede social com cordas em volta|2
+Ringue|Onde Barthes viu teatro em vez de luta|3
 Senso|O bom, segundo Descartes, todos acham ter|2
 Rumo|Sem ele, qualquer caminho serve|1
 Elogio|A loucura ganhou um de Erasmo|2

@@ -93,7 +93,7 @@ Diapasão|Garfo que só serve o lá|2
 Afinação|Costuma faltar no chuveiro|1
 Afinador|Visita o piano e discute com cada corda|1
 Afinar|Torcer a cravelha até acertar|1
-Solfejo|Canto das notas pelo próprio nome|2
+Solfejo|Dó-ré-mi cantado antes do instrumento|2
 Ouvido|O (?) absoluto reconhece a nota sem ajuda|1
 Absoluto|Ouvido que dispensa diapasão|1
 Harmônico|Som fantasma de quem só roça a corda|3
@@ -288,7 +288,7 @@ Milonga|Prima campeira do tango|2
 Guarânia|Gênero paraguaio de Índia|3
 Chula|Dança de homem só, sobre uma lança|3
 Trap|Rap de batida arrastada, armadilha em inglês|2
-Salsa|Dança caribenha, ou tempero verde|1
+Salsa|Celia Cruz gritava açúcar no meio dela|3
 Merengue|Dança dominicana, ou suspiro da torta|1
 Cúmbia|Ritmo que a Colômbia deu à América|2
 Mambo|Pérez Prado o numerava: o 5 pegou|2
@@ -489,7 +489,7 @@ Baleiro|Zeca maranhense, de doce nome|2
 Céu|Cantora paulistana de nome lá no alto|2
 Criolo|Não viu amor em SP|3
 Aragão|Jorge de Malandro e do Fundo de Quintal|3
-Beth|Carvalho, madrinha do samba|1
+Beth|Voz de Vou Festejar, do pagode ao estádio|2
 Carvalho|Beth que não perdia o Cacique de Ramos|2
 Cacique|De Ramos, bloco à sombra da tamarineira|2
 Clara|Nunes, a guerreira do samba|2
@@ -499,7 +499,7 @@ Lara|Dona Ivone do Sonho Meu|2
 Clementina|De Jesus, descoberta aos sessenta e poucos|3
 Jamelão|Voz da Mangueira que odiava ser "puxador"|3
 Mangueira|Verde e rosa, no pé do morro|1
-Portela|Escola da águia, azul e branca|1
+Portela|Paulinho da Viola viu um rio passar nela|2
 Candeia|Sambista e luz de azeite|3
 Monarco|Bamba da Portela com pose de rei|3
 Paulinho|Da Viola, portelense de fala mansa|2
@@ -514,7 +514,7 @@ Camélia|Caiu do galho na marchinha|2
 Braguinha|Letrista de Carinhoso, dito João de Barro|3
 Lamartine|Babo, autor de hinos de clubes cariocas|3
 Babo|Lamartine que musicou meio Campeonato Carioca|3
-Ary|Barroso, da Aquarela e da gaitinha|2
+Ary|Locutor que tocava gaita a cada gol|3
 Barroso|Ary, flamenguista de microfone|2
 Valente|Assis de Brasil Pandeiro|3
 Dalva|De Oliveira, estrela do rádio|3
@@ -528,7 +528,7 @@ Fubá|Farinha onde o tico-tico faz a festa|1
 Jacob|Do Bandolim, autor de Noites Cariocas|3
 Waldir|Azevedo de Brasileirinho|3
 Brasileirinho|Choro que acelera em cavaquinho|2
-Donga|Registrou Pelo Telefone em 1916|3
+Donga|Registrou Pelo Telefone em 1916|2
 Telefone|Por ele começou o samba gravado|2
 Sinhô|Rei do samba dos anos 20|3
 Radamés|Gnattali no choro, guerreiro em Aida|3
@@ -798,7 +798,7 @@ Lauryn|Hill de Doo Wop|3
 Fugees|Trio de Lauryn Hill|3
 Marley|Sobrenome real do reggae|1
 Tosh|Peter que saiu dos Wailers|3
-Bob|Marley ou Dylan|1
+Bob|Dylan que levou o Nobel e faltou à festa|2
 Kingston|Capital do reggae|2
 Fela|Kuti, pai do afrobeat|3
 Makeba|Miriam do Pata Pata|3
@@ -1124,7 +1124,7 @@ Cavaco|Pequeno de quatro cordas do pagode|1
 Bandolim|Instrumento de Jacob|2
 Alaúde|Cordas de trovador medieval|2
 Cítara|Ravi Shankar a ensinou a um beatle|2
-Rabeca|Prima rústica do violino|2
+Rabeca|Puxa o cavalo-marinho em Pernambuco|3
 Triângulo|Tem três lados e tilinta no baião|1
 Gongo|Bate no fim do round|1
 Sino|Quasímodo ficou surdo com ele|1
@@ -1169,7 +1169,7 @@ Tango|Pensamento triste que se dança|1
 Samba|Agoniza mas não morre|1
 Choro|Pixinguinha tocava sem lágrimas|1
 Baião|Luiz Gonzaga ensinou como se dança|1
-Frevo|Dança de sombrinha|1
+Frevo|Vassourinhas é o hino dele|3
 Forró|Arrasta o pé no São João|1
 Xote|Ritmo que pede rosto colado|1
 Maxixe|Dança escandalosa, ou legume do cozido|1
@@ -1195,17 +1195,17 @@ Buarque|Sobrenome de quem viu a banda passar|1
 Caetano|Leãozinho, Sampa e caracóis|1
 Gil|Baiano que mandou aquele abraço|1
 Gal|A Costa da Tropicália|1
-Bethânia|Irmã de Caetano|1
+Bethânia|Substituiu Nara Leão no show Opinião|3
 Mutantes|Tocaram com Gil "Domingo no Parque"|2
 Rita|Lee, a padroeira da ovelha negra|1
 Raul|Metamorfose ambulante|1
 Seixas|Sobrenome do Maluco Beleza|1
 Tim|Maia do Vale Tudo|1
-Djavan|Autor de Oceano e Flor de Lis|1
-Milton|Voz da Travessia|1
-Lô|Borges do Clube da Esquina|2
+Djavan|Inventou o verbo caetanear, em Sina|3
+Milton|Bituca, para os amigos|2
+Lô|Compôs O Trem Azul com Ronaldo Bastos|3
 Travessia|Canção que lançou Milton Nascimento|1
-Alcione|Marrom do samba|1
+Alcione|Maranhense que canta e toca trompete|3
 Cartola|Sambista de As Rosas não Falam|1
 Adoniran|Não podia perder o Trem das Onze|1
 Pixinguinha|Autor de Carinhoso|1
@@ -1217,11 +1217,11 @@ Caymmi|Perguntou o que é que a baiana tem|1
 Miranda|Carmen das frutas na cabeça|1
 Cássia|Eller do Acústico|1
 Cazuza|Exagerado do Barão Vermelho|1
-Renato|Russo da Legião|1
+Renato|Escreveu Faroeste Caboclo sem refrão|3
 Legião|Banda de Faroeste Caboclo|1
 Titãs|Banda de Cabeça Dinossauro|1
 Paralamas|Banda de Herbert, Bi e Barone|1
-Skank|Banda mineira de Garota Nacional|1
+Skank|Banda de Samuel Rosa|1
 Sepultura|Metal mineiro que conquistou o mundo|1
 Racionais|Grupo de Sobrevivendo no Inferno|2
 Emicida|Rapper de AmarElo|2
@@ -1280,7 +1280,6 @@ Blues|Robert Johnson vendeu a alma por ele|1
 Dolly|Escreveu "Jolene" e "I Will Always Love You"|2
 Celia|"¡Azúcar!"|2
 Jongo|Tambor caxambu e umbigada na Serrinha|3
-Nina|Queria ser pianista clássica|3
 Fole|Abre e fecha entre o teclado e os baixos|2
 Robô|Voz de vocoder imita um|2
 Jacob|Rival de Waldir Azevedo no choro|3
@@ -1288,7 +1287,6 @@ Preta|Gil, no bloco e na saudade|1
 Jair|Deixava que dissessem, que pensassem|2
 Fossa|Dor de cotovelo com uísque|2
 Conga|Gretchen rebolou com ela|1
-Dylan|Respostas sopradas no vento|1
 Banda|Coreto, domingo e dobrado|1
 Ozzy|Príncipe das Trevas de Birmingham|1
 Satie|Comia só alimentos brancos, dizia|3
@@ -1335,7 +1333,6 @@ Kurt|Ícone de cardigã em Seattle|1
 Baby|Menino do Rio, na voz dela|2
 Bowie|Major Tom é criação dele|2
 Rock|Tem dia, em 13 de julho|1
-Maysa|"Ouça", vá viver sua vida|3
 Dinho|Brasília amarela e roupa de coelho|1
 Jude|"Hey" para ele, no estádio inteiro|1
 Fela|Fundou uma república em Lagos|3
@@ -1343,8 +1340,6 @@ Clave|De sol, tatuada no pulso|1
 Pepeu|Masculino e feminino, cantou|3
 Cohen|Voz grave de "Dance Me to the End of Love"|3
 Banjo|Sapo Caco toca no pântano|2
-Starr|Cantou "Yellow Submarine"|2
-Mick|Boca que inspirou o logotipo, dizem|1
 Keith|Cheirou as cinzas do pai, contou|3
 Kiss|Botas de plataforma e sangue falso|1
 Folia|Bandeira, viola e café de casa em casa|2
@@ -1356,3 +1351,8 @@ Fusa|Oito cabem num tempo só|3
 Gould|Duas vezes as Variações Goldberg|3
 Dueto|Karaokê de casal|1
 Elise|Toca no caminhão de gás|1
+Polaca|Dança que Chopin levou ao piano|3
+Cancã|Offenbach o pôs no inferno de Orfeu|3
+Araçá|Azul, no disco mais estranho de Caetano|3
+Camarim|Tem espelho com lâmpadas e toalha branca|1
+Camille|Saint-Saëns do Carnaval dos Animais|3

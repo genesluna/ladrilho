@@ -8,11 +8,11 @@ Baião|Ritmo que Gonzaga ensinou o país a dançar|1
 Maracatu|Cortejo pernambucano de reis e calungas|2
 Cavaquinho|Pequeno em tamanho, enorme em "Brasileirinho"|1
 Cuíca|Geme na bateria da escola|1
-Pixinguinha|Autor da melodia de "Carinhoso"|1
+Pixinguinha|Seu aniversário virou o Dia do Choro|3
 Cartola|Chapéu do poeta de "As rosas não falam"|1
 Elis|Regina que cantou o bêbado e a equilibrista|1
 Tropicália|Movimento de Caetano, Gil e Mutantes|1
-Glauber|Rocha de câmera na mão e ideia na cabeça|1
+Glauber|Filmou Deus e o Diabo no sertão|2
 Bacurau|Vilarejo fictício que some do mapa no cinema|2
 Pampulha|Lagoa mineira onde Niemeyer curvou uma igreja|1
 Jeitinho|Norma informal que contorna a formal|1
@@ -112,10 +112,10 @@ Seringa|Dá borracha na mata e injeção no posto|2
 Araucária|Pinheiro de braços para cima|1
 Imbuia|Madeira nobre dos móveis do Sul|2
 Peroba|Madeira do óleo e do cara de pau|2
-Aroeira|Árvore da pimenta-rosa|2
+Aroeira|O cipó dela volta no lombo de quem mandou|3
 Ingá|Fruta de vagem e pedra riscada da Paraíba|2
 # Música
-Gil|Mandou aquele abraço|1
+Gil|Cantou um domingo no parque|2
 Caetano|Sem lenço, sem documento|1
 Gal|A Costa do "Fa-tal"|1
 Bethânia|Irmã de Caetano que pisa descalça no palco|1
@@ -135,7 +135,7 @@ Belchior|Rapaz latino-americano sem dinheiro no banco|1
 Djavan|Alagoano de "Oceano" e "Flor de Lis"|1
 Milton|Voz de Travessia e do Clube da Esquina|1
 Lô|Borges do Clube da Esquina|2
-Beto|Guedes que esperava o sol de primavera|2
+Beto|Guedes de Amor de Índio|3
 Alceu|Valença da morena tropicana|1
 Zé|Ramalho do avôhai|1
 Fagner|Raimundo das borbulhas de amor|1
@@ -175,7 +175,7 @@ João|Gilberto do banquinho e do violão|1
 Bossa|Era nova em 1958|1
 Samba|Quem não gosta, bom sujeito não é|1
 Choro|Gênero musical que lamenta sorrindo|1
-Pagode|Samba de fundo de quintal ou templo oriental|1
+Pagode|Domingo, churrasco e cavaquinho|1
 Frevo|Dança de sombrinha que ferve|1
 Forró|Bate-coxa de sanfona, zabumba e triângulo|1
 Xote|Forró para dançar juntinho e devagar|1
@@ -199,7 +199,7 @@ Seresta|Cantoria sob a janela|1
 Brega|Gosto duvidoso com público fiel|1
 Funk|Batidão carioca que veio da soul music|1
 Rap|Ritmo e poesia dos Racionais|1
-Mano|Brown dos Racionais|1
+Mano|Irmão, na quebrada|1
 Emicida|Leandro que lotou o Theatro Municipal|3
 Criolo|Não existe amor em SP, cantou|2
 Sabotage|Rapper do Canão com nome de crime industrial|3
@@ -224,7 +224,7 @@ Ivete|Baiana que levantou poeira|1
 Daniela|Mercury, a cor desta cidade|1
 Margareth|Menezes do afropop baiano|2
 Marisa|Monte da voz de "Bem que se Quis"|1
-Adriana|Calcanhotto ou Partimpim|1
+Adriana|Cantou Vambora e Esquadros|3
 Arnaldo|Antunes que virou Tribalista|1
 Lenine|Pernambucano de "Paciência", não o russo|1
 Science|Chico do manguebeat, em inglês|2
@@ -545,7 +545,7 @@ Chico Anysio|Pai do professor Raimundo|1
 Raimundo|Professor de salário "ó"|1
 Escolinha|Do professor de salário curto|1
 Seu Boneco|Aluno do bordão "Vou pra galera"|2
-Mussum|Cacildis! O trapalhão do mé|1
+Mussum|Foi dos Originais do Samba antes da TV|3
 Zacarias|Trapalhão mineiro de peruca|1
 Dedé|Trapalhão que sobrou sério|1
 Renato Aragão|Cearense por trás do Didi|1
@@ -690,7 +690,7 @@ Arara|Azul ou vermelha, cabide de loja|1
 Tatu|Bola que foi mascote de 2014|1
 Onça|Pintada, na nota de cinquenta|1
 Garoupa|Peixe da nota de cem|1
-Mico|Leão-dourado ou vexame|1
+Mico|Carta sem par que ninguém quer na mão|1
 Ema|Ave que gemeu no tronco do juremá|2
 Sabiá|Canta onde tem palmeiras|1
 Tuiuiú|Ave símbolo do Pantanal|1
@@ -729,7 +729,7 @@ Tazo|Disquinho que vinha no salgadinho|2
 Toré|Dança ritual de povos indígenas do Nordeste|3
 Txai|Companheiro indígena e disco de Milton|3
 Vish|Lá vem problema, em quatro letras|1
-Xará|Atende pelo mesmo nome que você|1
+Xará|Chamam você e ele olha também|2
 Zoar|Fazer graça com a cara da turma|1
 Bata|Blusa solta da baiana de acarajé|2
 Bidê|Vizinho do vaso nos banheiros da vovó|1
@@ -1068,7 +1068,7 @@ Xote|Passo de Gonzaga "das meninas"|2
 Magda|Trocava ditados no Arouche|2
 Fiado|Quem compra promete pagar no dia 5|1
 Peão|Segura oito segundos em Barretos|1
-Figa|Pendurada na pulseira do bebê|1
+Figa|Mãozinha fechada na pulseira do bebê|1
 Onça|Quem cutuca com vara curta se arrepende|1
 Meme|Nazaré confusa com contas é um|1
 Chulé|Tira o sapato e esvazia a sala|1
@@ -1087,7 +1087,6 @@ Ioiô|Febre da Coca-Cola nos anos 80|2
 Araxá|Sabonete de lama e Grande Hotel|3
 Félix|Vendeu cachorro-quente depois de mau|2
 Bebum|Abraça o poste e pede a saideira|1
-Truco|Gato, copas, espadilha e grito|2
 Tarô|A Torre assusta, a Morte nem tanto|2
 Frevo|Pernambucano de joelho mole|1
 Choro|Flauta, cavaquinho e sete cordas|1
@@ -1097,7 +1096,6 @@ Neném|Chora às três da manhã|1
 Guria|Prenda pequena|2
 Pablo|Rei da sofrência|2
 Dengo|Cafuné pedido com voz mansa|1
-Bossa|Garota de Ipanema anda nesse ritmo|1
 Noiva|Atrasa, é de lei|1
 Brega|Música de mesa de bar e de Recife|1
 Zica|Dona (?), a da Mangueira e de Cartola|2
@@ -1113,3 +1111,5 @@ Phebo|Glicerina, odor de rosas e caixinha amarela|2
 Bixo|Tem a cara pintada em fevereiro|1
 Volpi|Fazia têmpera com ovo no Cambuci|3
 Toddy|Rival do Nescau|1
+Pataca|Meia (?): quase nada|2
+Careca|Economiza em xampu e gasta em boné|1

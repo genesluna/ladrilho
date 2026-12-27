@@ -221,7 +221,7 @@ Henrique|Dias, comandante negro em Guararapes|2
 Vidal|De Negreiros, herói de Guararapes|3
 Post|Frans que pintou o Nordeste holandês|3
 Frans|Prenome do paisagista de Nassau|3
-Eckhout|Albert, colega de Frans Post no Recife|3
+Eckhout|Levou tupis e tapuias para a tela|3
 Companhia|A (?) das Índias Ocidentais tomou Olinda|2
 Voador|Boi que Nassau exibiu na ponte|2
 Florim|Moeda do Recife holandês|3
@@ -299,7 +299,7 @@ Durão|Frei Santa Rita, autor do "Caramuru"|2
 # Escravidão e resistência
 Escravidão|Durou mais de três séculos aqui|1
 Tráfico|Eusébio de Queirós o proibiu em 1850|1
-Navio|Negreiro, no poema de Castro Alves|1
+Navio|Trouxe a corte e os piolhos dela|3
 Tumbeiro|Nome fúnebre do navio do tráfico|3
 Porão|Onde viajavam os africanos sequestrados|1
 Valongo|Cais da memória africana no Rio|2
@@ -367,7 +367,7 @@ Carlota|Joaquina que sacudiu a poeira dos sapatos|1
 Joaquina|Carlota que detestou o Rio|2
 Maria|Primeira rainha, chamada de louca|1
 Rainha|Carlota, muito a contragosto|2
-Infante|Filho de rei que não herda o trono|2
+Infante|Dom Henrique, o de Sagres, era um|3
 Aia|Dama que cuidava das princesas|2
 Aio|Preceptor de príncipe|2
 Abertura|A (?) dos portos ou a lenta e gradual|1
@@ -410,7 +410,7 @@ Independência|Ou morte, segundo o príncipe|1
 Morte|Alternativa oferecida em 1822|1
 Príncipe|Pedro, na hora do grito|1
 Laço|Fita portuguesa que Pedro mandou arrancar|2
-Américo|Pedro que pintou o grito|2
+Américo|Vespúcio, padrinho de um continente|2
 Espada|Erguida no quadro do Ipiranga|1
 Dragão|Cavaleiro da Independência que não solta fogo|2
 Bonifácio|José, o patriarca|1
@@ -1072,7 +1072,6 @@ Muda|De café, chegou da Guiana às escondidas|2
 Grão|Vinha antes do Pará e dentro da saca|2
 Tulha|Depósito de café na fazenda|3
 Enxada|Ferramenta do eito|1
-Foice|Ferramenta curva do canavial|1
 Lenha|Alimentava o engenho e a locomotiva|1
 Tamanco|Calçado barulhento do dono da venda|1
 Venda|Mercearia de beira de estrada|1
@@ -1233,17 +1232,14 @@ Jango|Comício da Central, 13 de março|2
 Dote|Pai de filha fazia as contas dele|1
 Légua|Coluna Prestes andou milhares delas|2
 Venda|Fazia fiado ao colono do café|2
-Pinto|Católico que defendeu Prestes|3
 Dadá|Cangaceira que perdeu a perna|3
-Anauê|Braço erguido, com sigma na manga|2
 Bonde|Quebra-quebra de 1904 o usou de barricada|3
 Light|Bonde, luz e telefone cariocas em 1905|3
 Niéde|Arqueóloga que achou gente antiga demais|2
 Daomé|Embaixadores dele visitaram a Bahia em 1750|3
 Borba|Estátua de botas em Santo Amaro|3
-Sinhá|Mandava da varanda, sem ir à rua|2
 Proa|Carranca do São Francisco vai nela|2
 Forte|Copacabana, 1922, dezoito homens|1
 Couro|Gibão, sela e porta da casa do vaqueiro|2
 Foice|Ao lado do martelo no PCB|1
-Dutra|Nome da estrada entre Rio e São Paulo|1
+Raoni|Levou a causa do Xingu ao palco de Sting|3

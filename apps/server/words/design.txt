@@ -70,8 +70,8 @@ Uso|O que gasta o objeto e prova o design|2
 Giz|Risca o molde do alfaiate|1
 Fit|Caimento da roupa, no jargão das lojas|2
 Nu|Exercício clássico da aula de desenho|2
-Tag|Assinatura de grafiteiro, ou marcação em HTML|2
-Til|Onda que nasala o "a"|1
+Tag|Etiqueta que espeta a nuca|2
+Til|Chapéu ondulado do não|1
 Pó|Estado do toner antes do papel|2
 Tipo|Letra fundida em chumbo|2
 Fonte|Jorra água ou letras|1
@@ -100,7 +100,7 @@ Impact|Fonte dos memes em caixa alta|3
 Gotham|Fonte com nome da cidade do Batman|3
 Roboto|Fonte padrão do Android, com nome de máquina|2
 Lato|Fonte polonesa cujo nome é verão|3
-Inter|Fonte de interface, xará de time de Milão|3
+Inter|Fonte de tela, xará de time de Milão|3
 Caslon|Tipo de William, gravador inglês|3
 Optima|Fonte de Zapf entre a sans e a serifada|3
 Zapf|Hermann da Palatino e dos dingbats|3
@@ -133,7 +133,7 @@ Tinta|Cartucho dela custa quase uma impressora|1
 Relevo|Imprime sem tinta, para ler com o dedo|2
 Refile|Corte final das aparas na gráfica|3
 Grampo|Une as folhas do fanzine|1
-Prelo|No dele está o livro prestes a sair|2
+Prelo|Prensa; no (?), o livro está quase pronto|3
 Prensa|Gutenberg adaptou a de uvas|1
 Logo|Marca que o cliente quer sempre maior|1
 Marca|A (?) de ferro em gado deu origem à do produto|2
@@ -203,7 +203,7 @@ Carmim|Vermelho extraído de cochonilha|2
 Siena|Cidade italiana que virou tom de terra|2
 Terracota|Barro cozido, cor de telha e de vaso|1
 Malva|Cor da primeira anilina de Perkin|3
-Ébano|Madeira escura do piano e do violino|1
+Ébano|Preto de móvel caro|2
 Marfim|Tecla branca de antigamente|1
 Grafite|Suja a mão do canhoto|2
 Fúcsia|Rosa berrante com nome de flor|2
@@ -273,7 +273,7 @@ Vintage|Velho que voltou a ser caro|2
 Moderno|Adjetivo que nenhum briefing explica|2
 Clean|Limpo em inglês, vago em qualquer briefing|2
 Wollner|Alexandre, pioneiro do design no Brasil|3
-Lina|Bo Bardi do MASP e da cadeira Bowl|2
+Lina|Fez a Casa de Vidro no Morumbi|3
 Costa|Lucio do Plano Piloto|2
 Niemeyer|Curvou o concreto de Brasília|1
 Artigas|Vilanova do prédio da FAU|3
@@ -308,7 +308,7 @@ Nave|Corpo da igreja, transporte do marciano|1
 Loft|Fábrica que virou apartamento caro|2
 Planta|Vista de cima da casa, sem regar|1
 Corte|Desenho que fatia o prédio|2
-Fachada|Rosto do prédio, ou só aparência|1
+Fachada|De (?), é o negócio que esconde outro|2
 Maquete|Cidade onde ninguém passa de dois centímetros|2
 Escada|A (?) de Escher sobe para sempre|1
 Rampa|Subida gentil com quem anda de rodas|1
@@ -480,11 +480,11 @@ Silhueta|Só o contorno, sem o recheio|1
 Negativo|Espaço da seta escondida na FedEx|2
 Revelar|Fazer a foto surgir no banho químico|1
 Salgado|Sebastião de Serra Pelada em preto e branco|2
-Bresson|Cartier do instante decisivo|2
+Bresson|Cartier que não deixava cortar a foto|3
 Nadar|Retratista de Baudelaire, de nome aquático|3
 Atget|Fotografou as ruas vazias da velha Paris|3
 Avedon|Richard da moda com elefantes|3
-Lange|Dorothea da "Mãe migrante"|3
+Lange|Fotografou a Grande Depressão pelo rosto|3
 Arbus|Diane das gêmeas idênticas|3
 Maier|Babá que fotografava em segredo|3
 Niépce|Esperou horas por uma vista da janela|3
@@ -678,7 +678,7 @@ Esfera|Forma da bola, menos no futebol americano|1
 Oval|Redondo que se esticou|1
 Elipse|Círculo visto de lado, ou palavra omitida|2
 Hexágono|Forma que as abelhas escolheram|1
-Losango|Amarelo na bandeira|1
+Losango|Naipe de ouros, para o desenhista|2
 Estrela|Uma a cinco, na avaliação|1
 Espiral|Encadernação da apostila|1
 Reta|A menor distância, dizem|1
@@ -739,7 +739,7 @@ CSS|Folha de estilo que odeia centralizar (sigla)|3
 LED|Luz que aposentou a lâmpada quente (sigla)|1
 NFT|Macaco digital que já valeu milhões (sigla)|2
 Mac|Computador da estreia dos ícones de Kare|2
-Art|Nouveau ou déco, em francês|2
+Art|Pop, na lata de sopa|2
 Kit|Conjunto de peças prontas da interface|1
 Sol|Luz grátis do fotógrafo na hora dourada|1
 Pão|O (?) de Açúcar é cartão-postal do Rio|1
@@ -853,7 +853,7 @@ Gramatura|Peso do papel por metro quadrado|2
 Sangria|Sobra que a guilhotina leva|3
 Retícula|Pontinhos que Lichtenstein ampliou|3
 Fotolito|Filme transparente da velha gráfica|3
-Serigrafia|Técnica das Marilyns de Warhol|2
+Serigrafia|Leva a estampa da tela à camiseta|2
 Warhol|Tinha a Fábrica e a banana na capa|2
 Lombada|Costas do livro, susto do motorista|2
 Colofão|Nota final com a fonte e o papel do livro|3
@@ -891,7 +891,7 @@ Casa|A (?) da Cascata foi obra de Wright|2
 Torre|A (?) de Tatlin nunca saiu da maquete|2
 Tatlin|Vladimir da torre inclinada que não se ergueu|3
 Ponte|Liga margens, ou tela e código|1
-Muro|Tela gratuita do grafiteiro|1
+Muro|O (?) de Berlim tinha grafite de um lado só|3
 Parede|Tem ouvidos e, às vezes, papel|1
 Teto|O (?) da Sistina deu torcicolo|1
 Piso|Taco, porcelanato ou salário mínimo|1
@@ -940,7 +940,7 @@ Agenda|Caderno que janeiro usa e março abandona|1
 Giz de cera|Lápis gorducho da pré-escola|1
 Aquarela|Pintura de água e música de Toquinho|1
 Óleo|Tinta que demora semanas para secar|1
-Têmpera|Tinta com gema de ovo|2
+Têmpera|Botticelli pintou a Vênus com ela, sem óleo|3
 Afresco|Pintura que entra no reboco úmido|2
 Gravura|Imagem que nasce em série|2
 Xilogravura|Matriz de madeira do cordel|2
@@ -960,7 +960,7 @@ Seco|Estado da tinta que já se pode tocar|1
 Liso|Papel sem pauta|1
 Fino|Traço de nanquim 0.1|1
 Largo|Contrário de estreito e de condensado|1
-Raro|O que sobrevive a duas revisões do cliente|2
+Raro|Assim é o cliente que aprova de primeira|2
 Novo|O que toda embalagem promete ser|1
 Leve|Peso 300 da fonte|2
 Eterno|O que todo logotipo quer parecer|2
@@ -968,7 +968,7 @@ Lento|Transição de dois segundos|1
 Easing|Aceleração suave da animação|3
 Loop|Animação que não acaba|2
 Quadro-chave|Marco da animação na linha do tempo|3
-Pixar|Estúdio da luminária saltitante|1
+Pixar|Estúdio que Steve Jobs comprou de Lucas|3
 Luxo|Luminária mascote da Pixar|2
 Disney|Criou o rato antes do mouse|1
 Tron|Filme de linhas de neon dentro do computador|3
@@ -976,7 +976,7 @@ Bond|James das aberturas de Maurice Binder|2
 Kubrick|Diretor fã de simetria e de Futura|2
 Wes|Anderson dos quadros simétricos em tom pastel|2
 Hitchcock|Contratou Saul Bass para dar vertigem|2
-Ghibli|Estúdio de Totoro|2
+Ghibli|Estúdio onde Miyazaki desenha à mão|2
 Alt|Texto que descreve a imagem para quem não vê|3
 Aria|Prefixo dos atributos de acessibilidade|3
 Braille|Alfabeto de seis pontos em relevo|1
@@ -1021,7 +1021,7 @@ Copan|Niemeyer com mais de mil apartamentos|2
 Fusca|Volkswagen que virou Herbie|1
 Bolso|Moeda vai para a máquina dentro dele|1
 Bokeh|Luzes de Natal viram bolinhas ao fundo|3
-Moiré|Camisa listrada na televisão|3
+Moiré|Faz tremer a camisa listrada na TV|3
 Nike|Deusa grega da vitória, hoje no pé|1
 Couro|Descasca se for sintético|1
 Braun|Fez a calculadora que o iPhone copiou|3
@@ -1050,7 +1050,6 @@ Grife|Etiqueta para fora, de propósito|2
 Hífen|Micro-ondas ganhou, autoestrada não|2
 Terno|Vai do casamento à entrevista|1
 Canva|Convite de aniversário sai pronto dali|1
-Tênis|Colecionador guarda na caixa|1
 Zíper|Aberto, ninguém tem coragem de avisar|1
 Cruz|Da farmácia, pisca em verde|1
 Toner|Suja a mão de quem troca o cartucho|2
@@ -1062,7 +1061,6 @@ Apple|Vende o carregador à parte|1
 Tufte|Declarou guerra ao PowerPoint|3
 Popup|"Espere! Ganhe dez por cento!"|1
 Pinho|Cheiro de desinfetante|1
-Rolex|Pulso de rapper e de executivo|1
 Dyson|Secador que custa um salário|2
 Layer|Vai trancada no Photoshop, por segurança|3
 Trema|Müller conserva, pinguim perdeu|2
@@ -1129,3 +1127,30 @@ Pomada|Modela o topete sem ser gel|2
 Acima|(?) da dobra: o que se vê sem rolar|2
 Leite|Morava em saquinho, hoje é de caixinha|1
 Bota|A Chelsea tem elástico do lado|3
+Lona|Vira mochila depois do caminhão, na Freitag|3
+Coca|Garrafa que se reconhece até no escuro|2
+Boca|Virou sofá vermelho com Dalí|2
+Copo|Americano no nome, paulista de berço|2
+Balde|Cor sólida em um clique, no Paint|1
+Nuvem|Balão de pensamento nos quadrinhos|2
+Vela|Decora, perfuma e fica sem acender|1
+Chapéu|Panamá que nasceu no Equador|2
+Óculos|Redondos, lembram John Lennon|1
+Pijama|Uniforme de quem trabalha em casa|1
+Tatuagem|Desenho que não aceita desfazer|1
+Cabelo|Cortou, pintou, ninguém reparou|1
+Casaco|Sai do armário em junho|1
+Carta|De baralho, não tem lado de cima|2
+Casa|Cada botão tem a sua|1
+Ocre|Amarelo que veio do barro|2
+Área|De serviço, onde o varal mora|1
+Par|De jarras, de meias ou de brincos|1
+Alto|Assim é o salto que volta da festa na mão|1
+Oca|Palha e madeira, sem arquiteto formado|2
+Cama|Box, beliche ou king|1
+Rei|Peça mais alta do xadrez de Staunton|3
+Aço|Escovado, guarda toda digital|2
+Dor|Nas costas, culpa da cadeira bonita|1
+Aba|Do boné, faz sombra no rosto|1
+Loop|O GIF não sai dele|2
+Cru|Tom do linho sem tinta|2

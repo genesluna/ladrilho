@@ -55,7 +55,7 @@ Rádio|Osso do antebraço que Marie Curie descobriu|2
 Úmero|Osso que vai do ombro ao cotovelo|2
 Costela|Matéria-prima de Eva|1
 Crânio|Hamlet conversou com um|1
-Pele|O maior órgão do corpo|1
+Pele|Troca de roupa sem a gente notar|2
 Íris|Dá cor ao olho e nome a mensageira grega|2
 Retina|Tela onde o olho projeta o mundo|1
 Córnea|Janela transparente do olho|1
@@ -617,7 +617,7 @@ Adição|Operação do mais|1
 Subtração|Operação do menos, ou furto elegante|1
 Produto|Resultado da multiplicação|1
 Divisão|Operação que o zero proíbe|1
-Resto|O que sobra da divisão|1
+Resto|É zero quando a conta é exata|1
 Quociente|Resultado da divisão, o Q do QI|1
 Fração|Pedaço com numerador e denominador|1
 Razão|Divisão entre grandezas, e o oposto da emoção|2
@@ -634,14 +634,14 @@ Icosaedro|Dado de vinte faces do RPG|3
 Polígono|Figura fechada de lados retos|1
 Triângulo|Amoroso, das Bermudas ou isósceles|1
 Quadrado|Lados iguais, ou pessoa careta|1
-Losango|Forma do amarelo na bandeira|1
+Losango|Quadrado que se espreguiçou|2
 Rombo|Losango, ou prejuízo no caixa|2
 Trapezoide|Osso do punho com forma de geometria|3
 Pentágono|Cinco lados, e QG militar americano|1
 Hexágono|Forma preferida da abelha|1
 Octógono|Placa de pare e ringue de MMA|1
 Círculo|Vicioso, ou de área πr²|1
-Raio|Metade do diâmetro|1
+Raio|O trovão chega depois dele|1
 Diâmetro|Duas vezes o raio|1
 Corda|Liga dois pontos da circunferência|2
 Arco|Pedaço da circunferência|1
@@ -769,7 +769,7 @@ Watson|Dupla de Crick ou de Holmes|2
 Crick|Parceiro de Watson na hélice|3
 Franklin|A foto 51 era dela, ou a pipa era dele|2
 Goodall|Batizou chimpanzés em Gombe|3
-Oswaldo|Cruz que enfrentou a Revolta da Vacina|1
+Oswaldo|Cruz do castelo mourisco de Manguinhos|3
 Chagas|Descobriu doença, parasita e vetor|2
 Vital Brazil|Pai do soro contra picada de cobra|2
 Nise|Psiquiatra que trocou choque por pincel|3
@@ -1037,7 +1037,6 @@ Carpo|Túnel que dói em quem digita muito|1
 Vega|Alfa da Lira|3
 Éter|Michelson e Morley não o acharam|3
 Dolly|Nasceu em 1996 sem pai|1
-Volt|Tomada paulista tem 127|1
 Gaze|Vai entre a ferida e o esparadrapo|1
 Koch|Seus postulados ligam micróbio à doença|3
 Ameba|Come abraçando|2
@@ -1055,7 +1054,6 @@ Germe|De trigo, vai na vitamina|2
 Pauli|Quebrava aparelhos só de entrar no laboratório|3
 Petri|Placa em que Fleming achou o mofo|2
 Snow|Médico do mapa da Broad Street|3
-Ômega|Três vem no óleo de peixe|1
 Úvula|Pendurada, aparece no grito de desenho|2
 Curto|Cheiro de queimado e casa no escuro|1
 Cromo|Dá o verde da esmeralda|3
@@ -1073,7 +1071,6 @@ Joule|Quatro e pouco fazem uma caloria|3
 Tales|Previu um eclipse e caiu no poço|2
 Hertz|440 deles afinam a orquestra|2
 Áxis|Gira o "não" da cabeça|3
-Tênia|Passa do porco mal passado para a gente|2
 Sonda|Voyager, ainda viajando|1
 Umbra|No eclipse, só quem está nela vê o total|3
 Átomo|Quase todo vazio, e tudo é feito dele|1
@@ -1082,7 +1079,6 @@ Ferro|Feijão e espinafre têm, Popeye que o diga|1
 Gödel|Morreu de fome com medo de veneno|3
 Íngua|Aparece na virilha depois do machucado|3
 Freud|Dono do divã de Viena|1
-Milha|Coiote americano conta a estrada nela|2
 Ureia|Hidrata o pé rachado|2
 Higgs|Chorou em 2012, no CERN|2
 Sacro|Cinco vértebras que viraram uma|3
@@ -1092,3 +1088,4 @@ Asma|Peito que apita na mudança de tempo|1
 Ebola|Exige médico vestido de astronauta|2
 Jung|Rompeu com Freud e sonhou o resto|2
 Códon|UAG manda parar a proteína|3
+Solar|Painel, sistema ou protetor|1

@@ -219,7 +219,7 @@ Mangá|Quadrinho que se lê de trás para a frente|1
 Charge|Desenho que cutuca a notícia|1
 Cartum|Humor desenhado, sem data|1
 Tirinha|Três quadros e uma piada|1
-Balão|Guarda a fala nos quadrinhos|1
+Balão|De fala tem rabinho; de pensamento, bolinhas|1
 Mônica|Dentuça do vestido vermelho|1
 Cebolinha|Tloca as letlas|1
 Cascão|Não chega perto d'água|1
@@ -507,7 +507,7 @@ Bulcão|Azulejou Brasília com Niemeyer|3
 Burle|Marx das calçadas e dos jardins|2
 Calçadão|Ondas de pedra em Copacabana|1
 Lina|Bo Bardi do vão livre|2
-Vão|Espaço livre sob o MASP|1
+Vão|Espaço entre dois pilares|1
 Pompeia|Fábrica que Lina transformou em Sesc|2
 Niemeyer|Trocou o ângulo reto pela curva|1
 Oscar|Niemeyer, centenário das curvas|1
@@ -534,7 +534,7 @@ Güell|Parque do lagarto de mosaico|2
 Pedrera|Casa ondulada de Gaudí|3
 Corbusier|Le, da casa como máquina de morar|2
 Pilotis|Colunas que erguem o prédio modernista|2
-Brise|Quebra o sol na fachada|2
+Brise|Aba de concreto que faz sombra na janela|3
 Cobogó|Tijolo vazado inventado no Recife|2
 Mies|Van der Rohe do menos é mais|3
 Gropius|Fundou a Bauhaus|2
@@ -590,11 +590,11 @@ Claustro|Pátio cercado dos monges|2
 Torre|A (?) de Pisa não sabe ficar reta|1
 Eiffel|Engenheiro que Paris levou a mal|2
 Muxarabi|Treliça árabe para ver sem ser visto|3
-Taipa|Parede de barro socado|3
+Taipa|De pilão, ergueu igrejas de São Paulo|2
 Adobe|A mesquita de Djenné é feita dele|3
 Fachada|Rosto do prédio|1
 Maquete|Prédio em miniatura|1
-Planta|Desenho da casa vista de cima|1
+Planta|Mostra os quartos sem o teto|1
 Brutalismo|Concreto à mostra, sem pedir desculpas|2
 Neoclássico|Estilo com saudade de Grécia e Roma|2
 Manuelino|Gótico português de cordas e corais|3
@@ -958,7 +958,7 @@ Cenário|Paisagem de madeira e pano|1
 Figurino|Guarda-roupa do personagem|1
 Cortina|Abre e fecha o espetáculo|1
 Pano|Cai no fim da peça|1
-Bis|Pedido da plateia satisfeita|1
+Bis|A banda finge que foi embora antes dele|1
 Aplauso|Salário imediato do ator|1
 Bravo|Grito da plateia, ou zangado|1
 Sinal|Toca três vezes antes da peça|1
@@ -974,7 +974,7 @@ Dramaturgo|Escreve para ser falado|1
 Diretor|Manda no elenco|1
 Protagonista|Papel que todo ator quer|1
 Vilão|Papel que todo ator adora|1
-Coro|Comentava a tragédia grega|1
+Coro|Várias vozes que avisam o herói em vão|3
 Tragédia|Peça em que o herói não se salva|1
 Comédia|Peça que costuma acabar em casamento|1
 Catarse|Purgação da plateia, em Aristóteles|2
@@ -987,7 +987,7 @@ Eurípides|Autor de Medeia|2
 Medeia|Vingou-se nos filhos|2
 Ésquilo|Autor da Oresteia|3
 Epidauro|Teatro grego de acústica perfeita|3
-Hamlet|Príncipe da dúvida|1
+Hamlet|Dinamarquês do ser ou não ser|1
 Iago|Envenenou os ouvidos de Otelo|2
 Otelo|Mouro que o ciúme cegou|1
 Macbeth|Nome que dá azar dizer no teatro|2
@@ -1166,13 +1166,10 @@ Hellboy|Demônio de chifres serrados|2
 Vilão|Iago, Coringa ou Odete|1
 Tutu|Bandeja de tule em volta da cintura|2
 Prado|Vizinho do Reina Sofía|2
-Dadá|Duchamp e Hugo Ball sem sentido nenhum|2
-Mucha|Mulheres, flores e art nouveau em Praga|2
 David|Encara Golias em mármore de Carrara|1
 Ícone|Rublev pintou o da Trindade|3
 Orsay|Relógio enorme e impressionistas|2
 Bosch|Pássaro engole gente em seu inferno|2
-Kobra|"Etnias", no porto do Rio|2
 Luffy|Usa chapéu de palha e quer o One Piece|1
 Hergé|Capitão Haddock é cria dele|3
 Volpi|Alfredo dos mastros e das fachadas|2
@@ -1197,12 +1194,10 @@ Azul|Cor da casa de Frida|1
 Pietà|Michelangelo assinou só esta|2
 Logan|Canadense de costeletas e mau humor|2
 Smurf|Só um deles usa gorro vermelho|2
-Manet|"Olympia" encara o visitante|2
 Punch|Bate em Judy com um porrete|3
 Tony|Broadway entrega em junho|2
 MASP|Quadros em cavaletes de vidro (sigla)|2
 Theo|Recebia cartas de Vincent|1
-Gaudí|Casa Batlló, com ossos na fachada|1
 Godot|Beckett não disse quem é|1
 Lance|Banksy se triturou depois do último|2
 Rodin|Pôs dois amantes nus em mármore|2
@@ -1219,3 +1214,4 @@ Touro|Guernica tem um de olhos tortos|2
 Duomo|Milão tem um cheio de agulhas|2
 Ibsen|Pai de Hedda e do inimigo do povo|3
 Goku|Procura sete esferas|1
+Rapto|O (?) das sabinas é cena de Poussin|3

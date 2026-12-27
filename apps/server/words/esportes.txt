@@ -527,7 +527,7 @@ Marca|Resultado que o atleta persegue|1
 Maratona|Fidípides correu e não voltou|1
 Pista|Oval de quatrocentos metros|1
 Raia|Corredor do nadador e do velocista|1
-Bastão|Passa de mão em mão no revezamento|1
+Bastão|Se cair, adeus revezamento|1
 Revezamento|Corrida em que se entrega o serviço|1
 Largada|Queima quem sai antes do tiro|1
 Queimar|Sair antes do tiro|1
@@ -757,7 +757,7 @@ Sparring|Apanha para o campeão treinar|2
 Saco|Pendurado, só apanha|1
 Bandagem|Faixa por baixo da luva|2
 Cinturão|Muda de dono a cada desafio|1
-Ali|Flutuava como borboleta|1
+Ali|Recusou a guerra e perdeu o cinturão|2
 Clay|Sobrenome que Ali abandonou|2
 Foreman|George, derrotado no Zaire|3
 Frazier|Joe, rival de Ali em Manila|3
@@ -1105,7 +1105,7 @@ Pelé|Edson que fez mil gols|1
 Zico|Galinho de Quintino|1
 Romário|Baixinho de 1994|1
 Bebeto|Embalou o filho em plena Copa|1
-Dunga|Capitão do tetra com nome de anão|1
+Dunga|Soltou palavrão com a taça na mão, em 1994|2
 Cafu|Capitão do penta que saudou o Jardim Irene|1
 Ronaldo|Fenômeno do corte Cascão|1
 Rivaldo|Craque de pernas arqueadas de 2002|1
@@ -1158,7 +1158,7 @@ Inter|Colorado, para os íntimos|1
 Íbis|Pior time do mundo, com orgulho|2
 Sport|Leão da Ilha do Retiro|2
 Náutico|Timbu do Recife|2
-Santa|A (?) Cruz do Arruda|2
+Santa|(?) Cruz, o tricolor do Arruda|2
 Remo|Rival do Paysandu|2
 Papão|Da Curuzu, em Belém|2
 Chape|Clube catarinense que comoveu o mundo|1
@@ -1212,11 +1212,9 @@ Popó|Baiano campeão no boxe|1
 Meia-lua|Golpe de capoeira ou risco da grande área|1
 Rasteira|Golpe baixo, literal ou não|1
 Frescobol|Esporte de praia em que ninguém perde|1
-Peteca|Não a deixe cair|1
+Peteca|Tem penas, mas só voa no tapa|1
 Bocha|Bolas de madeira dos descendentes de italianos|1
 Sinuca|Mesa de Rui Chapéu ou situação difícil|1
-Campo|Tem marca de cal e dono da bola|1
-Anéis|Ginasta faz o cristo neles|2
 Tênis|Vantagem, saque e silêncio na plateia|1
 Esqui|Neve, bastão e joelho operado|1
 Round|Gongo separa um do outro|1
@@ -1243,13 +1241,11 @@ Dojo|Entra-se descalço e com reverência|2
 Moore|Trocou camisa com Pelé em 1970|3
 Volta|Olímpica, com a taça na mão|1
 Rocky|Treinava socando carne no frigorífico|1
-Kobe|A camisa 8 e a 24 foram aposentadas|2
 Smash|Encerra o ponto com raiva|2
 Placa|O quarto árbitro ergue com os acréscimos|1
 Cafu|Único a jogar três finais de Copa seguidas|2
 Didi|Apelidado de Mr. Football em 1958|3
 Dardo|Acerta o alvo na parede do pub|1
-Ollie|Salto sem as mãos que inventaram para a rampa|3
 Magic|Rival e amigo de Larry Bird|2
 Monza|Os tifosi invadem a pista de lá|2
 Hexa|Promessa brasileira de toda Copa|1
@@ -1260,7 +1256,6 @@ Tyson|Campeão mais jovem dos pesos pesados|1
 Timão|Fiel canta para ele em Itaquera|1
 Guga|Desenhou um coração na quadra|1
 Weah|Primeiro africano Bola de Ouro|2
-Casco|Barco virado mostra|2
 Bangu|Castor de Andrade mandava lá|2
 Shaq|Enterrava tudo e errava lance livre|2
 Klose|Dava cambalhota depois do gol|2
@@ -1282,3 +1277,6 @@ Bolão|Quem não entende nada sempre ganha|1
 Kart|Onde Senna começou aos quatro anos|1
 Juiz|Corre os noventa minutos sem tocar na bola|1
 Nurmi|Corria de cronômetro na mão|3
+Paola|Egonu, força do vôlei italiano|3
+Berna|Palco do milagre alemão na Copa de 1954|3
+Rossi|Valentino, o doutor das motos|2

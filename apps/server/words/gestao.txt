@@ -45,7 +45,7 @@ Demo|Hora em que o que funcionava para de funcionar|2
 Time|Onze em campo, dez ou menos no Scrum|1
 Dono|O (?) do produto cuida do backlog|2
 Tribo|Grupo de squads no modelo Spotify|2
-Squad|Esquadrão que trocou a farda pelo moletom|3
+Squad|Pelotão que trocou a farda pelo moletom|3
 Guilda|Corporação medieval ressuscitada pelo Spotify|2
 Líder|Vai na frente e assume a culpa|1
 Chefe|Manda, mas nem sempre lidera|1
@@ -91,7 +91,7 @@ Blank|Steve, que mandou sair do prédio|3
 Grove|Andy dos objetivos da Intel|3
 Doerr|Levou os OKRs ao Google|3
 Welch|Jack que cortava os dez por cento de baixo|3
-Beck|Kent da programação extrema|3
+Beck|Abre a lista de autores do Manifesto Ágil|3
 Cohn|Mike das histórias e das estimativas|3
 Lencioni|Patrick das cinco disfunções do time|3
 Tuckman|Viu o time se formar, brigar e só então render|3
@@ -223,7 +223,7 @@ Mora|Atraso, no contrato|2
 Fundo|Junta o dinheiro de muitos, ou o do poço|1
 Ativo|O que a empresa tem|1
 Passivo|O que a empresa deve|1
-Dívida|A (?) técnica também cobra juros|1
+Dívida|Rola, e cresce rolando|1
 Fiador|Amigo que assina e se arrepende|1
 Aval|Assinatura que garante a do outro|2
 Banco|Empresta guarda-chuva só com sol|2
@@ -375,9 +375,9 @@ Release|Dia de festa e de plantão|3
 Beta|Desculpa para lançar com falhas|2
 Piloto|Projeto pequeno que abre caminho|1
 Lote|Quanto menor, mais rápido flui|2
-Pilha|O último a entrar é o primeiro a sair|2
+Pilha|De papéis, cresce sozinha na mesa|1
 Lista|Compras, tarefas ou convidados|1
-Item|Linha da lista|1
+Item|O último da pauta fica para a próxima|1
 Etapa|Trecho do processo ou do Tour de France|1
 Fase|O portão separa uma da outra|2
 Portão|Decide se o projeto passa de fase|2
@@ -443,7 +443,7 @@ Edital|Regra do jogo da licitação|1
 Licitação|Concurso para vender ao governo|1
 Pregão|Leilão ao contrário do governo|2
 Leilão|Vence quem levanta a placa por último|1
-Lance|Oferta no leilão ou jogada bonita|1
+Lance|O leiloeiro conta até três depois dele|1
 Martelo|Bate para encerrar o leilão|1
 Inflação|Encolhe o salário sem mexer no número|1
 Deflação|Queda geral dos preços|1
@@ -705,7 +705,7 @@ Vaquinha|Rateio do presente do colega|1
 Rateio|Divisão da conta por igual|1
 Networking|Conhecer gente com cartão na mão|1
 Proativo|Adjetivo obrigatório do currículo|1
-Holístico|Que olha para o todo, no jargão|2
+Holístico|Que vê a floresta e esquece as árvores|2
 Escalável|Cresce sem quebrar, no pitch|2
 Robusto|Sistema que aguenta o tranco sem cair|1
 Paradigma|Kuhn o quebrou antes dos consultores|2
@@ -792,7 +792,7 @@ Trunfo|Carta guardada para o fim da negociação|1
 Baralho|Fibonacci mora no do planning|2
 Dominó|Efeito de um atraso sobre os outros|1
 Efeito|Consequência que vem depois da causa|1
-Ordem|Vem antes do progresso|1
+Ordem|Chega de cima, com prazo para ontem|1
 Progresso|Barra que para em 99%|1
 Avanço|Porcentagem otimista do relatório|2
 Recuo|Volta tática|2
@@ -1049,9 +1049,7 @@ Focar|Fechar as outras quarenta abas|1
 Troca|Loja só faz com a etiqueta|1
 Gerir|Tocar o negócio sem quebrar|2
 Copom|Reúne-se a cada 45 dias e o mercado para|2
-Enron|Derrubou junto a Arthur Andersen|3
 Daily|"Ontem fiz, hoje farei", todo dia|2
-Preço|"Só hoje" abaixa|1
 Zumbi|Empresa que só paga os juros|3
 Dólar|Sobe e encarece a nuvem|1
 Scrum|Tem mestre, mas não é faixa preta|2
@@ -1076,7 +1074,6 @@ Spike|Prego que fura a dúvida técnica|3
 Pizza|Oito pedaços para nove no plantão|1
 BNDES|Empresta a juro camarada (sigla)|2
 Orçar|Multiplicar por três, por segurança|2
-Vento|De popa, ajuda o negócio|1
 FGTS|Ajuda a dar entrada no apartamento (sigla)|1
 Nicho|Padaria só para cachorros é um|2
 Davos|Neve, jatinhos e discurso sobre o clima|2
@@ -1151,3 +1148,34 @@ Fora|(?) da caixa: onde mandam pensar|1
 Cupom|Traz o cliente que some sem ele|2
 MBA|Networking com mensalidade (sigla)|2
 PLR|Dá sentido à meta uma vez por ano (sigla)|2
+Luz|No fim do túnel, às vezes é o trem|1
+Gás|Falta no time na última sprint|2
+Fogo|O gerente apaga um por dia|1
+Batata|Quente, passa de mão em mão no projeto|1
+Corda|No pescoço, às vésperas do prazo|1
+Pé|No chão, corta a projeção pela metade|2
+Boca|Livre, atrai mais que a palestra|1
+Bode|Entra na sala só para sair depois|2
+Galo|Acorda antes do CEO das cinco da manhã|1
+Chuva|De ideias, e ninguém traz o rodo|1
+Gelo|Quebra-se com dinâmica de grupo|1
+Eu|Quem fica até tarde hoje? Adivinhe|1
+RH|Marca a conversa para sexta às cinco (sigla)|1
+Pão|De queijo, salva a reunião das nove|1
+Mar|De rosas, na conversa com o investidor|2
+Sino|Toca no escritório a cada venda fechada|1
+Zona|De conforto, inimiga do palestrante|1
+Noite|Virada na véspera da entrega|1
+Sábado|Vira dia útil na semana da entrega|1
+Pires|Mendigo de verba anda com um na mão|2
+Molho|Fica de (?) a proposta sem resposta|2
+Vassoura|Atrás da porta, despacha a visita e a reunião|2
+Apagar|(?) incêndio: rotina de quem não planeja|1
+Orador|Perde a plateia no slide vinte|1
+Capita|Renda per (?): o PIB dividido por cabeça|2
+Raise|Aumento, em inglês, no pôquer e no salário|2
+Mora|Juros de (?) punem o boleto atrasado|2
+Pasta|Ministro ganha uma e perde no escândalo|2
+Marco|Merece bolo no meio do projeto|2
+Mil|Faz (?) coisas e não entrega uma|1
+Cão|Guarda o pátio e não bate ponto|1

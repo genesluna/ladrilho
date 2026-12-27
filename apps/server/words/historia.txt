@@ -116,7 +116,7 @@ Salamina|Batalha naval vencida num estreito|3
 Plateia|Derrota persa em terra, ou o público|3
 Temístocles|Apostou nos navios em Salamina|3
 Trirreme|Navio de guerra grego de três andares|2
-Remo|Motor da trirreme, ou irmão de Rômulo|1
+Remo|Perdeu para o irmão a fundação de Roma|2
 Péricles|Deu nome ao século de Atenas|2
 Partenon|Já foi templo, igreja, mesquita e paiol|2
 Fídias|Acusado de roubar o ouro da deusa|3
@@ -134,7 +134,7 @@ Peloponeso|Península da guerra entre Atenas e Esparta|2
 Delos|Ilha da liga de Atenas|3
 Liga|De Delos, ou hanseática|2
 Tirano|Governante grego, nem sempre malvado|2
-Olímpia|Berço dos jogos|2
+Olímpia|O Zeus de Fídias ficava lá|3
 Jogos|Motivo da trégua sagrada dos gregos|1
 Trégua|Pausa que os jogos impunham|1
 Dracma|Coruja de um lado, Atena do outro|3
@@ -385,7 +385,7 @@ Boabdil|Último rei de Granada, dono do suspiro|3
 Mouro|Muçulmano da Península|1
 Tariq|Deu nome ao rochedo de Gibraltar|3
 Al-Andalus|Península Ibérica dos muçulmanos|3
-Cid|Campeador espanhol|2
+Cid|Ganhou batalha depois de morto, diz a lenda|3
 Valência|Conquista do Cid|3
 Navas|De Tolosa, vitória cristã de 1212|3
 Mameluco|Escravizado que virou sultão no Egito|3
@@ -488,7 +488,7 @@ Mogol|Dinastia indiana do Taj Mahal|3
 Babur|Fundador do império mogol|3
 Akbar|Imperador mogol da tolerância religiosa|3
 Taj Mahal|Túmulo por amor em mármore branco|1
-Agra|Cidade do Taj Mahal|2
+Agra|Sede dos mogóis antes de Délhi|3
 Sipaio|Soldado indiano da revolta de 1857|3
 Gandhi|Marchou até o mar por um punhado de sal|1
 Sal|Pretexto da marcha de Gandhi até o mar|1
@@ -583,7 +583,7 @@ Chavín|Cultura andina do templo de Huántar|3
 Tiahuanaco|Ruína andina perto do Titicaca|3
 Chimú|Povo de Chan Chan|3
 Tupac|Amaru que nomeou rebeldes e rapper|3
-Mapuche|Povo que resistiu a incas e espanhóis|3
+Mapuche|Povo de Lautaro, que derrotou Valdivia|3
 Lautaro|Líder mapuche contra os espanhóis|3
 Taíno|Povo que recebeu Colombo no Caribe|3
 Colombo|Morreu achando que chegara às Índias|1
@@ -732,7 +732,7 @@ Marselhesa|Hino que nasceu em Estrasburgo|2
 Talleyrand|Diplomata manco que serviu a todo regime|3
 Napoleão|Corso que coroou a si mesmo|1
 Corso|Napoleão, de nascença|2
-Córsega|Ilha natal de Napoleão|1
+Córsega|Gênova a cedeu à França em 1768|3
 Josefina|Primeira esposa de Napoleão|2
 Elba|Ilha de que Napoleão fugiu|2
 Santa Helena|Ilha de que Napoleão não fugiu|2
@@ -788,7 +788,7 @@ Hidalgo|Padre do grito mexicano|3
 Dolores|Vila do grito mexicano|3
 Grito|O (?) de Dolores abriu a guerra no México|2
 Toussaint|Líder da revolução haitiana|3
-Haiti|Primeira república negra das Américas|2
+Haiti|Toussaint Louverture lutou por ele|3
 Dessalines|Proclamou a independência do Haiti|3
 Juárez|Presidente mexicano que fuzilou Maximiliano|3
 Maximiliano|Imperador austríaco fuzilado no México|3
@@ -1054,7 +1054,7 @@ Regente|Governa enquanto o rei é criança|2
 Delfim|Herdeiro da França com nome de golfinho|2
 Infante|Filho de rei que não herda o trono|2
 Duque|Acima do marquês|2
-Conde|Logo abaixo do marquês|2
+Conde|Título de Drácula e de Monte Cristo|2
 Aia|Criada da rainha|2
 Pajem|Menino a serviço do cavaleiro|2
 Escudeiro|Quase cavaleiro|2
@@ -1079,7 +1079,7 @@ Granadeiro|Soldado alto de Napoleão|2
 Dragão|Soldado montado que não cuspia fogo|3
 Sílex|Pedra que fazia faca e faísca|2
 Mamute|Jantar da Idade do Gelo|1
-Lucy|Fóssil batizado por canção dos Beatles|2
+Lucy|Andava em pé três milhões de anos atrás|3
 Ötzi|Homem do gelo achado nos Alpes|3
 Lascaux|Caverna que cachorro e garotos acharam|3
 Menir|Pedra de pé que Obelix carrega|2
@@ -1178,7 +1178,6 @@ Tebas|Epaminondas a fez vencer Esparta|3
 Molay|Amaldiçoou o rei na fogueira, diz a lenda|3
 Congo|Fazenda particular de Leopoldo II|2
 Kush|Piiê saiu de lá para tomar o Egito|3
-Lança|Falange de Alexandre vivia de uma comprida|2
 Somme|Vinte mil britânicos mortos num só dia|3
 Toga|Branca, para quem pedia voto em Roma|2
 Plebe|Pedia pão e recebia circo|1
@@ -1203,3 +1202,6 @@ Khmer|Vermelho, matou um quarto do Camboja|2
 Volga|Rio que o viking desceu e Hitler não cruzou|3
 Doge|Casava com o mar todo ano|3
 Bula|Lutero queimou a dele|3
+Ararat|Monte sagrado dos armênios, hoje turco|3
+Capitel|O jônico tem voluta; o coríntio, folhas|3
+Cartel|Medellín teve o de Escobar|2
