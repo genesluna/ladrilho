@@ -1403,7 +1403,6 @@ Vi|Dormi no meio, mas juro que (?) tudo|1
 Rosa|Púrpura, no filme em que o galã sai da tela|2
 Rosa|Cor das quartas-feiras em Meninas Malvadas|2
 TV|Carol Anne conversa com o chiado dela (sigla)|3
-TV|De madrugada, só dava listra colorida (sigla)|2
 Chá|Resolve qualquer drama em Downton Abbey|2
 Chá|Com colherinha, hipnotiza em Corra!|2
 Ar|Acaba no fim do filme de submarino|2
@@ -1420,8 +1419,6 @@ Pó|No que o vampiro vira de manhã|1
 Pó|De fada, faz Wendy voar|2
 Fogo|Hanks fez um na ilha e berrou de orgulho|1
 Fogo|Carruagens de (?), corrida em câmera lenta|1
-VJ|Projeta imagens na mesma festa do DJ (sigla)|2
-VJ|Chamava o clipe na MTV (sigla)|1
 Fã|Quebra o tornozelo do ídolo em Louca Obsessão|2
 Fã|Escreve outro final quando odeia o oficial|2
 Soco|Não encosta, e o ator voa longe|1
@@ -1435,14 +1432,12 @@ Li|(?) a legenda e perdi a cena|1
 Ex|Kramer, para o outro Kramer|2
 Ex|Reaparece no dia do casamento, na comédia|1
 VIP|Poltrona que deita e custa o dobro (sigla)|2
-VIP|Cordão vermelho o separa do fã (sigla)|2
 Mar|Truman tinha pavor dele, por obra do diretor|2
 Mar|Ursula Andress sai dele de biquíni branco|2
 Menu|Do DVD, repetia a musiquinha sem fim|1
 Menu|Ralph Fiennes serve um mortal|2
 Sim|Jim Carrey passou um filme dizendo isso a tudo|1
 Sim|O ex invade a igreja antes que saia o (?)|1
-Avô|Mora nos Alpes e amolece com Heidi|1
 Avô|Ensaiou a dança da Pequena Miss Sunshine|2
 VHS|Perdeu o batizado para um jogo gravado (sigla)|2
 VHS|Em O Chamado, matava em sete dias (sigla)|2
@@ -1456,7 +1451,6 @@ Fio|Sustenta o Superman e some na edição|1
 Fio|Tom Cruise desce por um até o cofre da CIA|2
 Voz|Grave, jura que o filme é imperdível|1
 Voz|Darth Vader tem o corpo de um e a de outro|2
-Lê|O âncora (?) o teleprompter e disfarça|1
 Lê|Quem vê legendado (?) o filme inteiro|1
 Sal|Em círculo, protege os irmãos de Supernatural|2
 Sal|Na pipoca do cinema, dá sede e lucro|1
@@ -1482,3 +1476,39 @@ Ponte|Cai bem atrás do último a atravessar|1
 Ponte|Do rio Kwai, ganhou assobio e Oscar|2
 Ouro|Cobriu o corpo inteiro em Goldfinger|2
 Ouro|C-3PO parece feito dele|1
+Voz|Ariel a trocou por um par de pernas|1
+Mosca|Cronenberg pôs Jeff Goldblum na pele de uma|3
+NY|Escada de ferro na fachada, nos filmes (sigla)|2
+CIA|Jason Bourne esqueceu que era dela (sigla)|2
+Asa|Dumbo dispensa: tem orelha|1
+Cobra|Kaa hipnotiza Mogli com os olhos|2
+Bar|Homer Simpson tem banco cativo nele|1
+Cor|Filme antigo ganha, e o purista chora|1
+Capa|Bege e amassada, no tenente Columbo|3
+Mão|Tem quatro dedos no Mickey|1
+Peixe|Nemo, preso num aquário de dentista|1
+Moda|Andy ria dela, até Miranda explicar|3
+Fã|Legenda a série antes da emissora|2
+Saia|Marilyn a segurou sobre o respiro do metrô|1
+Coco|Uma metade em cada mão, e o rádio galopa|2
+Tarde|Sessão dela pede pipoca|1
+Bruxa|Em Oz, derrete com um balde d'água|1
+Má|A Bruxa do Oeste, até ganhar um musical|2
+Fita|Destrói-se em cinco segundos, na missão|2
+Robô|Wall-E, faxineiro apaixonado|1
+Bar|No faroeste, tem porta vaivém e silêncio|1
+Lobo|Vira gente quando amanhece, no filme de terror|2
+Verão|Travolta e Olivia contam o seu aos amigos|2
+Nome|No cartaz, cresce com a fama do ator|1
+CSI|Horatio põe os óculos e abre o caso (sigla)|3
+Céu|Mary Poppins desce dele de guarda-chuva|1
+Bruxa|Elphaba, verde de nascença|3
+Pombo|Dick Vigarista vive atrás de um|2
+Bola|Kiko sonhava com a quadrada|1
+Globo|Chaplin dançou com um, de bigodinho|2
+Herói|Sem vilão, fica desempregado|1
+CSI|Nela, o DNA fica pronto em dez minutos (sigla)|2
+Giz|Contorna o corpo no chão, em filme policial|1
+Bolo|Dele sai a dançarina, na festa do filme|2
+Visto|Todo mundo em Casablanca esperava um|2
+Corte|Do diretor, dura meia hora a mais|2

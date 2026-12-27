@@ -1304,7 +1304,6 @@ Cair|Rotina de quem aprende a andar de skate|1
 Cair|Visitar a Série B|1
 Testa|Nela, a faixa de Sócrates dava recado|3
 Testa|Costurada, volta para o segundo tempo|1
-Café|Com leite, brinca mas não pode ser pego|2
 Café|Em excesso, já deu doping|3
 Jogo|De ida, estuda; de volta, decide|2
 Jogo|Só acaba quando termina|1
@@ -1380,3 +1379,18 @@ Rádio|Avisa ao piloto que o pneu acabou|2
 Rádio|Grita o gol antes da imagem|2
 Cama|Curta demais para o pivô no hotel|1
 Cama|Era de papelão na Vila Olímpica|2
+Sede|Rio em 2016, Paris em 2024|1
+Rival|Estuda você com mais atenção que o fã|1
+Corda|Une os alpinistas na mesma sorte|1
+Três|Corações, terra de Pelé|1
+Gol|Da Alemanha!, e foram sete|1
+Iê|Grito que abre a roda de capoeira|2
+VAR|Acha o impedimento pelo ombro (sigla)|1
+Bola|Entrou no gol do Brasil e calou 1950|2
+Bote|Rafting fora dele é só natação|1
+Boia|Afundou de repente? É peixe|1
+VAR|Faz a torcida esperar para comemorar (sigla)|1
+Gol|Sai bem quando você foi buscar a cerveja|1
+Azar|Desculpa de quem perdeu e não treinou|1
+Sorte|O perdedor vê muita no vencedor|1
+Abrir|Verbo do paraquedas, de preferência|1

@@ -64,6 +64,10 @@ qualquer tema: quase sempre é a mesma ideia. As que já estavam no banco não c
 **Os três filtros são o mínimo, e não a meta.** Eles tiram a dica errada, ambígua ou repetida. Se ela é tão boa quanto as
 melhores que já temos, só a releitura diz. Crescer não vale perder qualidade: na dúvida, o lote fica menor.
 
+**A dica precisa lembrar o tema em que está.** Quem escolheu Qualidade e recebe "Estoura sempre no feriado" (Cano) não sente que
+jogou o tema. Esconda o tema e pergunte em qual dos 18 a resposta e a dica cairiam. Se não for o seu, ela vai para o tema certo
+ou para `curtas.txt`. Por isso não há cota por tema: cada um recebe só o que rende.
+
 Um lote passa por três filtros e pela releitura antes de entrar, e **quem sai não volta reescrito**: escreva com sobra, duas vezes e meia
 o que você quer. O roteiro completo, com o que dizer a cada leitor, está na skill
 [lote-de-palavras](../../../.claude/skills/lote-de-palavras/SKILL.md).

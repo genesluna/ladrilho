@@ -1072,7 +1072,6 @@ Casa|O cuco nunca construiu uma|2
 Aroma|Terra molhada tem um chamado petricor|2
 Aroma|Dama-da-noite só solta o seu no escuro|2
 Ciclo|Ovo, lagarta, pupa, borboleta, ovo|2
-Ciclo|Chove, escorre, evapora e chove|1
 Pai|Pinguim que choca o ovo em jejum|2
 Pai|Na ninhada da gata, pode ser mais de um|2
 Doce|Água de rio, sem levar açúcar|1
@@ -1093,7 +1092,6 @@ Cola|A lagartixa anda no teto sem usar|2
 Cola|O mexilhão fabrica uma que pega na água|3
 Coco|Cai de vinte metros sem avisar|1
 Coco|Tem três olhos e não enxerga|2
-Sal|O rio leva, o mar guarda|2
 Sal|A tartaruga marinha chora para se livrar dele|2
 Sal|Vaca lambe um bloco dele|1
 Mão|Está escondida na nadadeira da baleia|3
@@ -1125,15 +1123,11 @@ Nariz|Certa toupeira tem um em forma de estrela|3
 Couro|Armadura do rinoceronte|1
 Couro|Tartaruga-de-(?): gigante sem casco duro|2
 Pé|De jabuticaba, aluga-se na safra|2
-Pé|De galinha, nasce no canto do olho|1
 Banho|De lama, é o protetor solar do porco|1
 Banho|O pardal toma na poeira|2
 Leite|O pombo também dá aos filhotes|3
 Leite|Agrada ao gato e faz mal a ele|1
-Mato|Grosso, no nome de dois estados|1
 Mato|Esconde a cobra e a bola do menino|1
-Festa|Cachorro faz quando você volta|1
-Festa|No céu, o sapo foi dentro da viola|2
 Osso|Tubarão não tem nenhum|2
 Osso|A hiena tritura e digere|2
 Dedo|O panda tem um a mais, para o bambu|2
@@ -1155,14 +1149,26 @@ Noz|O corvo joga na rua para o carro abrir|2
 Lã|Casaco que a ovelha empresta|1
 Lã|A lhama aquece os Andes com a sua|2
 Ar|A baleia sobe para buscar|1
-Ar|A minhoca pega pela pele|2
+Ar|Quente, levanta o urubu de graça|2
 Olho|O camaleão aponta cada um para um lado|2
 Olho|Da mosca, tem milhares de lentes|2
 Dança|Do acasalamento: errou o passo, noite só|2
-Dança|Da chuva, apela para a nuvem|1
 Cuspe|Certa ave faz ninho com ele, e vira sopa|3
 Cuspe|No pernilongo, é ele que faz a gente coçar|2
 Voz|A girafa quase não usa a sua|2
 Voz|O papagaio pega emprestada a sua|1
 Hotel|De insetos, cabe no jardim|2
-Hotel|Para cachorro, tem diária e saudade|1
+Sapo|Troca guelra por pulmão quando cresce|2
+Porco|Molinha atrás e focinho de tomada|1
+Maré|O pescador consulta antes de sair|1
+Rato|Farejou minas no Camboja e virou herói|2
+Lixo|Volta da trilha na mochila|1
+Ninho|O pássaro faz um sem nunca ter tido aula|1
+Zebra|Preta de risca branca ou o contrário?|1
+Calma|Mora no olho do furacão|2
+Asa|Do beija-flor, bate mais que o olho vê|2
+Cor|O camaleão não se decide por uma|1
+Oi|O papagaio diz sem saber o que significa|1
+Zebra|Nenhuma repete a estampa da vizinha|2
+Polvo|Muda de cor até dormindo, talvez sonhando|2
+Mel|Vale a picada, na filosofia do urso|1

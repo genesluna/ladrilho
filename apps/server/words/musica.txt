@@ -1363,21 +1363,17 @@ Pé|Liga a distorção enquanto os dedos solam|2
 Praia|Garotos dela cantavam surfe em falsete|2
 Praia|O Ultraje avisou que ia invadir a sua|1
 Iê|Triplicado, batizou o rock da Jovem Guarda|1
-Iê|Grito que abre a roda de capoeira|2
 Na|Repetida até virar o tema do Batman|1
 Na|Sílaba do coro que não larga Hey Jude|1
 Vento|Da mudança, no assobio dos Scorpions|2
 Vento|Dylan jura que a resposta está nele|2
 Coco|Harry Nilsson o misturou com limão|3
-Coco|Uma metade em cada mão, e o rádio galopa|2
 Pau|De chuva, soa como temporal de bolso|2
-Pau|Bate em outro e vira maculelê|2
 Amigo|Roberto o cantou para Erasmo|1
 Amigo|Milton o guarda debaixo de sete chaves|1
 Carta|Elvis a recebeu de volta sem abrir|2
 Carta|Os Beatles cobravam uma do carteiro|2
 Rua|Martha Reeves a encheu de gente dançando|3
-Rua|Sem ela, o Carnaval fica trancado no salão|1
 BPM|Playlist de corrida se guia por ele (sigla)|2
 BPM|O DJ iguala o das duas músicas (sigla)|2
 Se|Gil a pôs antes de falar com Deus|2
@@ -1390,7 +1386,6 @@ Rosa|O Floyd teria esta cor em português|2
 Rosa|Valsa de Pixinguinha que um mecânico letrou|3
 Eva|A Rádio Táxi a levou embora numa astronave|2
 Eva|Umberto Tozzi a cantou primeiro, em italiano|3
-Nome|Artístico, esconde o da certidão|1
 Nome|Prince trocou o seu por um símbolo|2
 Mesa|De bar, vira pandeiro depois da terceira|1
 Mesa|Tem cem botões e nenhuma comida|2
@@ -1408,9 +1403,7 @@ Três|Integrantes do Police e dos Paralamas|2
 Três|Passarinhos na soleira de Bob Marley|2
 Morro|Zé Keti foi a voz dele|2
 Morro|Dois Irmãos, no violão de Chico|3
-Ato|O segundo começa sem quem ficou no bar|2
 Ato|Na ópera, separa-se com champanhe no saguão|2
-Copo|Batuca-se nele com a faca, antes do brinde|1
 Copo|Dedo molhado na borda, e ele canta|1
 Luz|Já foi de isqueiro, hoje é de celular no show|1
 Luz|Acende no teto e avisa: não tem mais bis|1
@@ -1443,16 +1436,32 @@ Noite|Feliz, foi composta na Áustria para violão|2
 Palma|Percussão que todo mundo traz de casa|1
 Palma|Fora do tempo, entrega a plateia|1
 Rei|Morou em Graceland, de macacão branco|1
-Rei|Abre o Carnaval com a chave da cidade|1
 Ir|Dilema do Clash: ficar ou (?)|2
 Ir|Tim Maia às vezes desistia de (?) ao seu show|2
 Verão|Vivaldi pôs tempestade no dele|3
-Verão|Travolta e Olivia contam o seu aos amigos|2
 Amor|Tudo de que você precisa, para os Beatles|1
 Amor|Tina perguntou o que ele tem a ver com isso|2
 TV|Mostrou Elvis só da cintura para cima (sigla)|2
 TV|Roqueiro a jogava da janela do hotel (sigla)|2
 Foto|Na faixa de pedestres, todo fã tira em Londres|1
-Foto|Do ídolo, colada na porta do armário|1
 Conta|Baterista (?) até quatro, e a banda entra|1
 Conta|Do bar, come metade do cachê|1
+Fã|Dorme na fila para o show|1
+Fã|Sabe a idade do cachorro do cantor|1
+Vaia|Caetano a enfrentou com um discurso|2
+Cone|Sutiã de Madonna, por Gaultier|2
+Tô|"(?) nem aí", cantava Luka|1
+Fé|Cega, na canção da faca amolada|3
+Vaia|Boas-vindas ao cantor atrasado|1
+VJ|Chamava o clipe na MTV (sigla)|1
+Jiló|Gonzaga comparou a saudade a ele|2
+Vaia|A Sagração da Primavera estreou com uma|3
+DJ|Marlboro é um, sem cigarro (sigla)|2
+Banco|O pianista o regula antes da primeira nota|2
+Vaia|Sérgio Ricardo quebrou o violão por uma|2
+Rima|O MC a acha antes de a batida acabar|1
+Voz|Edison a prendeu num cilindro em 1877|2
+Moda|Com turbante e plataforma, Carmen a ditou|2
+VJ|Projeta imagens na mesma festa do DJ (sigla)|2
+Luva|Michael Jackson usava uma só, com brilho|1
+Calo|Dedo do violonista ganha um|1
