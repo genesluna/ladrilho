@@ -1130,3 +1130,42 @@ Dedo de Deus|Pico de Teresópolis que aponta para cima|1
 Minuano|Vento frio do Sul|1
 Terral|Vento que sopra do continente|2
 Milton Santos|Geógrafo baiano que pensou a globalização|2
+Ilha|Cercada de água e de turistas|1
+Rio|Tem leito, mas não dorme|1
+Gelo|Cobre a Antártida e esfria o copo|1
+Frio|Curitiba e Oslo entendem dele|1
+Calor|Assunto de elevador em Cuiabá|1
+Rua|Sem saída, engana o motorista|1
+Hotel|Tem mais estrelas que o céu da cidade|1
+Foto|Nela, o turista segura a torre de Pisa|1
+Guia|Anda na frente do grupo com a bandeirinha|1
+Vila|Cidade pequena, fofoca grande|1
+Sítio|Fim de semana com galinha e mosquito|1
+Camelo|Atravessa o deserto sem parar no posto|1
+Urso|Come mel no desenho e salmão no Alasca|1
+Pizza|Nápoles criou, São Paulo pôs catupiry|1
+Vinho|Leva o nome do Porto, mas nasce no Douro|2
+Régua|Traçou fronteiras na África|2
+Atalho|O canal de Suez é um para os navios|2
+Subida|Em Olinda, espera em toda esquina|1
+Moeda|O euro aposentou várias|1
+Noite|Dura meses no inverno do Polo Norte|1
+Lua|Puxa a maré sem sair do céu|1
+Poeira|O Saara a exporta para a Amazônia|2
+Barco|Em Veneza, para na porta de casa|1
+Âncora|Não deixa o navio passear sozinho|1
+Fonte|Em Roma, engole moedas de turista|1
+Metrô|Em Moscou, parece palácio|2
+Táxi|Amarelo em Nova York, preto em Londres|1
+Bonde|Amarelinho, sobe as ladeiras de Lisboa|1
+Girafa|No safári, espia por cima das árvores|1
+Raio|O Brasil é campeão mundial em receber|2
+Polo|Ali, toda direção é a mesma|2
+Fuso|Faz o réveillon começar na Oceania|2
+Mapa|Dobrado uma vez, nunca mais fecha igual|1
+GPS|Manda virar à direita dentro do rio (sigla)|1
+Onda|Em Nazaré, passa de um prédio|2
+Japão|Lá, o trem pede desculpas por um minuto|1
+Suíça|Neutra, com canivete no bolso|1
+Praia|Mineiro viaja horas por ela|1
+Areia|Volta da viagem dentro do tênis|1
