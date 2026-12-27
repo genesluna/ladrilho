@@ -10,7 +10,7 @@ Urutau|Ave que passa o dia fingindo ser um toco|3
 Bromélia|Planta que junta água no copo de folhas|2
 Mandacaru|Quando fulora na seca, anuncia chuva|2
 Jequitibá|Gigante secular da Mata Atlântica|2
-Baobá|Ameaçava o planeta do Pequeno Príncipe|1
+Baobá|Parece plantado de cabeça para baixo|2
 Sequoia|Conífera colossal e fundo de investimento|2
 Líquen|Sociedade entre fungo e alga|2
 Micélio|Rede subterrânea dos fungos|2
@@ -26,7 +26,7 @@ Estalactite|Pende do teto da caverna, gota a gota|1
 Geodo|Sem graça por fora, cristalino por dentro|3
 Basalto|Rocha escura do derrame de lava|2
 Obsidiana|Vidro que o vulcão fabrica|2
-Magma|Lava antes de sair de casa|2
+Magma|Vira granito sem ver a luz|3
 Gêiser|Chaleira natural de Yellowstone|2
 Fiorde|Braço de mar entre paredões noruegueses|1
 Delta|Foz em leque, ou a variação do matemático|1
@@ -96,7 +96,7 @@ Cervo|O (?) do Pantanal tem casco de brejo|2
 Veado|Bambi, entre nós|1
 Bisão|Quase sumiu das pradarias|2
 Búfalo|Dá muçarela e domina Marajó|1
-Iaque|Boi peludo do Himalaia|2
+Iaque|Passa mal quando desce a montanha|3
 Boi|Ruminante de carro, de piranha e de bumbá|1
 Vaca|Quatro câmaras no estômago|1
 Cabra|Sobe onde ninguém sobe|1
@@ -282,7 +282,7 @@ Lampreia|Vampiro sem mandíbula dos rios|3
 Celacanto|Dado por extinto, reapareceu em 1938|3
 Peixe-palhaço|Nemo procurado pelo pai|1
 Cavalo-marinho|Nele, o pai é que engravida|1
-Polvo|Três corações e oito braços|1
+Polvo|Foge soltando tinta|1
 Lula|Molusco de dez braços servido em anéis|1
 Sépia|Tinta do molusco que virou filtro de foto|2
 Náutilo|Concha espiral e submarino de Nemo|2
@@ -420,7 +420,7 @@ Coaxar|Cantar como sapo|1
 Ipê|Fica sem folhas para exibir o amarelo|1
 Pau-brasil|Madeira que batizou o país|1
 Jacarandá|Deixa Pretória roxa em outubro|2
-Cedro|Árvore da bandeira do Líbano|1
+Cedro|Perfuma o armário e espanta traça|2
 Mogno|Madeira nobre cobiçada na Amazônia|2
 Peroba|Madeira dos móveis e do óleo que os lustra|2
 Imbuia|Parente da canela que vira armário no Sul|3
@@ -441,7 +441,7 @@ Faia|Árvore europeia de casca lisa e cinza|3
 Olmo|Árvore de quem pede peras, em espanhol|3
 Bétula|Árvore de casca branca da Rússia|2
 Salgueiro|Chora na beira do lago e desfila no Rio|2
-Álamo|Árvore alta e forte no Texas|2
+Álamo|Folha que treme com qualquer vento|3
 Plátano|A folha dele parece a do Canadá|2
 Bordo|A folha dele é a bandeira canadense|2
 Freixo|Árvore do mundo dos vikings|3
@@ -516,7 +516,7 @@ Cacau|Nasce no tronco e acaba em bombom|1
 Cupuaçu|Primo do cacau, perfumado e branco|2
 Caju|Fruto falso com castanha de verdade|1
 Pitanga|Frutinha que o queixoso chora, no plural|2
-Jabuticaba|Dá no tronco e, dizem, só no Brasil|1
+Jabuticaba|Estoura na boca e mancha a camisa|1
 Goiaba|Bicho dentro é brinde|1
 Manga|Fruta que não briga com leite|1
 Jaca|Trinta quilos pendurados no tronco|1
@@ -589,7 +589,7 @@ Casca|Roupa da árvore|1
 Copa|Chapéu da árvore, torneio de futebol|1
 Espinho|Defesa da rosa|1
 Broto|Planta bebê, gíria da jovem guarda|1
-Muda|Planta nova que não fala|1
+Muda|Sai do viveiro num saquinho|1
 Botão|Flor antes de abrir|1
 Bulbo|Tulipa enterrada, espera a primavera|2
 Tubérculo|Batata, para o botânico|1
@@ -614,7 +614,7 @@ Oásis|Água no meio da areia, briga de irmãos|1
 Duna|Morro que o vento muda de lugar|1
 Pradaria|Onde a casa dos Ingalls ficava|2
 Campina|Grande na Paraíba, é relva aberta|2
-Várzea|Futebol na beira do rio que transborda|2
+Várzea|Arroz gosta dela alagada|2
 Vereda|Caminho de buritis no grande sertão|2
 Capão|Ilha de mato no campo|3
 Brejo|Destino da vaca azarada|1
@@ -632,9 +632,9 @@ Pedra|No meio do caminho de Drummond|1
 Mineral|Reino das pedras, água na garrafa|1
 Granito|Rocha dura da bancada da cozinha|1
 Gnaisse|Rocha listrada do Corcovado|3
-Mármore|Calcário que passou por muita pressão|1
+Mármore|Carrara corta a montanha por ele|2
 Calcário|Rocha das cavernas e das conchas antigas|2
-Arenito|Rocha de areia de Vila Velha|2
+Arenito|Duna antiga que virou pedra|2
 Areia|Quartzo miúdo na sunga|1
 Argila|Barro do oleiro|1
 Barro|Suja a bota e vira telha|1
@@ -652,7 +652,7 @@ Turquesa|Pedra azul que os persas adoravam|2
 Jade|Pedra verde venerada na China|2
 Malaquita|Mineral verde de cobre|3
 Granada|Gema vermelha, cidade da Alhambra|2
-Gema|Pedra preciosa ou amarelo do ovo|1
+Gema|Esmeralda antes do ourives|2
 Cristal|Átomos em fila perfeita|2
 Pepita|Ouro que coube na peneira|1
 Jazida|Minério à espera de licença|2
@@ -706,11 +706,11 @@ Mar|Morto, Vermelho ou Negro|1
 Oceano|Cobre setenta por cento do planeta|1
 Onda|O surfista espera a perfeita|1
 Maré|Sobe e desce por culpa da Lua|1
-Ressaca|Mar bravo, ou domingo bravo|1
+Ressaca|Engole o calçadão em dia de vento|2
 Marola|Onda que não assusta surfista|1
 Espuma|Fim da onda, começo do chope|1
 Tsunami|Onda de porto, em japonês|1
-Corrente|A (?) do Golfo aquece a Europa|1
+Corrente|Carona marinha do pai do Nemo|1
 Abissal|Onde o peixe leva a própria lanterna|2
 Pélago|Alto-mar, em palavra de poeta|3
 Sargaço|Alga que dá nome a um mar|2
@@ -722,13 +722,13 @@ Córrego|Rio que a cidade escondeu sob o asfalto|2
 Igarapé|Riacho estreito da Amazônia|1
 Nascente|Onde o rio começa e o Sol aparece|1
 Foz|Fim do rio, cidade das Cataratas|1
-Leito|Cama do rio|1
+Leito|Pedra redonda mora nele|2
 Margem|A terceira (?) é de Guimarães Rosa|2
 Afluente|Rio que entrega suas águas a outro|1
-Meandro|Curva do rio preguiçoso|2
+Meandro|Um dia se corta e vira lagoa|3
 Cachoeira|Água que resolveu pular|1
 Catarata|Iguaçu nos olhos|1
-Cascata|Queda-d'água, ou C do CSS|1
+Cascata|Véu de noiva da serra|1
 Lago|Água doce parada|1
 Lagoa|Espelho da Pampulha|1
 Laguna|Água salobra que se comunica com o mar|2
@@ -736,7 +736,7 @@ Açude|Água guardada do sertão|1
 Aquífero|O (?) Guarani dorme sob oito estados|2
 Poço|Fundo onde às vezes se chega|1
 Fonte|Água que brota, ou Arial|1
-Pororoca|Onda que sobe o rio Amazonas|1
+Pororoca|Surfista de água doce espera|2
 Enchente|Rio fora da cama|1
 Cheia|Rio no máximo, fase da Lua|1
 Vazante|Quando o rio se recolhe|2

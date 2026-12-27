@@ -372,7 +372,7 @@ Ticket|Número que transforma pedido em fila|2
 Bug|Item do backlog que ninguém pediu|2
 Spike|Investigação com tempo contado|3
 Release|Dia de festa e de plantão|3
-Beta|Versão em que o cliente testa de graça|1
+Beta|Desculpa para lançar com falhas|2
 Piloto|Projeto pequeno que abre caminho|1
 Lote|Quanto menor, mais rápido flui|2
 Pilha|O último a entrar é o primeiro a sair|2
@@ -615,7 +615,7 @@ Elo|O (?) mais fraco define a corrente|1
 Fim|Data que o cronograma promete|2
 Início|No Gantt, ponta esquerda da barra|1
 Meio|Parte do projeto em que ninguém dorme|2
-Cedo|Hora de quem ajuda Deus, no ditado|1
+Cedo|Quem chega assim pega vaga na sombra|1
 Tarde|Hora em que se descobre o requisito|2
 Dado|Rola no tabuleiro e embasa a decisão|2
 Fato|O que resta depois de tirar a opinião|1

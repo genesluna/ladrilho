@@ -916,7 +916,7 @@ Capital|Obra que Marx deixou pela metade|1
 Alienação|Quando o trabalho vira estranho|2
 Mercadoria|Tem fetiche, segundo Marx|2
 Fetiche|Feitiço da mercadoria em Marx|2
-Ópio|Do povo, a religião em Marx|1
+Ópio|Raymond Aron o deu aos intelectuais|3
 Povo|Ópio dele é a religião, em Marx|1
 Mais-valia|O que o patrão não paga, em Marx|2
 Classe|Luta desde sempre, no Manifesto|1
@@ -1004,7 +1004,7 @@ Astrologia|Não falseável, para Popper|2
 Hipótese|Ockham corta a que sobra|2
 Newcomb|Paradoxo de duas caixas e um vidente|3
 Demônio|O (?) de Laplace sabe todo o futuro|2
-Laplace|Dispensou a hipótese de Deus|3
+Laplace|Dono do demônio que prevê tudo|3
 Violinista|Ligado a você no ensaio de Judith Thomson|3
 Bote|Salva-vidas de dilema moral|2
 Omelas|Cidade feliz à custa de uma criança|3

@@ -34,7 +34,7 @@ Navio|Negreiro, em Castro Alves|1
 Condor|Ave da poesia de Castro Alves|2
 Sousândrade|Maranhense que pôs Wall Street em verso|3
 Guesa|Errante de Sousândrade|3
-Firmina|Maria dos Reis, autora de Úrsula|3
+Firmina|Maranhense pioneira do romance abolicionista|3
 Olavo|Prenome de quem ouvia estrelas|2
 Estrela|Bilac a ouvia, Macabéa teve a sua hora|2
 Correia|Raimundo, o das pombas|3
@@ -124,7 +124,7 @@ Blau|Vaqueano narrador de Simões Lopes Neto|3
 Salamanca|A (?) do Jarau é lenda gaúcha|3
 Modernismo|Teve a sua semana em 1922|1
 Pauliceia|Mário de Andrade a viu desvairada|2
-Amar|Verbo intransitivo de Mário de Andrade|1
+Amar|Fräulein ensinou a Carlos|3
 Elza|Governanta de Amar, Verbo Intransitivo|3
 Klaxon|Buzina e revista modernista|3
 Antropofagia|Oswald queria devorar a cultura alheia|2
@@ -415,7 +415,7 @@ Safo|Poeta da ilha de Lesbos|2
 Ovídio|Autor das Metamorfoses|2
 Horácio|Mandou aproveitar o dia, em latim|2
 Catulo|Poeta de Lésbia, ou o da Paixão Cearense|3
-Ésquilo|Autor da Oresteia|3
+Ésquilo|Morto por uma tartaruga, diz a lenda|3
 Sófocles|Grego que complicou a família de Édipo|2
 Eurípides|Grego que escreveu As Bacantes|2
 Lisístrata|Líder da greve das esposas gregas|3
@@ -509,7 +509,7 @@ Conrad|Polonês que foi ao coração das trevas|2
 Kurtz|O horror! O horror!, disse no Congo|3
 Jim|Lorde de Conrad|2
 Kipling|Pai de Mogli|2
-Mogli|Menino criado por lobos|1
+Mogli|Kipling o criou, Akela o aceitou|2
 Kim|Espião menino de Kipling|3
 Balu|Urso que ensina a lei da selva|2
 Bagheera|Pantera-negra de Mogli|2
@@ -566,7 +566,7 @@ Toalha|Item indispensável ao mochileiro galáctico|2
 Marvin|Androide paranoide do Guia do Mochileiro|2
 Vogon|Autor da terceira pior poesia do universo|3
 Gaiman|Neil de Coraline e Deuses Americanos|2
-Coraline|Achou outra mãe com olhos de botão|2
+Coraline|Porta trancada e gato falante|2
 Hobbit|Baixinho de pés peludos|1
 Condado|Terra natal de Frodo|2
 Sauron|Senhor dos anéis, no sentido literal|2
@@ -579,7 +579,7 @@ Smaug|Dragão que dormia sobre ouro|3
 Balrog|Demônio de fogo das minas de Moria|3
 Ent|Árvore que fala devagar em Tolkien|3
 Orc|Soldado feioso de Mordor|2
-Anel|Um para a todos governar|1
+Anel|Gollum chama de precioso|1
 # França
 Rabelais|Pai de Gargântua|3
 Gargântua|Gigante comilão de Rabelais|3
@@ -912,7 +912,7 @@ Monóstico|Estrofe de um verso só|3
 Quintilha|Cinco versos numa estrofe|2
 Cancioneiro|Coletânea medieval de cantigas|2
 Poética|Tratado de Aristóteles sobre a tragédia|2
-Estilo|É o homem, disse Buffon|2
+Estilo|Queneau exercitou o dele 99 vezes|3
 # Prosa e gêneros
 Folhetim|Romance em pedaços no rodapé do jornal|1
 Capítulo|Só mais um, promete o leitor|1
@@ -990,7 +990,7 @@ Incunábulo|Livro impresso antes de 1501|3
 Códice|Aposentou o rolo|3
 Pergaminho|Pele que guardava texto|1
 Papiro|Planta do Nilo que virou papel|1
-Palimpsesto|Pergaminho raspado e reescrito|3
+Palimpsesto|Texto por baixo de outro texto|3
 Iluminura|Ornamento de manuscrito medieval|2
 Copista|Impressora humana do mosteiro|1
 Escriba|Funcionário das letras no Egito|1
@@ -1010,8 +1010,8 @@ Editor|Diz ao autor para cortar|1
 Tradutor|Traidor, no trocadilho italiano|1
 Leitor|Baudelaire o chamou de hipócrita|1
 Autor|Morreu, segundo Barthes|1
-Barthes|Decretou a morte do autor|2
-Sebo|Livraria de segunda mão|1
+Barthes|Fragmentou o discurso amoroso|3
+Sebo|Cheiro de papel velho e dedicatória alheia|1
 Traça|Leitora que devora os clássicos|1
 Livraria|Entra-se para olhar, sai-se com sacola|1
 Estante|Mostra o que se leu e o que se comprou|1
@@ -1235,7 +1235,7 @@ Dédalo|Projetista do labirinto de Creta|2
 Ariadne|Deu o fio a Teseu|2
 Teseu|Matou o Minotauro|1
 Minotauro|Morador do labirinto|1
-Narciso|Apaixonou-se pelo próprio reflexo|1
+Narciso|Eco definhou de amor por ele|2
 Eco|Ninfa que só repetia|2
 Pégaso|Cavalo com asas|1
 Sátiro|Metade homem, metade bode, todo festa|2
@@ -1246,7 +1246,7 @@ Eros|Flecheiro que os romanos chamavam Cupido|1
 Hermes|Mensageiro de sandálias aladas|1
 Zeus|Virou touro, cisne e chuva de ouro|1
 Hera|Esposa ciumenta do Olimpo|1
-Leda|Seduzida por um cisne|2
+Leda|Pôs ovos e teve gêmeos|3
 Europa|Princesa levada por um touro|2
 Dafne|Virou loureiro para fugir de Apolo|2
 Psique|Amada de Eros que acendeu a lâmpada|2

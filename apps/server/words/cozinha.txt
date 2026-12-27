@@ -269,7 +269,7 @@ Picles|Pepino que entrou em conserva|1
 Chucrute|Repolho alemão que azedou|1
 Cuxá|Molho maranhense de vinagreira e gergelim|2
 Salada|Prato que a dieta serve todo dia|1
-Sopa|Mafalda detesta|1
+Sopa|Letrinhas nadam nela|1
 Caldo|Dizem que o de galinha não faz mal|1
 Canja|Moleza que cura resfriado|1
 Chicória|Raiz torrada que já fingiu ser café|2
@@ -462,7 +462,7 @@ Leitoa|Fêmea pururucada da festa paulista|1
 Empada|Desmancha na boca e esconde a azeitona|1
 Empadão|Torta salgada que alimenta a visita toda|1
 Coxinha|Gota frita de frango desfiado|1
-Pastel|Vento frito da feira|1
+Pastel|Com caldo de cana, vira almoço|1
 Esfirra|Aberta ou fechada, com limão|1
 Quibe|Bolinho árabe de trigo com ponta dupla|1
 Rissole|Meia-lua empanada da festinha|1

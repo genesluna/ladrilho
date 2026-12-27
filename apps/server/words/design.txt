@@ -196,7 +196,7 @@ Anil|Azul das lavadeiras e da calça jeans|2
 Ocre|Pigmento de terra das cavernas|2
 Sépia|Tinta de molusco, tom de foto antiga|2
 Nude|Tom de pele que demorou a incluir outras peles|2
-Neon|Gás do letreiro que piscava no bar|1
+Neon|Las Vegas é escrita com ele|1
 Índigo|Tinge o jeans e divide o arco-íris|2
 Magenta|Cor que não existe no arco-íris|2
 Carmim|Vermelho extraído de cochonilha|2
@@ -205,7 +205,7 @@ Terracota|Barro cozido, cor de telha e de vaso|1
 Malva|Cor da primeira anilina de Perkin|3
 Ébano|Madeira escura do piano e do violino|1
 Marfim|Tecla branca de antigamente|1
-Grafite|Miolo do lápis, arte do muro|1
+Grafite|Suja a mão do canhoto|2
 Fúcsia|Rosa berrante com nome de flor|2
 Pastel|Cor suave, ou fritura de feira|1
 Fosco|Acabamento sem brilho, ao gosto do designer|1
@@ -279,7 +279,7 @@ Niemeyer|Curvou o concreto de Brasília|1
 Artigas|Vilanova do prédio da FAU|3
 Reidy|Affonso do MAM carioca|3
 Marx|Burle que pintava com jardins|2
-Athos|Bulcão dos azulejos de Brasília|2
+Athos|Deixou o pedreiro ordenar as peças|3
 Aloísio|Magalhães das notas do cruzeiro|3
 Mole|Poltrona gorducha de Sergio Rodrigues|3
 Campana|Irmãos da poltrona Favela|3
@@ -293,7 +293,7 @@ Piano|Renzo do Centro Pompidou|3
 Foster|Norman do Reichstag de cúpula de vidro|3
 Nouvel|Jean do Louvre de Abu Dhabi|3
 Ando|Tadao do concreto com cruz de luz|3
-Corbusier|Chamou a casa de máquina de morar|3
+Corbusier|Modulor, pilotis e janela em fita|3
 Modulor|Homem-medida de Le Corbusier|3
 Pilotis|Colunas que soltam o prédio do chão|2
 Brise|Quebra-sol das fachadas modernas|2
@@ -334,7 +334,7 @@ Denim|Tecido que veio de Nîmes|2
 Veludo|Tecido que tem lado certo do carinho|2
 Feltro|Material de chapéu e de mesa de sinuca|1
 Renda|Tecido de furos, ou o que o leão quer|1
-Crepe|Tecido enrugado, ou panqueca francesa|1
+Crepe|Fita (?), amiga da maquete|1
 Tule|Tecido do véu e do tutu|2
 Lycra|Elasticidade com marca registrada|1
 Náilon|Fez fila de mulheres atrás de meias|2
@@ -350,7 +350,7 @@ Cortiça|Mural de recados que já foi casca|1
 Bambu|Andaime de Hong Kong|2
 Latão|Liga dourada da torneira na moda|2
 Cromo|Metal do brilho dos carros dos anos 50|2
-Barro|Matéria-prima de Vitalino|2
+Barro|Moringa antes do forno|2
 Argila|Sujeira nobre do torno|2
 Porcelana|Segredo que a China guardou por séculos|2
 Cerâmica|Nasce mole no torno, endurece no forno|1
@@ -460,14 +460,14 @@ Foto|Escrita da luz, abreviada|1
 Lente|Olho de peixe é uma|1
 Filme|Rolo de 36 poses|1
 Flash|Luz rápida que fecha os olhos da família|1
-ISO|Sensibilidade da câmera, ou norma|2
+ISO|Sobe à noite e traz granulado|2
 Raw|Foto crua, em inglês|2
 Diafragma|Abre na câmera e soluça na barriga|2
 Obturador|Cortina que abre por frações de segundo|2
 Tripé|Firmeza de três pernas|1
 Macro|Foto do olho da formiga|2
 Bokeh|Desfoque bonito, em japonês|3
-Leica|Câmera alemã de Cartier-Bresson|3
+Leica|Bolinha vermelha que custa um carro|3
 Kodak|Inventou a câmera digital e ficou no filme|2
 Polaroid|Foto que se sacode, contra a recomendação|1
 Selfie|Retrato de braço esticado|1
@@ -487,7 +487,7 @@ Avedon|Richard da moda com elefantes|3
 Lange|Dorothea da "Mãe migrante"|3
 Arbus|Diane das gêmeas idênticas|3
 Maier|Babá que fotografava em segredo|3
-Niépce|Autor da foto mais antiga que restou|3
+Niépce|Esperou horas por uma vista da janela|3
 Daguerre|Fixou imagens em placas prateadas|3
 Muybridge|Provou que o cavalo galopa no ar|3
 Estúdio|Lugar de fundo infinito|2
@@ -595,7 +595,7 @@ Cortina|Abre o espetáculo e escurece o quarto|1
 Vaso|Fica entre dois perfis na ilusão de Rubin|2
 Bule|O impossível de Carelman tem a alça no bico|3
 Taça|Ganha o campeão ou o vinho|1
-Copo|Meio cheio ou meio vazio|1
+Copo|Já foi de requeijão e ficou na família|1
 Garfo|Falta na mesa do restaurante japonês|1
 Moka|Cafeteira oitavada de Bialetti|3
 Vespa|Motoneta italiana com ferrão no nome|2
@@ -668,7 +668,7 @@ Base|Embaixo da pirâmide e da maquiagem|1
 Canto|Arredondado no botão, lírico no teatro|2
 Borda|Fina no design, recheada na pizza|1
 Raio|Metade do diâmetro, ou o que arredonda o botão|1
-Área|Base vezes altura|1
+Área|De respiro, em volta do logo|2
 Ponta|Fim do lápis|1
 Círculo|Perfeito, só o de Giotto|2
 Quadrado|Forma do feed original do Instagram|1
@@ -798,7 +798,7 @@ Editorial|Ensaio de moda ou opinião do jornal|2
 Sumário|Lista de capítulos do começo do livro|1
 Manchete|Letra enorme da primeira página|1
 Título|O que se lê antes de desistir do texto|1
-Gibi|Revista em quadrinhos|1
+Gibi|Balão, requadro e cheiro de banca|1
 Balão|Guarda a fala no quadrinho|1
 Quadro|Van Gogh vendeu pouquíssimos|1
 Letra|Tem espinha, olho, orelha e perna|2
@@ -810,7 +810,7 @@ Lettering|Palavra desenhada, não digitada|3
 Mural|Pintura de parede de Kobra|1
 Kobra|Eduardo dos murais coloridos gigantes|3
 Banksy|Artista cujo quadro se picotou no leilão|2
-Estêncil|Molde vazado de Banksy|2
+Estêncil|Letra de caixote e de muro|2
 Adesivo|Cobre a tampa do notebook do dev|1
 Versalete|Maiúscula com altura de minúscula|3
 Capitular|Letra enorme que abre o texto|3
@@ -854,7 +854,7 @@ Sangria|Sobra que a guilhotina leva|3
 Retícula|Pontinhos que Lichtenstein ampliou|3
 Fotolito|Filme transparente da velha gráfica|3
 Serigrafia|Técnica das Marilyns de Warhol|2
-Warhol|Fez da lata de sopa um retrato|2
+Warhol|Tinha a Fábrica e a banana na capa|2
 Lombada|Costas do livro, susto do motorista|2
 Colofão|Nota final com a fonte e o papel do livro|3
 Brochura|Livro sem capa dura|2
@@ -863,7 +863,7 @@ Panfleto|Papel de esquina que vai do bolso ao lixo|1
 Catálogo|Mostruário impresso da loja|1
 Portfólio|Currículo que se mostra em imagens|1
 Kahn|Perguntou ao tijolo o que ele queria ser|3
-Siza|Português da Fundação Iberê Camargo|3
+Siza|Álvaro da piscina entre as rochas|3
 Utzon|Dinamarquês da Ópera de Sydney|3
 Lelé|Arquiteto dos hospitais Sarah|3
 Meier|Richard dos museus sempre brancos|3
@@ -925,7 +925,7 @@ Malevich|Pintou um quadrado preto e parou ali|3
 Lygia|Clark dos bichos de dobradiça|3
 Oiticica|Hélio dos parangolés|3
 Parangolé|Capa de vestir arte, de Oiticica|3
-Volpi|Pintor das bandeirinhas|2
+Volpi|Imigrante de Lucca que pintava paredes|3
 Cruz|Símbolo suíço, branco no vermelho|1
 Heráldica|Arte dos brasões|2
 Brasão|Logotipo de família nobre|2

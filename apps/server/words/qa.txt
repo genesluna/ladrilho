@@ -122,7 +122,7 @@ Kaner|Cem, defensor do teste exploratório|3
 Bach|James ou Johann Sebastian, mestre da variação|2
 Bolton|Michael que separa testar de checar|3
 Weinberg|Qualidade é valor para alguém, disse Gerald|3
-Nielsen|Jakob das dez heurísticas|3
+Nielsen|Cinco usuários bastam, garantiu|3
 Dijkstra|Teste não prova ausência de erro, avisou|3
 Hopper|Colou a mariposa no diário, com fita|3
 Mariposa|Primeiro bug com autópsia|3
@@ -174,7 +174,7 @@ Incidente|Eufemismo oficial para desastre em produção|2
 Desastre|Tem plano de recuperação que ninguém testou|2
 Prova|Condena o réu e assusta o aluno|1
 Indício|Aponta, mas sozinho não condena|2
-Pista|O detetive a segue, o avião a usa|1
+Pista|O log deixa uma para quem lê|2
 Rastro|O log deixa, o criminoso tenta apagar|1
 Lupa|Ferramenta de Holmes e ícone da busca|1
 Holmes|Elimina o impossível e fica com a verdade|2
@@ -183,7 +183,7 @@ Doyle|Pai de Holmes que acreditava em fadas|2
 Poirot|Belga de bigode e pequenas células cinzentas|2
 Marple|Solteirona que resolve crimes tricotando|3
 Agatha|Rainha do crime, a Christie|1
-Maigret|Comissário de cachimbo de Simenon|3
+Maigret|Resolve crimes ouvindo e fumando em Paris|3
 Dupin|Detetive de Poe na Rua Morgue|3
 Poe|Inventou o detetive e o corvo que repete|2
 Columbo|Sempre tinha só mais uma pergunta|3
@@ -270,7 +270,7 @@ Quando|Pergunta do prazo e passo do cenário|2
 Paradoxo|Esta frase é falsa|1
 Mentiroso|Se ele diz que é, vira paradoxo|2
 Creta|Ilha de Epimênides e do labirinto|2
-Zenão|Fez Aquiles perder para a tartaruga|3
+Zenão|Corta o caminho ao meio para sempre|3
 Aquiles|Nunca alcança a tartaruga, só na teoria|2
 Tartaruga|Venceu Aquiles por largar na frente|1
 Flecha|Zenão a deixou parada no ar|2
@@ -432,7 +432,7 @@ Plateia|Aumenta a chance de a demo falhar|2
 Demo|Hora escolhida pelo bug para aparecer|2
 Ambiente|Na homologação, nunca é igual ao real|2
 Espelho|Homologação deveria ser o da produção|2
-Réplica|Cópia fiel, ou resposta no debate|1
+Réplica|Homologação quer ser uma da produção|2
 Clone|Ambiente gêmeo, no sonho do testador|1
 Sujo|Estado do banco depois de cem execuções|2
 Limpar|Deixar o ambiente como se encontrou|1
@@ -597,7 +597,7 @@ Sempre|Frequência do defeito fácil de corrigir|2
 Nunca|Frequência do defeito, segundo o dev|2
 Talvez|Resposta que o booleano não aceita|1
 Quase|Assim está pronto tudo o que falta testar|2
-Depende|Resposta padrão do consultor|2
+Depende|Primeira palavra de quem já testou muito|2
 Todos|Quantificador que um contraexemplo derruba|2
 Nenhum|Quantos defeitos restam, dizem os otimistas|1
 Algum|Basta um, para o existencial ser verdadeiro|2
@@ -646,7 +646,7 @@ Original|O que a cópia tenta ser|1
 Autêntico|O perito garante que o quadro é|1
 Genuíno|Couro que não é imitação|1
 Legítimo|De direito, como o herdeiro|1
-Quilate|Mede pureza do ouro e peso do diamante|1
+Quilate|Dezoito fazem um bom anel|2
 Diamante|Só outro o risca|1
 Mohs|Escala que risca um mineral com outro|3
 Dureza|Mohs a mediu, o fim do mês também|2
@@ -709,7 +709,7 @@ Venn|Seus círculos se cruzam|2
 Diagrama|Explica melhor que mil palavras e setas|2
 Moebius|Fita de um lado só|3
 Escher|Desenhou escadas que sobem sem fim|3
-Penrose|Triângulo impossível e buracos negros|3
+Penrose|Ladrilha sem nunca se repetir|3
 Infinito|Número de quartos no hotel de Hilbert|2
 Hilbert|Dono do hotel lotado que sempre tem vaga|3
 Cantor|Georg que mediu infinitos|3
@@ -764,7 +764,7 @@ Lanterna|Diógenes a acendia de dia|2
 Curioso|Assim é o testador, e era o gato do ditado|1
 Atento|Quem lê até as letras miúdas|1
 Detalhe|O diabo mora nele|1
-Diabo|Mora nos detalhes|1
+Diabo|O advogado dele acha defeito em tudo|1
 Advogado|Do diabo, discorda por ofício|1
 Teimoso|Defeito que volta a cada versão|2
 Teima|O replay do futebol a tira|2
@@ -903,7 +903,7 @@ Anular|Dedo da aliança, verbo do VAR|1
 Tranco|Partida de carro com bateria morta|1
 Tranca|O ladrão a testa antes do dono|2
 Apurar|Contar votos ou investigar denúncia|1
-Vasa|Navio sueco que afundou na estreia, em 1628|3
+Vasa|Canhões demais, teste de menos|3
 Comet|Jato inglês traído pela fadiga do metal|3
 Knight|Corretora que perdeu milhões num deploy|3
 Hubble|Telescópio que subiu com o espelho errado|2
@@ -960,7 +960,7 @@ Molde|Um defeito nele vira mil peças ruins|2
 Nulo|Valor que Hoare chamou de erro bilionário|3
 Óbvio|Ninguém testa, por isso quebra|2
 Opaco|Não deixa passar luz nem explicação|2
-Parede|Tem ouvidos e, às vezes, infiltração|1
+Parede|Bate-se a cabeça nela quando nada roda|1
 Pedra|Ensaio de impacto do para-brisa|2
 Peça|Sobra uma depois de remontar|1
 Pinça|Ferramenta de quem procura a farpa|1

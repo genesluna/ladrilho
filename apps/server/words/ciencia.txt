@@ -30,7 +30,7 @@ Dopamina|Neurotransmissor cobiçado pelas notificações|2
 Serendipidade|Achar o que não se procurava, como Fleming|2
 Penicilina|O mofo que virou remédio|1
 Axioma|Verdade que dispensa demonstração|2
-Lema|Degrau de um teorema, ou frase de bandeira|2
+Lema|Prova-se antes, para usar depois|3
 Corolário|Consequência que o teorema traz de brinde|2
 Assíntota|Reta que a curva persegue ao infinito|3
 Fractal|Repete a si mesmo em qualquer escala|2
@@ -522,7 +522,7 @@ INPE|Vigia a Amazônia do espaço (sigla)|2
 Apollo|Programa que chegou à Lua|1
 Sputnik|Bipe soviético que assustou o mundo|2
 Laika|Primeira terráquea em órbita|2
-Gagarin|Viu que a Terra é azul|2
+Gagarin|"Poiekhali!", gritou na decolagem|3
 Armstrong|Um pequeno passo dele|1
 Aldrin|Segundo a pisar na Lua|3
 Tereshkova|Primeira mulher no espaço|3
