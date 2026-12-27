@@ -1165,7 +1165,6 @@ Gelo|Branco encardido do apartamento alugado|2
 Erro|Frase vermelha embaixo do campo|1
 Rio|Falha branca que desce pelo texto justificado|3
 Rio|Cidade do logo olímpico de mãos dadas|2
-Gato|Sofá novo, para ele, é lixa de unha|1
 Dedo|Largo demais para o botão miúdo|2
 Fila|Adesivos de pezinho no chão a desenham|1
 VW|"Pense pequeno", dizia o anúncio (sigla)|3

@@ -77,7 +77,7 @@ export const THEMES = [
   { id: 'musica', name: 'Música', group: 'artes', blurb: 'Da partitura ao vinil' },
   { id: 'literatura', name: 'Literatura', group: 'artes', blurb: 'Autores, tramas e personagens' },
   { id: 'cinema', name: 'Cinema', group: 'artes', blurb: 'Cenas, sets e diretores' },
-  { id: 'palavras', name: 'Léxico', group: 'artes', blurb: 'Vocabulário para esnobar' },
+  { id: 'palavras', name: 'Léxico', group: 'artes', blurb: 'Palavras, sentidos e expressões' },
   { id: 'brasil', name: 'Brasil', group: 'mundo', blurb: 'Festas, falas e costumes' },
   { id: 'cozinha', name: 'Cozinha', group: 'mundo', blurb: 'Técnicas e ingredientes' },
   { id: 'esportes', name: 'Esportes', group: 'mundo', blurb: 'Da várzea ao tatame' },

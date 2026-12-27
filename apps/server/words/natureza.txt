@@ -1172,3 +1172,4 @@ Oi|O papagaio diz sem saber o que significa|1
 Zebra|Nenhuma repete a estampa da vizinha|2
 Polvo|Muda de cor até dormindo, talvez sonhando|2
 Mel|Vale a picada, na filosofia do urso|1
+Gato|Sofá novo, para ele, é lixa de unha|1

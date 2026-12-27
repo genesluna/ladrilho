@@ -1113,7 +1113,6 @@ Cobra|Morde a própria cauda e vira símbolo|2
 Sorte|Nascer rico é, mas passa por mérito|2
 Ver|Não garante nada: que o diga a miragem|2
 Sul|Paulo Freire o preferia ao norte de nortear|3
-Dar|Perder com alegria|2
 Dar|O que uma mão faz sem a outra saber|2
 Ler|Ambrósio fazia calado, e Agostinho estranhou|3
 Só|Dá para estar assim no meio da multidão|1
@@ -1143,7 +1142,6 @@ Preço|O que tem dignidade não tem, dizia Kant|2
 Ódio|Amarra você a quem mais quer longe|2
 Boi|Se pintasse um deus, seria com chifres|2
 Sim|Nietzsche o dizia à vida, até à dor|3
-Nuvem|Passa, e o céu nem percebe|2
 Viés|Óculos que a gente esquece que usa|2
 Ímã|Tales achava que ele tinha alma|2
 Juiz|Salomão foi um, e quase dividiu um bebê|2
