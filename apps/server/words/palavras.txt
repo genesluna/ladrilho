@@ -1448,3 +1448,105 @@ Tédio|Fila do cartório sem celular|1
 Urbe|Metrópole, no discurso do prefeito|3
 Crase|Vai "à praia", não vai "a pé"|2
 Ramos|Domingo de (?): palmas antes da Páscoa|1
+Oi|Sobra do boi quando foge o bê|2
+Oi|Ninguém passa disso com o ex no elevador|1
+Eu|Grita quem quer o último pedaço|1
+Eu|Assunto preferido do vaidoso|1
+Ou|Liga a bolsa à vida, no assalto|1
+Ou|Palavra que trava o indeciso|1
+Já|(?) que está em pé, traz água|1
+Já|Volto (?), jura o papel na porta da loja|1
+Só|(?) dói quando eu rio|1
+Só|(?) uma olhadinha, mente quem vai comprar|1
+Há|Dispensa o "atrás" em "dez anos atrás"|2
+Há|(?) controvérsias, diz quem vai discordar|1
+Dó|É masculino, mas todos dizem "uma (?)"|2
+Dó|Dá (?) rasgar o papel de presente|1
+Nó|Mora na garganta de quem segura o choro|1
+Nó|O esperto dá até em pingo d'água|2
+Pé|Do ouvido, recebe segredo|1
+Pé|Fica atrás, no desconfiado|1
+Amar|Tem o mar dentro e faz sofrer|2
+Amar|Armar que perdeu a guerra e um erre|3
+Ter|Tomou o lugar de haver na fala|2
+Ter|Seguido de "que", vira obrigação|2
+Era|Imperfeito de quem já não é|2
+Era|Com agá na frente, sobe pela parede|2
+Sob|Sobre que perdeu o fim e foi para baixo|3
+Sob|(?) a cama mora o monstro da criança|1
+Ano|Fim de (?): amigo secreto e rabanada|1
+Ano|Só engrena depois do Carnaval|1
+Eme|Tem uma perna a mais que o ene|1
+Eme|Vem antes de pê e bê, nunca o ene|2
+Pão|Duro, não paga nem o café|1
+Pão|O diabo amassou, e alguém comeu|1
+Fio|Do bigode, valia mais que contrato|2
+Fio|Passarinho pousa nele e não leva choque|1
+Casa|De ferreiro, tem espeto de pau|1
+Casa|Onde a visita deve fingir que está|1
+Voo|Rasante, despenteia a praia|2
+Voo|Barato, sai às quatro da manhã|1
+Erro|De digitação, culpa do corretor|1
+Erro|"Perca de tempo" tem um|2
+Até|(?) tu, Brutus?|1
+Até|(?) logo, jacaré!|1
+Choro|É livre, dizem ao perdedor|1
+Choro|Pedido de desconto na feira|2
+Pior|"Mais ruim", dito direito|1
+Pior|Saiu a emenda, comparada ao soneto|2
+Papo|A galinha enche de grão em grão|1
+Papo|De botequim, conserta o país|1
+Mau|(?) jeito que trava o pescoço|1
+Mau|(?) perdedor vira o tabuleiro|1
+Três|(?) vezes na madeira, contra azar|1
+Três|Pulinhos para São Longuinho|1
+Vaca|De presépio, só balança a cabeça|2
+Vaca|Tosse no dia de São Nunca|2
+Fim|De feira, tem xepa|1
+Fim|Do arco-íris, guarda o pote de ouro|1
+Meu|(?) Deus!, escapa até do ateu|1
+Meu|Vira nosso depois do casamento|1
+Nós|A gente, de terno e gravata|2
+Nós|Embaraçam cabelo e fone de ouvido|1
+Onde|Só serve para lugar, reclama o professor|2
+Onde|(?) foi parar o outro pé da meia?|1
+Menos|Não tem feminino, por mais que tentem|2
+Menos|Sinal do saldo no fim do mês|1
+Logo|(?) eu?, reclama o sorteado|1
+Logo|(?) agora que eu sentei?|1
+Lei|Do menor esforço, a mais cumprida|1
+Lei|Do silêncio, a primeira que a festa quebra|2
+Nome|Feio, a avó manda lavar a boca|1
+Nome|A gente esquece o (?), nunca o rosto|1
+Papel|De trouxa, ninguém quer fazer|1
+Papel|De bala, faz barulho no cinema|1
+Olho|Gordo, seca até a planta|1
+Olho|Do furacão, é o lugar mais calmo|2
+Dente|Do cavalo dado, não se olha|1
+Dente|De alho, nunca teve cárie|1
+Chuva|De verão, amor que passa logo|2
+Chuva|Você não é de açúcar para fugir dela|1
+Diabo|Não é tão feio quanto se pinta|1
+Diabo|Faz a panela, mas não a tampa|2
+Porta|Arrombada, só então ganha tranca|2
+Porta|Manda puxar, e todos empurram|1
+Porta|Giratória, implica com a moeda do bolso|1
+Bem|(?) feito!, diz quem avisou|1
+Bem|Passado, na chapa, vira sola|1
+Letra|O agá é uma muda|2
+Letra|Miúda, esconde a pegadinha do contrato|1
+Sete|Palmos até o fundo da cova|2
+Sete|Vidas do gato, em português|1
+Cera|Falta em "sincero", segundo a lenda|3
+Cera|Deixa o chão pronto para o tombo|1
+Tom|De deboche, estraga a desculpa|1
+Tom|(?) sobre (?), a roupa que não erra|2
+Tom|Um acima, e a conversa já é briga|1
+Mundo|Dá voltas, avisa o rancoroso|1
+Mundo|Já acabou em 2012, na profecia|2
+Fé|Cega, na canção da faca amolada|3
+Fé|Leva guarda-chuva à reza por chuva|2
+Cor|O camaleão não se decide por uma|1
+Cor|A loja de tintas inventa nome para cada uma|1
+Nariz|Entupido, troca o eme pelo bê|2
+Nariz|Torce sozinho diante do jiló|1
