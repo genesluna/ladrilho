@@ -1379,3 +1379,6 @@ Dory|"Continue a nadar"|1
 Coque|Princesa Leia usa dois|1
 He-Man|"Pelos poderes de Grayskull!"|1
 Nolan|Bomba, Batman e sonho dentro de sonho|1
+Paolo|Sorrentino de A Grande Beleza|3
+Macaca|Chita, nos filmes de Tarzan|1
+Capone|De Niro o viveu com taco de beisebol|3

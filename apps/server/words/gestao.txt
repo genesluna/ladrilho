@@ -1170,3 +1170,12 @@ Sábado|Vira dia útil na semana da entrega|1
 Pires|Mendigo de verba anda com um na mão|2
 Molho|Fica de (?) a proposta sem resposta|2
 Vassoura|Atrás da porta, despacha a visita e a reunião|2
+Apagar|(?) incêndio: rotina de quem não planeja|1
+Orador|Perde a plateia no slide vinte|1
+Capita|Renda per (?): o PIB dividido por cabeça|2
+Raise|Aumento, em inglês, no pôquer e no salário|2
+Mora|Juros de (?) punem o boleto atrasado|2
+Pasta|Ministro ganha uma e perde no escândalo|2
+Marco|Merece bolo no meio do projeto|2
+Mil|Faz (?) coisas e não entrega uma|1
+Cão|Guarda o pátio e não bate ponto|1

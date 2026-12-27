@@ -1111,3 +1111,5 @@ Phebo|Glicerina, odor de rosas e caixinha amarela|2
 Bixo|Tem a cara pintada em fevereiro|1
 Volpi|Fazia têmpera com ovo no Cambuci|3
 Toddy|Rival do Nescau|1
+Pataca|Meia (?): quase nada|2
+Careca|Economiza em xampu e gasta em boné|1

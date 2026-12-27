@@ -1447,3 +1447,4 @@ Vide|"(?) bula"|1
 Tédio|Fila do cartório sem celular|1
 Urbe|Metrópole, no discurso do prefeito|3
 Crase|Vai "à praia", não vai "a pé"|2
+Ramos|Domingo de (?): palmas antes da Páscoa|1

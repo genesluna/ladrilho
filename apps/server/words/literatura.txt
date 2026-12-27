@@ -1579,3 +1579,5 @@ Górki|Máximo, amigo de Tolstói e de Lênin|3
 Grass|Descascou a cebola da memória|3
 Primo|Levi, o químico de Auschwitz|2
 Dupin|Investigou um orangotango|3
+Contar|Xerazade fazia isso para não morrer|2
+Pata|Mãe de quem virou cisne|2

@@ -1158,7 +1158,7 @@ Inter|Colorado, para os íntimos|1
 Íbis|Pior time do mundo, com orgulho|2
 Sport|Leão da Ilha do Retiro|2
 Náutico|Timbu do Recife|2
-Santa|A (?) Cruz do Arruda|2
+Santa|(?) Cruz, o tricolor do Arruda|2
 Remo|Rival do Paysandu|2
 Papão|Da Curuzu, em Belém|2
 Chape|Clube catarinense que comoveu o mundo|1
@@ -1277,3 +1277,6 @@ Bolão|Quem não entende nada sempre ganha|1
 Kart|Onde Senna começou aos quatro anos|1
 Juiz|Corre os noventa minutos sem tocar na bola|1
 Nurmi|Corria de cronômetro na mão|3
+Paola|Egonu, força do vôlei italiano|3
+Berna|Palco do milagre alemão na Copa de 1954|3
+Rossi|Valentino, o doutor das motos|2
