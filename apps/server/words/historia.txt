@@ -1241,6 +1241,8 @@ Dois|Reis de Esparta ao mesmo tempo|2
 Dois|Tiros que Princip acertou em Sarajevo|3
 Eva|Perón, antes do diminutivo|2
 Eva|Levava a culpa no sermão medieval|1
+Te|Ave, César, os que vão morrer (?) saúdam|1
+Te|Eu (?) batizo, ouviu o viking vencido|2
 Osso|De santo, enchia igreja e hospedaria|2
 Osso|O chinês antigo lia a sorte nele|2
 Noiva|De branco, moda que a rainha Vitória firmou|2
@@ -1303,5 +1305,3 @@ Cal|Apagou os santos da parede na Reforma|3
 Cal|Com arroz grudento, colou a Muralha da China|3
 Morte|Cromwell foi enforcado depois dela|3
 Morte|Mark Twain chamou a notícia dela de exagero|2
-Água|Da bomba da Broad Street, espalhou cólera|3
-Água|O castelo sitiado se rendia sem ela|1
