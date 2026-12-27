@@ -1414,8 +1414,6 @@ Cão|Aibo, da Sony, era um sem pulgas|3
 Cão|Na internet, ninguém sabe que você é um|2
 Item|Some do carrinho na hora de pagar|1
 Item|Raro, cai do monstro uma vez em mil|2
-Rei|Deep Blue encurralou o de Kasparov|2
-Rei|No Paciência, só ele ocupa a coluna vazia|2
 Motor|Unreal ou Unity, para quem faz jogo|2
 Motor|De busca, dispensa gasolina|1
 Paz|Silêncio no canal de incidentes|2
@@ -1424,14 +1422,14 @@ PDF|Juntar dois exige site duvidoso (sigla)|2
 PDF|Currículo vai assim para não desmontar (sigla)|1
 HP|Dona da calculadora 12C do financeiro (sigla)|2
 HP|Enche na poção e some no chefão (sigla)|2
+Né|Testou, (?)? Cobra quem já sabe que não|1
+Né|Só uma linha, (?)? Palpite de quem não coda|1
 Vem|(?) de fábrica e não desinstala|1
 Vem|(?) aí: anúncio do recurso atrasado|1
 Luva|Já foi controle de Nintendo|3
 Luva|No frio, a tela não entende o toque dela|1
 Aula|Gravada, assiste-se em 2x|1
 Aula|On-line, tinha trinta câmeras desligadas|1
-Teste|Grátis por sete dias, com cartão|1
-Teste|Cortado quando o prazo aperta|1
 Sala|De bate-papo, pedia nick e idade|1
 Sala|Fria e barulhenta, moradia dos servidores|2
 Go|Lee Sedol perdeu nele para a máquina|2
@@ -1456,3 +1454,5 @@ JS|Faz banana com b + a + +a + a (sigla)|3
 Área|(?) de transferência: onde dorme o Ctrl+C|1
 Pi|Tem trilhões de casas e nenhum morador|2
 Pi|Se fosse três, a roda seria um hexágono|3
+Barba|Do guru de Unix, cresce junto com o uptime|2
+Barba|Por fazer, denuncia a semana de entrega|1
