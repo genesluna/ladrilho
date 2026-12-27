@@ -24,20 +24,24 @@ export function parse(text: string): Omit<Entry, 'theme'> | null {
   return { answer, grid: plain(answer), clue, level: +level as Level };
 }
 
-/** Lê `words/<tema>.txt`, uma entrada por linha; `#` inicia comentário. */
+/** As entradas de um arquivo, uma por linha; `#` inicia comentário. */
+export function entries(theme: string, text: string): Source[] {
+  return text
+    .split(/\r?\n/)
+    .map((row, k) => ({ row, line: k + 1 }))
+    .filter(({ row }) => row.trim() && !row.startsWith('#'))
+    .map(({ row, line }) => {
+      const entry = parse(row);
+      if (!entry) throw new Error(`${theme}.txt:${line}: linha fora do formato: "${row}"`);
+      return { ...entry, theme, line };
+    });
+}
+
+/** Lê `words/<tema>.txt` de todos os temas. */
 export function readWords(): Record<string, Source[]> {
-  const out: Record<string, Source[]> = {};
-  for (const file of readdirSync(DIR).filter((f) => f.endsWith('.txt')).sort()) {
+  const files = readdirSync(DIR).filter((f) => f.endsWith('.txt')).sort();
+  return Object.fromEntries(files.map((file) => {
     const theme = basename(file, '.txt');
-    out[theme] = readFileSync(join(DIR, file), 'utf8')
-      .split(/\r?\n/)
-      .map((text, k) => ({ text, line: k + 1 }))
-      .filter(({ text }) => text.trim() && !text.startsWith('#'))
-      .map(({ text, line }) => {
-        const entry = parse(text);
-        if (!entry) throw new Error(`${file}:${line}: linha fora do formato: "${text}"`);
-        return { ...entry, theme, line };
-      });
-  }
-  return out;
+    return [theme, entries(theme, readFileSync(join(DIR, file), 'utf8'))];
+  }));
 }
