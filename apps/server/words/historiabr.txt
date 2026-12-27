@@ -1243,3 +1243,107 @@ Forte|Copacabana, 1922, dezoito homens|1
 Couro|Gibão, sela e porta da casa do vaqueiro|2
 Foice|Ao lado do martelo no PCB|1
 Raoni|Levou a causa do Xingu ao palco de Sting|3
+Mão|Beija-(?), a fila para pedir favor ao rei|2
+Mão|De obra, trocou a África pela Itália|2
+Cor|Numa pesquisa de 1976, teve 136 respostas|3
+Cor|O que o pau-brasil dava à roupa dos franceses|1
+Cor|Chegou à TV em 1972, na Festa da Uva|2
+Pão|Francês que nasceu no Brasil|1
+Pão|Em 1917, seu preço ajudou a parar São Paulo|2
+Pai|Getúlio, para os pobres|1
+Pai|Alzira guardava os segredos do seu no Catete|3
+OAB|Uma carta-bomba a atingiu em 1980 (sigla)|3
+OAB|Brigou pela volta do habeas corpus (sigla)|2
+Moeda|Casa da (?), onde o ouro virava dinheiro|2
+Moeda|Trocou de nome cinco vezes entre 1986 e 1994|2
+Dona|(?) Beja, o escândalo de Araxá|2
+Dona|(?) Maria, rainha que perdeu o juízo|2
+ABL|Vargas vestiu o fardão dela (sigla)|2
+ABL|Só abriu a porta a mulher em 1977 (sigla)|2
+Cinco|Idade de Pedro II ao virar imperador|2
+Cinco|Generais que a ditadura pôs na Presidência|2
+Cinco|O pior dos atos institucionais|2
+Nome|Uma árvore deu o dela ao país|1
+Nome|O escravizado perdia o seu no batismo|2
+Boi|Nassau o fez voar no Recife|2
+Boi|Puxava o engenho que não tinha rio|2
+Boi|Abriu o sertão atrás de pasto|2
+Rede|Levava a sinhá no ombro de dois|2
+Rede|No sertão, também servia de caixão|2
+Mapa|Rondon preencheu os vazios dele|2
+Mapa|Tordesilhas passou uma linha nele|2
+Trem|Levava café a Santos e voltava com italiano|2
+Trem|A Madeira-Mamoré o pôs no meio da selva|2
+Fome|Josué de Castro fez a geografia dela|2
+Fome|Betinho juntou o país contra ela|1
+Bola|Médici, de radinho, não tirava o olho dela|2
+Bola|Entrou no gol do Brasil e calou 1950|2
+Bola|Rolava no quintal da fábrica, em Bangu|3
+Loja|Nela, Pedro I foi o irmão Guatimozim|3
+Loja|Mappin, onde São Paulo tomava chá|2
+Preço|Fiscal do Sarney vigiava|1
+Preço|Subia entre a gôndola e o caixa, em 1989|1
+Porta|Figueiredo saiu pela dos fundos|2
+Porta|Nela, PR queria dizer: ponha-se na rua|3
+Muro|Salvador já nasceu cercada por um|3
+Muro|Pedia Diretas Já em tinta fresca|2
+Olho|Censor o passava no jornal antes do leitor|2
+Olho|Lampião só mirava com um|2
+Braço|A lavoura pedia mais, e veio o imigrante|2
+Braço|Cruzado, na greve de 1917|2
+Filho|Nascia livre em 1871, mas a mãe não|2
+Filho|Zuzu Angel morreu procurando o seu|2
+Rico|O bolo cresceu, e só ele comeu|2
+Rico|Pagava outro para ir à guerra no lugar dele|2
+Hino|Pedro I compôs o da Independência|1
+Hino|Ficou noventa anos sem letra oficial|3
+Moda|Paris a ditava na rua do Ouvidor|2
+Moda|Com turbante e plataforma, Carmen a ditou|2
+Zero|O cruzado cortou três de uma vez|2
+Zero|A inflação colava mais um no cheque|1
+Fusca|Maluf deu um a cada tricampeão de 1970|3
+Fusca|Pé de Boi era a versão pelada dele|3
+Bispo|Dom Vital, preso por barrar maçom|3
+Bispo|Casaldáliga, de chinelo no Araguaia|3
+Acre|Já foi república de um espanhol|3
+Acre|Custou dois milhões de libras e uma ferrovia|3
+Goiás|Perdeu um pedaço para Brasília|2
+Goiás|Pai de Tocantins desde 1988|2
+Bahia|Só expulsou os portugueses em 1823|2
+Bahia|Perdeu a capital para o Rio em 1763|2
+Minas|Pagou o quinto até cansar, em 1789|2
+Minas|Tancredo, JK e Tiradentes saíram de lá|1
+Mula|Caminhão do tropeiro|1
+Mula|Pedro I gritou no Ipiranga em cima de uma|2
+Pedra|Verde, iludiu Fernão Dias|2
+Pedra|Aleijadinho fazia profeta com a de sabão|2
+Preso|Graciliano foi, sem acusação, em 1936|2
+Preso|Monteiro Lobato foi, por causa do petróleo|3
+Herói|Tiradentes só virou com a República|2
+Herói|Tem o nome num livro de aço em Brasília|3
+Samba|Já deu cadeia, hoje é patrimônio|2
+Samba|Vargas o quis trabalhador, sem malandro|3
+Frota|Sylvio, o general que quis derrubar Geisel|3
+Frota|Mudou a corte inteira de endereço|2
+ABI|Com a OAB, pediu a saída de Collor (sigla)|2
+ABI|Levou bomba no banheiro em 1976 (sigla)|3
+MDB|Oposição consentida pela ditadura (sigla)|1
+MDB|Partido de Ulysses antes de ganhar o P (sigla)|2
+PCB|Partidão, para os íntimos (sigla)|2
+PCB|Elegeu Jorge Amado e foi cassado (sigla)|3
+BNH|Casa própria, na ditadura (sigla)|2
+BNH|Sumiu em 1986, e a prestação ficou (sigla)|2
+CPI|PC Farias foi o assunto de uma (sigla)|2
+CPI|Motorista virou herói na de Collor (sigla)|2
+Tropa|De mulas, levava sal e notícia|2
+Tropa|Mourão Filho desceu de Minas com a sua|3
+Vaia|Sérgio Ricardo quebrou o violão por uma|2
+Vaia|Caetano a enfrentou com um discurso|2
+Urucu|Tingia o corpo que Caminha viu|3
+Urucu|Batom e filtro solar da aldeia|2
+Monte|Castelo, que a FEB levou meses para subir|2
+Monte|Das Tabocas, onde o holandês apanhou|3
+Opala|JK morreu num, na Dutra|2
+Opala|Quatro portas, banco inteiro e chapa branca|2
+Kombi|Saiu antes do Fusca em São Bernardo|3
+Kombi|Despediu-se em 2013, depois de 56 anos|2
