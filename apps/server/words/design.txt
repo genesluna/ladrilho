@@ -100,7 +100,7 @@ Impact|Fonte dos memes em caixa alta|3
 Gotham|Fonte com nome da cidade do Batman|3
 Roboto|Fonte padrão do Android, com nome de máquina|2
 Lato|Fonte polonesa cujo nome é verão|3
-Inter|Fonte de interface, xará de time de Milão|3
+Inter|Fonte de tela, xará de time de Milão|3
 Caslon|Tipo de William, gravador inglês|3
 Optima|Fonte de Zapf entre a sans e a serifada|3
 Zapf|Hermann da Palatino e dos dingbats|3
@@ -1127,3 +1127,12 @@ Pomada|Modela o topete sem ser gel|2
 Acima|(?) da dobra: o que se vê sem rolar|2
 Leite|Morava em saquinho, hoje é de caixinha|1
 Bota|A Chelsea tem elástico do lado|3
+Lona|Vira mochila depois do caminhão, na Freitag|3
+Coca|Garrafa que se reconhece até no escuro|2
+Boca|Virou sofá vermelho com Dalí|2
+Luz|A dourada dura pouco, e o fotógrafo corre|2
+Copo|Americano no nome, paulista de berço|2
+Balde|Cor sólida em um clique, no Paint|1
+Nuvem|Balão de pensamento nos quadrinhos|2
+Vela|Decora, perfuma e fica sem acender|1
+Leque|Abano que os japoneses ensinaram a dobrar|2

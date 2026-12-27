@@ -1112,3 +1112,26 @@ Dar|(?) errado é a vocação do protótipo|2
 Pai|O DNA diz quem é|1
 Pele|O teste de alergia começa nela|1
 Será|(?) que era só cache?|2
+Bar|QA entra em um e pede menos uma cerveja|2
+Sei|Já (?): na sua máquina funciona|2
+Sol|Reprova a tinta barata em um verão|2
+Fio|Vermelho ou azul? O errado explode a bomba|1
+Dor|De 0 a 10, o médico pede a nota dela|1
+DNA|Prova que inocenta anos depois (sigla)|1
+Chuva|Testa o telhado de graça|1
+Ovo|Se boiar no copo d'água, jogue fora|1
+Bolo|Palito limpo, passou no teste|1
+Vinho|Às cegas, o barato às vezes ganha|2
+Vidro|Parece porta aberta, até o teste do nariz|1
+Ponte|Caminhões parados em cima são o teste dela|2
+Carro|Bate de propósito, com boneco dentro|2
+Avião|Jogam frango no motor dele para testar|2
+Blefe|Passa se ninguém pagar para ver|2
+Data|31/02 é a preferida do testador|2
+Nome|Com apóstrofo, derruba o cadastro|2
+Tapa|Consertava televisão antiga|1
+Água|À prova d'(?), até o relógio parar|1
+Pneu|O mecânico mede o sulco; o dono, só chuta|1
+Faca|Tomate maduro é o teste dela|1
+Ímã|Se grudar, não é ouro|2
+Café|O provador suga, faz barulho e cospe|2

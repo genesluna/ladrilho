@@ -1330,3 +1330,13 @@ DOS|Nele, DIR mostrava os arquivos (sigla)|2
 MSN|Morada do nick com letra de música (sigla)|1
 Neo|Programador de dia, hacker à noite, em Matrix|1
 Alma|O que o ChatGPT não tem, dizem os poetas|2
+Cor|#FF0000 é uma|2
+Sei|(?) o que estou fazendo, antes do rm -rf|2
+Dia|Zero, é o da falha sem correção|2
+Gato|Anda no teclado durante a chamada|1
+Cabo|Falso, carrega o celular em nove horas|1
+Ar|Comprimido, limpa o teclado|2
+Vez|Desligue e ligue, só mais uma (?)|1
+Lixo|Coletado sem caminhão, em Java|2
+Sono|Autor de metade dos bugs da madrugada|1
+Avô|Diretório ../.., na família|3

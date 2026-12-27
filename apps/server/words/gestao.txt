@@ -45,7 +45,7 @@ Demo|Hora em que o que funcionava para de funcionar|2
 Time|Onze em campo, dez ou menos no Scrum|1
 Dono|O (?) do produto cuida do backlog|2
 Tribo|Grupo de squads no modelo Spotify|2
-Squad|Esquadrão que trocou a farda pelo moletom|3
+Squad|Pelotão que trocou a farda pelo moletom|3
 Guilda|Corporação medieval ressuscitada pelo Spotify|2
 Líder|Vai na frente e assume a culpa|1
 Chefe|Manda, mas nem sempre lidera|1
@@ -1148,3 +1148,15 @@ Fora|(?) da caixa: onde mandam pensar|1
 Cupom|Traz o cliente que some sem ele|2
 MBA|Networking com mensalidade (sigla)|2
 PLR|Dá sentido à meta uma vez por ano (sigla)|2
+Luz|No fim do túnel, às vezes é o trem|1
+Gás|Falta no time na última sprint|2
+Fogo|O gerente apaga um por dia|1
+Batata|Quente, passa de mão em mão no projeto|1
+Corda|No pescoço, às vésperas do prazo|1
+Pé|No chão, corta a projeção pela metade|2
+Boca|Livre, atrai mais que a palestra|1
+Faca|Entre os dentes, é o vendedor no dia 30|2
+Bode|Entra na sala só para sair depois|2
+Galo|Acorda antes do CEO das cinco da manhã|1
+Chuva|De ideias, e ninguém traz o rodo|1
+Gelo|Quebra-se com dinâmica de grupo|1
