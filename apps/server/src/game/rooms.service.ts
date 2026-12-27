@@ -132,7 +132,7 @@ export class RoomsService {
     return room;
   }
 
-  /** A página só conta como vista para quem a recebeu. Quem está sem conexão, ou com ela se fechando, a vê ao voltar, se voltar. */
+  /** A página só conta como vista para quem a recebeu. Quem está sem conexão, ou com ela no fim, a vê se voltar. */
   private dealt(room: Room, used: Used[]) {
     for (const seat of this.seats.values()) if (seat.room === room && !reachable(seat.socket)) seat.missed = true;
     void this.words.touch(used, this.people(room, (s) => reachable(s.socket)));
