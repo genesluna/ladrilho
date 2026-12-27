@@ -1280,3 +1280,103 @@ Nurmi|Corria de cronômetro na mão|3
 Paola|Egonu, força do vôlei italiano|3
 Berna|Palco do milagre alemão na Copa de 1954|3
 Rossi|Valentino, o doutor das motos|2
+Pato|Esporte nacional argentino, a cavalo|3
+Pato|Alexandre da cavadinha nas mãos de Dida|3
+Tempo|O técnico pede para esfriar o saque|2
+Tempo|O juiz dá a mais, e um lado reclama|1
+Chuva|Para o tênis, não o futebol|1
+Chuva|Faz todo mundo trocar de pneu|1
+Prova|De fogo, é estrear no clássico|1
+Prova|De rua, acaba com medalha e banana|2
+KO|Ali deu um em Foreman, na África (sigla)|2
+KO|Faz o boxeador ver passarinho (sigla)|1
+Fogo|Sai do escapamento na troca de marcha|2
+Fogo|O olímpico nasce de um espelho|3
+Azar|Lesão no aquecimento da final|1
+Azar|Trave, costas do goleiro e gol|1
+Barba|Só cai com o título, promete o torcedor|1
+Barba|Harden, do basquete, não tira a dele|3
+Fase|De grupos, onde a zebra passeia|2
+Fase|Boa, até a canela faz gol|2
+Pombo|Richarlison comemora como um|2
+Pombo|Invade o gramado e não leva cartão|1
+Cair|Rotina de quem aprende a andar de skate|1
+Cair|Visitar a Série B|1
+Testa|Nela, a faixa de Sócrates dava recado|3
+Testa|Costurada, volta para o segundo tempo|1
+Café|Com leite, brinca mas não pode ser pego|2
+Café|Em excesso, já deu doping|3
+Jogo|De ida, estuda; de volta, decide|2
+Jogo|Só acaba quando termina|1
+Bolha|Estreia do tênis novo na meia maratona|1
+Bolha|A NBA de 2020 terminou dentro de uma|3
+Gato|Goleiro ágil, no elogio do locutor|1
+Gato|Jogador da base com RG mais novo que ele|2
+Ídolo|Erra o pênalti, e a torcida canta o nome|1
+Ídolo|Vira estátua na porta do estádio|1
+Gola|Do quimono, serve para estrangular|2
+Gola|Esconde a boca do craque que xinga|2
+Hora|A (?) do jogo depende da novela|2
+Hora|O recorde da (?) é pedalado contra ninguém|3
+Cone|Marca bem no treino e nunca reclama|1
+Cone|Zagueiro que só assiste ao drible|1
+TV|Empurra o jogo para as dez da noite (sigla)|2
+TV|Lota o bar na quarta-feira (sigla)|1
+Linha|De três, Curry atira longe dela|2
+Linha|A bola tem de passar inteira por ela|1
+Céu|Craque aponta para ele depois do gol|1
+Céu|Paraquedista atravessa aos berros|1
+Samba|Embalava o ônibus do penta|2
+Samba|Tênis da Adidas feito para campo gelado|3
+Mala|Espera na porta o técnico em crise|2
+Mala|Branca, paga o time alheio para vencer|3
+Canal|O que passa o jogo nunca é o seu|1
+Canal|Muda-se depois do quarto gol do rival|1
+Banho|O técnico campeão ganha um de isotônico|2
+Banho|De bola, sem água nem sabão|1
+Um|Camisa que pode usar as mãos|1
+Um|Gol que basta para ser campeão|1
+Soco|No ar, comemoração de Pelé|1
+Soco|Saída do goleiro que não quer abraço|2
+Dor|O spray gelado engana por dez minutos|2
+Dor|Sem ela não há ganho, jura o personal|1
+Suor|O gandula seca da quadra de joelhos|1
+Suor|Vai junto na camisa trocada|1
+Gelo|Espera o joelho depois da partida|1
+Gelo|Nele, o disco corre mais que o jogador|2
+Pé|Quem chuta bem com o ruim engana o zagueiro|2
+Pé|O bom do canhoto é o outro|2
+Sorte|De campeão, diz quem perdeu|1
+Sorte|A cueca velha garante, jura o torcedor|1
+Ex|Volta ao velho estádio e leva vaia|2
+Ex|Marca o gol e não comemora, por respeito|2
+Ombro|Leva o herói do título para fora do campo|1
+Ombro|Encostado no do rival, é disputa limpa|2
+SAF|Dá dono ao clube que só tinha sócio (sigla)|3
+SAF|Ronaldo comprou e vendeu a do Cruzeiro (sigla)|3
+Fla|Para ele, Obina era melhor que Eto'o|3
+Fla|Virou a final de 2019 em três minutos|2
+Freio|Quem aperta mais tarde ultrapassa na curva|2
+Freio|A bicicleta de velódromo não tem|3
+Zé|(?) Carlos, lateral da semifinal de 1998|3
+Zé|(?) Roberto: ouro com homens e com mulheres|2
+Errar|Chutar onde o gol não está|1
+Errar|Baggio nunca se perdoou por isso|2
+Copo|Maratonista pega correndo e joga no chão|1
+Copo|De plástico, voa da arquibancada|1
+Voo|O fretado volta calado da derrota|2
+Voo|Do goleiro, rende foto até quando é gol|2
+Nado|Cachorrinho, salva quem não fez aula|1
+Nado|Sincronizado, sorri de cabeça para baixo|2
+Três|Pontos da vitória, que já foram dois|2
+Três|Gols que dão direito a música|1
+Fogos|Estouram na porta do hotel do rival|2
+Fogos|Acordam o bairro do time campeão|1
+Dedo|Torto, entrega o goleiro aposentado|1
+Dedo|Um só segura o escalador na pedra|2
+Fã|Pede a camisa do craque num cartaz|1
+Fã|Invade o campo por uma selfie|1
+Rádio|Avisa ao piloto que o pneu acabou|2
+Rádio|Grita o gol antes da imagem|2
+Cama|Curta demais para o pivô no hotel|1
+Cama|Era de papelão na Vila Olímpica|2
