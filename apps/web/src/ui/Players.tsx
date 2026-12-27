@@ -35,6 +35,8 @@ export function PlayerList({ scores, children }: { scores?: boolean; children?: 
   const players = useStore((s) => s.players);
   const host = useStore((s) => s.host);
   const me = useStore((s) => s.me);
+  // Na varredura os pontos mudam várias vezes por segundo: o número só pula no fim, já com o total.
+  const rolling = useStore((s) => !!s.reveal?.quick);
   const list = scores ? [...players].sort((a, b) => b.score - a.score) : players;
   return (
     <ul className={`players${scores && list.length > 6 ? ' dense' : ''}`}>
@@ -49,7 +51,7 @@ export function PlayerList({ scores, children }: { scores?: boolean; children?: 
           </span>
           {p.id === me && children}
           <VoiceMark p={p} />
-          {scores && <output key={p.score} className="score">{p.score}</output>}
+          {scores && <output key={p.score} className={`score${rolling ? ' rolling' : ''}`}>{p.score}</output>}
         </li>
       ))}
     </ul>

@@ -173,6 +173,8 @@ input::placeholder { color: #737c94; }
 h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-left: 6px; }
 .players { display: grid; gap: 8px; }
 .players li { display: flex; align-items: center; gap: 10px; animation: settle 0.35s backwards; }
+/* Trocar de posição no placar recoloca a linha: com a entrada, ela sumiria e voltaria a cada troca. */
+.players:has(.score) li { animation: none; }
 /* Mesa cheia: duas colunas, para a lista não tomar o lugar da conversa. */
 .players.dense { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; }
 .players.dense li { gap: 7px; }
@@ -189,7 +191,9 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .players li.away b { color: var(--ink-2); }
 .mark { display: inline-flex; color: var(--ink-2); }
 .mark.warn { font-size: 0.8rem; font-weight: 600; color: var(--alert); }
-.score { font-size: 1.2rem; font-weight: 700; color: var(--cobalt); font-variant-numeric: tabular-nums; animation: bump 0.4s cubic-bezier(0.3, 1.8, 0.5, 1); }
+/* Cresce para dentro: para a direita, passaria da borda da lista e abriria uma barra de rolagem. */
+.score { font-size: 1.2rem; font-weight: 700; color: var(--cobalt); font-variant-numeric: tabular-nums; transform-origin: right; animation: bump 0.4s cubic-bezier(0.3, 1.8, 0.5, 1); }
+.score.rolling { animation: none; }
 @keyframes bump { 40% { transform: scale(1.32); } }
 .avatar {
   display: grid; place-items: center; width: 42px; height: 42px; flex: none; border-radius: 12px;
