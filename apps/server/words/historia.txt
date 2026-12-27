@@ -1084,3 +1084,53 @@ Lucy|Fóssil batizado por canção dos Beatles|2
 Lascaux|Caverna que cachorro e garotos acharam|3
 Menir|Pedra de pé que Obelix carrega|2
 Dólmen|Mesa de pedra pré-histórica|3
+Golias|Perdeu a luta para uma pedrada|1
+Judas|Trinta moedas e um beijo|1
+Gato|Sagrado no Egito, mandão em casa|1
+Cerco|Fome do lado de dentro, tédio do de fora|2
+Roda|Os incas fizeram estradas sem usá-la|2
+Fogo|Nero levou a culpa pelo de Roma|2
+Museu|Guarda o que o império levou dos outros|2
+Ruína|O que o tempo deixou do templo|1
+Templo|Sansão derrubou um em cima de si mesmo|2
+Século|Cem anos escritos em algarismos romanos|1
+Data|Decorada na véspera da prova de História|1
+Julho|Mês que ficou com o nome de César|1
+Mapa|O antigo trazia monstros nas bordas|1
+Café|Diz a lenda que cabras o descobriram|2
+Tomate|Só chegou à Itália depois de Colombo|2
+Rádio|Por ele, Orson Welles anunciou os marcianos|2
+Elvis|Rei sem coroa, mas com topete|1
+Bomba|Einstein lamentou a carta que levou a ela|2
+Balão|Um pato, um galo e uma ovelha o estrearam|2
+Nariz|A Esfinge perdeu o dela|1
+Cruz|Ia no peito de quem marchava a Jerusalém|1
+Herói|Vira estátua na praça, com pombo em cima|1
+Espião|Trabalhava no frio, em Le Carré|2
+Reino|Ricardo III o trocaria por um cavalo|1
+Dama|Dava o lenço ao cavaleiro favorito|1
+Bolsa|Quebrou em Nova York numa quinta-feira|1
+Voto|As sufragistas foram presas por ele|1
+Ilha|Napoleão nasceu, foi preso e morreu em uma|2
+Exílio|Napoleão teve dois, o segundo sem volta|2
+Chapéu|Napoleão o usava de lado|1
+Lama|Inimiga dos dois lados da trincheira|2
+Natal|Parou a guerra por um dia em 1914|2
+Gelo|Boiava no caminho do Titanic|1
+Lei|Seca, enriqueceu Al Capone|2
+Idade|Média, durou mil anos|1
+Pedra|Já foi faca, martelo e tábua de leis|2
+Arado|Aposentou a enxada e empregou o boi|2
+Vaso|Conta em figuras as façanhas de Aquiles|2
+Lobo|Chegou perto da fogueira e virou cachorro|2
+Rua|Ganha nome de general que ninguém lembra|1
+Leite|Cleópatra se banhava nele, diz a fama|1
+Ponte|César fez uma sobre o Reno em dez dias|2
+Dado|César jogou o dele no Rubicão|2
+Atalho|Colombo buscava um para a Ásia|1
+Sonho|Luther King contou o dele em Washington|1
+Foto|Stalin mandava apagar gente dela|2
+Bigode|Stalin tinha um, Chaplin colava outro|1
+Múmia|Faraó bem embrulhado|1
+Peste|Viajava de navio, na pulga do rato|2
+Laika|Foi ao espaço sem passagem de volta|1
