@@ -180,7 +180,7 @@ describe('palavras no Postgres', () => {
   });
 
   it('depois do descanso, a dica que combina mais com a dificuldade ganha até da inédita e da dica do tema', async () => {
-    const own = (theme: ThemeId, clue: string, level: Level): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level });
+    const own = (theme: Entry['theme'], clue: string, level: Level): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level });
     const pick = async (theme: ThemeId, level: Level) => {
       const { main, filler } = await words.deal([theme], level, US);
       return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
