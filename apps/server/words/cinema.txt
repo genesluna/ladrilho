@@ -1478,7 +1478,7 @@ Apito|Salvou Rose no mar gelado|2
 Apito|O capitão Von Trapp chama os filhos com ele|2
 Pé|O esquerdo deu o Oscar a Daniel Day-Lewis|2
 Pé|Tarantino adora dar close em um|2
-Banho|Janet Leigh não terminou o seu|2
-Banho|De sangue, Carrie ganhou um no baile|2
+Ponte|Cai bem atrás do último a atravessar|1
+Ponte|Do rio Kwai, ganhou assobio e Oscar|2
 Ouro|Cobriu o corpo inteiro em Goldfinger|2
 Ouro|C-3PO parece feito dele|1
