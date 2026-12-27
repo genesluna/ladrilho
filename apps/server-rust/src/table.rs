@@ -71,6 +71,8 @@ pub enum Event {
 }
 
 struct Seat {
+    /// Ordem de chegada.
+    order: usize,
     token: String,
     /// Código do navegador, para saber o que a pessoa já viu. Não vai para os outros nem para o log.
     person: String,
@@ -91,6 +93,8 @@ pub struct Table {
     code: String,
     room: Room,
     seats: HashMap<PlayerId, Seat>,
+    /// Quantas pessoas já se sentaram aqui.
+    arrivals: usize,
     late: HashSet<String>,
     voters: HashSet<String>,
     /// Sem ninguém, quando a mesa some.
@@ -116,6 +120,7 @@ impl Table {
             room: Room::new(code.clone(), rand::random()),
             code,
             seats: HashMap::new(),
+            arrivals: 0,
             late: HashSet::new(),
             voters: HashSet::new(),
             empty_until: Some(EMPTY_TABLE_TTL),
@@ -201,8 +206,10 @@ impl Table {
         // Sem código, o lugar ganha um: ao menos nesta mesa as palavras não se repetem.
         let person = join.person.filter(|p| is_person(p)).unwrap_or_else(|| hex(&rand::rng().random::<[u8; 16]>()));
         self.tables.seated(token.clone(), self.code.clone());
-        self.seats
-            .insert(id.clone(), Seat { token, person: person.clone(), conn: Some(conn), missed: false, until: None });
+        let order = self.arrivals;
+        self.arrivals += 1;
+        let seat = Seat { order, token, person: person.clone(), conn: Some(conn), missed: false, until: None };
+        self.seats.insert(id.clone(), seat);
         self.empty_until = None;
         self.room.add(self.now(), &id, join.name.as_deref(), join.color, join.avatar);
         self.settle();
@@ -303,10 +310,12 @@ impl Table {
         self.tables.words.touch(used, self.people(Seat::reachable));
     }
 
-    /// Os códigos de quem tem lugar na mesa. Duas abas do mesmo navegador são um código só.
+    /// Os códigos de quem tem lugar na mesa, por ordem de chegada. Duas abas do mesmo navegador são um código só.
     fn people(&self, which: fn(&Seat) -> bool) -> Vec<String> {
-        let people: HashSet<&String> = self.seats.values().filter(|s| which(s)).map(|s| &s.person).collect();
-        people.into_iter().cloned().collect()
+        let mut seats: Vec<&Seat> = self.seats.values().filter(|s| which(s)).collect();
+        seats.sort_by_key(|s| s.order);
+        let mut known = HashSet::new();
+        seats.into_iter().filter(|s| known.insert(&s.person)).map(|s| s.person.clone()).collect()
     }
 }
 
