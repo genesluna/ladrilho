@@ -1012,3 +1012,80 @@ Prisioneiro|Dilema de quem delata ou cala|1
 Pílula|Vermelha ou azul, caverna de Hollywood|1
 Matrix|Caverna de Platão com sobretudo preto|1
 Mente|Fala com o corpo, não se sabe como|2
+Erro|Quem diz que nunca cometeu acaba de cometer|1
+Medo|Faz a sombra do corredor virar monstro|1
+Vida|Sem exame não vale a pena, disse Sócrates|2
+Tudo|Flui, na conta de Heráclito|2
+Livro|Marcado na página 12 desde janeiro|1
+Sábio|Fala pouco e ouve muito, diz o provérbio|1
+Culpa|Pesa sem ter peso e tira o sono|1
+Exílio|Aristóteles o preferiu à cicuta|2
+Sono|Ataca na página dois do tratado|1
+Dever|Vem antes do lazer, dizia a mãe|1
+Alma|Gêmea, procura-se nos aplicativos|1
+Razão|Na briga do casal, os dois juram ter|1
+Dor|Ensina a gemer, diz o ditado|1
+Fio|Só ele segurava a espada sobre Dâmocles|2
+Maçã|Eva mordeu, embora a Bíblia só diga fruto|2
+Raiva|Loucura breve, para Sêneca|2
+Luxo|Para Diógenes, até a cuia era um|2
+Prova|Quem acusa tem de apresentar|1
+Hora|Kant saía para passear sempre na mesma|2
+Fama|Crie uma e deite-se na cama|1
+Cama|Destino de quem já criou fama|1
+Filho|Cria-se para o mundo, diz a mãe|1
+Mãe|Édipo casou com ela sem saber|2
+Xícara|Cheia, não recebe mais chá, no conto zen|2
+Chá|Transborda no conto do mestre zen|2
+Frase|Atribuída a Clarice, quase nunca é dela|1
+Aspas|Sem elas, a citação vira plágio|1
+Aula|Acontece até quando o aluno dorme|1
+Porquê|A criança sempre quer saber mais um|1
+Ontem|Já foi hoje|1
+Hoje|Ontem, era amanhã|1
+Nunca|Antes tarde do que isso|1
+Dois|Quando um não quer, eles não brigam|1
+Aranha|Arquiteta sem diploma, no canto do teto|1
+Sapo|Engole-se um para evitar briga|1
+Perdão|Se errar é humano, isto é divino|2
+Ciúme|Tempero do namoro que vira veneno|1
+Desejo|Pede-se um ao soprar a velinha|1
+Muro|Quem não se decide sobe nele|1
+Chuva|Cai sobre justos e injustos|2
+Taça|Sócrates esvaziou a dele sem tremer|2
+Robô|Ganhou três leis de Asimov|1
+Sósia|Gêmeo sem parentesco|1
+Boca|Se não fechar, entra mosca|1
+Orelha|Temos duas, para escutar o dobro|1
+Voz|A (?) da consciência costuma falar baixo|1
+Patrão|Fica com a mais-valia|2
+Trono|Quem senta nele raramente é filósofo|2
+Bicho|O homem é um que faz perguntas|1
+Noite|Conselheira de quem dorme antes de decidir|1
+Dia|Colha-o, disse Horácio|2
+Viagem|Kant quase nunca fez uma|2
+Guerra|É de todos contra todos, em Hobbes|2
+Anjo|Dança na cabeça do alfinete|2
+Limbo|Sala de espera de quem não foi batizado|2
+Sopro|Deu vida ao barro, no Gênesis|2
+Adão|Primeiro a pôr a culpa em outra pessoa|1
+Eva|Quis saber mais e perdeu o jardim|2
+Ioga|Filosofia indiana que virou aula na academia|1
+Debate|Nele, ninguém muda de ideia|1
+Sofá|Divã sem analista|1
+Divã|Sofá em que só um fala|1
+Meme|Dawkins criou, a internet espalhou|2
+Bolha|Nela, todos concordam com você|1
+Lei|Igual para todos, no papel|1
+Fim|Justifica os meios, dizem|1
+Sol|Nada de novo debaixo dele|2
+Amigo|Conhece-se no dia da mudança|1
+Sonho|Acaba quando toca o despertador|1
+Peixe|Melhor ensinar a pescar do que dar|1
+Pombo|Joga xadrez, derruba as peças e canta vitória|2
+Ringue|Rede social com cordas em volta|2
+Senso|O bom, segundo Descartes, todos acham ter|2
+Rumo|Sem ele, qualquer caminho serve|1
+Elogio|A loucura ganhou um de Erasmo|2
+Loteria|Imposto sobre a esperança|2
+Dilúvio|Depois dele, Noé plantou uma vinha|2
