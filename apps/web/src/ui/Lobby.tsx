@@ -1,4 +1,4 @@
-import { LEVELS, MAX_PLAYERS, PAGES, PAGES_MAX, SCENERIES, THEME_GROUPS, THEMES, tidyThemes, type PageKind, type ThemeId, type Level, type SceneryPick } from '@ladrilho/shared';
+import { hasGroup, LEVELS, MAX_PLAYERS, PAGES, PAGES_MAX, SCENERIES, THEME_GROUPS, THEMES, tidyThemes, toggleGroup, type PageKind, type ThemeId, type Level, type SceneryPick } from '@ladrilho/shared';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { send } from '../game/net.ts';
 import { sound } from '../game/sound.ts';
@@ -93,12 +93,16 @@ function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeI
       <legend>Temas</legend>
       <small>Outras palavras completam os cruzamentos. Com mais temas, a grade varia mais.</small>
       {option(THEMES[0], true)}
-      {THEME_GROUPS.map((g) => (
-        <div key={g.id} role="group" aria-label={g.name}>
-          <h3>{g.name}</h3>
-          <div>{THEMES.filter((t) => t.group === g.id).map((t) => option(t))}</div>
-        </div>
-      ))}
+      {THEME_GROUPS.map((g) => {
+        const all = hasGroup(themes, g.id);
+        return (
+          <div key={g.id} role="group" aria-label={g.name}>
+            <h3>{g.name}</h3>
+            <button type="button" onClick={() => change(toggleGroup(themes, g.id))} aria-label={`${all ? 'Desmarcar' : 'Marcar'} todos de ${g.name}`}>{all ? 'Desmarcar todos' : 'Marcar todos'}</button>
+            <div>{THEMES.filter((t) => t.group === g.id).map((t) => option(t))}</div>
+          </div>
+        );
+      })}
     </fieldset>
   );
 }
