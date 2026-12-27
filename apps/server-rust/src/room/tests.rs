@@ -1,4 +1,230 @@
+use std::sync::LazyLock;
+
+use serde_json::{Value, json};
+
 use super::*;
+use crate::words::{Ask, Bank, Clue, files};
+
+mod game;
+mod options;
+
+/// As palavras de verdade, lidas uma vez para todos os testes.
+static BANK: LazyLock<Bank> = LazyLock::new(|| {
+    let clue = |theme: &str, e: files::Entry| Clue {
+        answer: e.answer,
+        grid: e.grid,
+        clue: e.clue,
+        theme: theme.into(),
+        level: e.level,
+        word_at: None,
+        clue_at: None,
+    };
+    let files = files::read_words().unwrap().into_iter();
+    Bank::new(files.flat_map(|(theme, list)| list.into_iter().map(move |e| clue(&theme, e))).collect())
+});
+
+/// Uma mesa com relógio e sorteio na mão do teste, e tudo o que ela pediu para fora.
+struct Table {
+    room: Room,
+    now: u64,
+    rng: Rng,
+    /// O que cada pessoa recebeu, no JSON que vai para a rede.
+    log: Vec<(PlayerId, Value)>,
+    asked: Vec<Ask>,
+    finished: Vec<MatchRecord>,
+    opened: Vec<Used>,
+    rated: Vec<(PlayerId, Used, Vec<ThemeId>, String)>,
+}
+
+/// A resposta de uma palavra da rodada, inclusive das páginas fechadas.
+#[derive(Clone)]
+struct Answer {
+    id: usize,
+    page: usize,
+    clue: String,
+    grid: String,
+    cells: Vec<usize>,
+}
+
+impl Table {
+    fn empty() -> Self {
+        Table {
+            // Um código que nunca é resposta: MESA está no banco e passaria por solução vazada.
+            room: Room::new("XKQZ".into(), 1),
+            now: 0,
+            rng: Rng::new(1),
+            log: vec![],
+            asked: vec![],
+            finished: vec![],
+            opened: vec![],
+            rated: vec![],
+        }
+    }
+
+    fn add(&mut self, id: &str, name: &str, color: Option<usize>, avatar: Option<usize>) {
+        self.room.add(self.now, id, Some(name), color, avatar);
+        self.absorb();
+    }
+
+    fn set_online(&mut self, id: &str, online: bool) {
+        self.room.set_online(self.now, id, online);
+        self.absorb();
+    }
+
+    /// A mensagem passa pela mesma leitura das que vêm da rede.
+    #[track_caller]
+    fn handle(&mut self, who: &str, msg: Value) {
+        self.room.handle(self.now, who, serde_json::from_value(msg).unwrap());
+        self.absorb();
+    }
+
+    fn absorb(&mut self) {
+        for effect in self.room.take_effects() {
+            match effect {
+                Effect::Send { to, msg } => {
+                    let msg = serde_json::to_value(msg).unwrap();
+                    self.log.extend(to.into_iter().map(|id| (id, msg.clone())));
+                }
+                Effect::Deal { themes, pages, level } => self.asked.push(Ask { themes, pages, level, seen: vec![] }),
+                Effect::Shown(_) => {}
+                Effect::Finished(record) => self.finished.push(record),
+                Effect::Opened(word) => self.opened.push(word),
+                Effect::Rated { player, word, themes, rating } => self.rated.push((player, word, themes, rating)),
+            }
+        }
+    }
+
+    fn start(&mut self) {
+        self.room.start();
+        self.absorb();
+        self.deal();
+    }
+
+    /// Entrega a rodada que a mesa pediu.
+    #[track_caller]
+    fn deal(&mut self) {
+        assert!(self.room.dealing);
+        let round = BANK.round(self.asked.last().unwrap(), &mut self.rng).unwrap();
+        self.room.dealt(self.now, Some(round));
+        self.absorb();
+    }
+
+    /// Passa o tempo, acordando a mesa em cada hora marcada.
+    fn advance(&mut self, ms: u64) {
+        let until = self.now + ms;
+        while let Some(at) = self.room.deadline().filter(|at| *at <= until) {
+            self.now = at;
+            self.room.tick(at);
+            self.absorb();
+        }
+        self.now = until;
+    }
+
+    #[track_caller]
+    fn write(&mut self, who: &str, cells: &[usize], word: &str) {
+        for (cell, ch) in cells.iter().zip(word.chars()) {
+            self.handle(who, json!({ "t": "set", "cell": cell, "ch": ch }));
+        }
+    }
+
+    /// Preenche uma página inteira e espera a conferência automática.
+    fn finish_page(&mut self, page: usize) {
+        for w in self.solution().iter().filter(|w| w.page == page) {
+            self.write("ana", &w.cells, &w.grid);
+        }
+        self.advance(6000);
+    }
+
+    /// Os dois pedem: com duas pessoas, a maioria é unanimidade.
+    fn both(&mut self, msg: &Value) {
+        for who in ["ana", "bia"] {
+            self.handle(who, msg.clone());
+        }
+    }
+
+    fn check(&mut self) {
+        self.both(&json!({ "t": "check" }));
+    }
+
+    fn open(&mut self, word: usize) {
+        self.both(&json!({ "t": "open", "word": word }));
+    }
+
+    fn got(&self, to: &str, t: &str) -> Vec<&Value> {
+        self.log.iter().filter(|(id, msg)| id == to && msg["t"] == t).map(|(_, msg)| msg).collect()
+    }
+
+    #[track_caller]
+    fn last(&self, to: &str, t: &str) -> &Value {
+        self.got(to, t).last().unwrap()
+    }
+
+    fn player(&self, id: &str) -> Value {
+        serde_json::to_value(self.room.player(id).unwrap()).unwrap()
+    }
+
+    fn view(&self) -> Value {
+        serde_json::to_value(self.room.view()).unwrap()
+    }
+
+    fn game(&self) -> GameView {
+        self.room.view().game.unwrap()
+    }
+
+    fn cell(&self, i: usize) -> CellView {
+        self.game().cells.into_iter().find(|c| c.i == i).unwrap()
+    }
+
+    /// Tudo o que já saiu para a rede, e o que sairia para quem entrasse agora.
+    fn sent(&self) -> String {
+        serde_json::to_string(&self.log).unwrap() + &self.view().to_string()
+    }
+
+    fn solution(&self) -> Vec<Answer> {
+        let g = self.room.game.as_ref().unwrap();
+        let answer = |w: &Word| Answer {
+            id: w.view.id,
+            page: g.round.grids[w.view.on].page,
+            clue: w.view.clue.clone(),
+            grid: w.grid.clone(),
+            cells: g.cells_of(w.view.id),
+        };
+        g.round.words.iter().map(answer).collect()
+    }
+
+    fn longest(&self) -> Answer {
+        self.solution().into_iter().reduce(|a, b| if b.grid.len() > a.grid.len() { b } else { a }).unwrap()
+    }
+}
+
+/// Uma letra que não é esta.
+fn other_than(ch: &str) -> &'static str {
+    if ch == "X" { "Y" } else { "X" }
+}
+
+/// A palavra com a última letra trocada.
+fn misspelled(word: &str) -> String {
+    let (start, last) = word.split_at(word.len() - 1);
+    start.to_owned() + other_than(last)
+}
+
+/// Tem tudo o que se espera? Campo a mais não atrapalha; item a mais numa lista, sim.
+fn like(got: &Value, want: &Value) -> bool {
+    match (got, want) {
+        (Value::Object(got), Value::Object(want)) => {
+            want.iter().all(|(key, want)| got.get(key).is_some_and(|got| like(got, want)))
+        }
+        (Value::Array(got), Value::Array(want)) => {
+            got.len() == want.len() && got.iter().zip(want).all(|(got, want)| like(got, want))
+        }
+        _ => got == want,
+    }
+}
+
+#[track_caller]
+fn assert_like(got: &Value, want: &Value) {
+    assert!(like(got, want), "esperava {want:#} em {got:#}");
+}
 
 /// CASA e COR, cruzadas no C: a menor rodada em que dá para testar as regras. Outra palavra abre a segunda página.
 fn round(pages: usize) -> Round {
@@ -33,35 +259,6 @@ fn write(room: &mut Room, who: &str, cells: &[usize], text: &str) {
     }
 }
 
-fn sent(room: &mut Room) -> Vec<ServerMsg> {
-    room.take_effects()
-        .into_iter()
-        .filter_map(|e| if let Effect::Send { msg, .. } = e { Some(msg) } else { None })
-        .collect()
-}
-
-#[test]
-fn nao_repete_cor_nem_bicho_e_so_o_anfitriao_comeca() {
-    let mut room = Room::new("XKQZ".into(), 1);
-    room.add(0, "ana", Some("Ana"), Some(0), Some(5));
-    room.add(0, "bia", Some("Bia"), Some(0), Some(5));
-    assert_eq!((room.players[1].color, room.players[1].avatar), (1, 6));
-    room.take_effects();
-    room.handle(0, "bia", ClientMsg::Start);
-    assert!(room.take_effects().is_empty());
-    room.handle(0, "ana", ClientMsg::Start);
-    assert!(room.take_effects().iter().any(|e| matches!(e, Effect::Deal { .. })));
-}
-
-#[test]
-fn nenhuma_letra_e_avisada_antes_da_conferencia() {
-    let mut room = playing(1);
-    write(&mut room, "ana", &[0, 1, 2, 3], "CASO");
-    write(&mut room, "ana", &[0, 1, 2, 3], "CASA");
-    assert!(sent(&mut room).iter().all(|m| matches!(m, ServerMsg::Cell { .. })));
-    assert_eq!(room.players[0].score, 0);
-}
-
 #[test]
 fn a_solucao_nao_sai_antes_da_hora() {
     let mut room = playing(2);
@@ -72,28 +269,6 @@ fn a_solucao_nao_sai_antes_da_hora() {
     room.handle(0, "bia", ClientMsg::Check);
     let view = serde_json::to_string(&room.view()).unwrap();
     assert!(view.contains("Casa") && !view.contains("\"Cor\""));
-}
-
-#[test]
-fn confere_por_maioria_e_paga_a_assistencia() {
-    let mut room = playing(1);
-    write(&mut room, "bia", &[0], "C");
-    write(&mut room, "ana", &[1, 2, 3], "ASA");
-    room.handle(0, "ana", ClientMsg::Check);
-    assert_eq!(room.players[0].score, 0);
-    room.handle(0, "bia", ClientMsg::Check);
-    assert_eq!((room.players[0].score, room.players[0].words), (40, 1));
-    assert_eq!((room.players[1].score, room.players[1].assists), (5, 1));
-}
-
-#[test]
-fn no_empate_o_palpite_e_de_quem_comecou_mais_adiante() {
-    let mut room = playing(1);
-    write(&mut room, "bia", &[2, 3], "SA");
-    write(&mut room, "ana", &[0, 1], "CA");
-    room.handle(0, "ana", ClientMsg::Check);
-    room.handle(0, "bia", ClientMsg::Check);
-    assert_eq!((room.players[0].words, room.players[1].words), (0, 1));
 }
 
 #[test]
