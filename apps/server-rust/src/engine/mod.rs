@@ -1,0 +1,63 @@
+//! Motor de cruzadas diretas no padrão brasileiro: um retângulo inteiro, em que toda casa é letra ou dica.
+//! Não conhece servidor, tela nem banco de dados.
+mod heap;
+mod lexicon;
+mod search;
+
+use search::Search;
+
+/// Uma palavra que pode entrar na grade. Só empresta as letras: o banco continua dono delas.
+#[derive(Clone, Copy)]
+pub struct Candidate<'a> {
+    /// Como aparece na grade: só A–Z.
+    pub grid: &'a [u8],
+    /// Quanto combina com o pedido, além do tema: entra na nota da grade.
+    pub fit: f64,
+    /// É do tema pedido? As outras só fecham a grade.
+    pub main: bool,
+}
+
+pub struct Placement {
+    /// Posição na lista de candidatas.
+    pub word: usize,
+    pub down: bool,
+    pub row: usize,
+    pub col: usize,
+    pub len: usize,
+}
+
+/// Grades parciais mantidas em paralelo: mais largura, grade melhor e mais lenta.
+const BEAM: f64 = 700.0;
+/// Uma tentativa fecha em cerca de dois terços das vezes; cada nova tentativa é um pouco mais larga.
+const TRIES: i32 = 14;
+
+/// Monta uma grade, ou nada se nenhuma tentativa fechou.
+pub fn generate(words: &[Candidate], w: usize, h: usize, rng: &mut Rng) -> Option<Vec<Placement>> {
+    (0..TRIES).find_map(|k| {
+        let size = (BEAM * 1.12_f64.powi(k)).round() as usize;
+        Search::new(words, w, h, size, rng).run()
+    })
+}
+
+/// Sorteio com semente (mulberry32), o mesmo dos testes do servidor em TypeScript: a mesma semente dá a mesma grade nos dois.
+pub struct Rng(u32);
+
+impl Rng {
+    pub fn new(seed: u32) -> Self {
+        Rng(seed)
+    }
+
+    /// Um número de 0 a 1, sem chegar a 1.
+    pub fn float(&mut self) -> f64 {
+        self.0 = self.0.wrapping_add(0x6d2b_79f5);
+        let s = self.0;
+        let mut t = (s ^ (s >> 15)).wrapping_mul(1 | s);
+        t = t.wrapping_add((t ^ (t >> 7)).wrapping_mul(61 | t)) ^ t;
+        f64::from(t ^ (t >> 14)) / 4_294_967_296.0
+    }
+
+    /// Um número de 0 a `sides - 1`.
+    pub fn dice(&mut self, sides: usize) -> usize {
+        (self.float() * sides as f64) as usize
+    }
+}

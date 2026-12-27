@@ -1,0 +1,120 @@
+//! Palavras: carga dos arquivos, sorteio, histórico e ranking.
+mod bank;
+pub mod files;
+mod generator;
+
+use std::pin::Pin;
+use std::sync::{Arc, PoisonError, RwLock};
+use std::time::Duration;
+
+pub use bank::{Ask, Bank, Clue, Seen};
+use generator::Generator;
+
+use crate::contract::{PageKind, RankRow, ThemeId};
+use crate::db::{Db, Error};
+use crate::room::{MatchRecord, Round, Used};
+
+/// De quanto em quanto tempo o banco é relido, para valer o que alguém editou à mão no Postgres.
+const RELOAD: Duration = Duration::from_mins(5);
+
+pub struct Words {
+    db: Db,
+    /// Quem está sorteando segura a sua cópia do ponteiro: trocar o banco não espera por ninguém.
+    bank: RwLock<Arc<Bank>>,
+    generator: Generator,
+}
+
+impl Words {
+    pub async fn load(db: Db) -> Result<Arc<Self>, Error> {
+        for (theme, list) in files::read_words()? {
+            db.seed(&theme, &list).await?;
+        }
+        let clues = db.clues().await?;
+        println!("{} palavras ativas", clues.len());
+        let words = Self::new(db, clues);
+        tokio::spawn(Self::keep_fresh(words.clone()));
+        Ok(words)
+    }
+
+    pub fn new(db: Db, clues: Vec<Clue>) -> Arc<Self> {
+        Arc::new(Words { db, bank: RwLock::new(Arc::new(Bank::new(clues))), generator: Generator::start() })
+    }
+
+    async fn keep_fresh(words: Arc<Self>) {
+        loop {
+            tokio::time::sleep(RELOAD).await;
+            match words.db.clues().await {
+                Ok(clues) => *words.bank.write().unwrap_or_else(PoisonError::into_inner) = Arc::new(Bank::new(clues)),
+                Err(err) => eprintln!("Falha ao reler as palavras: {err}"),
+            }
+        }
+    }
+
+    pub async fn ranking(&self, theme: Option<ThemeId>) -> Result<Vec<RankRow>, Error> {
+        self.db.ranking(theme).await
+    }
+
+    async fn draw(
+        self: Arc<Self>,
+        themes: Vec<ThemeId>,
+        pages: Vec<PageKind>,
+        level: u8,
+        people: Vec<String>,
+    ) -> Option<Round> {
+        let seen = match self.db.seen(&people).await {
+            Ok(seen) => seen,
+            Err(err) => {
+                eprintln!("Falha ao ler o que a mesa já viu: {err}");
+                return None;
+            }
+        };
+        let bank = self.bank.read().unwrap_or_else(PoisonError::into_inner).clone();
+        self.generator.round(bank, Ask { themes, pages, level, seen }).await
+    }
+}
+
+/// O que as mesas pedem às palavras. É o ponto de troca que no Nest era o provider: nos testes entra outro no lugar.
+pub trait Library: Send + Sync {
+    /// Sorteia e monta uma rodada para estas pessoas, na fila do gerador.
+    fn round(self: Arc<Self>, themes: Vec<ThemeId>, pages: Vec<PageKind>, level: u8, people: Vec<String>) -> Drawing;
+    /// Marca o que estas pessoas viram.
+    fn touch(&self, used: Vec<Used>, people: Vec<String>);
+    fn rate(&self, person: String, word: Used, themes: Vec<ThemeId>, rating: String);
+    fn opened(&self, word: Used);
+    fn record(&self, record: MatchRecord);
+}
+
+pub type Drawing = Pin<Box<dyn Future<Output = Option<Round>> + Send>>;
+
+/// Histórico é secundário: ninguém espera por ele, e uma falha aqui não pode derrubar a partida.
+impl Library for Words {
+    fn round(self: Arc<Self>, themes: Vec<ThemeId>, pages: Vec<PageKind>, level: u8, people: Vec<String>) -> Drawing {
+        Box::pin(self.draw(themes, pages, level, people))
+    }
+
+    fn touch(&self, used: Vec<Used>, people: Vec<String>) {
+        let db = self.db.clone();
+        tokio::spawn(async move { quietly(db.touch(&used, &people).await) });
+    }
+
+    fn rate(&self, person: String, word: Used, themes: Vec<ThemeId>, rating: String) {
+        let db = self.db.clone();
+        tokio::spawn(async move { quietly(db.rate(&person, &word, &themes, &rating).await) });
+    }
+
+    fn opened(&self, word: Used) {
+        let db = self.db.clone();
+        tokio::spawn(async move { quietly(db.opened(&word).await) });
+    }
+
+    fn record(&self, record: MatchRecord) {
+        let db = self.db.clone();
+        tokio::spawn(async move { quietly(db.record(&record).await) });
+    }
+}
+
+fn quietly(done: Result<(), Error>) {
+    if let Err(err) = done {
+        eprintln!("Falha ao gravar o histórico: {err}");
+    }
+}
