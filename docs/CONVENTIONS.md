@@ -13,6 +13,14 @@ A cada commit, o Husky chama o lint-staged, que formata só os arquivos daquele 
 perde: ou o arquivo tem erro de sintaxe, ou só parte dele foi escolhida e a formatação esbarra no resto. Nesse caso, rode
 `pnpm format` e escolha de novo.
 
+## Linter
+
+`pnpm lint` roda o Oxlint em tudo, e o CI reprova qualquer achado. Ele pega o que os tipos não pegam: promessa esquecida,
+hook do React fora do lugar ou com dependência faltando, e os mesmos code smells do quality gate, que ali só olha o que o
+PR mudou. As regras, e o motivo de cada uma desligada, estão em `oxlint.config.ts`.
+
+Achado se conserta no código. Se a regra não serve para o projeto, desligue-a lá, com o motivo, e não linha a linha.
+
 ## Idioma
 
 | O quê | Idioma |

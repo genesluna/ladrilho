@@ -246,7 +246,7 @@ export function Boards() {
   const clock = useRef(0);
 
   useEffect(() => {
-    const { game } = get();
+    const { game, code } = get();
     const first = clock.current === 0;
     const specs = game ? gameBoards(game) : [code ? codeBoard(code) : HOME];
     const places = game ? arrange(game.puzzle.grids) : [{ x: 0, z: 0 }];

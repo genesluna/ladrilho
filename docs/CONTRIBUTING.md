@@ -38,10 +38,11 @@ mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/ser
 
 1. Crie um branch a partir da `dev`, com um nome curto: `cenario-sorteado`. No fork, parta da `upstream/dev`.
 2. Faça a mudança com os testes dela. Mudou o comportamento, uma tabela ou uma convenção? Atualize o documento junto.
-3. Formate o código e rode os tipos e os testes:
+3. Formate o código e rode o linter, os tipos e os testes:
 
    ```sh
    pnpm format
+   pnpm lint
    pnpm check
    pnpm test
    ```
@@ -97,7 +98,7 @@ Para entrar, ele precisa de uma aprovação e destas verificações:
 
 | Verificação | O que confere |
 | --- | --- |
-| `testes` | formatação, tipos, testes e se as dicas novas repetem a ideia de outra |
+| `testes` | formatação, linter, tipos, testes e se as dicas novas repetem a ideia de outra |
 | `titulo` | se o título segue o formato |
 | `gate / quality-gate` | code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
 

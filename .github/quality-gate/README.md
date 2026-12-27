@@ -48,5 +48,6 @@ Para desligar o bloqueio sem commit, crie a variável de repositório `QUALITY_G
 ## Ajustes
 
 Limites, pastas e exclusões ficam em `quality-gate.properties`. Fora dele, só a sensibilidade da duplicação
-(`.jscpd.json`), as regras do linter (`sonar-lint/eslint.config.mjs`) e as versões das ferramentas (`jscpd.version`, o topo
-do `scripts/qg.sh` e o `sonar-lint/package.json`). Os `*.test.mjs` testam o próprio gate: `pnpm test:qg`.
+(`.jscpd.json`), as regras do linter (`sonar-lint/rules.mjs`, que o `pnpm lint` também usa) e as versões das ferramentas
+(`jscpd.version`, o topo do `scripts/qg.sh` e o `sonar-lint/package.json`). Os `*.test.mjs` testam o próprio
+gate: `pnpm test:qg`.
