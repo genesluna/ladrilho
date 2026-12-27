@@ -1089,3 +1089,105 @@ Ebola|Exige médico vestido de astronauta|2
 Jung|Rompeu com Freud e sonhou o resto|2
 Códon|UAG manda parar a proteína|3
 Solar|Painel, sistema ou protetor|1
+Mãe|Dolly teve três|3
+Mãe|Passa o daltonismo ao filho sem ter|3
+Mãe|Dá o primeiro anticorpo de graça|2
+Rio|Cava o cânion sem pressa|2
+Rio|Voador, leva chuva da Amazônia|3
+Pó|Na Lua, guarda a pegada de Armstrong|2
+Pó|De giz, nevava no professor|1
+Céu|Na Lua, é preto até de dia|2
+Céu|O planetário guarda um debaixo do teto|2
+Rato|Percorre o labirinto pela ciência|1
+Rato|Skinner o ensinou a apertar alavanca|2
+Sapo|Vivo, já serviu de teste de gravidez|3
+Sapo|Troca guelra por pulmão quando cresce|2
+Mosca|Das frutas, estrela da genética|2
+Mosca|Primeira a chegar à cena do crime|2
+Água|Ferve antes dos cem graus em La Paz|2
+Água|Boia em si mesma quando congela|2
+Cola|Branca, sai do dedo feito pele|1
+Cola|Fraca demais, virou o Post-it|2
+Salto|Quântico, é minúsculo, apesar da fama|3
+Salto|Gigantesco para a humanidade, disse Armstrong|1
+Ponte|De safena, contorna o entupimento|2
+Ponte|Em Tacoma, dançou com o vento até cair|3
+Pé|De atleta, dá micose até em quem não corre|2
+Pé|Mede a altura do avião no céu|2
+Dedo|O (?) mínimo acha a quina no escuro|1
+Dedo|Vai ao oxímetro no hospital|1
+Braço|De Órion, endereço do Sol na galáxia|3
+Braço|Oferecido à vacina de olho fechado|1
+Perna|Chuta sozinha quando o martelinho bate|1
+Perna|Formiga quando fica muito tempo cruzada|1
+Corpo|Mergulhado, perde peso, viu Arquimedes|2
+Corpo|Estranho, sai com pinça no pronto-socorro|1
+Fogo|O potássio deixa violeta|3
+Fogo|Primeira química da cozinha|2
+Vento|Ar com pressa|1
+Vento|Gira a turbina e não manda conta|1
+Areia|Derretida, vira janela|1
+Areia|Movediça, não engole ninguém inteiro|2
+Sexo|No ovo do jacaré, o calor decide|3
+Sexo|Peixe-palhaço troca de (?) quando precisa|3
+Papel|De tornassol, cora no ácido|2
+Papel|De filtro, segura o pó e solta o café|1
+Menos|Dois deles multiplicados dão mais|1
+Menos|Vem antes do número no freezer|1
+Mais|Polo da pilha com biquinho|1
+Mais|Tombado, vira vezes|2
+Hora|Tem 3.600 segundos, na fila parece mais|1
+Hora|O Sol dá, a sombra do ponteiro mostra|2
+Ilha|De calor, é a cidade no meio do mato|2
+Ilha|De Langerhans, faz insulina no pâncreas|3
+Norte|Magnético, muda de lugar todo ano|2
+Norte|Polo com urso e sem pinguim|1
+Pombo|Skinner treinou um para guiar míssil|3
+Pombo|Sujou a antena que ouviu o Big Bang|3
+Vidro|Deixa a luz entrar e o vento não|1
+Vidro|Raio que cai na praia às vezes faz um|3
+Pedra|No rim, sai chorando|1
+Pedra|Pomes, boia na água|2
+Trem|Flutua sobre ímãs em Xangai|2
+Trem|Apito dele muda de tom quando passa|2
+Trem|Einstein pôs raio nas duas pontas de um|3
+Bola|Esfera, na hora do recreio|1
+Bola|De cristal, previsão sem método|2
+Sabão|Faz a água e a gordura se darem bem|1
+Sabão|Estoura a capa do vírus|2
+Balde|Girado depressa, não derrama|2
+Balde|Newton girou um e viu a água subir|3
+Calo|Na corda vocal, deixa o professor rouco|2
+Calo|Dedo do violonista ganha um|1
+Riso|Cócega arranca, mas não a própria|2
+Riso|Mexe com o diafragma e a vizinhança|2
+Asa|Do morcego, é mão esticada|2
+Asa|Do beija-flor, bate mais que o olho vê|2
+Limão|Vira tinta invisível de espião|2
+Limão|Derruba o pH da salada|2
+Azul|O mar parece, o copo d'água não|2
+Azul|Olho dessa cor não tem pigmento dela|3
+Fim|Do dinossauro, veio do céu|2
+Fim|Pi não tem|1
+Banco|De genes, congela o futuro|3
+Banco|De leite, salva prematuro|2
+Prego|Vira ímã com pilha e fio de cobre|2
+Prego|Enferruja no copo da feira de ciências|1
+Pena|Na Lua, caiu junto com o martelo|3
+Pena|Archaeopteryx deixou a sua na pedra|3
+Luva|De látex, vira balão na mão do dentista|1
+Luva|Descartável, sai do avesso|1
+Avô|Matá-lo, no passado, dá paradoxo|2
+Avô|Darwin tinha um que já falava em evolução|3
+Sala|Limpa, fabrica chip sem poeira|3
+Sala|De parto: entram dois, saem três|1
+Rosto|Marte parecia ter um, era só sombra|3
+Rosto|O cérebro vê um até na tomada|2
+Bula|Nunca volta à caixa dobrada igual|1
+Bula|Médico receita, ela assusta|1
+Maré|O pescador consulta antes de sair|1
+Maré|Vermelha, é alga, não sangue|2
+Teste|Duplo-cego: nem o médico sabe|3
+Teste|De gravidez, duas listras mudam a vida|1
+Peixe|Celacanto, que todos davam por extinto|3
+Peixe|Bexiga natatória é o elevador dele|3
