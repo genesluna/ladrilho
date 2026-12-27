@@ -1,14 +1,6 @@
-import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { bank, dealOf } from '../src/bank.ts';
 import { clueSpot, generate, generateSoftly, sketch, type Entry, type Layout } from '../src/index.ts';
-
-const dir = new URL('../../../apps/server/words/', import.meta.url);
-const all: Entry[] = readdirSync(dir).filter((f) => f.endsWith('.txt')).flatMap((f) =>
-  readFileSync(new URL(f, dir), 'utf8').split(/\r?\n/).filter((l) => l.includes('|') && !l.startsWith('#')).map((l) => {
-    const [answer, clue] = l.split('|');
-    return { answer, clue, theme: f.replace('.txt', ''), grid: answer.normalize('NFD').replace(/[^A-Za-z]/g, '').toUpperCase() };
-  }),
-);
 
 function seeded(seed: number) {
   return () => {
@@ -67,11 +59,7 @@ function audit(g: Layout) {
   expect(seen.size, 'grade em pedaços').toBe(g.words.length);
 }
 
-const themes = ['mistura', ...new Set(all.map((e) => e.theme).filter((t) => t !== 'curtas'))];
-const pick = (theme: string) => {
-  const main = all.filter((e) => (theme === 'mistura' ? e.theme !== 'curtas' : e.theme === theme));
-  return { main, filler: all.filter((e) => !main.includes(e)) };
-};
+const themes = ['mistura', ...new Set(bank.map((e) => e.theme).filter((t) => t !== 'curtas'))];
 const own = (g: Layout, theme: string) => g.words.filter((p) => p.entry.theme === theme).length / g.words.length;
 
 describe('motor de diretas', () => {
@@ -79,7 +67,7 @@ describe('motor de diretas', () => {
     for (const [w, h] of [[11, 15], [11, 7]])
       it(`${theme} ${w}x${h}: retângulo cheio, válido e conectado`, () => {
         for (let seed = 1; seed <= 2; seed++) {
-          const g = generate(pick(theme), { w, h }, seeded(seed));
+          const g = generate(dealOf(theme), { w, h }, seeded(seed));
           expect([g.w, g.h]).toEqual([w, h]);
           audit(g);
           if (theme !== 'mistura') expect(own(g, theme), 'poucas palavras do tema').toBeGreaterThan(0.25);
@@ -93,11 +81,11 @@ describe('motor de diretas', () => {
   });
 
   it('aceita outros formatos', () => {
-    for (const [w, h] of [[7, 7], [8, 6], [13, 9], [9, 13]]) audit(generate(pick('mistura'), { w, h }, seeded(3)));
+    for (const [w, h] of [[7, 7], [8, 6], [13, 9], [9, 13]]) audit(generate(dealOf('mistura'), { w, h }, seeded(3)));
   }, 30_000); // confere a validade, não a pressa: cada mudança no banco troca o sorteio, e alguns demoram
 
   it('é determinístico para a mesma semente, e a versão que cede a vez dá o mesmo resultado', async () => {
-    const deal = pick('qa');
+    const deal = dealOf('qa');
     const one = sketch(generate(deal, { w: 11, h: 7 }, seeded(42)));
     expect(sketch(generate(deal, { w: 11, h: 7 }, seeded(42)))).toEqual(one);
     expect(sketch(await generateSoftly(deal, { w: 11, h: 7 }, seeded(42)))).toEqual(one);
@@ -105,12 +93,12 @@ describe('motor de diretas', () => {
 
   it('usa as palavras de duas letras só onde a grade não fecha sem elas', () => {
     // Já foram até 17 numa grade em pé: voltavam em toda partida, cada vez com outra dica.
-    const tiny = [1, 2, 3, 4].map((seed) => generate(pick('mistura'), { w: 11, h: 15 }, seeded(seed)).words.filter((p) => p.entry.grid.length === 2).length);
+    const tiny = [1, 2, 3, 4].map((seed) => generate(dealOf('mistura'), { w: 11, h: 15 }, seeded(seed)).words.filter((p) => p.entry.grid.length === 2).length);
     expect(tiny.reduce((a, b) => a + b) / tiny.length).toBeLessThanOrEqual(6);
   });
 
   it('palavra em baixa cede o lugar às outras', () => {
-    const deal = pick('mistura');
+    const deal = dealOf('mistura');
     const first = generate(deal, { w: 11, h: 15 }, seeded(5));
     const out = new Set(first.words.map((p) => p.entry.grid));
     const low = (list: Entry[]) => list.map((e) => (out.has(e.grid) ? { ...e, fit: -40 } : e));
