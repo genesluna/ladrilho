@@ -73,6 +73,9 @@ job "ladrilho" {
         tags = [
           "traefik.enable=true",
           "traefik.http.routers.ladrilho.rule=Host(`ladrilho.genesluna.dev`)",
+          # Só texto: fontes e imagens já são comprimidas, e recomprimir gastaria processador à toa.
+          "traefik.http.routers.ladrilho.middlewares=ladrilho-comprime",
+          "traefik.http.middlewares.ladrilho-comprime.compress.includedcontenttypes=text/html,text/css,text/javascript,application/json,image/svg+xml",
         ]
         # Sem "traefik.enable", a versão em prova não recebe visitas. Com "=false", o Traefik esconderia as duas.
         canary_tags = ["em-prova"]
