@@ -1507,3 +1507,76 @@ Katniss|Arqueira dos Jogos Vorazes|2
 Jabuti|Prêmio literário de casco|1
 Nobel|Tolstói nunca ganhou, Dylan sim|1
 Herói|Aquiles, Ulisses ou Batman|1
+Amado|Inventou Quincas, Pedro Bala e Dona Flor|1
+Swann|Sofre por Odette|3
+Snape|"Sempre", respondeu a Dumbledore|2
+Mogli|Shere Khan quer comê-lo|1
+Jacó|Trabalhou sete anos por Raquel|2
+Athos|Amou Milady antes dos outros|3
+Dante|Amou Beatriz de longe|1
+Eliot|Abril é o mais cruel dos meses, para ele|2
+Ítaca|Penélope tece lá|1
+Alice|Tomou chá com o Chapeleiro|1
+Verne|Pôs Nemo no fundo do mar|1
+Lewis|Amigo de Tolkien que criou o guarda-roupa|2
+Lupin|Gentil-homem que deixa cartão ao roubar|2
+Harry|Cicatriz de raio na testa|1
+Smaug|Bilbo rouba uma taça dele|2
+Édipo|Casou sem saber com a mãe|1
+Kafka|Pediu a Max Brod que queimasse tudo|2
+Oskar|Quebra vidro com o grito em Danzig|3
+Lenço|Bordado de morangos que Iago fez roubar|3
+Graal|Percival viu e não perguntou|3
+Hyde|Jekyll some e ele aparece|1
+Twain|Pseudônimo tirado do rio Mississippi|3
+Wonka|Cinco bilhetes dourados levam a ele|1
+Ícaro|O pai mandou voar pela altura do meio|1
+Frost|Muro bom faz bom vizinho, em seu poema|3
+Nobel|Sartre recusou|1
+Romeu|Escalou a sacada dos Capuleto|1
+Chicó|Teve um cavalo bento, garante|2
+Swift|Propôs comer crianças, com ironia|2
+Jasão|Levou o velocino e largou Medeia|2
+Teseu|Abandonou Ariadne em Naxos|2
+Lorca|Fuzilado em Granada em 1936|2
+Palha|Material da casa do porquinho apressado|1
+Gimli|Amigo improvável de Legolas|2
+Wells|Marcianos invadiram o rádio por causa dele|2
+Huck|Desce o Mississippi de jangada com Jim|2
+Benta|Conta histórias no Sítio|1
+Byron|Morreu na Grécia, por ela|2
+Zelda|Escreveu "Esta Valsa É Minha"|3
+Pippi|Levanta o cavalo com um braço|2
+Midas|Transformou o jantar em metal|1
+Satã|No poema, prefere reinar no inferno a servir|3
+Troia|Schliemann a achou com Homero na mão|2
+Pound|Poeta preso numa jaula em Pisa|3
+Index|Galileu e Flaubert foram parar nele|3
+Frodo|Sam o carrega montanha acima|1
+Wendy|Darling que virou mãe dos meninos perdidos|2
+Plath|Esther Greenwood é seu duplo|3
+Gógol|Vendia almas mortas|2
+Tebas|Antígona enterra o irmão às portas dela|2
+Crime|Raskólnikov comete o dele com machado|1
+Hilda|Furacão de Roberto Drummond|2
+Esopo|Pôs lebre e tartaruga para correr|1
+Fênix|Mora no escritório de Dumbledore|1
+Runa|Escrita no mapa do anão Thorin|3
+Páris|Deu a maçã à mais bela|2
+Heidi|Neta do velho da montanha|1
+Wilde|Preso em Reading por amar|2
+Rubem|Mandrake, advogado, é criação dele|2
+Defoe|Deixou Crusoé 28 anos na ilha|2
+Doyle|Médico que inventou um detetive|1
+King|Palhaço no bueiro é ideia dele|1
+Atena|Fez de Aracne uma aranha|2
+Luísa|Juliana lhe roubou as cartas|3
+Pamuk|Abriu um museu para seu romance|3
+Piñon|Primeira mulher a presidir a Academia|2
+Brás|Tentou inventar um emplasto|1
+Tanka|Trinta e uma sílabas japonesas|3
+Bilac|Achava a língua "última flor do Lácio"|1
+Górki|Máximo, amigo de Tolstói e de Lênin|3
+Grass|Descascou a cebola da memória|3
+Primo|Levi, o químico de Auschwitz|2
+Dupin|Investigou um orangotango|3

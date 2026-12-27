@@ -1283,3 +1283,101 @@ Dalek|Inimigo de Doctor Who que extermina|3
 Sitcom|Comédia de sofá e risadas gravadas|2
 Piloto|Primeiro episódio de uma série|1
 Vilão|Explica o plano antes de executar|1
+Spock|"Vida longa e próspera"|1
+Didi|"Ô psit!"|1
+Jaime|Empurrou Bran da torre|2
+Jack|Cabia na porta com Rose, sim|1
+Wall-E|Cuida de uma plantinha e ama EVA|1
+Sith|Regra de dois: mestre e aprendiz|3
+Emmy|Estatueta que "Succession" colecionou|2
+Arya|Matou o Rei da Noite|2
+Smith|Will do tapa|1
+Dino|Derruba Fred na porta de casa|2
+Regan|Vomita verde no padre|2
+Haku|Esqueceu que era um rio|3
+Dark|Winden, caverna e 33 anos|3
+Oscar|Demora quatro horas e erra o envelope|1
+Mogli|Baguera cuida dele|1
+Varda|Fotografou batatas em forma de coração|3
+Vito|Laranja na boca, morreu no quintal|3
+Fredo|"I know it was you"|3
+Bart|"Ay, caramba!"|1
+Kylo|Sabre vermelho em cruz|3
+Tufão|Jogador de coração mole em "Avenida Brasil"|2
+Buzz|Patrulheiro do Comando Estelar|1
+Noiva|Beatrix Kiddo, até revelarem o nome|2
+Duff|Faz par com a rosquinha no sofá de Springfield|1
+Vilão|Acaricia o gato na poltrona giratória|1
+Laura|Dern que fugiu de dinossauro|2
+Rambo|Costura o próprio braço|1
+Fiona|Canta e o passarinho explode|1
+Kong|Escala o Empire State|1
+Kirk|"Espaço, a fronteira final"|2
+Goose|Morre na ejeção em "Top Gun"|2
+Pixar|Faz adulto chorar em desenho|1
+Moana|O oceano a chamou|1
+Craig|Saiu do mar de sunga azul em "Cassino Royale"|2
+Leila|Grávida de biquíni em 1971|2
+Joey|"How you doin'?"|1
+Howl|Bruxo vaidoso de Miyazaki|3
+Vega|Dança twist descalço com Mia|3
+Zorro|Máscara, capa e o Sargento Garcia|1
+Látex|Máscara do Ethan Hunt|3
+Mushu|Eddie Murphy com escamas|3
+Mulan|Corta o cabelo com a espada|1
+Máfia|Cannoli, cavalo e proposta irrecusável|1
+Ellie|Casou com Carl e sonhou com a cachoeira|2
+Bambi|Escorrega no gelo com Tambor|1
+Trash|Sharknado e tomates assassinos|2
+Fargo|Policial grávida e triturador de madeira|2
+Leone|Close nos olhos, assobio e duelo|2
+Hebe|"Que gracinha!"|1
+Woody|"Tem uma cobra na minha bota!"|1
+Penny|Knock, knock, knock, (?)|1
+Kiki|Gato Jiji vai na garupa dela|3
+Simba|Erguido na pedra ao nascer do sol|1
+Mamãe|"(?) Faz Cem Anos", de Saura|3
+Clube|Dos Cinco, de castigo no sábado|2
+Kane|Sussurrou "Rosebud"|2
+Totó|Descobriu quem estava atrás da cortina|2
+Odete|Vilã que odiava o Brasil da primeira classe|1
+Balu|Dança com Mogli e coça as costas na palmeira|2
+Clint|Poncho, charuto e olhar apertado|1
+Rocky|"Adrian!"|1
+Texto|Improviso foge dele|2
+Jedi|O retorno dele fechou a trilogia|1
+House|Vicodin, bengala e sarcasmo|1
+Jason|Máscara de hóquei|1
+Homer|"D'oh!"|1
+Maui|Puxou ilhas do mar com um anzol mágico|2
+Jones|Chapéu e chicote|1
+Dedé|Escada de Didi|1
+Sven|Divide a cenoura com o dono|2
+Gilda|Rita Hayworth tira a luva|2
+Lucas|Vendeu Star Wars para a Disney|1
+Sting|Cantor de tanga em "Duna"|3
+Velma|Suéter laranja da Mistério S/A|1
+Garbo|"I want to be alone"|3
+Tyler|Não existe, e o narrador custa a saber|2
+Bond|Sean, Roger, Pierce ou Daniel|1
+Piggy|Karatê, luvas e "moi"|2
+Kenny|"Mataram o (?)! Desgraçados!"|1
+Plano|Sequência que não corta|2
+Hank|Careca que colecionava minerais|3
+Café|Holly toma o dela olhando a vitrine da Tiffany|3
+Joel|Metade dos Coen|2
+Lista|A noiva risca nomes nela|2
+Jesse|"Yeah, science!"|2
+Curta|"Ilha das Flores" é um|2
+Boom|Aparece no quadro e estraga o take|3
+Brian|"Olhe o lado bom da vida", crucificado|2
+Quico|"Cale-se, cale-se, você me deixa louco!"|1
+Bruce|Morreu e só o menino via|2
+Grant|Foge do avião no milharal|2
+Shrek|Pântano, burro e casamento|1
+Keanu|Tomou a pílula vermelha|1
+Pumba|Hakuna Matata, com cheiro|1
+Dory|"Continue a nadar"|1
+Coque|Princesa Leia usa dois|1
+He-Man|"Pelos poderes de Grayskull!"|1
+Nolan|Bomba, Batman e sonho dentro de sonho|1
