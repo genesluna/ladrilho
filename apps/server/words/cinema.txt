@@ -86,7 +86,7 @@ Cliffhanger|Deixa o herói pendurado até a semana que vem|2
 Reviravolta|Especialidade de Shyamalan|1
 Créditos|Passam rápido enquanto a sala esvazia|1
 Letreiro|Hollywood tem um no morro|1
-Título|No Brasil, costuma ganhar subtítulo|1
+Título|No Brasil, vira outro e às vezes conta o fim|2
 Cartaz|Filme em (?) ainda está passando|1
 Pôster|Cartaz que vira quadro no quarto do fã|1
 Locação|Set que não foi construído|2
@@ -161,7 +161,7 @@ Hollywood|Bairro com letreiro no morro|1
 Bollywood|Mumbai, com canto e dança|1
 Paramount|Estúdio da montanha estrelada|2
 Leão|Ruge antes dos filmes da Metro|1
-Metro|Estúdio do leão, ou cem centímetros|1
+Metro|Estúdio do leão, ou trem da cidade|1
 Fox|Estúdio de holofotes e fanfarra|2
 Warner|Estúdio do Pernalonga e de Harry Potter|1
 Disney|Dono do rato e, hoje, de meio cinema|1

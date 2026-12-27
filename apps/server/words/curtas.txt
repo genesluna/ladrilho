@@ -6562,7 +6562,7 @@ Diet|Corta um nutriente; o light só diminui|1
 Gate|Portão de embarque, em inglês|1
 Gate|Sufixo de escândalo desde Nixon|2
 Step|Aula de academia de sobe e desce|2
-Step|Estepe, na boca do borracheiro|2
+Step|Pneu reserva, na boca do borracheiro|2
 Tape|Mix(?), seleção gravada para alguém|2
 Tape|Demo (?), gravação de banda iniciante|2
 Rave|Festa eletrônica que vara a noite|1

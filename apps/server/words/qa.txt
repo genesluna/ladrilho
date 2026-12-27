@@ -1112,3 +1112,45 @@ Dar|(?) errado é a vocação do protótipo|2
 Pai|O DNA diz quem é|1
 Pele|O teste de alergia começa nela|1
 Será|(?) que era só cache?|2
+Bar|QA entra em um e pede menos uma cerveja|2
+Sei|Já (?): na sua máquina funciona|2
+Sol|Reprova a tinta barata em um verão|2
+Fio|Vermelho ou azul? O errado explode a bomba|1
+Dor|De 0 a 10, o médico pede a nota dela|1
+DNA|Prova que inocenta anos depois (sigla)|1
+Chuva|Testa o telhado de graça|1
+Ovo|Se boiar no copo d'água, jogue fora|1
+Bolo|Palito limpo, passou no teste|1
+Vinho|Às cegas, o barato às vezes ganha|2
+Vidro|Parece porta aberta, até o teste do nariz|1
+Ponte|Caminhões parados em cima são o teste dela|2
+Carro|Bate de propósito, com boneco dentro|2
+Avião|Jogam frango no motor dele para testar|2
+Blefe|Passa se ninguém pagar para ver|2
+Data|31/02 é a preferida do testador|2
+Nome|Com apóstrofo, derruba o cadastro|2
+Tapa|Consertava televisão antiga|1
+Água|À prova d'(?), até o relógio parar|1
+Pneu|O mecânico mede o sulco; o dono, só chuta|1
+Faca|Tomate maduro é o teste dela|1
+Ímã|Se grudar, não é ouro|2
+Café|O provador suga, faz barulho e cospe|2
+Só|O bug aparece (?) quando o cliente olha|1
+Eu|Quem quebrou? Nunca fui (?)|1
+Cabo|Solto, explica metade dos chamados|1
+Lenda|Urbana, ninguém consegue reproduzir|2
+Limbo|Onde vai parar o bug sem prioridade|2
+Marte|Sonda se perdeu lá por confundir unidades|2
+Poço|A pedra jogada mede a fundura dele|2
+Rabo|Fica de fora quando o gato se esconde mal|1
+Telha|Quebrada, só avisa quando chove|1
+Banho|O dedinho testa antes|1
+Sapato|Dá uma volta na loja antes da compra|1
+Melancia|Toc-toc na casca diz se está boa|1
+Autor|O último a ver o próprio erro|2
+Leitor|Acha a vírgula que o revisor perdeu|2
+Olfato|Detector de leite azedo|1
+Dupla|Quatro olhos diante do mesmo código|2
+Bolha|No meio do nível, diz que está reto|2
+Tomate|Aperta-se na feira, para desgosto do feirante|1
+Pipoca|Os piruás são o que falhou|2
