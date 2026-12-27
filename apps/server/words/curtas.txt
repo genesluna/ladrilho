@@ -6975,3 +6975,52 @@ SQN|Endereço de Brasília, na Asa Norte (sigla)|2
 TMJ|Mangá da turma do Limoeiro adolescente (sigla)|2
 TPM|Chip de segurança que o Windows 11 exige|3
 Ups|Opa!, diz quem deixou cair|1
+Cara|Fica amarrada em quem acordou mal|1
+Cama|Elástica, é a rainha da festa infantil|1
+Cama|Arruma-se de manhã para desarrumar à noite|1
+Cal|Virgem só depois de passar pelo forno|2
+Can|Obama garantia: yes, we (?)|1
+Par|Quem vai dançar tira um|1
+Carão|A modelo faz na passarela, a tia passa|2
+Mar|Não está para peixe quando a coisa vai mal|1
+Alça|Sem ela, a mala vira xingamento|1
+Canaã|Moisés só viu de longe|2
+Cão|O carteiro conhece o de cada portão|1
+Cão|Maior ou Menor, no céu|2
+Capa|A chuva pede, o touro ataca|1
+Capa|Faz dupla com a espada no cinema|1
+Parar|O fumante promete toda segunda|1
+Aço|Nervos de quem desarma bomba|1
+Ara|O boi faz isso puxando ferro|2
+Sal|A mulher de Ló virou uma estátua dele|2
+Açores|Aves de rapina com nome de arquipélago|2
+Aramis|Um por todos, com Athos e Porthos|2
+Ana|Maria, Júlia e Clara gostam de vir depois|1
+Casa|Buraco onde o botão mora|1
+Mac|Filho de, nos sobrenomes escoceses|2
+Mac|Rival do PC na propaganda|1
+Arre|Vem antes de égua no espanto do Nordeste|2
+Cana|O caldo dela acompanha o pastel de feira|1
+Calão|O baixo não sai em jornal sério|2
+Carona|Pede-se com o polegar|1
+ESA|Levou a sonda Rosetta a um cometa (sigla)|2
+Arte|O menino fez, o vaso quebrou|1
+Carta|Fora do baralho, é quem já não conta|2
+Carta|O mágico adivinha qual você tirou|1
+Rei|Fica na barriga de quem se acha|1
+Rei|Roberto, em todo especial de Natal|1
+Coro|O estádio forma um para xingar o juiz|1
+Polar|Urso que nunca viu um pinguim|1
+Pão|Dormido, vira rabanada|1
+Man|Vem depois de Iron, Spider e Super|1
+Criar|Ctrl+N, ou educar um filho|2
+Reler|Cuidado de quem vai apertar "enviar"|1
+Corra|Lola ouviu isso duas vezes no título|2
+Anão|De jardim, cuida das flores sem se mexer|1
+Anão|Gimli, entre elfos e hobbits|2
+Anão|Plutão, desde que perdeu o posto de planeta|1
+Raso|Prato que não segura a sopa|1
+Caça|Avião que não leva passageiro|1
+Caça|Aos ovos, na manhã de Páscoa|1
+Oca|Assim é a cabeça de vento|1
+Auto|De infração, estraga o humor do motorista|1
