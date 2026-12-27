@@ -117,7 +117,7 @@ export const sound = {
     master.gain.setTargetAtTime(level(), ctx!.currentTime, 0.02);
     watchers.forEach((w) => w());
   },
-  watch(w: () => void) {
+  watch(this: void, w: () => void) {
     watchers.add(w);
     return () => void watchers.delete(w);
   },

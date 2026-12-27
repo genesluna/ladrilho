@@ -29,6 +29,7 @@ Não use "duplicar aba", que copia a sessão e toma o lugar da original.
 
 ```sh
 pnpm format                               # formata o código com o Prettier
+pnpm lint                                 # erros que os tipos não pegam
 pnpm check                                # tipos
 pnpm test                                 # motor, regras da mesa, palavras, cliente
 pnpm --filter @ladrilho/server words      # confere as dicas; aceita nomes de temas

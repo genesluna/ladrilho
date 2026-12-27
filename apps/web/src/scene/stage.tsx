@@ -1,5 +1,5 @@
 import { useFrame, useThree } from '@react-three/fiber';
-import { useLayoutEffect, useMemo, useRef } from 'react';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
@@ -33,8 +33,9 @@ function paint(w: number, h: number, draw: (c: CanvasRenderingContext2D) => void
   t.anisotropy = 8;
   return t;
 }
+/** Pinta uma vez só: o desenho não muda enquanto o objeto está na cena. */
 function usePaint(make: () => THREE.Texture) {
-  const tex = useMemo(make, []);
+  const [tex] = useState(make);
   useLayoutEffect(() => () => tex.dispose(), [tex]);
   return tex;
 }

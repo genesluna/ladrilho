@@ -26,6 +26,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm format:check
+      - run: pnpm lint
       - run: pnpm check
       - run: pnpm test:qg
       # Só as dicas que o PR acrescenta: as antigas parecidas entre si não reprovam ninguém.

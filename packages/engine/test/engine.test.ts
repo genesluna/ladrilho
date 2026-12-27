@@ -75,7 +75,12 @@ function audit(g: Layout) {
   while (todo.length) {
     const id = todo.pop()!;
     for (const list of owners.values())
-      if (list.includes(id)) for (const o of list) if (!seen.has(o)) (seen.add(o), todo.push(o));
+      if (list.includes(id))
+        for (const o of list)
+          if (!seen.has(o)) {
+            seen.add(o);
+            todo.push(o);
+          }
   }
   expect(seen.size, 'grade em pedaços').toBe(g.words.length);
 }

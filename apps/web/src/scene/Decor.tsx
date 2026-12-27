@@ -135,25 +135,30 @@ const FOOT = 0.75;
 /** Papel, logo abaixo do fundo das casas. */
 const SHEET_Y = 0.04;
 
+/** Com `page`, a folha de uma página da partida; sem, a de passatempos. */
 function Leaf({
-  make,
+  page,
   of,
   x,
   z,
   w,
   h,
 }: {
-  make: () => THREE.Texture;
+  page?: number;
   of: Placed;
   x: number;
   z: number;
   w: number;
   h: number;
 }) {
+  const gl = useThree((s) => s.gl);
   const mesh = useRef<THREE.Mesh>(null);
   const [tex, geo] = useMemo(
-    () => [make(), new THREE.BoxGeometry(w, SHEET_Y, h).translate(0, SHEET_Y / 2, 0)],
-    [w, h],
+    () => [
+      page === undefined ? puzzlePage(gl) : gridPage(gl, w, h, 43 + page, !page),
+      new THREE.BoxGeometry(w, SHEET_Y, h).translate(0, SHEET_Y / 2, 0),
+    ],
+    [gl, page, w, h],
   );
   useLayoutEffect(() => () => (tex.dispose(), geo.dispose()), [tex, geo]);
   useFrame(() => {
@@ -190,7 +195,6 @@ function Bound({ of }: { of: Placed }) {
 
 /** Uma folha por página, com as duas grades quando ela é dividida, e a folha de passatempos que faz par com a primeira. */
 function Pages({ boards }: { boards: Placed[] }) {
-  const gl = useThree((s) => s.gl);
   const sheets = [...new Set(boards.map((b) => b.x))].map((x) => {
     const mine = boards.filter((b) => b.x === x);
     const top = Math.min(...mine.map((b) => b.z - b.h / 2)) - MARGIN - HEAD;
@@ -208,16 +212,9 @@ function Pages({ boards }: { boards: Placed[] }) {
   const width = (first.h * 11.7) / 17;
   return (
     <>
-      <Leaf
-        make={() => puzzlePage(gl)}
-        of={first.of}
-        x={first.x - first.w / 2 - width / 2}
-        z={first.z}
-        w={width}
-        h={first.h}
-      />
+      <Leaf of={first.of} x={first.x - first.w / 2 - width / 2} z={first.z} w={width} h={first.h} />
       {sheets.map((s, k) => (
-        <Leaf key={k} {...s} make={() => gridPage(gl, s.w, s.h, 43 + k, !k)} />
+        <Leaf key={k} {...s} page={k} />
       ))}
     </>
   );

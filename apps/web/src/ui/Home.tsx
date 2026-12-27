@@ -59,7 +59,7 @@ function useInvitation(code: string | null) {
         () => {},
       );
     void ask();
-    const t = setInterval(ask, 4000);
+    const t = setInterval(() => void ask(), 4000);
     return () => {
       live = false;
       clearInterval(t);
