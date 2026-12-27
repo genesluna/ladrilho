@@ -144,8 +144,8 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
   grades sem fechar.
 - Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair. A que nunca
   saiu passa na frente mesmo das que já descansaram (`SEEN`), mas não tira o lugar da dica do tema pedido.
-- Conta como saída a página que abriu. As palavras de uma página que a mesa não chegou a ver não se cansam. Para
-  quem entra no meio, contam as páginas já abertas.
+- Conta como saída a página que abriu, e só para quem a recebeu. As palavras de uma página que a mesa não chegou a ver
+  não se cansam. Para quem entra no meio ou volta de uma queda de conexão, contam as páginas já abertas.
 
 Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o
 `repeat` de antes e depois. Acrescentou muitas curtas? Compare também: resposta nova ainda não saiu, o rodízio a

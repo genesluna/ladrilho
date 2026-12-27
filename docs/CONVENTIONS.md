@@ -56,6 +56,7 @@ A regra que evita bugs: **o servidor nunca envia uma hora, só durações.** O r
 - Alternativas são união de textos ou lista `as const`, não `enum`.
 - Mensagens e efeitos são uniões com o tipo em `t`.
 - O que vem de fora (rede, armazenamento, arquivo) é suspeito mesmo quando tem tipo: valide antes de usar.
+- `localStorage` e `sessionStorage` só por `game/kept.ts`: com os dados do site bloqueados, usá-los direto derruba o jogo.
 
 ## Testes
 
