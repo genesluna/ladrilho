@@ -8,6 +8,11 @@ explícito, imports com `.ts`, `Room` pura) estão no [AGENTS.md](../AGENTS.md#c
 Quem formata é o Prettier: `pnpm format` arruma tudo, e o CI reprova o que ficou de fora. Os poucos ajustes estão em
 `.prettierrc.json`. Os `.md` não passam por ele: a quebra das linhas e as tabelas são feitas à mão.
 
+A cada commit, o Husky chama o lint-staged, que formata só os arquivos daquele commit. O gancho é instalado pelo
+`pnpm install`. Tipos e testes ficam para o CI: no commit, eles só fariam esperar. Se ele recusar o commit, nada se
+perde: ou o arquivo tem erro de sintaxe, ou só parte dele foi escolhida e a formatação esbarra no resto. Nesse caso, rode
+`pnpm format` e escolha de novo.
+
 ## Idioma
 
 | O quê | Idioma |
