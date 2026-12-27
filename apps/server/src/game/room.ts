@@ -39,6 +39,8 @@ export const POINTS = { letter: 10, assist: 5 };
 const CHAT_KEEP = 80;
 const VOTE_MS = 30_000;
 const FULL_MS = 4_000;
+/** Quanto a tela leva para mostrar a palavra aberta. Ninguém escreve nesse meio-tempo, e a pausa da conferência só vale depois. */
+const OPENING_MS = 3_500;
 /** Cor da palavra que ninguém acertou: Ardósia, a mais neutra. */
 const OPENED = 7;
 
@@ -97,7 +99,7 @@ export interface RoomDeps {
   onDealt?: (used: Used[]) => void;
   onFinished?: (match: MatchRecord) => void;
   /** A mesa desistiu desta palavra e viu a resposta. */
-  onOpened?: (word: Used, themes: ThemeId[]) => void;
+  onOpened?: (word: Used) => void;
   onRated?: (playerId: string, word: Used, themes: ThemeId[], rating: Rating) => void;
   now?: () => number;
   rnd?: () => number;
@@ -259,15 +261,7 @@ export class Room {
         p.avatar = this.free('avatar', msg.avatar, ANIMALS.length, p);
         return this.all({ t: 'player', player: p });
       case 'options':
-        if (id !== this.host || this.phase === 'playing' || this.dealing) return;
-        if (!Array.isArray(msg.themes) || !validPages(msg.pages)) return;
-        this.themes = tidyThemes(msg.themes);
-        this.pages = [...msg.pages];
-        if (LEVELS.some((l) => l.id === msg.level)) this.level = msg.level;
-        if (isSceneryPick(msg.scenery)) this.scenery = msg.scenery;
-        if (typeof msg.allowHints === 'boolean') this.allowHints = msg.allowHints;
-        if (typeof msg.allowOpen === 'boolean') this.allowOpen = msg.allowOpen;
-        return this.tellOptions();
+        return this.setOptions(id, msg);
       case 'start':
         if (id === this.host && this.phase !== 'playing') void this.start();
         return;
@@ -312,6 +306,18 @@ export class Room {
         if (msg.to !== id && this.players.get(msg.to)?.online) this.send(msg.to, { t: 'signal', from: id, data: msg.data });
         return;
     }
+  }
+
+  private setOptions(id: string, msg: Extract<ClientMsg, { t: 'options' }>) {
+    if (id !== this.host || this.phase === 'playing' || this.dealing) return;
+    if (!Array.isArray(msg.themes) || !validPages(msg.pages)) return;
+    this.themes = tidyThemes(msg.themes);
+    this.pages = [...msg.pages];
+    if (LEVELS.some((l) => l.id === msg.level)) this.level = msg.level;
+    if (isSceneryPick(msg.scenery)) this.scenery = msg.scenery;
+    if (typeof msg.allowHints === 'boolean') this.allowHints = msg.allowHints;
+    if (typeof msg.allowOpen === 'boolean') this.allowOpen = msg.allowOpen;
+    this.tellOptions();
   }
 
   private tellOptions() {
@@ -493,16 +499,16 @@ export class Room {
     g.wrong.delete(id);
     g.solved.add(id);
     Object.assign(w, { answer: w.full, opened: true });
-    this.deps.onOpened?.(used([w])[0], g.puzzle.themes);
+    this.deps.onOpened?.(used([w])[0]);
     this.all({ t: 'verdict', items: [{ word: id, ok: true, text: w.full, by: null, name: 'A mesa', color: OPENED, gains: [], opened: true }] });
     this.say({ kind: 'event', from: null, name: 'A mesa', color: 5, text: `quis ver a resposta de "${w.clue}": ${w.full}` });
     if (g.solved.size === g.puzzle.words.length) this.turnPage();
-    else if ([...g.cells.values()].every((c) => c.ch)) this.openVote(true);
+    else if (this.guesses().length && [...g.cells.values()].every((c) => c.ch)) this.openVote(true, undefined, OPENING_MS);
   }
 
-  private openVote(full: boolean, word?: number) {
+  private openVote(full: boolean, word?: number, wait = 0) {
     this.closeVote(false);
-    const ms = full ? FULL_MS : VOTE_MS;
+    const ms = wait + (full ? FULL_MS : VOTE_MS);
     const timer = setTimeout(() => {
       this.closeVote();
       if (full) this.judge();

@@ -127,7 +127,7 @@ export class RoomsService {
       deal: (themes, level) => this.words.deal(themes, level, this.people(room)),
       onDealt: (used) => this.dealt(room, used),
       onFinished: (match) => void this.words.record(match),
-      onOpened: (word, themes) => void this.words.opened(word, themes),
+      onOpened: (word) => void this.words.opened(word),
       onRated: (id, word, themes, rating) => {
         const seat = this.seats.get(id);
         if (seat && admit(this.voters, room, seat.person)) void this.words.rate(seat.person, word, themes, rating);

@@ -84,6 +84,7 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
 
 - Alguém pede a resposta de uma palavra, e ela abre quando mais da metade de quem está conectado concorda, com os mesmos 30
   segundos da conferência. Sozinha na mesa, a pessoa não espera ninguém.
+- Se a grade já estava cheia, a pausa da conferência automática só começa depois que a mesa vê a resposta (`OPENING_MS`).
 - Só há um voto por vez. Enquanto ele corre, pedir a conferência ou outra palavra não faz nada; se a grade enche, a
   conferência automática toma o lugar dele.
 - A resposta entra na grade, trava e fica com veios dourados. **Ninguém pontua por ela**, nem conta como erro.

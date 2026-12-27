@@ -196,11 +196,15 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const before = get();
   const game = room.game && loadGame(room.game);
   if (game && room.phase === 'finished') game.took = room.game!.elapsed;
+  // Uma página pode ter virado enquanto a conexão caiu: basta que as de antes sejam as mesmas.
+  const round = before.me === you && !!before.game && before.game.puzzle.words.every((w, k) => w.clue === game?.puzzle.words[k]?.clue);
   // Quem só reconectou continua com o cursor onde estava.
   const same = before.me === you && before.game && game && JSON.stringify(before.game.puzzle.words.map((w) => w.clue)) === JSON.stringify(game.puzzle.words.map((w) => w.clue)) && before.sel && game.cells[before.sel.cell];
   set({
     conn: 'open', error: null, me: you, code: room.code, host: room.host, phase: room.phase,
     themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, draw: room.draw, allowHints: room.allowHints, allowOpen: room.allowOpen, players: room.players, chat: room.chat, dealing: false, asking: null, sure: null,
+    // Os números das palavras são da partida: os de outra mesa apontariam para o lugar errado.
+    ...(!round && { ratings: {}, trouble: {} }),
     unread: 0, ice, game: game && same ? { ...game, id: before.game!.id } : game,
     sel: same ? before.sel : game ? firstOpen(game) : null, reveal: null, vote: room.game ? localVote(room.game.vote) : null,
   });
@@ -216,7 +220,7 @@ const SPOILERS = new Set<ServerMsg['t']>(['cell', 'hint', 'game', 'page', 'lobby
 const PAGE_PAUSE = 1400;
 /** A resposta que ninguém achou fica na tela o bastante para ser lida. */
 const OPENED_PAUSE = 1800;
-let held: ServerMsg[] = [];
+let held: { msg: ServerMsg; at: number }[] = [];
 let stage = 0;
 
 export function stopReveal() {
@@ -229,8 +233,9 @@ function release() {
   set({ reveal: null, ...(last?.opened && { asking: last.word }) });
   const queue = held;
   held = [];
-  for (const msg of queue) {
-    if (msg.t !== 'player') apply(msg);
+  for (const { msg, at } of queue) {
+    if (msg.t === 'vote' && msg.vote) apply({ t: 'vote', vote: { ...msg.vote, ms: Math.max(0, msg.vote.ms - (Date.now() - at)) } });
+    else if (msg.t !== 'player') apply(msg);
     else {
       // Só o placar esperou: cursor e presença já mudaram, e a pessoa pode até ter saído.
       const { id, score, words, assists, misses } = msg.player;
@@ -249,10 +254,14 @@ function runReveal(all: Verdict[]) {
   const pause = Math.max(350, Math.min(1000, 6000 / items.filter((v) => !v.ok).length));
   emit({ t: 'suspense' });
   set({ reveal: { items, at: -1, shown: false, quick }, vote: null });
+  const rest = (v: Verdict) => {
+    if (v.opened) return OPENED_PAUSE;
+    return v.ok ? pace * 0.6 : pause;
+  };
   const step = (at: number) => {
     if (at >= items.length) {
       // Página completa merece um respiro antes de a próxima chegar.
-      const page = held.find((m) => m.t === 'verdict' || m.t === 'page')?.t === 'page';
+      const page = held.find(({ msg: m }) => m.t === 'verdict' || m.t === 'page')?.msg.t === 'page';
       if (page) {
         emit({ t: 'page' });
         set({ reveal: { items, at, shown: false, quick } });
@@ -264,7 +273,7 @@ function runReveal(all: Verdict[]) {
     stage = window.setTimeout(() => {
       settle(items[at], quick);
       set({ reveal: { items, at, shown: true, quick } });
-      stage = window.setTimeout(() => step(at + 1), items[at].opened ? OPENED_PAUSE : items[at].ok ? pace * 0.6 : pause);
+      stage = window.setTimeout(() => step(at + 1), rest(items[at]));
     }, pace * 0.4);
   };
   stage = window.setTimeout(() => step(0), 700);
@@ -305,18 +314,27 @@ function settle(v: Verdict, quick: boolean) {
   emit({ t: 'solve', cells: at, color: v.color, mine, quick, points: v.gains.find((g) => g.id === v.by)?.points ?? 0 });
 }
 
+/** Guarda para depois da revelação o que a estragaria, e devolve o que já vale agora. */
+function hold(msg: ServerMsg): ServerMsg | null {
+  const later = { msg, at: Date.now() };
+  if (SPOILERS.has(msg.t) || (msg.t === 'chat' && msg.msg.kind === 'event')) {
+    held.push(later);
+    return null;
+  }
+  if (msg.t !== 'player') return msg;
+  // Presença e voz valem já; o placar espera a vez dele.
+  held.push(later);
+  const old = player(msg.player.id);
+  if (!old) return msg;
+  const { score, words, assists, misses } = old;
+  return { t: 'player', player: { ...msg.player, score, words, assists, misses } };
+}
+
 export function apply(msg: ServerMsg) {
   const s = get();
-  if (s.reveal) {
-    if (SPOILERS.has(msg.t) || (msg.t === 'chat' && msg.msg.kind === 'event')) return void held.push(msg);
-    if (msg.t === 'player') {
-      // Presença e voz valem já; o placar espera a vez dele.
-      held.push(msg);
-      const { player: next } = msg;
-      const old = s.players.find((p) => p.id === next.id);
-      if (old) msg = { t: 'player', player: { ...next, score: old.score, words: old.words, assists: old.assists, misses: old.misses } };
-    }
-  }
+  const now = s.reveal ? hold(msg) : msg;
+  if (!now) return;
+  msg = now;
   switch (msg.t) {
     case 'welcome':
       return enter(msg.room, msg.you, msg.ice);

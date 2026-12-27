@@ -159,23 +159,28 @@ export class WordsService implements OnModuleInit {
     );
   }
 
-  /** Uma mesa travou nesta dica e pediu a resposta. */
-  async opened(word: Used, themes: ThemeId[]) {
-    await this.quietly(this.db.query('insert into opened_clues (grid, clue, themes) values ($1, $2, $3)', [word.grid, word.clue, themes.join('+')]));
+  /** Uma mesa travou nesta dica e pediu a resposta. Só conta: uma linha por vez, e abrir palavras em laço encheria o banco. */
+  async opened(word: Used) {
+    await this.quietly(
+      this.db.query(
+        `insert into opened_clues (grid, clue) values ($1, $2)
+         on conflict (grid, clue) do update set times = opened_clues.times + 1, opened_at = excluded.opened_at`,
+        [word.grid, word.clue],
+      ),
+    );
   }
 
   /** As dicas que travaram uma mesa ou receberam voto ruim, das piores para as melhores. A que foi reescrita ou saiu some daqui. */
   async toReview(): Promise<Review[]> {
     const { rows } = await this.db.query<Review>(
       `with votes as (select grid, clue, rating, count(*)::int as n from clue_votes group by grid, clue, rating),
-            tally as (select grid, clue, jsonb_object_agg(rating, n) as votes, coalesce(sum(n) filter (where rating <> 'boa'), 0)::int as bad from votes group by grid, clue),
-            stuck as (select grid, clue, count(*)::int as n from opened_clues group by grid, clue)
+            tally as (select grid, clue, jsonb_object_agg(rating, n) as votes, coalesce(sum(n) filter (where rating <> 'boa'), 0)::int as bad from votes group by grid, clue)
        select array_agg(w.theme order by w.theme) as themes, min(w.answer) as answer, w.clue,
-              coalesce(max(s.n), 0) as opened, coalesce(t.votes, '{}') as votes
-       from words w left join tally t on t.grid = w.grid and t.clue = w.clue left join stuck s on s.grid = w.grid and s.clue = w.clue
-       where w.active and (t.bad > 0 or s.n > 0)
-       group by w.grid, w.clue, t.votes, t.bad
-       order by coalesce(max(s.n), 0) + coalesce(t.bad, 0) desc, opened desc, w.clue`,
+              coalesce(s.times, 0) as opened, coalesce(t.votes, '{}') as votes
+       from words w left join tally t on t.grid = w.grid and t.clue = w.clue left join opened_clues s on s.grid = w.grid and s.clue = w.clue
+       where w.active and (t.bad > 0 or s.times > 0)
+       group by w.grid, w.clue, t.votes, t.bad, s.times
+       order by coalesce(s.times, 0) + coalesce(t.bad, 0) desc, opened desc, w.clue`,
     );
     return rows;
   }

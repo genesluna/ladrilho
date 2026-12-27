@@ -80,6 +80,18 @@ function fall(u: number): number {
   return 0.025 * Math.sin(((u - 0.78) / 0.22) * Math.PI);
 }
 
+/** A letra apagada continua no lugar até a animação de saída acabar. */
+function glyphOf(p: Piece, hand: number, last: number) {
+  if (p.ch) return hand + p.ch.charCodeAt(0) - 65;
+  return p.shown ? last : -1;
+}
+
+/** O que o shader desenha por cima da peça: os veios de ouro ou a marca de erro. */
+function flawOf(p: Piece) {
+  if (p.mended) return 2;
+  return p.wrong ? 1 : 0;
+}
+
 export class BoardModel {
   readonly group = new THREE.Group();
   readonly cells = new Map<number, Piece>();
@@ -452,7 +464,7 @@ export class BoardModel {
 
       // A letra manuscrita vira letra pintada quando o esmalte passa por ela.
       const hand = deck.paper.value || (p.pen !== null && p.flood < 0.5) ? HAND : 0;
-      this.face.setXYZW(p.k, p.ch ? hand + p.ch.charCodeAt(0) - 65 : p.shown ? this.face.getX(p.k) : -1, Math.min(1, drawn), p.mended ? 2 : p.wrong ? 1 : 0, pop);
+      this.face.setXYZW(p.k, glyphOf(p, hand, this.face.getX(p.k)), Math.min(1, drawn), flawOf(p), pop);
       const pen = p.pen === null ? null : glaze(p.pen);
       this.penAttr.setXYZW(p.k, pen?.r ?? 0, pen?.g ?? 0, pen?.b ?? 0, pen ? 1 : 0);
       const g = p.color === null ? null : glaze(p.color);

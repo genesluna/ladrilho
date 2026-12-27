@@ -29,6 +29,18 @@ describe('entrar na mesa', () => {
     expect(get().game!.took).toBe(5000);
   });
 
+  it('o que deu trabalho e os votos ficam ao reconectar, e não passam para outra mesa', () => {
+    welcome();
+    apply({ t: 'help', word: TREM, by: 'bia' });
+    useStore.setState({ ratings: { [TEMPO]: 'boa' } });
+    welcome();
+    expect(troubled(get())).toEqual([TREM]);
+    expect(get().ratings).toEqual({ [TEMPO]: 'boa' });
+    welcome(room(), 'caio');
+    expect(troubled(get())).toEqual([]);
+    expect(get().ratings).toEqual({});
+  });
+
   it('quem reconecta na mesma partida mantém o cursor; em outra partida, não', () => {
     welcome();
     select(36, 'A');
@@ -221,6 +233,15 @@ describe('revelação', () => {
     expect(heard('solve')).toEqual([]);
     // No fim, as abertas vêm antes das que só deram trabalho.
     expect(troubled(get())).toEqual([GATO, TREM]);
+  });
+
+  it('o prazo do voto que chegou durante a revelação já vem descontado', () => {
+    judge(right(TEMPO, 'tempo'));
+    const from = Date.now();
+    apply({ t: 'vote', vote: { ids: [], need: 2, full: true, ms: 7500 } });
+    over();
+    expect(Date.now()).toBeGreaterThan(from);
+    expect(get().vote!.until).toBe(from + 7500);
   });
 
   it('a palavra errada entra em wrong e continua editável', () => {

@@ -81,8 +81,9 @@ const MIGRATIONS = [
    create table if not exists opened_clues (
      grid text not null,
      clue text not null,
-     themes text not null,
-     opened_at timestamptz not null default now()
+     times integer not null default 1,
+     opened_at timestamptz not null default now(),
+     primary key (grid, clue)
    );`,
 ];
 

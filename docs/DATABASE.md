@@ -41,9 +41,9 @@ erDiagram
         timestamptz voted_at
     }
     opened_clues {
-        text grid
-        text clue
-        text themes
+        text grid PK
+        text clue PK
+        integer times
         timestamptz opened_at
     }
     matches {
@@ -92,8 +92,8 @@ A tabela `migrations` guarda o número das migrações já aplicadas. Apagar uma
 | `seen_clues.seen_at` | última vez que essa pessoa viu esta dica. A palavra conta como vista com qualquer uma |
 | `clue_votes.person` | o mesmo código de `seen_clues`, com os mesmos cuidados |
 | `clue_votes.rating` | um de `RATINGS`, em `packages/shared`. `ruim` é o voto sem motivo |
-| `clue_votes.themes` e `opened_clues.themes` | os temas que a mesa pediu, unidos por `+`, e não o da palavra |
-| `opened_clues` | uma linha por vez que uma mesa pediu a resposta, sem dizer quem |
+| `clue_votes.themes` | os temas que a mesa pediu, unidos por `+`, e não o da palavra |
+| `opened_clues.times` | quantas mesas pediram a resposta, sem dizer quem. É um contador, e não uma linha por vez, para a tabela não crescer sem fim |
 | `matches.theme` e `matches.pages` | listas unidas por `+`: `dev+qa`, `inteira+dividida` |
 | `match_players.who` | o nome sem acento e em maiúsculas. É o que identifica a pessoa no ranking |
 | `match_players.color` e `avatar` | posição em `GLAZES` e em `ANIMALS` |

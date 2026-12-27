@@ -246,8 +246,8 @@ describe('palavras no Postgres', () => {
 
   it('lista as dicas a rever: as que travaram a mesa ou receberam voto ruim, e só enquanto estão no arquivo', async () => {
     const [stuck, bad, good, gone] = files.arte.filter((e) => e.grid.length >= 8);
-    await words.opened(stuck, ['arte']);
-    await words.opened(stuck, ['mistura']);
+    await words.opened(stuck);
+    await words.opened(stuck);
     // Quem muda de ideia tem um voto só.
     await words.rate('Ana', bad, ['arte', 'brasil'], 'ruim');
     await words.rate('Ana', bad, ['arte', 'brasil'], 'confusa');

@@ -28,7 +28,8 @@ parecer exigir quebrar uma delas, pare e pergunte.
    animação, contador ou log. Antes disso o servidor só entrega a letra da dica paga (`hint`) e a palavra que
    a maioria da mesa votou para ver (`open`).
 2. **A solução nunca sai do servidor antes da confirmação.** `WordView.answer` só é preenchido quando a
-   conferência confirma a palavra ou a maioria vota para vê-la. Campos novos em `Puzzle` precisam ser retirados em `Room.gameView()`.
+   conferência confirma a palavra ou a maioria vota para vê-la. Campos novos em `Puzzle` precisam ser
+   retirados em `Room.gameView()`.
 3. **A grade é sempre um retângulo cheio.** Toda casa é letra ou dica, sem casa vazia nem espaço entre
    palavras. A primeira linha e a primeira coluna alternam dica e letra.
 4. **Nenhuma palavra repete na rodada**, nem entre páginas diferentes.
