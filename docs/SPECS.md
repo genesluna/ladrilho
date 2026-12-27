@@ -142,16 +142,17 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
   uma aba anônima ou limpar os dados começa outro, sem passado; o que os demais da mesa viram continua valendo.
 - **Nada é retirado do sorteio.** Sem as curtas, nenhuma grade fecha, e tirar à força as que saíram há pouco já deixou
   grades sem fechar.
-- Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair. A que nunca
-  saiu passa na frente mesmo das que já descansaram (`SEEN`).
-- Entre temas, a dica do tema pedido vale mais (`ON_THEME`). Durante os 60 dias em que descansa, ela cede a vez a uma de
-  outro tema que a mesa não viu ou que já descansou. Depois disso volta a ganhar, salvo se a de fora for inédita e combinar
-  melhor com a dificuldade da partida.
+- Por isso as de até 5 letras aceitam várias dicas, e o sorteio compara as que a dificuldade permite. A que saiu há menos
+  de 60 dias perde para qualquer uma que a mesa não viu ou que já descansou.
+- Entre as demais, contam o peso do nível (`FIT`), o bônus de quem é do tema pedido (`ON_THEME`) e o tempo desde a última
+  saída. Com o mesmo nível e o mesmo bônus, a inédita passa na frente (`SEEN`) e, entre as vistas, a que saiu há mais tempo.
+  Uma dica bem mais adequada à dificuldade pode ganhar da inédita e da dica do tema. A Mistura não dá bônus de tema.
 - Conta como saída a página que abriu, e só para quem a recebeu. As palavras de uma página que a mesa não chegou a ver
   não se cansam. Para quem entra no meio ou volta de uma queda de conexão, contam as páginas já abertas. Quem perdeu
   uma rodada inteira não a viu.
-- Só as primeiras 48 pessoas diferentes que entram com a rodada em andamento têm essas páginas registradas (`LATE`),
-  contadas na vida toda da mesa. O código vem do navegador, e trocá-lo em laço encheria o banco. As demais jogam normalmente.
+- Só as primeiras 48 pessoas diferentes que entram com a rodada em andamento têm registradas as páginas que já
+  estavam abertas (`LATE`), contadas na vida toda da mesa. As páginas seguintes contam para todas. O código vem do
+  navegador, e trocá-lo em laço encheria o banco.
 - O que saiu antes de existir esse código foi gravado para o servidor inteiro e ainda cansa para todos, até completar 60
   dias. Veja [DATABASE.md](DATABASE.md).
 

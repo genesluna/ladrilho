@@ -95,11 +95,15 @@ function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeI
       {option(THEMES[0], true)}
       {THEME_GROUPS.map((g) => {
         const all = hasGroup(themes, g.id);
+        const own = THEMES.filter((t) => t.group === g.id);
+        const chosen = own.filter((t) => themes.includes(t.id));
         return (
           <div key={g.id} role="group" aria-label={g.name}>
             <h3>{g.name}</h3>
             <button type="button" onClick={() => change(toggleGroup(themes, g.id))} aria-label={`${all ? 'Desmarcar' : 'Marcar'} todos de ${g.name}`}>{all ? 'Desmarcar todos' : 'Marcar todos'}</button>
-            <div>{THEMES.filter((t) => t.group === g.id).map((t) => option(t))}</div>
+            <div>{own.map((t) => option(t))}</div>
+            {/* Embaixo, para o tema tocado não sair do lugar. No celular não há como ver o `title`. */}
+            {chosen.length > 0 && <ul>{chosen.map((t) => <li key={t.id}><b>{t.name}</b> {t.blurb}</li>)}</ul>}
           </div>
         );
       })}

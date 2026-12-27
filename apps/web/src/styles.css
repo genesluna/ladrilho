@@ -246,6 +246,7 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .themes h3 { margin: 0; font: 600 0.84rem 'Figtree Variable'; color: var(--ink-2); }
 .themes button { min-height: 36px; padding: 0 4px; font-size: 0.84rem; font-weight: 600; color: var(--cobalt); }
 .themes div > div { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 7px; }
+.themes ul { grid-column: 1 / -1; margin-top: 9px; font-size: 0.84rem; color: var(--ink-2); }
 .themes label:not(.full) b { font-weight: 600; }
 .themes label, .pages label { cursor: pointer; display: grid; }
 .themes label > span, .pages label > span {
