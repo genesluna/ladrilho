@@ -258,22 +258,12 @@ describe('sala', () => {
     expect(got('ana', 'cell').at(-1)).toMatchObject({ cell: w.cells[0], ch: 'Z', by: 'caio' });
   });
 
-  it('só começa com a Mistura ou com três temas', async () => {
-    const pick = (...themes: ThemeId[]) => room.handle('ana', { t: 'options', themes, pages: ['dividida'], level: 2 });
-    for (const few of [['dev'], ['dev', 'qa']] as ThemeId[][]) {
-      log = [];
-      pick(...few);
-      expect(room.themes).toEqual(few); // a escolha pela metade aparece para a mesa
-      room.handle('ana', { t: 'start' });
-      expect(got('ana', 'dealing')).toEqual([]);
-      expect(got('ana', 'error')).toMatchObject([{ code: 'deal' }]);
-      expect(got('bia', 'error')).toEqual([]);
-    }
-    for (const enough of [['mistura'], ['filosofia', 'dev', 'qa']] as ThemeId[][]) {
+  it('começa com um tema, com vários ou com a Mistura', () => {
+    for (const themes of [['dev'], ['dev', 'qa'], ['mistura']] as ThemeId[][]) {
       log = [];
       const table = new Room('TEMA', { send: (to, msg) => log.push({ to, msg }), deal: async () => deal });
       table.add('ana', 'Ana');
-      table.handle('ana', { t: 'options', themes: enough, pages: ['dividida'], level: 2 });
+      table.handle('ana', { t: 'options', themes, pages: ['dividida'], level: 2 });
       table.handle('ana', { t: 'start' });
       expect(got('ana', 'dealing')).toHaveLength(1);
       expect(got('ana', 'error')).toEqual([]);

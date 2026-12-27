@@ -2,7 +2,7 @@
  * `pnpm --filter @ladrilho/server repeat [temas] [nível] [rodadas] [horas entre rodadas]`: joga várias
  * rodadas seguidas, como um grupo que volta sempre, e mostra quanto as palavras se repetem.
  *
- * Os temas vão juntos, como `dev+qa+gestao`: a mesa sempre escolhe três ou mais, ou a Mistura.
+ * Os temas vão juntos, como `dev+qa+gestao`: a mesa escolhe quantos quiser, ou a Mistura.
  *
  * O intervalo muda tudo, porque o descanso é contado em dias: compare 2 (várias numa noite), 72 e 168 (uma por semana).
  */
