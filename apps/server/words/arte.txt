@@ -987,7 +987,7 @@ Eurípides|Autor de Medeia|2
 Medeia|Vingou-se nos filhos|2
 Ésquilo|Autor da Oresteia|3
 Epidauro|Teatro grego de acústica perfeita|3
-Hamlet|Príncipe da dúvida|1
+Hamlet|Dinamarquês do ser ou não ser|1
 Iago|Envenenou os ouvidos de Otelo|2
 Otelo|Mouro que o ciúme cegou|1
 Macbeth|Nome que dá azar dizer no teatro|2

@@ -757,7 +757,7 @@ Baum|Inventou um mágico em Oz|3
 Oz|Fim da estrada de tijolos amarelos|1
 Dorothy|Chegou a Oz de tornado|2
 Totó|Cachorro de Dorothy|1
-Espantalho|Queria um cérebro em Oz|1
+Espantalho|Faz plantão no milharal|1
 Percy|Jackson, filho de Poseidon|2
 Bella|Dividida entre vampiro e lobisomem|2
 # América hispânica e Espanha
@@ -1222,7 +1222,7 @@ Eurídice|Perdida porque o marido se virou|2
 Édipo|Decifrou a esfinge e não se decifrou|1
 Esfinge|Devora quem não acerta o enigma|1
 Jocasta|Mãe e esposa na peça de Sófocles|2
-Antígona|Enterrou o irmão contra a lei de Creonte|2
+Antígona|Filha e irmã de Édipo|2
 Creonte|Tio de Antígona, rei de Tebas|3
 Tebas|Cidade grega do rei Édipo|2
 Electra|Irmã de Orestes, à espera de vingança|2

@@ -91,7 +91,7 @@ Blank|Steve, que mandou sair do prédio|3
 Grove|Andy dos objetivos da Intel|3
 Doerr|Levou os OKRs ao Google|3
 Welch|Jack que cortava os dez por cento de baixo|3
-Beck|Kent da programação extrema|3
+Beck|Abre a lista de autores do Manifesto Ágil|3
 Cohn|Mike das histórias e das estimativas|3
 Lencioni|Patrick das cinco disfunções do time|3
 Tuckman|Viu o time se formar, brigar e só então render|3
@@ -223,7 +223,7 @@ Mora|Atraso, no contrato|2
 Fundo|Junta o dinheiro de muitos, ou o do poço|1
 Ativo|O que a empresa tem|1
 Passivo|O que a empresa deve|1
-Dívida|A (?) técnica também cobra juros|1
+Dívida|Rola, e cresce rolando|1
 Fiador|Amigo que assina e se arrepende|1
 Aval|Assinatura que garante a do outro|2
 Banco|Empresta guarda-chuva só com sol|2
@@ -375,7 +375,7 @@ Release|Dia de festa e de plantão|3
 Beta|Desculpa para lançar com falhas|2
 Piloto|Projeto pequeno que abre caminho|1
 Lote|Quanto menor, mais rápido flui|2
-Pilha|O último a entrar é o primeiro a sair|2
+Pilha|De papéis, cresce sozinha na mesa|1
 Lista|Compras, tarefas ou convidados|1
 Item|Linha da lista|1
 Etapa|Trecho do processo ou do Tour de France|1
@@ -792,7 +792,7 @@ Trunfo|Carta guardada para o fim da negociação|1
 Baralho|Fibonacci mora no do planning|2
 Dominó|Efeito de um atraso sobre os outros|1
 Efeito|Consequência que vem depois da causa|1
-Ordem|Vem antes do progresso|1
+Ordem|Chega de cima, com prazo para ontem|1
 Progresso|Barra que para em 99%|1
 Avanço|Porcentagem otimista do relatório|2
 Recuo|Volta tática|2

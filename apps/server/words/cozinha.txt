@@ -230,7 +230,7 @@ Rúcula|Folha picante da pizza com tomate seco|1
 Agrião|Folha do xarope para tosse|1
 Acelga|Verdura do gyoza e da sopa|2
 Repolho|Verde ou roxo, vira chucrute|1
-Espinafre|Força do Popeye|1
+Espinafre|Ganhou fama de ferro que não merecia|3
 Almeirão|Folha amarga do pasto à mesa|2
 Radicchio|Chicória roxa do Vêneto|3
 Salsão|Aipo do suco detox|1
@@ -242,7 +242,7 @@ Quiabo|Baba, mas faz companhia ao frango|1
 Jiló|Amargo que divide a mesa mineira|1
 Berinjela|Emoji roxo e base do babaganuche|1
 Abobrinha|Bobagem dita em fatias|1
-Abóbora|Carruagem de Cinderela depois da meia-noite|1
+Abóbora|Par da carne-seca|1
 Moranga|Abóbora que serve de panela ao camarão|1
 Pepino|Problema que vira picles|1
 Tomate|Fruta tratada como legume|1
@@ -316,7 +316,7 @@ Enguia|Peixe em forma de cobra no unagi|2
 Cação|Tubarão disfarçado no cardápio|1
 Lula|Molusco em anéis fritos|1
 Polvo|Oito braços à galega|1
-Camarão|Quem dorme, a onda leva|1
+Camarão|Vai ao bobó e à moranga|1
 Lagosta|Crustáceo de fim de ano com champanhe|1
 Siri|Anda de lado e recheia a casquinha|1
 Caranguejo|Pede martelo e babador|1
@@ -491,7 +491,7 @@ Rancho|Refeição de quartel|2
 Larica|Fome que chega depois da fumaça|1
 # Pratos do mundo
 Pizza|Tudo acaba nela, em Brasília|1
-Lasanha|Prato predileto do Garfield|1
+Lasanha|Prédio de massa, molho e queijo|1
 Ravióli|Almofadinha de massa recheada|1
 Capeletti|Chapeuzinho italiano no caldo|2
 Tortellini|Massa que imita o umbigo de Vênus|2

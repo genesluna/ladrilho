@@ -102,7 +102,7 @@ JSON|Odeia vírgula sobrando no fim (sigla)|3
 YAML|Um espaço a mais derruba o cluster (sigla)|3
 TOML|Formato do Tom que o Cargo adotou (sigla)|3
 CSV|Vive de vírgulas, até o texto ter uma (sigla)|3
-SVG|Imagem que cresce sem serrilhar (sigla)|3
+SVG|Desenho que o editor de texto abre (sigla)|3
 Markdown|Transforma asterisco em negrito|3
 Latex|Diagrama a tese com cara de borracha|3
 APL|Linguagem que pedia teclado próprio (sigla)|3

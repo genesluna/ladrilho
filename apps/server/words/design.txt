@@ -308,7 +308,7 @@ Nave|Corpo da igreja, transporte do marciano|1
 Loft|Fábrica que virou apartamento caro|2
 Planta|Vista de cima da casa, sem regar|1
 Corte|Desenho que fatia o prédio|2
-Fachada|Rosto do prédio, ou só aparência|1
+Fachada|De (?), é o negócio que esconde outro|2
 Maquete|Cidade onde ninguém passa de dois centímetros|2
 Escada|A (?) de Escher sobe para sempre|1
 Rampa|Subida gentil com quem anda de rodas|1
@@ -480,11 +480,11 @@ Silhueta|Só o contorno, sem o recheio|1
 Negativo|Espaço da seta escondida na FedEx|2
 Revelar|Fazer a foto surgir no banho químico|1
 Salgado|Sebastião de Serra Pelada em preto e branco|2
-Bresson|Cartier do instante decisivo|2
+Bresson|Cartier que não deixava cortar a foto|3
 Nadar|Retratista de Baudelaire, de nome aquático|3
 Atget|Fotografou as ruas vazias da velha Paris|3
 Avedon|Richard da moda com elefantes|3
-Lange|Dorothea da "Mãe migrante"|3
+Lange|Fotografou a Grande Depressão pelo rosto|3
 Arbus|Diane das gêmeas idênticas|3
 Maier|Babá que fotografava em segredo|3
 Niépce|Esperou horas por uma vista da janela|3
@@ -678,7 +678,7 @@ Esfera|Forma da bola, menos no futebol americano|1
 Oval|Redondo que se esticou|1
 Elipse|Círculo visto de lado, ou palavra omitida|2
 Hexágono|Forma que as abelhas escolheram|1
-Losango|Amarelo na bandeira|1
+Losango|Naipe de ouros, para o desenhista|2
 Estrela|Uma a cinco, na avaliação|1
 Espiral|Encadernação da apostila|1
 Reta|A menor distância, dizem|1
@@ -853,7 +853,7 @@ Gramatura|Peso do papel por metro quadrado|2
 Sangria|Sobra que a guilhotina leva|3
 Retícula|Pontinhos que Lichtenstein ampliou|3
 Fotolito|Filme transparente da velha gráfica|3
-Serigrafia|Técnica das Marilyns de Warhol|2
+Serigrafia|Leva a estampa da tela à camiseta|2
 Warhol|Tinha a Fábrica e a banana na capa|2
 Lombada|Costas do livro, susto do motorista|2
 Colofão|Nota final com a fonte e o papel do livro|3
@@ -891,7 +891,7 @@ Casa|A (?) da Cascata foi obra de Wright|2
 Torre|A (?) de Tatlin nunca saiu da maquete|2
 Tatlin|Vladimir da torre inclinada que não se ergueu|3
 Ponte|Liga margens, ou tela e código|1
-Muro|Tela gratuita do grafiteiro|1
+Muro|O (?) de Berlim tinha grafite de um lado só|3
 Parede|Tem ouvidos e, às vezes, papel|1
 Teto|O (?) da Sistina deu torcicolo|1
 Piso|Taco, porcelanato ou salário mínimo|1
@@ -940,7 +940,7 @@ Agenda|Caderno que janeiro usa e março abandona|1
 Giz de cera|Lápis gorducho da pré-escola|1
 Aquarela|Pintura de água e música de Toquinho|1
 Óleo|Tinta que demora semanas para secar|1
-Têmpera|Tinta com gema de ovo|2
+Têmpera|Botticelli pintou a Vênus com ela, sem óleo|3
 Afresco|Pintura que entra no reboco úmido|2
 Gravura|Imagem que nasce em série|2
 Xilogravura|Matriz de madeira do cordel|2
@@ -968,7 +968,7 @@ Lento|Transição de dois segundos|1
 Easing|Aceleração suave da animação|3
 Loop|Animação que não acaba|2
 Quadro-chave|Marco da animação na linha do tempo|3
-Pixar|Estúdio da luminária saltitante|1
+Pixar|Estúdio que Steve Jobs comprou de Lucas|3
 Luxo|Luminária mascote da Pixar|2
 Disney|Criou o rato antes do mouse|1
 Tron|Filme de linhas de neon dentro do computador|3
@@ -976,7 +976,7 @@ Bond|James das aberturas de Maurice Binder|2
 Kubrick|Diretor fã de simetria e de Futura|2
 Wes|Anderson dos quadros simétricos em tom pastel|2
 Hitchcock|Contratou Saul Bass para dar vertigem|2
-Ghibli|Estúdio de Totoro|2
+Ghibli|Estúdio onde Miyazaki desenha à mão|2
 Alt|Texto que descreve a imagem para quem não vê|3
 Aria|Prefixo dos atributos de acessibilidade|3
 Braille|Alfabeto de seis pontos em relevo|1

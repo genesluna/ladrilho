@@ -393,7 +393,7 @@ Aura|Halo que Benjamin viu sumir da arte|2
 Austero|Rígido, sem luxo|1
 Avante|Para a frente, em marcha|1
 Avatar|Encarnação de Vishnu, ou foto de perfil|1
-Avesso|O lado de dentro da roupa|1
+Avesso|Mostra a etiqueta e a costura|1
 Azáfama|Correria de véspera|2
 Azedume|Mau humor com gosto de limão|1
 Azinhavre|Verde que cobre o cobre|3
@@ -610,7 +610,7 @@ Furtivo|Olhar às escondidas|1
 Fustigar|Açoitar, castigar com vara|2
 Galhardo|Elegante e valente|2
 Galhofa|Gracejo; Brás Cubas usou a pena dela|2
-Gárgula|Monstro de pedra que cospe chuva|1
+Gárgula|Calha com cara feia|2
 Garrido|Vistoso, enfeitado|3
 Garrulice|Mania de falar demais|3
 Gárrulo|Tagarela como passarinho|3
@@ -834,7 +834,7 @@ Pecúlio|Dinheiro juntado aos poucos|2
 Pedante|Corrige o português dos outros|1
 Pélago|Mar profundo|3
 Penúria|Miséria extrema|1
-Penumbra|Quase sombra|1
+Penumbra|Meia-luz boa para segredo|2
 Peremptório|"Não" sem apelação|2
 Perjuro|Mentiu depois de pôr a mão na Bíblia|2
 Petiz|Criança pequena|2
@@ -935,7 +935,7 @@ Singelo|Simples e bonito|1
 Sinônimo|Lábaro, em relação a estandarte|1
 Sintaxe|O lugar de cada termo na frase|1
 Sinecura|Emprego que não dá trabalho|2
-Siso|Dente do juízo|1
+Siso|Juízo que o dentista arranca|2
 Soberba|Pecado de Lúcifer|1
 Sóbrio|O motorista da rodada|1
 Sôfrego|Come sem mastigar|2
@@ -1039,7 +1039,7 @@ Vulto|Sombra que passa, ou figura histórica|2
 Xeque|Ameaça ao rei|1
 Xenofobia|Aversão ao estrangeiro|1
 Zéfiro|Vento suave do oeste|3
-Zênite|Ponto do céu sobre a cabeça|2
+Zênite|Auge, para quem olha para cima|3
 Zanga|Raiva pequena|1
 Zeugma|Omite o verbo já dito|3
 Zumbir|Fazer como o mosquito às três da manhã|1

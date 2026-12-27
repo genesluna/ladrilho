@@ -197,7 +197,7 @@ Garçom|Em Sartre, exemplo de má-fé no café|3
 Café|Escritório parisiense do existencialismo|2
 Inferno|São os outros, em Sartre|1
 Outros|São o inferno, na peça de Sartre|1
-Beauvoir|Ninguém nasce mulher, escreveu ela|2
+Beauvoir|O Segundo Sexo é dela|2
 Simone|De Beauvoir ou Weil|2
 Mulher|Torna-se, segundo Beauvoir|1
 Camus|Imaginou Sísifo feliz|2

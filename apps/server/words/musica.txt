@@ -489,7 +489,7 @@ Baleiro|Zeca maranhense, de doce nome|2
 Céu|Cantora paulistana de nome lá no alto|2
 Criolo|Não viu amor em SP|3
 Aragão|Jorge de Malandro e do Fundo de Quintal|3
-Beth|Carvalho, madrinha do samba|1
+Beth|Voz de Vou Festejar, do pagode ao estádio|2
 Carvalho|Beth que não perdia o Cacique de Ramos|2
 Cacique|De Ramos, bloco à sombra da tamarineira|2
 Clara|Nunes, a guerreira do samba|2
@@ -499,7 +499,7 @@ Lara|Dona Ivone do Sonho Meu|2
 Clementina|De Jesus, descoberta aos sessenta e poucos|3
 Jamelão|Voz da Mangueira que odiava ser "puxador"|3
 Mangueira|Verde e rosa, no pé do morro|1
-Portela|Escola da águia, azul e branca|1
+Portela|Paulinho da Viola viu um rio passar nela|2
 Candeia|Sambista e luz de azeite|3
 Monarco|Bamba da Portela com pose de rei|3
 Paulinho|Da Viola, portelense de fala mansa|2
@@ -514,7 +514,7 @@ Camélia|Caiu do galho na marchinha|2
 Braguinha|Letrista de Carinhoso, dito João de Barro|3
 Lamartine|Babo, autor de hinos de clubes cariocas|3
 Babo|Lamartine que musicou meio Campeonato Carioca|3
-Ary|Barroso, da Aquarela e da gaitinha|2
+Ary|Locutor que tocava gaita a cada gol|3
 Barroso|Ary, flamenguista de microfone|2
 Valente|Assis de Brasil Pandeiro|3
 Dalva|De Oliveira, estrela do rádio|3
@@ -1124,7 +1124,7 @@ Cavaco|Pequeno de quatro cordas do pagode|1
 Bandolim|Instrumento de Jacob|2
 Alaúde|Cordas de trovador medieval|2
 Cítara|Ravi Shankar a ensinou a um beatle|2
-Rabeca|Prima rústica do violino|2
+Rabeca|Puxa o cavalo-marinho em Pernambuco|3
 Triângulo|Tem três lados e tilinta no baião|1
 Gongo|Bate no fim do round|1
 Sino|Quasímodo ficou surdo com ele|1
@@ -1169,7 +1169,7 @@ Tango|Pensamento triste que se dança|1
 Samba|Agoniza mas não morre|1
 Choro|Pixinguinha tocava sem lágrimas|1
 Baião|Luiz Gonzaga ensinou como se dança|1
-Frevo|Dança de sombrinha|1
+Frevo|Vassourinhas é o hino dele|3
 Forró|Arrasta o pé no São João|1
 Xote|Ritmo que pede rosto colado|1
 Maxixe|Dança escandalosa, ou legume do cozido|1
@@ -1195,17 +1195,17 @@ Buarque|Sobrenome de quem viu a banda passar|1
 Caetano|Leãozinho, Sampa e caracóis|1
 Gil|Baiano que mandou aquele abraço|1
 Gal|A Costa da Tropicália|1
-Bethânia|Irmã de Caetano|1
+Bethânia|Substituiu Nara Leão no show Opinião|3
 Mutantes|Tocaram com Gil "Domingo no Parque"|2
 Rita|Lee, a padroeira da ovelha negra|1
 Raul|Metamorfose ambulante|1
 Seixas|Sobrenome do Maluco Beleza|1
 Tim|Maia do Vale Tudo|1
 Djavan|Autor de Oceano e Flor de Lis|1
-Milton|Voz da Travessia|1
-Lô|Borges do Clube da Esquina|2
+Milton|Bituca, para os amigos|2
+Lô|Compôs O Trem Azul com Ronaldo Bastos|3
 Travessia|Canção que lançou Milton Nascimento|1
-Alcione|Marrom do samba|1
+Alcione|Maranhense que canta e toca trompete|3
 Cartola|Sambista de As Rosas não Falam|1
 Adoniran|Não podia perder o Trem das Onze|1
 Pixinguinha|Autor de Carinhoso|1
@@ -1217,11 +1217,11 @@ Caymmi|Perguntou o que é que a baiana tem|1
 Miranda|Carmen das frutas na cabeça|1
 Cássia|Eller do Acústico|1
 Cazuza|Exagerado do Barão Vermelho|1
-Renato|Russo da Legião|1
+Renato|Escreveu Faroeste Caboclo sem refrão|3
 Legião|Banda de Faroeste Caboclo|1
 Titãs|Banda de Cabeça Dinossauro|1
 Paralamas|Banda de Herbert, Bi e Barone|1
-Skank|Banda mineira de Garota Nacional|1
+Skank|Banda de Samuel Rosa|1
 Sepultura|Metal mineiro que conquistou o mundo|1
 Racionais|Grupo de Sobrevivendo no Inferno|2
 Emicida|Rapper de AmarElo|2

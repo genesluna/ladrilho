@@ -2,7 +2,7 @@
 Set|Lugar da filmagem, onde se pede silêncio|1
 Câmera|Encará-la é quebrar a quarta parede|1
 Ação|Grito do diretor, ou gênero de explosões|1
-Lente|Olho de vidro da câmera|1
+Lente|Grande angular, estica o nariz de perto|2
 Foco|Nitidez da imagem ou da reunião|1
 Luz|Vem antes de "câmera, ação"|1
 Filtro|Suaviza a luz, o café e o Instagram|1
@@ -1048,7 +1048,7 @@ Defunto|Sucupira não tinha um para o cemitério|1
 Isaura|Escrava de Lucélia Santos vista na China|1
 Lucélia|Santos, estrela da Escrava Isaura|2
 Leôncio|Senhor cruel da escrava Isaura|2
-Juma|Marruá que vira onça|2
+Juma|Cristiana Oliveira e Alanis Guillen a viveram|2
 Onça|Forma de Juma quando fica com reiva|1
 Pantanal|Novela de águas, onças e banhos de rio|1
 Tufão|Marido enganado de Carminha|2
@@ -1075,7 +1075,7 @@ Rui|Noivo de Vani|3
 Raimundo|Professor da Escolinha, com salário ó|1
 Anysio|Chico de mais de duzentos personagens|1
 Bozó|Dizia trabalhar na Globo|2
-Jô|Viva o Gordo, e um beijo dele|1
+Jô|Entrevistava com caneca e sexteto|2
 Gordo|Beijo de Jô, ou par do Magro|1
 Magro|Stan Laurel, no Brasil|1
 Nino|Aprendiz de feiticeiro de trezentos anos|2
@@ -1106,11 +1106,11 @@ Rosebud|Última palavra do cidadão Kane|3
 Hitchcock|Fazia pontas nos próprios filmes de suspense|1
 Kubrick|Dirigiu uma odisseia, um hotel e uma laranja|2
 Kurosawa|Diretor dos sete samurais|2
-Ator|Vive de ser outra pessoa|1
+Ator|Chora quando mandam|1
 Atriz|Fernanda Montenegro, por ofício|1
 Roteiro|O filme antes do filme|1
 Elenco|Escalação do filme|1
-Figurino|Roupa do personagem|1
+Figurino|Entrega a época antes da primeira fala|2
 Cenário|Mobília da ficção|1
 Estreia|Noite de nervos no teatro|1
 Ribalta|Luzes de Chaplin|2
@@ -1216,12 +1216,12 @@ Glauber|Uma câmera na mão, uma ideia na cabeça|2
 Rocha|Sobrenome do diretor de Terra em Transe|2
 Central|Estação de Walter Salles|1
 Salles|Diretor de Ainda Estou Aqui|1
-Dora|Escreve cartas em Central do Brasil|2
+Dora|Exploradora de mochila falante|1
 Josué|Menino que procura o pai em Central do Brasil|2
 Bacurau|Vilarejo que some do mapa|2
 Coutinho|Documentarista de Edifício Master|3
 Mazzaropi|Jeca do cinema nacional|2
-Chanchada|Comédia da Atlântida|2
+Chanchada|Oscarito e Grande Otelo reinavam nela|2
 Oscarito|Parceiro de Grande Otelo|2
 Trapalhões|Didi, Dedé, Mussum e Zacarias|1
 Mussum|Cacildis, era um trapalhão|1
@@ -1233,7 +1233,7 @@ Carminha|Adriana Esteves no lixão|2
 Novela|Vício das nove da noite|1
 Anime|Desenho japonês|1
 Groot|Árvore de uma frase só|2
-Thanos|Estalou os dedos e metade sumiu|1
+Thanos|Colecionava joias do infinito na luva|2
 Dumbo|Elefante que voa com as orelhas|1
 Bambi|Perdeu a mãe e traumatizou gerações|1
 Simba|Hamlet da savana|1

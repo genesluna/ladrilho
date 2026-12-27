@@ -1212,7 +1212,7 @@ Popó|Baiano campeão no boxe|1
 Meia-lua|Golpe de capoeira ou risco da grande área|1
 Rasteira|Golpe baixo, literal ou não|1
 Frescobol|Esporte de praia em que ninguém perde|1
-Peteca|Não a deixe cair|1
+Peteca|Tem penas, mas só voa no tapa|1
 Bocha|Bolas de madeira dos descendentes de italianos|1
 Sinuca|Mesa de Rui Chapéu ou situação difícil|1
 Tênis|Vantagem, saque e silêncio na plateia|1

@@ -243,7 +243,7 @@ Premissa|De duas delas sai a conclusão|2
 Conclusão|Última parte do silogismo e da tese|1
 Silogismo|Prova que Sócrates é mortal|2
 Sócrates|Mortal, conforme todo livro de lógica|2
-Mortal|O que Sócrates é, por silogismo|2
+Mortal|Tem uma vida só e não salva a partida|2
 Axioma|Verdade que dispensa prova|2
 Teorema|O (?) de Fermat esperou 358 anos por prova|2
 Fermat|Disse ter a prova, mas faltou margem|3
@@ -278,7 +278,7 @@ Russell|Perguntou quem barbeia o barbeiro|3
 Barbeiro|Paradoxo de Russell com espuma e navalha|2
 Teseu|Dono do navio de peças todas trocadas|2
 Navio|O (?) de Teseu trocou todas as tábuas|2
-Gödel|Provou que nem tudo se prova|3
+Gödel|Passeava com Einstein em Princeton|3
 Hempel|Viu nos corvos pretos um paradoxo|3
 Corvo|Preto, confirma a hipótese de Hempel|2
 Cisne|O (?) negro derruba a certeza|2
@@ -467,7 +467,7 @@ Leigo|O melhor testador de usabilidade|2
 Criança|Testadora impiedosa de brinquedo e interface|2
 Avó|Teste de usabilidade com bolo no final|2
 Clique|Duplo, cria dois pedidos iguais|1
-Pressa|Inimiga da perfeição|1
+Pressa|Quem tem come cru|1
 Perfeição|Dela a pressa é inimiga|1
 Pronto|Palavra que cada um define a seu modo|2
 Feito|É melhor que impecável, dizem os apressados|1
@@ -478,7 +478,7 @@ Crosby|Defendeu o zero defeito|3
 Shewhart|Pai das cartas de controle|3
 Feigenbaum|Quis a qualidade total na empresa inteira|3
 Toyota|Fez da parada da linha uma virtude|2
-Kaizen|Melhoria contínua, em japonês|3
+Kaizen|Cem melhorias pequenas, nenhuma revolução|2
 Jidoka|Máquina que para sozinha ao errar, na Toyota|3
 Andon|Cordão que o operário puxa para parar tudo|3
 Kanban|Cartão japonês que puxa o trabalho|2
@@ -760,7 +760,7 @@ Verídico|Baseado em fatos|1
 Sincero|Dá feedback sem anestesia|1
 Honesto|Diógenes o procurava de lanterna|2
 Diógenes|Buscava um homem honesto de lanterna|3
-Lanterna|Diógenes a acendia de dia|2
+Lanterna|Do celular, acha o que caiu atrás do sofá|1
 Curioso|Assim é o testador, e era o gato do ditado|1
 Atento|Quem lê até as letras miúdas|1
 Detalhe|O diabo mora nele|1

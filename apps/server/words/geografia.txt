@@ -644,7 +644,7 @@ Placa|A (?) tectônica anda centímetros por ano|2
 Tremor|A terra o sente antes da mesa|2
 Sismo|Terremoto, para o jornal português|2
 Terremoto|Treino obrigatório nas escolas japonesas|1
-Richter|Americano da escala de terremotos|1
+Richter|Cada ponto dele treme dez vezes mais|3
 Epicentro|Alfinete no mapa do sismólogo|2
 Pangeia|Continente único antes da separação|2
 Gondwana|Sul da Pangeia|3
@@ -900,7 +900,7 @@ Bandeira|Pico do Caparaó|2
 Marumbi|Pico paranaense de montanhistas|3
 Espinhaço|Serra que corre de Minas à Bahia|3
 Cipó|Serra mineira de cachoeiras|3
-Capivara|Serra piauiense das pinturas|2
+Capivara|Serra em São Raimundo Nonato|3
 Ibiapaba|Serra cearense de clima ameno|3
 Ubajara|Gruta e bondinho no Ceará|3
 Bodoquena|Serra vizinha de Bonito|3

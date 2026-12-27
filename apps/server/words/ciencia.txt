@@ -634,7 +634,7 @@ Icosaedro|Dado de vinte faces do RPG|3
 Polígono|Figura fechada de lados retos|1
 Triângulo|Amoroso, das Bermudas ou isósceles|1
 Quadrado|Lados iguais, ou pessoa careta|1
-Losango|Forma do amarelo na bandeira|1
+Losango|Quadrado que se espreguiçou|2
 Rombo|Losango, ou prejuízo no caixa|2
 Trapezoide|Osso do punho com forma de geometria|3
 Pentágono|Cinco lados, e QG militar americano|1
@@ -769,7 +769,7 @@ Watson|Dupla de Crick ou de Holmes|2
 Crick|Parceiro de Watson na hélice|3
 Franklin|A foto 51 era dela, ou a pipa era dele|2
 Goodall|Batizou chimpanzés em Gombe|3
-Oswaldo|Cruz que enfrentou a Revolta da Vacina|1
+Oswaldo|Cruz do castelo mourisco de Manguinhos|3
 Chagas|Descobriu doença, parasita e vetor|2
 Vital Brazil|Pai do soro contra picada de cobra|2
 Nise|Psiquiatra que trocou choque por pincel|3

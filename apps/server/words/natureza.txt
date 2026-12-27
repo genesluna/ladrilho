@@ -147,7 +147,7 @@ Papagaio|Repete fofoca|1
 Jandaia|Canta na carnaúba de Iracema|3
 Periquito|Verde como o Palmeiras|1
 Beija-flor|Voa de marcha à ré|1
-Sabiá|Canta nas palmeiras de Gonçalves Dias|1
+Sabiá|Ave-símbolo do Brasil, de peito laranja|2
 Bem-te-vi|Dedura todo mundo em três sílabas|1
 João-de-barro|Pedreiro com asas|1
 Pardal|Imigrante europeu de toda praça|1
@@ -638,7 +638,7 @@ Areia|Quartzo miúdo na sunga|1
 Argila|Barro do oleiro|1
 Barro|Suja a bota e vira telha|1
 Ardósia|Pedra da lousa e do piso|2
-Xisto|Rocha que se abre em folhas|2
+Xisto|Rocha que dá óleo no Paraná|3
 Quartzito|Pedra de São Tomé das Letras|3
 Pedra-pomes|Rocha que boia e lixa calcanhar|1
 Ágata|Pedra em faixas, xará de Christie|2
@@ -694,7 +694,7 @@ Ilha|Nenhum homem é uma, dizia Donne|1
 Arquipélago|Reunião de ilhas|1
 Istmo|Panamá é um, cortado|2
 Península|Quase ilha, como a Ibérica|1
-Cabo|O (?) da Boa Esperança já foi das Tormentas|1
+Cabo|O (?) Frio fica no litoral fluminense|1
 Baía|Guanabara é uma|1
 Golfo|Mar que entrou na terra|1
 Enseada|Curva do mar em Botafogo|2
@@ -810,7 +810,7 @@ Lua|Cheia para o lobisomem|1
 Estrela|A (?) de Belém guiou três reis|1
 Terra|Planeta com nome do que cobre 30% dele|1
 Ar|Mistura invisível que o vento leva|1
-Água|Mole em pedra dura|1
+Água|Sobra tanto que Terra é nome errado|2
 Fogo|Limpa e renova o cerrado, com medida|2
 Queimada|Fumaça na mata, jogo na escola|1
 Cinza|Restou do fogo e da quarta-feira|1
