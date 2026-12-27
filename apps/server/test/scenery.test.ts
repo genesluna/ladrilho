@@ -1,4 +1,11 @@
-import { fitting, SCENERIES, sceneryOf, type Scenery, type ServerMsg, type ThemeId } from '@ladrilho/shared';
+import {
+  fitting,
+  SCENERIES,
+  sceneryOf,
+  type Scenery,
+  type ServerMsg,
+  type ThemeId,
+} from '@ladrilho/shared';
 import { describe, expect, it } from 'vitest';
 import { Room } from '../src/game/room.ts';
 
@@ -21,7 +28,9 @@ describe('cenário automático', () => {
     expect(ids(['geografia', 'dev'])).toEqual(['a', 'b']);
     expect(ids(['mistura'])).toEqual(['padrao', 'a', 'b']);
     expect(ids(['cozinha'])).toEqual(['padrao', 'a', 'b']);
-    expect(new Set(SCENERIES.map((_, draw) => sceneryOf('auto', ['mistura'], draw))).size).toBe(SCENERIES.length);
+    expect(new Set(SCENERIES.map((_, draw) => sceneryOf('auto', ['mistura'], draw))).size).toBe(
+      SCENERIES.length,
+    );
   });
 
   it('a escolha da mesa vale mais que os temas', () => {
@@ -32,11 +41,20 @@ describe('cenário automático', () => {
 describe('escolha da mesa', () => {
   it('começa no automático, só muda pelo anfitrião e recusa cenário que não existe', () => {
     const sent: ServerMsg[] = [];
-    const room = new Room('MESA', { send: (_, msg) => sent.push(structuredClone(msg)), deal: async () => ({ main: [], filler: [] }) });
+    const room = new Room('MESA', {
+      send: (_, msg) => sent.push(structuredClone(msg)),
+      deal: async () => ({ main: [], filler: [] }),
+    });
     room.add('ana', 'Ana');
     room.add('bia', 'Bia');
     const options = { t: 'options', themes: ['dev'], pages: ['inteira'], level: 2 } as const;
-    const ask = (who: string, scenery?: unknown) => room.handle(who, { ...options, themes: [...options.themes], pages: [...options.pages], scenery: scenery as never });
+    const ask = (who: string, scenery?: unknown) =>
+      room.handle(who, {
+        ...options,
+        themes: [...options.themes],
+        pages: [...options.pages],
+        scenery: scenery as never,
+      });
 
     expect(room.view().scenery).toBe('auto');
     ask('bia', 'madeira');

@@ -28,7 +28,16 @@ export function returns(rounds: Use[][], window: number): Return[] {
       const before = past.get(grid) ?? [];
       const recent = before.filter((b) => round - b.round <= window);
       const worn = (list: typeof before) => list.some((b) => b.clue === clue);
-      if (before.length) out.push({ grid, clue, round, gap: round - before.at(-1)!.round, soon: recent.length > 0, sameClue: worn(recent), oldClue: worn(before) });
+      if (before.length)
+        out.push({
+          grid,
+          clue,
+          round,
+          gap: round - before.at(-1)!.round,
+          soon: recent.length > 0,
+          sameClue: worn(recent),
+          oldClue: worn(before),
+        });
       past.set(grid, [...before, { round, clue }]);
     }
   });

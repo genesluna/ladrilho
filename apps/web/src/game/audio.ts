@@ -29,7 +29,15 @@ interface AudioStore extends Prefs {
 
 const saved = read<Partial<Prefs>>(kept, KEY);
 export const useAudio = create<AudioStore>(() => ({
-  mic: '', out: '', clean: true, voices: 1, ...saved, mics: [], outs: [], test: 'off', problem: null,
+  mic: '',
+  out: '',
+  clean: true,
+  voices: 1,
+  ...saved,
+  mics: [],
+  outs: [],
+  test: 'off',
+  problem: null,
 }));
 sound.route(useAudio.getState().out);
 
@@ -53,19 +61,29 @@ export function route(audio: HTMLAudioElement) {
 
 export function capture(): Promise<MediaStream> {
   const { mic, clean } = useAudio.getState();
-  if (!navigator.mediaDevices?.getUserMedia) return Promise.reject(new DOMException('', 'SecurityError'));
+  if (!navigator.mediaDevices?.getUserMedia)
+    return Promise.reject(new DOMException('', 'SecurityError'));
   return navigator.mediaDevices.getUserMedia({
     // `ideal`: com o aparelho desplugado, cai no padrão em vez de falhar.
-    audio: { ...(mic && { deviceId: { ideal: mic } }), echoCancellation: clean, noiseSuppression: clean, autoGainControl: true },
+    audio: {
+      ...(mic && { deviceId: { ideal: mic } }),
+      echoCancellation: clean,
+      noiseSuppression: clean,
+      autoGainControl: true,
+    },
   });
 }
 
 export function micProblem(err: unknown): string {
   switch ((err as DOMException).name) {
-    case 'NotFoundError': return 'Nenhum microfone encontrado.';
-    case 'NotReadableError': return 'Outro programa está usando o microfone.';
-    case 'SecurityError': return 'O navegador só libera o microfone em conexão segura (https).';
-    default: return 'Sem acesso ao microfone. Libere nas permissões do navegador.';
+    case 'NotFoundError':
+      return 'Nenhum microfone encontrado.';
+    case 'NotReadableError':
+      return 'Outro programa está usando o microfone.';
+    case 'SecurityError':
+      return 'O navegador só libera o microfone em conexão segura (https).';
+    default:
+      return 'Sem acesso ao microfone. Libere nas permissões do navegador.';
   }
 }
 
@@ -73,7 +91,12 @@ export function micProblem(err: unknown): string {
 export async function listDevices() {
   const all = (await navigator.mediaDevices?.enumerateDevices?.().catch(() => [])) ?? [];
   const of = (kind: MediaDeviceKind) =>
-    all.filter((d) => d.kind === kind && d.label && d.deviceId !== 'default' && d.deviceId !== 'communications').map((d) => ({ id: d.deviceId, name: d.label }));
+    all
+      .filter(
+        (d) =>
+          d.kind === kind && d.label && d.deviceId !== 'default' && d.deviceId !== 'communications',
+      )
+      .map((d) => ({ id: d.deviceId, name: d.label }));
   useAudio.setState({ mics: of('audioinput'), outs: of('audiooutput') });
 }
 navigator.mediaDevices?.addEventListener?.('devicechange', () => void listDevices());

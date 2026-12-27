@@ -8,17 +8,30 @@ import { echo } from '../src/words/echo.ts';
 import type { Source } from '../src/words/files.ts';
 import { echoes } from '../src/words/fresh.ts';
 
-const e = (answer: string, clue: string, more: Partial<Source> = {}): Source => ({ answer, clue, grid: plain(answer), theme: 'dev', level: 1, line: 1, ...more });
-const why = (list: Source[], bank: Record<string, Source[]> = {}) => sift(list, 'dev', bank).out.map((o) => o.why);
+const e = (answer: string, clue: string, more: Partial<Source> = {}): Source => ({
+  answer,
+  clue,
+  grid: plain(answer),
+  theme: 'dev',
+  level: 1,
+  line: 1,
+  ...more,
+});
+const why = (list: Source[], bank: Record<string, Source[]> = {}) =>
+  sift(list, 'dev', bank).out.map((o) => o.why);
 
 describe('dica parecida', () => {
   it('reconhece a mesma ideia pelas palavras cheias, ainda que flexionadas', () => {
-    expect(echo('Surfistas esperam por ela', ['Vai e vem', 'O surfista espera a perfeita'], 2)).toBe('O surfista espera a perfeita');
+    expect(
+      echo('Surfistas esperam por ela', ['Vai e vem', 'O surfista espera a perfeita'], 2),
+    ).toBe('O surfista espera a perfeita');
     expect(echo('Surfistas esperam por ela', ['O surfista espera a perfeita'], 3)).toBeUndefined();
   });
 
   it('não conta palavra de ligação nem o aviso de língua', () => {
-    expect(echo('Casa em inglês, para quem volta', ['Botão em inglês, para quem sai'], 1)).toBeUndefined();
+    expect(
+      echo('Casa em inglês, para quem volta', ['Botão em inglês, para quem sai'], 1),
+    ).toBeUndefined();
   });
 
   it('acusa a dica igual mesmo sem palavra cheia', () => {
@@ -28,30 +41,59 @@ describe('dica parecida', () => {
 
 describe('filtro das regras', () => {
   it('compara com o banco inteiro, e não só com o tema', () => {
-    const bank = { dev: [e('Bit', 'Zero ou um')], curtas: [e('Onda', 'O surfista espera por ela', { theme: 'curtas' })] };
-    expect(why([e('Onda', 'Leva o rádio e o surfista')], bank)).toEqual([expect.stringContaining('surfista espera')]);
+    const bank = {
+      dev: [e('Bit', 'Zero ou um')],
+      curtas: [e('Onda', 'O surfista espera por ela', { theme: 'curtas' })],
+    };
+    expect(why([e('Onda', 'Leva o rádio e o surfista')], bank)).toEqual([
+      expect.stringContaining('surfista espera'),
+    ]);
     expect(why([e('Onda', 'Leva o Wi-Fi pelo ar')], bank)).toEqual([]);
   });
 
   it('compara as candidatas entre si e fica com a primeira', () => {
-    const [first, second] = [e('Fio', 'O mouse perdeu o dele'), e('Fio', 'Rabo que o mouse perdeu', { line: 2 })];
-    expect(sift([first, second], 'dev', {})).toMatchObject({ kept: [first], out: [{ entry: second }] });
+    const [first, second] = [
+      e('Fio', 'O mouse perdeu o dele'),
+      e('Fio', 'Rabo que o mouse perdeu', { line: 2 }),
+    ];
+    expect(sift([first, second], 'dev', {})).toMatchObject({
+      kept: [first],
+      out: [{ entry: second }],
+    });
   });
 
   it('uma candidata reprovada não derruba a seguinte', () => {
-    expect(why([e('Fio', 'O mouse perdeu o dele.'), e('Fio', 'Rabo que o mouse perdeu', { line: 2 })])).toEqual(['dica não termina com ponto']);
+    expect(
+      why([e('Fio', 'O mouse perdeu o dele.'), e('Fio', 'Rabo que o mouse perdeu', { line: 2 })]),
+    ).toEqual(['dica não termina com ponto']);
   });
 
   it('nem quando a resposta é longa ou a dica é a mesma', () => {
-    const [bad, good] = [e('Monitor', 'Mostra tudo na mesa.'), e('Monitor', 'Segunda tela de quem programa', { line: 2 })];
+    const [bad, good] = [
+      e('Monitor', 'Mostra tudo na mesa.'),
+      e('Monitor', 'Segunda tela de quem programa', { line: 2 }),
+    ];
     expect(sift([bad, good], 'dev', {})).toMatchObject({ kept: [good], out: [{ entry: bad }] });
-    const [pipe, cano] = [e('Pipe', 'Leva de um lado a outro.'), e('Cano', 'Leva de um lado a outro', { line: 2 })];
+    const [pipe, cano] = [
+      e('Pipe', 'Leva de um lado a outro.'),
+      e('Cano', 'Leva de um lado a outro', { line: 2 }),
+    ];
     expect(sift([pipe, cano], 'dev', {})).toMatchObject({ kept: [cano], out: [{ entry: pipe }] });
   });
 
   it('entre candidatas boas, a resposta longa e a dica valem para a primeira', () => {
-    expect(why([e('Monitor', 'Mostra tudo na mesa'), e('Monitor', 'Segunda tela de quem programa', { line: 2 })])).toEqual([expect.stringContaining('repetida')]);
-    expect(why([e('Pipe', 'Leva de um lado a outro'), e('Cano', 'Leva de um lado a outro', { line: 2 })])).toEqual([expect.stringContaining('mesma dica')]);
+    expect(
+      why([
+        e('Monitor', 'Mostra tudo na mesa'),
+        e('Monitor', 'Segunda tela de quem programa', { line: 2 }),
+      ]),
+    ).toEqual([expect.stringContaining('repetida')]);
+    expect(
+      why([
+        e('Pipe', 'Leva de um lado a outro'),
+        e('Cano', 'Leva de um lado a outro', { line: 2 }),
+      ]),
+    ).toEqual([expect.stringContaining('mesma dica')]);
   });
 
   it('reprova também o que o conferidor só avisa', () => {
@@ -59,7 +101,11 @@ describe('filtro das regras', () => {
   });
 
   it('reprova a dica que já é de outra resposta do mesmo tamanho', () => {
-    expect(why([e('Liso', 'Sem um tostão')], { brasil: [e('Duro', 'Sem um tostão', { theme: 'brasil' })] })).toHaveLength(1);
+    expect(
+      why([e('Liso', 'Sem um tostão')], {
+        brasil: [e('Duro', 'Sem um tostão', { theme: 'brasil' })],
+      }),
+    ).toHaveLength(1);
   });
 });
 
@@ -67,14 +113,23 @@ describe('prova às cegas', () => {
   it('não mostra a resposta, e só dá letras fora do nível leve', () => {
     expect(crossed(e('Cache', 'x', { level: 2 }))).toBe('_A_H_');
     expect(crossed(e('Cache', 'x'))).toBe('_____');
-    expect(exam([e('Cache', 'Guarda para não buscar de novo', { line: 7 })])).toBe('7|Guarda para não buscar de novo|5|_____');
+    expect(exam([e('Cache', 'Guarda para não buscar de novo', { line: 7 })])).toBe(
+      '7|Guarda para não buscar de novo|5|_____',
+    );
   });
 
   it('só passa quem chega à resposta, e só a ela', () => {
-    const list = ['Email', 'Rede', 'Cabo', 'Site', 'Voz'].map((answer, k) => e(answer, 'x', { line: k + 1 }));
+    const list = ['Email', 'Rede', 'Cabo', 'Site', 'Voz'].map((answer, k) =>
+      e(answer, 'x', { line: k + 1 }),
+    );
     const { kept, out } = solved(list, '1|EMAIL\n2|rede, Cabo\n3|Fios\n4|\n');
     expect(kept.map((k) => k.answer)).toEqual(['Email']);
-    expect(out.map((o) => o.why)).toEqual(['às cegas, "Cabo" também cabe', 'às cegas, deu "Fios"', 'às cegas, sem resposta', 'às cegas, sem resposta']);
+    expect(out.map((o) => o.why)).toEqual([
+      'às cegas, "Cabo" também cabe',
+      'às cegas, deu "Fios"',
+      'às cegas, sem resposta',
+      'às cegas, sem resposta',
+    ]);
   });
 
   it('aceita a grafia com ou sem acento', () => {
@@ -86,21 +141,36 @@ describe('prova às cegas', () => {
     // Cache médio mostra _A_H_: "Tacho" respeita as letras, e "Pilha" não.
     const cache = e('Cache', 'x', { level: 2 });
     expect(solved([cache], '1|cache, pilha').kept).toHaveLength(1);
-    expect(solved([cache], '1|cache, tacho').out.map((o) => o.why)).toEqual(['às cegas, "tacho" também cabe']);
+    expect(solved([cache], '1|cache, tacho').out.map((o) => o.why)).toEqual([
+      'às cegas, "tacho" também cabe',
+    ]);
   });
 });
 
 describe('critérios', () => {
   it('só passa quem tem sim nas cinco', () => {
     const list = [1, 2, 3, 4].map((line) => e('Bit', 'x', { line }));
-    const { kept, out } = voted(list, '1|sim, Sim, sim, sim, sim\n2|sim, não, sim, dúvida, sim\n3|sim, sim, sim, sim\n');
+    const { kept, out } = voted(
+      list,
+      '1|sim, Sim, sim, sim, sim\n2|sim, não, sim, dúvida, sim\n3|sim, sim, sim, sim\n',
+    );
     expect(kept.map((k) => k.line)).toEqual([1]);
-    expect(out.map((o) => o.why)).toEqual(['critério: resposta única, interesse', 'sem os cinco votos', 'sem os cinco votos']);
+    expect(out.map((o) => o.why)).toEqual([
+      'critério: resposta única, interesse',
+      'sem os cinco votos',
+      'sem os cinco votos',
+    ]);
   });
 
   it('mostra ao leitor as dicas que a resposta já tem, sem repetir', () => {
-    const old = [e('Onda', 'Vai e vem', { theme: 'a' }), e('Onda', 'Vai e vem', { theme: 'b' }), e('Mar', 'Azul')];
-    expect(sheet([e('Onda', 'Leva o Wi-Fi')], { a: old })).toBe('1|Onda|Leva o Wi-Fi|1\n    já tem: Vai e vem');
+    const old = [
+      e('Onda', 'Vai e vem', { theme: 'a' }),
+      e('Onda', 'Vai e vem', { theme: 'b' }),
+      e('Mar', 'Azul'),
+    ];
+    expect(sheet([e('Onda', 'Leva o Wi-Fi')], { a: old })).toBe(
+      '1|Onda|Leva o Wi-Fi|1\n    já tem: Vai e vem',
+    );
   });
 });
 
@@ -108,7 +178,10 @@ describe('releitura', () => {
   const list = [e('Fio', 'x', { line: 3 }), e('Voz', 'x', { line: 8 })];
 
   it('tira o que foi cortado, com o motivo', () => {
-    expect(reread(list, '8|definição\n')).toMatchObject({ kept: [list[0]], out: [{ entry: list[1], why: 'definição' }] });
+    expect(reread(list, '8|definição\n')).toMatchObject({
+      kept: [list[0]],
+      out: [{ entry: list[1], why: 'definição' }],
+    });
     expect(reread(list, '').kept).toEqual(list);
   });
 
@@ -124,7 +197,10 @@ describe('lote na pasta', () => {
   const get = (name: string) => readFileSync(join(dir, name), 'utf8');
   beforeEach(() => {
     dir = mkdtempSync(join(tmpdir(), 'lote-'));
-    put('candidatas.txt', 'Email|Carta que chega em segundos|1\nCabo|Liga as coisas|1\nVoz|A Alexa obedece a ela|1\nFio|Acaba com ponto.|1\n');
+    put(
+      'candidatas.txt',
+      'Email|Carta que chega em segundos|1\nCabo|Liga as coisas|1\nVoz|A Alexa obedece a ela|1\nFio|Acaba com ponto.|1\n',
+    );
   });
   afterEach(() => rmSync(dir, { recursive: true }));
 
@@ -158,7 +234,9 @@ describe('dicas novas no PR', () => {
 
   it('acusa a nova que repete a ideia de outra', () => {
     const fresh = e('Onda', 'Espera de todo surfista', { theme: 'qa' });
-    expect(echoes(old, [...old, fresh])).toEqual([{ entries: [fresh], what: 'parecida com "O surfista espera por ela"' }]);
+    expect(echoes(old, [...old, fresh])).toEqual([
+      { entries: [fresh], what: 'parecida com "O surfista espera por ela"' },
+    ]);
   });
 
   it('deixa reescrever uma dica: a antiga já não está no banco', () => {
@@ -174,12 +252,16 @@ describe('dicas novas no PR', () => {
 
   it('deixa retocar num tema a dica que está igual em outro', () => {
     const twin = { ...old[0], theme: 'natureza' };
-    expect(echoes([old[0], twin], [old[0], { ...twin, clue: 'O surfista espera sempre por ela' }])).toEqual([]);
+    expect(
+      echoes([old[0], twin], [old[0], { ...twin, clue: 'O surfista espera sempre por ela' }]),
+    ).toEqual([]);
   });
 
   it('acusa a cópia de uma dica que já está em outro tema', () => {
     const copy = { ...old[0], theme: 'natureza' };
-    expect(echoes([old[0]], [copy, old[0]])).toEqual([{ entries: [copy], what: 'já está em dev.txt' }]);
+    expect(echoes([old[0]], [copy, old[0]])).toEqual([
+      { entries: [copy], what: 'já está em dev.txt' },
+    ]);
     // Retocar até ficar igual a outra também é copiar.
     expect(echoes(old, [old[0], copy])).toHaveLength(1);
   });

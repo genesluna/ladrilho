@@ -22,14 +22,34 @@ export function Finish() {
         <LeaveButton />
       </header>
       <div className="scroll">
-        <p className="lead">{s(game.puzzle.words.length, 'palavra', 'palavras')} em {clock(game.took ?? 0)}{opened > 0 && `, ${s(opened, 'aberta', 'abertas')} pela mesa`}.</p>
+        <p className="lead">
+          {s(game.puzzle.words.length, 'palavra', 'palavras')} em {clock(game.took ?? 0)}
+          {opened > 0 && `, ${s(opened, 'aberta', 'abertas')} pela mesa`}.
+        </p>
         <ol className="rank">
           {rank.map((p, i) => (
-            <li key={p.id} style={{ '--glaze': `var(--glaze-${p.color})`, '--w': p.score / top, '--i': i } as React.CSSProperties}>
+            <li
+              key={p.id}
+              style={
+                {
+                  '--glaze': `var(--glaze-${p.color})`,
+                  '--w': p.score / top,
+                  '--i': i,
+                } as React.CSSProperties
+              }
+            >
               <Avatar p={p} />
               <div>
                 <b>{p.name}</b>
-                <small>{[s(p.words, 'palavra', 'palavras'), p.assists && s(p.assists, 'assistência', 'assistências'), p.misses && s(p.misses, 'furo', 'furos')].filter(Boolean).join(', ')}</small>
+                <small>
+                  {[
+                    s(p.words, 'palavra', 'palavras'),
+                    p.assists && s(p.assists, 'assistência', 'assistências'),
+                    p.misses && s(p.misses, 'furo', 'furos'),
+                  ]
+                    .filter(Boolean)
+                    .join(', ')}
+                </small>
                 <i className="bar" />
               </div>
               <output className="score">{p.score}</output>
@@ -37,7 +57,11 @@ export function Finish() {
           ))}
         </ol>
         <RateRound />
-        <div className="row"><Invite /><VoiceControl /><RankingButton label="Ranking de todas as partidas" /></div>
+        <div className="row">
+          <Invite />
+          <VoiceControl />
+          <RankingButton label="Ranking de todas as partidas" />
+        </div>
         <Setup />
       </div>
     </section>

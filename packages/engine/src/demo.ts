@@ -13,4 +13,6 @@ const text = sketch(g);
 console.log(text.map((r) => r.join(' ')).join('\n'));
 const cells = text.flat();
 const tiny = g.words.filter((p) => p.entry.grid.length === 2).length;
-console.log(`${theme}: ${g.words.length} palavras (${own} do tema, ${tiny} de 2 letras), ${cells.filter((c) => c === '#').length} dicas, ${cells.filter((c) => c === ' ').length} vazias, ${Math.round(performance.now() - t)} ms`);
+console.log(
+  `${theme}: ${g.words.length} palavras (${own} do tema, ${tiny} de 2 letras), ${cells.filter((c) => c === '#').length} dicas, ${cells.filter((c) => c === ' ').length} vazias, ${Math.round(performance.now() - t)} ms`,
+);

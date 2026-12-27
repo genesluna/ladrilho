@@ -39,7 +39,12 @@ describe('normalizeClonePath', () => {
   it('relativizes an absolute path', () => {
     const norm = normalizeClonePath('/repo/apps/server/src/a.ts', REPO_ROOT, ROOTS, () => true);
     assert.equal(norm, 'apps/server/src/a.ts');
-    const long = normalizeClonePath('\\\\?\\/repo/apps/server/src/a.ts', REPO_ROOT, ROOTS, () => true);
+    const long = normalizeClonePath(
+      '\\\\?\\/repo/apps/server/src/a.ts',
+      REPO_ROOT,
+      ROOTS,
+      () => true,
+    );
     assert.equal(long, 'apps/server/src/a.ts');
   });
 

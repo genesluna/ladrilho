@@ -38,11 +38,15 @@ for (let round = 0; round < +rounds; round++) {
   const used = new Map<string, string>();
   for (const kind of PAGES_DEFAULT)
     for (let k = 0; k < PAGES[kind].grids; k++) {
-      const fresh = <T extends { grid: string }>(list: T[]) => list.filter((e) => !used.has(e.grid));
+      const fresh = <T extends { grid: string }>(list: T[]) =>
+        list.filter((e) => !used.has(e.grid));
       const { w, h } = PAGES[kind];
       const t = performance.now();
       try {
-        for (const { entry } of (await generateSoftly({ main: fresh(deal.main), filler: fresh(deal.filler) }, { w, h })).words) used.set(entry.grid, entry.clue);
+        for (const { entry } of (
+          await generateSoftly({ main: fresh(deal.main), filler: fresh(deal.filler) }, { w, h })
+        ).words)
+          used.set(entry.grid, entry.clue);
       } catch {
         failed++;
       }
@@ -68,28 +72,53 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
 const of = (n: number, all: number) => `${n} de ${all} (${pct(n / Math.max(1, all))})`;
 const inRound = (list: typeof back, k: number) => list.filter((b) => b.round === k).length;
 const letters = (n: number, last: number) => (n === last ? `${n}+ letras` : `${n} letras`);
-const often = ([grid, at]: [string, Use[]]) => `${grid}×${at.length}, ${new Set(at.map((u) => u.clue)).size} dicas`;
+const often = ([grid, at]: [string, Use[]]) =>
+  `${grid}×${at.length}, ${new Set(at.map((u) => u.clue)).size} dicas`;
 const longer = (n: number) => (n === 6 ? 'length(grid) >= 6' : `length(grid) = ${n}`);
-console.log(`${theme}, nível ${level}: ${rounds} rodadas a cada ${gap} h, ${Math.round(total / +rounds)} palavras por rodada, grade mais lenta em ${(slowest / 1000).toFixed(1)} s, ${failed} sem fechar`);
-console.log(`${theme === 'mistura' ? 'preferidas da Mistura' : 'do tema'}, por rodada: ${themed.map(pct).join(' ')}`);
-console.log(`já vistas, por rodada: ${history.map((uses, k) => pct(inRound(back, k) / Math.max(1, uses.length))).join(' ')}`);
-console.log(`vistas nas ${SOON} rodadas anteriores: ${history.map((_, k) => inRound(soon, k)).join(' ')}`);
+console.log(
+  `${theme}, nível ${level}: ${rounds} rodadas a cada ${gap} h, ${Math.round(total / +rounds)} palavras por rodada, grade mais lenta em ${(slowest / 1000).toFixed(1)} s, ${failed} sem fechar`,
+);
+console.log(
+  `${theme === 'mistura' ? 'preferidas da Mistura' : 'do tema'}, por rodada: ${themed.map(pct).join(' ')}`,
+);
+console.log(
+  `já vistas, por rodada: ${history.map((uses, k) => pct(inRound(back, k) / Math.max(1, uses.length))).join(' ')}`,
+);
+console.log(
+  `vistas nas ${SOON} rodadas anteriores: ${history.map((_, k) => inRound(soon, k)).join(' ')}`,
+);
 for (const n of [2, 3, 4, 5, 6]) {
   const list = [...seen].filter(([g]) => (n === 6 ? g.length >= 6 : g.length === n));
   const uses = list.reduce((s, [, at]) => s + at.length, 0);
-  const pool = (await db.query<{ n: number }>(`select count(distinct grid)::int as n from words where active and ${longer(n)}`)).rows[0].n;
-  const top = list.filter(([, at]) => at.length > 2).sort((a, b) => b[1].length - a[1].length).slice(0, 10);
-  console.log(`${letters(n, 6)}: ${(uses / +rounds).toFixed(1)} por rodada, ${list.length} diferentes de ${pool} no banco, ${list.filter(([, at]) => at.length > 1).length} repetidas`);
+  const pool = (
+    await db.query<{ n: number }>(
+      `select count(distinct grid)::int as n from words where active and ${longer(n)}`,
+    )
+  ).rows[0].n;
+  const top = list
+    .filter(([, at]) => at.length > 2)
+    .sort((a, b) => b[1].length - a[1].length)
+    .slice(0, 10);
+  console.log(
+    `${letters(n, 6)}: ${(uses / +rounds).toFixed(1)} por rodada, ${list.length} diferentes de ${pool} no banco, ${list.filter(([, at]) => at.length > 1).length} repetidas`,
+  );
   if (top.length) console.log(`  mais repetidas: ${top.map(often).join('; ')}`);
 }
 console.log(`voltaram em até ${SOON} rodadas: ${of(soon.length, total)} palavras`);
-console.log(`  com dica já vista nessas rodadas: ${of(same, soon.length)}; com outra: ${of(soon.length - same, soon.length)}`);
-const bySize = [2, 3, 4, 5].map((n) => `${letters(n, 5)} ${soon.filter((b) => Math.min(b.grid.length, 5) === n).length}`);
+console.log(
+  `  com dica já vista nessas rodadas: ${of(same, soon.length)}; com outra: ${of(soon.length - same, soon.length)}`,
+);
+const bySize = [2, 3, 4, 5].map(
+  (n) => `${letters(n, 5)} ${soon.filter((b) => Math.min(b.grid.length, 5) === n).length}`,
+);
 console.log(`  por tamanho: ${bySize.join(', ')}`);
 console.log(`já vistas desde o começo: ${of(back.length, total)} palavras`);
-console.log(`  com dica já vista em qualquer época: ${of(back.filter((b) => b.oldClue).length, back.length)}`);
+console.log(
+  `  com dica já vista em qualquer época: ${of(back.filter((b) => b.oldClue).length, back.length)}`,
+);
 const gaps = back.map((b) => b.gap);
-const band = (k: number) => (k === GAPS.length ? `mais de ${GAPS.at(-1)}` : `${(GAPS[k - 1] ?? 0) + 1} a ${GAPS[k]}`);
+const band = (k: number) =>
+  k === GAPS.length ? `mais de ${GAPS.at(-1)}` : `${(GAPS[k - 1] ?? 0) + 1} a ${GAPS[k]}`;
 const bands = spread(gaps, GAPS).map((n, k) => `${band(k)}: ${n}`);
 const mean = gaps.reduce((s, g) => s + g, 0) / Math.max(1, gaps.length);
 console.log(`  rodadas até voltar: ${mean.toFixed(1)} em média (${bands.join(', ')})`);

@@ -418,9 +418,7 @@ function main() {
     );
   } catch (error) {
     console.error(`Não consegui comparar com ${args.base}: ${error.message}`);
-    console.error(
-      'A base precisa estar baixada, com o histórico completo (fetch-depth: 0).',
-    );
+    console.error('A base precisa estar baixada, com o histórico completo (fetch-depth: 0).');
     process.exit(2);
   }
 

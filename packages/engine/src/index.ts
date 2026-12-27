@@ -45,12 +45,19 @@ export interface Options {
 }
 
 /** Onde fica a dica de uma palavra: antes da primeira letra ou, na borda, dobrando a esquina. */
-export function clueSpot({ dir, row, col }: Pick<Placement, 'dir' | 'row' | 'col'>): { row: number; col: number } {
+export function clueSpot({ dir, row, col }: Pick<Placement, 'dir' | 'row' | 'col'>): {
+  row: number;
+  col: number;
+} {
   const left = dir === 'A' ? col > 0 : row === 0;
   return left ? { row, col: col - 1 } : { row: row - 1, col };
 }
 
-function* attempts(deal: Deal, { w, h, beam = 700, tries = 14 }: Options, rnd: () => number): Generator<void, Layout> {
+function* attempts(
+  deal: Deal,
+  { w, h, beam = 700, tries = 14 }: Options,
+  rnd: () => number,
+): Generator<void, Layout> {
   for (let k = 0; k < tries; k++) {
     const layout = yield* search(deal, w, h, Math.round(beam * 1.12 ** k), rnd);
     if (layout) return layout;
@@ -67,7 +74,11 @@ export function generate(deal: Deal, opts: Options, rnd: () => number = Math.ran
 }
 
 /** Igual a `generate`, mas cede a vez a cada poucos milissegundos para não travar o servidor. */
-export async function generateSoftly(deal: Deal, opts: Options, rnd: () => number = Math.random): Promise<Layout> {
+export async function generateSoftly(
+  deal: Deal,
+  opts: Options,
+  rnd: () => number = Math.random,
+): Promise<Layout> {
   const run = attempts(deal, opts, rnd);
   for (;;) {
     const step = run.next();

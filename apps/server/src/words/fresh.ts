@@ -36,7 +36,9 @@ export function echoes(before: Source[], now: Source[]): Finding[] {
     const alike = others.map((o) => o.clue).filter((clue) => echo(e.clue, [clue], SHARED));
     if (!alike.length) return [];
     // Retoque: a versão que saiu já tinha as mesmas semelhanças. Cada uma que saiu perdoa uma só.
-    const old = gone.findIndex((g) => g.grid === e.grid && alike.every((clue) => echo(g.clue, [clue], SHARED)));
+    const old = gone.findIndex(
+      (g) => g.grid === e.grid && alike.every((clue) => echo(g.clue, [clue], SHARED)),
+    );
     if (old >= 0) gone.splice(old, 1);
     return old >= 0 ? [] : [{ entries: [e], what: `parecida com "${alike[0]}"` }];
   });
@@ -45,15 +47,22 @@ export function echoes(before: Source[], now: Source[]): Finding[] {
 /** O banco como estava quando a branch saiu de `ref`. */
 function wordsAt(ref: string): Source[] {
   const cwd = fileURLToPath(new URL('../../words', import.meta.url));
-  const git = (...args: string[]) => execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 1 << 26 });
+  const git = (...args: string[]) =>
+    execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 1 << 26 });
   const base = git('merge-base', ref, 'HEAD').trim();
-  const files = git('ls-tree', '--name-only', base, './').split('\n').filter((f) => f.endsWith('.txt'));
+  const files = git('ls-tree', '--name-only', base, './')
+    .split('\n')
+    .filter((f) => f.endsWith('.txt'));
   return files.flatMap((f) => entries(basename(f, '.txt'), git('show', `${base}:./${f}`)));
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const found = echoes(wordsAt(process.argv[2] ?? 'origin/dev'), Object.values(readWords()).flat());
-  for (const { entries: [e], what } of found) console.log(`! ${e.theme}.txt:${e.line}  ${e.answer} | ${e.clue}\n    ${what}`);
+  for (const {
+    entries: [e],
+    what,
+  } of found)
+    console.log(`! ${e.theme}.txt:${e.line}  ${e.answer} | ${e.clue}\n    ${what}`);
   console.log(`${found.length} dicas novas repetem a ideia de outra`);
   process.exitCode = found.length ? 1 : 0;
 }

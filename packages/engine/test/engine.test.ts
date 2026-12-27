@@ -1,6 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { bank, dealOf } from '../src/bank.ts';
-import { clueSpot, generate, generateSoftly, sketch, type Entry, type Layout } from '../src/index.ts';
+import {
+  clueSpot,
+  generate,
+  generateSoftly,
+  sketch,
+  type Entry,
+  type Layout,
+} from '../src/index.ts';
 
 function seeded(seed: number) {
   return () => {
@@ -27,7 +34,9 @@ function audit(g: Layout) {
       owners.set(`${r},${q}`, [...(owners.get(`${r},${q}`) ?? []), id]);
     });
     const clue = clueSpot(p);
-    expect(Math.min(clue.row, clue.col), `${entry.grid} sem casa de dica`).toBeGreaterThanOrEqual(0);
+    expect(Math.min(clue.row, clue.col), `${entry.grid} sem casa de dica`).toBeGreaterThanOrEqual(
+      0,
+    );
     const at = `${clue.row},${clue.col}`;
     exits.set(at, [...(exits.get(at) ?? []), clue.row === row ? 'direita' : 'baixo']);
   });
@@ -42,46 +51,74 @@ function audit(g: Layout) {
   const rows = sketch(g);
   const cols = rows[0].map((_, c) => rows.map((r) => r[c]));
   // Na borda a dica dobra a esquina: duas letras seguidas deixariam uma sem dica, e duas dicas fogem do desenho de revista.
-  for (const [name, line] of [['linha', rows[0]], ['coluna', cols[0]]] as const)
-    expect(line.map((x) => (x === '#' ? '#' : 'L')).join(''), `primeira ${name} sem alternar dica e letra`).toMatch(/^#(L#)*L?$/);
-  for (const [dir, lines] of [['A', rows], ['D', cols]] as const)
+  for (const [name, line] of [
+    ['linha', rows[0]],
+    ['coluna', cols[0]],
+  ] as const)
+    expect(
+      line.map((x) => (x === '#' ? '#' : 'L')).join(''),
+      `primeira ${name} sem alternar dica e letra`,
+    ).toMatch(/^#(L#)*L?$/);
+  for (const [dir, lines] of [
+    ['A', rows],
+    ['D', cols],
+  ] as const)
     lines.forEach((line, a) => {
       for (const m of line.join('').matchAll(/[A-Z]{2,}/g))
-        expect(known, 'sequência sem dica').toContain(`${dir} ${dir === 'A' ? `${a},${m.index}` : `${m.index},${a}`} ${m[0]}`);
+        expect(known, 'sequência sem dica').toContain(
+          `${dir} ${dir === 'A' ? `${a},${m.index}` : `${m.index},${a}`} ${m[0]}`,
+        );
     });
 
   const seen = new Set([0]);
   const todo = [0];
   while (todo.length) {
     const id = todo.pop()!;
-    for (const list of owners.values()) if (list.includes(id)) for (const o of list) if (!seen.has(o)) seen.add(o), todo.push(o);
+    for (const list of owners.values())
+      if (list.includes(id)) for (const o of list) if (!seen.has(o)) (seen.add(o), todo.push(o));
   }
   expect(seen.size, 'grade em pedaços').toBe(g.words.length);
 }
 
 const themes = ['mistura', ...new Set(bank.map((e) => e.theme).filter((t) => t !== 'curtas'))];
-const own = (g: Layout, theme: string) => g.words.filter((p) => p.entry.theme === theme).length / g.words.length;
+const own = (g: Layout, theme: string) =>
+  g.words.filter((p) => p.entry.theme === theme).length / g.words.length;
 
 describe('motor de diretas', () => {
   for (const theme of themes)
-    for (const [w, h] of [[11, 15], [11, 7]])
+    for (const [w, h] of [
+      [11, 15],
+      [11, 7],
+    ])
       it(`${theme} ${w}x${h}: retângulo cheio, válido e conectado`, () => {
         for (let seed = 1; seed <= 2; seed++) {
           const g = generate(dealOf(theme), { w, h }, seeded(seed));
           expect([g.w, g.h]).toEqual([w, h]);
           audit(g);
-          if (theme !== 'mistura') expect(own(g, theme), 'poucas palavras do tema').toBeGreaterThan(0.25);
+          if (theme !== 'mistura')
+            expect(own(g, theme), 'poucas palavras do tema').toBeGreaterThan(0.25);
         }
       });
 
   it('alterna a primeira linha mesmo quando todas as respostas começam pela mesma letra', () => {
     // Com uma inicial só, a busca não tem duas letras para pôr no lugar da dica: saía #P##P na primeira linha.
-    const main = ['PPPPP', 'PABC', 'PPP', 'PA', 'PPB', 'PC', 'PB', 'PPC'].map((grid) => ({ grid, answer: grid, clue: 'Teste', theme: 'teste' }));
+    const main = ['PPPPP', 'PABC', 'PPP', 'PA', 'PPB', 'PC', 'PB', 'PPC'].map((grid) => ({
+      grid,
+      answer: grid,
+      clue: 'Teste',
+      theme: 'teste',
+    }));
     audit(generate({ main, filler: [] }, { w: 5, h: 3 }, seeded(1)));
   });
 
   it('aceita outros formatos', () => {
-    for (const [w, h] of [[7, 7], [8, 6], [13, 9], [9, 13]]) audit(generate(dealOf('mistura'), { w, h }, seeded(3)));
+    for (const [w, h] of [
+      [7, 7],
+      [8, 6],
+      [13, 9],
+      [9, 13],
+    ])
+      audit(generate(dealOf('mistura'), { w, h }, seeded(3)));
   }, 30_000); // confere a validade, não a pressa: cada mudança no banco troca o sorteio, e alguns demoram
 
   it('é determinístico para a mesma semente, e a versão que cede a vez dá o mesmo resultado', async () => {
@@ -93,7 +130,12 @@ describe('motor de diretas', () => {
 
   it('usa as palavras de duas letras só onde a grade não fecha sem elas', () => {
     // Já foram até 17 numa grade em pé: voltavam em toda partida, cada vez com outra dica.
-    const tiny = [1, 2, 3, 4].map((seed) => generate(dealOf('mistura'), { w: 11, h: 15 }, seeded(seed)).words.filter((p) => p.entry.grid.length === 2).length);
+    const tiny = [1, 2, 3, 4].map(
+      (seed) =>
+        generate(dealOf('mistura'), { w: 11, h: 15 }, seeded(seed)).words.filter(
+          (p) => p.entry.grid.length === 2,
+        ).length,
+    );
     expect(tiny.reduce((a, b) => a + b) / tiny.length).toBeLessThanOrEqual(6);
   });
 
@@ -102,7 +144,11 @@ describe('motor de diretas', () => {
     const first = generate(deal, { w: 11, h: 15 }, seeded(5));
     const out = new Set(first.words.map((p) => p.entry.grid));
     const low = (list: Entry[]) => list.map((e) => (out.has(e.grid) ? { ...e, fit: -40 } : e));
-    const again = generate({ main: low(deal.main), filler: low(deal.filler) }, { w: 11, h: 15 }, seeded(5));
+    const again = generate(
+      { main: low(deal.main), filler: low(deal.filler) },
+      { w: 11, h: 15 },
+      seeded(5),
+    );
     expect(again.words.filter((p) => out.has(p.entry.grid)).length).toBeLessThanOrEqual(3);
   });
 

@@ -142,9 +142,7 @@ class Search {
     this.p2 = c > 1 ? now.f[at + c - 2] : 0;
     const { v, hn } = this;
     this.slack =
-      now.slack[s] -
-      (v ? room[v * cols + below + 1] : 0) -
-      (hn ? room[hn * cols + right + 1] : 0);
+      now.slack[s] - (v ? room[v * cols + below + 1] : 0) - (hn ? room[hn * cols + right + 1] : 0);
 
     this.clue();
     if (this.onlyClue()) return;
@@ -171,9 +169,7 @@ class Search {
   private onlyLetter(): boolean {
     const { r, c, v, hn, below, right } = this;
     return (
-      (c === 0 && r > 0 && v === 0) ||
-      (r === 0 && c > 0 && hn === 0) ||
-      (right === 0 && below < 2)
+      (c === 0 && r > 0 && v === 0) || (r === 0 && c > 0 && hn === 0) || (right === 0 && below < 2)
     );
   }
 
@@ -272,7 +268,21 @@ class Search {
       (nh && right ? room[nh * cols + right] : 0);
     const hash = this.rehash(nv, nh, f0, f1, f2);
     const rank = base + slack * 0.75 + this.rnd() * 0.6;
-    this.pool.push({ parent: s, ch, v: nv, h: nh, f0, f1, f2, base, slack, hash, across, down, rank });
+    this.pool.push({
+      parent: s,
+      ch,
+      v: nv,
+      h: nh,
+      f0,
+      f1,
+      f2,
+      base,
+      slack,
+      hash,
+      across,
+      down,
+      rank,
+    });
   }
 
   private value(word: number): number {
@@ -397,7 +407,12 @@ export function search(
 /** Lê as palavras de uma grade pronta, na ordem da leitura. */
 function read(text: string[], w: number, h: number, byGrid: Map<string, Entry>): Placement[] {
   const out: Placement[] = [];
-  const scan = (dir: 'A' | 'D', lines: number, len: number, at: (a: number, b: number) => number) => {
+  const scan = (
+    dir: 'A' | 'D',
+    lines: number,
+    len: number,
+    at: (a: number, b: number) => number,
+  ) => {
     for (let a = 0; a < lines; a++) {
       const line = Array.from({ length: len }, (_, b) => text[at(a, b)]).join('');
       for (const m of line.matchAll(/[A-Z]{2,}/g)) {
@@ -414,7 +429,9 @@ function read(text: string[], w: number, h: number, byGrid: Map<string, Entry>):
 /** Dá para ir de qualquer palavra a qualquer outra pelos cruzamentos? */
 function connected({ w, words }: Layout): boolean {
   const owners = new Map<number, number[]>();
-  const cells = words.map(({ entry, dir, row, col }) => Array.from(entry.grid, (_, k) => row * w + col + k * (dir === 'A' ? 1 : w)));
+  const cells = words.map(({ entry, dir, row, col }) =>
+    Array.from(entry.grid, (_, k) => row * w + col + k * (dir === 'A' ? 1 : w)),
+  );
   cells.forEach((list, id) => list.forEach((i) => owners.set(i, [...(owners.get(i) ?? []), id])));
   const seen = new Set([0]);
   for (const id of seen) for (const i of cells[id]) for (const o of owners.get(i)!) seen.add(o);

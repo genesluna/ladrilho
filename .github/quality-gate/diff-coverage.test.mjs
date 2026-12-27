@@ -163,13 +163,23 @@ describe('normalizeSourcePath', () => {
   const onlyBackendExists = (p) => p.startsWith('apps/server/');
 
   it('resolves a workspace-relative SF against the lcov baseDir', () => {
-    const norm = normalizeSourcePath('src/features/a.ts', 'apps/server', REPO_ROOT, onlyBackendExists);
+    const norm = normalizeSourcePath(
+      'src/features/a.ts',
+      'apps/server',
+      REPO_ROOT,
+      onlyBackendExists,
+    );
     assert.equal(norm, 'apps/server/src/features/a.ts');
   });
 
   it('self-corrects to repo-root-relative when the baseDir guess does not exist', () => {
     const existsRepoRel = (p) => p === 'apps/server/src/x.ts';
-    const norm = normalizeSourcePath('apps/server/src/x.ts', 'apps/server', REPO_ROOT, existsRepoRel);
+    const norm = normalizeSourcePath(
+      'apps/server/src/x.ts',
+      'apps/server',
+      REPO_ROOT,
+      existsRepoRel,
+    );
     assert.equal(norm, 'apps/server/src/x.ts');
   });
 
@@ -384,7 +394,9 @@ describe('runDiffCoverage (end-to-end, in-memory)', () => {
     ].join('\n');
     const result = runDiffCoverage({
       diffText,
-      lcovs: [{ text: ['SF:src/a.ts', 'DA:1,1', 'end_of_record'].join('\n'), baseDir: 'apps/server' }],
+      lcovs: [
+        { text: ['SF:src/a.ts', 'DA:1,1', 'end_of_record'].join('\n'), baseDir: 'apps/server' },
+      ],
       threshold: 80,
       repoRoot: REPO_ROOT,
       fileExists: () => true,
@@ -406,7 +418,10 @@ describe('globToRegExp / buildExcludeMatcher', () => {
   });
 
   it('limits a single * to one path segment', () => {
-    assert.match('apps/server/src/modules/x/dto/y.ts', globToRegExp('apps/server/src/modules/*/dto/**'));
+    assert.match(
+      'apps/server/src/modules/x/dto/y.ts',
+      globToRegExp('apps/server/src/modules/*/dto/**'),
+    );
     assert.doesNotMatch(
       'apps/server/src/modules/x/y/dto/z.ts',
       globToRegExp('apps/server/src/modules/*/dto/**'),

@@ -21,7 +21,16 @@ function sheet(w: number, h: number): [HTMLCanvasElement, Draw] {
   return [canvas, canvas.getContext('2d')!];
 }
 
-function text(c: Draw, s: string, x: number, y: number, size: number, color = INK, font = '"Barlow Condensed", sans-serif', align: CanvasTextAlign = 'left') {
+function text(
+  c: Draw,
+  s: string,
+  x: number,
+  y: number,
+  size: number,
+  color = INK,
+  font = '"Barlow Condensed", sans-serif',
+  align: CanvasTextAlign = 'left',
+) {
   c.font = `600 ${size}px ${font}`;
   c.fillStyle = color;
   c.textAlign = align;
@@ -49,13 +58,20 @@ function wordSearch(c: Draw, x: number, y: number) {
   const cell = 500 / n;
   const rnd = dice(41);
   // Poucas vogais: assim nenhuma palavra aparece por acaso.
-  const grid = Array.from({ length: n }, () => Array.from({ length: n }, () => 'BCDFGLMNPRSTVXZQJH'[Math.floor(rnd() * 18)]));
-  const put = (word: string, col: number, row: number, dx: number, dy: number) => [...word].forEach((ch, k) => (grid[row + dy * k][col + dx * k] = ch));
+  const grid = Array.from({ length: n }, () =>
+    Array.from({ length: n }, () => 'BCDFGLMNPRSTVXZQJH'[Math.floor(rnd() * 18)]),
+  );
+  const put = (word: string, col: number, row: number, dx: number, dy: number) =>
+    [...word].forEach((ch, k) => (grid[row + dy * k][col + dx * k] = ch));
   put('LADRILHO', 2, 2, 1, 0);
   put('PALAVRA', 0, 4, 1, 1);
   put('LETRA', 10, 5, 0, 1);
   box(c, x, y + 72, 500, 500);
-  grid.forEach((line, r) => line.forEach((ch, k) => text(c, ch, x + (k + 0.5) * cell, y + 72 + (r + 0.76) * cell, 34, INK, undefined, 'center')));
+  grid.forEach((line, r) =>
+    line.forEach((ch, k) =>
+      text(c, ch, x + (k + 0.5) * cell, y + 72 + (r + 0.76) * cell, 34, INK, undefined, 'center'),
+    ),
+  );
   c.strokeStyle = PEN;
   c.lineWidth = 5;
   c.beginPath();
@@ -213,7 +229,15 @@ function spotIt(c: Draw, x: number, y: number) {
 }
 
 /** Texto corrido que só se adivinha: linhas de tamanhos variados. */
-function column(c: Draw, head: string, x: number, y: number, w: number, lines: number, seed: number) {
+function column(
+  c: Draw,
+  head: string,
+  x: number,
+  y: number,
+  w: number,
+  lines: number,
+  seed: number,
+) {
   text(c, head, x, y + 36, 42, SPOT);
   const rnd = dice(seed);
   for (let k = 0; k < lines; k++) {
@@ -253,7 +277,13 @@ export function puzzlePage(gl: THREE.WebGLRenderer): THREE.Texture {
 }
 
 /** Folha da grade, em casas: cabeçalho, número e rodapé. O miolo fica em branco, porque a grade é impressa pelo tabuleiro. */
-export function gridPage(gl: THREE.WebGLRenderer, w: number, h: number, number: number, bound: boolean): THREE.Texture {
+export function gridPage(
+  gl: THREE.WebGLRenderer,
+  w: number,
+  h: number,
+  number: number,
+  bound: boolean,
+): THREE.Texture {
   // Até 2048 de lado, que todo celular aceita.
   const scale = Math.min(1.1, 2048 / (h * 100));
   const [canvas, c] = sheet(w * 100 * scale, h * 100 * scale);
@@ -324,7 +354,9 @@ export function coverTexture({ back, ray, title: ink, issue }: Cover): THREE.Tex
     c.fill();
     text(c, ch, x + 44, y + 70, 74, light, '"Young Serif", serif', 'center');
   };
-  [...'PISTA'].forEach((ch, k) => tile(48 + k * 94, 420, ch, ['#cf4f26', '#147a80', '#b57a08', '#3a5bc7', '#8b3a6e'][k]));
+  [...'PISTA'].forEach((ch, k) =>
+    tile(48 + k * 94, 420, ch, ['#cf4f26', '#147a80', '#b57a08', '#3a5bc7', '#8b3a6e'][k]),
+  );
   [...'LETRA'].forEach((ch, k) => k !== 2 && tile(330, 232 + k * 94, ch, '#f6f2e6', '#1d3f9b'));
   c.fillStyle = '#f4efe2';
   c.beginPath();

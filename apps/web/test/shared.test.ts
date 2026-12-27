@@ -1,4 +1,13 @@
-import { clueBends, clueCell, gridOf, hasGroup, plain, themeLabel, toggleGroup, wordCells } from '@ladrilho/shared';
+import {
+  clueBends,
+  clueCell,
+  gridOf,
+  hasGroup,
+  plain,
+  themeLabel,
+  toggleGroup,
+  wordCells,
+} from '@ladrilho/shared';
 import { describe, expect, it } from 'vitest';
 import { AMOR, CACA, GATO, GRIDS, TEMPO, TIO, TREM, WORDS } from './round.ts';
 
@@ -46,7 +55,12 @@ describe('geometria da rodada', () => {
 
 describe('categoria inteira', () => {
   it('um toque marca todos os temas dela e mantém os de fora', () => {
-    expect(toggleGroup(['cozinha', 'dev'], 'mundo')).toEqual(['brasil', 'cozinha', 'esportes', 'dev']);
+    expect(toggleGroup(['cozinha', 'dev'], 'mundo')).toEqual([
+      'brasil',
+      'cozinha',
+      'esportes',
+      'dev',
+    ]);
   });
 
   it('outro toque desmarca só os dela', () => {
@@ -63,7 +77,9 @@ describe('categoria inteira', () => {
     expect(hasGroup(['brasil', 'cozinha'], 'mundo')).toBe(false);
     expect(themeLabel(['brasil', 'cozinha'])).toBe('Brasil e Cozinha');
     expect(themeLabel(['brasil', 'cozinha', 'esportes'])).toBe('Mundo e gente');
-    expect(themeLabel(['filosofia', 'brasil', 'cozinha', 'esportes'])).toBe('Filosofia, Mundo e gente');
+    expect(themeLabel(['filosofia', 'brasil', 'cozinha', 'esportes'])).toBe(
+      'Filosofia, Mundo e gente',
+    );
     expect(themeLabel(['mistura'])).toBe('Mistura');
   });
 });

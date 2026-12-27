@@ -5,7 +5,9 @@ const file = (path: string) => readFileSync(new URL(`../${path}`, import.meta.ur
 
 it('o manifesto está ligado à página e cada ícone tem o tamanho que anuncia', () => {
   expect(file('index.html').toString()).toContain('rel="manifest" href="/manifest.webmanifest"');
-  const { icons } = JSON.parse(file('public/manifest.webmanifest').toString()) as { icons: { src: string; sizes: string }[] };
+  const { icons } = JSON.parse(file('public/manifest.webmanifest').toString()) as {
+    icons: { src: string; sizes: string }[];
+  };
   for (const { src, sizes } of icons) {
     const png = file(`public${src}`);
     expect(`${png.readUInt32BE(16)}x${png.readUInt32BE(20)}`, src).toBe(sizes);

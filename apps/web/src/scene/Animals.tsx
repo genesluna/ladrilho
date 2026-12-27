@@ -12,7 +12,16 @@ import { calm } from './view.ts';
 const SIZE = 1.5;
 const BASE = 0.14;
 const puck = new THREE.LatheGeometry(
-  [[0, 0], [0.5, 0], [0.54, 0.02], [0.55, 0.06], [0.54, 0.11], [0.5, BASE], [0, BASE]].map(([x, y]) => new THREE.Vector2(x, y)), 48,
+  [
+    [0, 0],
+    [0.5, 0],
+    [0.54, 0.02],
+    [0.55, 0.06],
+    [0.54, 0.11],
+    [0.5, BASE],
+    [0, BASE],
+  ].map(([x, y]) => new THREE.Vector2(x, y)),
+  48,
 );
 const card = new THREE.PlaneGeometry(SIZE, SIZE).translate(0, SIZE / 2 - 0.1, 0);
 
@@ -39,7 +48,13 @@ function figure(gl: THREE.WebGLRenderer, id: number) {
       const outline = (c: CanvasRenderingContext2D, color: string) => {
         for (let a = 0; a < 40; a++) {
           const t = (a / 40) * Math.PI * 2;
-          c.drawImage(img, pad + Math.cos(t) * 17, pad + Math.sin(t) * 17, S - pad * 2, S - pad * 2);
+          c.drawImage(
+            img,
+            pad + Math.cos(t) * 17,
+            pad + Math.sin(t) * 17,
+            S - pad * 2,
+            S - pad * 2,
+          );
         }
         c.globalCompositeOperation = 'source-in';
         c.fillStyle = color;
@@ -62,7 +77,9 @@ function figure(gl: THREE.WebGLRenderer, id: number) {
 
 /** Um bicho por pessoa, ao pé da grade em que ela está. Quem fala pula; quem acerta comemora. */
 export function Animals({ glaze: color, avatar }: { glaze: number; avatar: number }) {
-  const list = useStore((s) => (s.code ? s.players.map((p) => `${p.id}:${p.color}:${p.avatar}:${p.online ? 1 : 0}`).join() : ''));
+  const list = useStore((s) =>
+    s.code ? s.players.map((p) => `${p.id}:${p.color}:${p.avatar}:${p.online ? 1 : 0}`).join() : '',
+  );
   const guests = useGuests(color, avatar);
   if (!list) {
     // Quem abriu a página fica no meio da roda.
@@ -72,7 +89,12 @@ export function Animals({ glaze: color, avatar }: { glaze: number; avatar: numbe
     crowd = ring.filter((g) => !g.leaving).map((g) => g.id);
     return ring.map((g) => <Animal key={g.id} {...g} online />);
   }
-  return list.split(',').map((x) => x.split(':')).map(([id, c, a, online]) => <Animal key={id} id={id} color={+c} avatar={+a} online={online === '1'} />);
+  return list
+    .split(',')
+    .map((x) => x.split(':'))
+    .map(([id, c, a, online]) => (
+      <Animal key={id} id={id} color={+c} avatar={+a} online={online === '1'} />
+    ));
 }
 
 interface Guest {
@@ -92,7 +114,8 @@ function pickGuests(color: number, avatar: number): Guest[] {
   const free = GLAZES.map((_, i) => i).filter((i) => i !== color);
   return free.map((c, k) => {
     let a = 0;
-    do a = Math.floor(Math.random() * ANIMALS.length); while (used.has(a));
+    do a = Math.floor(Math.random() * ANIMALS.length);
+    while (used.has(a));
     used.add(a);
     return { id: `guest-${performance.now()}-${k}`, color: c, avatar: a, leaving: false };
   });
@@ -132,7 +155,10 @@ function whereabouts(): Map<string, number> {
   const s = get();
   const grids = s.game?.puzzle.grids ?? [];
   // Quem ainda não escolheu casa espera na página mais nova.
-  const home = Math.max(0, grids.findIndex((g) => g.page === grids.at(-1)!.page));
+  const home = Math.max(
+    0,
+    grids.findIndex((g) => g.page === grids.at(-1)!.page),
+  );
   const gridWith = (cell?: number) => {
     const on = cell === undefined ? -1 : gridOf(cell, grids);
     return on < 0 ? home : on;
@@ -206,29 +232,66 @@ function liven(pose: Pose, l: Life, far: number, landed: boolean, dt: number) {
   }
 }
 
-function Animal({ id, color, avatar, online, leaving = false }: { id: string; color: number; avatar: number; online: boolean; leaving?: boolean }) {
+function Animal({
+  id,
+  color,
+  avatar,
+  online,
+  leaving = false,
+}: {
+  id: string;
+  color: number;
+  avatar: number;
+  online: boolean;
+  leaving?: boolean;
+}) {
   const gl = useThree((s) => s.gl);
   const group = useRef<THREE.Group>(null);
   const body = useRef<THREE.Group>(null);
-  const life = useRef<Life>({ t: 0, level: 0, seen: false, joy: Infinity, sad: Infinity, out: 0, lift: 0, phase: (id.charCodeAt(0) * 7 + id.charCodeAt(id.length - 1)) % 10 });
+  const life = useRef<Life>({
+    t: 0,
+    level: 0,
+    seen: false,
+    joy: Infinity,
+    sad: Infinity,
+    out: 0,
+    lift: 0,
+    phase: (id.charCodeAt(0) * 7 + id.charCodeAt(id.length - 1)) % 10,
+  });
   const mats = useMemo(() => {
-    const flat = () => new THREE.MeshBasicMaterial({ alphaTest: 0.5, side: THREE.DoubleSide, toneMapped: false, visible: false });
-    return { base: new THREE.MeshStandardMaterial({ roughness: 0.25 }), face: flat(), back: flat() };
+    const flat = () =>
+      new THREE.MeshBasicMaterial({
+        alphaTest: 0.5,
+        side: THREE.DoubleSide,
+        toneMapped: false,
+        visible: false,
+      });
+    return {
+      base: new THREE.MeshStandardMaterial({ roughness: 0.25 }),
+      face: flat(),
+      back: flat(),
+    };
   }, []);
   useEffect(() => () => Object.values(mats).forEach((m) => m.dispose()), [mats]);
 
   useEffect(() => {
     let live = true;
-    figure(gl, avatar).then(({ face, back }) => {
-      if (!live) return;
-      for (const [m, map] of [[mats.face, face], [mats.back, back]] as const) {
-        m.map = map;
-        m.visible = true;
-        m.needsUpdate = true;
-      }
-      life.current.t = life.current.seen ? 0.2 : 0;
-      gl.shadowMap.needsUpdate = true;
-    }, () => {});
+    figure(gl, avatar).then(
+      ({ face, back }) => {
+        if (!live) return;
+        for (const [m, map] of [
+          [mats.face, face],
+          [mats.back, back],
+        ] as const) {
+          m.map = map;
+          m.visible = true;
+          m.needsUpdate = true;
+        }
+        life.current.t = life.current.seen ? 0.2 : 0;
+        gl.shadowMap.needsUpdate = true;
+      },
+      () => {},
+    );
     return () => {
       live = false;
     };
@@ -264,7 +327,8 @@ function Animal({ id, color, avatar, online, leaving = false }: { id: string; co
     const { scale, gap } = lineUp(mates.length, width);
     const seat = mates.indexOf(id);
     // Quem está de saída encolhe onde estava.
-    const x = leaving && seat < 0 ? g.position.x : cx + (Math.max(0, seat) - (mates.length - 1) / 2) * gap;
+    const x =
+      leaving && seat < 0 ? g.position.x : cx + (Math.max(0, seat) - (mates.length - 1) / 2) * gap;
     if (!l.seen) {
       g.position.set(x, 0, z);
       l.seen = true;
@@ -282,16 +346,14 @@ function Animal({ id, color, avatar, online, leaving = false }: { id: string; co
     l.level += ((levels.get(id) ?? 0) - l.level) * (1 - Math.exp(-dt * 14));
     const u = calm.matches ? 1 : Math.min(1, l.t / 0.55);
     // Entre duas grades da mesma página o caminho passa por cima do tabuleiro, nunca por dentro.
-    l.lift += (1.1 * Math.min(1, Math.max(0, (far - 0.4) / 1.2)) - l.lift) * (1 - Math.exp(-dt * 30));
+    l.lift +=
+      (1.1 * Math.min(1, Math.max(0, (far - 0.4) / 1.2)) - l.lift) * (1 - Math.exp(-dt * 30));
     const pose = { y: arrival(u) + l.lift, squash: 1, lean: 0 };
     if (!calm.matches) liven(pose, l, far, u >= 1, dt);
     if (u < 1 || far > 0.01 || pose.y > 0.02) gl.shadowMap.needsUpdate = true;
     g.position.y = pose.y;
     b.scale.set(2 - pose.squash, pose.squash, 1);
-    const toCamera = Math.atan2(
-      camera.position.x - g.position.x,
-      camera.position.z - g.position.z,
-    );
+    const toCamera = Math.atan2(camera.position.x - g.position.x, camera.position.z - g.position.z);
     b.rotation.set(0, toCamera * 0.8, pose.lean, 'YXZ');
     // Inclinada para trás, a figura encara a câmera que olha de cima.
     b.rotateX(-0.62);

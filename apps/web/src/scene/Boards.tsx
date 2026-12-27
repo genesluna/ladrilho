@@ -4,7 +4,17 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { openWord, select } from '../game/play.ts';
-import { activeGrid, activeWord, cellsOf, get, player, set, useStore, type Cell, type Game } from '../game/store.ts';
+import {
+  activeGrid,
+  activeWord,
+  cellsOf,
+  get,
+  player,
+  set,
+  useStore,
+  type Cell,
+  type Game,
+} from '../game/store.ts';
 import { emit } from '../game/fx.ts';
 import { BoardModel, type BoardSpec } from './BoardModel.ts';
 import { Decor } from './Decor.tsx';
@@ -12,11 +22,28 @@ import { useLook } from './scenery.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
 import { table, type Table } from './table.ts';
 import { bakeFormica, bakeLeather, bakeSteel, bakeWood, glyphAtlas } from './textures.ts';
-import { boardMaterial, deck, glaze, GOLD, MARGIN, ringGeometry, setCover, tileMaterial, wellMaterial, type Cover } from './tile.ts';
+import {
+  boardMaterial,
+  deck,
+  glaze,
+  GOLD,
+  MARGIN,
+  ringGeometry,
+  setCover,
+  tileMaterial,
+  wellMaterial,
+  type Cover,
+} from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
 function codeBoard(code: string): BoardSpec {
-  return { key: `code-${code}`, w: 4, h: 1, at: 0, cells: Object.fromEntries([...code].map((ch, i) => [i, { ch, color: null }])) };
+  return {
+    key: `code-${code}`,
+    w: 4,
+    h: 1,
+    at: 0,
+    cells: Object.fromEntries([...code].map((ch, i) => [i, { ch, color: null }])),
+  };
 }
 
 function gameBoards(g: Game): BoardSpec[] {
@@ -90,7 +117,11 @@ export function refocus() {
 export function perch(on: number): { x: number; z: number; width: number } | null {
   const b = table.current?.boards[on] ?? table.current?.boards[0];
   if (!b) return null;
-  return { x: b.x, z: b.z - b.model.spec.h / 2 - MARGIN - 0.85, width: b.model.spec.w + MARGIN * 2 };
+  return {
+    x: b.x,
+    z: b.z - b.model.spec.h / 2 - MARGIN - 0.85,
+    width: b.model.spec.w + MARGIN * 2,
+  };
 }
 
 /** Do que o tabuleiro é feito. */
@@ -198,7 +229,12 @@ export function Boards() {
     const wood = bake(gl, look.board);
     wood.texture.repeat.setScalar(1 / 17);
     setCover(cover);
-    Object.assign(mats.board, { map: wood.texture, bumpMap: bumpy ? wood.texture : null, ...finish, needsUpdate: true });
+    Object.assign(mats.board, {
+      map: wood.texture,
+      bumpMap: bumpy ? wood.texture : null,
+      ...finish,
+      needsUpdate: true,
+    });
     mats.colors.forEach((c, i) => c.copy(look.well[i]));
     return () => wood.dispose();
   }, [gl, mats, look]);
@@ -225,7 +261,10 @@ export function Boards() {
     table.current = { key, group, boards };
     Object.assign(view, { cx: 0, cz: 0, zoom: 1, manual: false });
     focus(game ? activeGrid(get()) : 0);
-    setSlots((s) => [...s.map((x) => ({ ...x, gone: x.gone || clock.current || 1e-6 })), { table: table.current!, born: first ? -1 : clock.current, gone: 0 }]);
+    setSlots((s) => [
+      ...s.map((x) => ({ ...x, gone: x.gone || clock.current || 1e-6 })),
+      { table: table.current!, born: first ? -1 : clock.current, gone: 0 },
+    ]);
   }, [key, mats, gl]);
 
   // Página nova na mesma partida: entra ao lado das que já estão na mesa.
@@ -235,13 +274,15 @@ export function Boards() {
     const t = table.current;
     if (!game || !t || t.key !== `game-${game.id}` || t.boards.length >= count) return;
     const places = arrange(game.puzzle.grids);
-    gameBoards(game).slice(t.boards.length).forEach((spec) => {
-      const place = places[t.boards.length];
-      const model = new BoardModel(spec, gl, mats, 0.55);
-      model.group.position.set(place.x + (calm.matches ? 0 : 30), 0, place.z);
-      t.group.add(model.group);
-      t.boards.push({ model, ...place, born: clock.current });
-    });
+    gameBoards(game)
+      .slice(t.boards.length)
+      .forEach((spec) => {
+        const place = places[t.boards.length];
+        const model = new BoardModel(spec, gl, mats, 0.55);
+        model.group.position.set(place.x + (calm.matches ? 0 : 30), 0, place.z);
+        t.group.add(model.group);
+        t.boards.push({ model, ...place, born: clock.current });
+      });
     Object.assign(view, { zoom: 1, manual: false });
     focus(activeGrid(get()), sel?.cell);
     setSlots((s) => [...s]);
@@ -277,10 +318,18 @@ export function Boards() {
     };
     paint();
     const offStore = useStore.subscribe((s, o) => {
-      if (s.game !== o.game || s.sel !== o.sel || s.phase !== o.phase || s.players !== o.players || s.reveal !== o.reveal) paint();
+      if (
+        s.game !== o.game ||
+        s.sel !== o.sel ||
+        s.phase !== o.phase ||
+        s.players !== o.players ||
+        s.reveal !== o.reveal
+      )
+        paint();
     });
     const offFx = onFx((fx) => {
-      if (fx.t === 'wake') return table.current?.key === 'home' && table.current.boards[0].model.wave(touched);
+      if (fx.t === 'wake')
+        return table.current?.key === 'home' && table.current.boards[0].model.wave(touched);
       table.current?.boards.forEach(({ model }) => model.play(fx));
     });
     return () => (offStore(), offFx());
@@ -297,7 +346,8 @@ export function Boards() {
         const cells = now ? cellsOf(s.game.puzzle.words[now.word]) : [];
         const cell = now ? cells[Math.floor(cells.length / 2)] : s.sel?.cell;
         const word = now ? null : activeWord(s);
-        if (cell !== undefined) focus(gridOf(cell, s.game.puzzle.grids), cell, word ? cellsOf(word) : cells);
+        if (cell !== undefined)
+          focus(gridOf(cell, s.game.puzzle.grids), cell, word ? cellsOf(word) : cells);
       }),
     [],
   );
@@ -325,7 +375,18 @@ export function Boards() {
       {slots.map(({ table: t }) => (
         <primitive key={t.key} object={t.group}>
           {/* A tela inicial fica limpa: os objetos são da mesa de quem joga. */}
-          {t.key !== 'home' && <Decor boards={t.boards.map(({ model, x, z }) => ({ x, z, w: model.spec.w, h: model.spec.h, group: model.group }))} playing={t.key.startsWith('game')} />}
+          {t.key !== 'home' && (
+            <Decor
+              boards={t.boards.map(({ model, x, z }) => ({
+                x,
+                z,
+                w: model.spec.w,
+                h: model.spec.h,
+                group: model.group,
+              }))}
+              playing={t.key.startsWith('game')}
+            />
+          )}
         </primitive>
       ))}
       <Rings />
@@ -385,7 +446,8 @@ export function strum(x: number, z: number, color: number) {
   if (secrets?.of !== model) secrets = { of: model, count: new Secrets() };
   const found = secrets.count.tap(cell);
   // Quem clica na ordem de leitura passa pelo nome no meio do caminho: a contagem não para por isso.
-  if (!found || (found === 'name' && model.busy)) return secrets.count.last.forEach((i) => model.play({ t: 'nudge', cell: i }));
+  if (!found || (found === 'name' && model.busy))
+    return secrets.count.last.forEach((i) => model.play({ t: 'nudge', cell: i }));
   if (found === 'all') {
     model.party(cell);
     secrets = null;
@@ -395,7 +457,14 @@ export function strum(x: number, z: number, color: number) {
 
 /** Aros dos jogadores, com o nome de quem está ali. */
 function Rings() {
-  const ids = useStore((s) => (s.phase === 'playing' && s.game && !s.reveal ? s.players.filter((p) => p.online).map((p) => p.id).join() : ''));
+  const ids = useStore((s) =>
+    s.phase === 'playing' && s.game && !s.reveal
+      ? s.players
+          .filter((p) => p.online)
+          .map((p) => p.id)
+          .join()
+      : '',
+  );
   return ids ? ids.split(',').map((id) => <Ring key={id} id={id} />) : null;
 }
 
@@ -419,7 +488,12 @@ function Ring({ id }: { id: string }) {
   ];
   const mat = useMemo(() => {
     const c = glaze(color);
-    return new THREE.MeshStandardMaterial({ color: c, roughness: 0.25, emissive: c, emissiveIntensity: 0.35 });
+    return new THREE.MeshStandardMaterial({
+      color: c,
+      roughness: 0.25,
+      emissive: c,
+      emissiveIntensity: 0.35,
+    });
   }, [color]);
   useEffect(() => () => mat.dispose(), [mat]);
   useEffect(() => {

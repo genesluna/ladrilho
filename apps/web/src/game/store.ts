@@ -151,11 +151,27 @@ export function markPending(cell: number) {
 
 function loadGame(view: GameView): Game {
   const cells: Record<number, Cell> = {};
-  for (const c of view.cells) cells[c.i] = { ch: c.ch, locked: c.locked, color: c.color, pen: c.pen, hint: c.hint, words: [] };
+  for (const c of view.cells)
+    cells[c.i] = {
+      ch: c.ch,
+      locked: c.locked,
+      color: c.color,
+      pen: c.pen,
+      hint: c.hint,
+      words: [],
+    };
   for (const w of view.puzzle.words)
     for (const i of wordCells(w, view.puzzle.grids)) cells[i].words.push(w.id);
   pending.clear();
-  return { id: ++games, puzzle: view.puzzle, cells, hints: view.hints, wrong: view.wrong, since: Date.now() - view.elapsed, took: null };
+  return {
+    id: ++games,
+    puzzle: view.puzzle,
+    cells,
+    hints: view.hints,
+    wrong: view.wrong,
+    since: Date.now() - view.elapsed,
+    took: null,
+  };
 }
 
 export function patchCell(i: number, patch: Partial<Cell>) {
@@ -186,11 +202,13 @@ export function activeGrid(s: Pick<State, 'game' | 'sel' | 'reveal'>): number {
 }
 
 /** Cenário em cena. Fora de uma mesa vale a madeira, a cara do jogo. */
-export const activeScenery = (s: Pick<State, 'code' | 'scenery' | 'themes' | 'draw'>): SceneryId => (s.code ? sceneryOf(s.scenery, s.themes, s.draw) : 'madeira');
+export const activeScenery = (s: Pick<State, 'code' | 'scenery' | 'themes' | 'draw'>): SceneryId =>
+  s.code ? sceneryOf(s.scenery, s.themes, s.draw) : 'madeira';
 
 export const player = (id: string | null) => get().players.find((p) => p.id === id);
 
-const localVote = (v: Vote | null) => v && { ids: v.ids, need: v.need, full: v.full, word: v.word, until: Date.now() + v.ms };
+const localVote = (v: Vote | null) =>
+  v && { ids: v.ids, need: v.need, full: v.full, word: v.word, until: Date.now() + v.ms };
 
 /** Quem só reconectou continua com o cursor onde estava. */
 function keptCursor(before: State, game: Game): Selection | null {
@@ -206,11 +224,30 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const game = room.game && loadGame(room.game);
   if (game && room.phase === 'finished') game.took = room.game!.elapsed;
   // Uma página pode ter virado enquanto a conexão caiu: basta que as de antes sejam as mesmas.
-  const round = before.me === you && !!before.game && before.game.puzzle.words.every((w, k) => w.clue === game?.puzzle.words[k]?.clue);
+  const round =
+    before.me === you &&
+    !!before.game &&
+    before.game.puzzle.words.every((w, k) => w.clue === game?.puzzle.words[k]?.clue);
   const cursor = before.me === you && game ? keptCursor(before, game) : null;
   set({
-    conn: 'open', error: null, me: you, code: room.code, host: room.host, phase: room.phase,
-    themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, draw: room.draw, allowHints: room.allowHints, allowOpen: room.allowOpen, players: room.players, chat: room.chat, dealing: false, asking: null, sure: null,
+    conn: 'open',
+    error: null,
+    me: you,
+    code: room.code,
+    host: room.host,
+    phase: room.phase,
+    themes: room.themes,
+    pages: room.pages,
+    level: room.level,
+    scenery: room.scenery,
+    draw: room.draw,
+    allowHints: room.allowHints,
+    allowOpen: room.allowOpen,
+    players: room.players,
+    chat: room.chat,
+    dealing: false,
+    asking: null,
+    sure: null,
     // Os números das palavras são da partida: os de outra mesa apontariam para o lugar errado.
     ...(!round && { ratings: {}, trouble: {} }),
     unread: 0,
@@ -228,7 +265,18 @@ function firstOpen(game: Game): Selection | null {
 }
 
 /** O que esperaria e estragaria a surpresa se aparecesse no meio da revelação. */
-const SPOILERS = new Set<ServerMsg['t']>(['cell', 'hint', 'game', 'page', 'lobby', 'finished', 'options', 'dealing', 'vote', 'verdict']);
+const SPOILERS = new Set<ServerMsg['t']>([
+  'cell',
+  'hint',
+  'game',
+  'page',
+  'lobby',
+  'finished',
+  'options',
+  'dealing',
+  'vote',
+  'verdict',
+]);
 const PAGE_PAUSE = 1400;
 /** A resposta que ninguém achou fica na tela o bastante para ser lida. */
 const OPENED_PAUSE = 1800;
@@ -246,12 +294,17 @@ function release() {
   const queue = held;
   held = [];
   for (const { msg, at } of queue) {
-    if (msg.t === 'vote' && msg.vote) apply({ t: 'vote', vote: { ...msg.vote, ms: Math.max(0, msg.vote.ms - (Date.now() - at)) } });
+    if (msg.t === 'vote' && msg.vote)
+      apply({ t: 'vote', vote: { ...msg.vote, ms: Math.max(0, msg.vote.ms - (Date.now() - at)) } });
     else if (msg.t !== 'player') apply(msg);
     else {
       // Só o placar esperou: cursor e presença já mudaram, e a pessoa pode até ter saído.
       const { id, score, words, assists, misses } = msg.player;
-      set({ players: get().players.map((p) => (p.id === id ? { ...p, score, words, assists, misses } : p)) });
+      set({
+        players: get().players.map((p) =>
+          p.id === id ? { ...p, score, words, assists, misses } : p,
+        ),
+      });
     }
   }
 }
@@ -309,8 +362,16 @@ function settle(v: Verdict, quick: boolean) {
       patchCell(i, { ch: letters[k], locked: true, pen: null });
     });
     const now = get().game!;
-    const words = now.puzzle.words.map((w) => (w.id === v.word ? { ...w, answer: v.text, opened: true } : w));
-    set({ game: { ...now, wrong: now.wrong.filter((w) => w !== v.word), puzzle: { ...now.puzzle, words } } });
+    const words = now.puzzle.words.map((w) =>
+      w.id === v.word ? { ...w, answer: v.text, opened: true } : w,
+    );
+    set({
+      game: {
+        ...now,
+        wrong: now.wrong.filter((w) => w !== v.word),
+        puzzle: { ...now.puzzle, words },
+      },
+    });
     return emit({ t: 'hint', cell: at[0] });
   }
   const cells = { ...game.cells };
@@ -318,12 +379,24 @@ function settle(v: Verdict, quick: boolean) {
     pending.delete(i);
     cells[i] = { ...cells[i], ch: letters[k], locked: true, color: cells[i].color ?? v.color };
   });
-  const words = game.puzzle.words.map((w) => (w.id === v.word ? { ...w, answer: v.text, color: v.color } : w));
+  const words = game.puzzle.words.map((w) =>
+    w.id === v.word ? { ...w, answer: v.text, color: v.color } : w,
+  );
   set({
     game: { ...game, cells, puzzle: { ...game.puzzle, words } },
-    players: players.map((p) => ({ ...p, score: p.score + (v.gains.find((g) => g.id === p.id)?.points ?? 0) })),
+    players: players.map((p) => ({
+      ...p,
+      score: p.score + (v.gains.find((g) => g.id === p.id)?.points ?? 0),
+    })),
   });
-  emit({ t: 'solve', cells: at, color: v.color, mine, quick, points: v.gains.find((g) => g.id === v.by)?.points ?? 0 });
+  emit({
+    t: 'solve',
+    cells: at,
+    color: v.color,
+    mine,
+    quick,
+    points: v.gains.find((g) => g.id === v.by)?.points ?? 0,
+  });
 }
 
 /** Guarda para depois da revelação o que a estragaria, e devolve o que já vale agora. */
@@ -475,7 +548,10 @@ function take(msg: ServerMsg) {
       if (msg.vote && !s.vote) emit({ t: 'vote' });
       return set({ vote: localVote(msg.vote) });
     case 'verdict':
-      trouble('misses', msg.items.filter((i) => !i.ok).map((i) => i.word));
+      trouble(
+        'misses',
+        msg.items.filter((i) => !i.ok).map((i) => i.word),
+      );
       return runReveal(msg.items);
     case 'finished':
       if (s.game) set({ phase: 'finished', game: { ...s.game, took: msg.elapsed } });
@@ -500,7 +576,10 @@ function trouble(kind: keyof Trouble, words: number[]) {
 export function troubled(s: Pick<State, 'trouble' | 'game'>): number[] {
   const opened = s.game!.puzzle.words.filter((w) => w.opened).map((w) => w.id);
   const sum = (w: number) => Object.values(s.trouble[w]).reduce((a: number, b: number) => a + b, 0);
-  const hard = Object.keys(s.trouble).map(Number).filter((w) => !opened.includes(w)).sort((a, b) => sum(b) - sum(a));
+  const hard = Object.keys(s.trouble)
+    .map(Number)
+    .filter((w) => !opened.includes(w))
+    .sort((a, b) => sum(b) - sum(a));
   return [...opened, ...hard.slice(0, Math.max(0, 3 - opened.length))];
 }
 
@@ -514,5 +593,13 @@ export function clearWrong(cell: number) {
 /** Há palavra completa esperando conferência? */
 export function hasGuess(s: Pick<State, 'game'>): boolean {
   const g = s.game;
-  return !!g && g.puzzle.words.some((w) => !w.answer && !g.wrong.includes(w.id) && wordCells(w, g.puzzle.grids).every((i) => g.cells[i].ch));
+  return (
+    !!g &&
+    g.puzzle.words.some(
+      (w) =>
+        !w.answer &&
+        !g.wrong.includes(w.id) &&
+        wordCells(w, g.puzzle.grids).every((i) => g.cells[i].ch),
+    )
+  );
 }

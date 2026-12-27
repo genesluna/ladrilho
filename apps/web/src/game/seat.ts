@@ -1,8 +1,13 @@
 import { kept, read, tab } from './kept.ts';
 
 /** O lugar desta pessoa na mesa, para voltar a ele depois de recarregar ou de fechar o jogo. */
-export interface Seat { token: string; code: string }
-interface Kept extends Seat { at: number }
+export interface Seat {
+  token: string;
+  code: string;
+}
+interface Kept extends Seat {
+  at: number;
+}
 
 const KEY = 'ladrilho.token';
 const LAST = 'ladrilho.mesa';
@@ -21,7 +26,10 @@ export function keepSeat(seat: Seat) {
   kept.set(LAST, JSON.stringify({ ...seat, at: Date.now() } satisfies Kept));
   // Enquanto esta aba viver, outra da mesma máquina sabe que o lugar tem dono.
   release();
-  void navigator.locks?.request(KEY + seat.token, () => new Promise<void>((done) => (release = done)));
+  void navigator.locks?.request(
+    KEY + seat.token,
+    () => new Promise<void>((done) => (release = done)),
+  );
 }
 
 export function dropSeat() {
@@ -34,7 +42,8 @@ export function dropSeat() {
 /** Renova a hora do lugar: ao sair da tela pode não haver outra chance. */
 function touchSeat() {
   const seat = seatHere();
-  if (seat && read<Kept>(kept, LAST)?.token === seat.token) kept.set(LAST, JSON.stringify({ ...seat, at: Date.now() } satisfies Kept));
+  if (seat && read<Kept>(kept, LAST)?.token === seat.token)
+    kept.set(LAST, JSON.stringify({ ...seat, at: Date.now() } satisfies Kept));
 }
 window.addEventListener('pagehide', touchSeat);
 document.addEventListener('visibilitychange', () => document.hidden && touchSeat());

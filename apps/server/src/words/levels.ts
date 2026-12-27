@@ -37,5 +37,7 @@ for (const [theme] of tables)
     }
     const all = count[1] + count[2] + count[3] || 1;
     const part = (n: number) => `${Math.round((n / all) * 100)}%`.padStart(4);
-    console.log(`${theme.padEnd(11)} ${name.padEnd(8)} leves ${part(count[1])}  médias ${part(count[2])}  difíceis ${part(count[3])}  do tema ${part(own)}  falhas ${failed}/${RUNS}  até ${(slowest / 1000).toFixed(1)} s`);
+    console.log(
+      `${theme.padEnd(11)} ${name.padEnd(8)} leves ${part(count[1])}  médias ${part(count[2])}  difíceis ${part(count[3])}  do tema ${part(own)}  falhas ${failed}/${RUNS}  até ${(slowest / 1000).toFixed(1)} s`,
+    );
   }
