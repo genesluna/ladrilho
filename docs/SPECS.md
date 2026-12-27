@@ -139,6 +139,11 @@ Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST
 `repeat` de antes e depois. Acrescentou muitas curtas? Compare também: resposta nova ainda não saiu, o rodízio a
 prefere, e a grade passa a usar mais palavras pequenas.
 
+O último número do `repeat` são as horas entre as rodadas, e o resultado muda muito com ele, porque o descanso é contado em
+dias. Compare ao menos `2` (várias partidas numa noite) e `168` (uma por semana). Olhe três coisas juntas: quantas
+palavras voltam em até 5 rodadas, quantas dessas trazem uma dica já vista, e quanto do tema resta nas últimas rodadas.
+O sorteio é aleatório: diferença pequena entre duas execuções não quer dizer nada.
+
 ## Cenários
 
 O cenário muda só o que está em volta das peças e nunca reage ao que se escreve na grade. A exceção é a Revista,
