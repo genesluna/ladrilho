@@ -1006,3 +1006,85 @@ Colar|Ctrl+V, ou enfeite de pescoço|1
 Editar|Mexer no texto ou no vídeo|1
 Salvar|Ctrl+S, por superstição|1
 Apagar|O código mais seguro nasce deste verbo|2
+Bug|Some quando você chama alguém para ver|2
+Mundo|Olá, (?): o primeiro programa de todos|1
+Tomada|Disputada no evento por quem tem notebook|1
+Email|Carta que chega em segundos|1
+Caixa|De entrada, vive lotada de email|1
+Texto|O bloco de notas só guarda isso|1
+Letra|A senha exige uma maiúscula|1
+Número|Par, primo ou de protocolo|1
+Ponto|Vem antes do com no endereço do site|1
+Onda|Leva o Wi-Fi pelo ar|1
+Câmera|Coberta com fita no notebook|1
+Vídeo|Chamada de (?), com alguém sempre mudo|1
+Foto|Vai para a nuvem sem você pedir|1
+Fio|O mouse moderno perdeu o dele|1
+Luz|Quando ela cai, o nobreak assume|1
+Carga|O celular nunca tem no fim do dia|1
+Vida|No fliperama, a ficha dava três|1
+Soma|Um mais um, ou função do Excel|1
+Conta|Cada site pede que você crie uma|1
+Rosto|Desbloqueia o celular sem toque|1
+Dedo|Rola a tela sem parar até de madrugada|1
+Voz|A Alexa obedece a ela|1
+Alexa|Acende a luz quando ouve o próprio nome|1
+Drone|Voa com hélices e sem piloto a bordo|1
+Livre|O software (?) pode ser copiado e mudado|1
+Aberto|Assim é o código que qualquer um pode ler|1
+Seta|O mouse a move pela tela|1
+Clique|Dois seguidos abrem a pasta|1
+Lixo|Spam, em bom português|1
+Google|Buscador que virou verbo|1
+Maçã|Fruta no logotipo do iPhone|1
+Ordem|Crescente, alfabética ou de chegada|1
+Limite|O cartão tem, a API também|1
+Acesso|Negado a quem erra a senha|1
+Golpe|Chega por SMS fingindo ser o banco|1
+Oculta|Assim vai a cópia que ninguém vê|1
+Online|Status que entrega quem não respondeu|1
+Lento|Assim fica o PC com cem abas|1
+Cheio|Assim o disco para tudo de madrugada|1
+Vazio|Assim nasce o repositório|1
+Tempo|O programador estima e erra|1
+Férias|O sistema espera você sair nelas para cair|1
+Idioma|Português, inglês ou, no currículo, Java|1
+Inglês|Língua de quase toda documentação|1
+Ajuda|Pedida na tecla F1|1
+Casa|Escritório de quem trabalha remoto|1
+Selo|Azul, confirma o perfil famoso|1
+Curtir|Dar um joinha na postagem|1
+Seguir|Acompanhar um perfil, ou ir em frente|1
+Amigo|Pedido aceito no Facebook|1
+Meme|Piada que se espalha pela internet|1
+Troll|Só entra no fórum para provocar|1
+Fake|Vem antes de news|1
+Orkut|Rede das comunidades e dos depoimentos|1
+Nokia|Celular tijolo do jogo da cobrinha|1
+Cobra|Bicho no logotipo do Python|1
+Mario|Encanador que entra pelo cano|1
+Sonic|Ouriço azul e apressado|1
+Tablet|Maior que o celular, menor que o notebook|1
+Avatar|Boneco que representa você no jogo|1
+Moeda|O bitcoin é uma que não tilinta|1
+Passo|O depurador dá um de cada vez|1
+Célula|Quadradinho do Excel|1
+Olho|Ícone que mostra a senha digitada|1
+Raio|Ícone do celular na tomada|1
+Shift|Tecla segurada para a letra maiúscula|1
+Home|Casa em inglês, e página inicial|1
+Play|Triângulo que começa a música|1
+Xadrez|Jogo em que Kasparov perdeu do Deep Blue|2
+Porta|Da casa, ou a USB do notebook|1
+Base|De dados, ou do triângulo|1
+Reset|Botão do último recurso|1
+Byte|Vem depois de mega, giga e tera|1
+Laço|Dá-se no sapato e no código que repete|1
+Cache|Limpe o (?): conselho de todo suporte|1
+Case|Capa do celular, em inglês|1
+Touch|Toque em inglês, como na tela do celular|1
+Push|Na porta do shopping, não é puxe|1
+Break|O coffee (?) do evento sempre atrasa|1
+Head|Cabeça em inglês, topo da página|2
+Float|Boiar em inglês, com casas decimais|2
+Join|Entrar na reunião, em inglês|2
