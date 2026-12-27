@@ -46,7 +46,9 @@ Fila|O Kafka organiza, o brasileiro enfrenta|1
 Kafka|Autor de pesadelos que virou mensageria|2
 Gambiarra|Fita isolante em forma de código|1
 Overflow|Transbordamento que batizou site de respostas|3
+Java|Ilha que serve café compilado|2
 Java|Sua xícara pedia atualização toda semana|2
+Ruby|Gema japonesa que corre sobre trilhos|3
 Ruby|Matz a fez para deixar o programador feliz|3
 Rust|Ferrugem que zela pela memória|3
 Perl|Tem mais cifrão que letreiro de banco|3
@@ -104,6 +106,7 @@ SVG|Imagem que cresce sem serrilhar (sigla)|3
 Markdown|Transforma asterisco em negrito|3
 Latex|Diagrama a tese com cara de borracha|3
 APL|Linguagem que pedia teclado próprio (sigla)|3
+ABAP|Língua materna do SAP (sigla)|3
 ABAP|Linguagem de consultor de terno (sigla)|3
 Tcl|Ferramenta de script que se lê "tickle"|3
 Dialeto|Variante local de Lisp ou de SQL|2
@@ -145,6 +148,7 @@ Char|Só cabe uma letra nele|3
 String|Fio de caracteres|3
 Long|Inteiro comprido|3
 Byte|Oito bits que andam juntos|2
+Bit|Só conhece dois estados|1
 Bit|Quântico, ganha um Q na frente|2
 Bool|Verdade ou mentira, abreviadas|3
 Bubble|Ordenação que sobe como espuma, e devagar|3
@@ -185,6 +189,7 @@ Euler|Provou que as sete pontes não davam passeio|2
 Dividir|Primeiro passo antes de conquistar|1
 Iterar|Repetir com método|2
 Laço|Nó que prende o programa em voltas|2
+Loop|Volta que, infinita, congela a tela|2
 Loop|Infinite (?), antigo endereço da Apple|3
 For|Repete enquanto souber contar|3
 While|Enquanto, na repetição|2
@@ -251,6 +256,7 @@ BGP|Quando erra, some meia internet (sigla)|3
 OSI|Modelo de camadas que a prova cobra (sigla)|3
 TTL|Prazo de validade do cache (sigla)|3
 RTT|Tempo de ida e volta do pacote (sigla)|3
+VPN|Túnel para o escritório (sigla)|2
 VPN|Cai sempre no meio do home office (sigla)|2
 VLAN|Rede separada no mesmo switch (sigla)|3
 Proxy|Procurador que navega no seu lugar|3
@@ -271,6 +277,7 @@ Sub-rede|Fatia que a máscara define|3
 Máscara|Define a sub-rede e esconde a senha|2
 Rota|Caminho do pacote ou da API|1
 Salto|Cada parada que o traceroute revela|3
+Eco|Resposta que o ping espera|3
 Eco|Estraga a chamada de dois na mesma sala|1
 Cabo|O (?) de rede é azul e tem mau contato|1
 Fibra|Luz que leva internet|1
@@ -408,7 +415,8 @@ Pool|Piscina de conexões à espera|2
 Conexão|O pool empresta, o aeroporto atrasa|1
 Linux|Sistema do pinguim|1
 Tux|Mascote de smoking do Linux|3
-Pinguim|Mascote do Linux, gordinho e sentado|1
+Pinguim|Ave de fraque que Linus escolheu|1
+Unix|Avô de quase todo servidor|3
 Unix|Nasceu nos Laboratórios Bell, quase por hobby|3
 Minix|Sistema didático de Tanenbaum|3
 Debian|Distribuição que eterniza um casal|3
@@ -431,12 +439,14 @@ Cifrão|Aguarda no terminal e assina o jQuery|2
 Cron|Relógio de asteriscos do Unix|3
 Daemon|Demônio que trabalha em segundo plano|3
 Demônio|Serviço de Unix que ninguém exorciza|2
+Zumbi|Processo morto que ainda ocupa a tabela|2
 Zumbi|Só some da tabela quando o pai o reconhece|3
 Órfão|Processo adotado pelo init|2
 Init|Primeiro processo, de PID 1|3
 Processo|Programa em execução, ou papelada na Justiça|1
 Kill|Comando que mata, com ou sem o 9|3
 Sudo|Palavra mágica do sanduíche no xkcd|3
+Root|Raiz que tudo pode no Unix|3
 Root|Login que o servidor não devia aceitar de fora|3
 Grep|Acha a agulha no log|3
 Cat|Gato que despeja o arquivo na tela|2
@@ -471,6 +481,7 @@ Enter|Tecla de quem tem certeza|1
 Escape|Tecla de quem fugiu do modo de inserção|2
 Tecla|Leva a culpa pelo erro de digitação|1
 Teclado|O (?) mecânico acorda a casa inteira|1
+Mouse|Rato que Engelbart apresentou em 1968|1
 Mouse|Tinha uma bolinha que juntava sujeira|1
 Rato|O que os portugueses arrastam na mesa|1
 Driver|Motorista da impressora|2
@@ -489,13 +500,14 @@ Swap|Disco que se finge de memória|3
 Página|Unidade da memória virtual e da web|2
 Paginar|Trazer os resultados aos poucos|2
 Memória|Vaza no C, falha no dono|1
-Vazamento|De dados, obriga todo mundo a trocar a senha|1
+Vazamento|Memória que ninguém devolveu|3
 Stack|Pilha de panquecas ou de tecnologias|2
 Buffer|Sala de espera dos bytes|3
 Segfault|Pisou na memória do vizinho|3
 Pânico|Reação do kernel ao erro sem volta|2
 Boot|Bota que inicia o computador|2
 Grub|Pergunta qual sistema você quer hoje|3
+BIOS|Acorda antes do sistema (sigla)|3
 BIOS|Tela feia que se abre com F2 ou Del (sigla)|3
 Reiniciar|Primeira sugestão do suporte|1
 Escalonador|Decide de quem é a vez na CPU|3
@@ -522,8 +534,10 @@ Spam|Enlatado que entope a caixa de entrada|1
 Malware|Família de vírus, vermes e espiões|2
 Ransomware|Sequestra arquivos e aceita bitcoin|2
 Trojan|Presente de grego em inglês|2
+Troia|Caiu por um cavalo, e o PC também cai|1
 Troia|Batizou o programa que entra disfarçado|1
 Worm|Verme que se espalha sozinho pela rede|2
+Vírus|Precisa de hospedeiro, no corpo ou no PC|1
 Vírus|Chegava no anexo "eu te amo"|1
 Morris|Soltou um verme na internet de 1988|3
 Botnet|Exército de computadores zumbis|3
@@ -533,6 +547,7 @@ Spyware|Espião instalado sem convite|2
 Keylogger|Anota tudo o que você digita|3
 Exploit|Transforma a falha em entrada|3
 Zero-day|Falha explorada antes de haver correção|3
+DDoS|Multidão que derruba o site (sigla)|3
 DDoS|Milhões de pedidos e nenhum cliente (sigla)|3
 XSS|Script que entrou pelo comentário (sigla)|3
 CSRF|Falsifica pedidos em seu nome (sigla)|3
@@ -582,6 +597,7 @@ Anonimizar|Tirar o nome do dado|2
 LGPD|Lei que protege seus dados (sigla)|1
 Merge|Une duas linhas do tempo, com ou sem briga|3
 Conflito|Dois mexeram na mesma linha|2
+Push|Empurra os commits para o servidor|3
 Push|Com --force, rende inimigos no time|3
 Pull|Puxa as novidades do servidor|3
 Fetch|Busca, mas não mistura|3
@@ -630,11 +646,13 @@ Opera|Navegador norueguês que não canta|2
 Netscape|Perdeu a guerra dos navegadores|3
 Mozilla|Fundação da raposa de fogo|2
 Edge|Beirada em que o Explorer renasceu|2
+Aba|Quarenta abertas, e nenhuma lida|1
 Aba|Justo a que toca música ninguém acha|1
 Favicon|Desenhinho que mora na aba|3
 Cookie|Biscoito que lembra quem você é|1
 Biscoito|O que o site pede para aceitar|2
 Sessão|Expira no cinema e no servidor|2
+Link|Sublinhado azul que leva embora|1
 Link|Passe o mouse antes de clicar nele|1
 Href|Atributo que diz para onde vai o link|3
 Div|Caixa genérica que o HTML empilha|3
@@ -662,6 +680,7 @@ Hover|O que acontece quando o mouse pousa|3
 Seletor|Escolhe a vítima do CSS|2
 Cascata|Queda-d'água do CSS|2
 Sprite|Refrigerante que anima personagens|2
+Fonte|Letra, água ou código aberto|1
 Fonte|Comic Sans, para tristeza do designer|1
 React|Átomo azul nascido no Facebook|3
 Vue|Evan You o criou, e soa como "view"|3
@@ -673,6 +692,7 @@ Jquery|Cifrão que ensinou uma geração a mexer no DOM|3
 Node|JavaScript que saiu do navegador|3
 Deno|Dinossauro com as letras do Node trocadas|3
 Bun|Pãozinho que roda JavaScript|3
+Npm|Baixa meia internet para um "olá mundo"|3
 Npm|Avisa de 47 vulnerabilidades e segue em frente|3
 Yarn|Novelo de lã que instala pacotes|3
 Vite|"Rápido" em francês, para o frontend|3
@@ -705,14 +725,16 @@ Nginx|Servidor russo que se lê "engine x"|3
 Apache|Povo indígena que serve páginas|2
 Drupal|Rival belga do WordPress|3
 Wordpress|Sustenta uma boa fatia dos sites|2
+Tema|O (?) escuro é o preferido de quem programa|2
 Tema|Muda a cara do blog sem mudar o texto|1
+Emoji|Carinha que quebra o banco sem utf8mb4|3
 Emoji|Polegar para cima, coração ou foguete|1
 Unicode|Tabela em que cabem todas as escritas|3
 Ascii|Tabela de 128 caracteres que ignora o til|3
 UTF|Codificação que se completa com 8 (sigla)|3
 Acento|Vira losango com interrogação no site ruim|2
 Til|Leva à pasta pessoal no Unix|2
-Arroba|Separa o seu nome do provedor|1
+Arroba|Peso de boi que foi parar no email|1
 Cerquilha|Comenta em Python e vira hashtag|2
 Lorem|Começa o latim falso das páginas|2
 Ipsum|Segunda palavra do texto que não diz nada|2
@@ -828,6 +850,7 @@ Nvidia|Vendeu as pás na corrida da IA|2
 Pentium|Trocou o número 586 por um nome|2
 Overclock|Pressa forçada ao processador|3
 Endian|Grande ou pequeno, como o ovo de Gulliver|3
+Moore|Previu que os transistores dobrariam|3
 Moore|Sua lei anda perdendo o fôlego|3
 Arduino|Placa azul de quem gosta de piscar LED|3
 LED|Piscá-lo é o "olá mundo" da eletrônica|2
@@ -855,6 +878,7 @@ Fowler|Martin que popularizou a refatoração|3
 Beck|Kent da programação extrema|3
 Brooks|Escreveu que não há bala de prata|3
 Conway|Seu jogo da vida não tem jogador|3
+Gates|Fez as janelas de Redmond|1
 Gates|Bill da tela azul|1
 Jobs|Vendia maçãs de gola alta|1
 Wozniak|O engenheiro por trás da primeira Apple|3
@@ -864,9 +888,11 @@ Altair|Kit de 1975 que animou Gates e Allen|3
 Amiga|Computador da Commodore, e quem ajuda|2
 Atari|Fez Pong e Asteroids|2
 Commodore|Fez o 64, campeão entre os micros caseiros|3
+Ábaco|Calculadora movida a dedo|1
 Ábaco|Faz conta sem pilha nem tomada|1
+Hal|Computador de Kubrick que não abria a porta|2
 Hal|Cantou Daisy ao ser desligado|3
-Skynet|Quis eliminar Sarah Connor antes do filho|3
+Skynet|Rede que ganhou consciência e Schwarzenegger|2
 Matrix|Chuva verde de código no cinema|1
 Deep Blue|Armário da IBM que sabia xadrez|2
 Eliza|Terapeuta de software dos anos 60|3
@@ -953,6 +979,7 @@ Mantissa|Parte do float que guarda os algarismos|3
 Truncar|Cortar as casas sem arredondar|2
 Época|Para o Unix, começou em 1970|2
 Fuso|Motivo de todo bug de data|2
+Data|Formato que cada país escreve do seu jeito|1
 Data|1º de janeiro de 1970, quando algo deu errado|2
 Bissexto|Ano que testa a biblioteca de datas|1
 Depurar|Ser detetive do crime que cometeu|2
@@ -977,6 +1004,7 @@ Visitor|Padrão que bate à porta de cada nó|3
 Solid|Cinco princípios do tio Bob (sigla)|3
 Dry|Seco: não se repita (sigla)|3
 Yagni|Você não vai precisar disso (sigla)|3
+Kiss|Simplifique, ou banda de cara pintada|2
 Kiss|Princípio que manda o engenheiro não complicar|3
 Coesão|Alta é boa, ao contrário do acoplamento|2
 Acoplamento|Mexeu aqui, quebrou lá|2
@@ -1002,6 +1030,7 @@ Tutorial|Ensina tudo, menos o que dá errado|1
 Fórum|Onde a dúvida já foi marcada como duplicada|1
 Hackathon|Maratona que troca sono por protótipo|2
 Copiar|Metade da técnica do Stack Overflow|1
+Colar|Ctrl+V, ou enfeite de pescoço|1
 Colar|Programar, segundo o Stack Overflow|2
 Editar|Corrigir o comentário depois de cinco curtidas|1
 Salvar|Ctrl+S, por superstição|1
