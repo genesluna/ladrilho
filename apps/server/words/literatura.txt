@@ -1687,8 +1687,6 @@ Barba|Azul, no conto das esposas sumidas|2
 Ler|Verbo de quem diz "o livro é melhor"|1
 Asa|Mercúrio a usava no pé|2
 Verso|Cyrano o sopra, e outro leva o beijo|3
-Pedra|Quem tirou a espada dela virou rei|1
-Só|Robinson ficou assim até a sexta-feira|2
 Herói|Infeliz a terra que precisa de um, diz Brecht|3
 Sonho|Ovelha elétrica, para o androide|3
 Sede|Tântalo a sentia dentro do lago|2
@@ -1697,7 +1695,6 @@ Wally|Some na praia de camisa listrada|1
 Esopo|Fez bicho dar lição de moral|1
 Wally|Procurado que nunca cometeu crime|2
 Lobo|Sopra, sopra, e perde para uma casa de tijolo|1
-Avô|Mora nos Alpes e amolece com Heidi|1
 Nome|Sem ele, a rosa cheira igual, diz Julieta|2
 Morte|Mark Twain chamou a notícia dela de exagero|2
 Comer|Vem antes de rezar e amar, no livro|1

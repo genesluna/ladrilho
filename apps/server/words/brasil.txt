@@ -1186,7 +1186,6 @@ Rua|Sem ela, o Carnaval fica trancado no salão|1
 Gás|Caminhão que toca Beethoven o entrega|1
 Boi|Da cara preta, nina o bebê na base do medo|1
 Opala|Quatro portas, banco inteiro e chapa branca|2
-Papo|De botequim, conserta o país|1
 Três|(?) vezes na madeira, contra azar|1
 Três|Pulinhos para São Longuinho|1
 Ano|Só engrena depois do Carnaval|1
@@ -1212,7 +1211,6 @@ Neve|Algodão no pinheiro de Natal finge ser|1
 Samba|Já deu cadeia, hoje é patrimônio|2
 Pia|Cortininha embaixo dela esconde os baldes|2
 RG|Sua foto nele nunca é a sua cara (sigla)|1
-Fita|Do Bonfim, leva três nós e três pedidos|1
 Céu|Última casa da amarelinha|1
 Neve|Rolo macio do mordomo Alfredo|2
 Pneu|Pintado de cores, vira canteiro na praça|1

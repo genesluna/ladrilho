@@ -1188,7 +1188,6 @@ Galo|Vinho o amacia na panela francesa|2
 Galo|O rabo dele é pinga com vermute|2
 Ovo|Frito por cima, faz do arroz um jantar|1
 Ímã|Segura a faca na parede da cozinha|2
-Bolo|Andares sem elevador e cobertura branca|1
 Dente|De alho, nunca teve cárie|1
 Lã|De aço, encara a panela teimosa|1
 Nariz|Torce sozinho diante do jiló|1
@@ -1196,7 +1195,6 @@ Forno|De luz acesa, vira TV de quem fez bolo|1
 Pão|Francês que nasceu no Brasil|1
 Jaca|Verde, passa por frango na coxinha|1
 Ovo|Preto e centenário, no mercado chinês|2
-Café|Turco, deixa borra para ler o futuro|2
 Forno|O termômetro dele mente dez graus|2
 Mel|Cristaliza, e o freguês jura que é falso|2
 Jaca|Seu visgo só sai da faca com óleo|2

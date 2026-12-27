@@ -1169,8 +1169,6 @@ Peixe|Bexiga natatória é o elevador dele|3
 Vento|Sopra no túnel contra o carro parado|2
 Rato|Prova o remédio antes de você|1
 Sal|Na lupa, vira um monte de cubinhos|2
-Vivo|Metade do gato de Schrödinger|2
-Onda|Ou partícula? Depende de como se olha|2
 Pi|Se fosse três, a roda seria um hexágono|3
 Óvni|Muitas vezes, é só Vênus (sigla)|2
 Olho|Do furacão, é o lugar mais calmo|2

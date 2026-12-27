@@ -1489,7 +1489,6 @@ Mão|Tem quatro dedos no Mickey|1
 Peixe|Nemo, preso num aquário de dentista|1
 Moda|Andy ria dela, até Miranda explicar|3
 Fã|Legenda a série antes da emissora|2
-Saia|Marilyn a segurou sobre o respiro do metrô|1
 Coco|Uma metade em cada mão, e o rádio galopa|2
 Tarde|Sessão dela pede pipoca|1
 Bruxa|Em Oz, derrete com um balde d'água|1

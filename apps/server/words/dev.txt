@@ -1443,7 +1443,6 @@ Chip|Clonado, atende pelo dono do número|2
 Zero|Recomeçar do (?), porque não salvou|1
 Mel|Vai no pote que serve de isca para hacker|2
 Zero|Bolinha que o Excel come à esquerda|2
-Bala|De prata, resolveria todos os problemas|2
 Sopro|Consertava o cartucho de videogame|1
 Abrir|Um vinho, um chamado ou uma exceção|2
 Onde|(?) foi que eu salvei?|1

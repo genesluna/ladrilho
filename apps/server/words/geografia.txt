@@ -1406,7 +1406,6 @@ Braço|De mar, corta a terra e pede balsa|2
 Braço|Levantado, cansa a Estátua da Liberdade|1
 Corda|De capim, segura uma ponte inca no Peru|2
 Mato|Grosso, no nome de dois estados|1
-Norte|Polo com urso e sem pinguim|1
 Ilha|De calor, é a cidade no meio do mato|2
 Rio|Cava o cânion sem pressa|2
 NY|Broadway entorta a grade das ruas dela (sigla)|2
