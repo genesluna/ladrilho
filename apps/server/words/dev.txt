@@ -1059,3 +1059,84 @@ Reset|Botão do último recurso|1
 Cache|Limpe o (?): conselho de todo suporte|1
 Push|Na porta do shopping, não é puxe|1
 Break|O coffee (?) do evento sempre atrasa|1
+App|Quer atualizar justo na hora de pagar|1
+Bug|Volta depois de corrigido, com saudade|1
+URL|Digitada errado, termina em 404 (sigla)|1
+GIF|Dança no leia-me sem fazer barulho|2
+USB|Carrega o celular ou traz o vírus (sigla)|2
+CSS|Resolve-se com !important e remorso (sigla)|2
+Log|Enche o disco se ninguém olhar|2
+Dev|Estima dois dias e leva duas semanas|1
+Reunião|Rouba a tarde que era do código|1
+Headset|Placa de "não perturbe" na cabeça do dev|1
+Caneca|Traz o logo da empresa e o terceiro café|1
+Sono|Some na véspera do lançamento|1
+Insônia|Traz a solução que o expediente negou|2
+Madrugada|Hora preferida do servidor para cair|1
+Chefe|Pediu "só um botãozinho"|1
+Estagiário|Levou a culpa pelo que o sênior derrubou|1
+Minuto|Falta um há meia hora, na barra de progresso|1
+Medo|O que se sente ao mexer no código antigo|1
+Fé|O que move quem publica sem testar|1
+Ideia|Chega no banho, nunca no teclado|1
+Parafuso|Sempre sobra um ao fechar o gabinete|1
+Caderno|Cofre de senhas que ninguém invade pela rede|1
+Feed|Rola sem nunca chegar ao fim|1
+Jogo|Motivo para aprender a programar aos doze anos|1
+Vida|O jogo dá três e vende mais|1
+Chefão|Espera no fim da fase, com música própria|1
+Drone|Voa, filma e assusta o vizinho|1
+Raposa|De fogo, abre páginas|2
+Polvo|Metade do mascote do GitHub|2
+Aranha|Robô de busca que passeia pela rede|2
+Tijolo|Vira o celular se a atualização falhar|2
+Rubi|Joia que virou linguagem no Japão|2
+Vapor|Loja de jogos, traduzida|2
+Conta|Criar leva um clique; apagar, seis telas|1
+Boleto|Vence no dia em que o site sai do ar|1
+Carrinho|Abandonado cheio no meio do site|1
+Frete|Faz o cliente desistir na última tela|1
+Uber|Mostra o motorista dando voltas no mapa|1
+Ícone|Lupa, sino ou engrenagem|1
+Preto|Fundo do terminal do hacker de cinema|1
+Cinza|O botão assim não aceita clique|1
+Um|Com o zero, escreve todo o resto|1
+Menor|Sinal que abre toda tag HTML|2
+Oi|Chega sozinho no chat, sem dizer o assunto|1
+Ok|Resposta seca que assusta no chat|1
+Sim|O instalador quer ouvir a cada tela|1
+Tchau|Dito cinco vezes até a chamada cair|1
+Entrar|Botão de quem lembrou a senha|1
+Fechar|Fazer com o parêntese que se abriu|1
+Ler|Fazer com o manual, em último caso|1
+Testar|Deixar para o usuário, na pressa|1
+Migrar|Levar tudo para a nuvem e rezar|2
+Voltar|Botão do navegador que apaga o formulário|1
+Contar|O programador começa do zero ao fazer isto|1
+Adiar|Clicar em "lembrar mais tarde"|1
+Curso|Comprado na promoção, parado no módulo dois|1
+Pendrive|Some no bolso com o trabalho da faculdade|1
+Download|Para em 99% quando a internet cai|1
+Upload|Lento justo na hora de entregar o trabalho|1
+Formatar|Última saída do técnico do bairro|1
+Rar|Quarenta dias de teste que duram vinte anos|2
+Alt|Com Tab, esconde o jogo quando o chefe chega|1
+Ctrl|Com Z, desfaz a besteira|1
+Shift|Segura-se para gritar uma letra|1
+IA|Pede desculpas e erra de novo (sigla)|1
+TI|Só é lembrada quando a internet cai (sigla)|1
+HD|Morre levando as fotos da família (sigla)|1
+PC|Torre, monitor e poeira (sigla)|1
+PR|Com mil linhas, é aprovado sem leitura (sigla)|2
+QA|Digita emoji no campo do telefone (sigla)|2
+CI|Fica vermelha e culpa o último commit (sigla)|2
+Wiki|Qualquer um edita, e ninguém atualiza|2
+Print|Jeito de mandar código que não dá para copiar|1
+Celular|Vai ao banheiro com o dono|1
+Carregador|Some quando a bateria chega a dois por cento|1
+Rascunho|Mora na caixa de e-mail e nunca é enviado|1
+Pirata|Assim era o Windows da casa inteira|1
+Porteiro|Firewall de prédio|2
+Receita|Algoritmo que se come|1
+Aceitar|Clicar nos cookies para sair logo dali|1
+Hashtag|Jogo da velha que junta assuntos|1
