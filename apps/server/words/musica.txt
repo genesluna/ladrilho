@@ -93,7 +93,7 @@ Diapasão|Garfo que só serve o lá|2
 Afinação|Costuma faltar no chuveiro|1
 Afinador|Visita o piano e discute com cada corda|1
 Afinar|Torcer a cravelha até acertar|1
-Solfejo|Cantar as notas pelo próprio nome|2
+Solfejo|Canto das notas pelo próprio nome|2
 Ouvido|O (?) absoluto reconhece a nota sem ajuda|1
 Absoluto|Ouvido que dispensa diapasão|1
 Harmônico|Som fantasma de quem só roça a corda|3
@@ -169,7 +169,7 @@ Boca|Buraco redondo no meio do violão|1
 Caixa|Tambor de rufo, ou de som|1
 Rufo|Suspense de tambor antes do salto mortal|2
 Pele|Membrana do tambor|1
-Baqueta|Par que o baterista joga para a plateia|1
+Baqueta|Vareta que o baterista joga para a plateia|1
 Prato|Disco de metal que explode no clímax|1
 Bumbo|Tambor tocado com o pé|1
 Chimbal|Par de pratos que abre e fecha no pedal|3
@@ -178,7 +178,7 @@ Breu|Resina que faz o arco falar|2
 Palheta|Lasca que vibra no clarinete|2
 Bocal|Ponto de encontro do lábio e do trompete|1
 Surdina|Abafa o trompete de Miles Davis|2
-Pistão|Válvula de trompete e de motor|2
+Pistão|Peça de trompete e de motor|2
 Vara|Parte móvel do trombone|1
 Fole|Pulmão da sanfona|2
 Tecla|Preta ou branca, de tocar ou digitar|1
@@ -275,7 +275,7 @@ Arrocha|Bolero baiano de teclado e aperto|2
 Mangue|Chico Science fincou uma antena nele|2
 Boi|O Garantido é vermelho, o Caprichoso é azul|1
 Toada|Canção do boi de Parintins|2
-Aboio|Canto do vaqueiro para a boiada|2
+Aboio|Canto do vaqueiro para reunir o gado|2
 Xaxado|Dança de cangaceiro, com rifle por dama|2
 Afoxé|Os Filhos de Gandhy, no Carnaval|2
 Ijexá|Ritmo de afoxé, de origem iorubá|3
@@ -312,9 +312,9 @@ Country|Chapéu, violão e Nashville|1
 Bluegrass|Caipira americano de banjo veloz|3
 Folk|Violão e gaita antes de Dylan se eletrizar|2
 Techno|Batida que Detroit exportou para Berlim|2
-Trance|Eletrônica que promete transe|2
+Trance|Eletrônica que promete hipnose|2
 Emo|Franja no olho e coração partido|1
-Indie|Independente, até assinar com a gravadora|1
+Indie|Livre, até assinar com uma grande gravadora|1
 Hardcore|Punk com o dobro da pressa|2
 Thrash|Metal veloz de Slayer e Metallica|3
 Prog|Rock de vinte minutos e tema de ficção|3
@@ -686,14 +686,14 @@ Ramones|Família falsa, de jaqueta e "hey ho"|2
 Clash|Banda de London Calling|3
 Pistols|Sex que gritavam contra a rainha|2
 Sid|Vicious, baixista que mal tocava|3
-Cure|Banda de Robert Smith: a cura, em inglês|3
+Cure|Banda de Robert Smith: a cura, em inglês|2
 Smiths|Banda de Morrissey e Johnny Marr|3
 Morrissey|Cantor inglês de topete e queixas|3
 Joy|Division, antes de virar New Order|3
 Ian|Curtis, do Joy Division|3
 Genesis|Banda bíblica de Peter Gabriel e Phil Collins|2
 Collins|Baterista que virou cantor no Genesis|2
-Yes|Banda prog que concordava em inglês|3
+Yes|Banda prog que concordava em inglês|2
 Rush|Trio canadense, pressa em inglês|3
 Crimson|King do rock progressivo|3
 Waters|Roger do muro, ou Muddy do blues|3
@@ -1033,7 +1033,7 @@ Duo|Simon & Garfunkel, em número|1
 Banquinho|Assento da bossa, ao lado do violão|1
 Virada|Passeio do baterista pelos tambores|2
 Contratempo|Imprevisto, ou acento fora da batida forte|2
-Levada|Jeito de tocar o ritmo|2
+Levada|Jeito de tocar o ritmo, ou menina arteira|2
 Nota só|Samba de uma, em Tom e Newton Mendonça|1
 Contraponto|Melodias independentes que conversam|2
 Fuga|Forma musical em que as vozes se perseguem|2
@@ -1112,7 +1112,7 @@ Cravo|Teclado que belisca as cordas|2
 Banjo|Cordas do bluegrass|2
 Baixo|Ninguém nota até ele parar|2
 Cuíca|Tambor que chora no samba|1
-Surdo|Tambor grave, coração da bateria|1
+Surdo|Tambor grave, coração da escola de samba|1
 Agogô|Duas campânulas de metal|2
 Berimbau|Arco que comanda a roda|1
 Pandeiro|Jackson o levava no nome|1
@@ -1143,7 +1143,7 @@ Callas|Diva greco-americana da ópera|2
 Timbre|Distingue o piano da flauta na mesma nota|1
 Ritmo|O coração tem um|1
 Melodia|O que se assobia da canção|1
-Harmonia|Quesito de escola de samba|2
+Harmonia|Quesito de samba, ou paz entre acordes|2
 Acorde|Três notas juntas, ou ordem de despertador|1
 Escala|Sete notas em fila, ou parada do voo|1
 Nota|Musical, fiscal ou de prova|1

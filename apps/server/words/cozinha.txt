@@ -86,7 +86,7 @@ Farinha|Do mesmo saco, em geral|1
 Farofa|Se o ventilador liga, acaba a festa|1
 Fécula|Amido da batata|2
 Amido|Engrossa o caldo|1
-Maisena|Marca de amarelo que engrossa mingau|1
+Maisena|Caixinha amarela que engrossa mingau|1
 Levain|Fermento que exige ser alimentado|2
 Fermento|Faz crescer bolo e boato|1
 Açúcar|Mascavo, cristal ou de confeiteiro|1
@@ -191,11 +191,11 @@ Kiwi|Fruta, ave e neozelandês|1
 Figo|Fruta cujo doce em calda é verde|1
 Goiaba|Vira cascão, ou par de queijo|1
 Jaca|Pé nela é exagero|1
-Caqui|Fruta que amarra a boca e cor de calça|1
+Caqui|Fruta que amarra a boca e, com acento, é cor|1
 Coco|Verde na praia, ralado no bolo|1
 Açaí|Na tigela com granola, para horror do paraense|1
 Acerola|Mais vitamina C do que a laranja|1
-Cajá|Fruta amarela do suco nordestino|2
+Cajá|Fruta amarela nordestina, mas sem castanha|2
 Siriguela|Fruta de um caroço e pouca polpa|2
 Graviola|Fruta de espinho mole e polpa branca|2
 Pinha|Fruta-do-conde para o nordestino|2
@@ -496,7 +496,7 @@ Ravióli|Almofadinha de massa recheada|1
 Capeletti|Chapeuzinho italiano no caldo|2
 Tortellini|Massa que imita o umbigo de Vênus|2
 Espaguete|Fio que o faroeste italiano enrolou|1
-Penne|Massa cortada em bico de pena|1
+Penne|Massa cortada em bico de caneta-tinteiro|1
 Farfalle|Massa em forma de borboleta|2
 Rigatoni|Tubo listrado de massa|2
 Fettuccine|Fita larga de Alfredo|2
@@ -935,7 +935,7 @@ Banho-maria|Calor indireto de uma alquimista|1
 Assar|Pôr no forno e esperar|1
 Fritar|Mergulhar em óleo quente|1
 Cozer|Usar a panela, não a agulha|1
-Cozinhar|Pôr em fogo, ou enrolar alguém|1
+Cozinhar|Pôr no fogo, ou enrolar alguém|1
 Ferver|Chegar aos cem graus|1
 Dourar|Fritar a cebola só até ganhar cor|1
 Selar|Fechar o bife na chapa, sem carta|1
@@ -980,7 +980,7 @@ Fritura|Alegria da feira, tristeza do colesterol|1
 Refogado|Cheiro que avisa o prédio do almoço|1
 Assado|Peru pronto, ou bumbum de bebê|1
 Cru|Estado do sashimi|1
-Azedo|Gosto do limão|1
+Azedo|Gosto do limão e do leite que passou|1
 Amargo|Gosto do jiló|1
 Salgado|Gosto do mar e da coxinha|1
 Picante|Arde na boca e na conversa|1

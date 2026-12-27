@@ -82,7 +82,7 @@ Fayol|Francês do prever, organizar e controlar|3
 Mayo|Elton das experiências de Hawthorne|3
 Maslow|Psicólogo da pirâmide das necessidades|2
 Porter|Michael das cinco forças|3
-Kotler|Philip dos quatro pês|3
+Kotler|Philip que popularizou os quatro pês|3
 Mintzberg|Desenhou as configurações da organização|3
 Senge|Peter da quinta disciplina|3
 Goldratt|Autor de "A meta", caçador de gargalos|3
@@ -174,7 +174,7 @@ IPO|Estreia na bolsa (sigla)|2
 IPCA|Termômetro oficial da inflação (sigla)|2
 Selic|Taxa que o Copom decide|1
 Copom|Comitê que mexe nos juros|1
-CDI|Taxa entre bancos que mede sua aplicação|2
+CDI|Taxa entre bancos que rege o CDB (sigla)|2
 CDB|Empréstimo que você faz ao banco (sigla)|2
 FGTS|Fundo do trabalhador (sigla)|1
 CLT|Vale-refeição, férias e carteira (sigla)|1
@@ -182,7 +182,7 @@ PJ|Empresa de uma pessoa só, na prática (sigla)|1
 MEI|Microempresa de um só (sigla)|1
 CNPJ|CPF da empresa (sigla)|1
 IR|Morde o salário em forma de leão (sigla)|1
-ISS|Imposto municipal, ou estação espacial|2
+ISS|Imposto municipal, ou estação espacial (sigla)|2
 IOF|Imposto escondido no câmbio (sigla)|2
 Pix|Aposentou o "TED cai amanhã"|1
 FMI|Empresta a países e manda a conta (sigla)|1
@@ -192,7 +192,7 @@ Touro|Bicho do mercado em alta|2
 Urso|Bicho do mercado em baixa|2
 Bolsa|A (?) de valores sobe, a de mão pesa|1
 Juro|Aluguel do dinheiro|1
-Lucro|O que sobra depois de tudo|1
+Lucro|O que sobra e o sócio divide|1
 Ágio|O que se paga acima do valor|2
 Custo|O (?) afundado não deveria pesar na decisão|2
 Renda|Fixa ou variável, na carteira|1
@@ -293,7 +293,7 @@ BATNA|Plano B do negociador de Harvard (sigla)|3
 Âncora|Primeiro número dito na negociação|2
 Blefe|Aposta alta com cartas baixas|1
 Oferta|Encontra a demanda no meio do gráfico|1
-Demanda|Sobe quando o preço cai|1
+Demanda|Sobe se o preço cai, ou corre na Justiça|1
 Proposta|Irrecusável, a do Poderoso Chefão|1
 Impasse|Ninguém cede e o café esfria|1
 Mediador|Terceiro que não toma partido|1
@@ -489,7 +489,7 @@ Produto|Projeto que não tem data de término|2
 Processo|Vive em fluxograma ou no fórum|1
 Fluxograma|Losangos que perguntam sim ou não|1
 Organograma|Caixinhas que dizem quem manda em quem|1
-Matricial|Estrutura em que se tem dois chefes|2
+Matricial|Estrutura em que se têm dois chefes|2
 Hierarquia|Escada invisível do organograma|1
 Holacracia|Empresa sem chefes, com círculos|3
 Silo|Guarda grãos ou informação que não circula|1
@@ -555,7 +555,7 @@ Otimizar|Melhorar antes de medir, erro comum|2
 Simplificar|Tirar passos do processo|1
 Documentar|Tarefa que fica para a próxima sprint|2
 Homologar|Dar o carimbo de aprovado|1
-Aprovar|Dar o sinal verde|1
+Aprovar|Dar o sinal verde, ou passar o aluno de ano|1
 Reprovar|Dar o sinal vermelho|1
 Assinar|Pôr o nome ou pagar todo mês|1
 Rubricar|Assinar curto em cada página|1
@@ -589,7 +589,7 @@ BI|Painéis para decidir com dados (sigla)|3
 COO|Diretor de operações (sigla)|3
 CIO|Chefe da TI (sigla)|3
 CMO|Diretor de marketing (sigla)|3
-CRM|Memória dos clientes, ou registro de médico|2
+CRM|Guarda clientes e registra médicos (sigla)|2
 ERP|Sistema que integra a empresa e a paciência|3
 CPM|Método do caminho crítico (sigla)|3
 TOC|Teoria das restrições, ou mania (sigla)|2
@@ -608,7 +608,7 @@ RICE|Arroz que prioriza backlog (sigla)|3
 MoSCoW|Priorização que soa como capital russa|3
 Cynefin|Modelo galês do complicado e do complexo|3
 Asana|App de tarefas com nome de postura de ioga|3
-Monday|App de trabalho com nome de segunda-feira|3
+Monday|App de trabalho com nome de segunda-feira|2
 Outlook|Agenda e e-mail da Microsoft|1
 Meet|Sala de vídeo do Google|1
 Elo|O (?) mais fraco define a corrente|1
@@ -622,7 +622,7 @@ Fato|O que resta depois de tirar a opinião|1
 Erro|Aprendizado, se não for o segundo igual|2
 Falha|Rápida, na cartilha da startup|2
 Lição|A (?) aprendida fecha o projeto|2
-Causa|A raiz se acha com cinco porquês|1
+Causa|A (?) raiz se acha com cinco porquês|1
 Raiz|Causa que está embaixo das outras|1
 Porquê|Pergunte cinco vezes, ensina a Toyota|2
 Leme|Pequena peça que vira o navio|1
@@ -633,7 +633,7 @@ Freio|O que o financeiro puxa|2
 Trilho|O projeto sai dele quando descarrila|1
 Trem|O (?) de entregas é do SAFe|3
 Mão|Sela o acordo com um aperto|1
-Braço|Falta quando a demanda aperta|2
+Braço|Falta na equipe e sobra no polvo|2
 Voz|A (?) do cliente aparece na pesquisa|1
 Paz|O que se assina depois da guerra|1
 Guerra|Sala dela reúne o time na crise|1
@@ -705,7 +705,7 @@ Vaquinha|Rateio do presente do colega|1
 Rateio|Divisão da conta por igual|1
 Networking|Conhecer gente com cartão na mão|1
 Proativo|Adjetivo obrigatório do currículo|1
-Holístico|Abordagem do todo, no jargão|2
+Holístico|Que olha para o todo, no jargão|2
 Escalável|Cresce sem quebrar, no pitch|2
 Robusto|Sistema que aguenta o tranco sem cair|1
 Paradigma|Kuhn o quebrou antes dos consultores|2
@@ -717,11 +717,11 @@ Candidato|Concorre à vaga ou à eleição|1
 Carreira|Corrida que dura décadas|1
 Promoção|Cargo novo ou leve três, pague dois|1
 Atestado|Papel que justifica a gripe de segunda|1
-Aviso|O (?) prévio dura trinta dias|1
-Rescisão|Fim do contrato de trabalho|1
+Aviso|O (?) prévio dura ao menos trinta dias|1
+Rescisão|Fim do contrato, de trabalho ou de aluguel|1
 Aposentado|Quem não precisa mais de crachá|1
 Scranton|Cidade da Dunder Mifflin|3
-Ruptura|Série em que o crachá apaga a memória|3
+Ruptura|Série em que o elevador apaga a memória|3
 Escassez|Problema que deu origem à economia|2
 Mercado|Tem humor próprio, segundo o noticiário|1
 Feira|Mercado de barraca e pastel|1
@@ -779,7 +779,7 @@ Chicote|Gestão à moda antiga|1
 Bastão|Passa de mão em mão no revezamento|1
 Rédea|Curta no chefe controlador|1
 Lupa|Ferramenta do microgerente|1
-Farol|Verde, amarelo ou vermelho no status|1
+Farol|Dá o status em três cores e guia navios|1
 Semáforo|Relatório de status em três cores|1
 Verde|Status por fora de projeto melancia|2
 Melancia|Projeto verde por fora e vermelho por dentro|1
@@ -856,7 +856,7 @@ Adesão|Contrato que se assina sem negociar|2
 Adendo|O que o contrato ganha depois de pronto|2
 Acuado|Negociador sem plano B|2
 Afago|Elogio que antecede o pedido|2
-Afiado|Discurso ensaiado ou faca de churrasco|1
+Afiado|Discurso ensaiado ou facão de churrasco|1
 Afinco|Dedicação que o chefe elogia sem pagar|2
 Afoito|Promete a data antes de ver o escopo|2
 Ajuste|Fiscal, começa cortando o cafezinho|2
@@ -1011,7 +1011,7 @@ Diretriz|Ordem em tom de sugestão|2
 Embargo|Paralisa a obra e a exportação|2
 Empenho|Dedicação, ou reserva de verba pública|3
 Encargo|Peso da folha além do salário|2
-Encurtar|Melhor coisa a fazer com a reunião|2
+Encurtar|Tirar meia hora da reunião ou pano da calça|2
 Endosso|Assinatura no verso do cheque|3
 Engavetar|Arquivar sem dizer que acabou|1
 Enrolar|Falar meia hora sem dar a data|1

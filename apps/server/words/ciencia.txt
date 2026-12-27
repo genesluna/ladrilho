@@ -75,7 +75,7 @@ Timo|Glândula que encolhe depois da infância|3
 Fígado|Prometeu perdia o seu todo dia|1
 Bile|Líquido verde que ataca a gordura|2
 Útero|Primeira residência de todo mundo|1
-Ovário|Guarda óvulos e hormônios|1
+Ovário|Fabrica estrogênio em dupla|1
 Óvulo|Célula à espera de um nadador|1
 Gene|Trecho de DNA com instruções|1
 Genoma|O código-fonte da espécie|2
@@ -261,7 +261,7 @@ Mol|Dúzia do químico, com 23 zeros|2
 Ácido|pH abaixo de sete|1
 Base|Neutraliza o ácido e sustenta o prédio|1
 Sal|Produto de ácido com base|1
-Óxido|Composto de dois elementos, um é oxigênio|2
+Óxido|Ferrugem é um, e cal também|2
 Éter|Anestésico antigo e meio que a luz dispensa|2
 Éster|Dá o cheiro artificial de fruta|3
 Etanol|Álcool do carro e do brinde|1
@@ -329,7 +329,7 @@ Neônio|Gás nobre que acende Las Vegas|2
 Neon|Gás que acende o letreiro do bar|1
 Argônio|Gás nobre com nome de preguiçoso|3
 Xenônio|Gás nobre do farol, estranho em grego|3
-Radônio|Gás radioativo que sobe do porão|3
+Radônio|Gás nobre perigoso que sobe do porão|3
 Criptônio|Gás nobre que lembra Superman|2
 Oxigênio|Sai da fotossíntese e entra no pulmão|1
 Ozônio|Escudo contra ultravioleta|1
@@ -366,12 +366,12 @@ Bronze|Liga que deu nome a uma idade|1
 Latão|Liga dos instrumentos de sopro|2
 Amálgama|Liga de mercúrio no dente antigo|2
 Ferrugem|Óxido que come o portão|1
-Alquimia|Mãe da química, atrás de ouro|1
+Alquimia|Queria fazer ouro a partir do chumbo|1
 Alambique|Destila cachaça desde os árabes|1
 Destilação|Separa pelo ponto de ebulição|1
 Solvente|Água é o universal|1
 Soluto|Some dentro da água|2
-Solução|Sal dissolvido ou fim do problema|1
+Solução|Água com sal ou fim do problema|1
 Mistura|Homogênea ou heterogênea|1
 Coloide|Nem solução nem suspensão, como a maionese|3
 Emulsão|Óleo e água em trégua|2

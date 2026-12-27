@@ -67,7 +67,7 @@ Tábua|Rasa em Locke, trocada em Teseu|1
 Navio|Cabe a pergunta: ainda é o de Teseu?|1
 Navalha|Ferramenta de Ockham|2
 Ockham|Cortava hipóteses sobrando|2
-Papel|A mente ao nascer, em branco, para Locke|2
+Papel|O (?) em branco é a mente ao nascer, em Locke|2
 Locke|Mente sem ideias inatas, governo com aval|2
 Hobbes|Pôs o lobo dentro do homem|2
 Lobo|Bicho que o homem é para o homem, em Hobbes|2
@@ -185,7 +185,7 @@ Abraão|Cavaleiro da fé em Kierkegaard|2
 Regina|Noiva que Kierkegaard deixou|3
 Angústia|Vertigem da liberdade|2
 Husserl|Pai da fenomenologia|2
-Epoché|Suspende o juízo e põe o mundo entre aspas|3
+Epoché|Suspende o juízo, põe o mundo entre parênteses|3
 Parênteses|Husserl põe o mundo entre eles|3
 Heidegger|Perguntou pelo ser na Floresta Negra|2
 Dasein|Ser-aí, em alemão|3
@@ -203,7 +203,7 @@ Mulher|Torna-se, segundo Beauvoir|1
 Camus|Imaginou Sísifo feliz|2
 Sísifo|Camus o quer feliz com a pedra|1
 Pedra|Sísifo a empurra e ela volta|1
-Morro|Sísifo o sobe para sempre|1
+Morro|Sísifo o sobe para sempre; no Rio, tem samba|1
 Absurdo|Tema de Camus e prova por redução|2
 Weil|Simone que foi operária por escolha|3
 Arendt|Viu a banalidade do mal em Jerusalém|2
@@ -436,7 +436,7 @@ Rouanet|Defendeu o Iluminismo e batizou lei|3
 Rubem|Alves, das fábulas e da teologia|2
 Ser|Ou não, na dúvida do príncipe|1
 Ente|Aquilo que é, diferente do ser|2
-Devir|Vir a ser, em Heráclito|2
+Devir|Fluxo que não para, em Heráclito|2
 Rio|Heráclito não o repetia|1
 Ar|Princípio de tudo para Anaxímenes|2
 Terra|Um dos quatro elementos de Empédocles|2
@@ -449,26 +449,26 @@ Cosmos|Ordem, em grego, e o universo inteiro|1
 Arché|Princípio que os pré-socráticos buscavam|3
 Logos|Razão e palavra, em grego|2
 Mito|Par do logos|2
-Physis|Natureza dos gregos, avó da física|2
+Physis|Natureza dos gregos, avó da aula de Newton|2
 Nous|Intelecto, em grego|3
 Doxa|Opinião, longe da episteme|3
 Episteme|Saber firme, em grego|2
-Techné|Arte e ofício, avó da tecnologia|2
+Techné|Arte e ofício dos gregos, avó da engenharia|2
 Práxis|Ação que Marx não separa da teoria|2
 Teoria|Em grego, era contemplar|2
 Telos|Finalidade, em grego|3
 Fim|Kant pede que cada pessoa seja um|2
 Meio|Kant proíbe usar gente só assim|2
-Polis|Cidade grega, raiz da política|1
+Polis|Atenas era uma; Esparta, outra|2
 Ágora|Praça onde Sócrates incomodava|2
-Praça|Escritório de Sócrates|2
+Praça|Escritório de Sócrates, em bom português|2
 Areté|Virtude ou excelência, em grego|3
 Pathos|Paixão, par do ethos e do logos|2
 Ethos|Caráter que convence|2
 Eros|Desejo que sobe a escada do Banquete|2
 Philia|Amizade em grego, vira sufixo de fã|2
 Ágape|Amor sem interesse, em grego|2
-Psiquê|Alma em grego, freguesa da psicologia|2
+Psiquê|Alma em grego, freguesa do divã|2
 Hybris|Desmedida que os deuses castigam|3
 Ataraxia|Alma sem ondas, meta de Epicuro|3
 Apatia|Virtude para o estoico, desânimo para nós|2
@@ -536,7 +536,7 @@ Mentiroso|Paradoxo de quem confessa|2
 Creta|Ilha de Epimênides e do paradoxo|2
 Epimênides|Cretense que chamou cretenses de mentirosos|3
 Batalha|Naval e de amanhã, em Aristóteles|3
-Amanhã|O sol nascerá? Hume diz que é só hábito|3
+Amanhã|Crer que o sol nascerá (?) é hábito, diz Hume|3
 Asno|O (?) de Buridan morre entre dois fenos|2
 Buridan|Dono do asno indeciso|3
 Feno|Duas pilhas iguais matam o asno|2
@@ -569,8 +569,8 @@ Espírito|Tem fenomenologia em Hegel|2
 Absoluto|Saber no fim da estrada de Hegel|2
 Aufhebung|Suprime e conserva, no alemão de Hegel|3
 Razão|Kant a levou a julgamento|2
-Pura|Razão da primeira crítica de Kant|2
-Prática|Razão da segunda crítica de Kant|2
+Pura|Kant criticou primeiro a razão (?)|2
+Prática|Kant deixou a razão (?) para a segunda crítica|2
 Juízo|Tema da terceira crítica de Kant|2
 Crítica|Kant escreveu três|2
 Dever|Kant age por ele, não por gosto|2
@@ -673,7 +673,7 @@ Dogen|Mestre zen que escreveu sobre o tempo|3
 Ikigai|Razão japonesa para sair da cama|2
 Wabi-sabi|Beleza japonesa do gasto e imperfeito|3
 Buda|Príncipe que saiu do palácio e acordou|1
-Karma|Conta que atravessa vidas|1
+Karma|Conta que atravessa vidas, com K|1
 Carma|Ação com juros, na Índia|2
 Darma|Dever e lei cósmica, em português|2
 Maia|Véu da ilusão indiana|3
@@ -769,7 +769,7 @@ Meleto|Um dos acusadores de Sócrates|3
 Ânito|Político que acusou Sócrates|3
 Júri|Votou a morte de Sócrates|1
 Réu|Sócrates, diante de quinhentos atenienses|1
-Veneno|Sentença de Sócrates|1
+Veneno|O (?) de Sócrates foi a cicuta|1
 Xenofonte|Contou outro Sócrates, além de Platão|3
 Laércio|Diógenes das vidas dos filósofos|3
 Escola|Vem do grego para ócio|2
@@ -795,7 +795,7 @@ Quid|Quê, em latim; o busílis|2
 Ad hoc|Remendo para salvar a hipótese|2
 Ipso facto|Pelo próprio fato, em latim|2
 Lato|Sensu amplo, em latim|2
-Ego|Freud o herdou do latim "eu"|2
+Ego|O "eu" de Freud, no latim dos tradutores|2
 Id|Porão da casa de Freud|2
 Freud|Suspeitava com Marx e Nietzsche|2
 Suspeita|Escola de Marx, Nietzsche e Freud|2
@@ -809,8 +809,8 @@ Estética|De Baumgarten, não a do salão|2
 Epistemologia|Pergunta como sabemos que sabemos|2
 Moral|Vem de costume, em latim|2
 Costume|Raiz latina da moral|2
-Norma|Diz o que deveria ser|2
-Livre|Arbítrio que o determinista nega|1
+Norma|Diz o que deveria ser, e a ABNT tem várias|2
+Livre|O (?) arbítrio é negado pelo determinista|1
 Arbítrio|Livre, até prova em contrário|1
 Destino|O estoico o acompanha de bom grado|2
 Acaso|Causa que ninguém planejou|2
@@ -839,7 +839,7 @@ Monismo|Tudo é uma coisa só|2
 Dualismo|Corpo de um lado, mente do outro|2
 Panteísmo|Deus em toda parte, inclusive na pedra|2
 Ateu|Dispensa a hipótese de Deus|1
-Deísmo|Deus deu corda e saiu|2
+Deísmo|Fé num relojoeiro que deu corda e saiu|2
 Agnóstico|Não sabe, e admite|1
 Teísta|Responde que sim à grande pergunta|2
 Materialismo|Histórico, em Marx|2
@@ -901,7 +901,7 @@ Weber|Sociólogo do desencanto do mundo|2
 Durkheim|Sociólogo que fez do suicídio um fato|2
 Poder|Em Foucault, circula mais do que se possui|2
 Saber|É poder, para Francis Bacon|1
-Biopolítica|Governo dos corpos, em Foucault|2
+Biopolítica|Governo das populações, em Foucault|2
 Discurso|Tem ordem, em Foucault|3
 Arquivo|Foucault escavava nele|3
 Magritte|Trocou cartas com Foucault sobre um cachimbo|2

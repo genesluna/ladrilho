@@ -124,7 +124,7 @@ Bolton|Michael que separa testar de checar|3
 Weinberg|Qualidade é valor para alguém, disse Gerald|3
 Nielsen|Cinco usuários bastam, garantiu|3
 Dijkstra|Teste não prova ausência de erro, avisou|3
-Hopper|Colou a mariposa no diário, com fita|3
+Hopper|Espalhou a história da mariposa no diário|3
 Mariposa|Primeiro bug com autópsia|3
 Inseto|Seis pernas e um chamado aberto|1
 Barata|Bug de seis pernas e cozinha|1
@@ -248,8 +248,8 @@ Axioma|Verdade que dispensa prova|2
 Teorema|O (?) de Fermat esperou 358 anos por prova|2
 Fermat|Disse ter a prova, mas faltou margem|3
 Lema|Pequeno teorema ou frase de bandeira|2
-Falácia|Argumento que engana com elegância|2
-Sofisma|Raciocínio torto com cara de reto|2
+Falácia|A (?) do espantalho engana com elegância|2
+Sofisma|Raciocínio torto de Górgias, com cara de reto|2
 Espantalho|Falácia que põe palha na boca do outro|2
 Ad hominem|Ataca a pessoa, não o argumento|2
 Petição|Falácia quando é de princípio|3
@@ -307,7 +307,7 @@ Curva|A (?) normal tem forma de sino|1
 Sino|Forma da distribuição normal|2
 Gauss|Dono da curva em forma de sino|3
 Outlier|Ponto fora da curva, em inglês|3
-Quartil|Cada corte dos dados em quatro partes iguais|2
+Quartil|Divide os dados de 25 em 25 por cento|2
 Percentil|O (?) 95 é o preferido da latência|3
 Taxa|A (?) de falha é medida, a de juro é cobrada|1
 Razão|Resultado de divisão, ou o que o cliente tem|2
@@ -485,7 +485,7 @@ Kanban|Cartão japonês que puxa o trabalho|2
 Gemba|Lugar onde a coisa acontece, em japonês|3
 Muda|Desperdício japonês, ou planta para o jardim|3
 Poka-yoke|Dispositivo japonês à prova de distração|3
-Sigma|Seis dela dão quase zero defeito|2
+Sigma|Seis deles dão quase zero defeito|2
 Lean|Magro, em inglês, e sem desperdício|2
 PDCA|Planeje, faça, confira, aja (sigla)|3
 Ciclo|O (?) de Deming tem quatro letras|2
@@ -546,7 +546,7 @@ Sentry|Vigia que avisa do erro em produção|3
 Sentinela|Fica de guarda no log|1
 Faker|Inventa nomes e endereços para o teste|3
 Stryker|Põe mutantes à prova|3
-Istanbul|Cidade turca que mede cobertura|3
+Istanbul|Cidade turca, em inglês, que mede cobertura|3
 Lighthouse|Farol do Google que dá nota ao site|3
 Farol|Avisa das pedras antes do navio|1
 Pact|Acordo, em inglês, entre consumidor e API|3
@@ -881,7 +881,7 @@ Recuar|Voltar uma versão, com dignidade|2
 Refugo|Peça que o controle de qualidade descarta|2
 Revés|Golpe da sorte em quem não testou|2
 Romper|Verbo do ligamento no último minuto|2
-Ruir|Verbo do castelo de cartas|1
+Ruir|Desmoronar, como o castelo de cartas|1
 Saída|Depende da entrada, se houver determinismo|2
 Sucata|Destino do lote reprovado|1
 Sumiço|Truque do coelho e da meia na máquina|1
@@ -898,7 +898,7 @@ Vista|O ponto dela muda com quem olha|2
 Zerar|Terminar o jogo ou o contador|1
 Lavar|Tirar a mancha e, com ela, a prova|1
 Expor|Pôr o quadro na parede ou a falha no ar|1
-Aclive|Ladeira vista de baixo|2
+Aclive|Ladeira vista de baixo, para o engenheiro|2
 Anular|Dedo da aliança, verbo do VAR|1
 Tranco|Partida de carro com bateria morta|1
 Tranca|O ladrão a testa antes do dono|2
@@ -926,7 +926,7 @@ Tosca|Ópera de Puccini que automatiza testes|3
 Nessus|Nome de centauro, varre vulnerabilidades|3
 Lint|Fiapo, em inglês, que aponta deslizes|3
 Trace|Rastro, em inglês, deixado pela requisição|3
-Alerta|Toca de madrugada, e era só o disco|2
+Alerta|Notificação de madrugada, e era só o disco|2
 Ajuda|Menu que se abre quando tudo falhou|1
 Atrito|Gasta a sola, o pneu e a equipe|1
 Avesso|Lado em que a costura confessa|2

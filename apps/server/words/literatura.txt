@@ -50,7 +50,7 @@ Marfim|Material da torre dos poetas distantes|1
 Simbolismo|Escola da névoa, do som e da sinestesia|2
 Romantismo|Escola do amor fatal e da tosse|1
 Realismo|Brás Cubas o inaugurou depois de morto|1
-Naturalismo|Romance em que o meio explica tudo|2
+Naturalismo|Escola em que o meio explica tudo|2
 Escarro|Sucede o beijo em Augusto dos Anjos|2
 Eu|Único livro de Augusto dos Anjos|2
 Bertoleza|Quitandeira traída em O Cortiço|3
@@ -300,7 +300,7 @@ Avesso|Lado da pele em Jeferson Tenório|1
 Ruffato|Luiz de Eles Eram Muitos Cavalos|3
 Scliar|Pôs um centauro no jardim|2
 Centauro|Nasceu no jardim de Scliar|1
-Alquimista|Paulo Coelho o levou às pirâmides|1
+Alquimista|Paulo Coelho o deixou perto das pirâmides|1
 Brida|Bruxa de Paulo Coelho|2
 # Infantojuvenil brasileiro
 Marmelo|Vem entre Marcelo e Martelo|1
@@ -658,7 +658,7 @@ Gregor|Samsa, atrasado para o trabalho|2
 Praga|Cidade de Kafka e do Golem|1
 Processo|Kafka não terminou, e o réu nunca o leu|1
 Castelo|Agrimensor de Kafka nunca entrou nele|2
-Inseto|Forma em que Gregor Samsa acordou|1
+Inseto|Samsa virou um, e Kafka não disse qual|1
 Brod|Amigo que desobedeceu Kafka e o publicou|3
 Heidi|Menina dos Alpes de Johanna Spyri|1
 Ende|Michael da História sem Fim|3
@@ -755,7 +755,7 @@ Alcott|Autora de Mulherzinhas|3
 Jo|A escritora entre as Mulherzinhas|3
 Baum|Inventou um mágico em Oz|3
 Oz|Fim da estrada de tijolos amarelos|1
-Dorothy|Chegou a Oz de furacão|2
+Dorothy|Chegou a Oz de tornado|2
 Totó|Cachorro de Dorothy|1
 Espantalho|Queria um cérebro em Oz|1
 Percy|Jackson, filho de Poseidon|2
@@ -928,7 +928,7 @@ Foco|O (?) narrativo pode ser em primeira pessoa|1
 Digressão|Hábito de Brás Cubas e de Sterne|2
 Desfecho|O spoiler o entrega antes da hora|2
 Suspense|Poe o servia em conta-gotas|1
-Terror|Gênero de Stephen King|1
+Terror|Gênero de Stephen King e fase de Robespierre|1
 Policial|Gênero com cadáver no primeiro capítulo|1
 Gótica|Literatura de castelo, porão e ventania|2
 Fantasia|Gênero de mapas nas primeiras páginas|1
@@ -1024,7 +1024,7 @@ ISBN|RG do livro (sigla)|1
 Kindle|Estante inteira que precisa de tomada|1
 Bolso|Formato de livro para ônibus|1
 Antologia|Buquê de textos, na raiz grega|1
-Coletânea|Reunião de textos em um volume|1
+Coletânea|Disco de sucessos, ou reunião de textos|1
 Fac-símile|Cópia que imita até a mancha|2
 Autógrafo|Motivo da fila no lançamento do livro|1
 Encalhe|Pesadelo do editor|2
@@ -1165,7 +1165,7 @@ Frankenstein|Sobrenome do criador, não da criatura|1
 Plágio|Homenagem sem aspas|2
 Ode|Poema de quem veio elogiar|2
 Musa|São nove, e nenhuma cumpre prazo|1
-Poema|Tem pés, mas não anda|2
+Poema|Tem pés e versos, mas não anda|2
 Poeta|Finge a dor que deveras sente, diz Pessoa|1
 Verso|Linha de quem rima, ou costas da folha|1
 Rima|Une "amor" e "dor" há séculos|1
