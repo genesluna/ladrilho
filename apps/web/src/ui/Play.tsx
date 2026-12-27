@@ -245,8 +245,9 @@ function RevealBar() {
         <p className="lead-in">Conferindo {reveal.at + 1} de {left}…</p>
       </div>
     );
+  const result = now.ok ? 'ok' : 'no';
   return (
-    <div key={key} className={`panel cluebar reveal ${reveal.shown ? (now.ok ? 'ok' : 'no') : ''}`} style={now.opened ? goldVar : glazeVar(now.color)}>
+    <div key={key} className={`panel cluebar reveal ${reveal.shown ? result : ''}`} style={now.opened ? goldVar : glazeVar(now.color)}>
       <span className="text">{word.clue}</span>
       <span className="guess-line">
         <strong>{reveal.shown ? now.text : guessOf(now)}</strong>
