@@ -1112,6 +1112,8 @@ Blefe|Mentira permitida na mesa verde|1
 Blefe|Só funciona com quem pensa demais|2
 Dono|Da verdade, não admite sócio|1
 Dono|O gato não reconhece ter um|1
+Meu|Passa a ser seu quando o problema aparece|1
+Meu|A propriedade privada em três letras|2
 Mel|Na borda do copo, disfarça o remédio|2
 Mel|Vale a picada, na filosofia do urso|1
 Cobra|Deu um conselho no Éden e perdeu as pernas|2
@@ -1140,14 +1142,8 @@ Resto|O (?) é detalhe, suspira o apaixonado|1
 Resto|É silêncio, na despedida de Hamlet|2
 Ator|Comove mais quando não sente, diz Diderot|3
 Ator|Epicteto: você é um, e outro fez a peça|3
-Um|Basta (?) caso contrário para a regra cair|2
-Um|Dois gêmeos idênticos, antes de se dividir|2
-Sopa|Uma colher basta para julgar a panela|2
-Sopa|De pedra, golpe de quem chega com fome|2
 Fonte|Da juventude, ninguém achou o endereço|1
 Fonte|Narciso não conseguiu sair de perto de uma|2
-Pó|Café antes de encontrar a água|1
-Pó|Cobre o clássico que todos dizem ter lido|2
 Amar|Dar o que não se tem, para Lacan|3
 Amar|Ao próximo é fácil; difícil é o vizinho|1
 Lixo|Revela mais de você que o diário|2
@@ -1162,14 +1158,14 @@ Nome|Adão deu um a cada bicho|2
 Nome|Sem ele, a rosa cheira igual, diz Julieta|2
 Calma|Mora no olho do furacão|2
 Calma|Quem manda ter deixa o outro mais nervoso|1
+Óbvio|Só o especialista consegue não ver|2
+Óbvio|Só uma criança o disse ao rei pelado|2
 Ninho|O pássaro faz um sem nunca ter tido aula|1
 Ninho|Vazio, aperta o peito dos pais|1
 Oi|O devedor atravessa a rua para não dar|1
 Oi|O papagaio diz sem saber o que significa|1
 Ri|A gente (?) do tombo alheio, notou Bergson|2
 Ri|Demócrito (?), Heráclito chora, na pintura|3
-Lama|O lótus nasce nela e não se suja|2
-Lama|O porco a prefere à água limpa, em Heráclito|3
 Rir|O que a plateia faz e o comediante não|2
 Rir|Só o homem faz isso, dizia Aristóteles|2
 Vento|Derruba o carvalho e poupa o junco|2
@@ -1188,6 +1184,8 @@ Tom|Some na mensagem e causa mal-entendido|1
 Tom|A ironia mora nele, não na frase|2
 Azar|Desculpa de quem perdeu e não treinou|1
 Azar|O gato preto também acha que você dá|1
+Rival|Melhora a gente mais que o amigo|2
+Rival|Estuda você com mais atenção que o fã|1
 Ruga|Montaigne temia mais a do espírito|3
 Ruga|Riso guardado no canto do olho|2
 Bebê|Não sabe que existe, e já manda na casa|1
@@ -1200,6 +1198,8 @@ Preço|O que tem dignidade não tem, dizia Kant|2
 Ódio|Amarra você a quem mais quer longe|2
 Boi|Se pintasse um deus, seria com chifres|2
 Boi|Cem deles faziam uma hecatombe|3
+Sim|Às vezes, é um "não" envergonhado|1
+Sim|Nietzsche o dizia à vida, até à dor|3
 Nuvem|Cada um vê nela um bicho diferente|1
 Nuvem|Passa, e o céu nem percebe|2
 Viés|Óculos que a gente esquece que usa|2
