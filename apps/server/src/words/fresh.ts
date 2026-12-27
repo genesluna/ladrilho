@@ -11,13 +11,34 @@ export const SHARED = 2;
 
 const pair = (e: Source) => `${e.grid}|${reading(e.clue)}`;
 
-/** Dicas que não estavam em `before` e repetem a ideia de outra da mesma resposta, em qualquer tema. */
+/** O que `list` tem a mais que `other`, contando as cópias: o mesmo par em dois temas são duas entradas. */
+function extra(list: Source[], other: Source[]): Source[] {
+  const left = new Map<string, number>();
+  for (const e of other) left.set(pair(e), (left.get(pair(e)) ?? 0) + 1);
+  return list.filter((e) => {
+    const n = left.get(pair(e)) ?? 0;
+    left.set(pair(e), n - 1);
+    return n <= 0;
+  });
+}
+
+/** Dicas que não estavam em `before` e repetem outra da mesma resposta, ou a ideia dela, em qualquer tema. */
 export function echoes(before: Source[], now: Source[]): Finding[] {
-  const known = new Set(before.map(pair));
-  return now.filter((e) => !known.has(pair(e))).flatMap((e) => {
-    const others = now.filter((o) => o.grid === e.grid && pair(o) !== pair(e)).map((o) => o.clue);
-    const same = echo(e.clue, others, SHARED);
-    return same ? [{ entries: [e], what: `parecida com "${same}"` }] : [];
+  const home = new Set(before.map((e) => `${e.theme}|${pair(e)}`));
+  const stayed = (e: Source) => home.has(`${e.theme}|${pair(e)}`);
+  // Quem ficou no lugar vem antes: numa cópia, a que sobra é a do outro tema.
+  const added = extra([...now.filter(stayed), ...now.filter((e) => !stayed(e))], before);
+  const gone = extra(before, now);
+  return added.flatMap((e) => {
+    const others = now.filter((o) => o !== e && o.grid === e.grid);
+    const twin = others.find((o) => pair(o) === pair(e));
+    if (twin) return [{ entries: [e], what: `já está em ${twin.theme}.txt` }];
+    const alike = others.map((o) => o.clue).filter((clue) => echo(e.clue, [clue], SHARED));
+    if (!alike.length) return [];
+    // Retoque: a versão que saiu já tinha as mesmas semelhanças. Cada uma que saiu perdoa uma só.
+    const old = gone.findIndex((g) => g.grid === e.grid && alike.every((clue) => echo(g.clue, [clue], SHARED)));
+    if (old >= 0) gone.splice(old, 1);
+    return old >= 0 ? [] : [{ entries: [e], what: `parecida com "${alike[0]}"` }];
   });
 }
 

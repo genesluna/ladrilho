@@ -6,7 +6,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { plain } from '@ladrilho/shared';
-import { clashes, doubts, problems } from './check.ts';
+import { clashes, doubts, problems, reading } from './check.ts';
 import { echo } from './echo.ts';
 import { entries, readWords, type Source } from './files.ts';
 
@@ -38,20 +38,21 @@ function sort(list: Source[], fault: (e: Source) => string | undefined): Sorted 
   return { kept, out };
 }
 
-/** Filtro 1, só com regras: o mesmo lote e o mesmo banco dão sempre o mesmo resultado. */
+/**
+ * Filtro 1, só com regras: o mesmo lote e o mesmo banco dão sempre o mesmo resultado. Cada candidata se mede com o banco e com
+ * as que já passaram, porque a reprovada não entra e não pode derrubar outra.
+ */
 export function sift(list: Source[], theme: string, bank: Record<string, Source[]>): Sorted {
-  const all = Object.values(bank).flat();
-  const faults = new Map<Source, string>();
-  const everyone = [...all, ...list];
-  for (const { entries: found, what } of [...problems([...(bank[theme] ?? []), ...list]), ...clashes(everyone), ...doubts(everyone)]) {
-    for (const e of found) if (!faults.has(e)) faults.set(e, what);
-  }
-  const clues = new Map<string, string[]>();
-  const add = (e: Source) => clues.set(e.grid, [...(clues.get(e.grid) ?? []), e.clue]);
-  all.forEach(add);
+  // Só pode haver conflito com quem tem a mesma resposta ou a mesma dica; olhar o banco inteiro a cada uma seria lento.
+  const near = new Map<string, Source[]>();
+  const keys = (e: Source) => [e.grid, reading(e.clue)];
+  const add = (e: Source) => keys(e).forEach((key) => near.set(key, [...(near.get(key) ?? []), e]));
+  Object.values(bank).flat().forEach(add);
   return sort(list, (e) => {
-    const same = echo(e.clue, clues.get(e.grid) ?? [], SHARED);
-    const why = faults.get(e) ?? (same && `parecida com "${same}"`);
+    const all = [...new Set([...keys(e).flatMap((key) => near.get(key) ?? []), e])];
+    const found = [...problems(all.filter((o) => o.theme === theme)), ...clashes(all), ...doubts(all)].find((f) => f.entries.includes(e));
+    const same = echo(e.clue, all.filter((o) => o !== e && o.grid === e.grid).map((o) => o.clue), SHARED);
+    const why = found?.what ?? (same && `parecida com "${same}"`);
     if (!why) add(e);
     return why;
   });
@@ -81,6 +82,9 @@ function replies(text: string): Map<number, string[]> {
   }));
 }
 
+/** A palavra entra no lugar da resposta, com as letras que a prova mostrou? */
+const fits = (word: string, e: Source) => word.length === e.grid.length && [...crossed(e)].every((c, k) => c === '_' || c === word[k]);
+
 /** Filtro 2: quem não viu a resposta tem de chegar a ela, e só a ela. */
 export function solved(list: Source[], text: string): Sorted {
   const said = replies(text);
@@ -88,7 +92,7 @@ export function solved(list: Source[], text: string): Sorted {
     const guesses = said.get(e.line)?.filter(Boolean) ?? [];
     if (!guesses.length) return 'às cegas, sem resposta';
     if (plain(guesses[0]) !== e.grid) return `às cegas, deu "${guesses[0]}"`;
-    const other = guesses.find((g) => plain(g) !== e.grid);
+    const other = guesses.find((g) => plain(g) !== e.grid && fits(plain(g), e));
     return other && `às cegas, "${other}" também cabe`;
   });
 }

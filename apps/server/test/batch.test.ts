@@ -42,6 +42,18 @@ describe('filtro das regras', () => {
     expect(why([e('Fio', 'O mouse perdeu o dele.'), e('Fio', 'Rabo que o mouse perdeu', { line: 2 })])).toEqual(['dica não termina com ponto']);
   });
 
+  it('nem quando a resposta é longa ou a dica é a mesma', () => {
+    const [bad, good] = [e('Monitor', 'Mostra tudo na mesa.'), e('Monitor', 'Segunda tela de quem programa', { line: 2 })];
+    expect(sift([bad, good], 'dev', {})).toMatchObject({ kept: [good], out: [{ entry: bad }] });
+    const [pipe, cano] = [e('Pipe', 'Leva de um lado a outro.'), e('Cano', 'Leva de um lado a outro', { line: 2 })];
+    expect(sift([pipe, cano], 'dev', {})).toMatchObject({ kept: [cano], out: [{ entry: pipe }] });
+  });
+
+  it('entre candidatas boas, a resposta longa e a dica valem para a primeira', () => {
+    expect(why([e('Monitor', 'Mostra tudo na mesa'), e('Monitor', 'Segunda tela de quem programa', { line: 2 })])).toEqual([expect.stringContaining('repetida')]);
+    expect(why([e('Pipe', 'Leva de um lado a outro'), e('Cano', 'Leva de um lado a outro', { line: 2 })])).toEqual([expect.stringContaining('mesma dica')]);
+  });
+
   it('reprova também o que o conferidor só avisa', () => {
     expect(why([e('Coxa', 'Vem com a sobrecoxa')])).toEqual([expect.stringContaining('SOBRECOXA')]);
   });
@@ -67,6 +79,14 @@ describe('prova às cegas', () => {
 
   it('aceita a grafia com ou sem acento', () => {
     expect(solved([e('Vídeo', 'x')], '1|video, Vídeo').kept).toHaveLength(1);
+  });
+
+  it('só conta a alternativa que cabe na grade', () => {
+    expect(solved([e('Email', 'x')], '1|email, correio eletrônico').kept).toHaveLength(1);
+    // Cache médio mostra _A_H_: "Tacho" respeita as letras, e "Pilha" não.
+    const cache = e('Cache', 'x', { level: 2 });
+    expect(solved([cache], '1|cache, pilha').kept).toHaveLength(1);
+    expect(solved([cache], '1|cache, tacho').out.map((o) => o.why)).toEqual(['às cegas, "tacho" também cabe']);
   });
 });
 
@@ -143,5 +163,24 @@ describe('dicas novas no PR', () => {
 
   it('deixa reescrever uma dica: a antiga já não está no banco', () => {
     expect(echoes([old[0]], [e('Onda', 'O surfista espera, o rádio usa')])).toEqual([]);
+  });
+
+  it('deixa retocar uma dica antiga que já era parecida com outra', () => {
+    const fixed = e('Onda', 'O surfista espera pela perfeita');
+    expect(echoes(old, [old[0], fixed])).toEqual([]);
+    // Um retoque só perdoa uma dica: a outra é nova mesmo.
+    expect(echoes(old, [old[0], fixed, e('Onda', 'Surfista espera sentado')])).toHaveLength(1);
+  });
+
+  it('deixa retocar num tema a dica que está igual em outro', () => {
+    const twin = { ...old[0], theme: 'natureza' };
+    expect(echoes([old[0], twin], [old[0], { ...twin, clue: 'O surfista espera sempre por ela' }])).toEqual([]);
+  });
+
+  it('acusa a cópia de uma dica que já está em outro tema', () => {
+    const copy = { ...old[0], theme: 'natureza' };
+    expect(echoes([old[0]], [copy, old[0]])).toEqual([{ entries: [copy], what: 'já está em dev.txt' }]);
+    // Retocar até ficar igual a outra também é copiar.
+    expect(echoes(old, [old[0], copy])).toHaveLength(1);
   });
 });

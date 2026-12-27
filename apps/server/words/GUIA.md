@@ -57,8 +57,8 @@ banco inteiro; sem tema, confere tudo.
 
 Sem aviso não quer dizer dica boa: fato errado e outra resposta possível só aparecem na leitura.
 
-No PR, `words:new` reprova a dica nova com duas palavras cheias iguais às de outra da mesma resposta, em qualquer tema: quase
-sempre é a mesma ideia. As que já estavam no banco não contam.
+No PR, `words:new` reprova a dica nova igual a outra da mesma resposta, ou com duas palavras cheias em comum com ela, em
+qualquer tema: quase sempre é a mesma ideia. As que já estavam no banco não contam, nem se você retocar uma ou mudá-la de tema.
 
 ## Lote novo
 **Os três filtros são o mínimo, e não a meta.** Eles tiram a dica errada, ambígua ou repetida. Se ela é tão boa quanto as
