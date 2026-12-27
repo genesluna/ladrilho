@@ -1382,3 +1382,103 @@ Nolan|Bomba, Batman e sonho dentro de sonho|1
 Paolo|Sorrentino de A Grande Beleza|3
 Macaca|Chita, nos filmes de Tarzan|1
 Capone|De Niro o viveu com taco de beisebol|3
+HBO|Levou dragões às noites de domingo (sigla)|2
+HBO|Não é TV, garantia o slogan (sigla)|3
+Túnel|Cavado com colher, no filme de prisão|1
+Túnel|O Coiote pinta um na rocha, e o trem sai|2
+Nó|O refém o desfaz enquanto o vilão discursa|1
+Nó|Dark deu um na cabeça de quem assistiu|2
+Dor|De cabeça, brinde da sessão em 3D|1
+Dor|Anda com a Glória em Almodóvar|2
+Cena|Some na montagem, e o ator só vê na estreia|2
+Cena|Pós-créditos, segura a plateia da Marvel|1
+Fé|O padre de O Exorcista duvida da própria|2
+Fé|Guiado por ela, Indiana Jones pisou no vazio|2
+Ovo|De couro, abriga o bicho em Alien|2
+Ovo|Rocky bebia cinco de manhã|1
+NY|Lar de Carrie, Rachel e Seinfeld (sigla)|2
+NY|Todo meteoro de filme cai lá (sigla)|2
+Vi|Só (?) o trailer, e já sei o final|1
+Vi|Dormi no meio, mas juro que (?) tudo|1
+Rosa|Púrpura, no filme em que o galã sai da tela|2
+Rosa|Cor das quartas-feiras em Meninas Malvadas|2
+TV|Carol Anne conversa com o chiado dela (sigla)|3
+TV|De madrugada, só dava listra colorida (sigla)|2
+Chá|Resolve qualquer drama em Downton Abbey|2
+Chá|Com colherinha, hipnotiza em Corra!|2
+Ar|Acaba no fim do filme de submarino|2
+Ar|Condicionado, justifica o casaco no cinema|1
+Avião|Apertem os cintos: o piloto dele sumiu|1
+Avião|Samuel L. Jackson achou serpentes num|1
+Sol|O caubói cavalga rumo a ele no fim|1
+Sol|Mata gremlin e estraga a pele do vampiro|2
+Senha|O hacker de filme descobre em segundos|1
+Senha|Fidelio, na mansão de De Olhos Bem Fechados|3
+Ri|No erro de gravação, todo o elenco (?)|1
+Ri|A claque (?) até da piada ruim|1
+Pó|No que o vampiro vira de manhã|1
+Pó|De fada, faz Wendy voar|2
+Fogo|Hanks fez um na ilha e berrou de orgulho|1
+Fogo|Carruagens de (?), corrida em câmera lenta|1
+VJ|Projeta imagens na mesma festa do DJ (sigla)|2
+VJ|Chamava o clipe na MTV (sigla)|1
+Fã|Quebra o tornozelo do ídolo em Louca Obsessão|2
+Fã|Escreve outro final quando odeia o oficial|2
+Soco|Não encosta, e o ator voa longe|1
+Soco|Bud Spencer dava de cima para baixo|2
+CGI|Tirou o bigode do Superman, e mal (sigla)|3
+CGI|Envelhece mais rápido que o ator (sigla)|2
+Tosse|No filme de época, é sentença de morte|2
+Tosse|Ataca na cena mais silenciosa da sessão|1
+Li|Já (?) o livro, avisa o chato na saída|1
+Li|(?) a legenda e perdi a cena|1
+Ex|Kramer, para o outro Kramer|2
+Ex|Reaparece no dia do casamento, na comédia|1
+VIP|Poltrona que deita e custa o dobro (sigla)|2
+VIP|Cordão vermelho o separa do fã (sigla)|2
+Mar|Truman tinha pavor dele, por obra do diretor|2
+Mar|Ursula Andress sai dele de biquíni branco|2
+Menu|Do DVD, repetia a musiquinha sem fim|1
+Menu|Ralph Fiennes serve um mortal|2
+Sim|Jim Carrey passou um filme dizendo isso a tudo|1
+Sim|O ex invade a igreja antes que saia o (?)|1
+Avô|Mora nos Alpes e amolece com Heidi|1
+Avô|Ensaiou a dança da Pequena Miss Sunshine|2
+VHS|Perdeu o batizado para um jogo gravado (sigla)|2
+VHS|Em O Chamado, matava em sete dias (sigla)|2
+Perna|Não cabe entre as fileiras do cinema|1
+Perna|Da sra. Robinson, emoldura Dustin Hoffman|2
+Casa|Esmaga a bruxa ao pousar em Oz|2
+Casa|Kevin enche a dele de armadilhas|1
+Nu|Como o galã fica sob o lençol da novela|1
+Nu|Como o Exterminador chega ao presente|1
+Fio|Sustenta o Superman e some na edição|1
+Fio|Tom Cruise desce por um até o cofre da CIA|2
+Voz|Grave, jura que o filme é imperdível|1
+Voz|Darth Vader tem o corpo de um e a de outro|2
+Lê|O âncora (?) o teleprompter e disfarça|1
+Lê|Quem vê legendado (?) o filme inteiro|1
+Sal|Em círculo, protege os irmãos de Supernatural|2
+Sal|Na pipoca do cinema, dá sede e lucro|1
+Rir|Em cena de velório, custa outra tomada|1
+Rir|Em Monstros S.A., rende mais que gritar|2
+Lama|Banho matinal de Shrek|1
+Lama|Esconde Schwarzenegger do Predador|2
+Ninja|Tartaruga com nome de pintor italiano|1
+Ninja|Ataca o herói um de cada vez, com educação|2
+Nome|Falta ao pistoleiro de Clint Eastwood|2
+Nome|Muda a cada passaporte do espião|1
+FBI|Chega e toma o caso do xerife (sigla)|1
+FBI|Donnie Brasco, por baixo do disfarce (sigla)|3
+Cofre|Fica atrás do quadro, e todo ladrão sabe|1
+Cofre|Abre com estetoscópio, no cinema|1
+IA|Rejuvenesce o ator sem bisturi (sigla)|2
+IA|Assustou roteirista na greve de 2023 (sigla)|2
+Apito|Salvou Rose no mar gelado|2
+Apito|O capitão Von Trapp chama os filhos com ele|2
+Pé|O esquerdo deu o Oscar a Daniel Day-Lewis|2
+Pé|Tarantino adora dar close em um|2
+Ponte|Cai bem atrás do último a atravessar|1
+Ponte|Do rio Kwai, ganhou assobio e Oscar|2
+Ouro|Cobriu o corpo inteiro em Goldfinger|2
+Ouro|C-3PO parece feito dele|1
