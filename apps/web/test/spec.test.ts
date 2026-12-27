@@ -19,7 +19,11 @@ describe('grade da tela inicial', () => {
 
   it('as letras que se leem na grade são exatamente as palavras anunciadas', () => {
     const runs: string[] = [];
-    const scan = (lines: number, len: number, get: (a: number, b: number) => string | undefined) => {
+    const scan = (
+      lines: number,
+      len: number,
+      get: (a: number, b: number) => string | undefined,
+    ) => {
       for (let a = 0; a < lines; a++) {
         const line = Array.from({ length: len }, (_, b) => get(a, b) ?? ' ').join('');
         runs.push(...line.split(' ').filter((x) => x.length > 1));
@@ -28,7 +32,26 @@ describe('grade da tela inicial', () => {
     scan(h, w, (r, c) => at(r, c));
     scan(w, h, (c, r) => at(r, c));
     expect(runs.sort()).toEqual(
-      ['TAMOIO', 'SM', 'LADRILHO', 'OITO', 'AI', 'AIA', 'BOOL', 'NOZ', 'VANIA', 'TALIAO', 'NODOA', 'GOIABA', 'ZSH', 'MATIZ', 'IR', 'LION', 'MOELA', 'OI'].sort(),
+      [
+        'TAMOIO',
+        'SM',
+        'LADRILHO',
+        'OITO',
+        'AI',
+        'AIA',
+        'BOOL',
+        'NOZ',
+        'VANIA',
+        'TALIAO',
+        'NODOA',
+        'GOIABA',
+        'ZSH',
+        'MATIZ',
+        'IR',
+        'LION',
+        'MOELA',
+        'OI',
+      ].sort(),
     );
     expect(clues!.flatMap((c) => [c.right, c.down]).filter(Boolean)).toHaveLength(runs.length);
   });

@@ -64,7 +64,7 @@ export function truncateForGitHub(body, max = 60000) {
   out += '</details>'.repeat(Math.max(0, opened - closed));
   return (
     out +
-    "\n\n> [!NOTE]\n> Comentário cortado pelo limite do GitHub. A lista completa está nos logs do job."
+    '\n\n> [!NOTE]\n> Comentário cortado pelo limite do GitHub. A lista completa está nos logs do job.'
   );
 }
 

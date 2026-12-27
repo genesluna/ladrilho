@@ -16,7 +16,8 @@ export const DEFAULTS = {
   'smells.cognitiveComplexity': '15',
   'duplication.paths': 'packages/engine/src,packages/shared/src,apps/server/src,apps/web/src',
   'sast.configs': 'p/typescript,p/javascript,p/security-audit',
-  'sast.paths': 'packages/engine/src,packages/shared/src,apps/server/src,apps/web/src,scripts,deploy,Dockerfile,.github/workflows',
+  'sast.paths':
+    'packages/engine/src,packages/shared/src,apps/server/src,apps/web/src,scripts,deploy,Dockerfile,.github/workflows',
   enforce: 'false',
 };
 

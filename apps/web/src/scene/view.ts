@@ -35,7 +35,8 @@ export function clampView() {
   view.cz = Math.min(mz, Math.max(-mz, view.cz));
 }
 
-export const comfortZoom = () => (view.fitPx < COMFORT ? Math.min(3.6, (COMFORT + 4) / view.fitPx) : 1);
+export const comfortZoom = () =>
+  view.fitPx < COMFORT ? Math.min(3.6, (COMFORT + 4) / view.fitPx) : 1;
 
 /** Folga, em casas, entre a palavra e a borda do que está visível. */
 const EDGE = 1.6;

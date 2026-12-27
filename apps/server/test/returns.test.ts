@@ -12,17 +12,32 @@ describe('voltas das palavras', () => {
   });
 
   it('a quinta rodada ainda é recente, e a sexta não', () => {
-    expect(returns([ar('A'), ...idle(4), ar('A')], 5)).toMatchObject([{ gap: 5, soon: true, sameClue: true }]);
-    expect(returns([ar('A'), ...idle(5), ar('A')], 5)).toMatchObject([{ gap: 6, soon: false, sameClue: false, oldClue: true }]);
+    expect(returns([ar('A'), ...idle(4), ar('A')], 5)).toMatchObject([
+      { gap: 5, soon: true, sameClue: true },
+    ]);
+    expect(returns([ar('A'), ...idle(5), ar('A')], 5)).toMatchObject([
+      { gap: 6, soon: false, sameClue: false, oldClue: true },
+    ]);
   });
 
   it('compara com todas as dicas da janela, e não só com a última', () => {
-    expect(returns([ar('A'), ar('B'), ar('A')], 5).at(-1)).toMatchObject({ gap: 1, sameClue: true });
-    expect(returns([ar('A'), ar('B'), ar('C')], 5).at(-1)).toMatchObject({ gap: 1, sameClue: false, oldClue: false });
+    expect(returns([ar('A'), ar('B'), ar('A')], 5).at(-1)).toMatchObject({
+      gap: 1,
+      sameClue: true,
+    });
+    expect(returns([ar('A'), ar('B'), ar('C')], 5).at(-1)).toMatchObject({
+      gap: 1,
+      sameClue: false,
+      oldClue: false,
+    });
   });
 
   it('esquece a dica que saiu da janela, mesmo que a palavra tenha voltado depois', () => {
-    expect(returns([ar('A'), ...idle(3), ar('B'), idle(1)[0], ar('A')], 5).at(-1)).toMatchObject({ gap: 2, soon: true, sameClue: false });
+    expect(returns([ar('A'), ...idle(3), ar('B'), idle(1)[0], ar('A')], 5).at(-1)).toMatchObject({
+      gap: 2,
+      soon: true,
+      sameClue: false,
+    });
   });
 
   it('reparte os intervalos em faixas, com o teto dentro da faixa', () => {

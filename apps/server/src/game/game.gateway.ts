@@ -41,7 +41,10 @@ export class GameGateway implements OnGatewayConnection, OnGatewayDisconnect {
   }
 
   @SubscribeMessage('join')
-  join(@ConnectedSocket() socket: WebSocket, @MessageBody() msg: Extract<ClientMsg, { t: 'join' }>) {
+  join(
+    @ConnectedSocket() socket: WebSocket,
+    @MessageBody() msg: Extract<ClientMsg, { t: 'join' }>,
+  ) {
     if (this.allow(socket)) this.rooms.join(socket, msg);
   }
 

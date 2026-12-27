@@ -13,7 +13,12 @@ import './styles.css';
 
 // As letras dos azulejos são desenhadas com estas fontes: esperar evita letras trocadas.
 await Promise.race([
-  Promise.all([document.fonts.load('64px "Young Serif"'), document.fonts.load('64px "Patrick Hand"'), document.fonts.load('600 40px "Barlow Condensed"'), document.fonts.load('700 64px "Figtree Variable"')]),
+  Promise.all([
+    document.fonts.load('64px "Young Serif"'),
+    document.fonts.load('64px "Patrick Hand"'),
+    document.fonts.load('600 40px "Barlow Condensed"'),
+    document.fonts.load('700 64px "Figtree Variable"'),
+  ]),
   new Promise((r) => setTimeout(r, 3000)),
 ]);
 if (import.meta.env.DEV) Object.assign(window, { ladrilho: { useStore, view, send } });

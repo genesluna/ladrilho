@@ -88,7 +88,9 @@ const MIGRATIONS = [
 ];
 
 export async function migrate(db: Db) {
-  await db.query('create table if not exists migrations (id integer primary key, at timestamptz not null default now())');
+  await db.query(
+    'create table if not exists migrations (id integer primary key, at timestamptz not null default now())',
+  );
   const { rows } = await db.query<{ id: number }>('select id from migrations');
   const done = new Set(rows.map((r) => r.id));
   for (const [id, sql] of MIGRATIONS.entries()) {

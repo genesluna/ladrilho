@@ -30,9 +30,13 @@ describe('palavras no Postgres', () => {
     const total = Object.values(files).flat().length;
     expect(await words.seed(files)).toBe(total);
     // Mais de cinco letras: só há uma dica no arquivo, e a edição não esbarra em outra.
-    await db.query(`update words set clue = 'editada', origin = 'manual' where theme = 'dev' and grid = 'DEPLOY'`);
+    await db.query(
+      `update words set clue = 'editada', origin = 'manual' where theme = 'dev' and grid = 'DEPLOY'`,
+    );
     expect(await words.seed(files)).toBe(total);
-    const { rows } = await db.query(`select clue from words where theme = 'dev' and grid = 'DEPLOY'`);
+    const { rows } = await db.query(
+      `select clue from words where theme = 'dev' and grid = 'DEPLOY'`,
+    );
     expect(rows[0].clue).toBe('editada');
   });
 
@@ -48,7 +52,9 @@ describe('palavras no Postgres', () => {
     expect(dealt.main.every((e) => e.theme === 'dev')).toBe(true);
     expect(dealt.filler.some((e) => e.theme === 'dev')).toBe(false);
     const mix = await words.deal(['mistura']);
-    const craft = mix.main.filter((e) => ['dev', 'qa', 'design', 'gestao'].includes(e.theme)).length;
+    const craft = mix.main.filter((e) =>
+      ['dev', 'qa', 'design', 'gestao'].includes(e.theme),
+    ).length;
     expect(craft / mix.main.length).toBeCloseTo(1 / 3, 1);
     const two = await words.deal(['dev', 'arte']);
     expect(new Set(two.main.map((e) => e.theme))).toEqual(new Set(['dev', 'arte']));
@@ -61,10 +67,12 @@ describe('palavras no Postgres', () => {
     };
     expect((await all(1)).some((e) => e.level === 3)).toBe(false);
     const levels = new Map<string, number[]>();
-    for (const e of Object.values(files).flat()) levels.set(e.grid, [...(levels.get(e.grid) ?? []), e.level]);
+    for (const e of Object.values(files).flat())
+      levels.set(e.grid, [...(levels.get(e.grid) ?? []), e.level]);
     for (const level of [1, 3] as const) {
       const { filler } = await words.deal(['dev'], level);
-      for (const e of (filler as Entry[]).slice(0, 300)) expect(e.level).toBe((level === 1 ? Math.min : Math.max)(...levels.get(e.grid)!));
+      for (const e of (filler as Entry[]).slice(0, 300))
+        expect(e.level).toBe((level === 1 ? Math.min : Math.max)(...levels.get(e.grid)!));
     }
   });
 
@@ -72,7 +80,9 @@ describe('palavras no Postgres', () => {
     // Já aconteceu: as curtas iam para o fim da fila e, da segunda partida em diante, nada fechava.
     await words.touch(Object.values(files).flat(), US);
     for (const themes of [['mistura'], ['dev'], ['arte', 'natureza']] as ThemeId[][])
-      expect((await generateSoftly(await words.deal(themes, 2, US), { w: 11, h: 15 })).words.length).toBeGreaterThan(40);
+      expect(
+        (await generateSoftly(await words.deal(themes, 2, US), { w: 11, h: 15 })).words.length,
+      ).toBeGreaterThan(40);
     await rested();
   });
 
@@ -85,7 +95,11 @@ describe('palavras no Postgres', () => {
     const before = await fit();
     await words.touch([word], US);
     const tired = await fit();
-    const age = (days: number) => db.query(`update seen_clues set seen_at = now() - make_interval(days => $2) where grid = $1`, [word.grid, days]);
+    const age = (days: number) =>
+      db.query(
+        `update seen_clues set seen_at = now() - make_interval(days => $2) where grid = $1`,
+        [word.grid, days],
+      );
     // Cinco semanas: quem joga uma vez por semana ainda se lembra dela.
     await age(35);
     const halfway = await fit();
@@ -99,7 +113,9 @@ describe('palavras no Postgres', () => {
     const count = new Map<string, number>();
     for (const e of Object.values(files).flat()) count.set(e.grid, (count.get(e.grid) ?? 0) + 1);
     // Com uma dica só e o mesmo nível, a preferência das duas parte do mesmo ponto.
-    const [old, recent] = files.palavras.filter((e) => e.grid.length === 9 && e.level === 2 && count.get(e.grid) === 1);
+    const [old, recent] = files.palavras.filter(
+      (e) => e.grid.length === 9 && e.level === 2 && count.get(e.grid) === 1,
+    );
     const between = files.palavras.filter((e) => e.grid.length < 9).slice(0, 500);
     const fit = async (word: Entry) => {
       const { main, filler } = await words.deal(['palavras'], 2, US);
@@ -111,8 +127,13 @@ describe('palavras no Postgres', () => {
     await words.touch(between, US);
     await words.touch([recent], US);
     // O relógio do banco de teste anda de milissegundo em milissegundo: sem afastar as saídas, duas seguidas empatam.
-    await db.query(`update seen_clues set seen_at = now() - interval '2 hours' where grid = $1`, [old.grid]);
-    await db.query(`update seen_clues set seen_at = now() - interval '1 hour' where grid = any($1)`, [between.map((e) => e.grid)]);
+    await db.query(`update seen_clues set seen_at = now() - interval '2 hours' where grid = $1`, [
+      old.grid,
+    ]);
+    await db.query(
+      `update seen_clues set seen_at = now() - interval '1 hour' where grid = any($1)`,
+      [between.map((e) => e.grid)],
+    );
     const [far, near] = [await fit(old), await fit(recent)];
     expect(far).toBeLessThan(rest);
     expect(rest - far).toBeLessThan((rest - near) * 0.9);
@@ -120,7 +141,13 @@ describe('palavras no Postgres', () => {
   });
 
   it('palavra que volta traz outra dica, até esgotar todas', async () => {
-    const own: Entry[] = ['Primeira dica', 'Segunda dica', 'Terceira dica'].map((clue) => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme: 'curtas', level: 2 }));
+    const own: Entry[] = ['Primeira dica', 'Segunda dica', 'Terceira dica'].map((clue) => ({
+      answer: 'Zzz',
+      grid: 'ZZZ',
+      clue,
+      theme: 'curtas',
+      level: 2,
+    }));
     await words.seed({ curtas: [...files.curtas, ...own] });
     const seen: string[] = [];
     // Duas voltas: na segunda, as dicas saem na mesma ordem, da mais antiga para a mais recente.
@@ -137,16 +164,28 @@ describe('palavras no Postgres', () => {
   });
 
   it('dica já vista cede a vez à inédita mesmo depois do descanso, mas não à de outro tema', async () => {
-    const own = (theme: ThemeId, clue: string): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level: 2 });
+    const own = (theme: ThemeId, clue: string): Entry => ({
+      answer: 'Zzz',
+      grid: 'ZZZ',
+      clue,
+      theme,
+      level: 2,
+    });
     const pick = async () => {
       const { main, filler } = await words.deal(['dev'], 2, US);
       return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
     };
     const usedLongAgo = async (clue: string, days: number) => {
       await words.touch([{ grid: 'ZZZ', clue }], US);
-      await db.query(`update seen_clues set seen_at = now() - $2 * interval '1 day' where clue = $1`, [clue, days]);
+      await db.query(
+        `update seen_clues set seen_at = now() - $2 * interval '1 day' where clue = $1`,
+        [clue, days],
+      );
     };
-    await words.seed({ dev: [...files.dev, own('dev', 'Vista'), own('dev', 'Inédita')], qa: [...files.qa, own('qa', 'De fora')] });
+    await words.seed({
+      dev: [...files.dev, own('dev', 'Vista'), own('dev', 'Inédita')],
+      qa: [...files.qa, own('qa', 'De fora')],
+    });
     await usedLongAgo('Vista', 90);
     // O sorteio embaralha as candidatas: com empate, em doze vezes a já vista sairia ao menos uma.
     for (let k = 0; k < 12; k++) expect(await pick()).toBe('Inédita');
@@ -157,16 +196,28 @@ describe('palavras no Postgres', () => {
   });
 
   it('até o 60º dia, a dica vista do tema perde para a de fora; depois, só se a de fora combinar melhor com a dificuldade', async () => {
-    const own = (theme: ThemeId, clue: string, level: 1 | 2): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level });
+    const own = (theme: ThemeId, clue: string, level: 1 | 2): Entry => ({
+      answer: 'Zzz',
+      grid: 'ZZZ',
+      clue,
+      theme,
+      level,
+    });
     const pick = async () => {
       const { main, filler } = await words.deal(['dev'], 2, US);
       return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
     };
     const seenAgo = async (clue: string, days: number) => {
       await words.touch([{ grid: 'ZZZ', clue }], US);
-      await db.query(`update seen_clues set seen_at = now() - make_interval(days => $2) where clue = $1`, [clue, days]);
+      await db.query(
+        `update seen_clues set seen_at = now() - make_interval(days => $2) where clue = $1`,
+        [clue, days],
+      );
     };
-    await words.seed({ dev: [...files.dev, own('dev', 'Do tema', 2)], qa: [...files.qa, own('qa', 'De fora', 2)] });
+    await words.seed({
+      dev: [...files.dev, own('dev', 'Do tema', 2)],
+      qa: [...files.qa, own('qa', 'De fora', 2)],
+    });
     await seenAgo('Do tema', 59);
     expect(await pick()).toBe('De fora');
     await seenAgo('Do tema', 60);
@@ -180,19 +231,34 @@ describe('palavras no Postgres', () => {
   });
 
   it('depois do descanso, a dica que combina mais com a dificuldade ganha até da inédita e da dica do tema', async () => {
-    const own = (theme: Entry['theme'], clue: string, level: Level): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level });
+    const own = (theme: Entry['theme'], clue: string, level: Level): Entry => ({
+      answer: 'Zzz',
+      grid: 'ZZZ',
+      clue,
+      theme,
+      level,
+    });
     const pick = async (theme: ThemeId, level: Level) => {
       const { main, filler } = await words.deal([theme], level, US);
       return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
     };
     const seenAgo = async (clue: string, days: number) => {
       await words.touch([{ grid: 'ZZZ', clue }], US);
-      await db.query(`update seen_clues set seen_at = now() - make_interval(days => $2) where clue = $1`, [clue, days]);
+      await db.query(
+        `update seen_clues set seen_at = now() - make_interval(days => $2) where clue = $1`,
+        [clue, days],
+      );
     };
-    await words.seed({ curtas: [...files.curtas, own('curtas', 'Fácil e vista', 1), own('curtas', 'Inédita', 2)] });
+    await words.seed({
+      curtas: [...files.curtas, own('curtas', 'Fácil e vista', 1), own('curtas', 'Inédita', 2)],
+    });
     await seenAgo('Fácil e vista', 90);
     expect(await pick('mistura', 1)).toBe('Fácil e vista');
-    await words.seed({ curtas: files.curtas, dev: [...files.dev, own('dev', 'Do tema', 1)], qa: [...files.qa, own('qa', 'De fora', 3)] });
+    await words.seed({
+      curtas: files.curtas,
+      dev: [...files.dev, own('dev', 'Do tema', 1)],
+      qa: [...files.qa, own('qa', 'De fora', 3)],
+    });
     await seenAgo('Do tema', 90);
     await seenAgo('De fora', 70);
     expect(await pick('dev', 3)).toBe('De fora');
@@ -208,7 +274,13 @@ describe('palavras no Postgres', () => {
   };
 
   it('só descansa o que alguém da mesa viu: a partida de estranhos não gasta as palavras de ninguém', async () => {
-    const own: Entry[] = ['Uma', 'Outra'].map((clue) => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme: 'curtas', level: 2 }));
+    const own: Entry[] = ['Uma', 'Outra'].map((clue) => ({
+      answer: 'Zzz',
+      grid: 'ZZZ',
+      clue,
+      theme: 'curtas',
+      level: 2,
+    }));
     await words.seed({ curtas: [...files.curtas, ...own] });
     const { fit } = await drawn('ZZZ', ['Ana']);
     await words.touch([own[0]], ['estranho']);
@@ -227,7 +299,9 @@ describe('palavras no Postgres', () => {
     const { fit } = await drawn(word.grid, ['Ana', 'Bia']);
     await words.touch([word], ['Ana', 'Bia']);
     const tired = await drawn(word.grid, ['Bia']);
-    await db.query(`update seen_clues set seen_at = now() - interval '61 days' where person = 'Ana'`);
+    await db.query(
+      `update seen_clues set seen_at = now() - interval '61 days' where person = 'Ana'`,
+    );
     expect((await drawn(word.grid, ['Ana'])).fit).toBe(fit);
     expect((await drawn(word.grid, ['Ana', 'Bia'])).fit).toBeCloseTo(tired.fit!, 2);
     await rested();
@@ -236,7 +310,11 @@ describe('palavras no Postgres', () => {
   it('o histórico de antes dos códigos vale para todos, até vencer', async () => {
     const word = files.arte.find((e) => e.grid.length === 9)!;
     const { fit } = await drawn(word.grid, ['Ana']);
-    const old = (days: number) => db.query('update words set last_used_at = now() - make_interval(days => $2), clue_used_at = now() - make_interval(days => $2) where grid = $1', [word.grid, days]);
+    const old = (days: number) =>
+      db.query(
+        'update words set last_used_at = now() - make_interval(days => $2), clue_used_at = now() - make_interval(days => $2) where grid = $1',
+        [word.grid, days],
+      );
     await old(10);
     expect((await drawn(word.grid, ['Ana'])).fit).toBeLessThan(fit!);
     await old(61);
@@ -256,21 +334,60 @@ describe('palavras no Postgres', () => {
     await words.rate('Ana', { ...gone, clue: 'Já reescrita' }, ['arte'], 'errada');
     expect(await words.toReview()).toEqual([
       { themes: ['arte'], answer: stuck.answer, clue: stuck.clue, opened: 2, votes: {} },
-      { themes: ['arte'], answer: bad.answer, clue: bad.clue, opened: 0, votes: { confusa: 1, boa: 1 } },
+      {
+        themes: ['arte'],
+        answer: bad.answer,
+        clue: bad.clue,
+        opened: 0,
+        votes: { confusa: 1, boa: 1 },
+      },
     ]);
   });
 
   it('acumula o ranking geral e por tema, reconhecendo a pessoa pelo nome', async () => {
-    const p = (name: string, score: number, topics = {}) => ({ name, color: 0, avatar: 7, score, words: 2, assists: 1, misses: 1, topics });
-    const base = { room: 'MESA', themes: ['mistura' as const], pages: ['inteira' as const], level: 2 as const, elapsed: 1234.5 };
-    await words.record({ ...base, players: [p('Ana', 90, { qa: { points: 60, words: 1, misses: 0 }, arte: { points: 30, words: 1, misses: 1 } }), p('Bia', 40, { qa: { points: 40, words: 2, misses: 1 } })] });
-    await words.record({ ...base, players: [p('ana', 10, { qa: { points: 10, words: 1, misses: 0 } }), p('Bia', 70, { qa: { points: 70, words: 1, misses: 0 } })] });
+    const p = (name: string, score: number, topics = {}) => ({
+      name,
+      color: 0,
+      avatar: 7,
+      score,
+      words: 2,
+      assists: 1,
+      misses: 1,
+      topics,
+    });
+    const base = {
+      room: 'MESA',
+      themes: ['mistura' as const],
+      pages: ['inteira' as const],
+      level: 2 as const,
+      elapsed: 1234.5,
+    };
+    await words.record({
+      ...base,
+      players: [
+        p('Ana', 90, {
+          qa: { points: 60, words: 1, misses: 0 },
+          arte: { points: 30, words: 1, misses: 1 },
+        }),
+        p('Bia', 40, { qa: { points: 40, words: 2, misses: 1 } }),
+      ],
+    });
+    await words.record({
+      ...base,
+      players: [
+        p('ana', 10, { qa: { points: 10, words: 1, misses: 0 } }),
+        p('Bia', 70, { qa: { points: 70, words: 1, misses: 0 } }),
+      ],
+    });
     await words.record({ ...base, players: [p('Bia', 20)] }); // sozinha não vence ninguém
     expect(await words.ranking()).toMatchObject([
       { name: 'Bia', avatar: 7, points: 130, matches: 3, wins: 1, misses: 3 },
       { name: 'ana', points: 100, matches: 2, wins: 1 },
     ]);
-    expect(await words.ranking('qa')).toMatchObject([{ name: 'Bia', points: 110, words: 3 }, { name: 'ana', points: 70, words: 2 }]);
+    expect(await words.ranking('qa')).toMatchObject([
+      { name: 'Bia', points: 110, words: 3 },
+      { name: 'ana', points: 70, words: 2 },
+    ]);
     expect(await words.ranking('arte')).toMatchObject([{ name: 'ana', points: 30, misses: 1 }]);
   });
 });

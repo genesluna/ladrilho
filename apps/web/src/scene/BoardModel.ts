@@ -3,7 +3,19 @@ import * as THREE from 'three';
 import type { Fx } from '../game/fx.ts';
 import { emit, PARTY, WAVE } from '../game/fx.ts';
 import { clueAtlas, HAND } from './textures.ts';
-import { BOARD_H, boardGeometry, CLUE_H, clueGeometry, clueMaterial, deck, FLOOR, glaze, TILE_H, tileGeometry, wellGeometry } from './tile.ts';
+import {
+  BOARD_H,
+  boardGeometry,
+  CLUE_H,
+  clueGeometry,
+  clueMaterial,
+  deck,
+  FLOOR,
+  glaze,
+  TILE_H,
+  tileGeometry,
+  wellGeometry,
+} from './tile.ts';
 import { calm } from './view.ts';
 
 export interface BoardCell {
@@ -197,7 +209,12 @@ function pulseOf(p: Piece, dt: number): number {
 }
 
 /** Cor de um jogador num atributo, com a força em `a`; sem cor, preto. */
-function setGlaze(attr: THREE.InstancedBufferAttribute, k: number, color: number | null, a: number) {
+function setGlaze(
+  attr: THREE.InstancedBufferAttribute,
+  k: number,
+  color: number | null,
+  a: number,
+) {
   if (color === null) {
     attr.setXYZW(k, 0, 0, 0, a);
     return;
@@ -225,7 +242,12 @@ export class BoardModel {
   private readonly glowAttr: THREE.InstancedBufferAttribute;
   private readonly wellFace: THREE.InstancedBufferAttribute;
   private readonly wellGlow: THREE.InstancedBufferAttribute;
-  private highlight: Highlight = { id: null, word: new Set(), cursor: null, color: new THREE.Color() };
+  private highlight: Highlight = {
+    id: null,
+    word: new Set(),
+    cursor: null,
+    color: new THREE.Color(),
+  };
   private readonly m = new THREE.Object3D();
   /** Um objeto só para todas as peças: criar um por peça, a cada quadro, daria trabalho ao coletor de lixo. */
   private readonly pose: Pose = { x: 0, y: 0, rx: 0, rz: 0, s: 0, drawn: 0, pop: 0 };
@@ -264,10 +286,20 @@ export class BoardModel {
   ) {
     const ids = Object.keys(spec.cells).map(Number);
     const n = ids.length;
-    this.board = new THREE.Mesh(boardGeometry(spec.w, spec.h, ids.map((i) => i - spec.at)), mats.board);
+    this.board = new THREE.Mesh(
+      boardGeometry(
+        spec.w,
+        spec.h,
+        ids.map((i) => i - spec.at),
+      ),
+      mats.board,
+    );
     this.board.castShadow = this.board.receiveShadow = true;
 
-    const attr = () => new THREE.InstancedBufferAttribute(new Float32Array(n * 4), 4).setUsage(THREE.DynamicDrawUsage) as THREE.InstancedBufferAttribute;
+    const attr = () =>
+      new THREE.InstancedBufferAttribute(new Float32Array(n * 4), 4).setUsage(
+        THREE.DynamicDrawUsage,
+      ) as THREE.InstancedBufferAttribute;
     this.face = attr();
     this.glazeAttr = attr();
     this.penAttr = attr();
@@ -296,11 +328,30 @@ export class BoardModel {
       const c = spec.cells[i];
       const [x, z, step] = this.spot(i);
       const p: Piece = {
-        i, k, x, z,
+        i,
+        k,
+        x,
+        z,
         yaw: (((i * 7919) % 13) / 13 - 0.5) * 0.035,
-        ch: c.ch, color: c.color, pen: c.locked === false ? (c.pen ?? null) : null, wrong: false, mended: false, shown: !!c.ch,
-        drop: OFF, dropFrom: 1.3, leave: OFF, hop: OFF, shake: OFF, nudge: OFF, ring: -1,
-        flood: c.color === null ? 0 : 1, glow: 0, glowT: 0, lift: 0, pulse: OFF, pulseColor: new THREE.Color(),
+        ch: c.ch,
+        color: c.color,
+        pen: c.locked === false ? (c.pen ?? null) : null,
+        wrong: false,
+        mended: false,
+        shown: !!c.ch,
+        drop: OFF,
+        dropFrom: 1.3,
+        leave: OFF,
+        hop: OFF,
+        shake: OFF,
+        nudge: OFF,
+        ring: -1,
+        flood: c.color === null ? 0 : 1,
+        glow: 0,
+        glowT: 0,
+        lift: 0,
+        pulse: OFF,
+        pulseColor: new THREE.Color(),
       };
       if (p.shown && !calm.matches) {
         // Peças que já existem chegam caindo, em diagonal.
@@ -323,9 +374,13 @@ export class BoardModel {
 
   private layClues(gl: THREE.WebGLRenderer, list: ClueSpec[]) {
     const n = list.length;
-    const { tex, cols, rows } = clueAtlas(gl, list.map((c) => ({ right: c.right, down: c.down })));
+    const { tex, cols, rows } = clueAtlas(
+      gl,
+      list.map((c) => ({ right: c.right, down: c.down })),
+    );
     const geo = clueGeometry.clone();
-    const attr = (size: number) => new THREE.InstancedBufferAttribute(new Float32Array(n * size), size);
+    const attr = (size: number) =>
+      new THREE.InstancedBufferAttribute(new Float32Array(n * size), size);
     const info = attr(4);
     const across = attr(4);
     const down = attr(4);
@@ -349,7 +404,16 @@ export class BoardModel {
       mesh.setMatrixAt(k, this.m.matrix);
     });
     this.group.add(mesh);
-    this.clues = { list, mesh, mat, tex, across, down, done, heat: list.map(() => ({ a: 0, d: 0 })) };
+    this.clues = {
+      list,
+      mesh,
+      mat,
+      tex,
+      across,
+      down,
+      done,
+      heat: list.map(() => ({ a: 0, d: 0 })),
+    };
   }
 
   /** Dica sob o ponto: na peça dupla, a metade de cima é a que sai pela direita. */
@@ -378,7 +442,11 @@ export class BoardModel {
       heat.d += ((spec.down?.id === id ? 1 : 0) - heat.d) * ease;
       c.across.setXYZW(k, color.r, color.g, color.b, heat.a);
       c.down.setXYZW(k, color.r, color.g, color.b, heat.d);
-      c.done.setXY(k, spec.right && this.solved.has(spec.right.id) ? 1 : 0, spec.down && this.solved.has(spec.down.id) ? 1 : 0);
+      c.done.setXY(
+        k,
+        spec.right && this.solved.has(spec.right.id) ? 1 : 0,
+        spec.down && this.solved.has(spec.down.id) ? 1 : 0,
+      );
     });
     c.across.needsUpdate = c.down.needsUpdate = c.done.needsUpdate = true;
   }
@@ -447,13 +515,21 @@ export class BoardModel {
       case 'page':
       case 'finish':
         // Onda que nasce no centro do mosaico.
-        for (const p of this.pieces) if (!calm.matches) p.hop = -((fx.t === 'page' ? 0.1 : 1.1) + Math.hypot(p.x, p.z) * 0.1);
+        for (const p of this.pieces)
+          if (!calm.matches) p.hop = -((fx.t === 'page' ? 0.1 : 1.1) + Math.hypot(p.x, p.z) * 0.1);
     }
   }
 
   /** Todas as peças pulam em onda, a partir de uma casa ou do canto de cima. */
-  wave(from: number | null, paint?: (p: { i: number; x: number; z: number }) => number | null, quiet = false) {
-    const o = (from !== null && this.cells.get(from)) || { x: -(this.spec.w - 1) / 2, z: -(this.spec.h - 1) / 2 };
+  wave(
+    from: number | null,
+    paint?: (p: { i: number; x: number; z: number }) => number | null,
+    quiet = false,
+  ) {
+    const o = (from !== null && this.cells.get(from)) || {
+      x: -(this.spec.w - 1) / 2,
+      z: -(this.spec.h - 1) / 2,
+    };
     for (const p of this.pieces) {
       if (paint) p.next = paint(p);
       const far = Math.hypot(p.x - o.x, p.z - o.z);
@@ -481,7 +557,8 @@ export class BoardModel {
 
   /** Todas as cores da mesa correm o tabuleiro em ondas; no fim ele volta a ser a capa. */
   party(from: number) {
-    const mid = this.spec.at + Math.floor(this.spec.h / 2) * this.spec.w + Math.floor(this.spec.w / 2);
+    const mid =
+      this.spec.at + Math.floor(this.spec.h / 2) * this.spec.w + Math.floor(this.spec.w / 2);
     const hue = (n: number) => ((Math.round(n) % GLAZES.length) + GLAZES.length) % GLAZES.length;
     this.acts = [
       { wait: 0.35, run: () => this.wave(from, (p) => hue(p.x + p.z), true) },
@@ -514,7 +591,15 @@ export class BoardModel {
     for (const [note, count] of this.landed) emit({ t: 'land', count, note });
     this.warmClues(ease);
     this.tiles.instanceMatrix.needsUpdate = true;
-    for (const a of [this.face, this.penAttr, this.glazeAttr, this.glowAttr, this.wellFace, this.wellGlow]) a.needsUpdate = true;
+    for (const a of [
+      this.face,
+      this.penAttr,
+      this.glazeAttr,
+      this.glowAttr,
+      this.wellFace,
+      this.wellGlow,
+    ])
+      a.needsUpdate = true;
   }
 
   private land(p: Piece) {

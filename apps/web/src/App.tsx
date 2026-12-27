@@ -43,12 +43,17 @@ export function App() {
       if (el?.tagName === 'BUTTON' && el.contains(e.target as Node)) setTimeout(() => el.blur());
     };
     window.addEventListener('click', release as EventListener);
-    return () => (wideQuery.removeEventListener('change', on), window.removeEventListener('click', release as EventListener));
+    return () => (
+      wideQuery.removeEventListener('change', on),
+      window.removeEventListener('click', release as EventListener)
+    );
   }, []);
 
   return (
     <>
-      <Suspense fallback={null}><Scene glaze={look.color} avatar={look.avatar} /></Suspense>
+      <Suspense fallback={null}>
+        <Scene glaze={look.color} avatar={look.avatar} />
+      </Suspense>
       <div id="labels" aria-hidden="true" />
       <div className="ui">
         {seated && phase === 'playing' && hasGame ? (
@@ -66,7 +71,11 @@ export function App() {
         )}
         {seated && <LeaveDialog />}
         <div className="banners">
-          {lost && <div className="banner" role="alert">Conexão perdida. Voltando para a mesa…</div>}
+          {lost && (
+            <div className="banner" role="alert">
+              Conexão perdida. Voltando para a mesa…
+            </div>
+          )}
           <VoiceNotice />
         </div>
       </div>

@@ -11,7 +11,12 @@ import { GlazePicker, LookButton, saveLook, type Look } from './Look.tsx';
 import { glazeVar, portrait } from './Players.tsx';
 import { RankingButton } from './Ranking.tsx';
 
-const link = new URLSearchParams(location.search).get('mesa')?.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4) || null;
+const link =
+  new URLSearchParams(location.search)
+    .get('mesa')
+    ?.toUpperCase()
+    .replace(/[^A-Z]/g, '')
+    .slice(0, 4) || null;
 
 export const profile = {
   name: kept.get('ladrilho.nome') ?? '',
@@ -24,7 +29,9 @@ if (!ANIMALS[profile.avatar]) profile.avatar = 0;
 const resumed = !!link && !!profile.name && resume(profile, link);
 
 const askTable = (code: string): Promise<Invitation | null> =>
-  fetch(`/api/mesa/${code}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((r: { table: Invitation | null }) => r.table);
+  fetch(`/api/mesa/${code}`)
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((r: { table: Invitation | null }) => r.table);
 
 let looked = resumed;
 /** Quem fechou o jogo sem sair da mesa volta direto para ela; passado o tempo do lugar, ela aparece como convite. */
@@ -47,7 +54,10 @@ function useInvitation(code: string | null) {
     if (!code) return;
     let live = true;
     const ask = () =>
-      askTable(code).then((t) => live && setTable(t), () => {});
+      askTable(code).then(
+        (t) => live && setTable(t),
+        () => {},
+      );
     void ask();
     const t = setInterval(ask, 4000);
     return () => {
@@ -60,13 +70,24 @@ function useInvitation(code: string | null) {
 
 /** De quem é a mesa, quem já está nela e se dá para entrar. */
 function Invite({ code, table }: { code: string; table: Invitation | null | undefined }) {
-  if (table === null) return <h1>Esta mesa já fechou <small>Peça um convite novo ou abra a sua.</small></h1>;
+  if (table === null)
+    return (
+      <h1>
+        Esta mesa já fechou <small>Peça um convite novo ou abra a sua.</small>
+      </h1>
+    );
   const here = table?.players ?? [];
   return (
     <h1>
       {table?.host ? `Mesa de ${table.host}` : `Mesa ${code}`}
       <small>{invitationLine(table)}</small>
-      {here.length > 0 && <span className="guests" aria-hidden="true">{here.map((p, i) => <img key={i} src={portrait(p.avatar)} alt="" style={glazeVar(p.color)} />)}</span>}
+      {here.length > 0 && (
+        <span className="guests" aria-hidden="true">
+          {here.map((p, i) => (
+            <img key={i} src={portrait(p.avatar)} alt="" style={glazeVar(p.color)} />
+          ))}
+        </span>
+      )}
     </h1>
   );
 }
@@ -203,21 +224,45 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
   return (
     <section className="panel side-panel home">
       <header className="panel-head">
-        {invited ? <Invite code={invited} table={table} /> : <h1 className="brand">Ladrilho <small>Palavras cruzadas a muitas mãos</small></h1>}
+        {invited ? (
+          <Invite code={invited} table={table} />
+        ) : (
+          <h1 className="brand">
+            Ladrilho <small>Palavras cruzadas a muitas mãos</small>
+          </h1>
+        )}
         <RankingButton />
         <AudioControl />
       </header>
       <form
-        onSubmit={(e) => { e.preventDefault(); go(closed || !code ? undefined : code); }}
+        onSubmit={(e) => {
+          e.preventDefault();
+          go(closed || !code ? undefined : code);
+        }}
         onKeyDown={submitOnEnter}
       >
         <div className="you">
-        <LookButton look={look} pick={setLook} />
-        <label className="field">
-          Seu nome
-          <input id="name" value={name} maxLength={NAME_MAX} autoComplete="nickname" onChange={(e) => { setName(e.target.value); setMissing(null); }} aria-invalid={missing === 'name'} aria-describedby="name-err" />
-          {missing === 'name' && <small id="name-err" className="err">Diga como quer ser chamado.</small>}
-        </label>
+          <LookButton look={look} pick={setLook} />
+          <label className="field">
+            Seu nome
+            <input
+              id="name"
+              value={name}
+              maxLength={NAME_MAX}
+              autoComplete="nickname"
+              onChange={(e) => {
+                setName(e.target.value);
+                setMissing(null);
+              }}
+              aria-invalid={missing === 'name'}
+              aria-describedby="name-err"
+            />
+            {missing === 'name' && (
+              <small id="name-err" className="err">
+                Diga como quer ser chamado.
+              </small>
+            )}
+          </label>
         </div>
         <fieldset className="field">
           <legend>Sua cor</legend>
@@ -233,7 +278,11 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
           missing={missing}
           go={go}
         />
-        {error && !closed && <p className="err" role="alert">{error}</p>}
+        {error && !closed && (
+          <p className="err" role="alert">
+            {error}
+          </p>
+        )}
       </form>
     </section>
   );

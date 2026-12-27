@@ -72,7 +72,11 @@ describe('newDiagnostics', () => {
     location: { path: 'a.ts', range: { start: { line } } },
   });
   const complex = (line, from) =>
-    smell(line, 'sonarjs/cognitive-complexity', `Cognitive Complexity from ${from} to the 15 allowed.`);
+    smell(
+      line,
+      'sonarjs/cognitive-complexity',
+      `Cognitive Complexity from ${from} to the 15 allowed.`,
+    );
   const text = (sources) => (side, _file, line) => sources[side][line - 1];
 
   it('drops a finding the base already had, even when it moved', () => {

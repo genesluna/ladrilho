@@ -1,8 +1,18 @@
-import { clueBends, clueCell, wordCells, type Dir, type GridView, type WordView } from '@ladrilho/shared';
+import {
+  clueBends,
+  clueCell,
+  wordCells,
+  type Dir,
+  type GridView,
+  type WordView,
+} from '@ladrilho/shared';
 import type { BoardSpec, ClueSpec } from './BoardModel.ts';
 
 /** Junta em cada casa de dica as palavras que ela anuncia. */
-export function clueSpecs(words: Pick<WordView, 'id' | 'dir' | 'row' | 'col' | 'on' | 'clue'>[], grids: GridView[]): ClueSpec[] {
+export function clueSpecs(
+  words: Pick<WordView, 'id' | 'dir' | 'row' | 'col' | 'on' | 'clue'>[],
+  grids: GridView[],
+): ClueSpec[] {
   const clues = new Map<number, ClueSpec>();
   for (const word of words) {
     const cell = clueCell(word, grids);
@@ -40,9 +50,19 @@ export const HOME: BoardSpec = (() => {
     ['D', 1, 8, 'MOELA', 'Faz as vezes de dente na ave'],
     ['D', 4, 7, 'OI', 'Quebra o gelo'],
   ];
-  const words = list.map(([dir, row, col, answer, clue], id) => ({ id, dir, row, col, answer, clue, len: answer.length, on: 0 }));
+  const words = list.map(([dir, row, col, answer, clue], id) => ({
+    id,
+    dir,
+    row,
+    col,
+    answer,
+    clue,
+    len: answer.length,
+    on: 0,
+  }));
   const cells: BoardSpec['cells'] = {};
-  for (const w of words) wordCells(w, [grid]).forEach((i, k) => (cells[i] = { ch: w.answer[k], color: null }));
+  for (const w of words)
+    wordCells(w, [grid]).forEach((i, k) => (cells[i] = { ch: w.answer[k], color: null }));
   wordCells(words[2], [grid]).forEach((i, k) => (cells[i].color = k));
   return { key: 'home', w: grid.w, h: grid.h, at: 0, cells, clues: clueSpecs(words, [grid]) };
 })();

@@ -1,4 +1,19 @@
-import { hasGroup, LEVELS, MAX_PLAYERS, PAGES, PAGES_MAX, SCENERIES, THEME_GROUPS, THEMES, tidyThemes, toggleGroup, type PageKind, type ThemeId, type Level, type SceneryPick } from '@ladrilho/shared';
+import {
+  hasGroup,
+  LEVELS,
+  MAX_PLAYERS,
+  PAGES,
+  PAGES_MAX,
+  SCENERIES,
+  THEME_GROUPS,
+  THEMES,
+  tidyThemes,
+  toggleGroup,
+  type PageKind,
+  type ThemeId,
+  type Level,
+  type SceneryPick,
+} from '@ladrilho/shared';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { send } from '../game/net.ts';
 import { sound } from '../game/sound.ts';
@@ -18,7 +33,8 @@ export function Invite({ compact }: { compact?: boolean }) {
   const share = async () => {
     const url = `${location.origin}${location.pathname}?mesa=${code}`;
     try {
-      if (touch.matches && navigator.share) await navigator.share({ title: 'Ladrilho', text: `Vem para a mesa ${code}`, url });
+      if (touch.matches && navigator.share)
+        await navigator.share({ title: 'Ladrilho', text: `Vem para a mesa ${code}`, url });
       else await navigator.clipboard.writeText(url);
       setDone(true);
       setTimeout(() => setDone(false), 2200);
@@ -29,7 +45,12 @@ export function Invite({ compact }: { compact?: boolean }) {
   if (full) return null;
   if (compact)
     return (
-      <button className={`icon-btn${done ? ' live' : ''}`} onClick={() => void share()} aria-label={done ? 'Convite copiado' : 'Convidar para a mesa'} title={done ? 'Link copiado' : `Copiar o convite da mesa ${code}`}>
+      <button
+        className={`icon-btn${done ? ' live' : ''}`}
+        onClick={() => void share()}
+        aria-label={done ? 'Convite copiado' : 'Convidar para a mesa'}
+        title={done ? 'Link copiado' : `Copiar o convite da mesa ${code}`}
+      >
         {done ? <Check /> : <InviteIcon />}
       </button>
     );
@@ -49,7 +70,13 @@ const summary = (pages: PageKind[]) => {
 
 /** Desenho da página: uma grade em pé ou duas deitadas. */
 function Leaf({ kind }: { kind: PageKind }) {
-  return <span className="leaf" aria-hidden="true">{Array.from({ length: PAGES[kind].grids }, (_, i) => <i key={i} />)}</span>;
+  return (
+    <span className="leaf" aria-hidden="true">
+      {Array.from({ length: PAGES[kind].grids }, (_, i) => (
+        <i key={i} />
+      ))}
+    </span>
+  );
 }
 
 function PagesField({ pages, change }: { pages: PageKind[]; change: (p: PageKind[]) => void }) {
@@ -62,17 +89,47 @@ function PagesField({ pages, change }: { pages: PageKind[]; change: (p: PageKind
             <b>{i + 1}</b>
             {(Object.keys(PAGES) as PageKind[]).map((k) => (
               <label key={k}>
-                <input type="radio" name={`page-${i}`} checked={kind === k} onChange={() => change(pages.map((x, j) => (j === i ? k : x)))} />
-                <span><Leaf kind={k} /><span><b>{PAGES[k].label}</b><small>{PAGES[k].blurb}</small></span></span>
+                <input
+                  type="radio"
+                  name={`page-${i}`}
+                  checked={kind === k}
+                  onChange={() => change(pages.map((x, j) => (j === i ? k : x)))}
+                />
+                <span>
+                  <Leaf kind={k} />
+                  <span>
+                    <b>{PAGES[k].label}</b>
+                    <small>{PAGES[k].blurb}</small>
+                  </span>
+                </span>
               </label>
             ))}
-            <button type="button" className="icon-btn" disabled={pages.length === 1} onClick={() => change(pages.filter((_, j) => j !== i))} aria-label={`Tirar a página ${i + 1}`} title="Tirar esta página"><Close size={18} /></button>
+            <button
+              type="button"
+              className="icon-btn"
+              disabled={pages.length === 1}
+              onClick={() => change(pages.filter((_, j) => j !== i))}
+              aria-label={`Tirar a página ${i + 1}`}
+              title="Tirar esta página"
+            >
+              <Close size={18} />
+            </button>
           </li>
         ))}
       </ol>
       <div className="row">
-        <button type="button" className="btn quiet" disabled={pages.length >= PAGES_MAX} onClick={() => change([...pages, pages.at(-1) === 'inteira' ? 'dividida' : 'inteira'])}><Plus size={18} /> Página</button>
-        <small>{summary(pages)}{pages.length > 1 && '. A seguinte abre quando a atual estiver completa'}</small>
+        <button
+          type="button"
+          className="btn quiet"
+          disabled={pages.length >= PAGES_MAX}
+          onClick={() => change([...pages, pages.at(-1) === 'inteira' ? 'dividida' : 'inteira'])}
+        >
+          <Plus size={18} /> Página
+        </button>
+        <small>
+          {summary(pages)}
+          {pages.length > 1 && '. A seguinte abre quando a atual estiver completa'}
+        </small>
       </div>
     </fieldset>
   );
@@ -91,7 +148,10 @@ function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeI
   const option = (t: (typeof THEMES)[number], full?: boolean) => (
     <label key={t.id} className={full ? 'full' : ''} title={t.blurb}>
       <input type="checkbox" checked={themes.includes(t.id)} onChange={() => toggle(t.id)} />
-      <span><b>{t.name}</b>{full && <small>{t.blurb}</small>}</span>
+      <span>
+        <b>{t.name}</b>
+        {full && <small>{t.blurb}</small>}
+      </span>
     </label>
   );
   return (
@@ -106,10 +166,24 @@ function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeI
         return (
           <div key={g.id} role="group" aria-label={g.name}>
             <h3>{g.name}</h3>
-            <button type="button" onClick={() => change(toggleGroup(themes, g.id))} aria-label={`${all ? 'Desmarcar' : 'Marcar'} todos de ${g.name}`}>{all ? 'Desmarcar todos' : 'Marcar todos'}</button>
+            <button
+              type="button"
+              onClick={() => change(toggleGroup(themes, g.id))}
+              aria-label={`${all ? 'Desmarcar' : 'Marcar'} todos de ${g.name}`}
+            >
+              {all ? 'Desmarcar todos' : 'Marcar todos'}
+            </button>
             <div>{own.map((t) => option(t))}</div>
             {/* Embaixo, para o tema tocado não sair do lugar. No celular não há como ver o `title`. */}
-            {chosen.length > 0 && <ul>{chosen.map((t) => <li key={t.id}><b>{t.name}</b> {t.blurb}</li>)}</ul>}
+            {chosen.length > 0 && (
+              <ul>
+                {chosen.map((t) => (
+                  <li key={t.id}>
+                    <b>{t.name}</b> {t.blurb}
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         );
       })}
@@ -124,7 +198,12 @@ function LevelField({ level, change }: { level: Level; change: (l: Level) => voi
       <div className="tabs">
         {LEVELS.map((l) => (
           <label key={l.id}>
-            <input type="radio" name="level" checked={l.id === level} onChange={() => change(l.id)} />
+            <input
+              type="radio"
+              name="level"
+              checked={l.id === level}
+              onChange={() => change(l.id)}
+            />
             <span>{l.name}</span>
           </label>
         ))}
@@ -135,19 +214,53 @@ function LevelField({ level, change }: { level: Level; change: (l: Level) => voi
 }
 
 /** As letras que a lâmpada revela, não as definições da grade. */
-function HintsField({ on, open, pages, change }: { on: boolean; open: boolean; pages: PageKind[]; change: (next: { allowHints?: boolean; allowOpen?: boolean }) => void }) {
+function HintsField({
+  on,
+  open,
+  pages,
+  change,
+}: {
+  on: boolean;
+  open: boolean;
+  pages: PageKind[];
+  change: (next: { allowHints?: boolean; allowOpen?: boolean }) => void;
+}) {
   const total = pages.reduce((n, k) => n + PAGES[k].hints * PAGES[k].grids, 0);
   return (
     <fieldset className="hints">
       <legend>Dicas</legend>
       <label>
-        <span><b>Permitir revelar letras</b><small>{on ? `${total} na rodada, para a mesa toda` : 'Ninguém revela nada: só os palpites valem'}</small></span>
-        <input type="checkbox" role="switch" checked={on} onChange={(e) => change({ allowHints: e.target.checked })} />
+        <span>
+          <b>Permitir revelar letras</b>
+          <small>
+            {on
+              ? `${total} na rodada, para a mesa toda`
+              : 'Ninguém revela nada: só os palpites valem'}
+          </small>
+        </span>
+        <input
+          type="checkbox"
+          role="switch"
+          checked={on}
+          onChange={(e) => change({ allowHints: e.target.checked })}
+        />
         <i aria-hidden="true" />
       </label>
       <label>
-        <span><b>Permitir ver a resposta</b><small>{open ? 'Se a mesa travar, a maioria pode abrir uma palavra' : 'Uma palavra que ninguém acerte trava a rodada'}</small></span>
-        <input type="checkbox" role="switch" checked={open} onChange={(e) => change({ allowOpen: e.target.checked })} />
+        <span>
+          <b>Permitir ver a resposta</b>
+          <small>
+            {open
+              ? 'Se a mesa travar, a maioria pode abrir uma palavra'
+              : 'Uma palavra que ninguém acerte trava a rodada'}
+          </small>
+        </span>
+        <input
+          type="checkbox"
+          role="switch"
+          checked={open}
+          onChange={(e) => change({ allowOpen: e.target.checked })}
+        />
         <i aria-hidden="true" />
       </label>
     </fieldset>
@@ -155,20 +268,30 @@ function HintsField({ on, open, pages, change }: { on: boolean; open: boolean; p
 }
 
 /** A mesa inteira joga no mesmo lugar. A lista mostra a cor de cada mesa, o que um `select` comum não faz. */
-function SceneryField({ scenery, change }: { scenery: SceneryPick; change: (s: SceneryPick) => void }) {
+function SceneryField({
+  scenery,
+  change,
+}: {
+  scenery: SceneryPick;
+  change: (s: SceneryPick) => void;
+}) {
   const now = useStore(activeScenery);
   const [open, setOpen] = useState(false);
   const [at, setAt] = useState(0);
   const root = useRef<HTMLFieldSetElement>(null);
   const list = useRef<HTMLUListElement>(null);
   const button = useRef<HTMLButtonElement>(null);
-  const options: { id: SceneryPick; name: string }[] = [{ id: 'auto', name: 'Automático' }, ...SCENERIES];
+  const options: { id: SceneryPick; name: string }[] = [
+    { id: 'auto', name: 'Automático' },
+    ...SCENERIES,
+  ];
   const chosen = options.findIndex((s) => s.id === scenery);
   useEffect(() => {
     if (!open) return;
     list.current?.focus({ preventScroll: true });
     list.current?.scrollIntoView({ block: 'nearest' });
-    const outside = (e: PointerEvent) => !root.current?.contains(e.target as Node) && setOpen(false);
+    const outside = (e: PointerEvent) =>
+      !root.current?.contains(e.target as Node) && setOpen(false);
     document.addEventListener('pointerdown', outside);
     return () => document.removeEventListener('pointerdown', outside);
   }, [open]);
@@ -181,7 +304,12 @@ function SceneryField({ scenery, change }: { scenery: SceneryPick; change: (s: S
   };
   const keys = (e: KeyboardEvent) => {
     const last = options.length - 1;
-    const to = { ArrowDown: Math.min(last, at + 1), ArrowUp: Math.max(0, at - 1), Home: 0, End: last }[e.key];
+    const to = {
+      ArrowDown: Math.min(last, at + 1),
+      ArrowUp: Math.max(0, at - 1),
+      Home: 0,
+      End: last,
+    }[e.key];
     if (to !== undefined) setAt(to);
     else if (e.key === 'Enter' || e.key === ' ') choose(at);
     else if (e.key === 'Escape') close();
@@ -195,22 +323,52 @@ function SceneryField({ scenery, change }: { scenery: SceneryPick; change: (s: S
       <legend id="scenery-label">Cenário</legend>
       <div>
         <button
-          ref={button} type="button" id="scenery-now" aria-haspopup="listbox" aria-expanded={open} aria-labelledby="scenery-label scenery-now"
-          onClick={() => (open ? close() : show())} onKeyDown={(e) => ['ArrowDown', 'ArrowUp'].includes(e.key) && (e.preventDefault(), show())}
+          ref={button}
+          type="button"
+          id="scenery-now"
+          aria-haspopup="listbox"
+          aria-expanded={open}
+          aria-labelledby="scenery-label scenery-now"
+          onClick={() => (open ? close() : show())}
+          onKeyDown={(e) =>
+            ['ArrowDown', 'ArrowUp'].includes(e.key) && (e.preventDefault(), show())
+          }
         >
-          <i className="swatch" data-of={now} aria-hidden="true" /><b>{options[chosen].name}</b>
+          <i className="swatch" data-of={now} aria-hidden="true" />
+          <b>{options[chosen].name}</b>
         </button>
         {open && (
-          <ul ref={list} role="listbox" tabIndex={-1} aria-labelledby="scenery-label" aria-activedescendant={`scenery-${options[at].id}`} onKeyDown={keys}>
+          <ul
+            ref={list}
+            role="listbox"
+            tabIndex={-1}
+            aria-labelledby="scenery-label"
+            aria-activedescendant={`scenery-${options[at].id}`}
+            onKeyDown={keys}
+          >
             {options.map((s, k) => (
-              <li key={s.id} id={`scenery-${s.id}`} role="option" aria-selected={k === chosen} className={k === at ? 'at' : ''} onClick={() => choose(k)} onPointerMove={() => k !== at && setAt(k)}>
-                <i className="swatch" data-of={s.id} aria-hidden="true" /><b>{s.name}</b>{k === chosen && <Check size={18} />}
+              <li
+                key={s.id}
+                id={`scenery-${s.id}`}
+                role="option"
+                aria-selected={k === chosen}
+                className={k === at ? 'at' : ''}
+                onClick={() => choose(k)}
+                onPointerMove={() => k !== at && setAt(k)}
+              >
+                <i className="swatch" data-of={s.id} aria-hidden="true" />
+                <b>{s.name}</b>
+                {k === chosen && <Check size={18} />}
               </li>
             ))}
           </ul>
         )}
       </div>
-      <small>{scenery === 'auto' ? `Combina com os temas, ou sorteia. Agora: ${SCENERIES.find((s) => s.id === now)!.name}` : 'Vale para a mesa toda, até alguém trocar'}</small>
+      <small>
+        {scenery === 'auto'
+          ? `Combina com os temas, ou sorteia. Agora: ${SCENERIES.find((s) => s.id === now)!.name}`
+          : 'Vale para a mesa toda, até alguém trocar'}
+      </small>
     </fieldset>
   );
 }
@@ -232,7 +390,14 @@ export function Setup() {
   const error = useStore((s) => s.error);
   const again = useStore((s) => s.phase === 'finished');
   const host = useStore((s) => player(s.host)?.name);
-  const pick = (next: { themes?: ThemeId[]; pages?: PageKind[]; level?: Level; scenery?: SceneryPick; allowHints?: boolean; allowOpen?: boolean }) => {
+  const pick = (next: {
+    themes?: ThemeId[];
+    pages?: PageKind[];
+    level?: Level;
+    scenery?: SceneryPick;
+    allowHints?: boolean;
+    allowOpen?: boolean;
+  }) => {
     sound.press();
     send({ t: 'options', themes, pages, level, scenery, allowHints, allowOpen, ...next });
   };
@@ -240,8 +405,17 @@ export function Setup() {
     const names = themes.map((id) => THEMES.find((t) => t.id === id)!);
     return (
       <div className="setup">
-        <p className="chosen"><b>{names.map((t) => t.name).join(', ')}</b>{names.length === 1 && ` ${names[0].blurb}`}. Nível {LEVELS.find((l) => l.id === level)!.name.toLowerCase()}, {allowHints ? '' : 'sem revelar letras, '}{allowOpen ? '' : 'sem ver respostas, '}{summary(pages)}.</p>
-        <p className="waiting" role="status">{dealing ? 'Montando a grade…' : `Esperando ${host ?? 'alguém'} começar`}</p>
+        <p className="chosen">
+          <b>{names.map((t) => t.name).join(', ')}</b>
+          {names.length === 1 && ` ${names[0].blurb}`}. Nível{' '}
+          {LEVELS.find((l) => l.id === level)!.name.toLowerCase()},{' '}
+          {allowHints ? '' : 'sem revelar letras, '}
+          {allowOpen ? '' : 'sem ver respostas, '}
+          {summary(pages)}.
+        </p>
+        <p className="waiting" role="status">
+          {dealing ? 'Montando a grade…' : `Esperando ${host ?? 'alguém'} começar`}
+        </p>
       </div>
     );
   }
@@ -252,7 +426,11 @@ export function Setup() {
       <ThemesField themes={themes} change={(next) => pick({ themes: next })} />
       <SceneryField scenery={scenery} change={(next) => pick({ scenery: next })} />
       <PagesField pages={pages} change={(next) => pick({ pages: next })} />
-      {error && <p className="err" role="alert">{error}</p>}
+      {error && (
+        <p className="err" role="alert">
+          {error}
+        </p>
+      )}
       <button className="btn primary big" disabled={dealing} onClick={() => send({ t: 'start' })}>
         {startLabel(dealing, again)}
       </button>
@@ -276,8 +454,15 @@ export function Lobby() {
           <VoiceControl />
           <AudioControl label="Microfone e fone" />
         </div>
-        <h2>À mesa <small>{count} de {MAX_PLAYERS}</small></h2>
-        <PlayerList><LobbyLook /></PlayerList>
+        <h2>
+          À mesa{' '}
+          <small>
+            {count} de {MAX_PLAYERS}
+          </small>
+        </h2>
+        <PlayerList>
+          <LobbyLook />
+        </PlayerList>
         <Setup />
         <details className="talk">
           <summary>Conversa</summary>

@@ -73,7 +73,11 @@ const complexityOf = (message) => Number(/Complexity from (\d+)/.exec(message ??
 export function newDiagnostics(current, base, lineText) {
   const known = new Map();
   const keyOf = (d, side) =>
-    [d.location?.path, d.code?.value, lineText(side, d.location?.path, d.location?.range?.start?.line)].join('\n');
+    [
+      d.location?.path,
+      d.code?.value,
+      lineText(side, d.location?.path, d.location?.range?.start?.line),
+    ].join('\n');
   for (const d of base) {
     const key = keyOf(d, 'base');
     known.set(key, [...(known.get(key) ?? []), complexityOf(d.message)]);
@@ -91,7 +95,8 @@ function reader(roots) {
   const files = new Map();
   return (side, file, line) => {
     const full = path.resolve(roots[side], file ?? '');
-    if (!files.has(full)) files.set(full, existsSync(full) ? readFileSync(full, 'utf8').split('\n') : []);
+    if (!files.has(full))
+      files.set(full, existsSync(full) ? readFileSync(full, 'utf8').split('\n') : []);
     return files.get(full)[line - 1]?.trim() ?? '';
   };
 }
@@ -181,7 +186,10 @@ function main() {
       base = relativizeDiagnostics(JSON.parse(readFileSync(args.baseIn, 'utf8')), baseRoot);
     } catch (error) {
       if (args.markdownOut)
-        writeFileSync(args.markdownOut, toolErrorMarkdown('Não consegui ler os achados da base') + '\n');
+        writeFileSync(
+          args.markdownOut,
+          toolErrorMarkdown('Não consegui ler os achados da base') + '\n',
+        );
       console.error(`eslint-report: base inválida: ${error.message}`);
       process.exit(1);
     }

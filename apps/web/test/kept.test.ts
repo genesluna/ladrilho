@@ -31,6 +31,10 @@ it('com os dados do site bloqueados, até abrir o armazenamento lança, e ningu�
 });
 
 it('valor que não é JSON conta como vazio', () => {
-  vi.stubGlobal('localStorage', { getItem: () => '{quebrado', setItem: () => {}, removeItem: () => {} });
+  vi.stubGlobal('localStorage', {
+    getItem: () => '{quebrado',
+    setItem: () => {},
+    removeItem: () => {},
+  });
   expect(read(kept, 'ladrilho.som')).toBeNull();
 });

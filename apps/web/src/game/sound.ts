@@ -51,7 +51,9 @@ function build() {
   // Reverberação curta de sala com móveis: dá corpo sem embolar.
   const tail = ctx.createBuffer(2, rate * 0.9, rate);
   for (let c = 0; c < 2; c++)
-    tail.getChannelData(c).forEach((_, i, d) => (d[i] = (Math.random() * 2 - 1) * Math.exp((-6.5 * i) / d.length)));
+    tail
+      .getChannelData(c)
+      .forEach((_, i, d) => (d[i] = (Math.random() * 2 - 1) * Math.exp((-6.5 * i) / d.length)));
   const verb = ctx.createConvolver();
   verb.buffer = tail;
   const warm = ctx.createBiquadFilter();
@@ -149,7 +151,15 @@ function out(gain: number, wet = 1): GainNode {
   return g;
 }
 
-function tone(at: number, freq: number, dur: number, gain: number, to: AudioNode, type: OscillatorType = 'sine', bend = 1) {
+function tone(
+  at: number,
+  freq: number,
+  dur: number,
+  gain: number,
+  to: AudioNode,
+  type: OscillatorType = 'sine',
+  bend = 1,
+) {
   const o = ctx!.createOscillator();
   const g = ctx!.createGain();
   o.type = type;
@@ -163,7 +173,15 @@ function tone(at: number, freq: number, dur: number, gain: number, to: AudioNode
   o.stop(at + dur + 0.02);
 }
 
-function noise(at: number, freq: number, q: number, dur: number, gain: number, to: AudioNode, type: BiquadFilterType = 'bandpass') {
+function noise(
+  at: number,
+  freq: number,
+  q: number,
+  dur: number,
+  gain: number,
+  to: AudioNode,
+  type: BiquadFilterType = 'bandpass',
+) {
   const s = ctx!.createBufferSource();
   const f = ctx!.createBiquadFilter();
   const g = ctx!.createGain();
@@ -186,12 +204,35 @@ const onPaper = () => activeScenery(useStore.getState()) === 'revista';
  * começa e acaba em segundos, entre um traço e outro da gravação.
  */
 const STROKES = {
-  one: [[0.05, 0.13], [0.335, 0.42], [0.42, 0.505], [0.66, 0.765]],
-  two: [[0, 0.13], [0.05, 0.2], [0.2, 0.335], [0.335, 0.505], [0.66, 0.89]],
-  three: [[0, 0.2], [0.13, 0.335], [0.2, 0.42], [0.27, 0.505]],
+  one: [
+    [0.05, 0.13],
+    [0.335, 0.42],
+    [0.42, 0.505],
+    [0.66, 0.765],
+  ],
+  two: [
+    [0, 0.13],
+    [0.05, 0.2],
+    [0.2, 0.335],
+    [0.335, 0.505],
+    [0.66, 0.89],
+  ],
+  three: [
+    [0, 0.2],
+    [0.13, 0.335],
+    [0.2, 0.42],
+    [0.27, 0.505],
+  ],
   /** Os traços mais fortes e graves fazem a caneta que repassa a letra confirmada. */
-  pen: [[0.91, 1.04], [1.035, 1.17]],
-  erase: [[1.2, 1.33], [1.37, 1.56], [1.56, 1.73]],
+  pen: [
+    [0.91, 1.04],
+    [1.035, 1.17],
+  ],
+  erase: [
+    [1.2, 1.33],
+    [1.37, 1.56],
+    [1.56, 1.73],
+  ],
 } satisfies Record<string, [from: number, to: number][]>;
 type Stroke = keyof typeof STROKES;
 const takes = new Map<Stroke, AudioBuffer[]>();
@@ -204,7 +245,10 @@ function cut(tape: AudioBuffer, from: number, to: number): AudioBuffer {
   const loud = Math.sqrt(wave.reduce((a, y) => a + y * y, 0) / wave.length) || 1;
   const edge = 0.007 * rate;
   const take = ctx!.createBuffer(1, wave.length, rate);
-  take.copyToChannel(wave.map((y, i) => ((y * 0.1) / loud) * Math.min(1, i / edge, (wave.length - 1 - i) / edge)), 0);
+  take.copyToChannel(
+    wave.map((y, i) => ((y * 0.1) / loud) * Math.min(1, i / edge, (wave.length - 1 - i) / edge)),
+    0,
+  );
   return take;
 }
 
@@ -217,7 +261,11 @@ async function fetchTape() {
     const res = await fetch('/sounds/pencil.wav');
     if (!res.ok) throw new Error(`${res.status}`);
     const tape = await ctx!.decodeAudioData(await res.arrayBuffer());
-    for (const [kind, spans] of Object.entries(STROKES)) takes.set(kind as Stroke, spans.map(([a, b]) => cut(tape, a, b)));
+    for (const [kind, spans] of Object.entries(STROKES))
+      takes.set(
+        kind as Stroke,
+        spans.map(([a, b]) => cut(tape, a, b)),
+      );
   } catch {
     // Sem rede agora: tenta de novo daqui a pouco, sem insistir a cada mudança da mesa.
     setTimeout(() => ((asked = false), void fetchTape()), 15_000);
@@ -228,7 +276,8 @@ function rub(delay: number, gain: number, kind: Stroke) {
   const list = takes.get(kind);
   if (!list) return;
   // Nunca o mesmo trecho duas vezes seguidas.
-  const k = ((last.get(kind) ?? 0) + 1 + Math.floor(Math.random() * (list.length - 1))) % list.length;
+  const k =
+    ((last.get(kind) ?? 0) + 1 + Math.floor(Math.random() * (list.length - 1))) % list.length;
   last.set(kind, k);
   const s = ctx!.createBufferSource();
   s.buffer = list[k];
@@ -288,7 +337,8 @@ function marimba(delay: number, freq: number, gain: number, dur = 0.7) {
 }
 
 const SCALE = [0, 2, 4, 7, 9];
-const note = (step: number, root = 261.63) => root * 2 ** ((SCALE[((step % 5) + 5) % 5] + 12 * Math.floor(step / 5)) / 12);
+const note = (step: number, root = 261.63) =>
+  root * 2 ** ((SCALE[((step % 5) + 5) % 5] + 12 * Math.floor(step / 5)) / 12);
 
 build();
 
@@ -394,7 +444,8 @@ function perform(fx: Fx) {
       return marimba(0.13, note(7), 0.3, 0.8);
     case 'suspense':
       // Dedos tamborilando na mesa, cada vez mais rápido.
-      for (let k = 0, t = 0; k < 12; k++, t += 0.1 * 0.9 ** k) knock(t, 0.12 + k * 0.022, 150 + k * 5);
+      for (let k = 0, t = 0; k < 12; k++, t += 0.1 * 0.9 ** k)
+        knock(t, 0.12 + k * 0.022, 150 + k * 5);
       return;
     case 'hint': {
       [9, 7, 11].forEach((n, k) => marimba(k * 0.07, note(n), 0.22, 1));
@@ -416,7 +467,9 @@ function perform(fx: Fx) {
       return fx.big ? ditty() : flourish();
     case 'finish': {
       const start = 1.1;
-      [0, 2, 4, 5, 7, 9, 10, 12, 14, 15].forEach((n, k) => marimba(start + k * 0.09, note(n), 0.34, 1.2));
+      [0, 2, 4, 5, 7, 9, 10, 12, 14, 15].forEach((n, k) =>
+        marimba(start + k * 0.09, note(n), 0.34, 1.2),
+      );
       [0, 5, 7, 9].forEach((n) => marimba(start + 1.15, note(n), 0.32, 2.6));
       return;
     }
@@ -427,7 +480,8 @@ useStore.subscribe(() => void fetchTape());
 onFx((fx) => fx.t !== 'wake' && fx.t !== 'step' && cue(() => perform(fx)));
 
 // O dedo só conta como gesto ao levantar; o mouse, ao apertar. Vale o que vier primeiro.
-for (const e of ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click']) window.addEventListener(e, resume, { capture: true, passive: true });
+for (const e of ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click'])
+  window.addEventListener(e, resume, { capture: true, passive: true });
 // Onde o navegador já confia no site, o som vale desde a chegada das peças.
 resume();
 // O navegador pode suspender o áudio ao trocar de aba.

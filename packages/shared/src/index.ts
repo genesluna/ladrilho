@@ -27,21 +27,114 @@ export const GLAZES = [
 
 /** Os bichos que cada pessoa pode ser. O índice trafega na rede e dá nome à figura em `avatars/`: só acrescente ao fim. */
 export const ANIMALS = [
-  'Raposa', 'Preguiça', 'Coruja', 'Polvo', 'Pinguim', 'Panda', 'Ouriço', 'Lontra', 'Guaxinim', 'Lhama', 'Coala',
-  'Sapo', 'Flamingo', 'Tubarão', 'Leão', 'Tigre', 'Lobo', 'Urso', 'Urso-polar', 'Gato', 'Gato preto', 'Cachorro',
-  'Macaco', 'Gorila', 'Orangotango', 'Mico', 'Cavalo', 'Zebra', 'Burro', 'Alce', 'Cervo', 'Bisão', 'Vaca', 'Búfalo',
-  'Porco', 'Javali', 'Carneiro', 'Cabra', 'Dromedário', 'Girafa', 'Elefante', 'Mamute', 'Rinoceronte', 'Hipopótamo',
-  'Leopardo', 'Camundongo', 'Rato', 'Hamster', 'Coelho', 'Esquilo', 'Castor', 'Morcego', 'Gambá', 'Canguru', 'Texugo',
-  'Peru', 'Galinha', 'Galo', 'Pintinho', 'Passarinho', 'Pomba', 'Águia', 'Pato', 'Cisne', 'Dodô', 'Pavão', 'Papagaio',
-  'Ganso', 'Corvo', 'Jacaré', 'Tartaruga', 'Lagarto', 'Cobra', 'Dragão', 'Braquiossauro', 'Tiranossauro', 'Baleia',
-  'Golfinho', 'Foca', 'Peixe', 'Peixe-palhaço', 'Baiacu', 'Água-viva', 'Caranguejo', 'Lagosta', 'Camarão', 'Lula',
-  'Caracol', 'Borboleta', 'Lagarta', 'Formiga', 'Abelha', 'Besouro', 'Joaninha', 'Grilo', 'Aranha', 'Escorpião',
-  'Mosquito', 'Unicórnio', 'Caramelo',
+  'Raposa',
+  'Preguiça',
+  'Coruja',
+  'Polvo',
+  'Pinguim',
+  'Panda',
+  'Ouriço',
+  'Lontra',
+  'Guaxinim',
+  'Lhama',
+  'Coala',
+  'Sapo',
+  'Flamingo',
+  'Tubarão',
+  'Leão',
+  'Tigre',
+  'Lobo',
+  'Urso',
+  'Urso-polar',
+  'Gato',
+  'Gato preto',
+  'Cachorro',
+  'Macaco',
+  'Gorila',
+  'Orangotango',
+  'Mico',
+  'Cavalo',
+  'Zebra',
+  'Burro',
+  'Alce',
+  'Cervo',
+  'Bisão',
+  'Vaca',
+  'Búfalo',
+  'Porco',
+  'Javali',
+  'Carneiro',
+  'Cabra',
+  'Dromedário',
+  'Girafa',
+  'Elefante',
+  'Mamute',
+  'Rinoceronte',
+  'Hipopótamo',
+  'Leopardo',
+  'Camundongo',
+  'Rato',
+  'Hamster',
+  'Coelho',
+  'Esquilo',
+  'Castor',
+  'Morcego',
+  'Gambá',
+  'Canguru',
+  'Texugo',
+  'Peru',
+  'Galinha',
+  'Galo',
+  'Pintinho',
+  'Passarinho',
+  'Pomba',
+  'Águia',
+  'Pato',
+  'Cisne',
+  'Dodô',
+  'Pavão',
+  'Papagaio',
+  'Ganso',
+  'Corvo',
+  'Jacaré',
+  'Tartaruga',
+  'Lagarto',
+  'Cobra',
+  'Dragão',
+  'Braquiossauro',
+  'Tiranossauro',
+  'Baleia',
+  'Golfinho',
+  'Foca',
+  'Peixe',
+  'Peixe-palhaço',
+  'Baiacu',
+  'Água-viva',
+  'Caranguejo',
+  'Lagosta',
+  'Camarão',
+  'Lula',
+  'Caracol',
+  'Borboleta',
+  'Lagarta',
+  'Formiga',
+  'Abelha',
+  'Besouro',
+  'Joaninha',
+  'Grilo',
+  'Aranha',
+  'Escorpião',
+  'Mosquito',
+  'Unicórnio',
+  'Caramelo',
 ] as const;
 
 /** Uma rodada tem de 1 a PAGES_MAX páginas; cada página traz uma grade em pé ou duas deitadas. */
 export const PAGES_MAX = 4;
-export const PAGES: Record<PageKind, { label: string; blurb: string; grids: number; w: number; h: number; hints: number }> = {
+export const PAGES: Record<
+  PageKind,
+  { label: string; blurb: string; grids: number; w: number; h: number; hints: number }
+> = {
   inteira: { label: 'Inteira', blurb: 'uma grade em pé', grids: 1, w: 11, h: 15, hints: 3 },
   dividida: { label: 'Dividida', blurb: 'duas grades deitadas', grids: 2, w: 11, h: 7, hints: 2 },
 };
@@ -69,8 +162,18 @@ export const THEMES = [
   { id: 'mistura', name: 'Mistura', group: null, blurb: 'De tudo, com uma pitada do ofício' },
   { id: 'filosofia', name: 'Filosofia', group: 'saberes', blurb: 'De Tales aos existencialistas' },
   { id: 'ciencia', name: 'Ciência', group: 'saberes', blurb: 'Do quark ao quasar' },
-  { id: 'historiabr', name: 'História do Brasil', group: 'saberes', blurb: 'Capitanias, revoltas e repúblicas' },
-  { id: 'historia', name: 'História Geral', group: 'saberes', blurb: 'Impérios, batalhas e tratados' },
+  {
+    id: 'historiabr',
+    name: 'História do Brasil',
+    group: 'saberes',
+    blurb: 'Capitanias, revoltas e repúblicas',
+  },
+  {
+    id: 'historia',
+    name: 'História Geral',
+    group: 'saberes',
+    blurb: 'Impérios, batalhas e tratados',
+  },
   { id: 'geografia', name: 'Geografia', group: 'saberes', blurb: 'Rios, capitais e relevos' },
   { id: 'natureza', name: 'Natureza', group: 'saberes', blurb: 'Bichos raros e rochas' },
   { id: 'arte', name: 'Artes', group: 'artes', blurb: 'Telas, palcos e fachadas' },
@@ -87,7 +190,9 @@ export const THEMES = [
   { id: 'gestao', name: 'Projetos', group: 'oficio', blurb: 'Leis, ritos e prazos' },
 ] as const;
 /** Temas do ofício: aparecem dosados na Mistura. */
-export const CRAFT_THEMES: readonly string[] = THEMES.filter((t) => t.group === 'oficio').map((t) => t.id);
+export const CRAFT_THEMES: readonly string[] = THEMES.filter((t) => t.group === 'oficio').map(
+  (t) => t.id,
+);
 export type ThemeId = (typeof THEMES)[number]['id'];
 
 /** Temas da rodada em ordem fixa e sem repetição; vazio ou com Mistura, vale só a Mistura. */
@@ -98,7 +203,8 @@ export function tidyThemes(ids: readonly unknown[]): ThemeId[] {
 
 export type GroupId = (typeof THEME_GROUPS)[number]['id'];
 
-export const hasGroup = (ids: readonly ThemeId[], group: GroupId): boolean => THEMES.every((t) => t.group !== group || ids.includes(t.id));
+export const hasGroup = (ids: readonly ThemeId[], group: GroupId): boolean =>
+  THEMES.every((t) => t.group !== group || ids.includes(t.id));
 
 /** Marca a categoria inteira, sem mexer nos outros temas. Se ela já está toda marcada, desmarca. */
 export function toggleGroup(ids: readonly ThemeId[], group: GroupId): ThemeId[] {
@@ -112,7 +218,7 @@ export function themeLabel(ids: readonly ThemeId[]): string {
   const name = (id: ThemeId) => {
     const theme = THEMES.find((t) => t.id === id);
     const group = THEME_GROUPS.find((g) => g.id === theme?.group);
-    return group && hasGroup(ids, group.id) ? group.name : theme?.name ?? id;
+    return group && hasGroup(ids, group.id) ? group.name : (theme?.name ?? id);
   };
   const names = [...new Set(ids.map(name))];
   if (names.length > 2) return `${names[0]} e mais ${names.length - 1}`;
@@ -131,7 +237,11 @@ export const SCENERIES = [
   { id: 'praia', name: 'Praia', themes: ['geografia', 'natureza'] },
   { id: 'boteco', name: 'Boteco', themes: ['brasil', 'cozinha', 'esportes'] },
   { id: 'revista', name: 'Revista', themes: ['palavras'] },
-  { id: 'biblioteca', name: 'Biblioteca', themes: ['filosofia', 'historiabr', 'historia', 'literatura'] },
+  {
+    id: 'biblioteca',
+    name: 'Biblioteca',
+    themes: ['filosofia', 'historiabr', 'historia', 'literatura'],
+  },
   { id: 'atelie', name: 'Ateliê', themes: ['arte', 'design', 'gestao'] },
   { id: 'laboratorio', name: 'Laboratório', themes: ['ciencia', 'dev', 'qa'] },
   { id: 'palco', name: 'Palco', themes: ['musica', 'cinema'] },
@@ -301,12 +411,28 @@ export interface Invitation {
 
 export type ClientMsg =
   /** `person` é o código aleatório do navegador: diz quais palavras ele já viu, e nunca chega aos outros. */
-  | { t: 'join'; code?: string; name: string; color: number; avatar: number; token?: string; person?: string }
+  | {
+      t: 'join';
+      code?: string;
+      name: string;
+      color: number;
+      avatar: number;
+      token?: string;
+      person?: string;
+    }
   | { t: 'leave' }
   /** Trocar de bicho ou de cor, fora da partida. */
   | { t: 'look'; color: number; avatar: number }
   /** Sem `scenery`, `allowHints` ou `allowOpen`, eles ficam como estão. */
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick; allowHints?: boolean; allowOpen?: boolean }
+  | {
+      t: 'options';
+      themes: ThemeId[];
+      pages: PageKind[];
+      level: Level;
+      scenery?: SceneryPick;
+      allowHints?: boolean;
+      allowOpen?: boolean;
+    }
   | { t: 'start' }
   | { t: 'lobby' }
   | { t: 'cursor'; cell: number; dir: Dir }
@@ -328,7 +454,16 @@ export type ServerMsg =
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; draw: number; allowHints: boolean; allowOpen: boolean }
+  | {
+      t: 'options';
+      themes: ThemeId[];
+      pages: PageKind[];
+      level: Level;
+      scenery: SceneryPick;
+      draw: number;
+      allowHints: boolean;
+      allowOpen: boolean;
+    }
   | { t: 'dealing'; on: boolean }
   | { t: 'game'; game: GameView }
   /** A página atual fechou: a mesma partida, com a próxima página aberta. */
@@ -373,7 +508,11 @@ export function clueBends(w: Spot): boolean {
 
 /** Tira acentos e cedilha: na grade, "AÇAÍ" vira "ACAI". */
 export function plain(s: string): string {
-  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().replace(/[^A-Z]/g, '');
+  return s
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toUpperCase()
+    .replace(/[^A-Z]/g, '');
 }
 
 export function wordCells(w: Spot & Pick<WordView, 'len'>, grids: Grids): number[] {

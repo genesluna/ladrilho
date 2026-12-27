@@ -2,7 +2,29 @@ import type { ServerMsg, Verdict } from '@ladrilho/shared';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { erase, select, type } from '../src/game/play.ts';
 import { activeGrid, apply, get, hasGuess, player, troubled, useStore } from '../src/game/store.ts';
-import { AMOR, ANA, bad, BIA, CACA, cell, cellsOfWord, fx, GATO, heard, person, reset, right, room, talk, TEMPO, TIO, TREM, welcome, wordText, WORDS } from './round.ts';
+import {
+  AMOR,
+  ANA,
+  bad,
+  BIA,
+  CACA,
+  cell,
+  cellsOfWord,
+  fx,
+  GATO,
+  heard,
+  person,
+  reset,
+  right,
+  room,
+  talk,
+  TEMPO,
+  TIO,
+  TREM,
+  welcome,
+  wordText,
+  WORDS,
+} from './round.ts';
 
 vi.mock('../src/game/net.ts', () => ({ send: vi.fn() }));
 
@@ -11,7 +33,16 @@ beforeEach(reset);
 describe('entrar na mesa', () => {
   it('monta a rodada e põe o cursor na primeira palavra em aberto', () => {
     welcome(room({ solved: { [TEMPO]: 'TEMPO' }, wrong: [GATO] }));
-    expect(get()).toMatchObject({ conn: 'open', me: 'ana', code: 'MESA', host: 'ana', phase: 'playing', themes: ['dev'], pages: ['inteira', 'dividida'], sel: { cell: 2, dir: 'D' } });
+    expect(get()).toMatchObject({
+      conn: 'open',
+      me: 'ana',
+      code: 'MESA',
+      host: 'ana',
+      phase: 'playing',
+      themes: ['dev'],
+      pages: ['inteira', 'dividida'],
+      sel: { cell: 2, dir: 'D' },
+    });
     expect(get().players.map((p) => p.id)).toEqual(['ana', 'bia']);
     expect(get().game).toMatchObject({ hints: 3, wrong: [GATO], took: null });
     expect(cell(7)).toMatchObject({ ch: 'M', locked: true, words: [TEMPO, AMOR] });
@@ -65,7 +96,10 @@ describe('letras', () => {
     expect(cell(34)).toMatchObject({ ch: 'G', pen: 6 });
     apply({ t: 'cell', cell: 34, ch: '', by: 'bia' });
     expect(cell(34)).toMatchObject({ ch: '', pen: null });
-    expect(fx).toEqual([{ t: 'place', cell: 34, mine: false }, { t: 'erase', cell: 34, mine: false }]);
+    expect(fx).toEqual([
+      { t: 'place', cell: 34, mine: false },
+      { t: 'erase', cell: 34, mine: false },
+    ]);
   });
 
   it('o eco da própria letra não pisca nem desfaz letra mais nova', () => {
@@ -194,7 +228,12 @@ describe('revelação', () => {
 
   it('cada item vira na sua vez, depois do suspense', () => {
     const seen: string[] = [];
-    const stop = useStore.subscribe((s, old) => s.reveal && s.reveal !== old.reveal && seen.push(`${s.reveal.at}${s.reveal.shown ? ' virou' : ''}`));
+    const stop = useStore.subscribe(
+      (s, old) =>
+        s.reveal &&
+        s.reveal !== old.reveal &&
+        seen.push(`${s.reveal.at}${s.reveal.shown ? ' virou' : ''}`),
+    );
     judge(right(TEMPO, 'tempo'), bad(GATO, 'GATA'), right(TREM, 'trem'));
     expect(cell(5).locked).toBe(false);
     shown(0);
@@ -210,11 +249,14 @@ describe('revelação', () => {
   });
 
   it('a palavra certa trava as casas com a cor do dono, sem repintar o que já tinha cor', () => {
-    welcome(room({ solved: { [TEMPO]: 'TEMPO' }, written: { [CACA]: 'CACA' }, hinted: { 39: 'C' } }));
+    welcome(
+      room({ solved: { [TEMPO]: 'TEMPO' }, written: { [CACA]: 'CACA' }, hinted: { 39: 'C' } }),
+    );
     judge(right(CACA, 'caça', ANA), right(AMOR, 'amor', ANA));
     over();
     expect(wordText(CACA)).toBe('CACA');
-    for (const i of cellsOfWord(CACA)) expect(cell(i)).toMatchObject({ locked: true, color: ANA.color });
+    for (const i of cellsOfWord(CACA))
+      expect(cell(i)).toMatchObject({ locked: true, color: ANA.color });
     expect(cell(7).color).toBe(BIA.color);
     expect(get().game!.puzzle.words[CACA]).toMatchObject({ answer: 'caça', color: ANA.color });
   });
@@ -227,7 +269,8 @@ describe('revelação', () => {
     expect(get().asking).toBeNull();
     over();
     expect(wordText(GATO)).toBe('GATO');
-    for (const i of cellsOfWord(GATO)) expect(cell(i)).toMatchObject({ locked: true, color: null, pen: null });
+    for (const i of cellsOfWord(GATO))
+      expect(cell(i)).toMatchObject({ locked: true, color: null, pen: null });
     expect(get()).toMatchObject({ asking: GATO, game: { wrong: [] } });
     expect(player('bia')!.score).toBe(BIA.score);
     expect(heard('solve')).toEqual([]);
@@ -281,7 +324,10 @@ describe('revelação', () => {
 
   it('eventos do chat, fim e volta ao saguão esperam a revelação acabar', () => {
     judge(right(TEMPO, 'tempo'));
-    const late: ServerMsg[] = [{ t: 'chat', msg: talk(1, 'event', null) }, { t: 'finished', elapsed: 9000 }];
+    const late: ServerMsg[] = [
+      { t: 'chat', msg: talk(1, 'event', null) },
+      { t: 'finished', elapsed: 9000 },
+    ];
     late.forEach(apply);
     shown(0);
     expect(get()).toMatchObject({ chat: [], phase: 'playing', game: { took: null } });
@@ -311,8 +357,18 @@ describe('revelação', () => {
   });
 
   it('página nova espera a revelação e a comemoração, e mantém a partida', () => {
-    const next = room({ solved: { [TEMPO]: 'TEMPO', [AMOR]: 'AMOR', [TREM]: 'TREM', [TIO]: 'TIO' } }).game!;
-    const first = { ...next, puzzle: { ...next.puzzle, grids: next.puzzle.grids.slice(0, 1), words: next.puzzle.words.slice(0, 4).map((w) => (w.id === TIO ? WORDS[TIO] : w)) }, cells: next.cells.filter((c) => c.i < 30) };
+    const next = room({
+      solved: { [TEMPO]: 'TEMPO', [AMOR]: 'AMOR', [TREM]: 'TREM', [TIO]: 'TIO' },
+    }).game!;
+    const first = {
+      ...next,
+      puzzle: {
+        ...next.puzzle,
+        grids: next.puzzle.grids.slice(0, 1),
+        words: next.puzzle.words.slice(0, 4).map((w) => (w.id === TIO ? WORDS[TIO] : w)),
+      },
+      cells: next.cells.filter((c) => c.i < 30),
+    };
     welcome({ ...room(), game: first });
     const { id, since } = get().game!;
     apply({ t: 'verdict', items: [right(TIO, 'TIO')] });
@@ -362,17 +418,43 @@ describe('revelação', () => {
   });
 
   it('com muitos palpites, as certas passam primeiro e os erros fecham', () => {
-    const some = Array.from({ length: 11 }, (_, k) => (k % 4 ? right(TEMPO, 'tempo') : bad(GATO, 'GATA')));
+    const some = Array.from({ length: 11 }, (_, k) =>
+      k % 4 ? right(TEMPO, 'tempo') : bad(GATO, 'GATA'),
+    );
     judge(...some);
-    expect(get().reveal!.items.map((v) => v.ok)).toEqual([...Array(8).fill(true), ...Array(3).fill(false)]);
+    expect(get().reveal!.items.map((v) => v.ok)).toEqual([
+      ...Array(8).fill(true),
+      ...Array(3).fill(false),
+    ]);
     over();
   });
 
   it('uma rodada com 120 palavras termina em menos de 10 segundos', () => {
-    const words = Array.from({ length: 120 }, (_, id) => ({ id, on: 0, dir: 'A' as const, row: id, col: 1, len: 11, clue: `${id}` }));
+    const words = Array.from({ length: 120 }, (_, id) => ({
+      id,
+      on: 0,
+      dir: 'A' as const,
+      row: id,
+      col: 1,
+      len: 11,
+      clue: `${id}`,
+    }));
     const view = room();
-    view.game!.puzzle = { pages: ['inteira'], themes: ['dev'], grids: [{ w: 12, h: 120, page: 0, at: 0 }], words };
-    view.game!.cells = words.flatMap((w) => Array.from({ length: 11 }, (_, k) => ({ i: w.row * 12 + 1 + k, ch: 'A', locked: false, color: null, pen: 6 })));
+    view.game!.puzzle = {
+      pages: ['inteira'],
+      themes: ['dev'],
+      grids: [{ w: 12, h: 120, page: 0, at: 0 }],
+      words,
+    };
+    view.game!.cells = words.flatMap((w) =>
+      Array.from({ length: 11 }, (_, k) => ({
+        i: w.row * 12 + 1 + k,
+        ch: 'A',
+        locked: false,
+        color: null,
+        pen: 6,
+      })),
+    );
     welcome(view);
     const start = Date.now();
     judge(...words.map((w) => right(w.id, 'A'.repeat(11))));
@@ -392,7 +474,12 @@ describe('revelação', () => {
     welcome(room({ solved: { [TEMPO]: 'TEMPO' }, written: { [GATO]: 'GATA' }, wrong: [GATO] }));
     expect(vi.getTimerCount()).toBe(0);
     const after = get();
-    expect(after).toMatchObject({ reveal: null, phase: 'playing', sel: { cell: 36, dir: 'A' }, game: { wrong: [GATO] } });
+    expect(after).toMatchObject({
+      reveal: null,
+      phase: 'playing',
+      sel: { cell: 36, dir: 'A' },
+      game: { wrong: [GATO] },
+    });
     vi.advanceTimersByTime(60_000);
     expect(get()).toBe(after);
   });

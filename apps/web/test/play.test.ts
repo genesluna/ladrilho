@@ -1,12 +1,45 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { send } from '../src/game/net.ts';
-import { arrow, askCheck, askHelp, cycle, erase, openGrid, openWord, peek, rate, reveal, select, turn, type } from '../src/game/play.ts';
+import {
+  arrow,
+  askCheck,
+  askHelp,
+  cycle,
+  erase,
+  openGrid,
+  openWord,
+  peek,
+  rate,
+  reveal,
+  select,
+  turn,
+  type,
+} from '../src/game/play.ts';
 import { activeWord, apply, get, set } from '../src/game/store.ts';
-import { AMOR, bad, CACA, cell, GATO, heard, reset, room, TEMPO, TIO, TREM, welcome, WORDS, wordText } from './round.ts';
+import {
+  AMOR,
+  bad,
+  CACA,
+  cell,
+  GATO,
+  heard,
+  reset,
+  room,
+  TEMPO,
+  TIO,
+  TREM,
+  welcome,
+  WORDS,
+  wordText,
+} from './round.ts';
 
 vi.mock('../src/game/net.ts', () => ({ send: vi.fn() }));
 
-const sent = (t: string) => vi.mocked(send).mock.calls.map(([m]) => m).filter((m) => m.t === t);
+const sent = (t: string) =>
+  vi
+    .mocked(send)
+    .mock.calls.map(([m]) => m)
+    .filter((m) => m.t === t);
 const write = (text: string) => [...text].forEach(type);
 const at = () => [get().sel!.cell, get().sel!.dir];
 
@@ -166,7 +199,12 @@ describe('setas', () => {
 
   it('nunca passam de uma grade para outra, seja qual for a casa', () => {
     for (const i of Object.keys(get().game!.cells).map(Number))
-      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      for (const [dx, dy] of [
+        [1, 0],
+        [-1, 0],
+        [0, 1],
+        [0, -1],
+      ]) {
         select(i, dx ? 'A' : 'D');
         for (let k = 0; k < 8; k++) arrow(dx, dy);
         expect(get().sel!.cell < 30).toBe(i < 30);
@@ -202,7 +240,8 @@ describe('escolher a palavra', () => {
     expect(at()).toEqual([35, 'A']);
   });
 
-  const walk = (step: 1 | -1, times: number) => Array.from({ length: times }, () => (cycle(step), activeWord(get())!.id));
+  const walk = (step: 1 | -1, times: number) =>
+    Array.from({ length: times }, () => (cycle(step), activeWord(get())!.id));
 
   it('Tab percorre grade a grade, horizontais antes das verticais, e dá a volta', () => {
     openWord(WORDS[TEMPO]);
@@ -240,7 +279,10 @@ describe('pedidos à mesa', () => {
     select(5, 'A');
     twice();
     vi.useRealTimers();
-    expect(sent('hint')).toEqual([{ t: 'hint', cell: 8 }, { t: 'hint', cell: 6 }]);
+    expect(sent('hint')).toEqual([
+      { t: 'hint', cell: 8 },
+      { t: 'hint', cell: 6 },
+    ]);
   });
 
   it('revelar e ver a resposta só valem no segundo toque, no mesmo lugar e a tempo', () => {
@@ -266,7 +308,10 @@ describe('pedidos à mesa', () => {
   it('o voto na dica vai para o servidor, e o último é o que fica', () => {
     rate(TEMPO, 'ruim');
     rate(TEMPO, 'confusa');
-    expect(sent('rate')).toEqual([{ t: 'rate', word: TEMPO, rating: 'ruim' }, { t: 'rate', word: TEMPO, rating: 'confusa' }]);
+    expect(sent('rate')).toEqual([
+      { t: 'rate', word: TEMPO, rating: 'ruim' },
+      { t: 'rate', word: TEMPO, rating: 'confusa' },
+    ]);
     expect(get().ratings).toEqual({ [TEMPO]: 'confusa' });
   });
 

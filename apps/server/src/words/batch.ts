@@ -50,8 +50,16 @@ export function sift(list: Source[], theme: string, bank: Record<string, Source[
   Object.values(bank).flat().forEach(add);
   return sort(list, (e) => {
     const all = [...new Set([...keys(e).flatMap((key) => near.get(key) ?? []), e])];
-    const found = [...problems(all.filter((o) => o.theme === theme)), ...clashes(all), ...doubts(all)].find((f) => f.entries.includes(e));
-    const same = echo(e.clue, all.filter((o) => o !== e && o.grid === e.grid).map((o) => o.clue), SHARED);
+    const found = [
+      ...problems(all.filter((o) => o.theme === theme)),
+      ...clashes(all),
+      ...doubts(all),
+    ].find((f) => f.entries.includes(e));
+    const same = echo(
+      e.clue,
+      all.filter((o) => o !== e && o.grid === e.grid).map((o) => o.clue),
+      SHARED,
+    );
     const why = found?.what ?? (same && `parecida com "${same}"`);
     if (!why) add(e);
     return why;
@@ -59,31 +67,41 @@ export function sift(list: Source[], theme: string, bank: Record<string, Source[
 }
 
 /** Letras que os cruzamentos já teriam dado: uma sim, uma não. Na leve, a dica tem de bastar sozinha. */
-export const crossed = ({ grid, level }: Source) => [...grid].map((c, k) => (level > 1 && k % 2 ? c : '_')).join('');
+export const crossed = ({ grid, level }: Source) =>
+  [...grid].map((c, k) => (level > 1 && k % 2 ? c : '_')).join('');
 
 /** A prova às cegas: tudo o que a mesa vê, e nada da resposta. */
-export const exam = (list: Source[]) => list.map((e) => `${e.line}|${e.clue}|${e.grid.length}|${crossed(e)}`).join('\n');
+export const exam = (list: Source[]) =>
+  list.map((e) => `${e.line}|${e.clue}|${e.grid.length}|${crossed(e)}`).join('\n');
 
 /** A folha dos critérios, com as dicas que a resposta já tem. */
 export function sheet(list: Source[], bank: Record<string, Source[]>): string {
   const all = Object.values(bank).flat();
-  return list.map((e) => {
-    const old = all.filter((o) => o.grid === e.grid).map((o) => o.clue);
-    return [`${e.line}|${e.answer}|${e.clue}|${e.level}`, ...new Set(old.map((clue) => `    já tem: ${clue}`))].join('\n');
-  }).join('\n');
+  return list
+    .map((e) => {
+      const old = all.filter((o) => o.grid === e.grid).map((o) => o.clue);
+      return [
+        `${e.line}|${e.answer}|${e.clue}|${e.level}`,
+        ...new Set(old.map((clue) => `    já tem: ${clue}`)),
+      ].join('\n');
+    })
+    .join('\n');
 }
 
 /** `número|a, b, c` por linha. */
 function replies(text: string): Map<number, string[]> {
   const rows = text.split(/\r?\n/).filter((row) => row.includes('|'));
-  return new Map(rows.map((row) => {
-    const [line, said] = row.split('|');
-    return [Number(line), said.split(',').map((part) => part.trim())];
-  }));
+  return new Map(
+    rows.map((row) => {
+      const [line, said] = row.split('|');
+      return [Number(line), said.split(',').map((part) => part.trim())];
+    }),
+  );
 }
 
 /** A palavra entra no lugar da resposta, com as letras que a prova mostrou? */
-const fits = (word: string, e: Source) => word.length === e.grid.length && [...crossed(e)].every((c, k) => c === '_' || c === word[k]);
+const fits = (word: string, e: Source) =>
+  word.length === e.grid.length && [...crossed(e)].every((c, k) => c === '_' || c === word[k]);
 
 /** Filtro 2: quem não viu a resposta tem de chegar a ela, e só a ela. */
 export function solved(list: Source[], text: string): Sorted {
@@ -110,22 +128,37 @@ export function voted(list: Source[], text: string): Sorted {
 
 /** Releitura: quem cuida do lote tira o que passou nos filtros, mas ficou abaixo do que o banco já tem. */
 export function reread(list: Source[], text: string): Sorted {
-  const cuts = new Map(text.split(/\r?\n/).filter((line) => line.trim()).map((line) => {
-    const [number, why = ''] = line.split('|');
-    return [Number(number), why.trim()];
-  }));
+  const cuts = new Map(
+    text
+      .split(/\r?\n/)
+      .filter((line) => line.trim())
+      .map((line) => {
+        const [number, why = ''] = line.split('|');
+        return [Number(number), why.trim()];
+      }),
+  );
   const strange = [...cuts].find(([number, why]) => !why || !list.some((e) => e.line === number));
-  if (strange) throw new Error(`cortes.txt: ${strange[0]} não está em finalistas.txt ou não diz o motivo.`);
+  if (strange)
+    throw new Error(`cortes.txt: ${strange[0]} não está em finalistas.txt ou não diz o motivo.`);
   return sort(list, (e) => cuts.get(e.line));
 }
 
 const row = (e: Source) => `${e.answer}|${e.clue}|${e.level}`;
 
 /** O que vai na descrição do PR. */
-export function summary(total: number, kept: Source[], stages: [name: string, out: Out[]][]): string {
+export function summary(
+  total: number,
+  kept: Source[],
+  stages: [name: string, out: Out[]][],
+): string {
   return [
     `${total} candidatas, ${kept.length} aprovadas.`,
-    ...stages.flatMap(([name, out]) => ['', `## ${name}: ${out.length} fora`, '', ...out.map(({ entry, why }) => `- ${row(entry)} (${why})`)]),
+    ...stages.flatMap(([name, out]) => [
+      '',
+      `## ${name}: ${out.length} fora`,
+      '',
+      ...out.map(({ entry, why }) => `- ${row(entry)} (${why})`),
+    ]),
     '',
   ].join('\n');
 }
@@ -133,28 +166,41 @@ export function summary(total: number, kept: Source[], stages: [name: string, ou
 /** Leva o lote até onde os arquivos da pasta permitem e diz o próximo passo. */
 export function advance(theme: string, dir: string, bank: Record<string, Source[]>): string {
   const at = (name: string) => join(dir, name);
-  const read = (name: string) => (existsSync(at(name)) ? readFileSync(at(name), 'utf8') : undefined);
+  const read = (name: string) =>
+    existsSync(at(name)) ? readFileSync(at(name), 'utf8') : undefined;
   /** Quem já respondeu viu estes números: se a lista mudou, as respostas são de outra. */
   const freeze = (name: string, text: string) => {
-    if ((read(name) ?? text) !== text) throw new Error(`${name} é de outra versão do lote ou do banco. Comece outra pasta.`);
+    if ((read(name) ?? text) !== text)
+      throw new Error(`${name} é de outra versão do lote ou do banco. Comece outra pasta.`);
     writeFileSync(at(name), text);
   };
   const list = entries(theme, readFileSync(at('candidatas.txt'), 'utf8'));
   const rules = sift(list, theme, bank);
   freeze('prova.txt', exam(rules.kept));
   const answers = read('respostas.txt');
-  if (answers === undefined) return `regras: ${rules.kept.length} de ${list.length} passaram. Falta respostas.txt, às cegas, a partir de prova.txt.`;
+  if (answers === undefined)
+    return `regras: ${rules.kept.length} de ${list.length} passaram. Falta respostas.txt, às cegas, a partir de prova.txt.`;
   const blind = solved(rules.kept, answers);
   freeze('leitura.txt', sheet(blind.kept, bank));
   const votes = read('votos.txt');
-  if (votes === undefined) return `às cegas: ${blind.kept.length} de ${rules.kept.length} passaram. Falta votos.txt, a partir de leitura.txt.`;
+  if (votes === undefined)
+    return `às cegas: ${blind.kept.length} de ${rules.kept.length} passaram. Falta votos.txt, a partir de leitura.txt.`;
   const judged = voted(blind.kept, votes);
   freeze('finalistas.txt', judged.kept.map((e) => `${e.line}|${row(e)}`).join('\n'));
   const cuts = read('cortes.txt');
-  if (cuts === undefined) return `critérios: ${judged.kept.length} de ${blind.kept.length} passaram. Falta cortes.txt, da releitura de finalistas.txt.`;
+  if (cuts === undefined)
+    return `critérios: ${judged.kept.length} de ${blind.kept.length} passaram. Falta cortes.txt, da releitura de finalistas.txt.`;
   const final = reread(judged.kept, cuts);
   writeFileSync(at('aprovadas.txt'), final.kept.map((e) => `${row(e)}\n`).join(''));
-  writeFileSync(at('resumo.md'), summary(list.length, final.kept, [['Regras', rules.out], ['Às cegas', blind.out], ['Critérios', judged.out], ['Releitura', final.out]]));
+  writeFileSync(
+    at('resumo.md'),
+    summary(list.length, final.kept, [
+      ['Regras', rules.out],
+      ['Às cegas', blind.out],
+      ['Critérios', judged.out],
+      ['Releitura', final.out],
+    ]),
+  );
   return `releitura: ficaram ${final.kept.length} de ${judged.kept.length}. Veja aprovadas.txt e resumo.md.`;
 }
 

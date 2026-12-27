@@ -38,20 +38,35 @@ export class RoomsService {
   join(socket: WebSocket, msg: Extract<ClientMsg, { t: 'join' }>) {
     // Com a conexão se fechando, a pessoa ganharia o lugar e a página contaria como vista sem que nada chegasse a ela.
     if (!reachable(socket) || this.bySocket.has(socket)) return;
-    const back = typeof msg.token === 'string' ? [...this.seats.values()].find((s) => s.token === msg.token) : undefined;
+    const back =
+      typeof msg.token === 'string'
+        ? [...this.seats.values()].find((s) => s.token === msg.token)
+        : undefined;
     if (back && (!msg.code || back.room.code === msg.code)) return this.resume(back, socket);
 
     let room: Room | undefined;
     if (msg.code !== undefined) {
       room = this.rooms.get(String(msg.code).toUpperCase());
-      if (!room) return deliver(socket, { t: 'error', code: 'not-found', text: 'Não encontramos essa mesa. Confira o código.' });
-      if (room.full) return deliver(socket, { t: 'error', code: 'full', text: 'Essa mesa já está completa.' });
+      if (!room)
+        return deliver(socket, {
+          t: 'error',
+          code: 'not-found',
+          text: 'Não encontramos essa mesa. Confira o código.',
+        });
+      if (room.full)
+        return deliver(socket, { t: 'error', code: 'full', text: 'Essa mesa já está completa.' });
     } else room = this.open();
 
     const seat: Seat = {
-      room, id: randomBytes(6).toString('hex'), token: randomBytes(18).toString('base64url'), socket,
+      room,
+      id: randomBytes(6).toString('hex'),
+      token: randomBytes(18).toString('base64url'),
+      socket,
       // Sem código, o lugar ganha um: ao menos nesta mesa as palavras não se repetem.
-      person: typeof msg.person === 'string' && PERSON.test(msg.person) ? msg.person : randomBytes(16).toString('hex'),
+      person:
+        typeof msg.person === 'string' && PERSON.test(msg.person)
+          ? msg.person
+          : randomBytes(16).toString('hex'),
     };
     this.seats.set(seat.id, seat);
     this.bySocket.set(socket, seat);
@@ -112,12 +127,16 @@ export class RoomsService {
     seat.room.remove(seat.id);
     const { room } = seat;
     if (room.players.size === 0)
-      setTimeout(() => room.players.size === 0 && this.rooms.delete(room.code), EMPTY_ROOM_TTL).unref();
+      setTimeout(
+        () => room.players.size === 0 && this.rooms.delete(room.code),
+        EMPTY_ROOM_TTL,
+      ).unref();
   }
 
   private open(): Room {
     let code: string;
-    do code = Array.from({ length: 4 }, () => CODE_LETTERS[randomInt(CODE_LETTERS.length)]).join('');
+    do
+      code = Array.from({ length: 4 }, () => CODE_LETTERS[randomInt(CODE_LETTERS.length)]).join('');
     while (this.rooms.has(code));
     const room: Room = new Room(code, {
       send: (id, msg) => {
@@ -130,7 +149,8 @@ export class RoomsService {
       onOpened: (word) => void this.words.opened(word),
       onRated: (id, word, themes, rating) => {
         const seat = this.seats.get(id);
-        if (seat && admit(this.voters, room, seat.person)) void this.words.rate(seat.person, word, themes, rating);
+        if (seat && admit(this.voters, room, seat.person))
+          void this.words.rate(seat.person, word, themes, rating);
       },
     });
     this.rooms.set(code, room);
@@ -139,25 +159,45 @@ export class RoomsService {
 
   /** A página só conta como vista para quem a recebeu. Quem está sem conexão, ou com ela no fim, a vê se voltar. */
   private dealt(room: Room, used: Used[]) {
-    for (const seat of this.seats.values()) if (seat.room === room && !reachable(seat.socket)) seat.missed = true;
-    void this.words.touch(used, this.people(room, (s) => reachable(s.socket)));
+    for (const seat of this.seats.values())
+      if (seat.room === room && !reachable(seat.socket)) seat.missed = true;
+    void this.words.touch(
+      used,
+      this.people(room, (s) => reachable(s.socket)),
+    );
   }
 
   /** Os códigos de quem tem lugar na mesa. Duas abas do mesmo navegador são um código só. */
   private people(room: Room, which = (_: Seat) => true): string[] {
-    return [...new Set([...this.seats.values()].filter((s) => s.room === room && which(s)).map((s) => s.person))];
+    return [
+      ...new Set(
+        [...this.seats.values()].filter((s) => s.room === room && which(s)).map((s) => s.person),
+      ),
+    ];
   }
 
   private welcome(seat: Seat) {
-    deliver(seat.socket!, { t: 'welcome', you: seat.id, token: seat.token, room: seat.room.view(), ice: iceServers() });
+    deliver(seat.socket!, {
+      t: 'welcome',
+      you: seat.id,
+      token: seat.token,
+      room: seat.room.view(),
+      ice: iceServers(),
+    });
   }
 }
 
 /** STUN público por padrão. Um TURN próprio cobre redes que bloqueiam conexão direta. */
 function iceServers(): RTCIceServer[] {
-  const { STUN_URL = 'stun:stun.l.google.com:19302', TURN_URL, TURN_USERNAME, TURN_CREDENTIAL } = process.env;
+  const {
+    STUN_URL = 'stun:stun.l.google.com:19302',
+    TURN_URL,
+    TURN_USERNAME,
+    TURN_CREDENTIAL,
+  } = process.env;
   const list: RTCIceServer[] = STUN_URL ? [{ urls: STUN_URL }] : [];
-  if (TURN_URL) list.push({ urls: TURN_URL.split(','), username: TURN_USERNAME, credential: TURN_CREDENTIAL });
+  if (TURN_URL)
+    list.push({ urls: TURN_URL.split(','), username: TURN_USERNAME, credential: TURN_CREDENTIAL });
   return list;
 }
 

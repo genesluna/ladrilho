@@ -15,11 +15,15 @@ export interface Source extends Entry {
 
 const here = dirname(fileURLToPath(import.meta.url));
 // `src/words/` em desenvolvimento, `dist/` depois de compilado.
-const DIR = process.env.WORDS_DIR ?? [resolve(here, '../../words'), resolve(here, '../words')].find((d) => existsSync(d))!;
+const DIR =
+  process.env.WORDS_DIR ??
+  [resolve(here, '../../words'), resolve(here, '../words')].find((d) => existsSync(d))!;
 
 /** Uma `Resposta|Dica|nível`, ou nulo se a linha não tem essa forma. Sem nível, é médio. */
 export function parse(text: string): Omit<Entry, 'theme'> | null {
-  const [answer, clue, level = String(LEVEL_DEFAULT), ...rest] = text.split('|').map((part) => part.trim());
+  const [answer, clue, level = String(LEVEL_DEFAULT), ...rest] = text
+    .split('|')
+    .map((part) => part.trim());
   if (!answer || !clue || !/^[123]$/.test(level) || rest.length) return null;
   return { answer, grid: plain(answer), clue, level: +level as Level };
 }
@@ -39,9 +43,13 @@ export function entries(theme: string, text: string): Source[] {
 
 /** Lê `words/<tema>.txt` de todos os temas. */
 export function readWords(): Record<string, Source[]> {
-  const files = readdirSync(DIR).filter((f) => f.endsWith('.txt')).sort();
-  return Object.fromEntries(files.map((file) => {
-    const theme = basename(file, '.txt');
-    return [theme, entries(theme, readFileSync(join(DIR, file), 'utf8'))];
-  }));
+  const files = readdirSync(DIR)
+    .filter((f) => f.endsWith('.txt'))
+    .sort();
+  return Object.fromEntries(
+    files.map((file) => {
+      const theme = basename(file, '.txt');
+      return [theme, entries(theme, readFileSync(join(DIR, file), 'utf8'))];
+    }),
+  );
 }

@@ -21,22 +21,34 @@ beforeEach(() => {
   touched = [];
   votes = [];
   rooms = new RoomsService({
-    deal: async (_themes: unknown, _level: unknown, people: string[]) => (dealt.push(people), { main: [], filler: all }),
+    deal: async (_themes: unknown, _level: unknown, people: string[]) => (
+      dealt.push(people),
+      { main: [], filler: all }
+    ),
     touch: async (used: Used[], people: string[]) => void touched.push({ used, people }),
     opened: async () => {},
-    rate: async (person: string, _word: Used, _themes: unknown, rating: string) => void votes.push({ person, rating }),
+    rate: async (person: string, _word: Used, _themes: unknown, rating: string) =>
+      void votes.push({ person, rating }),
   } as unknown as WordsService);
 });
 
 function dial(readyState = 1) {
   const got: ServerMsg[] = [];
-  const socket = { OPEN: 1, readyState, send: (text: string) => got.push(JSON.parse(text) as ServerMsg), close: () => {} } as unknown as WebSocket;
+  const socket = {
+    OPEN: 1,
+    readyState,
+    send: (text: string) => got.push(JSON.parse(text) as ServerMsg),
+    close: () => {},
+  } as unknown as WebSocket;
   return { got, socket };
 }
 
 function sit(name: string, person?: unknown, code?: string, token?: string) {
   const { got, socket } = dial();
-  rooms.join(socket, { t: 'join', name, color: 0, avatar: 0, code, person, token } as Extract<ClientMsg, { t: 'join' }>);
+  rooms.join(socket, { t: 'join', name, color: 0, avatar: 0, code, person, token } as Extract<
+    ClientMsg,
+    { t: 'join' }
+  >);
   const welcome = got.find((m) => m.t === 'welcome')!;
   return { got, socket, code: welcome.room.code, token: welcome.token };
 }
@@ -75,7 +87,8 @@ it('quem entra no meio passa a ter visto o que já está na mesa', async () => {
 it('entrar e sair em laço com códigos novos não enche o histórico, e quem já entrou continua contando', async () => {
   const ana = sit('Ana', ANA);
   await start(ana.socket);
-  const visit = (person: string) => rooms.handle(sit('Visita', person, ana.code).socket, { t: 'leave' });
+  const visit = (person: string) =>
+    rooms.handle(sit('Visita', person, ana.code).socket, { t: 'leave' });
   visit(BIA);
   for (let k = 0; k < 200; k++) visit(String(k).padStart(32, '0'));
   expect(new Set(touched.flatMap((t) => t.people)).size).toBeLessThan(60);
@@ -119,7 +132,14 @@ it('quem entra ou volta com a conexão já se fechando não ganha lugar nem hist
   await start(ana.socket);
   const ask = (more: object) => {
     const { got, socket } = dial(2);
-    rooms.join(socket, { t: 'join', name: 'Alguém', color: 0, avatar: 0, code: ana.code, ...more } as Extract<ClientMsg, { t: 'join' }>);
+    rooms.join(socket, {
+      t: 'join',
+      name: 'Alguém',
+      color: 0,
+      avatar: 0,
+      code: ana.code,
+      ...more,
+    } as Extract<ClientMsg, { t: 'join' }>);
     expect(got).toEqual([]);
   };
   ask({ person: 'c'.repeat(32) });
@@ -190,7 +210,8 @@ it('o voto na dica leva o código de quem votou, e trocá-lo em laço não enche
   await start(ana.socket);
   // Sozinha na mesa, o voto dela é a maioria.
   rooms.handle(ana.socket, { t: 'open', word: 0 });
-  const vote = (socket: WebSocket, rating: 'boa' | 'errada') => rooms.handle(socket, { t: 'rate', word: 0, rating });
+  const vote = (socket: WebSocket, rating: 'boa' | 'errada') =>
+    rooms.handle(socket, { t: 'rate', word: 0, rating });
   vote(ana.socket, 'errada');
   expect(votes).toEqual([{ person: ANA, rating: 'errada' }]);
   for (let k = 0; k < 200; k++) {

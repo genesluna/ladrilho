@@ -4,7 +4,8 @@ import { sound } from '../game/sound.ts';
 import { Close, Trophy } from './icons.tsx';
 import { Avatar, glazeVar } from './Players.tsx';
 
-const count = (n: number, one: string, many: string) => `${n.toLocaleString('pt-BR')} ${n === 1 ? one : many}`;
+const count = (n: number, one: string, many: string) =>
+  `${n.toLocaleString('pt-BR')} ${n === 1 ? one : many}`;
 const TOPICS = THEMES.filter((t) => t.id !== 'mistura');
 
 export function RankingButton({ label }: { label?: string }) {
@@ -12,9 +13,19 @@ export function RankingButton({ label }: { label?: string }) {
   return (
     <>
       {label ? (
-        <button type="button" className="btn quiet" onClick={() => setOpen(true)}><Trophy /> {label}</button>
+        <button type="button" className="btn quiet" onClick={() => setOpen(true)}>
+          <Trophy /> {label}
+        </button>
       ) : (
-        <button type="button" className="icon-btn" onClick={() => setOpen(true)} aria-label="Ranking histórico" title="Ranking histórico"><Trophy /></button>
+        <button
+          type="button"
+          className="icon-btn"
+          onClick={() => setOpen(true)}
+          aria-label="Ranking histórico"
+          title="Ranking histórico"
+        >
+          <Trophy />
+        </button>
       )}
       {open && <Ranking close={() => setOpen(false)} />}
     </>
@@ -70,7 +81,9 @@ function Ranking({ close }: { close: () => void }) {
     setFailed(false);
     const query = topic && `?tema=${topic}`;
     fetch(`/api/ranking${query}`, { signal: stop.signal })
-      .then((r) => (r.ok ? (r.json() as Promise<RankRow[]>) : Promise.reject(new Error(String(r.status)))))
+      .then((r) =>
+        r.ok ? (r.json() as Promise<RankRow[]>) : Promise.reject(new Error(String(r.status))),
+      )
       .then(setRows)
       .catch(() => !stop.signal.aborted && setFailed(true));
     return () => stop.abort();
@@ -81,13 +94,34 @@ function Ranking({ close }: { close: () => void }) {
     setTopic(id);
   };
   const chip = (id: string, name: string) => (
-    <button key={id} type="button" className="chip" aria-pressed={topic === id} onClick={() => pick(id)}>{name}</button>
+    <button
+      key={id}
+      type="button"
+      className="chip"
+      aria-pressed={topic === id}
+      onClick={() => pick(id)}
+    >
+      {name}
+    </button>
   );
   return (
-    <dialog ref={ref} className="dialog ranking" onClose={close} onClick={(e) => e.target === ref.current && ref.current.close()} aria-labelledby="ranking-title">
+    <dialog
+      ref={ref}
+      className="dialog ranking"
+      onClose={close}
+      onClick={(e) => e.target === ref.current && ref.current.close()}
+      aria-labelledby="ranking-title"
+    >
       <header className="panel-head">
         <h2 id="ranking-title">Ranking histórico</h2>
-        <button type="button" className="icon-btn" onClick={() => ref.current?.close()} aria-label="Fechar"><Close /></button>
+        <button
+          type="button"
+          className="icon-btn"
+          onClick={() => ref.current?.close()}
+          aria-label="Fechar"
+        >
+          <Close />
+        </button>
       </header>
       <div className="topics" role="group" aria-label="Tema das palavras">
         {chip('', 'Geral')}
@@ -96,7 +130,9 @@ function Ranking({ close }: { close: () => void }) {
       {failed ? (
         <div className="empty" role="alert">
           <p>Não deu para carregar o ranking.</p>
-          <button type="button" className="btn quiet" onClick={() => retry((n) => n + 1)}>Tentar de novo</button>
+          <button type="button" className="btn quiet" onClick={() => retry((n) => n + 1)}>
+            Tentar de novo
+          </button>
         </div>
       ) : (
         <HallOfFame rows={rows} topic={topic} />

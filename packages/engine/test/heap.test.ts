@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { ranked } from '../src/heap.ts';
 
 /** Notas embaralhadas sem acaso: o passo e o tamanho são primos entre si, e nenhuma se repete. */
-const shuffled = (n: number) => Array.from({ length: n }, (_, k) => ({ id: k, rank: ((k * 7919) % n) - n / 2 }));
+const shuffled = (n: number) =>
+  Array.from({ length: n }, (_, k) => ({ id: k, rank: ((k * 7919) % n) - n / 2 }));
 const sorted = <T extends { rank: number }>(list: T[]) => [...list].sort((a, b) => b.rank - a.rank);
 
 describe('fila das melhores candidatas', () => {

@@ -2,10 +2,7 @@
   "gitignore": true,
   "minLines": 10,
   "minTokens": 100,
-  "reporters": [
-    "console",
-    "json"
-  ],
+  "reporters": ["console", "json"],
   "absolute": true,
   "ignore": [
     "**/node_modules/**",
@@ -15,8 +12,5 @@
     "**/*.test.ts",
     "**/*.test.tsx"
   ],
-  "format": [
-    "typescript",
-    "tsx"
-  ]
+  "format": ["typescript", "tsx"]
 }

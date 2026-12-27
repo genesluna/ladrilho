@@ -24,7 +24,12 @@ export interface Wood {
 }
 
 /** Desenha uma textura contínua na placa de vídeo, uma única vez. Quem pede descarta quando não precisar mais. */
-function bake(gl: THREE.WebGLRenderer, size: number, uniforms: Record<string, THREE.IUniform>, fragmentShader: string): THREE.WebGLRenderTarget {
+function bake(
+  gl: THREE.WebGLRenderer,
+  size: number,
+  uniforms: Record<string, THREE.IUniform>,
+  fragmentShader: string,
+): THREE.WebGLRenderTarget {
   const target = new THREE.WebGLRenderTarget(size, size, {
     generateMipmaps: true,
     minFilter: THREE.LinearMipmapLinearFilter,
@@ -77,9 +82,14 @@ const WOOD = /* glsl */ `
       }`;
 
 export function bakeWood(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarget {
-  return bake(gl, w.size, { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) }, /* glsl */ `
+  return bake(
+    gl,
+    w.size,
+    { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) },
+    /* glsl */ `
       ${WOOD}
-      void main() { gl_FragColor = vec4(wood(vUv), 1.); }`);
+      void main() { gl_FragColor = vec4(wood(vUv), 1.); }`,
+  );
 }
 
 export interface Sand {
@@ -103,7 +113,11 @@ const DECOR = /* glsl */ `
 
 /** Areia seca: ondas do vento, grãos soltos, conchas e estrelas-do-mar. */
 export function bakeSand(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
-  return bake(gl, s.size, tones(s), /* glsl */ `
+  return bake(
+    gl,
+    s.size,
+    tones(s),
+    /* glsl */ `
       varying vec2 vUv; uniform vec3 dark, mid, light;
       ${NOISE}
       float dune(vec2 p) {
@@ -158,12 +172,17 @@ export function bakeSand(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTar
         fan(c, vec2(-8.2, 4.9), .5, .9, vec3(.88, .76, .62));
         fan(c, vec2(10.2, 5.8), .6, 2.2, vec3(.84, .54, .44));
         gl_FragColor = vec4(c, 1.);
-      }`);
+      }`,
+  );
 }
 
 /** Mesa de bar: madeira escura e gasta, marcas de copo, tampinhas e amendoim. */
 export function bakeBar(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarget {
-  return bake(gl, w.size, { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) }, /* glsl */ `
+  return bake(
+    gl,
+    w.size,
+    { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) },
+    /* glsl */ `
       ${WOOD}
       ${DECOR}
       void wet(inout vec3 c, vec2 at, float r, float turn) {
@@ -221,19 +240,29 @@ export function bakeBar(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarg
         nut(c, vec2(-8.4, 7.1), .3, 2.1);
         nut(c, vec2(7.7, -5.7), .3, 1.2);
         gl_FragColor = vec4(c, 1.);
-      }`);
+      }`,
+  );
 }
 
 /** Escrivaninha: mogno em tábuas largas e polidas, sem fresta. */
 export function bakeDesk(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarget {
-  return bake(gl, w.size, { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) }, /* glsl */ `
+  return bake(
+    gl,
+    w.size,
+    { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) },
+    /* glsl */ `
       ${WOOD}
-      void main() { gl_FragColor = vec4(wood(vUv * 2.), 1.); }`);
+      void main() { gl_FragColor = vec4(wood(vUv * 2.), 1.); }`,
+  );
 }
 
 /** Papel pardo de forrar mesa: fibras, vincos, fita crepe, respingos de tinta e riscos de compasso. */
 export function bakeKraft(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
-  return bake(gl, s.size, tones(s), /* glsl */ `
+  return bake(
+    gl,
+    s.size,
+    tones(s),
+    /* glsl */ `
       varying vec2 vUv; uniform vec3 dark, mid, light;
       ${NOISE}
       ${DECOR}
@@ -304,12 +333,17 @@ export function bakeKraft(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTa
         splat(c, vec2(-2.5, -1.15), .22, 8.1, vec3(.012, .045, .24));
         tape(c, vec2(.9, -2.9), vec2(.6, .16), -.35);
         gl_FragColor = vec4(c, 1.);
-      }`);
+      }`,
+  );
 }
 
 /** Couro: gomos miúdos e irregulares, gastos nos altos. */
 export function bakeLeather(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
-  return bake(gl, s.size, tones(s), /* glsl */ `
+  return bake(
+    gl,
+    s.size,
+    tones(s),
+    /* glsl */ `
       varying vec2 vUv; uniform vec3 dark, mid, light;
       ${NOISE}
       void main() {
@@ -325,24 +359,34 @@ export function bakeLeather(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRender
         float worn = smoothstep(.45, .75, pfbm(vUv * 7., vec2(7.)));
         vec3 c = mix(mix(dark, mid, .45), mid, bump * (.75 + .25 * pfbm(vUv * 20., vec2(20.))));
         gl_FragColor = vec4(mix(c, light, worn * bump * .4), 1.);
-      }`);
+      }`,
+  );
 }
 
 /** Aço escovado: riscos finos e longos, todos no mesmo sentido. */
 export function bakeSteel(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
-  return bake(gl, s.size, tones(s), /* glsl */ `
+  return bake(
+    gl,
+    s.size,
+    tones(s),
+    /* glsl */ `
       varying vec2 vUv; uniform vec3 dark, mid, light;
       ${NOISE}
       void main() {
         float hair = pnoise(vec2(vUv.x * 9., vUv.y * 900.), vec2(9., 900.)) * .6 + pnoise(vec2(vUv.x * 30., vUv.y * 420.), vec2(30., 420.)) * .4;
         vec3 c = mix(dark, light, smoothstep(.15, .85, hair));
         gl_FragColor = vec4(mix(c, mid, .45), 1.);
-      }`);
+      }`,
+  );
 }
 
 /** Tablado pintado de preto, gasto onde se pisa. */
 export function bakeStage(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTarget {
-  return bake(gl, w.size, { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) }, /* glsl */ `
+  return bake(
+    gl,
+    w.size,
+    { planks: { value: w.planks }, seam: { value: w.seam }, ...tones(w) },
+    /* glsl */ `
       ${WOOD}
       void main() {
         vec3 c = wood(vUv);
@@ -350,12 +394,17 @@ export function bakeStage(gl: THREE.WebGLRenderer, w: Wood): THREE.WebGLRenderTa
         float paint = pfbm(vec2(vUv.x * 5., vUv.y * 30.), vec2(5., 30.));
         c = mix(c, dark * .8, smoothstep(.40, .62, paint) * .6);
         gl_FragColor = vec4(c, 1.);
-      }`);
+      }`,
+  );
 }
 
 /** Bancada inteiriça, gasta pelo uso, com tiras de pH e pingos de reagente. */
 export function bakeBench(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
-  return bake(gl, s.size, tones(s), /* glsl */ `
+  return bake(
+    gl,
+    s.size,
+    tones(s),
+    /* glsl */ `
       varying vec2 vUv; uniform vec3 dark, mid, light;
       ${NOISE}
       ${DECOR}
@@ -406,12 +455,17 @@ export function bakeBench(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTa
         drop(c, vec2(-4.6, -1.6), .15, vec3(.14, .46, .03));
         drop(c, vec2(3.9, .2), .22, vec3(.02, .16, .55));
         gl_FragColor = vec4(c, 1.);
-      }`);
+      }`,
+  );
 }
 
 /** Fórmica lisa, só com o salpicado miúdo. */
 export function bakeFormica(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRenderTarget {
-  return bake(gl, s.size, tones(s), /* glsl */ `
+  return bake(
+    gl,
+    s.size,
+    tones(s),
+    /* glsl */ `
       varying vec2 vUv; uniform vec3 dark, mid, light;
       ${NOISE}
       void main() {
@@ -419,14 +473,19 @@ export function bakeFormica(gl: THREE.WebGLRenderer, s: Sand): THREE.WebGLRender
         c = mix(c, dark, smoothstep(.70, .95, pnoise(vUv * 520., vec2(520.))) * .22);
         c = mix(c, light, smoothstep(.70, .95, pnoise(vUv * 470. + 9., vec2(470.))) * .22);
         gl_FragColor = vec4(c, 1.);
-      }`);
+      }`,
+  );
 }
 
 const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2));
 quad.frustumCulled = false;
 const flat = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 
-export function draw(gl: THREE.WebGLRenderer, mat: THREE.Material, target: THREE.WebGLRenderTarget) {
+export function draw(
+  gl: THREE.WebGLRenderer,
+  mat: THREE.Material,
+  target: THREE.WebGLRenderTarget,
+) {
   const before = gl.getRenderTarget();
   quad.material = mat;
   gl.setRenderTarget(target);
@@ -452,7 +511,9 @@ export function glyphAtlas(gl: THREE.WebGLRenderer): THREE.Texture {
     c.font = font;
     const m = c.measureText(text);
     const x = ((i % ATLAS) + 0.5) * cell;
-    const y = (Math.floor(i / ATLAS) + 0.5) * cell + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
+    const y =
+      (Math.floor(i / ATLAS) + 0.5) * cell +
+      (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
     // Sem o recorte, a serifa de uma letra larga aparece na peça da vizinha.
     c.save();
     c.beginPath();
@@ -461,8 +522,10 @@ export function glyphAtlas(gl: THREE.WebGLRenderer): THREE.Texture {
     c.fillText(text, x, y);
     c.restore();
   };
-  for (let i = 0; i < 26; i++) put(i, String.fromCharCode(65 + i), `${cell * 0.92}px "Young Serif", serif`);
-  for (let i = 0; i < 26; i++) put(HAND + i, String.fromCharCode(65 + i), `${cell * 1.02}px "Patrick Hand", cursive`);
+  for (let i = 0; i < 26; i++)
+    put(i, String.fromCharCode(65 + i), `${cell * 0.92}px "Young Serif", serif`);
+  for (let i = 0; i < 26; i++)
+    put(HAND + i, String.fromCharCode(65 + i), `${cell * 1.02}px "Patrick Hand", cursive`);
   const tex = new THREE.CanvasTexture(canvas);
   tex.flipY = false;
   tex.colorSpace = THREE.NoColorSpace;
@@ -478,7 +541,10 @@ export interface ClueText {
 
 const COLS = 8;
 /** Escreve as dicas nas peças: um azulejo por casa, com uma ou duas dicas e suas setas. */
-export function clueAtlas(gl: THREE.WebGLRenderer, clues: ClueText[]): { tex: THREE.Texture; cols: number; rows: number } {
+export function clueAtlas(
+  gl: THREE.WebGLRenderer,
+  clues: ClueText[],
+): { tex: THREE.Texture; cols: number; rows: number } {
   // O desenho é todo medido em 256; o quadro é maior para a letra seguir nítida no zoom máximo.
   const cell = 384;
   const rows = Math.max(1, Math.ceil(clues.length / COLS));
@@ -541,7 +607,14 @@ function arrow(c: CanvasRenderingContext2D, x: number, y: number, bent: boolean,
 }
 
 /** Maior corpo de letra em que o texto cabe na caixa; em último caso, reticências. */
-function write(c: CanvasRenderingContext2D, text: string, x: number, y: number, w: number, h: number) {
+function write(
+  c: CanvasRenderingContext2D,
+  text: string,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+) {
   let size = 52;
   let lines: string[] = [];
   for (; size >= 23; size -= 1.5) {
@@ -622,7 +695,13 @@ export function leafMask(): THREE.Texture {
 type Point = [x: number, y: number];
 
 /** Um par de folíolos, um de cada lado da nervura. */
-function leaflets(c: CanvasRenderingContext2D, [x, y]: Point, a: number, u: number, rnd: () => number) {
+function leaflets(
+  c: CanvasRenderingContext2D,
+  [x, y]: Point,
+  a: number,
+  u: number,
+  rnd: () => number,
+) {
   const len = 27 * Math.sin(Math.PI * Math.min(1, 0.18 + u * 0.8)) + 4;
   c.lineWidth = 4;
   for (const side of [-1, 1]) {
@@ -684,7 +763,14 @@ export function lampMask(): THREE.Texture {
   canvas.width = canvas.height = s;
   const c = canvas.getContext('2d')!;
   const glow = c.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
-  for (const [at, v] of [[0, 255], [0.42, 250], [0.6, 190], [0.8, 95], [1, 40]]) glow.addColorStop(at, `rgb(${v},${v},${v})`);
+  for (const [at, v] of [
+    [0, 255],
+    [0.42, 250],
+    [0.6, 190],
+    [0.8, 95],
+    [1, 40],
+  ])
+    glow.addColorStop(at, `rgb(${v},${v},${v})`);
   c.fillStyle = glow;
   c.fillRect(0, 0, s, s);
   const tex = new THREE.CanvasTexture(canvas);

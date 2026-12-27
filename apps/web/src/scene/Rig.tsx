@@ -87,7 +87,14 @@ export function Rig({ glaze }: { glaze: number }) {
     camera.aspect = aspect;
     camera.near = 1;
     camera.far = 200;
-    camera.setViewOffset(size.width, size.height, size.width / 2 - n.sx, size.height / 2 - n.sy, size.width, size.height);
+    camera.setViewOffset(
+      size.width,
+      size.height,
+      size.width / 2 - n.sx,
+      size.height / 2 - n.sy,
+      size.width,
+      size.height,
+    );
   });
 
   const mine = useRef(glaze);
@@ -113,18 +120,26 @@ function frame(
   target.set(n.cx, 0, n.cz);
   let dist = 24;
   const pts = [
-    [n.cx - n.hw, 0, n.cz + n.hh], [n.cx + n.hw, 0, n.cz + n.hh],
-    [n.cx - n.hw, BOARD_H, n.cz - n.hh], [n.cx + n.hw, BOARD_H, n.cz - n.hh],
+    [n.cx - n.hw, 0, n.cz + n.hh],
+    [n.cx + n.hw, 0, n.cz + n.hh],
+    [n.cx - n.hw, BOARD_H, n.cz - n.hh],
+    [n.cx + n.hw, BOARD_H, n.cz - n.hh],
     [n.cx, n.top * 0.5, n.cz - n.hh - n.top],
   ];
   for (let it = 0; it < 9; it++) {
-    let x0 = 9, x1 = -9, y0 = 9, y1 = -9;
+    let x0 = 9,
+      x1 = -9,
+      y0 = 9,
+      y1 = -9;
     for (const [px, py, pz] of pts) {
       v.set(px, py, pz).sub(target);
       const depth = dist - (v.y * dir[1] + v.z * dir[2]);
       const x = v.x / (depth * TAN * aspect);
       const y = (v.y * dir[2] - v.z * dir[1]) / (depth * TAN);
-      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+      x0 = Math.min(x0, x);
+      x1 = Math.max(x1, x);
+      y0 = Math.min(y0, y);
+      y1 = Math.max(y1, y);
     }
     target.x += ((x0 + x1) / 2) * dist * TAN * aspect;
     target.z -= (((y0 + y1) / 2) * dist * TAN) / Math.sin(e);
@@ -165,7 +180,13 @@ function gestures(dom: HTMLElement, camera: THREE.Camera, color: () => number) {
 
   const world = (e: PointerEvent) => {
     const r = dom.getBoundingClientRect();
-    ray.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, 1 - ((e.clientY - r.top) / r.height) * 2), camera);
+    ray.setFromCamera(
+      new THREE.Vector2(
+        ((e.clientX - r.left) / r.width) * 2 - 1,
+        1 - ((e.clientY - r.top) / r.height) * 2,
+      ),
+      camera,
+    );
     plane.constant = -deck.h;
     return ray.ray.intersectPlane(plane, hit);
   };
@@ -175,7 +196,8 @@ function gestures(dom: HTMLElement, camera: THREE.Camera, color: () => number) {
   document.getElementById('labels')?.append(card);
   const peek = (e: PointerEvent) => {
     const { game, phase } = get();
-    const over = e.pointerType === 'mouse' && e.target === dom && game && phase === 'playing' && world(e);
+    const over =
+      e.pointerType === 'mouse' && e.target === dom && game && phase === 'playing' && world(e);
     const found = over ? pick(over.x, over.z) : null;
     const id = found?.clue ?? null;
     dom.style.cursor = found ? 'pointer' : '';
@@ -203,7 +225,8 @@ function gestures(dom: HTMLElement, camera: THREE.Camera, color: () => number) {
     (document.activeElement as HTMLElement | null)?.blur?.();
   };
   const move = (e: PointerEvent) => {
-    if (e.pointerType === 'mouse') view.pointer = { x: (e.clientX / innerWidth) * 2 - 1, y: (e.clientY / innerHeight) * 2 - 1 };
+    if (e.pointerType === 'mouse')
+      view.pointer = { x: (e.clientX / innerWidth) * 2 - 1, y: (e.clientY / innerHeight) * 2 - 1 };
     const p = active.get(e.pointerId);
     if (!p) return peek(e);
     const dx = e.clientX - p.x;
@@ -257,16 +280,19 @@ function floaters(camera: THREE.Camera) {
 
     const mid = cellSpot(fx.cells[Math.floor(fx.cells.length / 2)]);
     if (!mid) return;
-    setTimeout(() => {
-      v.set(mid.x, BOARD_H + 0.9, mid.z).project(camera);
-      const el = document.createElement('div');
-      el.className = 'floater';
-      el.textContent = `+${fx.points}`;
-      el.style.setProperty('--glaze', `var(--glaze-${fx.color})`);
-      el.style.left = `${((v.x + 1) / 2) * innerWidth}px`;
-      el.style.top = `${((1 - v.y) / 2) * innerHeight}px`;
-      el.onanimationend = () => el.remove();
-      document.getElementById('labels')?.append(el);
-    }, 260 + fx.cells.length * 40);
+    setTimeout(
+      () => {
+        v.set(mid.x, BOARD_H + 0.9, mid.z).project(camera);
+        const el = document.createElement('div');
+        el.className = 'floater';
+        el.textContent = `+${fx.points}`;
+        el.style.setProperty('--glaze', `var(--glaze-${fx.color})`);
+        el.style.left = `${((v.x + 1) / 2) * innerWidth}px`;
+        el.style.top = `${((1 - v.y) / 2) * innerHeight}px`;
+        el.onanimationend = () => el.remove();
+        document.getElementById('labels')?.append(el);
+      },
+      260 + fx.cells.length * 40,
+    );
   });
 }

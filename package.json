@@ -13,6 +13,8 @@
     "build": "pnpm --filter @ladrilho/web build && pnpm --filter @ladrilho/server build",
     "start": "node apps/server/dist/main.js",
     "check": "pnpm -r check",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "test": "pnpm -r test",
     "test:qg": "node --test \".github/quality-gate/*.test.mjs\"",
     "coverage": "pnpm -r coverage",
@@ -24,6 +26,7 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
-    "@commitlint/config-conventional": "^21.3.0"
+    "@commitlint/config-conventional": "^21.3.0",
+    "prettier": "3.10.3"
   }
 }

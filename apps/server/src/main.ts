@@ -27,7 +27,9 @@ class RankingController {
   @Get()
   @Header('Cache-Control', 'no-store')
   ranking(@Query('tema') theme?: string) {
-    return this.words.ranking(THEMES.some((t) => t.id === theme && t.id !== 'mistura') ? theme : undefined);
+    return this.words.ranking(
+      THEMES.some((t) => t.id === theme && t.id !== 'mistura') ? theme : undefined,
+    );
   }
 }
 
@@ -42,17 +44,28 @@ class InvitationController {
   }
 }
 
-@Module({ controllers: [HealthController, RankingController, InvitationController], providers: [{ provide: DB, useFactory: connect }, WordsService, RoomsService, GameGateway] })
+@Module({
+  controllers: [HealthController, RankingController, InvitationController],
+  providers: [{ provide: DB, useFactory: connect }, WordsService, RoomsService, GameGateway],
+})
 class AppModule {}
 
-const app = await NestFactory.create<NestExpressApplication>(AppModule, { logger: ['error', 'warn', 'log'] });
+const app = await NestFactory.create<NestExpressApplication>(AppModule, {
+  logger: ['error', 'warn', 'log'],
+});
 const ws = new WsAdapter(app);
 ws.setMessageParser(parseMessage as Parameters<WsAdapter['setMessageParser']>[0]);
 app.useWebSocketAdapter(ws);
 
 // Em produção, o mesmo processo entrega o front compilado.
-const web = process.env.WEB_DIST ?? resolve(dirname(fileURLToPath(import.meta.url)), '../../web/dist');
-if (existsSync(web)) app.useStaticAssets(web, { setHeaders: (res, path) => /[\\/]assets[\\/]/.test(path) && res.setHeader('Cache-Control', 'public, max-age=31536000, immutable') });
+const web =
+  process.env.WEB_DIST ?? resolve(dirname(fileURLToPath(import.meta.url)), '../../web/dist');
+if (existsSync(web))
+  app.useStaticAssets(web, {
+    setHeaders: (res, path) =>
+      /[\\/]assets[\\/]/.test(path) &&
+      res.setHeader('Cache-Control', 'public, max-age=31536000, immutable'),
+  });
 app.enableShutdownHooks();
 
 const port = Number(process.env.PORT ?? 3001);

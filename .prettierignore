@@ -1,0 +1,7 @@
+# Texto corrido: a quebra das linhas e as tabelas são feitas à mão.
+*.md
+
+# Escritos por ferramentas.
+pnpm-lock.yaml
+package-lock.json
+.release-please-manifest.json

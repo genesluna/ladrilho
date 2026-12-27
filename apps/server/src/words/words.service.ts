@@ -1,6 +1,14 @@
 import { Inject, Injectable, Logger, type OnModuleInit } from '@nestjs/common';
 import type { Deal } from '@ladrilho/engine';
-import { CRAFT_THEMES, LEVEL_DEFAULT, plain, type Level, type RankRow, type Rating, type ThemeId } from '@ladrilho/shared';
+import {
+  CRAFT_THEMES,
+  LEVEL_DEFAULT,
+  plain,
+  type Level,
+  type RankRow,
+  type Rating,
+  type ThemeId,
+} from '@ladrilho/shared';
 import { DB, type Db } from '../db/db.ts';
 import type { MatchRecord, Used } from '../game/room.ts';
 import { readWords, type Entry } from './files.ts';
@@ -30,7 +38,8 @@ const ON_THEME = 6;
 
 /** Dias desde que alguém da mesa viu a palavra ou a dica, ou nulo se ninguém viu. */
 type Row = Entry & { word_age: number | null; clue_age: number | null };
-const fatigue = (age: number | null) => (age === null ? 0 : TIRED * Math.max(0, 1 - age / REST_DAYS));
+const fatigue = (age: number | null) =>
+  age === null ? 0 : TIRED * Math.max(0, 1 - age / REST_DAYS);
 /**
  * Quanto perde a dica que a mesa já viu, mesmo depois do descanso. Sem isso, a inédita empatava com a vista, e na Mistura
  * seis em cada dez palavras que voltavam traziam a mesma dica. Com o desempate, vai a 3,5: em 4, a inédita de outro tema
@@ -69,7 +78,12 @@ export class WordsService implements OnModuleInit {
   /** Alinha o banco com os arquivos, sem tocar no que foi editado à mão no Postgres. */
   async seed(files: Record<string, Entry[]>): Promise<number> {
     for (const [theme, list] of Object.entries(files)) {
-      const cols = [list.map((e) => e.grid), list.map((e) => e.clue), list.map((e) => e.answer), list.map((e) => e.level)];
+      const cols = [
+        list.map((e) => e.grid),
+        list.map((e) => e.clue),
+        list.map((e) => e.answer),
+        list.map((e) => e.level),
+      ];
       const byHand = `(select grid from words where theme = $1 and origin = 'manual')`;
       await this.db.query(
         `insert into words (theme, grid, clue, answer, level, origin)
@@ -85,7 +99,9 @@ export class WordsService implements OnModuleInit {
         [theme, cols[0], cols[1]],
       );
     }
-    const { rows } = await this.db.query<{ n: number }>('select count(*)::int as n from words where active');
+    const { rows } = await this.db.query<{ n: number }>(
+      'select count(*)::int as n from words where active',
+    );
     return rows[0].n;
   }
 
@@ -101,7 +117,11 @@ export class WordsService implements OnModuleInit {
    * `last_used_at` e `clue_used_at` são de antes de existir `seen_clues`, quando o descanso
    * era do servidor inteiro. Ninguém mais os grava, e eles valem para todos até vencer.
    */
-  async deal(themes: ThemeId[], level: Level = LEVEL_DEFAULT, people: string[] = []): Promise<Deal> {
+  async deal(
+    themes: ThemeId[],
+    level: Level = LEVEL_DEFAULT,
+    people: string[] = [],
+  ): Promise<Deal> {
     const { rows } = await this.db.query<Row>(
       `with clues as (select grid, clue, max(seen_at) as at from seen_clues where person = any($1) group by grid, clue),
             grids as (select grid, max(at) as at from clues group by grid),
@@ -125,14 +145,25 @@ export class WordsService implements OnModuleInit {
       if (score > (best.get(row.grid)?.score ?? -Infinity)) best.set(row.grid, { row, score });
     }
     // O dia não distingue quem saiu há uma rodada de quem saiu há dez; a fila de saída, sim.
-    const since = new Map([...best.values()].filter((b) => b.row.word_age !== null).sort((a, b) => a.row.word_age! - b.row.word_age!).map((b, k) => [b.row.grid, k]));
+    const since = new Map(
+      [...best.values()]
+        .filter((b) => b.row.word_age !== null)
+        .sort((a, b) => a.row.word_age! - b.row.word_age!)
+        .map((b, k) => [b.row.grid, k]),
+    );
     const chosen = [...best.values()]
-      .map(({ row: { word_age, clue_age: _, ...e } }) => ({ ...e, fit: FIT[level][e.level]! - (fatigue(word_age) * HALF) / (HALF + (since.get(e.grid) ?? 0)) }))
+      .map(({ row: { word_age, clue_age: _, ...e } }) => ({
+        ...e,
+        fit: FIT[level][e.level]! - (fatigue(word_age) * HALF) / (HALF + (since.get(e.grid) ?? 0)),
+      }))
       .sort((a, b) => b.fit - a.fit);
     if (!mix) return { main: chosen.filter(asked), filler: chosen.filter((e) => !asked(e)) };
     const craft = (e: Entry) => CRAFT_THEMES.includes(e.theme);
     const work = chosen.filter(craft);
-    const main = new Set([...work, ...chosen.filter((e) => !craft(e) && e.theme !== 'curtas').slice(0, work.length * 2)]);
+    const main = new Set([
+      ...work,
+      ...chosen.filter((e) => !craft(e) && e.theme !== 'curtas').slice(0, work.length * 2),
+    ]);
     return { main: [...main], filler: chosen.filter((e) => !main.has(e)) };
   }
 
@@ -188,8 +219,14 @@ export class WordsService implements OnModuleInit {
   async record(m: MatchRecord) {
     // Vitória só conta contra alguém; empate no topo vale para os dois.
     const top = Math.max(...m.players.map((p) => p.score));
-    const people = m.players.map((p) => ({ ...p, who: identity(p.name), won: m.players.length > 1 && top > 0 && p.score === top }));
-    const topics = people.flatMap((p) => Object.entries(p.topics).map(([theme, t]) => ({ who: p.who, theme, ...t })));
+    const people = m.players.map((p) => ({
+      ...p,
+      who: identity(p.name),
+      won: m.players.length > 1 && top > 0 && p.score === top,
+    }));
+    const topics = people.flatMap((p) =>
+      Object.entries(p.topics).map(([theme, t]) => ({ who: p.who, theme, ...t })),
+    );
     const col = <T, K extends keyof T>(list: T[], key: K) => list.map((x) => x[key]);
     await this.quietly(
       this.db.query(
@@ -199,9 +236,24 @@ export class WordsService implements OnModuleInit {
          insert into match_players (match_id, who, name, color, avatar, score, words, assists, misses, won)
          select m.id, p.* from m, unnest($5::text[], $6::text[], $7::int[], $8::int[], $9::int[], $10::int[], $11::int[], $12::int[], $13::boolean[]) as p`,
         [
-          m.room, m.themes.join('+'), m.pages.join('+'), Math.round(m.elapsed),
-          col(people, 'who'), col(people, 'name'), col(people, 'color'), col(people, 'avatar'), col(people, 'score'), col(people, 'words'), col(people, 'assists'), col(people, 'misses'), col(people, 'won'),
-          col(topics, 'who'), col(topics, 'theme'), col(topics, 'points'), col(topics, 'words'), col(topics, 'misses'),
+          m.room,
+          m.themes.join('+'),
+          m.pages.join('+'),
+          Math.round(m.elapsed),
+          col(people, 'who'),
+          col(people, 'name'),
+          col(people, 'color'),
+          col(people, 'avatar'),
+          col(people, 'score'),
+          col(people, 'words'),
+          col(people, 'assists'),
+          col(people, 'misses'),
+          col(people, 'won'),
+          col(topics, 'who'),
+          col(topics, 'theme'),
+          col(topics, 'points'),
+          col(topics, 'words'),
+          col(topics, 'misses'),
           m.level,
         ],
       ),

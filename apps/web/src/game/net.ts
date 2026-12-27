@@ -3,7 +3,9 @@ import { person } from './person.ts';
 import { dropSeat, keepSeat, seatHere, type Seat } from './seat.ts';
 import { apply, get, set, stopReveal } from './store.ts';
 
-const url = import.meta.env.VITE_WS_URL ?? `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`;
+const url =
+  import.meta.env.VITE_WS_URL ??
+  `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`;
 
 let socket: WebSocket | null = null;
 let retry = 0;
@@ -45,7 +47,20 @@ export function leave() {
   old?.close();
   onReset();
   stopReveal();
-  set({ conn: 'idle', me: '', code: '', players: [], chat: [], game: null, sel: null, phase: 'lobby', unread: 0, error: null, vote: null, reveal: null });
+  set({
+    conn: 'idle',
+    me: '',
+    code: '',
+    players: [],
+    chat: [],
+    game: null,
+    sel: null,
+    phase: 'lobby',
+    unread: 0,
+    error: null,
+    vote: null,
+    reveal: null,
+  });
 }
 
 /** Tenta de novo, cada vez com mais calma. */
@@ -85,11 +100,22 @@ function open(code?: string, token?: string) {
     socket = null;
     const seat = seatHere();
     if (e.code === 4001) stopReveal();
-    if (e.code === 4001) return set({ conn: 'idle', code: '', me: '', game: null, reveal: null, error: 'Esta mesa foi aberta em outra janela.' });
+    if (e.code === 4001)
+      return set({
+        conn: 'idle',
+        code: '',
+        me: '',
+        game: null,
+        reveal: null,
+        error: 'Esta mesa foi aberta em outra janela.',
+      });
     if (!get().code || !seat) {
       // Servidor reiniciando ou rede oscilando: insiste um pouco antes de reclamar.
       if (retry < 4) return reopen(code, token);
-      return set({ conn: 'idle', error: 'O servidor não respondeu. Confira sua conexão e tente de novo.' });
+      return set({
+        conn: 'idle',
+        error: 'O servidor não respondeu. Confira sua conexão e tente de novo.',
+      });
     }
     set({ conn: 'lost' });
     reopen(seat.code, seat.token);
