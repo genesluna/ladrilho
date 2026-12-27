@@ -7024,3 +7024,187 @@ Caça|Avião que não leva passageiro|1
 Caça|Aos ovos, na manhã de Páscoa|1
 Oca|Assim é a cabeça de vento|1
 Auto|De infração, estraga o humor do motorista|1
+Paz|Pede-se na passagem de ano, de roupa branca|1
+Luz|Vem na conta e some no temporal|1
+Fio|Dental, depois do almoço|1
+Céu|Cenário da pipa e da lua|1
+Lua|De mel, depois do casamento|1
+LED|Fita colorida atrás da TV do gamer|1
+Chá|De bebê, de cadeira ou de sumiço|1
+Elo|Banda de Mr. Blue Sky (sigla)|3
+Mão|Lava a outra, no ditado|1
+Tela|Trinca na primeira queda|1
+Cena|Quem a faz quer chamar atenção|1
+Hulk|Esmaga e rasga a camisa, nunca a calça|1
+Thor|Dá nome à quinta-feira inglesa|2
+Papa|Sai na fumaça branca|1
+Anjo|De guarda, protege quem dorme|1
+Lata|De sardinha, cheia como o metrô|1
+Fita|Métrica, na bolsa da costureira|1
+Roda|Capoeira precisa de uma|1
+Fase|No videogame, vem antes do chefão|1
+Dora|Aventureira que pergunta e espera a resposta|1
+Musa|Garota de Ipanema, para Tom e Vinicius|1
+Ceia|Peru, rabanada e parente|1
+Foto|Três por quatro, feia em qualquer documento|1
+Zoom|Pinça dos dedos na tela|1
+Lago|Ness tem um com monstro|1
+Iago|Vilão de Shakespeare com nome de vizinho|3
+Maga|Morgana ou Medeia|2
+Odin|Cavalgava Sleipnir, de oito patas|3
+Elis|Mãe de Maria Rita|1
+Seca|Esvazia o açude|1
+Raul|"Toca (?)!", grita alguém no bar|1
+Beto|Dupla de Ênio na Vila Sésamo|1
+Noel|Desce pela chaminé|1
+Real|Tem centavos e beija-flor na nota antiga|1
+Hino|Do time, sai na ponta da língua|1
+Saci|Esconde a chave e trança a crina|1
+Ogum|São Jorge, no sincretismo carioca|2
+Tupi|Deu "pipoca" e "abacaxi" ao português|2
+Pajé|Cura com erva e maracá|1
+Trem|Bala, no Japão|1
+Mina|Terrestre, explode se pisada|1
+Gato|Cai em pé|1
+Bico|Cala-se com ele fechado|1
+Xuxa|"Beijinho, beijinho, tchau, tchau"|1
+Pipa|Cerol nela é proibido|1
+Zebu|Gado indiano que enche o pasto de Uberaba|2
+Tatu|Anda de armadura e cava buraco|1
+Gari|Varre a rua antes de você acordar|1
+Papo|De anjo, doce de gema|2
+Rifa|O prêmio é uma cesta de chocolate|1
+Rabo|Balança quando o dono chega|1
+Chão|O bebê engatinha nele|1
+Tapa|Mata o mosquito, com sorte|1
+Siri|Vizinho do caranguejo, boca fechada|1
+Veia|A enfermeira procura antes da picada|1
+Pele|Pede hidratante no inverno|1
+Soro|No hospital, pinga devagar|1
+Dose|De reforço, na carteirinha|1
+Ópio|Vício de poeta romântico inglês|3
+Siso|Costuma sair com anestesia|1
+Suor|Escorre na academia|1
+Olho|Pisca, fecha e arde com cebola|1
+Liga|Segura a meia da noiva|2
+Titã|Paulo Miklos já foi um|2
+Peso|Some na dieta e volta no Natal|1
+Zero|Nota de quem colou e foi pego|1
+Nove|Vidas do gato, para os ingleses|2
+Área|De serviço, onde seca a roupa|1
+Eixo|Rio-São Paulo, na cultura e na ponte aérea|2
+Beta|Peixe brigão de aquário|1
+Alfa|Romeo na garagem|2
+Caos|Trânsito em dia de chuva|1
+Mofo|Pinta de preto a parede do banheiro|1
+Sono|O bocejo o denuncia|1
+Lupa|Aumenta a letra da bula|1
+Alça|Sutiã e mochila têm|1
+Vila|Do Chaves, tem barril|1
+Neve|Vira boneco com nariz de cenoura|1
+Sofá|Esconde o controle entre as almofadas|1
+Leão|Signo de juba|1
+Star|Ringo sem um R|2
+Fama|Autógrafo, flash e fofoca|1
+Bota|Cano alto do caubói|1
+Boia|Braçadeira de quem não sabe nadar|1
+Luva|O cirurgião troca a cada operação|1
+Bola|Furada, acaba com a pelada|1
+Ilha|Caras tem uma, Lost também|1
+Dama|De honra, leva as alianças|1
+Feio|Mentir é, diz a mãe|1
+Poço|Elevador sobe e desce dentro de um|1
+Selo|Lambia-se antes de colar no envelope|1
+Orca|Preta e branca do SeaWorld|1
+Borg|Björn de faixa na testa|3
+Chef|Julga pratos no reality|1
+Yoda|Orelhudo da Força|1
+Rémy|Cozinha puxando o cabelo do Linguini|2
+Gema|Vira ovos moles e quindim|1
+Kiwi|Peludo por fora, verde por dentro|1
+Pato|Donald, por espécie|1
+Peru|Terra do ceviche|1
+Atum|Recheio do sanduíche natural|1
+Copa|Tem álbum de figurinha|1
+Bife|Acebolado, com arroz e feijão|1
+Angu|Mineiro serve com quiabo|2
+Mole|Gelatina é, prova fácil também|1
+Gelo|Seco, faz fumaça no show|1
+Cabo|De guerra, puxa-se em dois times|1
+Taça|Brinda no Ano-Novo|1
+Boca|Aberta, no dentista|1
+Gula|Faz repetir a sobremesa três vezes|1
+Menu|QR code em cima da mesa|1
+Duna|Buggy sobe e desce em Natal|1
+Elfo|Ajudante de orelha pontuda do Papai Noel|1
+Eros|Ramazzotti de "Più Bella Cosa"|2
+Hugo|Chávez, ou o Boss do perfume|2
+Jazz|Tem sax, improviso e porão|1
+Push|(?) up, sutiã com enchimento|2
+Seda|Pijama de rico|1
+Xale|Cobre a cantora de fado|2
+Alma|Sai do corpo no filme Ghost|1
+Erro|A borracha apaga|1
+Foca|Bate palmas no aquário|1
+Rito|De passagem, como a formatura|2
+Bebê|Troca de fralda dez vezes por dia|1
+Belo|Cantor de "Perfume"|2
+Bote|Inflável, desce a corredeira|1
+Dica|Conselho de quem já viajou para lá|1
+Euro|Vale mais que o real|1
+Fato|Terno, em Portugal|2
+Fumo|De corda, no armazém do interior|2
+Judô|Tatame, quimono e queda|1
+Juro|Palavra de quem garante, ou custo do atraso|1
+Lama|Porco gosta de rolar nela|1
+Lixa|Arredonda a unha|1
+Logo|Maçã mordida, para a Apple|1
+Lote|Terra à venda na praia, sem luz|1
+Luto|Fita preta na camisa do time|1
+Mago|Tira coelho da cartola, o Paulo é outro|2
+Meta|Dona do Instagram|1
+Moça|Leite condensado de latinha|1
+Muda|Troca de pele da cobra|2
+Neto|Ídolo do Corinthians que virou apresentador|1
+Nojo|Cara feia para a barata|1
+Ovni|Luz estranha sobre Varginha (sigla)|1
+Povo|Vota e paga imposto|1
+Ramo|Buquê, no domingo antes da Páscoa|2
+Solo|Voo do piloto sem copiloto|2
+Tosa|Banho e (?), no salão do cachorro|1
+Vaga|Flanelinha guarda uma|1
+Vime|Cadeira de varanda da avó|2
+Voto|Secreto e obrigatório|1
+Caio|Castro das novelas|2
+Enzo|Faz par com Valentina no berçário|1
+Inês|Brasil das redes, "graças a Deus!"|3
+Cuba|Pia do banheiro, ou país de Fidel|1
+Togo|País de Adebayor|3
+Ruga|Botox a persegue|1
+Vibe|Boa ou ruim, sente-se na festa|1
+Veto|Presidente risca a lei com ele|1
+Bafo|Mau hálito, na lata|1
+ABNT|Tem norma até para citar a norma (sigla)|2
+Bach|Brandenburgo ganhou concertos dele|2
+Drop|Lançamento de tênis limitado|2
+Pneu|Fura longe do borracheiro|1
+Raia|Drogaria que se fundiu com a Drogasil|1
+Alva|Edison, no meio do nome|3
+Aqui|"X" do mapa: você está (?)|1
+Dita|Von Teese do burlesco|3
+Dona|(?) Benta, avó do Sítio|1
+Maço|Couve e salsinha vêm em um|1
+Maná|Banda mexicana de "Labios Compartidos"|3
+Ódio|Hater destila|1
+Onde|"(?) está Wally?"|1
+Pior|Sempre pode ficar, diz Murphy|1
+Pomo|De adão, sobe e desce na garganta|1
+Purê|Acompanha o cachorro-quente paulistano|1
+Rodo|Amigo do pano de chão|1
+Roer|Rato faz com o queijo e o fio|1
+Três|Pedidos ao gênio da lâmpada|1
+Tudo|(?) bem? Pergunta que não espera resposta|1
+Vivo|Rival da Tim e da Claro|1
+Veda|Fecha, como a fita na torneira|2
+Gare|Parisiense chama assim a do Norte|3
+Lana|Clark Kent namorou esta Lang|2
