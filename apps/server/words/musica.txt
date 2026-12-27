@@ -1351,3 +1351,8 @@ Fusa|Oito cabem num tempo só|3
 Gould|Duas vezes as Variações Goldberg|3
 Dueto|Karaokê de casal|1
 Elise|Toca no caminhão de gás|1
+Polaca|Dança que Chopin levou ao piano|3
+Cancã|Offenbach o pôs no inferno de Orfeu|3
+Araçá|Azul, no disco mais estranho de Caetano|3
+Camarim|Tem espelho com lâmpadas e toalha branca|1
+Camille|Saint-Saëns do Carnaval dos Animais|3

@@ -1032,7 +1032,7 @@ Colar|Ctrl+V, ou enfeite de pescoço|1
 Colar|Programar, segundo o Stack Overflow|2
 Editar|Corrigir o comentário depois de cinco curtidas|1
 Salvar|Ctrl+S, por superstição|1
-Apagar|O código mais seguro nasce deste verbo|2
+Apagar|O commit só de linhas vermelhas faz isso|2
 Mundo|Olá, (?): o primeiro programa de todos|1
 Tomada|Disputada no evento por quem tem notebook|1
 Email|Carta que chega em segundos|1
@@ -1349,3 +1349,10 @@ Teclar|Conversar, no bate-papo dos anos 90|1
 Moto|Tron deixa um rastro de luz com a dele|3
 Pressa|Mãe da gambiarra|1
 Herege|Quem indenta com três espaços|3
+Reset|Furinho que só o clipe alcança|1
+Reagir|Mandar um joinha em vez de resposta|1
+Cat|Abre o arquivo e não mia|2
+Case|Upper ou lower, na letra|3
+Serão|Hora extra com pizza por conta da firma|1
+Post|Curtido, comentado e apagado|1
+Carta|De apresentação, hoje escrita por robô|2

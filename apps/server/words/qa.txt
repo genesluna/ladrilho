@@ -367,7 +367,7 @@ Grama|Masculino na balança, feminina no jardim|1
 Medir|Primeiro passo para melhorar|2
 Medida|Provisória no governo, exata na costura|1
 Métrica|Quando vira meta, deixa de prestar|2
-Meta|Ao virar alvo, estraga a medida|2
+Meta|Quando a medida vira uma, deixa de medir|2
 Goodhart|Medida que vira meta perde valor, notou ele|3
 Exato|Sem casas a mais nem a menos|1
 Preciso|Acerta sempre o mesmo ponto, mesmo errado|2
@@ -830,7 +830,7 @@ Abortar|Interromper a missão antes da ignição|1
 Lançar|Pôr no ar o foguete ou a versão|1
 
 # Reforço
-Aceso|LED que diz "está ligado", e só isso|2
+Aceso|Assim o LED diz que está ligado, e só isso|2
 Apagão|Teste do gerador que a cidade não pediu|1
 Baixa|Prioridade de quem mora no fim da fila|1
 Balela|"Só mudei um comentário", por exemplo|2
@@ -1154,3 +1154,10 @@ Dupla|Quatro olhos diante do mesmo código|2
 Bolha|No meio do nível, diz que está reto|2
 Tomate|Aperta-se na feira, para desgosto do feirante|1
 Pipoca|Os piruás são o que falhou|2
+Caso|Isolado, até chegar o segundo chamado|2
+Caça|Ao bug, abre temporada antes do release|2
+Sem|(?) evidência, o bug vira boato|2
+Meta|Cobertura de 80% é uma|2
+Sino|Avisa que acabou a prova|1
+Raro|Elogio de dev ao QA é assim|2
+Chá|De cadeira, toma quem espera o deploy|2

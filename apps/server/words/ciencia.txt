@@ -1088,3 +1088,4 @@ Asma|Peito que apita na mudança de tempo|1
 Ebola|Exige médico vestido de astronauta|2
 Jung|Rompeu com Freud e sonhou o resto|2
 Códon|UAG manda parar a proteína|3
+Solar|Painel, sistema ou protetor|1

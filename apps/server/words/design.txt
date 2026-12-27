@@ -960,7 +960,7 @@ Seco|Estado da tinta que já se pode tocar|1
 Liso|Papel sem pauta|1
 Fino|Traço de nanquim 0.1|1
 Largo|Contrário de estreito e de condensado|1
-Raro|O que sobrevive a duas revisões do cliente|2
+Raro|Assim é o cliente que aprova de primeira|2
 Novo|O que toda embalagem promete ser|1
 Leve|Peso 300 da fonte|2
 Eterno|O que todo logotipo quer parecer|2
@@ -1139,3 +1139,18 @@ Chapéu|Panamá que nasceu no Equador|2
 Pijama|Uniforme de quem trabalha em casa|1
 Tatuagem|Desenho que não aceita desfazer|1
 Cabelo|Cortou, pintou, ninguém reparou|1
+Casaco|Sai do armário em junho|1
+Carta|De baralho, não tem lado de cima|2
+Casa|Cada botão tem a sua|1
+Ocre|Amarelo que veio do barro|2
+Área|De serviço, onde o varal mora|1
+Par|De jarras, de meias ou de brincos|1
+Alto|Assim é o salto que volta da festa na mão|1
+Oca|Palha e madeira, sem arquiteto formado|2
+Cama|Box, beliche ou king|1
+Rei|Peça mais alta do xadrez de Staunton|3
+Aço|Escovado, guarda toda digital|2
+Dor|Nas costas, culpa da cadeira bonita|1
+Aba|Do boné, faz sombra no rosto|1
+Loop|O GIF não sai dele|2
+Cru|Tom do linho sem tinta|2

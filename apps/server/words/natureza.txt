@@ -1061,3 +1061,5 @@ Turfa|Dá gosto de fumaça ao uísque|3
 Urubu|Plana em círculo sobre má notícia|1
 Coala|Abraça a árvore e não solta|1
 Cedro|Gilgamesh derrubou uma floresta dele|3
+Carajás|Floresta sobre a maior mina de ferro|3
+Canoro|Como o canário e o sabiá|2
