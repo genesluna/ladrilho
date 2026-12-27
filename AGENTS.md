@@ -47,7 +47,7 @@ parecer exigir quebrar uma delas, pare e pergunte.
 | Caminho | Papel |
 | --- | --- |
 | `packages/shared/src/index.ts` | Contrato entre cliente e servidor: mensagens, constantes, geometria da grade |
-| `packages/engine/src/index.ts` | Gerador das grades. Não conhece servidor, tela nem banco |
+| `packages/engine/src/` | Gerador das grades: `lexicon.ts` dá nota às palavras, `search.ts` busca a grade. Não conhece servidor, tela nem banco |
 | `apps/server/src/game/room.ts` | Todas as regras de uma mesa |
 | `apps/server/src/game/rooms.service.ts` | Quem está em qual mesa, reconexão, servidores de voz |
 | `apps/server/src/game/game.gateway.ts` | WebSocket em `/ws`: limite de mensagens e leitura do protocolo |
