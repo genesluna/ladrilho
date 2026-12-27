@@ -3,7 +3,7 @@ import { Inject, Injectable } from '@nestjs/common';
 import { MAX_PLAYERS, type ClientMsg, type Invitation, type ServerMsg } from '@ladrilho/shared';
 import type { WebSocket } from 'ws';
 import { WordsService } from '../words/words.service.ts';
-import { Room } from './room.ts';
+import { Room, type Used } from './room.ts';
 
 /** Tempo para voltar depois de perder a conexão sem perder o lugar nem os pontos. */
 const GRACE = { lobby: 25_000, playing: 5 * 60_000, finished: 60_000 };
@@ -20,6 +20,8 @@ interface Seat {
   /** Código do navegador, para saber o que a pessoa já viu. Não vai para os outros nem para o log. */
   person: string;
   socket: WebSocket | null;
+  /** Uma página abriu enquanto a pessoa estava sem conexão. */
+  missed?: boolean;
   timer?: NodeJS.Timeout;
 }
 
@@ -99,6 +101,9 @@ export class RoomsService {
     this.bySocket.set(socket, seat);
     seat.room.setOnline(seat.id, true);
     this.welcome(seat);
+    if (!seat.missed) return;
+    seat.missed = false;
+    void this.words.touch(seat.room.shown, [seat.person]);
   }
 
   private vacate(seat: Seat) {
@@ -120,16 +125,22 @@ export class RoomsService {
         if (socket) deliver(socket, msg);
       },
       deal: (themes, level) => this.words.deal(themes, level, this.people(room)),
-      onDealt: (used) => void this.words.touch(used, this.people(room)),
+      onDealt: (used) => this.dealt(room, used),
       onFinished: (match) => void this.words.record(match),
     });
     this.rooms.set(code, room);
     return room;
   }
 
+  /** A página só conta como vista para quem a recebeu. Quem está sem conexão a vê ao voltar, se voltar. */
+  private dealt(room: Room, used: Used[]) {
+    for (const seat of this.seats.values()) if (seat.room === room && !seat.socket) seat.missed = true;
+    void this.words.touch(used, this.people(room, (s) => !!s.socket));
+  }
+
   /** Os códigos de quem tem lugar na mesa. Duas abas do mesmo navegador são um código só. */
-  private people(room: Room): string[] {
-    return [...new Set([...this.seats.values()].filter((s) => s.room === room).map((s) => s.person))];
+  private people(room: Room, which = (_: Seat) => true): string[] {
+    return [...new Set([...this.seats.values()].filter((s) => s.room === room && which(s)).map((s) => s.person))];
   }
 
   private welcome(seat: Seat) {

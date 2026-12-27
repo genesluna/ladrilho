@@ -24,12 +24,12 @@ beforeEach(() => {
   } as unknown as WordsService);
 });
 
-function sit(name: string, person?: unknown, code?: string) {
+function sit(name: string, person?: unknown, code?: string, token?: string) {
   const got: ServerMsg[] = [];
   const socket = { OPEN: 1, readyState: 1, send: (text: string) => got.push(JSON.parse(text) as ServerMsg), close: () => {} } as unknown as WebSocket;
-  rooms.join(socket, { t: 'join', name, color: 0, avatar: 0, code, person } as Extract<ClientMsg, { t: 'join' }>);
+  rooms.join(socket, { t: 'join', name, color: 0, avatar: 0, code, person, token } as Extract<ClientMsg, { t: 'join' }>);
   const welcome = got.find((m) => m.t === 'welcome')!;
-  return { got, socket, code: welcome.room.code };
+  return { got, socket, code: welcome.room.code, token: welcome.token };
 }
 
 async function start(socket: WebSocket) {
@@ -67,6 +67,20 @@ it('entrar e sair em laço com códigos novos não enche o histórico, e quem j�
   touched.length = 0;
   visit(BIA);
   expect(touched.map((t) => t.people)).toEqual([[BIA]]);
+});
+
+it('a página que abre enquanto a pessoa está sem conexão só conta como vista quando ela volta', async () => {
+  const ana = sit('Ana', ANA);
+  const bia = sit('Bia', BIA, ana.code);
+  rooms.drop(bia.socket);
+  await start(ana.socket);
+  expect(dealt).toEqual([[ANA, BIA]]);
+  expect(touched.map((t) => t.people)).toEqual([[ANA]]);
+  const back = sit('Bia', BIA, ana.code, bia.token);
+  expect(touched[1]).toEqual({ used: touched[0].used, people: [BIA] });
+  rooms.drop(back.socket);
+  sit('Bia', BIA, ana.code, bia.token);
+  expect(touched).toHaveLength(2);
 });
 
 it('quem saiu da mesa não pesa no próximo sorteio', async () => {
