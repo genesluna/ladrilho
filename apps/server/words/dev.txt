@@ -1169,3 +1169,127 @@ Porteiro|Firewall de prédio|2
 Receita|Algoritmo que se come|1
 Aceitar|Clicar nos cookies para sair logo dali|1
 Hashtag|Jogo da velha que junta assuntos|1
+Café|Vem em cápsula, coado ou na veia do dev|1
+Chip|Vai no celular e, às vezes, no cachorro|1
+Robô|Aspira a casa e empaca no tapete|1
+Grid|Flex cuida da linha, ele da página inteira|3
+Beck|Autor que faz o teste vir antes do código|3
+Heap|Onde mora o objeto que o coletor recolhe|3
+Hash|Guarda-se no lugar da senha|3
+Void|Vazio que vem antes do main|3
+Pivô|Dente de mentira com pino de verdade|2
+Goto|Comando que leva direto ao espaguete|3
+Fork|Cópia de quem discordou do dono do projeto|3
+SMTP|Só manda, quem busca é o IMAP (sigla)|3
+DHCP|Sem ele, você digita o próprio IP (sigla)|3
+VLAN|Isola o wi-fi da visita (sigla)|3
+Host|Dono da chamada de vídeo, em inglês|2
+Wi-Fi|A visita pede a senha antes do copo d'água|1
+Nmap|Ferramenta de Trinity em Matrix Reloaded|3
+Like|Coração que se dá sem amar ninguém|1
+Hive|Projeto Apache de abelha com tromba|3
+Kill|(?) Bill, vingança de Uma Thurman|1
+Gzip|Encolhe a página antes de ela viajar|3
+Find|(?) My iPhone, para o celular sumido|2
+Worm|Morris soltou o primeiro famoso em 1988|3
+SSRF|Ataque que mira o 169.254.169.254 (sigla)|3
+LGPD|Prima brasileira da GDPR europeia (sigla)|2
+Pull|(?) request, convite para a revisão|3
+Href|Com cerquinha, leva a lugar nenhum|3
+Form|Recarrega a página se ninguém o impedir|3
+HDMI|Fica atrás da TV, onde a mão não vai (sigla)|1
+Doom|Espingarda contra demônios, em 1993|2
+Zork|Começa a oeste de uma casa branca|3
+Fone|Sem fio, perde-se um lado só|1
+Home|(?) office, trabalho de bermuda|1
+Play|Vira pausa depois de apertado|1
+Feed|Mostra o que o algoritmo quer|1
+Uber|Aposentou o braço esticado na calçada|1
+Ctrl|Dá início ao combo com Alt e Del|1
+Wiki|Palavra havaiana para rápido|2
+Ponto|Onde o ônibus talvez pare|1
+Fonte|Peça do PC que queima sem avisar|2
+Barra|De progresso, para em 99%|1
+Latex|Escreve fórmula bonita com barra invertida|3
+Hertz|A tela gamer tem 144|2
+Placa|Tem sete caracteres no para-choque|1
+Frame|O jogo bom tem sessenta por segundo|2
+Caixa|A preta conta como o avião caiu|1
+Julia|O J do Jupyter|3
+Pizza|Chega em caixa quadrada, sendo redonda|1
+Pixel|Celular do Google com nome de pontinho|2
+Aspas|Duplas ou simples, rendem briga no time|2
+Hover|Muda a cor do link antes do clique|3
+Login|Tela que diz "senha incorreta"|1
+Tecla|Gruda quando o café cai no notebook|1
+Macro|Automatiza a planilha do financeiro|2
+Mouse|Pede um tapetinho só dele|1
+Regex|Valida email e não se lê no dia seguinte|3
+Grafo|O mapa de amigos do Facebook, em teoria|3
+Kafka|Fila de eventos que não some depois de lida|3
+Swift|Aposentou o Objective-C|3
+Basic|Linguagem do Bill Gates adolescente|2
+Ocaml|Nela nasceu o primeiro compilador do Rust|3
+Deque|Piscina tem, estrutura de dados também|3
+Bloom|Orlando que foi Legolas|2
+Union|(?) Jack, bandeira britânica|2
+Never|Terra do Nunca de Peter Pan, sem o land|2
+Hanói|Cidade do pho e do trânsito de motos|2
+While|(?) true, laço sem saída|3
+Yield|Cede a vez no gerador do Python|3
+Raise|Aumento de salário, em inglês|2
+Super|Vem antes de Mario e de homem|1
+Const|Rival moderno do var|3
+Modem|Deixava o telefone ocupado|1
+Fibra|Óptica no poste, alimentar no pão|1
+Banda|Ensaia na garagem|1
+Perda|Total, para o carro que não tem conserto|1
+Patch|Conserto que sai na terça, na Microsoft|3
+Cross|Vem antes do fit, na academia|1
+Order|Pedido em inglês, da Amazon ao juiz|2
+Mongo|Banco da folha verde|3
+Mysql|O M de LAMP|3
+Shard|Arranha-céu pontudo de Londres|3
+Trava|Protege a porta e congela o computador|1
+Minix|Inspirou o Linux e mora dentro de chip Intel|3
+Touch|(?) screen, tela que obedece ao dedo|1
+Enter|Envia a mensagem antes da hora|1
+Stack|Vem depois de full no currículo|2
+Troia|Helena foi parar lá|1
+César|Morreu nos idos de março|2
+Fetch|Aposentou o XMLHttpRequest|3
+Blame|Aponta quem escreveu, e era você|3
+Amend|Com --no-edit, corrige calado|3
+Input|Tag do formulário que não se fecha|3
+Label|Etiqueta do GitHub: bug, urgente, talvez|3
+Blink|182, de "All the Small Things"|2
+Style|Gangnam (?), sucesso de Psy|1
+Props|Só descem, nunca sobem, no React|3
+Flask|Menor que o Django, de propósito|3
+Rails|DHH o tirou do Basecamp|3
+Ascii|Faz arte só com letras e símbolos|3
+Subir|O que o dólar gosta de fazer|1
+Vault|Abrigo subterrâneo de Fallout|3
+Queda|De cabelo, de luz ou de servidor|1
+Clock|Rock Around the (?), hino de 1954|2
+Wirth|Somou algoritmos e dados no título|3
+Guido|Van Rossum, holandês da indentação|3
+Eniac|Seis programadoras o faziam funcionar|3
+Atari|Enterrou fitas de ET no deserto|2
+Eliza|Respondia com outra pergunta, em 1966|3
+Quake|Trent Reznor fez o som dele em 1996|3
+Octal|Nela, 8 se escreve 10|3
+Solid|Snake, espião de Metal Gear|3
+Pleno|Cargo de quem já quebrou produção uma vez|2
+Fórum|Moderador tranca tópico nele|1
+Vídeo|Viraliza com gato ou com tombo|1
+Alexa|Caixinha que obedece e escuta tudo|1
+Livre|Assim está o táxi de luz acesa|1
+Troll|Mora debaixo da ponte, no conto|2
+Orkut|Tinha scrap, fã e "eu odeio acordar cedo"|1
+Nokia|Finlandês que caía e não quebrava|1
+Sonic|Coleciona anéis na corrida|1
+Chefe|Diz que a empresa é uma família|1
+Frete|Custa mais que a capinha comprada|1
+Shift|Com ele, o 2 vira arroba|1
+Print|Primeira linha de todo curso de Python|2
