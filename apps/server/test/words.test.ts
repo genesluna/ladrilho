@@ -24,9 +24,10 @@ describe('palavras no Postgres', () => {
   it('carga repetida não duplica e respeita edição manual', async () => {
     const total = Object.values(files).flat().length;
     expect(await words.seed(files)).toBe(total);
-    await db.query(`update words set clue = 'editada', origin = 'manual' where theme = 'dev' and grid = 'CACHE'`);
+    // Mais de cinco letras: só há uma dica no arquivo, e a edição não esbarra em outra.
+    await db.query(`update words set clue = 'editada', origin = 'manual' where theme = 'dev' and grid = 'DEPLOY'`);
     expect(await words.seed(files)).toBe(total);
-    const { rows } = await db.query(`select clue from words where theme = 'dev' and grid = 'CACHE'`);
+    const { rows } = await db.query(`select clue from words where theme = 'dev' and grid = 'DEPLOY'`);
     expect(rows[0].clue).toBe('editada');
   });
 
