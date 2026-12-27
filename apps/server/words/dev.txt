@@ -1356,3 +1356,103 @@ Case|Upper ou lower, na letra|3
 Serão|Hora extra com pizza por conta da firma|1
 Post|Curtido, comentado e apagado|1
 Carta|De apresentação, hoje escrita por robô|2
+Neve|Floco dela batizou um banco na nuvem|3
+Neve|Nos anos 2000, caía no site em dezembro|2
+Bot|Ganha no xadrez e não comemora|2
+Bot|Não entende a pergunta e manda o menu|2
+Git|Perdoa quase tudo, menos o --force|3
+Git|Máquina do tempo de quem programa|2
+Ano|(?) do Linux no desktop: sempre o próximo|2
+Ano|No rodapé, entrega o site abandonado|2
+Ex|Sugerido pelo algoritmo na pior hora|2
+Ex|Seu nome ainda é a senha do Wi-Fi|1
+Ego|Sai ferido da revisão de código|2
+Ego|Cresce com estrelas no GitHub|2
+IP|Entrega a cidade de quem comenta anônimo|2
+IP|Série policial o rastreia num clique (sigla)|2
+Água|Data center também tem sede dela|2
+Água|Esfria o PC do gamer por um caninho|2
+Pausa|A mãe pedia uma no jogo on-line|1
+Pausa|Barra de espaço, no vídeo|1
+Mesa|Some sob cabos, canecas e post-its|1
+Mesa|Área de trabalho, na vida real|2
+Mês|Na data americana, abre a fila|2
+Mês|Primeiro grátis, e depois a cobrança|1
+Sonho|Largar tudo e criar cabras, para o dev|2
+Sonho|Ovelha elétrica, para o androide|3
+Bip|Do nobreak, avisa que a luz foi embora|1
+Bip|Um só, ao ligar o PC, é bom sinal|2
+Irmão|O Grande vigia pela teletela|2
+Irmão|Mais velho, ficava com o controle 1|1
+CD|Vinha na revista com cem programas (sigla)|1
+CD|Virou porta-copo no escritório (sigla)|1
+Pó|Entope o cooler e faz o notebook ferver|1
+Pó|Soprava-se do cartucho, e o jogo pegava|1
+Nunca|Quando você vai ler os termos|1
+Nunca|Data em que o TODO será feito|2
+Vai|Agora (?): mensagem do décimo commit|1
+Vai|(?) que dá: método do deploy de sexta|1
+Não|No aviso de cookies, vem cinza e escondido|2
+Não|(?) desligue o PC, implora a atualização|1
+Fã|Ainda espera por Half-Life 3|2
+Fã|Legenda a série antes da emissora|2
+Au|Comentário do cachorro na reunião|1
+Au|Banha o contato da memória RAM (símbolo)|3
+Ninja|A vaga pede um e paga como mortal|2
+Ninja|Corta melancia na tela do celular|2
+Lag|Teletransporta o inimigo na sua frente|2
+Lag|Põe dois falando juntos, sem querer|2
+Mão|Levanta-se com um clique na reunião|1
+Mão|Vinha com sobra de pontas nas fotos de IA|2
+Peça|A comprida nunca vem no Tetris|1
+Peça|De Lego, encontra o pé do pai no escuro|1
+Pé|Tropeça no fio e derruba o servidor|1
+Pé|Liga o estabilizador sem ninguém se abaixar|1
+Ovo|Foto mais curtida do Instagram em 2019|2
+Ovo|Yoshi engole o inimigo e bota um|2
+Cão|Aibo, da Sony, era um sem pulgas|3
+Cão|Na internet, ninguém sabe que você é um|2
+Item|Some do carrinho na hora de pagar|1
+Item|Raro, cai do monstro uma vez em mil|2
+Motor|Unreal ou Unity, para quem faz jogo|2
+Motor|De busca, dispensa gasolina|1
+Paz|Silêncio no canal de incidentes|2
+Paz|Domingo sem alerta no celular|1
+PDF|Juntar dois exige site duvidoso (sigla)|2
+PDF|Currículo vai assim para não desmontar (sigla)|1
+HP|Dona da calculadora 12C do financeiro (sigla)|2
+HP|Enche na poção e some no chefão (sigla)|2
+Né|Testou, (?)? Cobra quem já sabe que não|1
+Né|Só uma linha, (?)? Palpite de quem não coda|1
+Vem|(?) de fábrica e não desinstala|1
+Vem|(?) aí: anúncio do recurso atrasado|1
+Luva|Já foi controle de Nintendo|3
+Luva|No frio, a tela não entende o toque dela|1
+Aula|Gravada, assiste-se em 2x|1
+Aula|On-line, tinha trinta câmeras desligadas|1
+Sala|De bate-papo, pedia nick e idade|1
+Sala|Fria e barulhenta, moradia dos servidores|2
+Go|Lee Sedol perdeu nele para a máquina|2
+Go|Nasceu no Google, à espera de uma compilação|3
+Nome|Do Wi-Fi, recado para o vizinho|1
+Nome|De usuário: todos os bons já têm dono|1
+Magia|Gasta a barra azul no RPG|2
+Magia|Framework, para quem não leu a documentação|2
+Rua|Pokémon Go levou o gamer para ela|1
+Rua|O carro do Google a fotografa inteira|1
+Dedo|Molhado, não desbloqueia o celular|1
+Dedo|Escorrega, e a curtida vai na foto antiga|1
+TV|Ficou smart e já pede atualização (sigla)|1
+TV|Fazia de monitor para o Atari e o MSX (sigla)|2
+Zip|Bomba de poucos KB que enche o HD|3
+Zip|Fecha o arquivo e a calça, em inglês|2
+Dono|Liga para o próprio celular, achado na rua|1
+Dono|Vira quem mexeu no código por último|1
+JS|Parente do Java só no nome (sigla)|2
+JS|Faz banana com b + a + +a + a (sigla)|3
+Área|(?) do cliente: onde some a segunda via|1
+Área|(?) de transferência: onde dorme o Ctrl+C|1
+Pi|Tem trilhões de casas e nenhum morador|2
+Pi|Se fosse três, a roda seria um hexágono|3
+Barba|Do guru de Unix, cresce junto com o uptime|2
+Barba|Por fazer, denuncia a semana de entrega|1
