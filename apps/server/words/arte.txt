@@ -1215,3 +1215,104 @@ Duomo|Milão tem um cheio de agulhas|2
 Ibsen|Pai de Hedda e do inimigo do povo|3
 Goku|Procura sete esferas|1
 Rapto|O (?) das sabinas é cena de Poussin|3
+Pau|De selfie, é vetado em muito museu|1
+Pau|De sebo, palco de quem escorrega em junho|2
+Cor|Rothko a deixava flutuar na tela|2
+Cor|Filme antigo ganha, e o purista chora|1
+Mão|Escher desenhou uma desenhando a outra|2
+Mão|Tem quatro dedos no Mickey|1
+Pão|(?) e circo: política cultural de Roma|1
+Pão|Dalí o pôs na cabeça de um busto|3
+Mãe|Louise Bourgeois fez da sua uma aranha|3
+Mãe|Bambi a perdeu, e a plateia nunca superou|1
+Mar|Hokusai pôs uma onda dele na frente do Fuji|2
+Mar|Vênus chega por ele, em pé na concha|2
+Rei|Só o bobo podia rir dele|1
+Rei|Velázquez o deixou no espelho do fundo|3
+Céu|Van Gogh o fez girar em redemoinhos|1
+Céu|Mary Poppins desce dele de guarda-chuva|1
+Bar|Manet pôs uma moça cansada atrás de um|2
+Bar|Homer Simpson tem banco cativo nele|1
+Ala|Das baianas, gira por obrigação|1
+Ala|Leva o nome do milionário que a doou|2
+Voz|O ventríloquo a joga no boneco|1
+Voz|Ariel a trocou por um par de pernas|1
+Asa|Cupido tem duas, e nenhuma pontaria|1
+Asa|Dumbo dispensa: tem orelha|1
+Mesa|Treze jantam do mesmo lado dela, em Leonardo|2
+Mesa|O mágico puxa a toalha, e a louça fica nela|1
+Flor|Georgia O'Keeffe a pintou gigante|3
+Flor|Esguicha água na lapela do palhaço|1
+Cone|Cézanne via tudo em cilindro, esfera e (?)|3
+Cone|Sutiã de Madonna, por Gaultier|2
+Bola|Foca de circo a equilibrava no nariz|1
+Bola|Picasso pôs uma menina de pé nela|3
+Bola|Kiko sonhava com a quadrada|1
+Lobo|Sopra, sopra, e perde para uma casa de tijolo|1
+Lobo|Vira gente quando amanhece, no filme de terror|2
+Bruxa|Em Oz, derrete com um balde d'água|1
+Bruxa|Elphaba, verde de nascença|3
+Corte|Tinha pintor oficial e bobo de plantão|2
+Corte|Do diretor, dura meia hora a mais|2
+Pedra|Medusa transformava visita nisso|1
+Pedra|Quem tirou a espada dela virou rei|1
+Carne|Lady Gaga foi vestida dela a um prêmio|2
+Carne|Bacon pintou um papa entre dois pedaços dela|3
+Autor|Desconhecido, na plaquinha do museu|1
+Autor|Grita da plateia que mudaram o texto dele|2
+Preto|Kapoor comprou o direito ao mais escuro|3
+Preto|Veste o contrarregra, para ninguém o ver|2
+Barba|Falsa, coça no ator|1
+Barba|Azul, no conto das esposas sumidas|2
+Perna|De pau, faz o artista ficar gigante|1
+Perna|Degas a pintou esticada na barra|2
+Tigre|Rousseau o escondeu numa tempestade na selva|3
+Tigre|Pula da boca de um peixe, em Dalí|3
+Vidro|Caco dele vira santo na janela da igreja|1
+Vidro|Murano o sopra há sete séculos|2
+Banco|No museu, a obra preferida de quem cansou|1
+Banco|O pianista o regula antes da primeira nota|2
+Nome|Duchamp assinou outro no mictório|3
+Nome|No cartaz, cresce com a fama do ator|1
+Medo|De palco, gela a mão do estreante|1
+Medo|Palhaço dá em muita gente grande|1
+Rua|Banksy expõe nela, sem convite|1
+Rua|Palco de quem passa o chapéu|1
+Saia|Marilyn a segurou sobre o respiro do metrô|1
+Saia|O escocês usa, mas não chama assim|1
+Trem|Magritte o fez sair da lareira|3
+Trem|Espantou a plateia dos Lumière, diz a lenda|2
+Peixe|Nemo, preso num aquário de dentista|1
+Peixe|Escher o fez virar ave aos poucos|3
+Cobra|Sai do cesto quando a flauta chama|1
+Cobra|Kaa hipnotiza Mogli com os olhos|2
+Boi|Miolo é quem dança dentro dele|3
+Boi|Da cara preta, nina o bebê na base do medo|1
+Moda|Zuzu Angel a usou contra a ditadura|2
+Moda|Andy ria dela, até Miranda explicar|3
+Pombo|Crítico de arte das estátuas|1
+Pombo|Dick Vigarista vive atrás de um|2
+Peso|O bailarino finge que não tem|1
+Peso|O halterofilista do circo traz um de isopor|2
+Prego|Sem ele, a obra-prima fica no chão|1
+Prego|O faquir dorme em cima dele e de mil iguais|2
+Luva|Gilda tirou uma, e Hollywood parou|2
+Luva|Michael Jackson usava uma só, com brilho|1
+Robô|Wall-E, faxineiro apaixonado|1
+Robô|Dança em que o braço trava no ar|1
+Teia|Decora de graça o castelo mal-assombrado|1
+Teia|Charlotte escreveu nela e salvou um porco|3
+Sono|Visita a plateia no terceiro ato|1
+Sono|A Bela Adormecida teve um de cem anos|1
+Verso|Da tela, guarda carimbos e segredos|3
+Verso|Cyrano o sopra, e outro leva o beijo|3
+Rosto|Francis Bacon o borrava no retrato|3
+Rosto|Magritte o escondeu atrás de uma maçã|2
+Rima|Dá música ao cordel e trabalho ao tradutor|2
+Rima|O MC a acha antes de a batida acabar|1
+Salto|Yves Klein deu um no vazio, em foto montada|3
+Salto|Sem ele, a drag perde quinze centímetros|2
+Bolo|De noiva, apelido maldoso de prédio enfeitado|3
+Bolo|Dele sai a dançarina, na festa do filme|2
+Mosca|O velho mestre pintava uma para enganar o olho|3
+Mosca|Cronenberg pôs Jeff Goldblum na pele de uma|3
