@@ -454,6 +454,7 @@ impl Room {
         }
     }
 
+    /// A mesa inteira, como estava na última chamada: os tempos contam até ali.
     pub fn view(&self) -> RoomView {
         RoomView {
             code: self.code.clone(),
