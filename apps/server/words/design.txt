@@ -1154,3 +1154,103 @@ Dor|Nas costas, culpa da cadeira bonita|1
 Aba|Do boné, faz sombra no rosto|1
 Loop|O GIF não sai dele|2
 Cru|Tom do linho sem tinta|2
+Pneu|O boneco da Michelin é feito disso|1
+Pneu|Pintado de cores, vira canteiro na praça|1
+Não|Traço diagonal sobre o cigarro|1
+Não|Indicador que balança de um lado para o outro|1
+Zebra|Nenhuma repete a estampa da vizinha|2
+Zebra|Preta de risca branca ou o contrário?|1
+Globo|Sacudido, faz nevar na lembrancinha|1
+Globo|Espelhado, picota a luz da discoteca|1
+Bebê|"(?) a bordo", pede a placa amarela|1
+Bebê|Anne Geddes o fotografava no repolho|3
+Sal|Luminária cor-de-rosa do Himalaia|1
+Sal|Na lupa, vira um monte de cubinhos|2
+Gelo|Cubo que a foto do drinque faz de acrílico|3
+Gelo|Branco encardido do apartamento alugado|2
+Ás|Coração sozinho na mão do jogador|1
+Ás|No de espadas, o naipe sai gigante|2
+Erro|Acidente feliz, para o pintor Bob Ross|3
+Erro|Frase vermelha embaixo do campo|1
+Rio|Falha branca que desce pelo texto justificado|3
+Rio|Cidade do logo olímpico de mãos dadas|2
+Bolo|Andares sem elevador e cobertura branca|1
+Bolo|Casalzinho de plástico mora no topo dele|1
+Gato|Acena sem parar no balcão do restaurante|1
+Gato|Sofá novo, para ele, é lixa de unha|1
+Dedo|Largo demais para o botão miúdo|2
+Dedo|Aparece borrado no canto da foto|1
+Fila|Zigue-zague de fitas no aeroporto|1
+Fila|Adesivos de pezinho no chão a desenham|1
+Uva|Fantasia de balões roxos|1
+Uva|Cacho de plástico na mesa da avó|1
+VW|"Pense pequeno", dizia o anúncio (sigla)|3
+VW|Uma letra sobre a outra no círculo (sigla)|2
+Eu|Modelo do autorretrato, para o pintor|2
+Eu|Usuário que o designer imagina sem querer|2
+Crocs|Feio, confortável e cheio de broches|2
+Crocs|Sapato furado de fábrica|1
+NY|Broadway entorta a grade das ruas dela (sigla)|2
+NY|Escada de ferro na fachada, nos filmes (sigla)|2
+Porco|Molinha atrás e focinho de tomada|1
+Porco|Cofrinho com fenda nas costas|1
+Som|Três risquinhos saindo do alto-falante|1
+Som|A montadora afina o da porta do carro|3
+Zero|Bolinha que o Excel come à esquerda|2
+Zero|Açúcar do refrigerante de rótulo preto|1
+XD|App da Adobe com nome de risada (sigla)|3
+XD|Carinha que ri de olhos apertados|2
+Ímã|Segura a faca na parede da cozinha|2
+Ímã|Fecha a caixa de luxo com um estalo|2
+Pele|O emoji oferece cinco tons dela|1
+Pele|Papel do tatuador|1
+Avião|De papel, aterrissa na mesa da professora|1
+Avião|Ícone que cala o celular|1
+Xis|Fecha a janela no canto da tela|1
+Xis|Vai na alternativa que parece certa|1
+Navio|Leva as caixas de metal que viram casa|2
+Navio|Quebra-se uma garrafa nele ao estrear|1
+Alça|Sacola de papel arrebenta por ela|1
+Alça|A transparente acha que ninguém vê|2
+Vivo|Ao (?): tarja vermelha da transmissão|1
+Vivo|Modelo (?): cobra para ficar parado|2
+UV|Verniz que brilha só no título (sigla)|3
+UV|Desbota o pôster da vitrine (sigla)|2
+Hoje|"Quando der", na língua do cliente|2
+Hoje|Dia pintado no calendário do celular|1
+Luz|Na geladeira, só acorda com a porta aberta|1
+Luz|O decorador esconde uma na sanca|2
+Mar|No mapa, azul-escuro é onde ele afunda|2
+Mar|Vista dele dobra o preço do aluguel|1
+Hora|No anúncio de relógio, é sempre dez e dez|1
+Hora|O cassino esconde de quem joga|2
+Oi|Escrito no capacho da porta|1
+Oi|Abre o balão do robô de atendimento|1
+Trono|Papai Noel atende em um, no shopping|1
+Trono|Encosto mais alto que a cabeça do dono|2
+Lua|Divide bandeiras com uma estrela|2
+Lua|Ícone do modo noturno|1
+Neve|Rolo macio do mordomo Alfredo|2
+Neve|Algodão no pinheiro de Natal finge ser|1
+Boi|Tapete da fazenda que já teve chifre|2
+Boi|Mapa de cortes na parede do açougue|1
+TNT|Pano barato do painel de aniversário (sigla)|2
+TNT|Tecido que jura não ser tecido (sigla)|2
+Prato|Já foi quadrado no restaurante moderninho|2
+Prato|De parede, nunca viu comida|1
+Paz|Pé de galinha no colar do hippie|2
+Paz|Dois dedos levantados na foto|1
+Batom|Carimbo na borda da taça|1
+Batom|Gira, sobe e pinta|1
+Pia|Cortininha embaixo dela esconde os baldes|2
+Pia|Dupla no banheiro, salva casamento|2
+Fita|Do Bonfim, leva três nós e três pedidos|1
+Fita|Vira cachinho na lâmina da tesoura|2
+Pepsi|"Só tem (?), pode ser?", diz o garçom|1
+Pepsi|Lata azul que venceu o teste às cegas|2
+Tampa|Tem furo na Bic para salvar quem engole|3
+Tampa|Lambida antes do iogurte|1
+Museu|Termina na lojinha|1
+Museu|Parede branca, banquinho e silêncio|1
+Café|Xícara com três fumacinhas na placa|1
+Café|Anel marrom em cima do projeto|1
