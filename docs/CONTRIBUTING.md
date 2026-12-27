@@ -59,7 +59,7 @@ mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/ser
 | --- | --- |
 | Palavras e dicas | `pnpm --filter @ladrilho/server words <tema>` não aponta problemas, nem `words:new` |
 | Níveis ou tabela `FIT` | `pnpm --filter @ladrilho/server levels dev qa` |
-| Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/server repeat dev 2 20 2` e `… 168` (horas entre rodadas) |
+| Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/server repeat dev+qa+gestao 2 20 2` e `… 168` (horas entre rodadas) |
 | Gerador | `pnpm --filter @ladrilho/engine bench dev 11 15` |
 
 ## Commits

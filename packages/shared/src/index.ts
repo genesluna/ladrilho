@@ -96,6 +96,14 @@ export function tidyThemes(ids: readonly unknown[]): ThemeId[] {
   return !out.length || out.includes('mistura') ? ['mistura'] : out;
 }
 
+/**
+ * Menos que isso não enche uma grade: com um tema, só um terço das palavras é dele, porque o banco do tema se gasta e as
+ * de fora fecham os cruzamentos; com três, é mais ou menos metade.
+ */
+export const THEMES_MIN = 3;
+/** Quantos temas faltam para a rodada poder começar. A Mistura vale sozinha. */
+export const themesMissing = (ids: readonly ThemeId[]): number => (ids.includes('mistura') ? 0 : Math.max(0, THEMES_MIN - ids.length));
+
 export function themeLabel(ids: readonly ThemeId[]): string {
   const names = ids.map((id) => THEMES.find((t) => t.id === id)?.name ?? id);
   return names.length > 2 ? `${names[0]} e mais ${names.length - 1}` : names.join(' e ');

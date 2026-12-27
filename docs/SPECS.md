@@ -17,7 +17,7 @@ Mudou uma regra ou um número? Atualize este arquivo no mesmo PR.
 
 | Opção | Valores | Padrão |
 | --- | --- | --- |
-| Temas | um ou mais de `THEMES`; a Mistura anula os outros | Mistura |
+| Temas | três ou mais de `THEMES` (`THEMES_MIN`), ou a Mistura, que anula os outros | Mistura |
 | Páginas | de 1 a 4, cada uma inteira ou dividida | uma inteira e uma dividida |
 | Dificuldade | Leve, Médio ou Difícil | Médio |
 | Cenário | um de `SCENERIES` ou automático | automático |
@@ -111,8 +111,11 @@ Um tema novo precisa do arquivo `<id>.txt` e de um item em `THEMES`, em `package
 
 ### Temas
 
-As palavras dos temas pedidos têm preferência, e as demais fecham os cruzamentos. A Mistura prefere um terço de palavras
-do ofício (Código, Qualidade, Design e Projetos).
+As palavras dos temas pedidos têm preferência, e as demais fecham os cruzamentos. A rodada só começa com a Mistura ou com
+três temas (`THEMES_MIN`): cada tema tem umas mil respostas, e as que cruzam bem acabam antes. Com um tema só, um terço da
+grade era dele; com três, umas dez de cada vinte palavras, e nas primeiras rodadas mais.
+
+A Mistura prefere um terço de palavras do ofício (Código, Qualidade, Design e Projetos).
 
 ### Dificuldade
 

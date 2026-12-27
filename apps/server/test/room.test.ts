@@ -1,4 +1,4 @@
-import { SCENERIES, type ServerMsg } from '@ladrilho/shared';
+import { SCENERIES, type ServerMsg, type ThemeId } from '@ladrilho/shared';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { Room, type MatchRecord } from '../src/game/room.ts';
 import { readWords } from '../src/words/files.ts';
@@ -23,7 +23,7 @@ beforeEach(() => {
   });
   room.add('ana', 'Ana', 0, 5);
   room.add('bia', 'Bia', 0, 5);
-  room.handle('ana', { t: 'options', themes: ['dev'], pages: ['dividida'], level: 2 });
+  room.handle('ana', { t: 'options', themes: ['dev', 'qa', 'gestao'], pages: ['dividida'], level: 2 });
 });
 
 const longest = () => room.solution().reduce((a, b) => (b.grid.length > a.grid.length ? b : a));
@@ -256,6 +256,28 @@ describe('sala', () => {
     room.add('caio', 'Caio');
     room.handle('caio', { t: 'set', cell: w.cells[0], ch: 'Z' });
     expect(got('ana', 'cell').at(-1)).toMatchObject({ cell: w.cells[0], ch: 'Z', by: 'caio' });
+  });
+
+  it('só começa com a Mistura ou com três temas', async () => {
+    const pick = (...themes: ThemeId[]) => room.handle('ana', { t: 'options', themes, pages: ['dividida'], level: 2 });
+    for (const few of [['dev'], ['dev', 'qa']] as ThemeId[][]) {
+      log = [];
+      pick(...few);
+      expect(room.themes).toEqual(few); // a escolha pela metade aparece para a mesa
+      room.handle('ana', { t: 'start' });
+      expect(got('ana', 'dealing')).toEqual([]);
+      expect(got('ana', 'error')).toMatchObject([{ code: 'deal' }]);
+      expect(got('bia', 'error')).toEqual([]);
+    }
+    for (const enough of [['mistura'], ['filosofia', 'dev', 'qa']] as ThemeId[][]) {
+      log = [];
+      const table = new Room('TEMA', { send: (to, msg) => log.push({ to, msg }), deal: async () => deal });
+      table.add('ana', 'Ana');
+      table.handle('ana', { t: 'options', themes: enough, pages: ['dividida'], level: 2 });
+      table.handle('ana', { t: 'start' });
+      expect(got('ana', 'dealing')).toHaveLength(1);
+      expect(got('ana', 'error')).toEqual([]);
+    }
   });
 
   it('o nível vai para o sorteio e para o histórico, e só vale um que exista', async () => {
