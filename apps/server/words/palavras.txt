@@ -33,7 +33,7 @@ Etimologia|Genealogia das palavras|1
 Eufemismo|"Reestruturação", no lugar de demissão|1
 Pleonasmo|"Subir para cima" é um|1
 Vicissitude|Revés que a vida alterna com a sorte|2
-Anacrônico|Fora do tempo, como relógio em Roma antiga|2
+Anacrônico|Fora do tempo, como gladiador de celular|2
 Taciturno|De poucas palavras e cara fechada|2
 Loquaz|Fala pelos cotovelos|2
 Ínterim|Meio-tempo que muitos pronunciam errado|2
@@ -178,7 +178,7 @@ Lide|Luta, ou começo da notícia|2
 Lívido|Pálido de susto|2
 Loa|Elogio em verso|2
 Logro|Trapaça bem-sucedida|2
-Lúdico|Aprende-se brincando|1
+Lúdico|Que ensina brincando|1
 Lúgubre|Clima de velório|2
 Luto|Preto no Ocidente, branco no Japão antigo|1
 Maçante|Chato de dar sono|1
@@ -253,7 +253,7 @@ Seara|Campo de trigo, ou área alheia|2
 Senda|Caminho estreito|2
 Sestro|Cacoete, ou lado esquerdo|3
 Sevo|Cruel, desumano|3
-Sina|Destino já traçado|1
+Sina|Destino que se lê na palma da mão|1
 Sisudo|Não ri nem de piada boa|2
 Soez|Baixo, vulgar|3
 Sói|Costuma, no português do bacharel|3
@@ -263,7 +263,7 @@ Tácito|Combinado sem palavras|2
 Taful|Janota, jogador|3
 Tenaz|Não larga o osso|1
 Tênue|Fino como a linha divisória|1
-Tino|Juízo, bom senso|2
+Tino|Juízo que o bom comerciante tem|2
 Torpe|Vil, como certos motivos|2
 Tosco|Feito sem capricho|1
 Tredo|Traiçoeiro|3
@@ -291,7 +291,7 @@ Zelo|Cuidado que beira o ciúme|1
 Zoilo|Crítico invejoso|3
 Zombar|Rir às custas de alguém|1
 Abade|Usava báculo e mandava nos monges|3
-Abjeto|Desprezível, vil|2
+Abjeto|Vil a ponto de dar repulsa|2
 Abismo|Um passo à frente e acabou|1
 Ablução|Lavagem ritual do corpo|2
 Abstêmio|Brinda com água|1
@@ -511,7 +511,7 @@ Dúctil|Metal que vira fio|2
 Dulçor|Qualidade do mel|2
 Ditongo|Duas vogais que não se largam|1
 Despautério|Disparate dos grandes|2
-Destemor|Coragem de herói|1
+Destemor|Coragem que nega o medo no nome|1
 Dirceu|Marília era a dele, em Gonzaga|2
 Desate|Desfecho, ou fim do nó|3
 Efígie|Rosto na moeda|2
@@ -541,7 +541,7 @@ Ermida|Capela em lugar afastado|2
 Errático|De rumo imprevisível|2
 Erudito|Leu tudo e cita a fonte|1
 Escárnio|Zombaria, ou cantiga medieval|2
-Escol|A nata da sociedade|3
+Escol|Elite, em palavra mais rara|3
 Escopo|Alvo, antes de virar termo de projeto|2
 Escroque|Vigarista elegante|2
 Escusa|Desculpa formal|2
@@ -553,7 +553,7 @@ Espavento|Susto, ou ostentação|3
 Esplim|Melancolia à inglesa|3
 Espúrio|Ilegítimo, falsificado|2
 Esquálido|Sujo e macilento|2
-Esquivo|Foge do contato|1
+Esquivo|Foge do contato, como o boxeador|1
 Estertor|Último respiro do moribundo|2
 Estigma|Marca que pesa na reputação|1
 Estio|Verão de poeta|2
@@ -596,7 +596,7 @@ Flanar|Passear sem rumo por Paris|2
 Florete|Espada de esgrima|2
 Fluido|Corre sem travar|1
 Fonema|Som que distingue "pata" de "bata"|2
-Fosco|Sem brilho|1
+Fosco|Sem brilho, no catálogo de tintas|1
 Frêmito|Tremor de emoção|2
 Frenesi|Agitação de fã na grade|1
 Frívolo|Leve demais para ser levado a sério|1
@@ -793,7 +793,7 @@ Nobreza|Obriga, segundo os franceses|2
 Nocivo|Faz mal à saúde|1
 Nômade|Endereço incerto, tenda certa|1
 Notívago|Só funciona depois da meia-noite|2
-Nuança|Diferença sutil|2
+Nuança|Diferença sutil, aportuguesada|2
 Núncio|Embaixador do papa|2
 Nugas|Ninharias|3
 Nupérrimo|Recentíssimo, para gramáticos|3
@@ -826,7 +826,7 @@ Pândego|Farrista e engraçado|2
 Panegírico|Discurso de elogio|2
 Parvo|Tolo, em Gil Vicente|2
 Parônimo|"Cumprimento" para "comprimento"|2
-Patife|Sem-vergonha|1
+Patife|Sem-vergonha de romance antigo|1
 Pávido|Medroso, ao contrário do colosso do hino|2
 Paúra|Medo de sotaque italiano|2
 Pecha|Defeito que gruda na fama|2
@@ -847,7 +847,7 @@ Plangente|Sino ou violão que chora|2
 Platitude|Obviedade dita com pose|2
 Plaga|Região, terra distante|3
 Pletora|Excesso, superabundância|2
-Poltrão|Covarde|2
+Poltrão|Covarde, no insulto de capa e espada|2
 Pompa|Vem com circunstância|2
 Porfia|Disputa insistente|3
 Portento|Prodígio, maravilha|2
@@ -869,7 +869,7 @@ Provecto|De idade avançada|3
 Prumo|Peso que garante a parede reta|1
 Pudico|Cora com qualquer decote|2
 Pugna|Combate|2
-Pujança|Força, vigor|2
+Pujança|Vigor de economia em alta|2
 Pulha|Canalha|2
 Pusilânime|Sem coragem alguma|2
 Putativo|Suposto, como certo pai|3
@@ -1057,7 +1057,7 @@ Campus|Latim para o terreno da universidade|1
 Habitat|Onde vive a espécie, em latim|1
 Alter|Outro, antes de ego|1
 Ego|O eu de Freud, em latim|1
-Vox|Voz do povo, em latim|1
+Vox|Do povo e de Deus, no ditado latino|1
 Lato|Sensu amplo, no latim da pós|2
 Status|Posição social, em latim|1
 Bônus|Bom em latim, melhor no salário|1
@@ -1422,7 +1422,7 @@ Tutela|Guarda legal do menor|2
 Vagido|Choro de recém-nascido|3
 Valise|Mala pequena e elegante|3
 Varrer|Pôr a sujeira debaixo do tapete|1
-Veneta|Impulso que dá de repente|3
+Veneta|Impulso: deu na (?), foi lá e fez|3
 Vergar|Curvar como o bambu|3
 Vingar|Dar o troco, ou dar certo|2
 Virgem|Signo de setembro|1

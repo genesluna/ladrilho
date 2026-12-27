@@ -190,7 +190,7 @@ Amarelo|Cor do táxi de Nova York e do post-it|1
 Laranja|Fruta que deu nome à cor|1
 Marrom|Laranja escuro que não se assume|2
 Bege|Cor do computador de escritório dos anos 90|1
-Cinza|Cinquenta tons dela viraram best-seller|1
+Cinza|Cinquenta tons dele viraram best-seller|1
 Branco|Soma das luzes, ausência das tintas|1
 Anil|Azul das lavadeiras e da calça jeans|2
 Ocre|Pigmento de terra das cavernas|2
@@ -342,7 +342,7 @@ Resina|Matéria-prima da impressora 3D de líquido|2
 Acrílico|Plástico transparente do display de balcão|1
 Baquelite|Plástico do telefone preto da vovó|2
 Fórmica|Laminado da mesa de cozinha da infância|2
-Pinho|Madeira clara do móvel de montar|2
+Pinho|Madeira clara da araucária|2
 Teca|Madeira de deque e de barco|2
 Ipê|Árvore amarela que dá tábua de ferro|1
 Imbuia|Madeira escura de guarda-roupa antigo|2
@@ -367,7 +367,7 @@ Toast|Aviso que pula embaixo e some, como torrada|3
 Chip|Filtro em forma de pílula, ou batata|2
 Card|Retângulo que tomou conta das interfaces|2
 Header|Topo da página, em inglês|2
-Footer|Onde a página esconde o "fale conosco"|2
+Footer|Esconde o "fale conosco" da página, em inglês|2
 Rodapé|Nota do livro, acabamento da parede|1
 Banner|Anúncio que o olho aprendeu a ignorar|1
 Hero|Imagem enorme do topo, épica só no nome|3
@@ -394,7 +394,7 @@ Popup|Janela que apareceu e motivou bloqueadores|2
 Cookie|Biscoito cujo aviso cobre meia tela|1
 Splash|Tela que aparece enquanto o app acorda|3
 Widget|Miniatura de aplicativo na tela inicial|2
-Tema|Claro ou escuro, nas configurações|1
+Tema|Roupa pronta do site em WordPress|2
 Escuro|Modo que o dev liga primeiro|1
 Tecla|QWERTY é um arranjo delas|1
 Atalho|Ctrl+Z, por exemplo|1
@@ -522,7 +522,7 @@ Costura|A alta (?) é de Paris|1
 Bainha|Fim da calça ou casa da espada|1
 Prega|Dobra fixa da saia escolar|2
 Pence|Pinça que ajusta o vestido ao corpo|3
-Gola|A (?) de rolê era uniforme de Steve Jobs|1
+Gola|A (?) rulê era uniforme de Steve Jobs|1
 Punho|Lugar da abotoadura|1
 Manga|Parte da camisa que nunca foi fruta|1
 Decote|Pode ser em "V" ou canoa|1
@@ -644,7 +644,7 @@ Johnston|Edward da letra do metrô de Londres|3
 Suíço|Estilo de grade rígida e sem serifa|3
 Tschichold|Jan que redesenhou a Penguin|3
 Penguin|Livros de bolso com ave na capa|2
-Emigre|Revista digital de tipos dos anos 80|3
+Emigre|Revista de tipos digitais dos anos 80|3
 Memória|A (?) curta guarda uns sete itens|1
 Atenção|Recurso que a notificação rouba|1
 Ordem|Lado B do caos|2
@@ -737,7 +737,7 @@ PSD|Arquivo com 200 camadas sem nome (sigla)|3
 PDF|Vai para a gráfica com o sufixo final_v7|1
 CSS|Folha de estilo que odeia centralizar (sigla)|3
 LED|Luz que aposentou a lâmpada quente (sigla)|1
-NFT|Macaco digital que já valeu milhões|2
+NFT|Macaco digital que já valeu milhões (sigla)|2
 Mac|Computador da estreia dos ícones de Kare|2
 Art|Nouveau ou déco, em francês|2
 Kit|Conjunto de peças prontas da interface|1
@@ -910,7 +910,7 @@ Claraboia|Janela no teto|1
 Vitrine|Museu do que está à venda|1
 Mezanino|Meio andar entre dois inteiros|1
 Sacada|Varanda pequena ou ideia esperta|1
-Sótão|Andar dos fantasmas e das caixas|1
+Sótão|Andar dos fantasmas, logo abaixo do telhado|1
 Hall|Entrada do prédio, em inglês|1
 Tatame|Mede o quarto japonês|2
 Origami|Dobradura que vira tsuru|1
@@ -996,7 +996,7 @@ Guarda-chuva|Abre no temporal e some no ônibus|1
 Lâmpada|Ideia no quadrinho, clichê no logotipo|1
 Vela|Luz que se apaga com desejo|1
 Maçaneta|Diz sem palavras como abrir|1
-Tomada|Rosto de três furos, só no Brasil|1
+Tomada|Rosto de três furos, no padrão brasileiro|1
 Volante|Roda que dirige as outras|1
 Farol|Olho do carro|1
 Curinga|Peça flexível do guarda-roupa ou do baralho|2

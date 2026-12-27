@@ -127,7 +127,7 @@ Morcego|Dorme de cabeça para baixo e vê pelo eco|1
 Ouriço|Do mar ou da mata, sempre espetado|1
 Porco-espinho|O dilema dele é abraçar no frio|1
 Texugo|Animal da casa Lufa-Lufa|2
-Furão|Doninha doméstica que fura festa|2
+Furão|Doninha doméstica que entra sem convite|2
 Irara|Papa-mel das nossas matas|3
 Coelho|Relógio atrasado e cartola|1
 Lebre|Perdeu a corrida por soberba|1
@@ -181,7 +181,7 @@ Fragata|Navio e ave de papo vermelho|2
 Pelicano|Leva a rede no bico|1
 Garça|Pescadora elegante de pernas finas|1
 Socó|Garça atarracada, imóvel na beira do brejo|3
-Tuiuiú|Símbolo do Pantanal|2
+Tuiuiú|Símbolo do Pantanal, quase só vogais|2
 Jaburu|Outro nome do tuiuiú, e palácio do vice|2
 Íbis|Ave de Thot e pior time do mundo|2
 Flamingo|Fica rosa de tanto comer camarão|1
@@ -488,7 +488,7 @@ Azaleia|Flor símbolo de São Paulo|2
 Camélia|Dama de Dumas e flor abolicionista|2
 Gardênia|Flor de Billie Holiday|3
 Jasmim|Flor que perfuma chá e Aladdin|1
-Lavanda|Roxa em Provença e no sabonete|1
+Lavanda|Roxa na Provença e no sabonete|1
 Papoula|Flor do sono, do pão e da guerra|2
 Íris|Van Gogh a pintou no hospício|2
 Narciso|Flor que se olha no lago|1
@@ -620,7 +620,7 @@ Capão|Ilha de mato no campo|3
 Brejo|Destino da vaca azarada|1
 Pântano|Lar de Shrek|1
 Charco|Poça grande onde o sapo mora|1
-Lodo|Onde o lótus nasce|1
+Lodo|Lama do fundo, onde o lótus nasce|1
 Lama|O Capibaribe a deu ao manguebeat|2
 Manguezal|Mata de raízes no ar|1
 Recife|Muro de coral, capital do frevo|1
@@ -711,7 +711,7 @@ Marola|Onda que não assusta surfista|1
 Espuma|Fim da onda, começo do chope|1
 Tsunami|Onda de porto, em japonês|1
 Corrente|Carona marinha do pai do Nemo|1
-Abissal|Onde o peixe leva a própria lanterna|2
+Abissal|Zona (?), onde o peixe leva lanterna|2
 Pélago|Alto-mar, em palavra de poeta|3
 Sargaço|Alga que dá nome a um mar|2
 Maresia|Cheiro de praia que enferruja o portão|1
@@ -764,7 +764,7 @@ Raio|Dizem que não cai duas vezes no mesmo lugar|1
 Relâmpago|Luz antes do barulho|1
 Trovão|Som atrasado do raio|1
 Granizo|Gelo que amassa carro|1
-Neve|Raridade em São Joaquim|1
+Neve|Raridade no Brasil, menos em São Joaquim|1
 Nevasca|Tempestade branca que fecha estrada|1
 Geada|Queima o café de madrugada|1
 Gelo|Água de mau humor|1
@@ -773,7 +773,7 @@ Iceberg|Convidado do Titanic|1
 Orvalho|Gota da manhã na folha|1
 Sereno|Umidade da noite, tranquilo de dia|1
 Neblina|Esconde a serra e a pista|1
-Névoa|Neblina leve de Avalon|1
+Névoa|Neblina leve, na serra ou na vista|2
 Bruma|Névoa que também é seca|2
 Nuvem|Algodão no céu ou servidor alheio|1
 Cirro|Nuvem alta em fios|2
@@ -788,7 +788,7 @@ Rajada|Vento de repente|1
 Vendaval|Vento que derruba árvore|1
 Furacão|Tem nome próprio e olho|1
 Tufão|Furacão do Pacífico|1
-Ciclone|Gira e assusta Santa Catarina|1
+Ciclone|Gira, assusta Santa Catarina e pode ser bomba|1
 Tornado|Levou Dorothy|1
 Redemoinho|Saci viaja nele|1
 Seca|Flagelo do sertão de Graciliano|1

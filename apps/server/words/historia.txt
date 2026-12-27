@@ -330,8 +330,8 @@ Urbano|Papa que pregou a primeira cruzada|3
 Clermont|Concílio que lançou a primeira cruzada|3
 Templário|Monge guerreiro e banqueiro|2
 Molay|Último grão-mestre templário|3
-Hospitalário|Ordem que passou por Rodes e Malta|3
-Teutônico|Ordem alemã derrotada no lago gelado|3
+Hospitalário|Cavaleiro que passou por Rodes e Malta|3
+Teutônico|Cavaleiro alemão derrotado no lago gelado|3
 Nevski|Alexandre que venceu no gelo|3
 Malta|Ilha dos cavaleiros, resistiu a cerco em 1565|2
 Jerusalém|Mudou de mãos nas cruzadas|2
@@ -344,7 +344,7 @@ Carta|Magna, limitou João Sem Terra|2
 Runnymede|Campo onde João Sem Terra cedeu|3
 Cátaro|Herege do sul da França|3
 Albi|Cidade que nomeou uma cruzada|3
-Montségur|Último refúgio cátaro|3
+Montségur|Refúgio cátaro que caiu em 1244|3
 Herege|Discordava e arriscava a fogueira|1
 Fogueira|Fim de Joana d'Arc|1
 Joana|Donzela de Orléans|1
@@ -690,7 +690,7 @@ Peruca|Luís XIV a pôs na moda|1
 Salto|Vermelho, no sapato de Luís XIV|2
 Colbert|Ministro das finanças do Rei Sol|3
 Molière|Quase morreu em cena, fazendo um doente|3
-Vatel|Cozinheiro que morreu por um peixe|3
+Vatel|Morreu por um peixe que atrasou|3
 Bastilha|Só tinha sete presos quando caiu|1
 Brioche|O que ela não mandou comer, dizem hoje|2
 Antonieta|Austríaca que perdeu a cabeça em Paris|1
@@ -1033,7 +1033,7 @@ Pão e Circo|Receita romana para acalmar o povo|1
 Aqueduto|Trazia água a Roma sobre arcos|1
 Terma|Banho público dos romanos|2
 Fórum|Praça romana, depois da internet|1
-Via|Todas levavam a Roma|1
+Via|Toda (?) levava a Roma|1
 Latim|Língua que morreu e deixou muitos filhos|1
 Ânfora|Garrafão de vinho e azeite dos antigos|2
 Vinho|Romano o bebia com água|1
@@ -1054,7 +1054,7 @@ Regente|Governa enquanto o rei é criança|2
 Delfim|Herdeiro da França com nome de golfinho|2
 Infante|Filho de rei que não herda o trono|2
 Duque|Acima do marquês|2
-Conde|Abaixo do marquês|2
+Conde|Logo abaixo do marquês|2
 Aia|Criada da rainha|2
 Pajem|Menino a serviço do cavaleiro|2
 Escudeiro|Quase cavaleiro|2

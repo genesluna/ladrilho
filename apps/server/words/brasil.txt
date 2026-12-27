@@ -273,7 +273,7 @@ Rabeca|Prima rústica do violino|2
 Pífano|Zabumba e dois destes na feira|3
 Apito|Batuta do mestre de bateria|2
 Afoxé|Cortejo dos Filhos de Gandhy|2
-Gandhy|Filhos de turbante no carnaval baiano|2
+Gandhy|Seus filhos usam turbante no carnaval baiano|2
 Loa|Verso cantado do maracatu|3
 Cantiga|"Atirei o Pau no Gato", por exemplo|1
 # História
@@ -305,7 +305,7 @@ Malfatti|Anita que expôs em 1917 e irritou Lobato|2
 Portinari|Pintor de Brodowski, dos retirantes|1
 Di|Cavalcanti, no prenome artístico|2
 Lina|Bo Bardi do Masp|2
-Masp|Museu suspenso por pilares vermelhos|1
+Masp|Museu suspenso por pilares vermelhos (sigla)|1
 Volpi|Levou a festa junina para o museu|2
 Oiticica|Artista dos parangolés|2
 Parangolé|Obra de Oiticica que se veste|2
@@ -374,7 +374,7 @@ Patuá|Amuleto de pano no pescoço|2
 Figa|Polegar entre os dedos contra mau-olhado|1
 Arruda|Raminho atrás da orelha|1
 Olho-gordo|Inveja com excesso de peso|1
-Quebranto|Mal que a benzedeira tira|2
+Quebranto|Moleza de criança que a benzedeira tira|2
 Benzedeira|Reza com galho de planta na mão|1
 Fitinha|A (?) do Bonfim pede três nós|1
 Bonfim|Igreja baiana lavada em janeiro|1
@@ -421,7 +421,7 @@ Ailton|Krenak que adia o fim do mundo|2
 Kaingang|Povo indígena do Sul de língua jê|3
 Ticuna|Povo mais numeroso da Amazônia brasileira|3
 Pataxó|Povo do Monte Pascoal|2
-Terena|Povo do Mato Grosso do Sul|3
+Terena|Povo aruaque do Mato Grosso do Sul|3
 Bororo|Povo estudado por Lévi-Strauss|3
 Xavante|Povo do deputado Juruna|2
 Juruna|Deputado indígena do gravador|2
@@ -446,7 +446,7 @@ Muiraquitã|Amuleto verde que Macunaíma perdeu|3
 Mingau|Papa grossa do café da manhã nortista|1
 Tupã|Trovão dos tupis|1
 Jaci|A lua, em tupi|2
-Jê|Tronco linguístico de duas letras|3
+Jê|Os caiapós falam uma língua (?)|3
 Mirim|Pequeno, em tupi|1
 Açu|Grande, em tupi|2
 Pira|Peixe, em tupi, ou fogueira olímpica|2
@@ -979,7 +979,7 @@ Abayomi|Boneca de pano sem cola nem costura|3
 Adoleta|Brincadeira de bater as mãos em roda|2
 Armazém|Secos e molhados de antigamente|1
 Bambolê|Gira na cintura|1
-Barraco|Quem arma um briga em público|1
+Barraco|Quem arma um (?) briga em público|1
 Bermuda|Calça que parou no joelho|1
 Bodoque|Arma de menino contra passarinho|2
 Bombril|Mil e uma utilidades, até na antena|1

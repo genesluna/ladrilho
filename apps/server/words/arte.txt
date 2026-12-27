@@ -107,7 +107,7 @@ Louvre|Museu com pirâmide na porta|1
 Prado|Museu de As Meninas|2
 Uffizi|Museu florentino do Nascimento de Vênus|3
 Tate|Galeria de Londres numa antiga usina|3
-MoMA|Museu nova-iorquino da Noite Estrelada|2
+MoMA|Museu nova-iorquino da Noite Estrelada (sigla)|2
 MASP|Museu suspenso na Paulista (sigla)|1
 Bardi|Lina que suspendeu um museu|2
 Inhotim|Museu e jardim em Brumadinho|2
@@ -514,7 +514,7 @@ Oscar|Niemeyer, centenário das curvas|1
 Pampulha|Igreja ondulada de Belo Horizonte|1
 Brasília|Museu de Niemeyer a céu aberto|1
 Catedral|Em Brasília, parece mãos erguidas|2
-Alvorada|Palácio presidencial de colunas brancas|2
+Alvorada|Residência presidencial de colunas brancas|2
 Planalto|Palácio de Niemeyer com rampa|1
 Copan|Onda de concreto em São Paulo|2
 Oca|Cúpula branca do Ibirapuera|2
@@ -1118,7 +1118,7 @@ Gastão|Primo sortudo do Donald|1
 Huguinho|Irmão do Zezinho e do Luisinho|1
 Pardal|Professor inventor de Patópolis|1
 Metralha|Irmão que ataca a caixa-forte|1
-Maga|Patológica, atrás da moeda número um|1
+Maga|Patalójika, atrás da moeda número um|1
 Sansão|Coelho azul que serve de arma|1
 Franjinha|Cientista da Turma da Mônica|2
 Penadinho|Fantasma de Mauricio de Sousa|2

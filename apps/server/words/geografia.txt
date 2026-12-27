@@ -67,7 +67,7 @@ Malásia|Metade na península, metade em Bornéu|2
 Singapura|Cidade, ilha e país|2
 Indonésia|Mais de 17 mil ilhas|2
 Brunei|Sultanato petrolífero em Bornéu|2
-Filipinas|Arquipélago batizado por um rei espanhol|2
+Filipinas|Arquipélago com nome de rei espanhol|2
 Timor|Leste, onde também se fala português|2
 Austrália|Ilha grande demais para ser ilha|1
 Samoa|Vizinha da linha de data que pulou um dia|2
@@ -344,7 +344,7 @@ Colón|Moeda costa-riquenha e um genovês|3
 Balboa|Moeda panamenha que viu o Pacífico|3
 Gourde|Cabaça que virou dinheiro no Haiti|3
 Dólar|Verde, nos Estados Unidos|1
-Euro|Moeda sem rei, só com pontes e janelas|1
+Euro|Dinheiro sem rei na nota, só pontes e janelas|1
 Franco|Moeda suíça e muito sincera|2
 Libra|Moeda, peso e signo|1
 Zloty|Moeda polonesa de nome dourado|3
@@ -465,7 +465,7 @@ Man|Ilha dos gatos sem rabo|3
 Aruba|Ilha holandesa com sol o ano todo|2
 Curaçao|Ilha do licor azul|2
 Tobago|Ilha sócia minoritária de Trinidad|2
-Martinica|Ilha caribenha que é França|2
+Martinica|Ilha francesa do Caribe e do Monte Pelée|2
 Bermudas|Triângulo ou calça curta|1
 Malvinas|Falklands, para os argentinos|2
 Ceilão|Sri Lanka, no pacote de chá|2
@@ -513,7 +513,7 @@ Malaca|Estreito asiático ou bengala|3
 Golfo|Baía que cresceu|2
 Baía|A (?) de Fundy tem a maior maré do mundo|2
 Fiorde|Vale de geleira invadido pelo mar|2
-Ria|Vale de rio afogado pelo mar|3
+Ria|Vale afogado pelo mar, comum na Galícia|3
 Istmo|Fio de terra que segura dois pedaços|2
 Península|Quase ilha|1
 Cabo|Ponta de terra ou o posto antes de sargento|1
@@ -562,7 +562,7 @@ Bálcãs|Península de fronteiras complicadas|2
 Rochosas|Montanhas de Denver e de Banff|2
 Etna|Vulcão siciliano que não se aposenta|2
 Vesúvio|Enterrou Pompeia numa tarde|1
-Fuji|Monte sagrado que Hokusai desenhou 36 vezes|1
+Fuji|Ponto mais alto do Japão|1
 Olimpo|Montanha grega de moradores ilustres|2
 Sinai|Península e monte dos dez mandamentos|1
 Ararat|Onde a arca teria encalhado|2
@@ -631,7 +631,7 @@ Caldeira|Vulcão que afundou em si mesmo|2
 Gêiser|Fonte que pontualmente explode|2
 Cinza|Fecha aeroporto quando o vulcão quer|2
 Basalto|Lava fria que deu a terra roxa|2
-Granito|Rocha da pia da cozinha e da lápide|1
+Granito|Rocha da pia que limão não mancha|1
 Gnaisse|Rocha do Corcovado, parente do granito|3
 Arenito|Rocha de Vila Velha|2
 Calcário|Rocha das cavernas e do cimento|2
@@ -920,7 +920,7 @@ Saquarema|Lá o surfe tem campeonato mundial|2
 Cabo Frio|Cidade fluminense de água gelada|2
 Arraial do Cabo|Caribe fluminense de água gelada|2
 Bombinhas|Península catarinense de mergulho|3
-Garopaba|Praia catarinense das baleias-francas|3
+Garopaba|Cidade catarinense da Praia da Ferrugem|3
 Imbituba|Porto catarinense das baleias|3
 Cambará|Cidade gaúcha dos cânions|3
 Uruguaiana|Fronteira gaúcha com Paso de los Libres|3
@@ -947,7 +947,7 @@ Holambra|Cidade paulista das flores e dos tamancos|2
 Atibaia|Cidade paulista dos morangos|2
 Campos do Jordão|Inverno chique na serra paulista|1
 Peruíbe|Litoral paulista de lama medicinal|3
-Guarujá|Praia da Baixada Santista|1
+Guarujá|Pérola do Atlântico, na Baixada Santista|1
 Paranaguá|Porto da soja, perto da Ilha do Mel|2
 Morretes|Cidade paranaense do barreado|3
 Suape|Porto pernambucano|3
@@ -999,7 +999,7 @@ Uyuni|Salar boliviano que vira espelho|2
 Lhama|Carteiro peludo dos Andes|1
 Puna|Mal da altitude e planalto andino|3
 Lagoa|Água parada dos Patos|1
-Riacho|Rio que ainda não cresceu|1
+Riacho|Água corrente que ainda não cresceu|1
 Chaco|Planície quente do Paraguai|2
 Llanos|Planícies da Venezuela|3
 Acácia|Árvore onde a girafa almoça|2
@@ -1126,7 +1126,7 @@ Dunas|Atrações móveis de Genipabu|1
 Falésia|Paredão de Canoa Quebrada|1
 Enseada|A (?) de Botafogo tem o Pão de Açúcar ao fundo|1
 Corcovado|Morro de braços abertos|1
-Dedo de Deus|Pico de Teresópolis que aponta para cima|1
+Dedo de Deus|Pico da Serra dos Órgãos que aponta para cima|1
 Minuano|Vento frio do Sul|1
 Terral|Vento que sopra do continente|2
 Milton Santos|Geógrafo baiano que pensou a globalização|2

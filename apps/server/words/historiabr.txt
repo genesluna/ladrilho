@@ -621,7 +621,7 @@ Leque|Abanava e mandava recados|1
 Chita|Pano florido e barato|1
 Baeta|Pano grosso de lã|3
 Casaca|Traje de gala que o oportunista vira|1
-Fraque|Traje de rabo dividido|1
+Fraque|Traje de cauda, para casar de dia|1
 Bengala|Apoio do dândi que andava muito bem|1
 Polaina|Cobria o sapato do elegante|2
 Monóculo|Meia visão de aristocrata|1
@@ -652,7 +652,7 @@ Carestia|Preço alto, em linguagem de avô|2
 Paróquia|Onde se votava no Império|2
 Vigário|Conto dele é golpe|1
 Capitão|O (?) do mato caçava gente|1
-Capanga|Segurança de coronel|1
+Capanga|Segurança de coronel, ou bolsa de mão|1
 Navalha|Arma do capoeira carioca|1
 Malta|Bando de capoeiras no Rio imperial|3
 Nagoa|Malta rival dos guaiamuns|3
@@ -750,7 +750,7 @@ Monge|José Maria, na origem do Contestado|3
 Greve|Parou São Paulo em 1917|1
 Operário|Grevista de 1917|1
 Anarquista|Não queria patrão nem Estado em 1917|1
-Espanhola|Gripe que levou a culpa de um país neutro|1
+Espanhola|Gripe que pôs a culpa num país neutro|1
 Gripe|A (?) de 1918 matou um presidente eleito|1
 Italiano|Trocou o Vêneto pelo cafezal|1
 Hospedaria|Primeira cama do recém-chegado em SP|2
@@ -1072,7 +1072,7 @@ Muda|De café, chegou da Guiana às escondidas|2
 Grão|Vinha antes do Pará e dentro da saca|2
 Tulha|Depósito de café na fazenda|3
 Enxada|Ferramenta do eito|1
-Foice|Ferramenta do canavial|1
+Foice|Ferramenta curva do canavial|1
 Lenha|Alimentava o engenho e a locomotiva|1
 Tamanco|Calçado barulhento do dono da venda|1
 Venda|Mercearia de beira de estrada|1
@@ -1171,7 +1171,7 @@ Vacina|Motivo de revolta no Rio de 1904|1
 Chibata|Castigo que João Cândido combateu|1
 Contestado|Guerra na divisa de Paraná e Santa Catarina|2
 Conselheiro|Antônio de Canudos|1
-Jagunço|Homem armado de coronel|1
+Jagunço|Homem armado de coronel, como Riobaldo|1
 Coronel|Mandão do sertão sem quartel|1
 Tenentismo|Rebeldia dos quartéis nos anos 20|2
 Prestes|Coluna que marchou pelo interior|1
