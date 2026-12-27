@@ -131,6 +131,23 @@ describe('palavras no Postgres', () => {
     await rested();
   });
 
+  it('dica já vista cede a vez à inédita mesmo depois do descanso, mas não à de outro tema', async () => {
+    const own = (theme: ThemeId, clue: string): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level: 2 });
+    const pick = async () => {
+      const { main, filler } = await words.deal(['dev']);
+      return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
+    };
+    const usedLongAgo = async (clue: string, days: number) => db.query(`update words set clue_used_at = now() - $2 * interval '1 day' where clue = $1`, [clue, days]);
+    await words.seed({ dev: [...files.dev, own('dev', 'Vista'), own('dev', 'Inédita')], qa: [...files.qa, own('qa', 'De fora')] });
+    await usedLongAgo('Vista', 90);
+    // O sorteio embaralha as candidatas: com empate, em doze vezes a já vista sairia ao menos uma.
+    for (let k = 0; k < 12; k++) expect(await pick()).toBe('Inédita');
+    await usedLongAgo('Inédita', 70);
+    for (let k = 0; k < 12; k++) expect(await pick()).toBe('Vista');
+    await words.seed(files);
+    await rested();
+  });
+
   it('acumula o ranking geral e por tema, reconhecendo a pessoa pelo nome', async () => {
     const p = (name: string, score: number, topics = {}) => ({ name, color: 0, avatar: 7, score, words: 2, assists: 1, misses: 1, topics });
     const base = { room: 'MESA', themes: ['mistura' as const], pages: ['inteira' as const], level: 2 as const, elapsed: 1234.5 };
