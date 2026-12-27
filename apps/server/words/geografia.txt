@@ -1330,3 +1330,103 @@ Palau|Mergulho com águas-vivas que não queimam|3
 Monte|Roraima, com três países em cima|2
 Assuã|Lago Nasser nasceu dela|3
 Cariri|Fica aos pés da Chapada do Araripe|3
+Paz|A Costa Rica confia nela e não tem exército|2
+Paz|La (?), onde o avião pousa a 4 mil metros|2
+Terra|Vista da Lua, cabe atrás do polegar|2
+Terra|Estrada dela vira sabão na chuva|1
+PR|Tem Vila Velha sem ser capixaba (sigla)|3
+PR|Fica com o lado de cá das Cataratas (sigla)|1
+Seca|Mostra o vilarejo no fundo da represa|2
+Seca|Encalhou barcos no Rio Negro em 2023|2
+Balão|Enche o céu da Capadócia ao amanhecer|1
+Balão|Em Boituva, acorda antes do sol|2
+RN|Dunas, salinas e cajueiro gigante (sigla)|1
+RN|Tem forma de elefante no mapa (sigla)|2
+Beco|Estreito, confunde o turista em Veneza|1
+Beco|Alfama tem um em cada curva|2
+Bar|Em Belo Horizonte, há um em cada esquina|1
+Bar|No faroeste, tem porta vaivém e silêncio|1
+Olho|Azul, de vidro, afasta a inveja em Istambul|2
+Olho|De gato, brilha na faixa da estrada|2
+Fé|Faz subir de joelhos os degraus da Penha|1
+Fé|Santa (?), na Argentina ou no Novo México|2
+Oi|Hola, do lado de cá da fronteira|1
+Oi|Aloha, em bom português|1
+Sede|Aperta no deserto e some no oásis|1
+Sede|Rio em 2016, Paris em 2024|1
+Píer|Pescador em cima, surfista embaixo|1
+Píer|Em Santa Monica, termina a Rota 66|2
+Fogo|Em agosto, corre pelo Pantanal|1
+Fogo|Magalhães viu da água e batizou a terra|3
+Preço|No souk, é só o início da conversa|2
+Preço|Dobra quando o vendedor percebe o sotaque|1
+Km|Placa da estrada: próximo posto a 80 (?)|1
+Km|Quarenta mil dão a volta na Terra|2
+ONU|Põe o Polo Norte no centro da bandeira (sigla)|2
+ONU|Niemeyer ajudou a desenhar a sede (sigla)|2
+Vento|Enverga as árvores da Patagônia|2
+Vento|Faz o guarda-sol correr pela praia|1
+Dia|Phileas Fogg ganhou um sem perceber|2
+Dia|De chuva, esvazia a praia e enche o shopping|1
+Ovo|Colombo pôs um em pé na mesa|1
+Ovo|Preto e centenário, no mercado chinês|2
+Zero|Altitude da praia|1
+Zero|Quilômetro da Praça da Sé|2
+Café|O Vietnã põe leite condensado no dele|2
+Café|Turco, deixa borra para ler o futuro|2
+Dedo|Pede carona na beira da estrada|1
+Dedo|Colombo estica um para o mar em Barcelona|2
+Lixo|Volta da trilha na mochila|1
+Lixo|Boia em mancha gigante no Pacífico|2
+Água|No Atacama, pesca-se da neblina com rede|3
+Água|Potável em Roma, jorra de graça na rua|2
+Boi|No Pantanal, muda de fazenda a nado|2
+Boi|Há mais dele do que gente no Brasil|1
+Nota|Canadense, é de plástico e tem janela|3
+Nota|De cem, o taxista nunca tem troco para ela|1
+AP|Sem estrada até o resto do país (sigla)|2
+AP|Faz fronteira com um pedaço da França (sigla)|2
+RJ|Tem bondinho, barca e Baixada (sigla)|1
+RJ|Biscoito de polvilho e mate na areia (sigla)|1
+Bote|Leva do cruzeiro até a praia sem porto|1
+Bote|Rafting fora dele é só natação|1
+Seta|Amarela, guia o peregrino a Santiago|2
+Seta|Pintada na pedra, salva quem faz trilha|1
+Um|Países que fazem fronteira com Portugal|2
+Um|(?) país, dois sistemas, em Hong Kong|2
+Volta|Ao mundo, a primeira levou três anos|2
+Volta|Trecho da viagem com roupa suja na mala|1
+Pé|Ganha bolha no Caminho de Santiago|1
+Pé|Descalço, ferve na areia ao meio-dia|1
+Senha|Do Wi-Fi, primeira pergunta no hotel|1
+Senha|Abre o cadeado da mala, se você lembrar|1
+Casa|Rosada em Buenos Aires, branca em Washington|1
+Casa|Estreita em Amsterdã, sobe móvel pela janela|2
+Medo|Dá em quem pisa em mirante de vidro|1
+Medo|O turista da Transilvânia paga para sentir|2
+Lado|O direito da escada rolante é de quem para|1
+Lado|Da pista que confunde brasileiro em Londres|1
+UK|Dirige pela esquerda e mede em milhas (sigla)|2
+UK|Quatro países num passaporte só (sigla)|2
+MT|Perdeu o sul em 1977 (sigla)|2
+MT|Lá fica o centro da América do Sul (sigla)|2
+Nome|No desembarque, vem escrito numa plaquinha|1
+Nome|Istambul já está no terceiro|2
+Sino|Acorda a cidadezinha para a missa das seis|1
+Sino|O maior da Rússia nunca tocou|2
+Belga|Reivindica a batata frita dita francesa|2
+Belga|Valão ou flamengo, sem time|2
+Eu|Atrapalha a paisagem na minha selfie|1
+Eu|(?) fui a Porto Seguro, diz a camiseta|1
+Ano|Do Dragão ou do Rato, na China|1
+Ano|Acaba primeiro em Kiribati|2
+Gato|Em Istambul, dorme na mesquita e no bazar|2
+Gato|Numa ilha do Japão, há mais deles que gente|1
+Rato|É sagrado e bebe leite num templo da Índia|2
+Rato|Farejou minas no Camboja e virou herói|2
+Arco|Doze avenidas de Paris saem em volta dele|2
+Arco|Natural, desabou em Malta numa tempestade|3
+Braço|De mar, corta a terra e pede balsa|2
+Braço|Levantado, cansa a Estátua da Liberdade|1
+Corda|Une os alpinistas na mesma sorte|1
+Corda|De capim, segura uma ponte inca no Peru|2
