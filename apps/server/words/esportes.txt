@@ -1215,3 +1215,70 @@ Frescobol|Esporte de praia em que ninguém perde|1
 Peteca|Não a deixe cair|1
 Bocha|Bolas de madeira dos descendentes de italianos|1
 Sinuca|Mesa de Rui Chapéu ou situação difícil|1
+Campo|Tem marca de cal e dono da bola|1
+Anéis|Ginasta faz o cristo neles|2
+Tênis|Vantagem, saque e silêncio na plateia|1
+Esqui|Neve, bastão e joelho operado|1
+Round|Gongo separa um do outro|1
+Haka|All Blacks a fazem de língua de fora|1
+Vôlei|Bernardinho grita na beira da quadra|1
+Deuce|Só sai dele quem faz dois seguidos|3
+Racha|Time de camisa contra sem camisa|1
+Finta|Garrincha repetia a mesma, e funcionava|2
+Zico|Ídolo que o Japão também adora|1
+Senna|Ganhou no Brasil só com a sexta marcha|1
+Messi|Levantou a taça de túnica preta no Catar|1
+Vasco|Romário fez o milésimo por ele|1
+Zaga|Xerife mora nela|2
+Feola|Diziam que cochilava no banco|3
+Peito|Mata a bola antes do chute|1
+Biles|Parou em Tóquio e voltou em Paris|1
+Oscar|Nunca jogou na NBA, porque não quis|2
+Passe|Xavi errava um por mês|2
+Pirlo|Cobrava pênalti de cavadinha e vendia vinho|2
+Kaká|Do São Paulo para o Milan, "I belong to Jesus"|2
+Xeque|Vem antes do mate|1
+Mesa|Tênis de (?), febre do escritório|1
+Dojo|Entra-se descalço e com reverência|2
+Moore|Trocou camisa com Pelé em 1970|3
+Volta|Olímpica, com a taça na mão|1
+Rocky|Treinava socando carne no frigorífico|1
+Kobe|A camisa 8 e a 24 foram aposentadas|2
+Smash|Encerra o ponto com raiva|2
+Placa|O quarto árbitro ergue com os acréscimos|1
+Cafu|Único a jogar três finais de Copa seguidas|2
+Didi|Apelidado de Mr. Football em 1958|3
+Dardo|Acerta o alvo na parede do pub|1
+Ollie|Salto sem as mãos que inventaram para a rampa|3
+Magic|Rival e amigo de Larry Bird|2
+Monza|Os tifosi invadem a pista de lá|2
+Hexa|Promessa brasileira de toda Copa|1
+Saque|Ace é um perfeito|1
+Lance|Armstrong, ciclista que perdeu os títulos|2
+Série|Dez flexões, descansa, outra|1
+Tyson|Campeão mais jovem dos pesos pesados|1
+Timão|Fiel canta para ele em Itaquera|1
+Guga|Desenhou um coração na quadra|1
+Weah|Primeiro africano Bola de Ouro|2
+Casco|Barco virado mostra|2
+Bangu|Castor de Andrade mandava lá|2
+Shaq|Enterrava tudo e errava lance livre|2
+Klose|Dava cambalhota depois do gol|2
+Eagle|Águia do golfe vale mais que o birdie|3
+Bueno|Galvão do "é tetra"|1
+Bocha|Vence quem chega mais perto do bolim|2
+Barra|Ginasta gira nela até soltar|1
+Penta|Ronaldo de cabelo de Cascão|1
+Padel|Parede vale, raquete tem furos|2
+Paula|Ouro em 1991 ao lado de Hortência|2
+Seles|Esfaqueada em quadra por fã de Graf|3
+Best|George de Manchester, gênio da noite também|3
+Páreo|Duro, quando os dois são bons|2
+Éder|Bomba de canhota na Copa de 1982|2
+Pivô|Joga de costas para a cesta|1
+Roque|Só vale se o rei ainda não se mexeu|2
+Meião|Esconde a caneleira|1
+Bolão|Quem não entende nada sempre ganha|1
+Kart|Onde Senna começou aos quatro anos|1
+Juiz|Corre os noventa minutos sem tocar na bola|1
+Nurmi|Corria de cronômetro na mão|3
