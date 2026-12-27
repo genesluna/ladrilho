@@ -43,7 +43,7 @@ Leniente|Juiz que perdoa fácil|2
 Algoz|Carrasco, em registro culto|2
 Panaceia|Remédio para todos os males|1
 Labirinto|Obra de Dédalo, ou parte do ouvido|1
-Ócio|Era criativo para Domenico De Masi|1
+Ócio|Preguiça com diploma|2
 Tergiversar|Dar voltas para não responder|2
 Asco|Nojo em quatro letras|1
 Tédio|Domingo à noite, em estado puro|1
@@ -290,9 +290,9 @@ Xucro|Cavalo por domar|2
 Zelo|Cuidado que beira o ciúme|1
 Zoilo|Crítico invejoso|3
 Zombar|Rir às custas de alguém|1
-Abade|Chefe de mosteiro|1
+Abade|Usava báculo e mandava nos monges|3
 Abjeto|Desprezível, vil|2
-Abismo|Fundo que olha de volta, em Nietzsche|1
+Abismo|Um passo à frente e acabou|1
 Ablução|Lavagem ritual do corpo|2
 Abstêmio|Brinda com água|1
 Abstruso|Difícil de compreender|2
@@ -631,7 +631,7 @@ Gravame|Encargo pesado|3
 Grotesco|Bizarro como figura de gruta|1
 Guapo|Bonito, no Sul e na Espanha|2
 Guarida|Abrigo para o fugitivo|2
-Gume|O fio da faca|1
+Gume|Quando são dois, corta quem segura|2
 Halo|Círculo de luz do santo|1
 Hálito|Denuncia o alho|1
 Haplologia|Fez "bondadoso" virar "bondoso"|3
@@ -751,7 +751,7 @@ Mancebo|Rapaz de antigamente, ou cabide|2
 Mandrião|Foge do trabalho|3
 Mansuetude|Qualidade de cordeiro|2
 Marasmo|Nada acontece nesta cidade|1
-Mágico|Tira coelho da cartola|1
+Mágico|Serra a assistente ao meio|1
 Matiz|Nuance de cor|1
 Matreiro|Raposa velha|2
 Mavioso|Canto doce e suave|2
@@ -771,7 +771,7 @@ Mofino|Infeliz, mesquinho|3
 Mofo|Cheiro de armário fechado|1
 Momo|Rei gordo de fevereiro|1
 Montaraz|Criado na serra, bravio|3
-Moral|Vem no fim da fábula|1
+Moral|Da história, ou da tropa|1
 Morfema|Menor pedaço com sentido|2
 Mórbido|Gosto por cemitérios|1
 Morgado|Herdeiro único das terras|3
@@ -966,7 +966,7 @@ Tépido|Nem quente, nem frio|2
 Tertúlia|Reunião literária entre amigos|2
 Tese|O doutorando a defende diante da banca|1
 Tétrico|De dar calafrios|2
-Tez|Pele do rosto|2
+Tez|Cútis de romance antigo|2
 Tíbio|Morno, sem convicção|2
 Til|Onda sobre o não|1
 Títere|Boneco manipulado por fios|2
@@ -1044,7 +1044,7 @@ Zanga|Raiva pequena|1
 Zeugma|Omite o verbo já dito|3
 Zumbir|Fazer como o mosquito às três da manhã|1
 Álibi|Prova de que estava em outro lugar|1
-Idem|O mesmo, em latim|1
+Idem|Evita copiar a linha de cima|2
 Ergo|Logo, no cogito de Descartes|2
 Cogito|Penso, no latim de Descartes|2
 Ibidem|Na mesma obra, em nota de rodapé|2
@@ -1079,7 +1079,7 @@ Hífen|Separa e une guarda e chuva|1
 Cedilha|Rabicho do cê|1
 Aspas|Cercam a palavra alheia|1
 Sujeito|Quem pratica a ação, oculto ou não|1
-Verbo|No princípio era ele|1
+Verbo|Muda conforme a pessoa e o tempo|1
 Predicado|O que se diz do sujeito|1
 Artigo|Pode ser definido, de lei ou de jornal|1
 Numeral|Dois, para o gramático|1
@@ -1098,11 +1098,11 @@ Bordão|Frase de humorista, ou cajado|1
 Jura|Promessa de amor|1
 Provérbio|Sabedoria popular em uma linha|1
 Ditado|Prova de ortografia da escola|1
-Verso|O outro lado da folha|1
+Verso|O remetente vai nele|1
 Aférese|Fez "está" virar "tá"|3
 Síncope|Perda de som no meio da palavra|3
 Assonância|Repetição de vogais no verso|2
-Aliteração|O rato roeu a roupa do rei|1
+Aliteração|Três tigres tristes em ação|2
 Catacrese|Pé da mesa e braço da cadeira|2
 Solilóquio|Conversa consigo mesmo|2
 Mnemônico|Truque para lembrar|2
@@ -1431,7 +1431,7 @@ Vitela|Carne de bezerro|2
 Xereta|Abre a gaveta dos outros|1
 Zarpar|Levantar âncora|2
 Zinabre|Verde do cobre velho|3
-Zoeira|Não tem limites, na internet|1
+Zoeira|Turma do fundão em ação|1
 Alter|(?) do Chão, praia de rio no Pará|2
 Rogo|Assina-se a (?) de quem não sabe escrever|3
 Runa|Pedrinha de adivinhação nórdica|2

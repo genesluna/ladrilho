@@ -128,7 +128,7 @@ Rita|Lee que lançou perfume|1
 Raul|Seixas da metamorfose ambulante|1
 Tim|Maia, o síndico chamado por Jorge Ben|1
 Jorge|Ben que morava num país tropical|1
-Cazuza|Exagerado do Barão Vermelho|1
+Cazuza|Procurava uma ideologia para viver|1
 Renato|Russo da Legião Urbana|1
 Cássia|Eller de "Malandragem"|1
 Belchior|Rapaz latino-americano sem dinheiro no banco|1
@@ -142,8 +142,8 @@ Fagner|Raimundo das borbulhas de amor|1
 Gonzaguinha|Pediu para não ter vergonha de ser feliz|1
 Gonzagão|Rei do Baião no aumentativo|1
 Dominguinhos|Sanfona de "Eu Só Quero um Xodó"|1
-Sivuca|Sanfoneiro de "Feira de Mangaio"|2
-Hermeto|Bruxo que tirava som até de chaleira|2
+Sivuca|Fez a melodia de "João e Maria"|3
+Hermeto|Fez música com água de lagoa|2
 Egberto|Gismonti do violão de muitas cordas|2
 Caymmi|Baiano que ensinou o que é que a baiana tem|1
 Noel|Poeta da Vila com sobrenome Rosa|1
@@ -160,7 +160,7 @@ Jamelão|Intérprete da Mangueira com nome de fruta|2
 Carmen|Miranda da cabeça cheia de frutas|1
 Dalva|Cantora de Oliveira e estrela da manhã|2
 Orlando|Silva, cantor das multidões|2
-Dolores|Duran da noite do meu bem|2
+Dolores|Boate, fossa e morte aos 29|3
 Maysa|Cantora do mundo que caiu|2
 Ary|Barroso da "Aquarela"|1
 Aquarela|A (?) do Brasil é de Ary Barroso|1
@@ -200,7 +200,7 @@ Brega|Gosto duvidoso com público fiel|1
 Funk|Batidão carioca que veio da soul music|1
 Rap|Ritmo e poesia dos Racionais|1
 Mano|Brown dos Racionais|1
-Emicida|Rapper de "AmarElo"|2
+Emicida|Leandro que lotou o Theatro Municipal|3
 Criolo|Não existe amor em SP, cantou|2
 Sabotage|Rapper do Canão com nome de crime industrial|3
 Mutantes|Banda de Rita, Arnaldo e Sérgio|1
@@ -211,7 +211,7 @@ Ney|Matogrosso do vira-vira do lobisomem|1
 Titãs|Banda que pedia comida, diversão e arte|1
 Skank|Mineiros de "Garota Nacional"|1
 Sepultura|Metal mineiro de "Roots"|1
-Paralamas|Banda de Herbert, Bi e Barone|1
+Paralamas|Lanterna, óculos e Vital na moto|2
 Legião|Urbana de "Faroeste Caboclo"|1
 Ira|Banda de Nasi e pecado capital|2
 Plebe|Rude banda de Brasília|2
@@ -228,7 +228,7 @@ Adriana|Calcanhotto ou Partimpim|1
 Arnaldo|Antunes que virou Tribalista|1
 Lenine|Pernambucano de "Paciência", não o russo|1
 Science|Chico do manguebeat, em inglês|2
-Otto|Percussionista pernambucano de nome palíndromo|2
+Otto|Saiu do Mundo Livre S/A e foi solo|3
 Tulipa|Ruiz da canção "Efêmera"|3
 Céu|Cantora paulistana ou morada de anjo|2
 Anitta|Rebolou de Honório Gurgel para o mundo|1
@@ -243,11 +243,11 @@ Almir|Sater da viola e do Pantanal|2
 Inezita|Barroso da "Moda da Pinga"|2
 Renato Teixeira|Autor de "Romaria"|2
 Romaria|É de sonho e de pó|1
-Sinhô|Rei do samba nos anos 20|3
+Sinhô|Rival de Donga que fez "Jura"|3
 Ismael|Silva que fundou a Deixa Falar|3
 Braguinha|João de Barro das marchinhas|2
 Emilinha|Rival de Marlene no rádio|2
-Cauby|Peixoto de "Conceição"|2
+Cauby|Paletó brilhante e voz de veludo|2
 Waldick|Soriano que não era cachorro, não|2
 Odair|José que cantou "Pare de Tomar a Pílula"|3
 Roberto|Rei que não passa um Natal sem especial|1
@@ -259,18 +259,18 @@ Zabumba|Tambor que manda no forró|1
 Sanfona|Oito baixos de Januário|2
 Triângulo|Três lados do forró|1
 Pandeiro|Instrumento de Jackson|1
-Viola|Caipira de dez cordas|1
+Viola|A moda dela pede dupla e chapéu|1
 Violão|Companheiro do banquinho na bossa|1
-Tamborim|Menor da bateria, tocado com baqueta|1
+Tamborim|Teleco-teco da escola de samba|2
 Surdo|Tambor que marca e não ouve|1
 Agogô|Dois sinos do afoxé|2
 Ganzá|Chocalho de lata do coco|2
 Reco-reco|Instrumento de raspar|1
-Alfaia|Tambor grave do maracatu|3
-Berimbau|Arco de uma corda que comanda a roda|1
+Alfaia|Nação Zumbi pôs junto da guitarra|3
+Berimbau|Cabaça, arame e moeda|1
 Atabaque|Tambor do terreiro|1
 Rabeca|Prima rústica do violino|2
-Pífano|Flauta das bandas de Caruaru|2
+Pífano|Zabumba e dois destes na feira|3
 Apito|Batuta do mestre de bateria|2
 Afoxé|Cortejo dos Filhos de Gandhy|2
 Gandhy|Filhos de turbante no carnaval baiano|2
@@ -288,9 +288,9 @@ Losango|Forma amarela da bandeira|1
 Nisei|Filho brasileiro de japoneses|2
 # Literatura e arte
 Quaresma|Jejum de carne depois do carnaval|1
-Ziraldo|Mineiro do menino da panela na cabeça|1
-Maluquinho|Menino de panela na cabeça|1
-Mônica|Dentuça de vestido vermelho e coelhinho|1
+Ziraldo|Mineiro que criou o Pererê|2
+Maluquinho|Tinha vento nos pés, no livro|3
+Mônica|Dá coelhada em Cebolinha|1
 Cebolinha|Tloca as letlas nos planos infalíveis|1
 Cascão|Tem pavor de água|1
 Magali|Melancia inteira é só o lanche dela|1
@@ -306,7 +306,7 @@ Portinari|Pintor de Brodowski, dos retirantes|1
 Di|Cavalcanti, no prenome artístico|2
 Lina|Bo Bardi do Masp|2
 Masp|Museu suspenso por pilares vermelhos|1
-Volpi|Pintor das bandeirinhas|2
+Volpi|Levou a festa junina para o museu|2
 Oiticica|Artista dos parangolés|2
 Parangolé|Obra de Oiticica que se veste|2
 Bispo|Do Rosário, artista dos bordados|2
@@ -314,9 +314,9 @@ Vik|Muniz que retrata com lixo e chocolate|2
 Kobra|Muralista paulistano com nome de serpente|2
 Romero|Britto das cores de Miami|2
 Niemeyer|Arquiteto que preferia a curva|1
-Lúcio|Costa do Plano Piloto|1
+Lúcio|Traçou a capital em dois eixos|2
 Burle|Marx dos jardins ondulados|2
-Athos|Bulcão dos azulejos de Brasília|2
+Athos|Revestiu a Igrejinha da 307 Sul|3
 Vitalino|Mestre dos bonecos de barro|2
 Salgado|Sebastião das fotos em preto e branco|1
 Verger|Fotógrafo francês que virou Fatumbi na Bahia|2
@@ -345,7 +345,7 @@ Zé Pequeno|Dadinho, depois de crescer na Cidade de Deus|2
 Aquarius|Filme de Clara contra a construtora|2
 Eunice|Paiva de "Ainda Estou Aqui"|2
 # Futebol e esporte
-Capoeira|Luta que se disfarça de dança|1
+Capoeira|Berimbau manda, corpo responde|1
 Angola|Capoeira de Pastinha|2
 Bimba|Mestre da capoeira regional|2
 Pastinha|Mestre da capoeira angola|2
@@ -905,7 +905,7 @@ Sacola|A (?) de plástico guarda outras na cozinha|1
 Sapoti|Fruta que apelidou Ângela Maria|2
 Tareco|Biscoitinho pernambucano, par da mariola|3
 Tender|Presunto natalino cravejado|1
-Tipoia|Rede para criança ou braço quebrado|2
+Tipoia|Lenço no ombro depois do tombo|1
 Tralha|Lota o porta-malas na ida à praia|1
 Tranca|Jogo de cartas que fecha a porta|1
 Traque|Estalo junino que não assusta ninguém|2

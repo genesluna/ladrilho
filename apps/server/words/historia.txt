@@ -43,7 +43,7 @@ Canas|Obra-prima de Aníbal contra Roma|3
 Amílcar|Pai de Aníbal|3
 Cipião|O Africano que venceu Aníbal|3
 Catão|Terminava discursos pedindo o fim de Cartago|3
-Egito|Presente do Nilo, segundo Heródoto|1
+Egito|Napoleão levou sábios para lá em 1798|2
 Nilo|Sua cheia marcava o ano do faraó|1
 Faraó|Rei com barba postiça|1
 Ramsés|Assinou a paz com os hititas|2
@@ -119,7 +119,7 @@ Trirreme|Navio de guerra grego de três andares|2
 Remo|Motor da trirreme, ou irmão de Rômulo|1
 Péricles|Deu nome ao século de Atenas|2
 Partenon|Já foi templo, igreja, mesquita e paiol|2
-Fídias|Escultor da Atena do Partenon|3
+Fídias|Acusado de roubar o ouro da deusa|3
 Acrópole|Cidade alta dos gregos|2
 Sólon|Legislador que perdoou dívidas em Atenas|3
 Drácon|Legislador de penas nada leves|3
@@ -137,7 +137,7 @@ Tirano|Governante grego, nem sempre malvado|2
 Olímpia|Berço dos jogos|2
 Jogos|Motivo da trégua sagrada dos gregos|1
 Trégua|Pausa que os jogos impunham|1
-Dracma|Moeda grega aposentada pelo euro|2
+Dracma|Coruja de um lado, Atena do outro|3
 Óbolo|Moedinha paga a Caronte|3
 Talento|Peso de prata, não dom|2
 Filipe|Pai de Alexandre, ou rei da Armada|2
@@ -152,7 +152,7 @@ Diádoco|General que herdou um pedaço de Alexandre|3
 Selêucida|Dinastia de um general de Alexandre|3
 Pirro|Rei de vitória cara demais|2
 Épiro|Reino de Pirro|3
-Rodes|Ilha do Colosso|2
+Rodes|Resistiu a um cerco e ergueu um gigante|3
 Colosso|Gigante de bronze derrubado por terremoto|2
 Farol|Maravilha de Alexandria|1
 Alexandria|Cidade da biblioteca perdida|2
@@ -254,7 +254,7 @@ Rollo|Viking que ganhou a Normandia|3
 Normando|Povo do Norte que tomou a Inglaterra|2
 Hastings|Batalha de 1066|3
 Haroldo|Rei inglês morto em Hastings|3
-Bayeux|Tapeçaria da conquista normanda|3
+Bayeux|Bordado de 70 metros com cometa|3
 Guilherme|Bastardo que virou Conquistador|2
 Domesday|Cadastro inglês de Guilherme I|3
 Feudo|Terra em troca de fidelidade|1
@@ -952,7 +952,7 @@ Pearl Harbor|Ataque surpresa de dezembro de 1941|1
 Iwo Jima|Ilha da foto da bandeira|3
 Dia D|Desembarque de 6 de junho de 1944|1
 Omaha|Praia mais sangrenta da Normandia|3
-Normandia|Região das praias do Dia D|1
+Normandia|Guilherme saiu dela em 1066|2
 Overlord|Codinome da invasão da Normandia|3
 Arnhem|Uma ponte longe demais|3
 Ardenas|Última ofensiva alemã no Ocidente|3
@@ -961,7 +961,7 @@ Anexo|Esconderijo de Anne Frank|2
 Gueto|O (?) de Varsóvia se levantou em 1943|2
 Varsóvia|Cidade do gueto e de um pacto|2
 Schindler|Industrial de uma lista|2
-Lista|Schindler fez uma que salvava vidas|1
+Lista|McCarthy dizia ter uma de comunistas|3
 Pogrom|Ataque a judeus no Império Russo|2
 Nuremberg|Tribunal dos nazistas|1
 Hiroshima|Primeira cidade atingida pela bomba atômica|1

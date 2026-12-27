@@ -272,7 +272,7 @@ Carimbó|Ritmo do Pará com nome de tambor|2
 Lambada|Dança colada que girou o mundo em 1989|1
 Brega|Romântico assumido, de Reginaldo Rossi|1
 Arrocha|Bolero baiano de teclado e aperto|2
-Mangue|Lama que deu beat no Recife|2
+Mangue|Chico Science fincou uma antena nele|2
 Boi|O Garantido é vermelho, o Caprichoso é azul|1
 Toada|Canção do boi de Parintins|2
 Aboio|Canto do vaqueiro para a boiada|2
@@ -621,7 +621,7 @@ Marília|Mendonça, rainha da sofrência|1
 Sofrência|Dor de cotovelo sertaneja|1
 Erasmo|Tremendão, parceiro do Rei|1
 Tremendão|Apelido de Erasmo Carlos|2
-Wanderléa|Ternurinha da Jovem Guarda|2
+Wanderléa|"Pare o Casamento" é dela|2
 Guarda|Jovem, mandava tudo para o inferno|1
 Detalhes|Miudezas de um amor, segundo Roberto Carlos|2
 Calhambeque|Carro velho do jovem Roberto|1
@@ -1192,11 +1192,11 @@ Jobim|Tom que virou aeroporto|1
 Elis|Pimentinha da música brasileira|1
 Regina|Segundo nome de Elis|1
 Buarque|Sobrenome de quem viu a banda passar|1
-Caetano|Foi sem lenço, sem documento|1
+Caetano|Leãozinho, Sampa e caracóis|1
 Gil|Baiano que mandou aquele abraço|1
 Gal|A Costa da Tropicália|1
 Bethânia|Irmã de Caetano|1
-Mutantes|Banda de Rita Lee, Arnaldo e Sérgio|1
+Mutantes|Tocaram com Gil "Domingo no Parque"|2
 Rita|Lee, a padroeira da ovelha negra|1
 Raul|Metamorfose ambulante|1
 Seixas|Sobrenome do Maluco Beleza|1

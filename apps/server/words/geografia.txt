@@ -2,7 +2,7 @@
 Irã|A Pérsia, desde 1935|2
 Omã|Sultanato na esquina da Arábia|2
 Togo|Tripa de terra entre Gana e Benim|2
-Mali|País de Timbuktu|2
+Mali|Terra do blues do deserto|3
 Peru|Tem Machu Picchu e não tem glu-glu|1
 Cuba|Ilha em forma de crocodilo no Caribe|1
 Chile|País tão comprido que mal cabe no mapa|1
@@ -154,7 +154,7 @@ Moscou|Terceira Roma, dizem os russos|2
 Budapeste|Duas cidades costuradas pelo Danúbio|2
 Belgrado|Cidade branca onde o Sava encontra o Danúbio|2
 Ancara|Capital turca, para surpresa de Istambul|2
-Istambul|Já foi Bizâncio e Constantinopla|1
+Istambul|Cidade com um pé em cada continente|1
 Cairo|Vizinha das pirâmides|1
 Trípoli|Capital de três cidades, no nome|2
 Túnis|Quase leva o nome do país inteiro|2
@@ -311,7 +311,7 @@ Palmira|Ruínas no deserto sírio|3
 Babel|Torre que explica tanta língua|2
 Ur|Cidade suméria de duas letras|2
 Tiro|Porto fenício da púrpura|3
-Samarcanda|Joia da Rota da Seda|3
+Samarcanda|Azulejo azul no Uzbequistão|3
 # Moedas
 Iene|Paga o sushi em Tóquio|1
 Iuane|Dinheiro com o rosto de Mao|2
@@ -337,7 +337,7 @@ Pula|Moeda de Botsuana que quer dizer chuva|3
 Taka|Paga a costureira em Daca|3
 Peso|Moeda que a balança mexicana aceita|2
 Sol|Moeda do Peru que nasce todo dia|2
-Bolívar|Moeda venezuelana com nome de libertador|2
+Bolívar|Perde zeros em Caracas|2
 Quetzal|Ave e dinheiro da Guatemala|2
 Lempira|Moeda hondurenha com nome de cacique|3
 Colón|Moeda costa-riquenha e um genovês|3
@@ -404,7 +404,7 @@ Yukon|Rio da corrida do ouro, do Canadá ao Alasca|3
 Zambeze|Rio que despenca em Vitória|2
 Limpopo|Rio do elefante de Kipling|3
 Okavango|Rio que não chega a mar nenhum|3
-Rubicão|Rio que César atravessou sem volta|2
+Rubicão|Riacho italiano de fama enorme|3
 # Rios do Brasil
 Paranaíba|Junta-se ao Grande e forma outro|3
 Parnaíba|Rio do delta entre Piauí e Maranhão|2
@@ -545,7 +545,7 @@ Salinidade|Quase dez vezes maior no Mar Morto|2
 Salina|Lavoura branca de Mossoró|2
 Farol|Pisca na costa para ninguém bater|1
 Atracar|Encostar o navio no cais|1
-Tsunami|Onda de porto, em japonês|1
+Tsunami|O mar recua antes dele|1
 Iceberg|Mostra um décimo do que é|1
 Banquisa|Mar congelado das regiões polares|3
 # Montanhas, desertos e relevo
@@ -645,7 +645,7 @@ Tremor|A terra o sente antes da mesa|2
 Sismo|Terremoto, para o jornal português|2
 Terremoto|Treino obrigatório nas escolas japonesas|1
 Richter|Americano da escala de terremotos|1
-Epicentro|Bem em cima do foco|2
+Epicentro|Alfinete no mapa do sismólogo|2
 Pangeia|Continente único antes da separação|2
 Gondwana|Sul da Pangeia|3
 Laurásia|Norte da Pangeia|3
@@ -734,7 +734,7 @@ Inverno|Junho no Sul, dezembro no Norte|1
 Verão|Janeiro aqui, julho lá|1
 Solstício|Dia mais longo ou mais curto do ano|2
 Equinócio|Dia e noite empatam|2
-Zênite|Ponto bem acima da cabeça|2
+Zênite|O Sol a pino está nele|2
 Aurora|Boreal, luz dos polos|2
 Isoterma|Linha que une temperaturas iguais|2
 Altitude|Falta de ar em La Paz|2

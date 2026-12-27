@@ -606,7 +606,7 @@ Ledecky|Americana imbatível nos 800 metros|3
 Weissmuller|Nadador que virou Tarzan|3
 Tarzan|Papel do nadador Johnny Weissmuller|1
 Prancha|Companheira do surfista|1
-Onda|O surfista espera por ela|1
+Onda|Medina entra no tubo dela|1
 Tubo|Corredor de água do surfista|2
 Aéreo|Manobra que tira a prancha da onda|2
 Quilha|Dá rumo à prancha e ao barco|2
@@ -659,7 +659,7 @@ Kahena|Parceira de Martine|3
 Scheidt|Robert do Laser|2
 Amyr|Klink, remou da África à Bahia|2
 Klink|Atravessou o Atlântico a remo|2
-Bote|Barco pequeno ou ataque de cobra|1
+Bote|Zagueiro bom dá na hora certa|2
 Skiff|Barco estreito de um remador só|3
 Caiaque|Barco de origem inuíte|1
 Canoagem|Modalidade de Isaquias|1
@@ -831,7 +831,7 @@ Slick|Pneu sem sulcos|2
 Capacete|O (?) de Senna era amarelo|1
 Macacão|Roupa à prova de fogo do piloto|1
 Cockpit|Escritório apertado do piloto|1
-Motor|Coração do carro|1
+Motor|Quebra na última volta do azarado|2
 Asa|Aqui ela segura o carro no chão|2
 Aerofólio|Pressiona o carro contra a pista|1
 Chicane|Curva em ziguezague|2
@@ -1060,7 +1060,7 @@ Giro|Volta italiana da camisa rosa|2
 Merckx|Belga apelidado de Canibal|3
 Indurain|Espanhol de cinco Tours seguidos|3
 Hipismo|Esporte em que um atleta come feno|1
-Sela|Assento do cavaleiro|1
+Sela|Jóquei leva a mais leve possível|2
 Estribo|Apoio do pé do cavaleiro|1
 Rédea|Volante do cavalo|1
 Galope|Mais rápido que o trote|1

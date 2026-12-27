@@ -30,7 +30,7 @@ Proa|A parte da nau que chega primeiro|1
 Popa|A parte da nau que se despede do Tejo|1
 Tejo|Rio de onde partiam as caravelas|1
 Sagres|Escola náutica que talvez nem tenha havido|2
-Ceuta|Primeira conquista portuguesa na África|2
+Ceuta|O infante Henrique estreou lá em 1415|3
 Lisboa|Tremeu em 1755 e viu a corte fugir em 1807|1
 Esquadra|A (?) de 1500 saiu com treze navios|1
 Escorbuto|Tirava dentes e vidas em alto-mar|1
@@ -146,7 +146,7 @@ Pacto|O (?) colonial só favorecia um lado|1
 Monopólio|Só a Coroa vendia|1
 Estanco|Exclusividade régia sobre sal e tabaco|3
 Sal|Monopólio régio que ardia no bolso|2
-Dízimo|Décima parte devida à Igreja|1
+Dízimo|Imposto do açúcar para a Ordem de Cristo|3
 Foral|Carta com direitos e deveres do donatário|2
 Câmara|Reunia os "homens bons" da vila|2
 Ouvidor|Juiz da colônia e rua chique do Rio|2
@@ -221,7 +221,7 @@ Henrique|Dias, comandante negro em Guararapes|2
 Vidal|De Negreiros, herói de Guararapes|3
 Post|Frans que pintou o Nordeste holandês|3
 Frans|Prenome do paisagista de Nassau|3
-Eckhout|Retratou os povos do Brasil holandês|3
+Eckhout|Albert, colega de Frans Post no Recife|3
 Companhia|A (?) das Índias Ocidentais tomou Olinda|2
 Voador|Boi que Nassau exibiu na ponte|2
 Florim|Moeda do Recife holandês|3
@@ -856,7 +856,7 @@ Senta a pua|Grito dos pilotos brasileiros na Itália|3
 Parnamirim|Base potiguar, Trampolim da Vitória|3
 Submarino|Afundou navios e nos levou à guerra|1
 Gasogênio|Movia carro a carvão na guerra|2
-Zweig|Autor de "Brasil, País do Futuro"|2
+Zweig|Austríaco que se exilou em Petrópolis|2
 Welles|Filmou jangadeiros cearenses em 1942|2
 # 1945 a 1964
 Dutra|Marechal que fechou os cassinos|2
@@ -972,8 +972,8 @@ Arena|Partido oficial da ditadura|1
 Novembrada|Vaia a Figueiredo em Florianópolis|3
 ABC|Berço paulista das greves de 1978 (sigla)|1
 Riocentro|Lá a bomba explodiu no colo errado|2
-Abdias|Nascimento, do Teatro Experimental do Negro|3
-Lélia|Gonzalez do "pretuguês"|3
+Abdias|Senador do quilombismo|3
+Lélia|Pensou a amefricanidade|3
 Beatriz|Nascimento, historiadora dos quilombos|3
 Dante|De Oliveira, da emenda das Diretas|2
 Emenda|Faltaram 22 votos à das Diretas|1

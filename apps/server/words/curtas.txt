@@ -670,7 +670,7 @@ Cela|Quarto de monge ou de preso|1
 Cena|Hitchcock aparecia em uma de cada filme|1
 Cedo|Hora em que Deus ajuda|1
 Chef|Manda na cozinha|1
-Cipó|Transporte público do Tarzan|1
+Cipó|Vira corda, cesto e balanço|1
 Cine|Sala escura, para os íntimos|1
 Clipe|Segura papéis e aconselhava no Word|1
 Coar|Verbo do café passado|1
@@ -761,7 +761,7 @@ Gula|Pecado do rodízio|1
 Guru|Conselheiro que sobe a montanha|1
 Haia|Sede do tribunal internacional|1
 Hera|Trepadeira, ou a mulher de Zeus|1
-Hulk|Verde de raiva|1
+Hulk|Bruce Banner sem paciência|1
 Ídolo|Tem altar ou fã-clube|1
 Ilha|Nenhum homem é uma, disse Donne|1
 Inca|Povo de Machu Picchu|1
@@ -951,13 +951,13 @@ Vírus|Resfria gente e computador|1
 Visa|Bandeira de cartão, ou tem em mira|1
 Voto|Só vale se for à urna|1
 Zebu|Boi com corcova|1
-Zero|Invenção que não vale nada à esquerda|1
+Zero|James Bond tem dois no código|1
 Zona|Bagunça, ou setor do mapa|1
 Raul|Seixas, o maluco beleza|1
 Rita|Lee de Desculpe o Auê|1
 Caio|Fernando Abreu, ou levo um tombo|2
 Enzo|O Ferrari de carne e osso|2
-Inês|É morta, e depois foi rainha|1
+Inês|Camões chorou a morte dela|2
 Íris|Flor de Van Gogh, ou a cor do olho|1
 Noel|Rosa da Vila, ou velhinho de dezembro|1
 Omar|Sharif, o Doutor Jivago|2
@@ -1108,7 +1108,7 @@ Dente|O (?) de leite rende moeda|1
 Deusa|Afrodite ou Atena|1
 Diabo|Mora nos detalhes|1
 Digno|Merecedor|1
-Dieta|Sempre começa na segunda-feira|1
+Dieta|Some diante do rodízio|1
 Disco|O (?) voador nunca foi encontrado|1
 Dobra|Origami é uma atrás da outra|1
 Dogma|Verdade que não aceita pergunta|1
@@ -1167,7 +1167,7 @@ Greve|Braços cruzados em conjunto|1
 Grego|Língua de quem não se faz entender|1
 Grito|O (?) de Munch não faz barulho|1
 Grupo|O (?) da família tem bom dia com flor|1
-Harpa|Instrumento de anjo|1
+Harpa|Quarenta e sete cordas e sete pedais|3
 Herói|Hércules ou Homem-Aranha|1
 Hiato|Encontro de vogais que se separam|1
 Hiena|Ri sem motivo na savana|1
@@ -1182,7 +1182,7 @@ Igual|Farinha do mesmo saco|1
 Ímpar|Perde quando os dedos somam quatro|2
 Irmão|Caim teve um|1
 Istmo|Terra estreita entre dois mares|1
-Jarra|Suco para a mesa inteira|1
+Jarra|Flor ou refresco, conforme a visita|1
 Jaula|Quarto do leão no zoológico|1
 Jeito|O brasileiro sempre dá um|1
 Jovem|Werther, que sofria|2
@@ -1196,7 +1196,7 @@ Largo|O (?) do Machado é praça carioca|2
 Laser|Luz de sabre e de leitor|1
 Latim|Língua morta que ainda assina leis|1
 Leigo|Quem não entende do assunto|1
-Leite|Não adianta chorar o derramado|1
+Leite|Vira espuma no cappuccino|1
 Lento|Como a tartaruga que venceu a lebre|1
 Letra|Médico tem uma ilegível|1
 Libra|Moeda inglesa no zodíaco|1
@@ -1314,7 +1314,7 @@ Susto|Cura soluço, dizem|1
 Tango|Dança argentina para dois|1
 Tarde|Antes isso do que nunca|1
 Tempo|Einstein provou que é relativo|1
-Tenor|A voz de Pavarotti|1
+Tenor|Voz do galã na ópera|2
 Terra|Terceiro planeta a partir do Sol|1
 Tigre|Calvin tem um de pelúcia|1
 Tinta|O polvo solta, a impressora cobra caro|1
@@ -5111,7 +5111,7 @@ Cavar|Fazer como o tatu|1
 Cegar|Tirar o fio da faca|2
 Cento|Medida de salgadinhos de festa|1
 Cerco|O que os gregos fizeram a Troia|2
-Cerol|Cola com vidro na linha da pipa|1
+Cerol|Corta o céu e dá multa|2
 Cetim|Tecido brilhante da fita de presente|2
 Ceva|Engorda do porco, ou cerveja gaúcha|2
 Chaga|Marca nas mãos de São Francisco|2

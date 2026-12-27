@@ -591,7 +591,7 @@ Torre|A (?) de Pisa não sabe ficar reta|1
 Eiffel|Engenheiro que Paris levou a mal|2
 Muxarabi|Treliça árabe para ver sem ser visto|3
 Taipa|Parede de barro socado|3
-Adobe|Tijolo cru, ou dona do Photoshop|2
+Adobe|A mesquita de Djenné é feita dele|3
 Fachada|Rosto do prédio|1
 Maquete|Prédio em miniatura|1
 Planta|Desenho da casa vista de cima|1
@@ -991,11 +991,11 @@ Hamlet|Príncipe da dúvida|1
 Iago|Envenenou os ouvidos de Otelo|2
 Otelo|Mouro que o ciúme cegou|1
 Macbeth|Nome que dá azar dizer no teatro|2
-Lear|Rei que dividiu o reino entre as filhas|2
+Lear|Rei louco na tempestade|2
 Próspero|Mago de A Tempestade|2
 Puck|Duende do sonho de Shakespeare|2
 Globe|Teatro redondo de Shakespeare|2
-Molière|Passou mal em cena em O Doente Imaginário|2
+Molière|Fez rir do avarento e do burguês|2
 Tartufo|Falso devoto de Molière|2
 Avarento|Harpagão, em Molière|2
 Racine|Autor trágico de Fedra|3
@@ -1048,7 +1048,7 @@ Abdias|Fundou o Teatro Experimental do Negro|3
 Municipal|Teatro da Semana de 22|1
 Semana|A (?) de Arte Moderna foi em 1922|1
 Guaíra|Grande teatro de Curitiba|3
-Scala|Teatro de ópera em Milão|1
+Scala|Vaiou Pavarotti em 1992|3
 Garnier|Ópera parisiense do fantasma|3
 Libreto|Texto da ópera|2
 Diva|Estrela da ópera, com ou sem chilique|1

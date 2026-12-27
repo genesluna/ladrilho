@@ -1010,7 +1010,7 @@ Karim|Aïnouz de Madame Satã|3
 Satã|Madame da Lapa, papel de Lázaro Ramos|2
 Lázaro|Ramos que copiava|2
 Ramos|Lázaro, ou o autor filmado em Vidas Secas|2
-Selton|Mello de O Palhaço|2
+Selton|Voz de Kuzco e cara de Chicó|2
 Mello|Selton, o Chicó do cinema|2
 Arraes|Guel de O Auto da Compadecida|3
 Santoro|Rodrigo que foi Xerxes|2
@@ -1018,7 +1018,7 @@ Xerxes|Rei persa de Rodrigo Santoro|3
 Montenegro|Fernanda indicada por Central do Brasil|1
 Torres|Fernanda de Ainda Estou Aqui|1
 Fernanda|Mãe ou filha, as duas foram ao Oscar|1
-Eunice|Paiva em Ainda Estou Aqui|2
+Eunice|Papel de Fernanda, a filha e a mãe|2
 Leila|Diniz de Todas as Mulheres do Mundo|2
 Diniz|Leila que foi grávida à praia de biquíni|2
 Furtado|Jorge de Ilha das Flores|3
@@ -1229,7 +1229,7 @@ Didi|Trapalhão cearense|1
 Odete|Roitman: quem a matou?|1
 Nazaré|Vilã de escada e meme|2
 Viúva|Porcina, a que foi sem nunca ter sido|2
-Carminha|Vilã de Avenida Brasil|1
+Carminha|Adriana Esteves no lixão|2
 Novela|Vício das nove da noite|1
 Anime|Desenho japonês|1
 Groot|Árvore de uma frase só|2
