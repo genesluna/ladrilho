@@ -1223,14 +1223,16 @@ Ar|Condicionado, põe a firma em guerra fria|1
 Ar|Fica no (?) quando ninguém anota a decisão|1
 Rede|Caiu, e o escritório foi tomar café|1
 Rede|De contatos, lembrada no desemprego|2
+Meia|(?) hora: a reunião que dura noventa minutos|1
+Meia|(?)-verdade: relatório do otimista|1
 Sol|Choveu no feriado, voltou na segunda|1
 Sol|Da tarde, bate na parede e apaga o slide|1
-IA|Faz o slide e põe seis dedos na mão (sigla)|1
-IA|Resume a reunião que ninguém ouviu (sigla)|1
 Cor|O cliente só pediu para mudar a (?)|1
 Cor|Três semanas de reunião para a do botão|1
 Pós|No currículo, em andamento desde 2019|2
 Pós|(?)-venda: o sorriso acaba, a fila começa|1
+Em|(?) breve, promete o site desde 2019|1
+Em|(?) análise: status de quem esqueceu|1
 CV|Nele, todo inglês é fluente (sigla)|1
 CV|O recrutador o lê em segundos (sigla)|2
 Quem|(?) ficou de fazer a ata?|1
@@ -1255,8 +1257,6 @@ Olho|No relógio, desde as cinco e meia|1
 Olho|O (?) do dono engorda o gado e a planilha|1
 Zero|Recomeçar do (?), porque não salvou|1
 Zero|E-mails na caixa de entrada, diz a lenda|2
-Zap|Do chefe, no domingo, dá calafrio|2
-Zap|Áudio de seis minutos chega por ele|1
 Fax|Era o PDF com barulho e bobina|2
 Fax|Enviado, pedia ligação: chegou aí?|2
 Tiro|No pé: cortar o café da equipe|1
