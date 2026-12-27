@@ -1418,8 +1418,6 @@ Ri|No erro de gravação, todo o elenco (?)|1
 Ri|A claque (?) até da piada ruim|1
 Pó|No que o vampiro vira de manhã|1
 Pó|De fada, faz Wendy voar|2
-Tigre|Mike Tyson tinha um em Se Beber, Não Case|2
-Tigre|Dividiu o bote com o menino Pi|1
 Fogo|Hanks fez um na ilha e berrou de orgulho|1
 Fogo|Carruagens de (?), corrida em câmera lenta|1
 VJ|Projeta imagens na mesma festa do DJ (sigla)|2
@@ -1472,8 +1470,6 @@ Nome|Falta ao pistoleiro de Clint Eastwood|2
 Nome|Muda a cada passaporte do espião|1
 FBI|Chega e toma o caso do xerife (sigla)|1
 FBI|Donnie Brasco, por baixo do disfarce (sigla)|3
-Paz|Viemos em (?), mentem os marcianos de Burton|2
-Paz|Mundial, desejo de toda miss no filme|1
 Cofre|Fica atrás do quadro, e todo ladrão sabe|1
 Cofre|Abre com estetoscópio, no cinema|1
 IA|Rejuvenesce o ator sem bisturi (sigla)|2
@@ -1482,3 +1478,7 @@ Apito|Salvou Rose no mar gelado|2
 Apito|O capitão Von Trapp chama os filhos com ele|2
 Pé|O esquerdo deu o Oscar a Daniel Day-Lewis|2
 Pé|Tarantino adora dar close em um|2
+Banho|Janet Leigh não terminou o seu|2
+Banho|De sangue, Carrie ganhou um no baile|2
+Ouro|Cobriu o corpo inteiro em Goldfinger|2
+Ouro|C-3PO parece feito dele|1
