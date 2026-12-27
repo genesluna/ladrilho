@@ -1072,3 +1072,60 @@ Nude|Batom que finge não estar ali|1
 Denim|Azul índigo por fora, branco por dentro|3
 Matiz|Gira na roda de cores|3
 Stijl|Mondrian e Rietveld na mesma revista|3
+Ala|Cada braço do museu, na planta|2
+Par|Fontes que combinam formam um|2
+Cera|Giz de (?): a primeira caixa de cores|1
+Pós|(?)-moderno: ironizou o menos é mais|3
+Carta|(?) de cores: decide entre dois brancos|2
+Cama|(?) de gato: desenho de barbante nos dedos|2
+Casal|A namoradeira foi feita para um|2
+Contra|(?)forma: vazio dentro da letra O|3
+Pano|Tela do costureiro|1
+Chá|O bule da Bauhaus foi feito para ele|3
+Poda|Jardim de bichos verdes depende dela|2
+Normal|Modo de mesclagem que não faz nada|3
+Coco|Chanel, para os íntimos|1
+Mala|Só ganhou rodinhas nos anos 70|2
+Oco|Manequim de vitrine é assim|2
+Coroa|Logo da Rolex|2
+Alma|Parte central da viga em I|3
+Bala|Bullet do slide, ao pé da letra|2
+Sem|(?) serifa: assim é a Arial|2
+Polo|Camisa do jacaré|1
+Mola|Faz a ponta da caneta saltar|1
+Amor|O coração de Milton Glaser quer dizer isso|2
+Tour|Boas-vindas do aplicativo em cinco balões|2
+Alto|(?)-relevo: figura que salta da parede|2
+Nós|Macramê é feito deles|2
+Pedal|Acelera a máquina de costura|2
+Carro|Nasce em argila no estúdio de design|3
+Três|Listras da Adidas|1
+Oito|Duas bolinhas empilhadas|1
+Era|A (?) Disco brilhou em lantejoulas|2
+Pinta|(?) e borda: faz o que quer|2
+Mono|(?)espaçada: fonte de máquina de escrever|2
+Flor|Estampa de camisa havaiana|1
+Seca|Tinta em que já se pode encostar|1
+Zum|Dois dedos se abrindo na tela|1
+Óptica|Ilusão (?): linhas retas que parecem tortas|2
+Terra|Siena é um tom dela|2
+Boneca|Maquete do livro, na gráfica|3
+Guia|Linha de apoio que não sai no impresso|2
+Verão|Coleção desfilada em pleno frio|2
+Boa|(?) forma: princípio da Gestalt|3
+Abre|Toque no sanduíche e o menu (?)|2
+Risca|(?) de giz: listra fina do terno|2
+Escama|Paetê de sereia|1
+Ruga|O retoque some com ela na capa|1
+Lençol|De elástico, ninguém sabe dobrar|1
+Pipa|Seda, vareta e rabiola|1
+Realce|Amarelo em cima do texto importante|2
+Durar|O que o plástico faz demais|2
+Arame|Calder fez um circo dele|3
+Lenço|Quadrado de seda da Hermès|2
+Voar|Da Vinci desenhou máquinas para isso|1
+Maior|Logo que o cliente sempre quer|1
+Pomada|Modela o topete sem ser gel|2
+Acima|(?) da dobra: o que se vê sem rolar|2
+Leite|Morava em saquinho, hoje é de caixinha|1
+Bota|A Chelsea tem elástico do lado|3

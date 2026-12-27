@@ -1087,3 +1087,32 @@ Anzol|A isca esconde|1
 Praga|Gafanhoto no Egito, por exemplo|1
 Vácuo|A embalagem do café é a (?)|1
 Tosca|Mata Scarpia com a faca do jantar|3
+Cadê|(?) o print do erro?|1
+Mas|Passou em tudo, (?) o cliente reclamou|1
+Câmara|A (?) de eco devolve só a sua opinião|2
+Sem|Teste (?) asserção não prova nada|2
+Mola|Peça do colchão que o teste aperta mil vezes|2
+Basta|Um contraexemplo (?) para derrubar a regra|2
+Seis|Meta de sigmas de quem odeia defeito|2
+Tremor|Assusta o sismógrafo|1
+Míope|Falha no teste das letrinhas na parede|1
+Zum|Revela o pixel fora do lugar|2
+Terra|Redonda, apesar de certos vídeos|1
+Testa|O usuário (?) em produção, sem saber|1
+Nem|(?) todo cisne é branco|2
+Galo|Calombo de quem testou a quina com a cabeça|1
+Cento|Cem por (?) de cobertura, zero de garantia|2
+Pingo|Torneira reprovada deixa cair um|1
+Larva|Bug em fase beta|2
+Mente|O polígrafo tenta pegar quem (?)|1
+Passa|Teste que (?) de primeira dá desconfiança|2
+Troco|Convém contar antes de sair da padaria|1
+Chá|Fisher testou se a dama sabia prová-lo|3
+Anti|(?)doping: exame que tira medalha|1
+Tara|Desconta-se antes de confiar na balança|2
+Sob|(?) controle: frase dita antes do incidente|1
+Gás|Espuma de sabão denuncia o vazamento dele|2
+Dar|(?) errado é a vocação do protótipo|2
+Pai|O DNA diz quem é|1
+Pele|O teste de alergia começa nela|1
+Será|(?) que era só cache?|2
