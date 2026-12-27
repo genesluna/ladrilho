@@ -24,9 +24,14 @@ beforeEach(() => {
   } as unknown as WordsService);
 });
 
-function sit(name: string, person?: unknown, code?: string, token?: string) {
+function dial(readyState = 1) {
   const got: ServerMsg[] = [];
-  const socket = { OPEN: 1, readyState: 1, send: (text: string) => got.push(JSON.parse(text) as ServerMsg), close: () => {} } as unknown as WebSocket;
+  const socket = { OPEN: 1, readyState, send: (text: string) => got.push(JSON.parse(text) as ServerMsg), close: () => {} } as unknown as WebSocket;
+  return { got, socket };
+}
+
+function sit(name: string, person?: unknown, code?: string, token?: string) {
+  const { got, socket } = dial();
   rooms.join(socket, { t: 'join', name, color: 0, avatar: 0, code, person, token } as Extract<ClientMsg, { t: 'join' }>);
   const welcome = got.find((m) => m.t === 'welcome')!;
   return { got, socket, code: welcome.room.code, token: welcome.token };
@@ -100,6 +105,24 @@ it('a página que abre com a conexão se fechando não foi enviada, e também s�
   expect(touched.map((t) => t.people)).toEqual([[ANA]]);
   rooms.drop(bia.socket);
   sit('Bia', BIA, ana.code, bia.token);
+  expect(touched[1]).toEqual({ used: touched[0].used, people: [BIA] });
+});
+
+it('quem entra ou volta com a conexão já se fechando não ganha lugar nem histórico, e pode tentar de novo', async () => {
+  const ana = sit('Ana', ANA);
+  const bia = sit('Bia', BIA, ana.code);
+  rooms.drop(bia.socket);
+  await start(ana.socket);
+  const ask = (more: object) => {
+    const { got, socket } = dial(2);
+    rooms.join(socket, { t: 'join', name: 'Alguém', color: 0, avatar: 0, code: ana.code, ...more } as Extract<ClientMsg, { t: 'join' }>);
+    expect(got).toEqual([]);
+  };
+  ask({ person: 'c'.repeat(32) });
+  ask({ person: BIA, token: bia.token });
+  expect(touched.map((t) => t.people)).toEqual([[ANA]]);
+  const back = sit('Bia', BIA, ana.code, bia.token);
+  expect(back.got.find((m) => m.t === 'welcome')!.room.players).toHaveLength(2);
   expect(touched[1]).toEqual({ used: touched[0].used, people: [BIA] });
 });
 

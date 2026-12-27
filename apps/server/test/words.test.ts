@@ -1,5 +1,5 @@
 import { generateSoftly } from '@ladrilho/engine';
-import type { ThemeId } from '@ladrilho/shared';
+import type { Level, ThemeId } from '@ladrilho/shared';
 import { PGlite } from '@electric-sql/pglite';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { migrate, type Db } from '../src/db/db.ts';
@@ -177,6 +177,27 @@ describe('palavras no Postgres', () => {
     await rested();
     expect(await pick()).toBe('Do tema');
     await words.seed(files);
+  });
+
+  it('depois do descanso, a dica que combina mais com a dificuldade ganha até da inédita e da dica do tema', async () => {
+    const own = (theme: ThemeId, clue: string, level: Level): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level });
+    const pick = async (theme: ThemeId, level: Level) => {
+      const { main, filler } = await words.deal([theme], level, US);
+      return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
+    };
+    const seenAgo = async (clue: string, days: number) => {
+      await words.touch([{ grid: 'ZZZ', clue }], US);
+      await db.query(`update seen_clues set seen_at = now() - make_interval(days => $2) where clue = $1`, [clue, days]);
+    };
+    await words.seed({ curtas: [...files.curtas, own('curtas', 'Fácil e vista', 1), own('curtas', 'Inédita', 2)] });
+    await seenAgo('Fácil e vista', 90);
+    expect(await pick('mistura', 1)).toBe('Fácil e vista');
+    await words.seed({ curtas: files.curtas, dev: [...files.dev, own('dev', 'Do tema', 1)], qa: [...files.qa, own('qa', 'De fora', 3)] });
+    await seenAgo('Do tema', 90);
+    await seenAgo('De fora', 70);
+    expect(await pick('dev', 3)).toBe('De fora');
+    await words.seed(files);
+    await rested();
   });
 
   /** Preferência da palavra e a dica escolhida, para quem está na mesa. */

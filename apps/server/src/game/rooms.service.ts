@@ -35,7 +35,8 @@ export class RoomsService {
   constructor(@Inject(WordsService) private readonly words: WordsService) {}
 
   join(socket: WebSocket, msg: Extract<ClientMsg, { t: 'join' }>) {
-    if (this.bySocket.has(socket)) return;
+    // Com a conexão se fechando, a pessoa ganharia o lugar e a página contaria como vista sem que nada chegasse a ela.
+    if (!reachable(socket) || this.bySocket.has(socket)) return;
     const back = typeof msg.token === 'string' ? [...this.seats.values()].find((s) => s.token === msg.token) : undefined;
     if (back && (!msg.code || back.room.code === msg.code)) return this.resume(back, socket);
 

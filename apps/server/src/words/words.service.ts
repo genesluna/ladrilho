@@ -37,7 +37,10 @@ const fatigue = (age: number | null) => (age === null ? 0 : TIRED * Math.max(0, 
  * já tirava da grade a do tema pedido.
  */
 const SEEN = 3;
-/** Entre as dicas da mesma palavra, a descansada ganha de qualquer cansada, a inédita da já vista, e a mais antiga da mais recente. */
+/**
+ * Entre as dicas da mesma palavra, a descansada ganha de qualquer cansada. No mesmo nível e tema, a inédita ganha da já
+ * vista, e a mais antiga da mais recente.
+ */
 const stale = (age: number | null) => {
   if (age === null) return 0;
   return age < REST_DAYS ? 100 - age : SEEN + REST_DAYS / (age + REST_DAYS);
