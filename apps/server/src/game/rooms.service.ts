@@ -20,7 +20,7 @@ interface Seat {
   /** Código do navegador, para saber o que a pessoa já viu. Não vai para os outros nem para o log. */
   person: string;
   socket: WebSocket | null;
-  /** Uma página abriu enquanto a pessoa estava sem conexão. */
+  /** Uma página abriu e não chegou a esta pessoa. */
   missed?: boolean;
   timer?: NodeJS.Timeout;
 }
@@ -132,10 +132,10 @@ export class RoomsService {
     return room;
   }
 
-  /** A página só conta como vista para quem a recebeu. Quem está sem conexão a vê ao voltar, se voltar. */
+  /** A página só conta como vista para quem a recebeu. Quem está sem conexão, ou com ela no fim, a vê se voltar. */
   private dealt(room: Room, used: Used[]) {
-    for (const seat of this.seats.values()) if (seat.room === room && !seat.socket) seat.missed = true;
-    void this.words.touch(used, this.people(room, (s) => !!s.socket));
+    for (const seat of this.seats.values()) if (seat.room === room && !reachable(seat.socket)) seat.missed = true;
+    void this.words.touch(used, this.people(room, (s) => reachable(s.socket)));
   }
 
   /** Os códigos de quem tem lugar na mesa. Duas abas do mesmo navegador são um código só. */
@@ -156,6 +156,8 @@ function iceServers(): RTCIceServer[] {
   return list;
 }
 
+const reachable = (socket: WebSocket | null) => !!socket && socket.readyState === socket.OPEN;
+
 function deliver(socket: WebSocket, msg: ServerMsg) {
-  if (socket.readyState === socket.OPEN) socket.send(JSON.stringify(msg));
+  if (reachable(socket)) socket.send(JSON.stringify(msg));
 }

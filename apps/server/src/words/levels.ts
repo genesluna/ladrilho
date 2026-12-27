@@ -1,17 +1,21 @@
 /** `pnpm --filter @ladrilho/server levels [tema…]`: o que cada nível de partida põe na grade, e em quanto tempo. */
 import { generateSoftly } from '@ladrilho/engine';
-import { LEVELS, type ThemeId } from '@ladrilho/shared';
+import { LEVELS } from '@ladrilho/shared';
 import { PGlite } from '@electric-sql/pglite';
 import { migrate, type Db } from '../db/db.ts';
+import { asThemes } from './args.ts';
 import { readWords, type Entry } from './files.ts';
 import { WordsService } from './words.service.ts';
 
 const RUNS = 3;
+const asked = process.argv.length > 2 ? process.argv.slice(2) : ['mistura'];
+// Cada tema é uma mesa à parte.
+const tables = asked.map((id) => asThemes([id]));
 const db = new PGlite() as unknown as Db;
 await migrate(db);
 const words = new WordsService(db);
 await words.seed(readWords());
-for (const theme of (process.argv.length > 2 ? process.argv.slice(2) : ['mistura']) as ThemeId[])
+for (const [theme] of tables)
   for (const { id, name } of LEVELS) {
     const count = { 1: 0, 2: 0, 3: 0 };
     let own = 0;

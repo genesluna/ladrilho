@@ -143,9 +143,17 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
 - **Nada é retirado do sorteio.** Sem as curtas, nenhuma grade fecha, e tirar à força as que saíram há pouco já deixou
   grades sem fechar.
 - Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair. A que nunca
-  saiu passa na frente mesmo das que já descansaram (`SEEN`), mas não tira o lugar da dica do tema pedido.
+  saiu passa na frente mesmo das que já descansaram (`SEEN`).
+- Entre temas, a dica do tema pedido vale mais (`ON_THEME`). Durante os 60 dias em que descansa, ela cede a vez a uma de
+  outro tema que a mesa não viu ou que já descansou. Depois disso volta a ganhar, salvo se a de fora for inédita e combinar
+  melhor com a dificuldade da partida.
 - Conta como saída a página que abriu, e só para quem a recebeu. As palavras de uma página que a mesa não chegou a ver
-  não se cansam. Para quem entra no meio ou volta de uma queda de conexão, contam as páginas já abertas.
+  não se cansam. Para quem entra no meio ou volta de uma queda de conexão, contam as páginas já abertas. Quem perdeu
+  uma rodada inteira não a viu.
+- Só as primeiras 48 pessoas diferentes que entram com a rodada em andamento têm essas páginas registradas (`LATE`),
+  contadas na vida toda da mesa. O código vem do navegador, e trocá-lo em laço encheria o banco. As demais jogam normalmente.
+- O que saiu antes de existir esse código foi gravado para o servidor inteiro e ainda cansa para todos, até completar 60
+  dias. Veja [DATABASE.md](DATABASE.md).
 
 Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o
 `repeat` de antes e depois. Acrescentou muitas curtas? Compare também: resposta nova ainda não saiu, o rodízio a

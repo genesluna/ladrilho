@@ -7,14 +7,16 @@
  * O intervalo muda tudo, porque o descanso é contado em dias: compare 2 (várias numa noite), 72 e 168 (uma por semana).
  */
 import { generateSoftly } from '@ladrilho/engine';
-import { PAGES, PAGES_DEFAULT, type Level, type ThemeId } from '@ladrilho/shared';
+import { PAGES, PAGES_DEFAULT, type Level } from '@ladrilho/shared';
 import { PGlite } from '@electric-sql/pglite';
 import { migrate, type Db } from '../db/db.ts';
+import { asThemes } from './args.ts';
 import { readWords } from './files.ts';
 import { returns, spread, type Use } from './returns.ts';
 import { WordsService } from './words.service.ts';
 
 const [theme = 'mistura', level = '2', rounds = '20', gap = '2'] = process.argv.slice(2);
+const themes = asThemes(theme.split('+'));
 const db = new PGlite() as unknown as Db;
 await migrate(db);
 const words = new WordsService(db);
@@ -32,7 +34,7 @@ const themed: number[] = [];
 let slowest = 0;
 let failed = 0;
 for (let round = 0; round < +rounds; round++) {
-  const deal = await words.deal(theme.split('+') as ThemeId[], +level as Level, GROUP);
+  const deal = await words.deal(themes, +level as Level, GROUP);
   const used = new Map<string, string>();
   for (const kind of PAGES_DEFAULT)
     for (let k = 0; k < PAGES[kind].grids; k++) {

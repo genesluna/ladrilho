@@ -156,6 +156,29 @@ describe('palavras no Postgres', () => {
     await rested();
   });
 
+  it('até o 60º dia, a dica vista do tema perde para a de fora; depois, só se a de fora combinar melhor com a dificuldade', async () => {
+    const own = (theme: ThemeId, clue: string, level: 1 | 2): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level });
+    const pick = async () => {
+      const { main, filler } = await words.deal(['dev'], 2, US);
+      return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
+    };
+    const seenAgo = async (clue: string, days: number) => {
+      await words.touch([{ grid: 'ZZZ', clue }], US);
+      await db.query(`update seen_clues set seen_at = now() - make_interval(days => $2) where clue = $1`, [clue, days]);
+    };
+    await words.seed({ dev: [...files.dev, own('dev', 'Do tema', 2)], qa: [...files.qa, own('qa', 'De fora', 2)] });
+    await seenAgo('Do tema', 59);
+    expect(await pick()).toBe('De fora');
+    await seenAgo('Do tema', 60);
+    expect(await pick()).toBe('Do tema');
+    // No médio, a de nível 1 vale menos que a de nível 2.
+    await words.seed({ dev: [...files.dev, own('dev', 'Do tema', 1)] });
+    expect(await pick()).toBe('De fora');
+    await rested();
+    expect(await pick()).toBe('Do tema');
+    await words.seed(files);
+  });
+
   /** Preferência da palavra e a dica escolhida, para quem está na mesa. */
   const drawn = async (grid: string, people: string[]) => {
     const { main, filler } = await words.deal(['mistura'], 2, people);
