@@ -3,6 +3,10 @@
 Ladrilho é um jogo cooperativo de cruzadas diretas, com voz e chat. Monorepo pnpm 9, Node 26.13 ou mais
 novo, TypeScript. Para instalar, rodar e publicar, veja o [README](README.md).
 
+**O que faz este jogo ser bom ou ruim é a qualidade das palavras e das dicas.** É o nosso foco e o nosso diferencial: grade,
+cena, som e código existem para levar uma boa dica à mesa. Entre duas tarefas, a que melhora o acervo vem antes; e nenhuma
+quantidade compensa dica fraca, errada ou repetida. A régua está no [GUIA.md](apps/server/words/GUIA.md#a-régua-da-releitura).
+
 Aqui fica só o que vale para qualquer tarefa. Leia o documento do assunto **antes** de mexer nele, e atualize-o no mesmo PR
 se a mudança o desmentir:
 
@@ -59,8 +63,10 @@ pnpm check                                      # tipos em todos os pacotes
 pnpm test                                       # todos os testes
 pnpm --filter @ladrilho/server test room        # só os arquivos de teste com "room" no nome
 pnpm --filter @ladrilho/server words dev qa     # confere as dicas desses temas
+pnpm --filter @ladrilho/server words:new        # as dicas novas repetem a ideia de outra?
+pnpm --filter @ladrilho/server batch dev .data/lotes/dev-1  # passa um lote de candidatas pelos filtros do guia
 pnpm --filter @ladrilho/server levels dev qa    # o que cada dificuldade põe na grade
-pnpm --filter @ladrilho/server repeat dev 2 20  # quanto as palavras se repetem em 20 rodadas seguidas
+pnpm --filter @ladrilho/server repeat dev+qa+gestao 2 20 168  # quanto as palavras se repetem em 20 rodadas, uma por semana
 pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal
 pnpm --filter @ladrilho/engine bench dev 11 15  # taxa de sucesso e tempo do gerador
 pnpm build                                      # cliente e servidor

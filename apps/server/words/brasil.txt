@@ -8,11 +8,11 @@ Baião|Ritmo que Gonzaga ensinou o país a dançar|1
 Maracatu|Cortejo pernambucano de reis e calungas|2
 Cavaquinho|Pequeno em tamanho, enorme em "Brasileirinho"|1
 Cuíca|Geme na bateria da escola|1
-Pixinguinha|Autor da melodia de "Carinhoso"|1
+Pixinguinha|Seu aniversário virou o Dia do Choro|3
 Cartola|Chapéu do poeta de "As rosas não falam"|1
 Elis|Regina que cantou o bêbado e a equilibrista|1
 Tropicália|Movimento de Caetano, Gil e Mutantes|1
-Glauber|Rocha de câmera na mão e ideia na cabeça|1
+Glauber|Filmou Deus e o Diabo no sertão|2
 Bacurau|Vilarejo fictício que some do mapa no cinema|2
 Pampulha|Lagoa mineira onde Niemeyer curvou uma igreja|1
 Jeitinho|Norma informal que contorna a formal|1
@@ -112,10 +112,10 @@ Seringa|Dá borracha na mata e injeção no posto|2
 Araucária|Pinheiro de braços para cima|1
 Imbuia|Madeira nobre dos móveis do Sul|2
 Peroba|Madeira do óleo e do cara de pau|2
-Aroeira|Árvore da pimenta-rosa|2
+Aroeira|O cipó dela volta no lombo de quem mandou|3
 Ingá|Fruta de vagem e pedra riscada da Paraíba|2
 # Música
-Gil|Mandou aquele abraço|1
+Gil|Cantou um domingo no parque|2
 Caetano|Sem lenço, sem documento|1
 Gal|A Costa do "Fa-tal"|1
 Bethânia|Irmã de Caetano que pisa descalça no palco|1
@@ -128,22 +128,22 @@ Rita|Lee que lançou perfume|1
 Raul|Seixas da metamorfose ambulante|1
 Tim|Maia, o síndico chamado por Jorge Ben|1
 Jorge|Ben que morava num país tropical|1
-Cazuza|Exagerado do Barão Vermelho|1
+Cazuza|Procurava uma ideologia para viver|1
 Renato|Russo da Legião Urbana|1
 Cássia|Eller de "Malandragem"|1
 Belchior|Rapaz latino-americano sem dinheiro no banco|1
 Djavan|Alagoano de "Oceano" e "Flor de Lis"|1
 Milton|Voz de Travessia e do Clube da Esquina|1
 Lô|Borges do Clube da Esquina|2
-Beto|Guedes que esperava o sol de primavera|2
+Beto|Guedes de Amor de Índio|3
 Alceu|Valença da morena tropicana|1
 Zé|Ramalho do avôhai|1
 Fagner|Raimundo das borbulhas de amor|1
 Gonzaguinha|Pediu para não ter vergonha de ser feliz|1
 Gonzagão|Rei do Baião no aumentativo|1
 Dominguinhos|Sanfona de "Eu Só Quero um Xodó"|1
-Sivuca|Sanfoneiro de "Feira de Mangaio"|2
-Hermeto|Bruxo que tirava som até de chaleira|2
+Sivuca|Fez a melodia de "João e Maria"|3
+Hermeto|Fez música com água de lagoa|2
 Egberto|Gismonti do violão de muitas cordas|2
 Caymmi|Baiano que ensinou o que é que a baiana tem|1
 Noel|Poeta da Vila com sobrenome Rosa|1
@@ -160,7 +160,7 @@ Jamelão|Intérprete da Mangueira com nome de fruta|2
 Carmen|Miranda da cabeça cheia de frutas|1
 Dalva|Cantora de Oliveira e estrela da manhã|2
 Orlando|Silva, cantor das multidões|2
-Dolores|Duran da noite do meu bem|2
+Dolores|Boate, fossa e morte aos 29|3
 Maysa|Cantora do mundo que caiu|2
 Ary|Barroso da "Aquarela"|1
 Aquarela|A (?) do Brasil é de Ary Barroso|1
@@ -175,7 +175,7 @@ João|Gilberto do banquinho e do violão|1
 Bossa|Era nova em 1958|1
 Samba|Quem não gosta, bom sujeito não é|1
 Choro|Gênero musical que lamenta sorrindo|1
-Pagode|Samba de fundo de quintal ou templo oriental|1
+Pagode|Domingo, churrasco e cavaquinho|1
 Frevo|Dança de sombrinha que ferve|1
 Forró|Bate-coxa de sanfona, zabumba e triângulo|1
 Xote|Forró para dançar juntinho e devagar|1
@@ -199,8 +199,8 @@ Seresta|Cantoria sob a janela|1
 Brega|Gosto duvidoso com público fiel|1
 Funk|Batidão carioca que veio da soul music|1
 Rap|Ritmo e poesia dos Racionais|1
-Mano|Brown dos Racionais|1
-Emicida|Rapper de "AmarElo"|2
+Mano|Irmão, na quebrada|1
+Emicida|Leandro que lotou o Theatro Municipal|3
 Criolo|Não existe amor em SP, cantou|2
 Sabotage|Rapper do Canão com nome de crime industrial|3
 Mutantes|Banda de Rita, Arnaldo e Sérgio|1
@@ -211,7 +211,7 @@ Ney|Matogrosso do vira-vira do lobisomem|1
 Titãs|Banda que pedia comida, diversão e arte|1
 Skank|Mineiros de "Garota Nacional"|1
 Sepultura|Metal mineiro de "Roots"|1
-Paralamas|Banda de Herbert, Bi e Barone|1
+Paralamas|Lanterna, óculos e Vital na moto|2
 Legião|Urbana de "Faroeste Caboclo"|1
 Ira|Banda de Nasi e pecado capital|2
 Plebe|Rude banda de Brasília|2
@@ -224,11 +224,11 @@ Ivete|Baiana que levantou poeira|1
 Daniela|Mercury, a cor desta cidade|1
 Margareth|Menezes do afropop baiano|2
 Marisa|Monte da voz de "Bem que se Quis"|1
-Adriana|Calcanhotto ou Partimpim|1
+Adriana|Cantou Vambora e Esquadros|3
 Arnaldo|Antunes que virou Tribalista|1
 Lenine|Pernambucano de "Paciência", não o russo|1
 Science|Chico do manguebeat, em inglês|2
-Otto|Percussionista pernambucano de nome palíndromo|2
+Otto|Saiu do Mundo Livre S/A e foi solo|3
 Tulipa|Ruiz da canção "Efêmera"|3
 Céu|Cantora paulistana ou morada de anjo|2
 Anitta|Rebolou de Honório Gurgel para o mundo|1
@@ -243,11 +243,11 @@ Almir|Sater da viola e do Pantanal|2
 Inezita|Barroso da "Moda da Pinga"|2
 Renato Teixeira|Autor de "Romaria"|2
 Romaria|É de sonho e de pó|1
-Sinhô|Rei do samba nos anos 20|3
+Sinhô|Rival de Donga que fez "Jura"|3
 Ismael|Silva que fundou a Deixa Falar|3
 Braguinha|João de Barro das marchinhas|2
 Emilinha|Rival de Marlene no rádio|2
-Cauby|Peixoto de "Conceição"|2
+Cauby|Paletó brilhante e voz de veludo|2
 Waldick|Soriano que não era cachorro, não|2
 Odair|José que cantou "Pare de Tomar a Pílula"|3
 Roberto|Rei que não passa um Natal sem especial|1
@@ -259,21 +259,21 @@ Zabumba|Tambor que manda no forró|1
 Sanfona|Oito baixos de Januário|2
 Triângulo|Três lados do forró|1
 Pandeiro|Instrumento de Jackson|1
-Viola|Caipira de dez cordas|1
+Viola|A moda dela pede dupla e chapéu|1
 Violão|Companheiro do banquinho na bossa|1
-Tamborim|Menor da bateria, tocado com baqueta|1
+Tamborim|Teleco-teco da escola de samba|2
 Surdo|Tambor que marca e não ouve|1
 Agogô|Dois sinos do afoxé|2
 Ganzá|Chocalho de lata do coco|2
 Reco-reco|Instrumento de raspar|1
-Alfaia|Tambor grave do maracatu|3
-Berimbau|Arco de uma corda que comanda a roda|1
+Alfaia|Nação Zumbi pôs junto da guitarra|3
+Berimbau|Cabaça, arame e moeda|1
 Atabaque|Tambor do terreiro|1
 Rabeca|Prima rústica do violino|2
-Pífano|Flauta das bandas de Caruaru|2
+Pífano|Zabumba e dois destes na feira|3
 Apito|Batuta do mestre de bateria|2
 Afoxé|Cortejo dos Filhos de Gandhy|2
-Gandhy|Filhos de turbante no carnaval baiano|2
+Gandhy|Seus filhos usam turbante no carnaval baiano|2
 Loa|Verso cantado do maracatu|3
 Cantiga|"Atirei o Pau no Gato", por exemplo|1
 # História
@@ -288,9 +288,9 @@ Losango|Forma amarela da bandeira|1
 Nisei|Filho brasileiro de japoneses|2
 # Literatura e arte
 Quaresma|Jejum de carne depois do carnaval|1
-Ziraldo|Mineiro do menino da panela na cabeça|1
-Maluquinho|Menino de panela na cabeça|1
-Mônica|Dentuça de vestido vermelho e coelhinho|1
+Ziraldo|Mineiro que criou o Pererê|2
+Maluquinho|Tinha vento nos pés, no livro|3
+Mônica|Dá coelhada em Cebolinha|1
 Cebolinha|Tloca as letlas nos planos infalíveis|1
 Cascão|Tem pavor de água|1
 Magali|Melancia inteira é só o lanche dela|1
@@ -305,8 +305,8 @@ Malfatti|Anita que expôs em 1917 e irritou Lobato|2
 Portinari|Pintor de Brodowski, dos retirantes|1
 Di|Cavalcanti, no prenome artístico|2
 Lina|Bo Bardi do Masp|2
-Masp|Museu suspenso por pilares vermelhos|1
-Volpi|Pintor das bandeirinhas|2
+Masp|Museu suspenso por pilares vermelhos (sigla)|1
+Volpi|Levou a festa junina para o museu|2
 Oiticica|Artista dos parangolés|2
 Parangolé|Obra de Oiticica que se veste|2
 Bispo|Do Rosário, artista dos bordados|2
@@ -314,9 +314,9 @@ Vik|Muniz que retrata com lixo e chocolate|2
 Kobra|Muralista paulistano com nome de serpente|2
 Romero|Britto das cores de Miami|2
 Niemeyer|Arquiteto que preferia a curva|1
-Lúcio|Costa do Plano Piloto|1
+Lúcio|Traçou a capital em dois eixos|2
 Burle|Marx dos jardins ondulados|2
-Athos|Bulcão dos azulejos de Brasília|2
+Athos|Revestiu a Igrejinha da 307 Sul|3
 Vitalino|Mestre dos bonecos de barro|2
 Salgado|Sebastião das fotos em preto e branco|1
 Verger|Fotógrafo francês que virou Fatumbi na Bahia|2
@@ -345,7 +345,7 @@ Zé Pequeno|Dadinho, depois de crescer na Cidade de Deus|2
 Aquarius|Filme de Clara contra a construtora|2
 Eunice|Paiva de "Ainda Estou Aqui"|2
 # Futebol e esporte
-Capoeira|Luta que se disfarça de dança|1
+Capoeira|Berimbau manda, corpo responde|1
 Angola|Capoeira de Pastinha|2
 Bimba|Mestre da capoeira regional|2
 Pastinha|Mestre da capoeira angola|2
@@ -374,7 +374,7 @@ Patuá|Amuleto de pano no pescoço|2
 Figa|Polegar entre os dedos contra mau-olhado|1
 Arruda|Raminho atrás da orelha|1
 Olho-gordo|Inveja com excesso de peso|1
-Quebranto|Mal que a benzedeira tira|2
+Quebranto|Moleza de criança que a benzedeira tira|2
 Benzedeira|Reza com galho de planta na mão|1
 Fitinha|A (?) do Bonfim pede três nós|1
 Bonfim|Igreja baiana lavada em janeiro|1
@@ -421,7 +421,7 @@ Ailton|Krenak que adia o fim do mundo|2
 Kaingang|Povo indígena do Sul de língua jê|3
 Ticuna|Povo mais numeroso da Amazônia brasileira|3
 Pataxó|Povo do Monte Pascoal|2
-Terena|Povo do Mato Grosso do Sul|3
+Terena|Povo aruaque do Mato Grosso do Sul|3
 Bororo|Povo estudado por Lévi-Strauss|3
 Xavante|Povo do deputado Juruna|2
 Juruna|Deputado indígena do gravador|2
@@ -446,7 +446,7 @@ Muiraquitã|Amuleto verde que Macunaíma perdeu|3
 Mingau|Papa grossa do café da manhã nortista|1
 Tupã|Trovão dos tupis|1
 Jaci|A lua, em tupi|2
-Jê|Tronco linguístico de duas letras|3
+Jê|Os caiapós falam uma língua (?)|3
 Mirim|Pequeno, em tupi|1
 Açu|Grande, em tupi|2
 Pira|Peixe, em tupi, ou fogueira olímpica|2
@@ -545,7 +545,7 @@ Chico Anysio|Pai do professor Raimundo|1
 Raimundo|Professor de salário "ó"|1
 Escolinha|Do professor de salário curto|1
 Seu Boneco|Aluno do bordão "Vou pra galera"|2
-Mussum|Cacildis! O trapalhão do mé|1
+Mussum|Foi dos Originais do Samba antes da TV|3
 Zacarias|Trapalhão mineiro de peruca|1
 Dedé|Trapalhão que sobrou sério|1
 Renato Aragão|Cearense por trás do Didi|1
@@ -570,7 +570,7 @@ Félix|Salguei a Santa Ceia, dizia|2
 Crô|Mordomo de Tereza Cristina|2
 Jade|Muçulmana do Clone|2
 Clone|Novela de Lucas em dose dupla|2
-Juma|Marruá que vira onça|1
+Juma|Marruá que vira onça|2
 Jove|Filho de José Leôncio que ama Juma|2
 Zé Leôncio|Rei do gado do Pantanal|2
 Viúva|Estado civil fictício de Porcina|2
@@ -690,7 +690,7 @@ Arara|Azul ou vermelha, cabide de loja|1
 Tatu|Bola que foi mascote de 2014|1
 Onça|Pintada, na nota de cinquenta|1
 Garoupa|Peixe da nota de cem|1
-Mico|Leão-dourado ou vexame|1
+Mico|Carta sem par que ninguém quer na mão|1
 Ema|Ave que gemeu no tronco do juremá|2
 Sabiá|Canta onde tem palmeiras|1
 Tuiuiú|Ave símbolo do Pantanal|1
@@ -704,7 +704,7 @@ Baru|Castanha torrada do cerrado|2
 Bets|Jogo de taco na rua, para o curitibano|2
 Bixo|Calouro com erro de ortografia proposital|1
 Bofe|Homem bonito ou pulmão de boi|2
-Duro|Sem um tostão no bolso|1
+Duro|Sem grana, ou como pão de anteontem|1
 Eita|Espanto que serve do susto à fofoca|1
 Embu|Cidade paulista "das Artes"|2
 Gari|Sambou de vassoura na Sapucaí, de laranja|1
@@ -729,7 +729,7 @@ Tazo|Disquinho que vinha no salgadinho|2
 Toré|Dança ritual de povos indígenas do Nordeste|3
 Txai|Companheiro indígena e disco de Milton|3
 Vish|Lá vem problema, em quatro letras|1
-Xará|Atende pelo mesmo nome que você|1
+Xará|Chamam você e ele olha também|2
 Zoar|Fazer graça com a cara da turma|1
 Bata|Blusa solta da baiana de acarajé|2
 Bidê|Vizinho do vaso nos banheiros da vovó|1
@@ -905,7 +905,7 @@ Sacola|A (?) de plástico guarda outras na cozinha|1
 Sapoti|Fruta que apelidou Ângela Maria|2
 Tareco|Biscoitinho pernambucano, par da mariola|3
 Tender|Presunto natalino cravejado|1
-Tipoia|Rede para criança ou braço quebrado|2
+Tipoia|Lenço no ombro depois do tombo|1
 Tralha|Lota o porta-malas na ida à praia|1
 Tranca|Jogo de cartas que fecha a porta|1
 Traque|Estalo junino que não assusta ninguém|2
@@ -979,7 +979,7 @@ Abayomi|Boneca de pano sem cola nem costura|3
 Adoleta|Brincadeira de bater as mãos em roda|2
 Armazém|Secos e molhados de antigamente|1
 Bambolê|Gira na cintura|1
-Barraco|Quem arma um briga em público|1
+Barraco|Quem arma um (?) briga em público|1
 Bermuda|Calça que parou no joelho|1
 Bodoque|Arma de menino contra passarinho|2
 Bombril|Mil e uma utilidades, até na antena|1
@@ -1059,3 +1059,57 @@ Piripaque|Deixava o Chaves duro e curvado|1
 Tecnobrega|Som das aparelhagens do Pará|2
 Flanelinha|Dono da rua na hora de estacionar|1
 Chupa-cabra|Terror dos sítios nos anos 90|1
+Raspa|Fundo da panela disputado na colher|1
+Dogão|Leva batata palha, milho e arrependimento|1
+Funk|Paredão, passinho e 150 BPM|1
+Fusca|Azul, dá direito a um soco|1
+Jaci|Transformou Naiá em vitória-régia|3
+Xote|Passo de Gonzaga "das meninas"|2
+Magda|Trocava ditados no Arouche|2
+Fiado|Quem compra promete pagar no dia 5|1
+Peão|Segura oito segundos em Barretos|1
+Figa|Mãozinha fechada na pulseira do bebê|1
+Onça|Quem cutuca com vara curta se arrepende|1
+Meme|Nazaré confusa com contas é um|1
+Chulé|Tira o sapato e esvazia a sala|1
+Xangô|Machado de dois gumes e quiabo|2
+Açaí|No Pará, vai com peixe frito|1
+Boto|Leva a culpa pela gravidez na beira do rio|1
+Blitz|Lei Seca na esquina|1
+Jeri|Pedra Furada, rede na água e vento|1
+Crush|Fez o coração acelerar na fila do RU|1
+Jorge|Santo que mora na Lua com o dragão|1
+Ludo|Quem tira seis sai da casinha|1
+Hebe|Camargo que chamava todos de gracinha|1
+Fofão|Dizem que havia uma faca dentro|1
+Baião|De dois, com arroz e feijão|1
+Ioiô|Febre da Coca-Cola nos anos 80|2
+Araxá|Sabonete de lama e Grande Hotel|3
+Félix|Vendeu cachorro-quente depois de mau|2
+Bebum|Abraça o poste e pede a saideira|1
+Tarô|A Torre assusta, a Morte nem tanto|2
+Frevo|Pernambucano de joelho mole|1
+Choro|Flauta, cavaquinho e sete cordas|1
+Darcy|Senador que inventou a UnB e fugiu da UTI|3
+Guri|Piá, um pouco mais ao sul|2
+Neném|Chora às três da manhã|1
+Guria|Prenda pequena|2
+Pablo|Rei da sofrência|2
+Dengo|Cafuné pedido com voz mansa|1
+Noiva|Atrasa, é de lei|1
+Brega|Música de mesa de bar e de Recife|1
+Zica|Dona (?), a da Mangueira e de Cartola|2
+Rojão|Gol do rival acorda o bairro com ele|1
+Pife|Nove cartas na mão e papo na mesa|3
+Laquê|Capacete invisível da formatura|2
+Bloco|Sai às oito, com glitter e isopor|1
+Patos|Lagoa que beira Pelotas|2
+Garoa|Molha pouco, mas estraga a escova|1
+Iansã|"Eparrei!"|2
+Bozo|Nariz vermelho e "alô, criançada"|1
+Phebo|Glicerina, odor de rosas e caixinha amarela|2
+Bixo|Tem a cara pintada em fevereiro|1
+Volpi|Fazia têmpera com ovo no Cambuci|3
+Toddy|Rival do Nescau|1
+Pataca|Meia (?): quase nada|2
+Careca|Economiza em xampu e gasta em boné|1

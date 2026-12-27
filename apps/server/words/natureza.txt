@@ -10,7 +10,7 @@ Urutau|Ave que passa o dia fingindo ser um toco|3
 Bromélia|Planta que junta água no copo de folhas|2
 Mandacaru|Quando fulora na seca, anuncia chuva|2
 Jequitibá|Gigante secular da Mata Atlântica|2
-Baobá|Ameaçava o planeta do Pequeno Príncipe|1
+Baobá|Parece plantado de cabeça para baixo|2
 Sequoia|Conífera colossal e fundo de investimento|2
 Líquen|Sociedade entre fungo e alga|2
 Micélio|Rede subterrânea dos fungos|2
@@ -26,7 +26,7 @@ Estalactite|Pende do teto da caverna, gota a gota|1
 Geodo|Sem graça por fora, cristalino por dentro|3
 Basalto|Rocha escura do derrame de lava|2
 Obsidiana|Vidro que o vulcão fabrica|2
-Magma|Lava antes de sair de casa|1
+Magma|Vira granito sem ver a luz|3
 Gêiser|Chaleira natural de Yellowstone|2
 Fiorde|Braço de mar entre paredões noruegueses|1
 Delta|Foz em leque, ou a variação do matemático|1
@@ -96,12 +96,11 @@ Cervo|O (?) do Pantanal tem casco de brejo|2
 Veado|Bambi, entre nós|1
 Bisão|Quase sumiu das pradarias|2
 Búfalo|Dá muçarela e domina Marajó|1
-Iaque|Boi peludo do Himalaia|2
 Boi|Ruminante de carro, de piranha e de bumbá|1
 Vaca|Quatro câmaras no estômago|1
 Cabra|Sobe onde ninguém sobe|1
 Bode|Leva culpa como expiatório|1
-Ovelha|A (?) negra saiu do rebanho de Rita Lee|1
+Ovelha|Contada para chegar o sono|1
 Porco|Transpira pouco, daí a lama|1
 Javali|Invasor bravo, avô do porco|1
 Cavalo|Dorme em pé e come o peão no xadrez|1
@@ -127,7 +126,7 @@ Morcego|Dorme de cabeça para baixo e vê pelo eco|1
 Ouriço|Do mar ou da mata, sempre espetado|1
 Porco-espinho|O dilema dele é abraçar no frio|1
 Texugo|Animal da casa Lufa-Lufa|2
-Furão|Doninha doméstica que fura festa|2
+Furão|Doninha doméstica que entra sem convite|2
 Irara|Papa-mel das nossas matas|3
 Coelho|Relógio atrasado e cartola|1
 Lebre|Perdeu a corrida por soberba|1
@@ -148,7 +147,7 @@ Papagaio|Repete fofoca|1
 Jandaia|Canta na carnaúba de Iracema|3
 Periquito|Verde como o Palmeiras|1
 Beija-flor|Voa de marcha à ré|1
-Sabiá|Canta nas palmeiras de Gonçalves Dias|1
+Sabiá|Ave-símbolo do Brasil, de peito laranja|2
 Bem-te-vi|Dedura todo mundo em três sílabas|1
 João-de-barro|Pedreiro com asas|1
 Pardal|Imigrante europeu de toda praça|1
@@ -181,7 +180,7 @@ Fragata|Navio e ave de papo vermelho|2
 Pelicano|Leva a rede no bico|1
 Garça|Pescadora elegante de pernas finas|1
 Socó|Garça atarracada, imóvel na beira do brejo|3
-Tuiuiú|Símbolo do Pantanal|2
+Tuiuiú|Símbolo do Pantanal, quase só vogais|2
 Jaburu|Outro nome do tuiuiú, e palácio do vice|2
 Íbis|Ave de Thot e pior time do mundo|2
 Flamingo|Fica rosa de tanto comer camarão|1
@@ -282,7 +281,7 @@ Lampreia|Vampiro sem mandíbula dos rios|3
 Celacanto|Dado por extinto, reapareceu em 1938|3
 Peixe-palhaço|Nemo procurado pelo pai|1
 Cavalo-marinho|Nele, o pai é que engravida|1
-Polvo|Três corações e oito braços|1
+Polvo|Foge soltando tinta|1
 Lula|Molusco de dez braços servido em anéis|1
 Sépia|Tinta do molusco que virou filtro de foto|2
 Náutilo|Concha espiral e submarino de Nemo|2
@@ -420,7 +419,7 @@ Coaxar|Cantar como sapo|1
 Ipê|Fica sem folhas para exibir o amarelo|1
 Pau-brasil|Madeira que batizou o país|1
 Jacarandá|Deixa Pretória roxa em outubro|2
-Cedro|Árvore da bandeira do Líbano|1
+Cedro|Perfuma o armário e espanta traça|2
 Mogno|Madeira nobre cobiçada na Amazônia|2
 Peroba|Madeira dos móveis e do óleo que os lustra|2
 Imbuia|Parente da canela que vira armário no Sul|3
@@ -441,7 +440,7 @@ Faia|Árvore europeia de casca lisa e cinza|3
 Olmo|Árvore de quem pede peras, em espanhol|3
 Bétula|Árvore de casca branca da Rússia|2
 Salgueiro|Chora na beira do lago e desfila no Rio|2
-Álamo|Árvore alta e forte no Texas|2
+Álamo|Folha que treme com qualquer vento|3
 Plátano|A folha dele parece a do Canadá|2
 Bordo|A folha dele é a bandeira canadense|2
 Freixo|Árvore do mundo dos vikings|3
@@ -488,7 +487,7 @@ Azaleia|Flor símbolo de São Paulo|2
 Camélia|Dama de Dumas e flor abolicionista|2
 Gardênia|Flor de Billie Holiday|3
 Jasmim|Flor que perfuma chá e Aladdin|1
-Lavanda|Roxa em Provença e no sabonete|1
+Lavanda|Roxa na Provença e no sabonete|1
 Papoula|Flor do sono, do pão e da guerra|2
 Íris|Van Gogh a pintou no hospício|2
 Narciso|Flor que se olha no lago|1
@@ -516,7 +515,7 @@ Cacau|Nasce no tronco e acaba em bombom|1
 Cupuaçu|Primo do cacau, perfumado e branco|2
 Caju|Fruto falso com castanha de verdade|1
 Pitanga|Frutinha que o queixoso chora, no plural|2
-Jabuticaba|Dá no tronco e, dizem, só no Brasil|1
+Jabuticaba|Estoura na boca e mancha a camisa|1
 Goiaba|Bicho dentro é brinde|1
 Manga|Fruta que não briga com leite|1
 Jaca|Trinta quilos pendurados no tronco|1
@@ -549,11 +548,11 @@ Avenca|Samambaia delicada que teme vento|2
 Xaxim|Samambaia que virou vaso e quase sumiu|2
 Cavalinha|Planta mais antiga que os dinossauros|3
 Hera|Sobe em universidade e em parede|2
-Cipó|Transporte do Tarzan|1
+Cipó|Estrada de macaco|1
 Trepadeira|Escala sem corda|1
 Liana|Cipó com nome de moça|2
 Erva|Daninha na horta, mate na cuia|1
-Joio|Separa-se do trigo|1
+Joio|Cresce no trigal sem ser convidado|2
 Dioneia|Fecha a boca quando a mosca pousa|3
 Nepente|Jarra que afoga insetos|3
 Mandrágora|Raiz que grita ao ser arrancada|2
@@ -589,7 +588,7 @@ Casca|Roupa da árvore|1
 Copa|Chapéu da árvore, torneio de futebol|1
 Espinho|Defesa da rosa|1
 Broto|Planta bebê, gíria da jovem guarda|1
-Muda|Planta nova que não fala|1
+Muda|Sai do viveiro num saquinho|1
 Botão|Flor antes de abrir|1
 Bulbo|Tulipa enterrada, espera a primavera|2
 Tubérculo|Batata, para o botânico|1
@@ -614,13 +613,13 @@ Oásis|Água no meio da areia, briga de irmãos|1
 Duna|Morro que o vento muda de lugar|1
 Pradaria|Onde a casa dos Ingalls ficava|2
 Campina|Grande na Paraíba, é relva aberta|2
-Várzea|Futebol na beira do rio que transborda|2
+Várzea|Arroz gosta dela alagada|2
 Vereda|Caminho de buritis no grande sertão|2
 Capão|Ilha de mato no campo|3
 Brejo|Destino da vaca azarada|1
 Pântano|Lar de Shrek|1
 Charco|Poça grande onde o sapo mora|1
-Lodo|Onde o lótus nasce|1
+Lodo|Lama do fundo, onde o lótus nasce|1
 Lama|O Capibaribe a deu ao manguebeat|2
 Manguezal|Mata de raízes no ar|1
 Recife|Muro de coral, capital do frevo|1
@@ -632,14 +631,14 @@ Pedra|No meio do caminho de Drummond|1
 Mineral|Reino das pedras, água na garrafa|1
 Granito|Rocha dura da bancada da cozinha|1
 Gnaisse|Rocha listrada do Corcovado|3
-Mármore|Calcário que passou por muita pressão|1
+Mármore|Carrara corta a montanha por ele|2
 Calcário|Rocha das cavernas e das conchas antigas|2
-Arenito|Rocha de areia de Vila Velha|2
+Arenito|Duna antiga que virou pedra|2
 Areia|Quartzo miúdo na sunga|1
 Argila|Barro do oleiro|1
 Barro|Suja a bota e vira telha|1
 Ardósia|Pedra da lousa e do piso|2
-Xisto|Rocha que se abre em folhas|3
+Xisto|Rocha que dá óleo no Paraná|3
 Quartzito|Pedra de São Tomé das Letras|3
 Pedra-pomes|Rocha que boia e lixa calcanhar|1
 Ágata|Pedra em faixas, xará de Christie|2
@@ -652,7 +651,7 @@ Turquesa|Pedra azul que os persas adoravam|2
 Jade|Pedra verde venerada na China|2
 Malaquita|Mineral verde de cobre|3
 Granada|Gema vermelha, cidade da Alhambra|2
-Gema|Pedra preciosa ou amarelo do ovo|1
+Gema|Esmeralda antes do ourives|2
 Cristal|Átomos em fila perfeita|2
 Pepita|Ouro que coube na peneira|1
 Jazida|Minério à espera de licença|2
@@ -695,7 +694,7 @@ Ilha|Nenhum homem é uma, dizia Donne|1
 Arquipélago|Reunião de ilhas|1
 Istmo|Panamá é um, cortado|2
 Península|Quase ilha, como a Ibérica|1
-Cabo|O (?) da Boa Esperança já foi das Tormentas|1
+Cabo|O (?) Frio fica no litoral fluminense|1
 Baía|Guanabara é uma|1
 Golfo|Mar que entrou na terra|1
 Enseada|Curva do mar em Botafogo|2
@@ -706,12 +705,12 @@ Mar|Morto, Vermelho ou Negro|1
 Oceano|Cobre setenta por cento do planeta|1
 Onda|O surfista espera a perfeita|1
 Maré|Sobe e desce por culpa da Lua|1
-Ressaca|Mar bravo, ou domingo bravo|1
+Ressaca|Engole o calçadão em dia de vento|2
 Marola|Onda que não assusta surfista|1
 Espuma|Fim da onda, começo do chope|1
 Tsunami|Onda de porto, em japonês|1
-Corrente|A (?) do Golfo aquece a Europa|1
-Abissal|Onde o peixe leva a própria lanterna|2
+Corrente|Carona marinha do pai do Nemo|1
+Abissal|Zona (?), onde o peixe leva lanterna|2
 Pélago|Alto-mar, em palavra de poeta|3
 Sargaço|Alga que dá nome a um mar|2
 Maresia|Cheiro de praia que enferruja o portão|1
@@ -722,13 +721,13 @@ Córrego|Rio que a cidade escondeu sob o asfalto|2
 Igarapé|Riacho estreito da Amazônia|1
 Nascente|Onde o rio começa e o Sol aparece|1
 Foz|Fim do rio, cidade das Cataratas|1
-Leito|Cama do rio|1
+Leito|O rio passa a vida nele|2
 Margem|A terceira (?) é de Guimarães Rosa|2
 Afluente|Rio que entrega suas águas a outro|1
-Meandro|Curva do rio preguiçoso|2
+Meandro|Um dia se corta e vira lagoa|3
 Cachoeira|Água que resolveu pular|1
 Catarata|Iguaçu nos olhos|1
-Cascata|Queda-d'água, ou C do CSS|1
+Cascata|Véu de noiva da serra|1
 Lago|Água doce parada|1
 Lagoa|Espelho da Pampulha|1
 Laguna|Água salobra que se comunica com o mar|2
@@ -736,7 +735,7 @@ Açude|Água guardada do sertão|1
 Aquífero|O (?) Guarani dorme sob oito estados|2
 Poço|Fundo onde às vezes se chega|1
 Fonte|Água que brota, ou Arial|1
-Pororoca|Onda que sobe o rio Amazonas|1
+Pororoca|Surfista de água doce espera|2
 Enchente|Rio fora da cama|1
 Cheia|Rio no máximo, fase da Lua|1
 Vazante|Quando o rio se recolhe|2
@@ -748,7 +747,7 @@ Xingu|Rio do parque indígena|2
 Tapajós|Rio que encontra o Amazonas em Santarém|2
 Madeira|Maior afluente do Amazonas|2
 Araguaia|Rio da ilha do Bananal|2
-Paraná|Rio que move Itaipu|1
+Paraná|Rio que engoliu as Sete Quedas|3
 Tietê|Rio que foge do mar|1
 Nilo|Rio que deu o Egito|1
 Clima|O que se espera, tempo é o que se tem|2
@@ -764,7 +763,7 @@ Raio|Dizem que não cai duas vezes no mesmo lugar|1
 Relâmpago|Luz antes do barulho|1
 Trovão|Som atrasado do raio|1
 Granizo|Gelo que amassa carro|1
-Neve|Raridade em São Joaquim|1
+Neve|Raridade no Brasil, menos em São Joaquim|1
 Nevasca|Tempestade branca que fecha estrada|1
 Geada|Queima o café de madrugada|1
 Gelo|Água de mau humor|1
@@ -773,12 +772,12 @@ Iceberg|Convidado do Titanic|1
 Orvalho|Gota da manhã na folha|1
 Sereno|Umidade da noite, tranquilo de dia|1
 Neblina|Esconde a serra e a pista|1
-Névoa|Neblina leve de Avalon|1
+Névoa|Neblina leve, na serra ou na vista|2
 Bruma|Névoa que também é seca|2
 Nuvem|Algodão no céu ou servidor alheio|1
 Cirro|Nuvem alta em fios|2
 Cúmulo|Nuvem de algodão, ou absurdo|2
-Nimbo|Nuvem escura que manda pegar o guarda-chuva|2
+Nimbo|Nuvem que já vem carregada|2
 Estrato|Nuvem em camada, sem ser de banco|2
 Arco-íris|Tem um pote de ouro no fim|1
 Vento|Levou tudo com Scarlett|1
@@ -787,8 +786,8 @@ Alísio|Vento que trouxe as caravelas|2
 Rajada|Vento de repente|1
 Vendaval|Vento que derruba árvore|1
 Furacão|Tem nome próprio e olho|1
-Tufão|Furacão do Pacífico|1
-Ciclone|Gira e assusta Santa Catarina|1
+Tufão|Assusta o Japão no fim do verão|2
+Ciclone|Gira, assusta Santa Catarina e pode ser bomba|1
 Tornado|Levou Dorothy|1
 Redemoinho|Saci viaja nele|1
 Seca|Flagelo do sertão de Graciliano|1
@@ -811,7 +810,7 @@ Lua|Cheia para o lobisomem|1
 Estrela|A (?) de Belém guiou três reis|1
 Terra|Planeta com nome do que cobre 30% dele|1
 Ar|Mistura invisível que o vento leva|1
-Água|Mole em pedra dura|1
+Água|Sobra tanto que Terra é nome errado|2
 Fogo|Limpa e renova o cerrado, com medida|2
 Queimada|Fumaça na mata, jogo na escola|1
 Cinza|Restou do fogo e da quarta-feira|1
@@ -858,7 +857,7 @@ Hospedeiro|Quem abriga o parasita sem cobrar diária|1
 Colônia|Formigas, corais ou perfume|2
 Metamorfose|Gregor Samsa e a lagarta conhecem|1
 Instinto|Sabe sem ter aprendido|1
-Bote|Ataque da cobra, barco pequeno|1
+Bote|A cascavel avisa antes dele|1
 Tocaia|Espera da onça e do jagunço|2
 Rastro|Pegada que o caçador segue|1
 Pegada|Marca na lama, ou de carbono|1
@@ -1001,3 +1000,66 @@ Acará|Peixe amazônico, bandeira nos aquários|3
 Matrinxã|Peixe amazônico de brasa|3
 Jundiá|Bagre dos rios do Sul|3
 Piau|Peixe de três pintas, quase estado|3
+Névoa|Esconde Londres e Jack|1
+Pampa|Vento minuano corre solto nele|2
+Vespa|Fina na cintura, grossa no trato|2
+Saúva|Corta a folha e planta fungo|2
+Cupim|Come a casa por dentro, em silêncio|1
+Pônei|Maldito, no comercial de caminhonete|1
+Lula|Gigante, briga com cachalote no fundo do mar|2
+Nadar|Gato sabe, mas prefere não|1
+Iaque|Manteiga dele vai no chá tibetano|3
+Larva|Bicho da goiaba é uma|1
+Pinto|Pia, cresce e vira galo|1
+Fruto|Proibido, no Éden|1
+Morsa|Usa as presas para subir no gelo|2
+Gruta|Pinga mil anos para fazer uma estalactite|1
+Luar|Prateia o mar sem lâmpada|1
+Husky|Olho azul e saudade da neve|1
+Milho|Cabelo louro, palha verde e dente amarelo|1
+Mosca|Esfrega as mãos antes do almoço|1
+Faia|Vira um túnel escuro na estrada de Westeros|3
+Sagui|Rouba banana na varanda|1
+Dingo|Suspeito de levar o bebê no deserto|3
+Curió|Pássaro que dono leva para passear na gaiola|2
+Gibão|Macaco sem rabo que canta em dueto|3
+Geada|Pinta de branco o gramado do Sul|1
+Voar|Avestruz desistiu disso|1
+Sisal|Arranhador de gato é enrolado nele|2
+Tietê|Espuma em Pirapora depois de cruzar a capital|2
+Cinza|Baleia que migra do Ártico ao México|3
+Píton|Aperta em vez de picar|2
+Lírio|Branco, nas mãos do anjo da Anunciação|2
+Ibama|Apreende papagaio e motosserra|1
+Arara|Come barro no paredão da Amazônia|2
+Mogno|Guitarra Gibson é feita dele|3
+Pavão|Abre o leque para impressionar|1
+Bisão|Búfalo Bill caçava, apesar do nome|2
+Adubo|NPK no saco|2
+Lesma|O sal é seu pior inimigo|1
+Âmbar|Lágrima de pinheiro com milhões de anos|2
+Latir|Cão que o faz não morde|1
+Touro|Persegue o pano, não a cor|1
+Miado|Vem do telhado de madrugada|1
+Bordo|Dá o xarope da panqueca|2
+Dendê|Amarela a moqueca baiana|1
+Garça|Branca, no lombo do boi ou na beira do lago|1
+Burro|Empaca no meio da ladeira|1
+Cheia|Lava a várzea e aduba o arroz|2
+Tufão|Gira no Japão com nome próprio|1
+Carpa|Sobe a cachoeira e vira dragão, na lenda|2
+Naja|Abre o capuz quando se irrita|1
+Seiva|Sobe da raiz à folha sem bomba|1
+Grilo|Violinista noturno do jardim|1
+Potro|Levanta uma hora depois de nascer|1
+Liana|Elevador do Tarzan|2
+Vento|Semeia dente-de-leão|1
+Gambá|Finge-se de morto com muito cheiro|1
+Baobá|Guarda água no tronco para a seca|2
+Favo|A abelha constrói sem régua nem esquadro|1
+Turfa|Dá gosto de fumaça ao uísque|3
+Urubu|Plana em círculo sobre má notícia|1
+Coala|Abraça a árvore e não solta|1
+Cedro|Gilgamesh derrubou uma floresta dele|3
+Carajás|Floresta sobre a maior mina de ferro|3
+Canoro|Como o canário e o sabiá|2

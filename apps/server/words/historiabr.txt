@@ -30,7 +30,7 @@ Proa|A parte da nau que chega primeiro|1
 Popa|A parte da nau que se despede do Tejo|1
 Tejo|Rio de onde partiam as caravelas|1
 Sagres|Escola náutica que talvez nem tenha havido|2
-Ceuta|Primeira conquista portuguesa na África|2
+Ceuta|O infante Henrique estreou lá em 1415|3
 Lisboa|Tremeu em 1755 e viu a corte fugir em 1807|1
 Esquadra|A (?) de 1500 saiu com treze navios|1
 Escorbuto|Tirava dentes e vidas em alto-mar|1
@@ -132,7 +132,7 @@ Padroado|Punha o rei a nomear bispos|3
 Inquisição|Mandou visitador à Bahia em 1591|2
 Cristão-novo|Judeu batizado à força|1
 Sinagoga|A primeira das Américas foi no Recife|1
-Vieira|Padre que pregou aos peixes|1
+Vieira|Padre que pregou aos peixes|2
 Sermão|Arma do padre Vieira|1
 Antonil|Jesuíta de "Cultura e Opulência do Brasil"|3
 Fé|Faltava ao tupi, com lei e rei|2
@@ -146,7 +146,7 @@ Pacto|O (?) colonial só favorecia um lado|1
 Monopólio|Só a Coroa vendia|1
 Estanco|Exclusividade régia sobre sal e tabaco|3
 Sal|Monopólio régio que ardia no bolso|2
-Dízimo|Décima parte devida à Igreja|1
+Dízimo|Imposto do açúcar para a Ordem de Cristo|3
 Foral|Carta com direitos e deveres do donatário|2
 Câmara|Reunia os "homens bons" da vila|2
 Ouvidor|Juiz da colônia e rua chique do Rio|2
@@ -221,7 +221,7 @@ Henrique|Dias, comandante negro em Guararapes|2
 Vidal|De Negreiros, herói de Guararapes|3
 Post|Frans que pintou o Nordeste holandês|3
 Frans|Prenome do paisagista de Nassau|3
-Eckhout|Retratou os povos do Brasil holandês|3
+Eckhout|Levou tupis e tapuias para a tela|3
 Companhia|A (?) das Índias Ocidentais tomou Olinda|2
 Voador|Boi que Nassau exibiu na ponte|2
 Florim|Moeda do Recife holandês|3
@@ -299,7 +299,7 @@ Durão|Frei Santa Rita, autor do "Caramuru"|2
 # Escravidão e resistência
 Escravidão|Durou mais de três séculos aqui|1
 Tráfico|Eusébio de Queirós o proibiu em 1850|1
-Navio|Negreiro, no poema de Castro Alves|1
+Navio|Trouxe a corte e os piolhos dela|3
 Tumbeiro|Nome fúnebre do navio do tráfico|3
 Porão|Onde viajavam os africanos sequestrados|1
 Valongo|Cais da memória africana no Rio|2
@@ -367,7 +367,7 @@ Carlota|Joaquina que sacudiu a poeira dos sapatos|1
 Joaquina|Carlota que detestou o Rio|2
 Maria|Primeira rainha, chamada de louca|1
 Rainha|Carlota, muito a contragosto|2
-Infante|Filho de rei que não herda o trono|2
+Infante|Dom Henrique, o de Sagres, era um|3
 Aia|Dama que cuidava das princesas|2
 Aio|Preceptor de príncipe|2
 Abertura|A (?) dos portos ou a lenta e gradual|1
@@ -410,7 +410,7 @@ Independência|Ou morte, segundo o príncipe|1
 Morte|Alternativa oferecida em 1822|1
 Príncipe|Pedro, na hora do grito|1
 Laço|Fita portuguesa que Pedro mandou arrancar|2
-Américo|Pedro que pintou o grito|2
+Américo|Vespúcio, padrinho de um continente|2
 Espada|Erguida no quadro do Ipiranga|1
 Dragão|Cavaleiro da Independência que não solta fogo|2
 Bonifácio|José, o patriarca|1
@@ -621,7 +621,7 @@ Leque|Abanava e mandava recados|1
 Chita|Pano florido e barato|1
 Baeta|Pano grosso de lã|3
 Casaca|Traje de gala que o oportunista vira|1
-Fraque|Traje de rabo dividido|1
+Fraque|Traje de cauda, para casar de dia|1
 Bengala|Apoio do dândi que andava muito bem|1
 Polaina|Cobria o sapato do elegante|2
 Monóculo|Meia visão de aristocrata|1
@@ -652,7 +652,7 @@ Carestia|Preço alto, em linguagem de avô|2
 Paróquia|Onde se votava no Império|2
 Vigário|Conto dele é golpe|1
 Capitão|O (?) do mato caçava gente|1
-Capanga|Segurança de coronel|1
+Capanga|Segurança de coronel, ou bolsa de mão|1
 Navalha|Arma do capoeira carioca|1
 Malta|Bando de capoeiras no Rio imperial|3
 Nagoa|Malta rival dos guaiamuns|3
@@ -750,7 +750,7 @@ Monge|José Maria, na origem do Contestado|3
 Greve|Parou São Paulo em 1917|1
 Operário|Grevista de 1917|1
 Anarquista|Não queria patrão nem Estado em 1917|1
-Espanhola|Gripe que levou a culpa de um país neutro|1
+Espanhola|Gripe que pôs a culpa num país neutro|1
 Gripe|A (?) de 1918 matou um presidente eleito|1
 Italiano|Trocou o Vêneto pelo cafezal|1
 Hospedaria|Primeira cama do recém-chegado em SP|2
@@ -856,7 +856,7 @@ Senta a pua|Grito dos pilotos brasileiros na Itália|3
 Parnamirim|Base potiguar, Trampolim da Vitória|3
 Submarino|Afundou navios e nos levou à guerra|1
 Gasogênio|Movia carro a carvão na guerra|2
-Zweig|Autor de "Brasil, País do Futuro"|2
+Zweig|Austríaco que se exilou em Petrópolis|2
 Welles|Filmou jangadeiros cearenses em 1942|2
 # 1945 a 1964
 Dutra|Marechal que fechou os cassinos|2
@@ -972,8 +972,8 @@ Arena|Partido oficial da ditadura|1
 Novembrada|Vaia a Figueiredo em Florianópolis|3
 ABC|Berço paulista das greves de 1978 (sigla)|1
 Riocentro|Lá a bomba explodiu no colo errado|2
-Abdias|Nascimento, do Teatro Experimental do Negro|3
-Lélia|Gonzalez do "pretuguês"|3
+Abdias|Senador do quilombismo|3
+Lélia|Pensou a amefricanidade|3
 Beatriz|Nascimento, historiadora dos quilombos|3
 Dante|De Oliveira, da emenda das Diretas|2
 Emenda|Faltaram 22 votos à das Diretas|1
@@ -1072,7 +1072,6 @@ Muda|De café, chegou da Guiana às escondidas|2
 Grão|Vinha antes do Pará e dentro da saca|2
 Tulha|Depósito de café na fazenda|3
 Enxada|Ferramenta do eito|1
-Foice|Ferramenta do canavial|1
 Lenha|Alimentava o engenho e a locomotiva|1
 Tamanco|Calçado barulhento do dono da venda|1
 Venda|Mercearia de beira de estrada|1
@@ -1171,7 +1170,7 @@ Vacina|Motivo de revolta no Rio de 1904|1
 Chibata|Castigo que João Cândido combateu|1
 Contestado|Guerra na divisa de Paraná e Santa Catarina|2
 Conselheiro|Antônio de Canudos|1
-Jagunço|Homem armado de coronel|1
+Jagunço|Homem armado de coronel, como Riobaldo|1
 Coronel|Mandão do sertão sem quartel|1
 Tenentismo|Rebeldia dos quartéis nos anos 20|2
 Prestes|Coluna que marchou pelo interior|1
@@ -1217,3 +1216,30 @@ Aimoré|Povo temido na Capitania de Ilhéus|3
 Arariboia|Fundador indígena de Niterói|2
 Paraguaçu|Catarina indígena casada com Caramuru|3
 Caramuru|Apelido tupi do náufrago Diogo Álvares|2
+Zuzu|Mãe de Stuart, morta na saída de um túnel|3
+Golpe|Tanque na rua em abril de 1964|1
+Suíço|Fundador de Nova Friburgo|2
+Sunab|Fiscal do Sarney ligava para ela (sigla)|3
+Saúva|Policarpo Quaresma perdeu para ela|2
+Jânio|Condecorou Che Guevara|2
+Varig|Voava com talher de prata|2
+Malês|Levante de 1835 escrito em árabe|2
+Usina|Cana entra, açúcar e apito saem|1
+Sírio|Vizinho do libanês na 25 de Março|1
+Júlio|Prestes, eleito que não tomou posse|2
+Nísia|Traduziu direitos da mulher em 1832|3
+Jango|Comício da Central, 13 de março|2
+Dote|Pai de filha fazia as contas dele|1
+Légua|Coluna Prestes andou milhares delas|2
+Venda|Fazia fiado ao colono do café|2
+Dadá|Cangaceira que perdeu a perna|3
+Bonde|Quebra-quebra de 1904 o usou de barricada|3
+Light|Bonde, luz e telefone cariocas em 1905|3
+Niéde|Arqueóloga que achou gente antiga demais|2
+Daomé|Embaixadores dele visitaram a Bahia em 1750|3
+Borba|Estátua de botas em Santo Amaro|3
+Proa|Carranca do São Francisco vai nela|2
+Forte|Copacabana, 1922, dezoito homens|1
+Couro|Gibão, sela e porta da casa do vaqueiro|2
+Foice|Ao lado do martelo no PCB|1
+Raoni|Levou a causa do Xingu ao palco de Sting|3

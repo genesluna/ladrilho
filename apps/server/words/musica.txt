@@ -93,7 +93,7 @@ Diapasão|Garfo que só serve o lá|2
 Afinação|Costuma faltar no chuveiro|1
 Afinador|Visita o piano e discute com cada corda|1
 Afinar|Torcer a cravelha até acertar|1
-Solfejo|Cantar as notas pelo próprio nome|2
+Solfejo|Dó-ré-mi cantado antes do instrumento|2
 Ouvido|O (?) absoluto reconhece a nota sem ajuda|1
 Absoluto|Ouvido que dispensa diapasão|1
 Harmônico|Som fantasma de quem só roça a corda|3
@@ -169,7 +169,7 @@ Boca|Buraco redondo no meio do violão|1
 Caixa|Tambor de rufo, ou de som|1
 Rufo|Suspense de tambor antes do salto mortal|2
 Pele|Membrana do tambor|1
-Baqueta|Par que o baterista joga para a plateia|1
+Baqueta|Vareta que o baterista joga para a plateia|1
 Prato|Disco de metal que explode no clímax|1
 Bumbo|Tambor tocado com o pé|1
 Chimbal|Par de pratos que abre e fecha no pedal|3
@@ -178,7 +178,7 @@ Breu|Resina que faz o arco falar|2
 Palheta|Lasca que vibra no clarinete|2
 Bocal|Ponto de encontro do lábio e do trompete|1
 Surdina|Abafa o trompete de Miles Davis|2
-Pistão|Válvula de trompete e de motor|2
+Pistão|Peça de trompete e de motor|2
 Vara|Parte móvel do trombone|1
 Fole|Pulmão da sanfona|2
 Tecla|Preta ou branca, de tocar ou digitar|1
@@ -272,10 +272,10 @@ Carimbó|Ritmo do Pará com nome de tambor|2
 Lambada|Dança colada que girou o mundo em 1989|1
 Brega|Romântico assumido, de Reginaldo Rossi|1
 Arrocha|Bolero baiano de teclado e aperto|2
-Mangue|Lama que deu beat no Recife|2
+Mangue|Chico Science fincou uma antena nele|2
 Boi|O Garantido é vermelho, o Caprichoso é azul|1
 Toada|Canção do boi de Parintins|2
-Aboio|Canto do vaqueiro para a boiada|2
+Aboio|Canto do vaqueiro para reunir o gado|2
 Xaxado|Dança de cangaceiro, com rifle por dama|2
 Afoxé|Os Filhos de Gandhy, no Carnaval|2
 Ijexá|Ritmo de afoxé, de origem iorubá|3
@@ -288,7 +288,7 @@ Milonga|Prima campeira do tango|2
 Guarânia|Gênero paraguaio de Índia|3
 Chula|Dança de homem só, sobre uma lança|3
 Trap|Rap de batida arrastada, armadilha em inglês|2
-Salsa|Dança caribenha, ou tempero verde|1
+Salsa|Celia Cruz gritava açúcar no meio dela|3
 Merengue|Dança dominicana, ou suspiro da torta|1
 Cúmbia|Ritmo que a Colômbia deu à América|2
 Mambo|Pérez Prado o numerava: o 5 pegou|2
@@ -312,9 +312,9 @@ Country|Chapéu, violão e Nashville|1
 Bluegrass|Caipira americano de banjo veloz|3
 Folk|Violão e gaita antes de Dylan se eletrizar|2
 Techno|Batida que Detroit exportou para Berlim|2
-Trance|Eletrônica que promete transe|2
+Trance|Eletrônica que promete hipnose|2
 Emo|Franja no olho e coração partido|1
-Indie|Independente, até assinar com a gravadora|1
+Indie|Livre, até assinar com uma grande gravadora|1
 Hardcore|Punk com o dobro da pressa|2
 Thrash|Metal veloz de Slayer e Metallica|3
 Prog|Rock de vinte minutos e tema de ficção|3
@@ -489,7 +489,7 @@ Baleiro|Zeca maranhense, de doce nome|2
 Céu|Cantora paulistana de nome lá no alto|2
 Criolo|Não viu amor em SP|3
 Aragão|Jorge de Malandro e do Fundo de Quintal|3
-Beth|Carvalho, madrinha do samba|2
+Beth|Voz de Vou Festejar, do pagode ao estádio|2
 Carvalho|Beth que não perdia o Cacique de Ramos|2
 Cacique|De Ramos, bloco à sombra da tamarineira|2
 Clara|Nunes, a guerreira do samba|2
@@ -499,7 +499,7 @@ Lara|Dona Ivone do Sonho Meu|2
 Clementina|De Jesus, descoberta aos sessenta e poucos|3
 Jamelão|Voz da Mangueira que odiava ser "puxador"|3
 Mangueira|Verde e rosa, no pé do morro|1
-Portela|Escola da águia, azul e branca|1
+Portela|Paulinho da Viola viu um rio passar nela|2
 Candeia|Sambista e luz de azeite|3
 Monarco|Bamba da Portela com pose de rei|3
 Paulinho|Da Viola, portelense de fala mansa|2
@@ -507,14 +507,14 @@ Ismael Silva|Bamba do Estácio e da Deixa Falar|3
 Estácio|Berço da primeira escola de samba|3
 Ataulfo|Alves, saudoso de Amélia|3
 Amélia|Mulher sem vaidade no samba de Mário Lago|1
-Lupicínio|Mestre gaúcho da dor de cotovelo|3
+Lupicínio|Mestre gaúcho da dor de cotovelo|2
 Aurora|Moça insincera de marchinha, ou amanhecer|2
 Jardineira|Triste pela camélia, na marchinha|2
 Camélia|Caiu do galho na marchinha|2
 Braguinha|Letrista de Carinhoso, dito João de Barro|3
 Lamartine|Babo, autor de hinos de clubes cariocas|3
 Babo|Lamartine que musicou meio Campeonato Carioca|3
-Ary|Barroso, da Aquarela e da gaitinha|2
+Ary|Locutor que tocava gaita a cada gol|3
 Barroso|Ary, flamenguista de microfone|2
 Valente|Assis de Brasil Pandeiro|3
 Dalva|De Oliveira, estrela do rádio|3
@@ -528,7 +528,7 @@ Fubá|Farinha onde o tico-tico faz a festa|1
 Jacob|Do Bandolim, autor de Noites Cariocas|3
 Waldir|Azevedo de Brasileirinho|3
 Brasileirinho|Choro que acelera em cavaquinho|2
-Donga|Registrou Pelo Telefone em 1916|3
+Donga|Registrou Pelo Telefone em 1916|2
 Telefone|Por ele começou o samba gravado|2
 Sinhô|Rei do samba dos anos 20|3
 Radamés|Gnattali no choro, guerreiro em Aida|3
@@ -621,7 +621,7 @@ Marília|Mendonça, rainha da sofrência|1
 Sofrência|Dor de cotovelo sertaneja|1
 Erasmo|Tremendão, parceiro do Rei|1
 Tremendão|Apelido de Erasmo Carlos|2
-Wanderléa|Ternurinha da Jovem Guarda|3
+Wanderléa|"Pare o Casamento" é dela|2
 Guarda|Jovem, mandava tudo para o inferno|1
 Detalhes|Miudezas de um amor, segundo Roberto Carlos|2
 Calhambeque|Carro velho do jovem Roberto|1
@@ -686,14 +686,14 @@ Ramones|Família falsa, de jaqueta e "hey ho"|2
 Clash|Banda de London Calling|3
 Pistols|Sex que gritavam contra a rainha|2
 Sid|Vicious, baixista que mal tocava|3
-Cure|Banda de Robert Smith: a cura, em inglês|3
+Cure|Banda de Robert Smith: a cura, em inglês|2
 Smiths|Banda de Morrissey e Johnny Marr|3
 Morrissey|Cantor inglês de topete e queixas|3
 Joy|Division, antes de virar New Order|3
 Ian|Curtis, do Joy Division|3
 Genesis|Banda bíblica de Peter Gabriel e Phil Collins|2
 Collins|Baterista que virou cantor no Genesis|2
-Yes|Banda prog que concordava em inglês|3
+Yes|Banda prog que concordava em inglês|2
 Rush|Trio canadense, pressa em inglês|3
 Crimson|King do rock progressivo|3
 Waters|Roger do muro, ou Muddy do blues|3
@@ -798,7 +798,7 @@ Lauryn|Hill de Doo Wop|3
 Fugees|Trio de Lauryn Hill|3
 Marley|Sobrenome real do reggae|1
 Tosh|Peter que saiu dos Wailers|3
-Bob|Marley ou Dylan|1
+Bob|Dylan que levou o Nobel e faltou à festa|2
 Kingston|Capital do reggae|2
 Fela|Kuti, pai do afrobeat|3
 Makeba|Miriam do Pata Pata|3
@@ -1033,7 +1033,7 @@ Duo|Simon & Garfunkel, em número|1
 Banquinho|Assento da bossa, ao lado do violão|1
 Virada|Passeio do baterista pelos tambores|2
 Contratempo|Imprevisto, ou acento fora da batida forte|2
-Levada|Jeito de tocar o ritmo|2
+Levada|Jeito de tocar o ritmo, ou menina arteira|2
 Nota só|Samba de uma, em Tom e Newton Mendonça|1
 Contraponto|Melodias independentes que conversam|2
 Fuga|Forma musical em que as vozes se perseguem|2
@@ -1112,7 +1112,7 @@ Cravo|Teclado que belisca as cordas|2
 Banjo|Cordas do bluegrass|2
 Baixo|Ninguém nota até ele parar|2
 Cuíca|Tambor que chora no samba|1
-Surdo|Tambor grave, coração da bateria|1
+Surdo|Tambor grave, coração da escola de samba|1
 Agogô|Duas campânulas de metal|2
 Berimbau|Arco que comanda a roda|1
 Pandeiro|Jackson o levava no nome|1
@@ -1124,7 +1124,7 @@ Cavaco|Pequeno de quatro cordas do pagode|1
 Bandolim|Instrumento de Jacob|2
 Alaúde|Cordas de trovador medieval|2
 Cítara|Ravi Shankar a ensinou a um beatle|2
-Rabeca|Prima rústica do violino|2
+Rabeca|Puxa o cavalo-marinho em Pernambuco|3
 Triângulo|Tem três lados e tilinta no baião|1
 Gongo|Bate no fim do round|1
 Sino|Quasímodo ficou surdo com ele|1
@@ -1143,7 +1143,7 @@ Callas|Diva greco-americana da ópera|2
 Timbre|Distingue o piano da flauta na mesma nota|1
 Ritmo|O coração tem um|1
 Melodia|O que se assobia da canção|1
-Harmonia|Quesito de escola de samba|2
+Harmonia|Quesito de samba, ou paz entre acordes|2
 Acorde|Três notas juntas, ou ordem de despertador|1
 Escala|Sete notas em fila, ou parada do voo|1
 Nota|Musical, fiscal ou de prova|1
@@ -1169,7 +1169,7 @@ Tango|Pensamento triste que se dança|1
 Samba|Agoniza mas não morre|1
 Choro|Pixinguinha tocava sem lágrimas|1
 Baião|Luiz Gonzaga ensinou como se dança|1
-Frevo|Dança de sombrinha|1
+Frevo|Vassourinhas é o hino dele|3
 Forró|Arrasta o pé no São João|1
 Xote|Ritmo que pede rosto colado|1
 Maxixe|Dança escandalosa, ou legume do cozido|1
@@ -1192,20 +1192,20 @@ Jobim|Tom que virou aeroporto|1
 Elis|Pimentinha da música brasileira|1
 Regina|Segundo nome de Elis|1
 Buarque|Sobrenome de quem viu a banda passar|1
-Caetano|Foi sem lenço, sem documento|1
+Caetano|Leãozinho, Sampa e caracóis|1
 Gil|Baiano que mandou aquele abraço|1
 Gal|A Costa da Tropicália|1
-Bethânia|Irmã de Caetano|1
-Mutantes|Banda de Rita Lee, Arnaldo e Sérgio|1
+Bethânia|Substituiu Nara Leão no show Opinião|3
+Mutantes|Tocaram com Gil "Domingo no Parque"|2
 Rita|Lee, a padroeira da ovelha negra|1
 Raul|Metamorfose ambulante|1
 Seixas|Sobrenome do Maluco Beleza|1
 Tim|Maia do Vale Tudo|1
-Djavan|Autor de Oceano e Flor de Lis|1
-Milton|Voz da Travessia|1
-Lô|Borges do Clube da Esquina|2
+Djavan|Inventou o verbo caetanear, em Sina|3
+Milton|Bituca, para os amigos|2
+Lô|Compôs O Trem Azul com Ronaldo Bastos|3
 Travessia|Canção que lançou Milton Nascimento|1
-Alcione|Marrom do samba|1
+Alcione|Maranhense que canta e toca trompete|3
 Cartola|Sambista de As Rosas não Falam|1
 Adoniran|Não podia perder o Trem das Onze|1
 Pixinguinha|Autor de Carinhoso|1
@@ -1217,11 +1217,11 @@ Caymmi|Perguntou o que é que a baiana tem|1
 Miranda|Carmen das frutas na cabeça|1
 Cássia|Eller do Acústico|1
 Cazuza|Exagerado do Barão Vermelho|1
-Renato|Russo da Legião|1
+Renato|Escreveu Faroeste Caboclo sem refrão|3
 Legião|Banda de Faroeste Caboclo|1
 Titãs|Banda de Cabeça Dinossauro|1
 Paralamas|Banda de Herbert, Bi e Barone|1
-Skank|Banda mineira de Garota Nacional|1
+Skank|Banda de Samuel Rosa|1
 Sepultura|Metal mineiro que conquistou o mundo|1
 Racionais|Grupo de Sobrevivendo no Inferno|2
 Emicida|Rapper de AmarElo|2
@@ -1276,3 +1276,83 @@ Ciranda|Roda de Lia de Itamaracá|1
 Fandango|Dança gaúcha e paranaense|2
 Flamenco|Dança de palmas, saia e castanhola|1
 Catira|Dança de palmas e botas|2
+Blues|Robert Johnson vendeu a alma por ele|1
+Dolly|Escreveu "Jolene" e "I Will Always Love You"|2
+Celia|"¡Azúcar!"|2
+Jongo|Tambor caxambu e umbigada na Serrinha|3
+Fole|Abre e fecha entre o teclado e os baixos|2
+Robô|Voz de vocoder imita um|2
+Jacob|Rival de Waldir Azevedo no choro|3
+Preta|Gil, no bloco e na saudade|1
+Jair|Deixava que dissessem, que pensassem|2
+Fossa|Dor de cotovelo com uísque|2
+Conga|Gretchen rebolou com ela|1
+Banda|Coreto, domingo e dobrado|1
+Ozzy|Príncipe das Trevas de Birmingham|1
+Satie|Comia só alimentos brancos, dizia|3
+Fone|Enrola no bolso sozinho|1
+Cachê|Ex-BBB cobra para aparecer|1
+Vira|Lobisomem e gato preto cruzando a estrada|2
+Elgar|Toca em toda formatura americana|3
+Sitar|Ravi Shankar ensinou a George|2
+Ninar|"Boi da cara preta" serve para|1
+Turnê|De despedida, já é a terceira|1
+Verdi|Escravos hebreus cantam em "Nabucco"|2
+Basie|Count do piano econômico|3
+Quena|Sopro de "El Cóndor Pasa"|3
+Grohl|Dave que cantou de perna quebrada|2
+Diana|Paul Anka cantou para ela em 1957|3
+Funk|Anitta levou para fora|1
+Bebop|Rápido demais para dançar, em 1945|3
+Yoko|Culpada de tudo, para o beatlemaníaco|1
+Évora|Diva dos pés descalços|2
+Adele|"Hello", do outro lado|1
+Beth|Descobriu o Fundo de Quintal|3
+Gongo|Encerra o calouro no programa de auditório|1
+Bemol|Parece um "b" ao lado da nota|2
+Gomes|"A Hora do Brasil" abre com ele|1
+Ivone|Lara, primeira mulher na ala dos compositores|2
+Bongô|Beatnik toca enquanto alguém declama|2
+Blitz|Evandro, Fernanda e um chope|2
+Mezzo|Carmen costuma ser uma|3
+Zeca|Canta com cerveja na mão em Xerém|1
+Cuíca|O músico enfia a mão nela por dentro|2
+Cello|Jacqueline du Pré abraçava o seu|3
+Nara|Trocou o banquinho pelo Opinião|3
+Tina|Largou Ike e lotou o Maracanã|1
+Fafá|Voz do Hino nas Diretas Já|2
+Gaga|Foi à festa vestida de carne|1
+Zouk|Kassav' pôs o mundo para dançar|3
+Gaita|Bob Dylan pendura no pescoço|1
+Help|Filme e disco dos Beatles com braços abertos|1
+Frevo|Galo da Madrugada acorda com ele|1
+Lyra|Carlinhos da bossa engajada|3
+Miles|Davis que tocava de costas|2
+Delay|The Edge vive dele|3
+Kurt|Ícone de cardigã em Seattle|1
+Baby|Menino do Rio, na voz dela|2
+Bowie|Major Tom é criação dele|2
+Rock|Tem dia, em 13 de julho|1
+Dinho|Brasília amarela e roupa de coelho|1
+Jude|"Hey" para ele, no estádio inteiro|1
+Fela|Fundou uma república em Lagos|3
+Clave|De sol, tatuada no pulso|1
+Pepeu|Masculino e feminino, cantou|3
+Cohen|Voz grave de "Dance Me to the End of Love"|3
+Banjo|Sapo Caco toca no pântano|2
+Keith|Cheirou as cinzas do pai, contou|3
+Kiss|Botas de plataforma e sangue falso|1
+Folia|Bandeira, viola e café de casa em casa|2
+Bono|Óculos escuros de Dublin|1
+Show|Tem abertura, bis e fila do banheiro|1
+Agudo|Quebra taça, no desenho animado|1
+Missa|Mozart deixou a dos mortos pela metade|2
+Fusa|Oito cabem num tempo só|3
+Gould|Duas vezes as Variações Goldberg|3
+Dueto|Karaokê de casal|1
+Elise|Toca no caminhão de gás|1
+Polaca|Dança que Chopin levou ao piano|3
+Cancã|Offenbach o pôs no inferno de Orfeu|3
+Araçá|Azul, no disco mais estranho de Caetano|3
+Camarim|Tem espelho com lâmpadas e toalha branca|1
+Camille|Saint-Saëns do Carnaval dos Animais|3

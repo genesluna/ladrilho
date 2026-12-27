@@ -111,8 +111,11 @@ Um tema novo precisa do arquivo `<id>.txt` e de um item em `THEMES`, em `package
 
 ### Temas
 
-As palavras dos temas pedidos têm preferência, e as demais fecham os cruzamentos. A Mistura prefere um terço de palavras
-do ofício (Código, Qualidade, Design e Projetos).
+As palavras dos temas pedidos têm preferência, e as demais fecham os cruzamentos. A mesa escolhe quantos temas quiser.
+Um terceiro tema enche mais a grade de temas marcados, mas tira lugar dos outros dois: Código + Qualidade ocupa 49% dela
+sozinho e 37% com Design ou Projetos junto. Para um tema aparecer mais, escreva respostas curtas dele.
+
+A Mistura prefere um terço de palavras do ofício (Código, Qualidade, Design e Projetos).
 
 ### Dificuldade
 
@@ -128,16 +131,22 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
 
 ### Rodízio
 
-- A palavra que vai à mesa perde preferência e a recupera em 30 dias, a que saiu há mais tempo antes da mais recente
+- A palavra que vai à mesa perde preferência e a recupera em 60 dias, a que saiu há mais tempo antes da mais recente
   (`TIRED`, `REST_DAYS` e `HALF`).
 - **Nada é retirado do sorteio.** Sem as curtas, nenhuma grade fecha, e tirar à força as que saíram há pouco já deixou
   grades sem fechar.
-- Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair.
+- Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair. A que nunca
+  saiu passa na frente mesmo das que já descansaram (`SEEN`), mas não tira o lugar da dica do tema pedido.
 - Conta como saída a página que abriu. As palavras de uma página que a mesa não chegou a ver não se cansam.
 
 Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o
 `repeat` de antes e depois. Acrescentou muitas curtas? Compare também: resposta nova ainda não saiu, o rodízio a
 prefere, e a grade passa a usar mais palavras pequenas.
+
+O último número do `repeat` são as horas entre as rodadas, e o resultado muda muito com ele, porque o descanso é contado em
+dias. Compare ao menos `2` (várias partidas numa noite) e `168` (uma por semana). Olhe três coisas juntas: quantas
+palavras voltam em até 5 rodadas, quantas dessas trazem uma dica já vista, e quanto do tema resta nas últimas rodadas.
+O sorteio é aleatório: diferença pequena entre duas execuções não quer dizer nada.
 
 ## Cenários
 

@@ -1,5 +1,8 @@
 # Como contribuir
 
+O que faz o Ladrilho ser bom ou ruim é a **qualidade das palavras e das dicas**. É o nosso diferencial, e por isso a
+contribuição que mais vale é uma boa dica.
+
 Dica nova, correção de bug, cenário, documentação: tudo é bem-vindo. Para mudanças grandes ou de regra do jogo,
 [abra uma issue](https://github.com/genesluna/ladrilho/issues) antes, para combinar o rumo.
 
@@ -28,7 +31,8 @@ Leia antes as [regras de jogo inquebráveis](../AGENTS.md#regras-de-jogo-inquebr
 | Saber como nomear, testar e tratar datas | [CONVENTIONS.md](CONVENTIONS.md) |
 | Publicar uma versão ou cuidar do servidor | [README.md](../README.md#produção-com-docker) |
 
-Palavras e dicas são o melhor começo: não exigem programar, e o comando `words` confere o que você escreveu.
+Palavras e dicas são o melhor começo: não exigem programar, e o comando `words` confere o que você escreveu. Passar nele é o
+mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/server/words/GUIA.md#a-régua-da-releitura).
 
 ## Da mudança ao PR
 
@@ -53,9 +57,9 @@ Palavras e dicas são o melhor começo: não exigem programar, e o comando `word
 
 | Mexeu em | Compare antes e depois |
 | --- | --- |
-| Palavras e dicas | `pnpm --filter @ladrilho/server words <tema>` não aponta problemas |
+| Palavras e dicas | `pnpm --filter @ladrilho/server words <tema>` não aponta problemas, nem `words:new` |
 | Níveis ou tabela `FIT` | `pnpm --filter @ladrilho/server levels dev qa` |
-| Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/server repeat dev 2 20` |
+| Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/server repeat dev+qa+gestao 2 20 2` e `… 168` (horas entre rodadas) |
 | Gerador | `pnpm --filter @ladrilho/engine bench dev 11 15` |
 
 ## Commits
@@ -92,7 +96,7 @@ Para entrar, ele precisa de uma aprovação e destas verificações:
 
 | Verificação | O que confere |
 | --- | --- |
-| `testes` | tipos e testes |
+| `testes` | tipos, testes e se as dicas novas repetem a ideia de outra |
 | `titulo` | se o título segue o formato |
 | `gate / quality-gate` | code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
 

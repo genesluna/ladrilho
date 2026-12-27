@@ -30,7 +30,7 @@ Dopamina|Neurotransmissor cobiçado pelas notificações|2
 Serendipidade|Achar o que não se procurava, como Fleming|2
 Penicilina|O mofo que virou remédio|1
 Axioma|Verdade que dispensa demonstração|2
-Lema|Degrau de um teorema, ou frase de bandeira|2
+Lema|Prova-se antes, para usar depois|3
 Corolário|Consequência que o teorema traz de brinde|2
 Assíntota|Reta que a curva persegue ao infinito|3
 Fractal|Repete a si mesmo em qualquer escala|2
@@ -55,7 +55,7 @@ Rádio|Osso do antebraço que Marie Curie descobriu|2
 Úmero|Osso que vai do ombro ao cotovelo|2
 Costela|Matéria-prima de Eva|1
 Crânio|Hamlet conversou com um|1
-Pele|O maior órgão do corpo|1
+Pele|Troca de roupa sem a gente notar|2
 Íris|Dá cor ao olho e nome a mensageira grega|2
 Retina|Tela onde o olho projeta o mundo|1
 Córnea|Janela transparente do olho|1
@@ -75,7 +75,7 @@ Timo|Glândula que encolhe depois da infância|3
 Fígado|Prometeu perdia o seu todo dia|1
 Bile|Líquido verde que ataca a gordura|2
 Útero|Primeira residência de todo mundo|1
-Ovário|Guarda óvulos e hormônios|1
+Ovário|Fabrica estrogênio em dupla|1
 Óvulo|Célula à espera de um nadador|1
 Gene|Trecho de DNA com instruções|1
 Genoma|O código-fonte da espécie|2
@@ -261,7 +261,7 @@ Mol|Dúzia do químico, com 23 zeros|2
 Ácido|pH abaixo de sete|1
 Base|Neutraliza o ácido e sustenta o prédio|1
 Sal|Produto de ácido com base|1
-Óxido|Composto de dois elementos, um é oxigênio|2
+Óxido|Ferrugem é um, e cal também|2
 Éter|Anestésico antigo e meio que a luz dispensa|2
 Éster|Dá o cheiro artificial de fruta|3
 Etanol|Álcool do carro e do brinde|1
@@ -329,7 +329,7 @@ Neônio|Gás nobre que acende Las Vegas|2
 Neon|Gás que acende o letreiro do bar|1
 Argônio|Gás nobre com nome de preguiçoso|3
 Xenônio|Gás nobre do farol, estranho em grego|3
-Radônio|Gás radioativo que sobe do porão|3
+Radônio|Gás nobre perigoso que sobe do porão|3
 Criptônio|Gás nobre que lembra Superman|2
 Oxigênio|Sai da fotossíntese e entra no pulmão|1
 Ozônio|Escudo contra ultravioleta|1
@@ -366,12 +366,12 @@ Bronze|Liga que deu nome a uma idade|1
 Latão|Liga dos instrumentos de sopro|2
 Amálgama|Liga de mercúrio no dente antigo|2
 Ferrugem|Óxido que come o portão|1
-Alquimia|Mãe da química, atrás de ouro|1
+Alquimia|Queria fazer ouro a partir do chumbo|1
 Alambique|Destila cachaça desde os árabes|1
 Destilação|Separa pelo ponto de ebulição|1
 Solvente|Água é o universal|1
 Soluto|Some dentro da água|2
-Solução|Sal dissolvido ou fim do problema|1
+Solução|Água com sal ou fim do problema|1
 Mistura|Homogênea ou heterogênea|1
 Coloide|Nem solução nem suspensão, como a maionese|3
 Emulsão|Óleo e água em trégua|2
@@ -522,7 +522,7 @@ INPE|Vigia a Amazônia do espaço (sigla)|2
 Apollo|Programa que chegou à Lua|1
 Sputnik|Bipe soviético que assustou o mundo|2
 Laika|Primeira terráquea em órbita|2
-Gagarin|Viu que a Terra é azul|2
+Gagarin|"Poiekhali!", gritou na decolagem|3
 Armstrong|Um pequeno passo dele|1
 Aldrin|Segundo a pisar na Lua|3
 Tereshkova|Primeira mulher no espaço|3
@@ -617,7 +617,7 @@ Adição|Operação do mais|1
 Subtração|Operação do menos, ou furto elegante|1
 Produto|Resultado da multiplicação|1
 Divisão|Operação que o zero proíbe|1
-Resto|O que sobra da divisão|1
+Resto|É zero quando a conta é exata|1
 Quociente|Resultado da divisão, o Q do QI|1
 Fração|Pedaço com numerador e denominador|1
 Razão|Divisão entre grandezas, e o oposto da emoção|2
@@ -634,14 +634,14 @@ Icosaedro|Dado de vinte faces do RPG|3
 Polígono|Figura fechada de lados retos|1
 Triângulo|Amoroso, das Bermudas ou isósceles|1
 Quadrado|Lados iguais, ou pessoa careta|1
-Losango|Forma do amarelo na bandeira|1
+Losango|Quadrado que se espreguiçou|2
 Rombo|Losango, ou prejuízo no caixa|2
 Trapezoide|Osso do punho com forma de geometria|3
 Pentágono|Cinco lados, e QG militar americano|1
 Hexágono|Forma preferida da abelha|1
 Octógono|Placa de pare e ringue de MMA|1
 Círculo|Vicioso, ou de área πr²|1
-Raio|Metade do diâmetro|1
+Raio|O trovão chega depois dele|1
 Diâmetro|Duas vezes o raio|1
 Corda|Liga dois pontos da circunferência|2
 Arco|Pedaço da circunferência|1
@@ -769,7 +769,7 @@ Watson|Dupla de Crick ou de Holmes|2
 Crick|Parceiro de Watson na hélice|3
 Franklin|A foto 51 era dela, ou a pipa era dele|2
 Goodall|Batizou chimpanzés em Gombe|3
-Oswaldo|Cruz que enfrentou a Revolta da Vacina|1
+Oswaldo|Cruz do castelo mourisco de Manguinhos|3
 Chagas|Descobriu doença, parasita e vetor|2
 Vital Brazil|Pai do soro contra picada de cobra|2
 Nise|Psiquiatra que trocou choque por pincel|3
@@ -1029,3 +1029,63 @@ Rubi|Coríndon vermelho|2
 Meitner|Explicou a fissão e ficou sem Nobel|3
 Hooke|Molas, células e brigas com Newton|3
 Halo|Anel de luz em volta da Lua|2
+Hélio|Afina a voz de quem respira o balão|1
+Tesla|Rival de Edison que cuidava de pombos|2
+Tycho|Mediu o céu a olho nu para Kepler|3
+Zinco|"Barracão de (?)", no samba|2
+Carpo|Túnel que dói em quem digita muito|1
+Vega|Alfa da Lira|3
+Éter|Michelson e Morley não o acharam|3
+Dolly|Nasceu em 1996 sem pai|1
+Gaze|Vai entre a ferida e o esparadrapo|1
+Koch|Seus postulados ligam micróbio à doença|3
+Ameba|Come abraçando|2
+Bohr|Discutiu com Einstein sobre os dados de Deus|3
+Lítio|Estabiliza o humor e o celular|2
+Euler|Trabalhou cego e publicou mais ainda|3
+Útero|A cólica vem dele|1
+Ulna|Faz par com o rádio|2
+Curie|Seus cadernos ainda são radioativos|2
+Laika|Vira-lata de Moscou que foi ao cosmos|1
+Sismo|O Chile sente toda semana|2
+Quark|Existe em cima, embaixo e estranho|2
+Luzia|Rosto feminino mais antigo do Brasil|2
+Germe|De trigo, vai na vitamina|2
+Pauli|Quebrava aparelhos só de entrar no laboratório|3
+Petri|Placa em que Fleming achou o mofo|2
+Snow|Médico do mapa da Broad Street|3
+Úvula|Pendurada, aparece no grito de desenho|2
+Curto|Cheiro de queimado e casa no escuro|1
+Cromo|Dá o verde da esmeralda|3
+Diodo|O D do LED|3
+Amido|O iodo o deixa azul|2
+Zika|Passageira do Aedes que assustou em 2015|1
+Lepra|Isolava gente em colônias|2
+Primo|Dois é o único par|1
+Vácuo|Garrafa térmica guarda entre as paredes|2
+Ânodo|O polo que se desgasta para salvar o navio|3
+Tório|Pode mover usinas no lugar do urânio|3
+Glia|Cola do cérebro, em grego|3
+Dirac|Falava uma palavra por hora, diziam|3
+Joule|Quatro e pouco fazem uma caloria|3
+Tales|Previu um eclipse e caiu no poço|2
+Hertz|440 deles afinam a orquestra|2
+Áxis|Gira o "não" da cabeça|3
+Sonda|Voyager, ainda viajando|1
+Umbra|No eclipse, só quem está nela vê o total|3
+Átomo|Quase todo vazio, e tudo é feito dele|1
+Nobel|Suécia entrega, Noruega cuida da paz|1
+Ferro|Feijão e espinafre têm, Popeye que o diga|1
+Gödel|Morreu de fome com medo de veneno|3
+Íngua|Aparece na virilha depois do machucado|3
+Freud|Dono do divã de Viena|1
+Ureia|Hidrata o pé rachado|2
+Higgs|Chorou em 2012, no CERN|2
+Sacro|Cinco vértebras que viraram uma|3
+Hálux|Joanete é problema dele|3
+Unha|Cresce mais na mão que no pé|1
+Asma|Peito que apita na mudança de tempo|1
+Ebola|Exige médico vestido de astronauta|2
+Jung|Rompeu com Freud e sonhou o resto|2
+Códon|UAG manda parar a proteína|3
+Solar|Painel, sistema ou protetor|1

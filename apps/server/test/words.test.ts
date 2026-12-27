@@ -24,9 +24,10 @@ describe('palavras no Postgres', () => {
   it('carga repetida não duplica e respeita edição manual', async () => {
     const total = Object.values(files).flat().length;
     expect(await words.seed(files)).toBe(total);
-    await db.query(`update words set clue = 'editada', origin = 'manual' where theme = 'dev' and grid = 'CACHE'`);
+    // Mais de cinco letras: só há uma dica no arquivo, e a edição não esbarra em outra.
+    await db.query(`update words set clue = 'editada', origin = 'manual' where theme = 'dev' and grid = 'DEPLOY'`);
     expect(await words.seed(files)).toBe(total);
-    const { rows } = await db.query(`select clue from words where theme = 'dev' and grid = 'CACHE'`);
+    const { rows } = await db.query(`select clue from words where theme = 'dev' and grid = 'DEPLOY'`);
     expect(rows[0].clue).toBe('editada');
   });
 
@@ -70,7 +71,7 @@ describe('palavras no Postgres', () => {
     await rested();
   });
 
-  it('o que saiu perde a preferência e a recupera em um mês, sem sumir da partida', async () => {
+  it('o que saiu perde a preferência e a recupera em dois meses, sem sumir da partida', async () => {
     const word = files.arte.find((e) => e.grid.length === 9)!;
     const fit = async () => {
       const { main, filler } = await words.deal(['arte']);
@@ -79,9 +80,11 @@ describe('palavras no Postgres', () => {
     const before = await fit();
     await words.touch([word]);
     const tired = await fit();
-    await db.query(`update words set last_used_at = now() - interval '15 days', clue_used_at = now() - interval '15 days' where grid = $1`, [word.grid]);
+    const age = (days: number) => db.query(`update words set last_used_at = now() - make_interval(days => $2), clue_used_at = now() - make_interval(days => $2) where grid = $1`, [word.grid, days]);
+    // Cinco semanas: quem joga uma vez por semana ainda se lembra dela.
+    await age(35);
     const halfway = await fit();
-    await db.query(`update words set last_used_at = now() - interval '31 days', clue_used_at = now() - interval '31 days' where grid = $1`, [word.grid]);
+    await age(61);
     expect([tired < halfway, halfway < before, await fit()]).toEqual([true, true, before]);
     await rested();
   });
@@ -124,6 +127,23 @@ describe('palavras no Postgres', () => {
     }
     expect(new Set(seen.slice(0, own.length)).size).toBe(own.length);
     expect(seen.slice(own.length)).toEqual(seen.slice(0, own.length));
+    await words.seed(files);
+    await rested();
+  });
+
+  it('dica já vista cede a vez à inédita mesmo depois do descanso, mas não à de outro tema', async () => {
+    const own = (theme: ThemeId, clue: string): Entry => ({ answer: 'Zzz', grid: 'ZZZ', clue, theme, level: 2 });
+    const pick = async () => {
+      const { main, filler } = await words.deal(['dev']);
+      return [...main, ...filler].find((e) => e.grid === 'ZZZ')!.clue;
+    };
+    const usedLongAgo = async (clue: string, days: number) => db.query(`update words set clue_used_at = now() - $2 * interval '1 day' where clue = $1`, [clue, days]);
+    await words.seed({ dev: [...files.dev, own('dev', 'Vista'), own('dev', 'Inédita')], qa: [...files.qa, own('qa', 'De fora')] });
+    await usedLongAgo('Vista', 90);
+    // O sorteio embaralha as candidatas: com empate, em doze vezes a já vista sairia ao menos uma.
+    for (let k = 0; k < 12; k++) expect(await pick()).toBe('Inédita');
+    await usedLongAgo('Inédita', 70);
+    for (let k = 0; k < 12; k++) expect(await pick()).toBe('Vista');
     await words.seed(files);
     await rested();
   });

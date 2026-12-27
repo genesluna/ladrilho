@@ -43,7 +43,7 @@ Canas|Obra-prima de Aníbal contra Roma|3
 Amílcar|Pai de Aníbal|3
 Cipião|O Africano que venceu Aníbal|3
 Catão|Terminava discursos pedindo o fim de Cartago|3
-Egito|Presente do Nilo, segundo Heródoto|1
+Egito|Napoleão levou sábios para lá em 1798|2
 Nilo|Sua cheia marcava o ano do faraó|1
 Faraó|Rei com barba postiça|1
 Ramsés|Assinou a paz com os hititas|2
@@ -116,10 +116,10 @@ Salamina|Batalha naval vencida num estreito|3
 Plateia|Derrota persa em terra, ou o público|3
 Temístocles|Apostou nos navios em Salamina|3
 Trirreme|Navio de guerra grego de três andares|2
-Remo|Motor da trirreme, ou irmão de Rômulo|1
+Remo|Perdeu para o irmão a fundação de Roma|2
 Péricles|Deu nome ao século de Atenas|2
 Partenon|Já foi templo, igreja, mesquita e paiol|2
-Fídias|Escultor da Atena do Partenon|3
+Fídias|Acusado de roubar o ouro da deusa|3
 Acrópole|Cidade alta dos gregos|2
 Sólon|Legislador que perdoou dívidas em Atenas|3
 Drácon|Legislador de penas nada leves|3
@@ -134,10 +134,10 @@ Peloponeso|Península da guerra entre Atenas e Esparta|2
 Delos|Ilha da liga de Atenas|3
 Liga|De Delos, ou hanseática|2
 Tirano|Governante grego, nem sempre malvado|2
-Olímpia|Berço dos jogos|2
+Olímpia|O Zeus de Fídias ficava lá|3
 Jogos|Motivo da trégua sagrada dos gregos|1
 Trégua|Pausa que os jogos impunham|1
-Dracma|Moeda grega aposentada pelo euro|2
+Dracma|Coruja de um lado, Atena do outro|3
 Óbolo|Moedinha paga a Caronte|3
 Talento|Peso de prata, não dom|2
 Filipe|Pai de Alexandre, ou rei da Armada|2
@@ -152,7 +152,7 @@ Diádoco|General que herdou um pedaço de Alexandre|3
 Selêucida|Dinastia de um general de Alexandre|3
 Pirro|Rei de vitória cara demais|2
 Épiro|Reino de Pirro|3
-Rodes|Ilha do Colosso|2
+Rodes|Resistiu a um cerco e ergueu um gigante|3
 Colosso|Gigante de bronze derrubado por terremoto|2
 Farol|Maravilha de Alexandria|1
 Alexandria|Cidade da biblioteca perdida|2
@@ -254,7 +254,7 @@ Rollo|Viking que ganhou a Normandia|3
 Normando|Povo do Norte que tomou a Inglaterra|2
 Hastings|Batalha de 1066|3
 Haroldo|Rei inglês morto em Hastings|3
-Bayeux|Tapeçaria da conquista normanda|3
+Bayeux|Bordado de 70 metros com cometa|3
 Guilherme|Bastardo que virou Conquistador|2
 Domesday|Cadastro inglês de Guilherme I|3
 Feudo|Terra em troca de fidelidade|1
@@ -330,8 +330,8 @@ Urbano|Papa que pregou a primeira cruzada|3
 Clermont|Concílio que lançou a primeira cruzada|3
 Templário|Monge guerreiro e banqueiro|2
 Molay|Último grão-mestre templário|3
-Hospitalário|Ordem que passou por Rodes e Malta|3
-Teutônico|Ordem alemã derrotada no lago gelado|3
+Hospitalário|Cavaleiro que passou por Rodes e Malta|3
+Teutônico|Cavaleiro alemão derrotado no lago gelado|3
 Nevski|Alexandre que venceu no gelo|3
 Malta|Ilha dos cavaleiros, resistiu a cerco em 1565|2
 Jerusalém|Mudou de mãos nas cruzadas|2
@@ -344,7 +344,7 @@ Carta|Magna, limitou João Sem Terra|2
 Runnymede|Campo onde João Sem Terra cedeu|3
 Cátaro|Herege do sul da França|3
 Albi|Cidade que nomeou uma cruzada|3
-Montségur|Último refúgio cátaro|3
+Montségur|Refúgio cátaro que caiu em 1244|3
 Herege|Discordava e arriscava a fogueira|1
 Fogueira|Fim de Joana d'Arc|1
 Joana|Donzela de Orléans|1
@@ -385,7 +385,7 @@ Boabdil|Último rei de Granada, dono do suspiro|3
 Mouro|Muçulmano da Península|1
 Tariq|Deu nome ao rochedo de Gibraltar|3
 Al-Andalus|Península Ibérica dos muçulmanos|3
-Cid|Campeador espanhol|2
+Cid|Ganhou batalha depois de morto, diz a lenda|3
 Valência|Conquista do Cid|3
 Navas|De Tolosa, vitória cristã de 1212|3
 Mameluco|Escravizado que virou sultão no Egito|3
@@ -488,7 +488,7 @@ Mogol|Dinastia indiana do Taj Mahal|3
 Babur|Fundador do império mogol|3
 Akbar|Imperador mogol da tolerância religiosa|3
 Taj Mahal|Túmulo por amor em mármore branco|1
-Agra|Cidade do Taj Mahal|2
+Agra|Sede dos mogóis antes de Délhi|3
 Sipaio|Soldado indiano da revolta de 1857|3
 Gandhi|Marchou até o mar por um punhado de sal|1
 Sal|Pretexto da marcha de Gandhi até o mar|1
@@ -583,7 +583,7 @@ Chavín|Cultura andina do templo de Huántar|3
 Tiahuanaco|Ruína andina perto do Titicaca|3
 Chimú|Povo de Chan Chan|3
 Tupac|Amaru que nomeou rebeldes e rapper|3
-Mapuche|Povo que resistiu a incas e espanhóis|3
+Mapuche|Povo de Lautaro, que derrotou Valdivia|3
 Lautaro|Líder mapuche contra os espanhóis|3
 Taíno|Povo que recebeu Colombo no Caribe|3
 Colombo|Morreu achando que chegara às Índias|1
@@ -690,7 +690,7 @@ Peruca|Luís XIV a pôs na moda|1
 Salto|Vermelho, no sapato de Luís XIV|2
 Colbert|Ministro das finanças do Rei Sol|3
 Molière|Quase morreu em cena, fazendo um doente|3
-Vatel|Cozinheiro que morreu por um peixe|3
+Vatel|Morreu por um peixe que atrasou|3
 Bastilha|Só tinha sete presos quando caiu|1
 Brioche|O que ela não mandou comer, dizem hoje|2
 Antonieta|Austríaca que perdeu a cabeça em Paris|1
@@ -732,7 +732,7 @@ Marselhesa|Hino que nasceu em Estrasburgo|2
 Talleyrand|Diplomata manco que serviu a todo regime|3
 Napoleão|Corso que coroou a si mesmo|1
 Corso|Napoleão, de nascença|2
-Córsega|Ilha natal de Napoleão|1
+Córsega|Gênova a cedeu à França em 1768|3
 Josefina|Primeira esposa de Napoleão|2
 Elba|Ilha de que Napoleão fugiu|2
 Santa Helena|Ilha de que Napoleão não fugiu|2
@@ -788,7 +788,7 @@ Hidalgo|Padre do grito mexicano|3
 Dolores|Vila do grito mexicano|3
 Grito|O (?) de Dolores abriu a guerra no México|2
 Toussaint|Líder da revolução haitiana|3
-Haiti|Primeira república negra das Américas|2
+Haiti|Toussaint Louverture lutou por ele|3
 Dessalines|Proclamou a independência do Haiti|3
 Juárez|Presidente mexicano que fuzilou Maximiliano|3
 Maximiliano|Imperador austríaco fuzilado no México|3
@@ -952,7 +952,7 @@ Pearl Harbor|Ataque surpresa de dezembro de 1941|1
 Iwo Jima|Ilha da foto da bandeira|3
 Dia D|Desembarque de 6 de junho de 1944|1
 Omaha|Praia mais sangrenta da Normandia|3
-Normandia|Região das praias do Dia D|1
+Normandia|Guilherme saiu dela em 1066|2
 Overlord|Codinome da invasão da Normandia|3
 Arnhem|Uma ponte longe demais|3
 Ardenas|Última ofensiva alemã no Ocidente|3
@@ -961,7 +961,7 @@ Anexo|Esconderijo de Anne Frank|2
 Gueto|O (?) de Varsóvia se levantou em 1943|2
 Varsóvia|Cidade do gueto e de um pacto|2
 Schindler|Industrial de uma lista|2
-Lista|Schindler fez uma que salvava vidas|1
+Lista|McCarthy dizia ter uma de comunistas|3
 Pogrom|Ataque a judeus no Império Russo|2
 Nuremberg|Tribunal dos nazistas|1
 Hiroshima|Primeira cidade atingida pela bomba atômica|1
@@ -1033,7 +1033,7 @@ Pão e Circo|Receita romana para acalmar o povo|1
 Aqueduto|Trazia água a Roma sobre arcos|1
 Terma|Banho público dos romanos|2
 Fórum|Praça romana, depois da internet|1
-Via|Todas levavam a Roma|1
+Via|Toda (?) levava a Roma|1
 Latim|Língua que morreu e deixou muitos filhos|1
 Ânfora|Garrafão de vinho e azeite dos antigos|2
 Vinho|Romano o bebia com água|1
@@ -1054,7 +1054,7 @@ Regente|Governa enquanto o rei é criança|2
 Delfim|Herdeiro da França com nome de golfinho|2
 Infante|Filho de rei que não herda o trono|2
 Duque|Acima do marquês|2
-Conde|Abaixo do marquês|2
+Conde|Título de Drácula e de Monte Cristo|2
 Aia|Criada da rainha|2
 Pajem|Menino a serviço do cavaleiro|2
 Escudeiro|Quase cavaleiro|2
@@ -1072,15 +1072,136 @@ Mosquete|Arma de D'Artagnan, em tese|2
 Arcabuz|Avô do mosquete|3
 Canhão|Derrubou as muralhas de Constantinopla|1
 Baioneta|Faca na ponta do fuzil|1
-Sabre|Lâmina curva da cavalaria|2
+Sabre|Lâmina curva da cavalaria|1
 Hussardo|Cavaleiro húngaro de jaqueta no ombro|3
 Cossaco|Cavaleiro da estepe ucraniana|2
 Granadeiro|Soldado alto de Napoleão|2
 Dragão|Soldado montado que não cuspia fogo|3
 Sílex|Pedra que fazia faca e faísca|2
 Mamute|Jantar da Idade do Gelo|1
-Lucy|Fóssil batizado por canção dos Beatles|2
+Lucy|Andava em pé três milhões de anos atrás|3
 Ötzi|Homem do gelo achado nos Alpes|3
 Lascaux|Caverna que cachorro e garotos acharam|3
 Menir|Pedra de pé que Obelix carrega|2
 Dólmen|Mesa de pedra pré-histórica|3
+Golias|Perdeu a luta para uma pedrada|1
+Judas|Trinta moedas e um beijo|1
+Gato|Sagrado no Egito, mandão em casa|1
+Cerco|Fome do lado de dentro, tédio do de fora|2
+Roda|Os incas fizeram estradas sem usá-la|2
+Fogo|Nero levou a culpa pelo de Roma|2
+Museu|Guarda o que o império levou dos outros|2
+Ruína|O que o tempo deixou do templo|1
+Templo|Sansão derrubou um em cima de si mesmo|2
+Século|Cem anos escritos em algarismos romanos|1
+Data|Decorada na véspera da prova de História|1
+Julho|Mês que ficou com o nome de César|1
+Mapa|O antigo trazia monstros nas bordas|1
+Café|Diz a lenda que cabras o descobriram|2
+Tomate|Só chegou à Itália depois de Colombo|2
+Rádio|Por ele, Orson Welles anunciou os marcianos|2
+Elvis|Rei sem coroa, mas com topete|1
+Bomba|Einstein lamentou a carta que levou a ela|2
+Balão|Um pato, um galo e uma ovelha o estrearam|2
+Nariz|A Esfinge perdeu o dela|1
+Cruz|Ia no peito de quem marchava a Jerusalém|1
+Herói|Vira estátua na praça, com pombo em cima|1
+Espião|Trabalhava no frio, em Le Carré|2
+Reino|Ricardo III o trocaria por um cavalo|1
+Dama|Dava o lenço ao cavaleiro favorito|1
+Bolsa|Quebrou em Nova York numa quinta-feira|1
+Voto|As sufragistas foram presas por ele|1
+Ilha|Napoleão nasceu, foi preso e morreu em uma|2
+Exílio|Napoleão teve dois, o segundo sem volta|2
+Chapéu|Napoleão o usava de lado|1
+Lama|Inimiga dos dois lados da trincheira|2
+Natal|Parou a guerra por um dia em 1914|2
+Gelo|Boiava no caminho do Titanic|1
+Lei|Seca, enriqueceu Al Capone|2
+Idade|Média, durou mil anos|1
+Pedra|Já foi faca, martelo e tábua de leis|2
+Arado|Aposentou a enxada e empregou o boi|2
+Vaso|Conta em figuras as façanhas de Aquiles|2
+Lobo|Chegou perto da fogueira e virou cachorro|2
+Rua|Ganha nome de general que ninguém lembra|1
+Leite|Cleópatra se banhava nele, diz a fama|1
+Ponte|César fez uma sobre o Reno em dez dias|2
+Dado|César jogou o dele no Rubicão|2
+Atalho|Colombo buscava um para a Ásia|1
+Sonho|Luther King contou o dele em Washington|1
+Foto|Stalin mandava apagar gente dela|2
+Bigode|Stalin tinha um, Chaplin colava outro|1
+Múmia|Faraó bem embrulhado|1
+Peste|Viajava de navio, na pulga do rato|2
+Laika|Foi ao espaço sem passagem de volta|1
+Catão|O censor que odiava luxo e gregos|3
+Terma|Caracalla construiu uma para 1.600 pessoas|3
+Shaka|Encurtou a lança para brigar de perto|3
+Rajá|Montava elefante e pagava ao inglês|2
+Biko|Morreu na custódia do apartheid em 1977|3
+Menir|Carnac tem três mil enfileirados|3
+Dario|Perdeu em Maratona sem estar lá|3
+Lhasa|O dalai-lama fugiu dela em 1959|2
+Marne|Rio que parou os alemães em 1914|3
+Praga|Primavera esmagada por tanques em 1968|1
+Barba|Alexandre mandou tirar a dos soldados|3
+Meiji|Imperador que acabou com os samurais|3
+Sadat|Morto num desfile militar em 1981|3
+Sula|Marchou sobre Roma antes de César|3
+Ninja|Estrela na manga e telhado à noite|1
+Jack|Nunca foi preso em Whitechapel|2
+Hansa|Lübeck era a rainha dela|3
+Pedro|Construiu São Petersburgo num pântano|2
+Pirro|Levou elefantes à Itália|2
+Zulu|Venceu os ingleses em Isandlwana|3
+Pide|Lisboeta baixava a voz por causa dela (sigla)|3
+Macau|Camões teria escrito numa gruta de lá|2
+Ronin|Quarenta e sete vingaram o mestre|2
+Anne|Escrevia para Kitty|2
+Sioux|Derrotou Custer em Little Bighorn|2
+João|O irmão Ricardo foi à cruzada, ele ficou|3
+Vasa|Voltou à tona em 1961, em Estocolmo|3
+Drake|Pirata para a Espanha, sir para a rainha|2
+Creta|Minoicos pulavam touro nela|2
+Nehru|Pai de Indira e dono de um colarinho|2
+Nixon|"Eu não sou um trapaceiro"|2
+Ötzi|Levou uma flechada há 5 mil anos|3
+Caaba|Sete voltas ao redor dela|2
+Boxer|Cercou embaixadas em Pequim em 1900|3
+Villa|Lutou ao norte enquanto Zapata lutava ao sul|3
+Zola|Defendeu Dreyfus e precisou fugir|2
+Sissi|Vivia de dieta e fugia da corte de Viena|2
+Cisma|Dois papas, um em Avignon|2
+Bagdá|Mongóis encheram o rio de livros dela|2
+Gulag|Soljenítsin sobreviveu a ele|2
+Tebas|Epaminondas a fez vencer Esparta|3
+Molay|Amaldiçoou o rei na fogueira, diz a lenda|3
+Congo|Fazenda particular de Leopoldo II|2
+Kush|Piiê saiu de lá para tomar o Egito|3
+Somme|Vinte mil britânicos mortos num só dia|3
+Toga|Branca, para quem pedia voto em Roma|2
+Plebe|Pedia pão e recebia circo|1
+Hanói|Nixon a bombardeou no Natal de 1972|3
+Biga|Hitita ia à guerra em uma|3
+Booth|Pulou do camarote e quebrou a perna|3
+Lenin|Embalsamado na Praça Vermelha|1
+Zama|Cipião ganhou nela o apelido de Africano|3
+Asoka|Leões dele estão no brasão da Índia|3
+Watt|Escocês que comparou máquina com cavalo|2
+Bôer|Fez a Grande Jornada para fugir do inglês|3
+Joana|Ouvia vozes e vestia armadura|1
+Marat|Médico jacobino de "O Amigo do Povo"|3
+Pajem|Aos catorze anos virava escudeiro|3
+Martí|José dos versos de Guantanamera|3
+Cetro|Vai na mão que não segura o orbe|2
+Arado|Cincinato largou o dele para salvar Roma|3
+Harém|Eunuco vigiava a porta|2
+Elvis|Apertou a mão de Nixon em 1970|2
+Coroa|Carlos esperou setenta anos por ela|1
+Khmer|Vermelho, matou um quarto do Camboja|2
+Volga|Rio que o viking desceu e Hitler não cruzou|3
+Doge|Casava com o mar todo ano|3
+Bula|Lutero queimou a dele|3
+Ararat|Monte sagrado dos armênios, hoje turco|3
+Capitel|O jônico tem voluta; o coríntio, folhas|3
+Cartel|Medellín teve o de Escobar|2

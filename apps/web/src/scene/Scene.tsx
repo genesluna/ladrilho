@@ -1,19 +1,23 @@
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { useEffect, useLayoutEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { Animals } from './Animals.tsx';
 import { Boards } from './Boards.tsx';
 import { Light } from './Light.tsx';
 import { Rig } from './Rig.tsx';
 import { useLook, useScenery } from './scenery.ts';
+import { Sharpness } from './sharpness.ts';
 import { calm, touch } from './view.ts';
 
 export default function Scene({ glaze, avatar }: { glaze: number; avatar: number }) {
+  // Como propriedade, e não por `setDpr`: o Canvas a reaplica sempre que a tela muda de tamanho.
+  const [limit, setLimit] = useState<number | null>(null);
+  const sharpest = limit ?? (touch.matches ? 2 : 1.75);
   return (
     <Canvas
       className="table"
       shadows={{ type: THREE.PCFShadowMap, autoUpdate: false }}
-      dpr={[1, touch.matches ? 2 : 1.75]}
+      dpr={[Math.min(1, sharpest), sharpest]}
       camera={{ fov: 26, position: [0, 24, 14] }}
       gl={{ antialias: true, powerPreference: 'high-performance', toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.02 }}
       aria-label="Tabuleiro de palavras cruzadas. Use a lista de dicas para navegar por texto."
@@ -25,7 +29,7 @@ export default function Scene({ glaze, avatar }: { glaze: number; avatar: number
       <Boards />
       <Animals glaze={glaze} avatar={avatar} />
       <Rig glaze={glaze} />
-      <Quality />
+      <Quality onLimit={setLimit} />
     </Canvas>
   );
 }
@@ -63,18 +67,13 @@ function Backdrop() {
   return null;
 }
 
-/** Aparelho sofrendo: baixa a resolução aos poucos, antes de perder fluidez. */
-function Quality() {
-  const setDpr = useThree((s) => s.setDpr);
-  const stat = useRef({ sum: 0, n: 0, dpr: 0 });
+/** Vigia o ritmo dos quadros e avisa quando o teto da resolução muda. */
+function Quality({ onLimit }: { onLimit: (limit: number | null) => void }) {
+  const sharpness = useRef(new Sharpness());
   useFrame((s, dt) => {
-    const q = stat.current;
-    if (!q.dpr) q.dpr = s.viewport.dpr;
-    if (dt > 0.25) return; // aba em segundo plano
-    q.sum += dt;
-    if (++q.n < 90) return;
-    if (q.sum / q.n > 1 / 42 && q.dpr > 0.8) setDpr((q.dpr = Math.max(0.75, q.dpr - 0.25)));
-    q.sum = q.n = 0;
+    const { limit } = sharpness.current;
+    sharpness.current.tick(dt, s.viewport.dpr);
+    if (sharpness.current.limit !== limit) onLimit(sharpness.current.limit);
   });
   return null;
 }

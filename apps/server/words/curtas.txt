@@ -14,7 +14,7 @@ IP|Endereço da máquina na rede|1
 IA|Escreve código e inventa fontes|1
 UX|Experiência em duas letras|3
 UI|Interface, ou grito de dor|2
-QA|Acha o que o dev escondeu|3
+QA|Acha o que o dev escondeu (sigla)|3
 PO|Dono do backlog (sigla)|3
 PM|Produto, ou depois do meio-dia|2
 PR|Pedido de revisão (sigla)|3
@@ -22,8 +22,8 @@ CI|Integração contínua (sigla)|3
 CD|Aposentou o vinil e se aposentou|1
 HD|Disco rígido (sigla)|1
 Go|Linguagem com mascote roedor|3
-JS|Linguagem feita em dez dias|3
-TS|JavaScript de terno e gravata|3
+JS|Linguagem feita em dez dias (sigla)|3
+TS|JavaScript de terno e gravata (sigla)|3
 SP|Estado da Pinacoteca (sigla)|1
 RJ|Estado do Maracanã (sigla)|1
 MG|Estado de Ouro Preto (sigla)|1
@@ -48,7 +48,7 @@ Rá|Deus egípcio do sol|1
 Io|Lua vulcânica de Júpiter|2
 OK|Aprovação em duas letras|1
 BR|Rodovia federal (sigla)|1
-ET|Queria telefonar para casa|1
+ET|Varginha jura que viu um (sigla)|2
 Om|Sílaba da meditação|2
 Lê|Percorre as páginas|1
 Vi|Pai do Vim|3
@@ -60,13 +60,12 @@ Asa|A (?) de Ícaro era de cera|1
 Ave|Saudação romana que também voa|2
 Axé|Energia que virou gênero baiano|1
 Bit|Zero ou um|1
-API|Por ela os sistemas conversam|2
+API|Por ela os sistemas conversam (sigla)|2
 App|Programa do celular|1
-CSS|Centraliza a div, em teoria|3
-DOM|Árvore dentro do navegador|3
-DNS|Catálogo de endereços da internet|3
+CSS|Centraliza a div, em teoria (sigla)|3
+DOM|Árvore dentro do navegador (sigla)|3
 Era|Período que cabe num verbo|2
-Eco|Ninfa condenada a repetir|2
+Eco|Fica sempre com a última palavra|1
 Elo|Argola da corrente|1
 Eva|Provou do fruto antes de Adão|1
 Fim|Última palavra na tela do filme|1
@@ -74,9 +73,9 @@ Fio|Ariadne deu um a Teseu|1
 Git|Lembra quem quebrou o código|3
 GPS|Recalcula a rota sem reclamar|1
 Giz|Pó que sobra da aula|1
-GNU|Antílope do software livre|3
+GNU|Crocodilo espera por ele no rio Mara|3
 IDE|Editor com superpoderes (sigla)|3
-Ira|O pecado de Aquiles|2
+Ira|Sobe à cabeça e fecha o punho|1
 Íon|Átomo com carga|1
 KPI|Indicador-chave (sigla)|3
 Lar|Casa com afeto|1
@@ -84,11 +83,11 @@ Lei|A (?) de Murphy nunca falha|1
 Luz|Onda e partícula|1
 Log|Diário de bordo do servidor|2
 Mãe|A placa principal do computador|2
-MVP|Produto mínimo, às vezes demais|3
+MVP|Produto mínimo, às vezes demais (sigla)|3
 Não|Palavra que protege o escopo|1
 Neo|Tomou a pílula vermelha|2
 Ode|Poema de exaltação|1
-ORM|Traduz tabelas em objetos|3
+ORM|Traduz tabelas em objetos (sigla)|3
 Par|Divisível por dois|1
 PHP|Linguagem do elefante azul|3
 PDF|Formato avesso a edição|1
@@ -100,21 +99,20 @@ Rua|Para João do Rio, tinha alma encantadora|2
 SQL|Língua das tabelas (sigla)|3
 SSH|Porta 22 (sigla)|3
 Sim|Última palavra do Ulisses de Joyce|2
-SLA|Promessa de disponibilidade|3
+SLA|Promessa de disponibilidade (sigla)|3
 SOS|Três pontos, três traços, três pontos|1
 Tao|O caminho de Lao-Tsé|2
-TDD|Primeiro o teste, depois o código|3
+TDD|Primeiro o teste, depois o código (sigla)|3
 Tom|Jobim, para os íntimos|1
-Uva|Estava verde, disse a raposa|1
+Uva|Vira passa quando envelhece|1
 USB|Só encaixa na terceira tentativa|1
 URL|Endereço da página|1
-UML|Caixinhas e setas do projeto|3
+UML|Caixinhas e setas do projeto (sigla)|3
 Vim|Editor de onde é difícil sair|3
 VAR|Revisor polêmico do futebol|1
 Véu|Salomé dançou com sete|1
 Via|A Láctea é uma|1
 Voz|Falta a quem está rouco|1
-XML|Marcação cheia de colchetes angulares|3
 Zen|Budismo de poucas palavras|1
 Zip|Pasta espremida|2
 Xis|A incógnita, por extenso|1
@@ -139,7 +137,6 @@ Raí|Craque irmão de Sócrates|2
 Rim|Filtro em dose dupla|1
 Rum|Bebida de pirata|1
 Som|Não se propaga no vácuo|1
-Tua|Possessivo da segunda pessoa|1
 Abel|Primeira vítima da Bíblia|1
 Ágil|Adjetivo que virou manifesto|1
 Alfa|Letra do lobo dominante|1
@@ -155,22 +152,22 @@ Dado|Einstein negava que Deus jogasse|2
 Diff|Mostra o que mudou no código|3
 Duna|Planeta de areia de Frank Herbert|2
 Éden|Jardim com uma única proibição|1
-Egeu|Mar com nome de pai de Teseu|2
+Egeu|Banha Santorini e Mikonos|2
 Elfo|Legolas é um|1
 Enum|Tipo de valores contados|3
 Eros|O cupido dos gregos|1
-Etna|Vulcão da Sicília|1
+Etna|Volta e meia cobre Catânia de cinza|3
 Fado|Destino cantado em Lisboa|1
 Faro|O que o cão tem de melhor|1
 Gaia|A Terra dos gregos|1
 Grep|Acha a agulha no palheiro do log|3
 HTML|Esqueleto da página (sigla)|2
-HTTP|Responde 404 quando não acha|2
+HTTP|Responde 404 quando não acha (sigla)|2
 Hugo|Victor dos miseráveis|1
 Íbis|Pior time do mundo, com orgulho|2
-Java|Ilha, café e linguagem|1
+Java|Ilha de Jacarta|2
 Jazz|Nasceu em Nova Orleans|1
-JSON|Chaves, aspas e vírgula sobrando|3
+JSON|Aspas duplas e zero comentários (sigla)|3
 Jira|Onde as tarefas vão envelhecer|3
 Join|Casamento entre tabelas|3
 Lego|Dói quando pisado descalço|1
@@ -178,15 +175,15 @@ Loop|Não acaba se faltar condição|2
 Lupa|Acessório de Sherlock Holmes|1
 Miró|Catalão de estrelas e pássaros|2
 Moda|O valor que mais aparece|2
-Musa|São nove, na mitologia|1
+Musa|Uma das nove da mitologia|1
 Nasa|Agência que foi à Lua|1
 Nero|Levou a culpa pelo incêndio|1
 Node|JavaScript fora do navegador|3
 Nulo|O erro de um bilhão de dólares|3
 Odin|Deu um olho pela sabedoria|2
-Ogro|Shrek é um|1
+Ogro|Tem camadas, como a cebola, disse um deles|2
 Oito|Infinito de pé|1
-Onda|O surfista espera por ela|1
+Onda|Na arquibancada, levanta fila por fila|1
 Orca|Baleia que é golfinho|1
 Ping|Pergunta a que o pong responde|2
 Pipe|Barra vertical do terminal|3
@@ -217,12 +214,12 @@ Zoom|Reunião com "você está no mudo"|1
 Ócio|Pai da filosofia, segundo os antigos|2
 Oásis|Refresco do deserto|1
 Aves|Descendem dos dinossauros|1
-Aço|Ferro com carbono|1
+Aço|O homem de (?) voa de capa|1
 Área|Base vezes altura|1
 Alma|Machado contava duas em cada pessoa|2
 Alce|Cervo de chifres largos|1
 Amém|Assim seja|1
-Anel|Um para a todos governar|1
+Anel|Saturno tem mais de um|1
 Ária|Solo da ópera|1
 Asno|O (?) de Buridan morreu de dúvida|2
 Atlas|Carregava o céu nos ombros|1
@@ -267,7 +264,7 @@ Tiro|O que saiu pela culatra|1
 Trem|Qualquer coisa, em Minas|1
 Vale|Fica entre montanhas, ou é do Silício|1
 Zelo|Cuidado de quem ama|1
-Ai|Interjeição de quem bateu o dedinho|1
+Ai|(?) de mim, diz quem bateu o dedinho|1
 Al|Alumínio do químico|2
 Ca|Cálcio do químico|2
 Cl|Cloro do químico|2
@@ -332,11 +329,11 @@ Bip|Recado eletrônico dos anos 90|1
 Bio|Resumo do perfil na rede|1
 Big|Vem antes de Ben, Mac e Brother|1
 Boa|Adjetivo da viagem que se deseja|1
-Boi|Garantido ou Caprichoso|2
+Boi|Conversa para ele dormir é lorota|1
 Bom|Adjetivo do dia que se deseja|1
 Box|Lugar do chuveiro ou do pit stop|1
 Bob|Dylan ou Marley|1
-Ben|Jorge antes de virar Jor|1
+Ben|Jorge antes de virar Jor|2
 Bot|Responde sem ter lido|2
 Bug|Ninguém escreveu, todos encontram|1
 Cal|Pinta o muro e marca o campo|1
@@ -370,17 +367,16 @@ Duo|Banda de quem só tem um amigo|1
 Doc|O cientista do DeLorean|1
 Del|Tecla que some com o caractere|1
 Dev|Transforma café em código|2
-DNA|Dupla hélice da herança|1
+DNA|Watson e Crick lhe deram forma (sigla)|2
 DVD|Sucedeu a fita na locadora|1
 DDD|Número antes do telefone (sigla)|1
 Dan|O Brown do Código Da Vinci|1
-Eça|O Queirós dos Maias|1
+Eça|Criou o primo Basílio|2
 Edu|Lobo que canta|2
 Ego|Infla sem precisar de ar|1
 Eia|Grito para tocar o cavalo|2
 Eis|Apresenta o que acaba de surgir|1
 Ela|Filme do homem que ama o sistema|2
-Ele|Pronome de quem não está na conversa|1
 Ema|Corre muito e não voa|1
 Emo|Franja, delineador e tristeza|1
 Éon|Tempo que só geólogo conta|2
@@ -389,7 +385,7 @@ Esc|Tecla da fuga|1
 ETA|Previsão de chegada (sigla)|3
 Etc|Preguiça de completar a lista|1
 EUA|País da Rota 66 (sigla)|1
-Exu|Orixá mensageiro|1
+Exu|Abre os caminhos na encruzilhada|2
 FAQ|Perguntas de sempre (sigla)|1
 Fax|Mandava papel pelo telefone|1
 FBI|Agência de Mulder e Scully (sigla)|1
@@ -404,7 +400,7 @@ Fui|Despedida de quem já saiu|1
 Fox|Raposa inglesa|1
 Foz|Onde o rio se entrega|1
 Fuá|Bagunça de festa|2
-Gal|A Costa da Tropicália|1
+Gal|Meu nome é (?), cantava ela|2
 Gel|Mantém o topete de pé|1
 GIF|Imagem em movimento eterno|1
 Gil|Refazenda é dele|1
@@ -425,7 +421,7 @@ Ilê|Casa, em iorubá|2
 IMC|Peso sobre altura ao quadrado (sigla)|1
 IOF|Imposto da compra no exterior (sigla)|1
 IPA|Cerveja de amargor assumido (sigla)|2
-Ipê|Árvore que floresce sem folhas|1
+Ipê|Amarelo, forra a calçada em agosto|1
 ISO|Norma, ou sensibilidade da câmera|1
 Ivã|O Terrível dos czares|1
 Ivo|Viu a uva na cartilha|1
@@ -459,7 +455,7 @@ MEC|Ministério das escolas (sigla)|1
 Meg|Ryan de Harry e Sally|2
 Mel|Doce que não estraga|1
 Meu|Possessivo do ciumento|1
-Mia|Couto de Moçambique, ou voz do gato|1
+Mia|Couto de Moçambique, ou faz como o gato|1
 Mil|Noites de Sherazade, menos uma|1
 Mim|Pronome que não conjuga verbo|1
 MIT|Instituto de Massachusetts (sigla)|1
@@ -475,7 +471,7 @@ Noé|Embarcou os bichos em pares|1
 Noz|O esquilo guarda para o inverno|1
 NPM|Baixa metade da internet (sigla)|3
 Nua|Uma das majas de Goya|2
-Oba|Comemoração em três letras|1
+Oba|Comemoração de Jorge Ben: lá vem ela|1
 Obs|Nota de rodapé, abreviada|1
 Oco|Vazio por dentro|1
 Ogã|Cargo masculino do candomblé|3
@@ -486,7 +482,7 @@ Olé|Grito da tourada e da goleada|1
 OMS|Cuida da saúde do mundo (sigla)|1
 ONG|Não visa lucro (sigla)|1
 ONU|Reúne as nações (sigla)|1
-Opa|Interjeição do esbarrão|1
+Opa|Interjeição do esbarrão e do cumprimento|1
 Ops|Confissão de quem derrubou a produção|1
 Ora|Vem antes das bolas, na irritação|1
 Ova|Caviar antes da fama|2
@@ -515,13 +511,13 @@ Pum|Estampido, ou gafe no elevador|1
 Pus|Coloquei|1
 PVC|Matéria do cano (sigla)|1
 Que|O pronome relativo mais relativo|2
-Rap|Ritmo e poesia dos Racionais|1
+Rap|Rima falada em cima da batida|1
 Ray|Charles que cantava Georgia|1
 REM|Banda de Losing My Religion|2
 RGB|As três cores da tela (sigla)|2
 Rio|Ninguém se banha duas vezes no mesmo|1
 Rir|Dizem que é o melhor remédio|1
-Rui|Barbosa, a Águia de Haia|1
+Rui|Barbosa que perdeu a eleição de 1910|3
 SAC|Sua ligação é muito importante (sigla)|1
 Sai|Deixa o palco|1
 Sal|Faz falta ao insosso|1
@@ -553,7 +549,6 @@ Taz|Diabo da Tasmânia no desenho|1
 TCC|Último monstro da graduação (sigla)|1
 TCP|Protocolo que confirma a entrega (sigla)|3
 Tem|Possui|1
-Teu|Possessivo do tu|1
 Tez|A pele do rosto|2
 Tia|Irmã da mãe, ou professora do primário|1
 Tic|Vem antes do tac|1
@@ -626,7 +621,7 @@ Arca|Baú, ou a embarcação de Noé|1
 Arco|Do violino, do triunfo ou da flecha|1
 Arte|Travessura que vai para o museu|1
 Ares|Deus grego da guerra|1
-Asco|Sentimento diante da barata|1
+Asco|Nojo diante da barata|1
 Ásia|Maior dos continentes|1
 Atar|Dar o nó|1
 Ator|Paga as contas fingindo|1
@@ -637,7 +632,7 @@ Avaro|Harpagão, na peça de Molière|2
 Babá|Mary Poppins, por profissão|1
 Bala|Doce que também sai do revólver|1
 Bali|Ilha indonésia de templos e surfistas|1
-Bamba|Mestre do samba|1
+Bamba|Assim é a corda do equilibrista|1
 Bebê|Chora sem abrir chamado|1
 Belo|Diz-se do horizonte mineiro|1
 Beco|O (?) do Batman fica na Vila Madalena|1
@@ -645,7 +640,7 @@ Beijo|Klimt pintou um todo dourado|1
 Bico|Trabalho extra do tucano|1
 Bife|Pode ser a cavalo|1
 Bile|Líquido verde do fígado|1
-Bispo|Só anda na diagonal|1
+Bispo|Nunca pisa em casa de outra cor|2
 Bobo|O (?) da corte dizia verdades|1
 Boca|Vem antes de Juniors na Bombonera|1
 Bolo|O (?) de aniversário apanha sopro|1
@@ -670,7 +665,7 @@ Cela|Quarto de monge ou de preso|1
 Cena|Hitchcock aparecia em uma de cada filme|1
 Cedo|Hora em que Deus ajuda|1
 Chef|Manda na cozinha|1
-Cipó|Transporte público do Tarzan|1
+Cipó|Vira corda, cesto e balanço|1
 Cine|Sala escura, para os íntimos|1
 Clipe|Segura papéis e aconselhava no Word|1
 Coar|Verbo do café passado|1
@@ -685,7 +680,7 @@ Coxa|Parte disputada do frango|1
 Cria|Filhote, ou dá origem|1
 Cubo|Rubik ficou famoso com o dele|1
 Cuca|Pega o neném que não dorme|1
-Cume|Onde o alpinista tira a foto|1
+Cume|Para o alpinista, metade do caminho|2
 Cura|Padre, ou o que se espera do remédio|1
 Dama|Peça que mais anda no xadrez|1
 Davi|Venceu Golias com uma funda|1
@@ -711,15 +706,14 @@ Ente|O (?) querido é da família|1
 Erva|A (?) daninha não é convidada|1
 Esaú|Trocou a primogenitura por lentilhas|2
 Esmo|Atirar assim é não mirar|2
-Este|Pronome do que está à mão|1
 Euro|Aposentou o franco e a lira|1
 Exame|Aluno e paciente temem o resultado|1
 Face|Uma das seis do cubo|1
 Faca|A (?) de dois gumes corta quem a empunha|1
 Fada|A (?) do dente paga por unidade|1
 Fala|O que o ator decora|1
-Fama|Quinze minutos dela, segundo Warhol|1
-Farol|O (?) de Alexandria era maravilha|1
+Fama|Cria (?) e deita na cama|1
+Farol|Quem pisca o dele avisa da blitz|2
 Fase|A (?) da Lua passa, a do jogo também|1
 Fato|Resiste a argumentos, dizem|1
 Fava|A (?) contada é coisa certa|2
@@ -733,7 +727,7 @@ Flor|A (?) de Lótus nasce na lama|1
 Foco|O que a notificação rouba|1
 Fofo|Adjetivo do bicho de pelúcia|1
 Fogo|Prometeu roubou dos deuses|1
-Fome|O melhor tempero, dizem|1
+Fome|Zero, foi programa de governo|2
 Fora|Grito da torcida para o técnico|1
 Foro|O (?) privilegiado muda o tribunal|1
 Foto|Vale mais que mil palavras|1
@@ -746,7 +740,7 @@ Galo|O (?) de campina canta, o de Minas joga|1
 Gama|Terceira letra dos gregos|1
 Gana|País africano com muita vontade|1
 Gato|O (?) de Schrödinger está e não está|1
-Gema|Pedra preciosa ou centro do ovo|1
+Gema|Mole, escorre no pão|1
 Gelo|Líquido em estado de greve|1
 Gene|O (?) egoísta é de Richard Dawkins|1
 Giro|Volta da bailarina|1
@@ -757,21 +751,21 @@ Gota|A que faltava para transbordar|1
 Grão|O (?) de bico não é ave|1
 Grau|Mede febre, ângulo e miopia|1
 Gripe|Derruba a equipe no inverno|1
-Gula|Pecado do rodízio|1
+Gula|Quer sobremesa depois do terceiro prato|1
 Guru|Conselheiro que sobe a montanha|1
 Haia|Sede do tribunal internacional|1
 Hera|Trepadeira, ou a mulher de Zeus|1
-Hulk|Verde de raiva|1
+Hulk|Bruce Banner sem paciência|1
 Ídolo|Tem altar ou fã-clube|1
 Ilha|Nenhum homem é uma, disse Donne|1
-Inca|Povo de Machu Picchu|1
+Inca|Fazia contas com nós em cordas|3
 Inox|Aço que não se deixa enferrujar|1
 Iota|Letra grega pequenina|2
 Irmã|Freira, ou filha da mesma mãe|1
 Isca|Engana o peixe|1
-Isto|Pronome do que está bem aqui|1
+Isto|Neutro entre este e esta|1
 Item|Cada linha da lista|1
-Jaca|Quem exagera enfia o pé nela|1
+Jaca|Melhor não estacionar embaixo do pé dela|1
 Jade|Pedra verde dos imperadores chineses|1
 Jato|Avião apressado|1
 Jeca|O Tatu de Monteiro Lobato|1
@@ -783,7 +777,7 @@ Judô|Arte marcial do ippon|1
 Júri|Doze homens e uma sentença|1
 Juro|Cresce enquanto o devedor dorme|1
 Kiwi|Fruta, pássaro ou neozelandês|1
-Lago|O (?) dos Cisnes é de Tchaikovsky|1
+Lago|O (?) Paranoá refresca Brasília|2
 Laço|Une a família e pega o boi|1
 Lado|O (?) negro da força seduz|1
 Lama|Líder tibetano com os pés no barro|1
@@ -791,9 +785,9 @@ Lata|O vira-(?) é o cão sem pedigree|1
 Lava|Rocha derretida, ou verbo da máquina|1
 Leal|Como o cachorro Hachiko|1
 Leão|Rei dos bichos e do imposto|1
-Leda|Seduzida por um cisne|2
+Leda|Alegre, nos versos de Camões|3
 Leia|Princesa de coques, ou apelo do escritor|1
-Lema|Ordem e Progresso é um|1
+Lema|Um por todos e todos por um, para três|2
 Lenda|O saci é uma|1
 Leme|Manda no rumo do barco|1
 Leste|Onde o dia começa|1
@@ -803,9 +797,9 @@ Lima|Capital do Peru que dá suco|1
 Limo|Pedra que rola não cria|1
 Lixa|Áspera por profissão|1
 Lixo|O que um joga fora e outro recicla|1
-Lobo|O homem é o (?) do homem|1
+Lobo|Em pele de cordeiro, engana o rebanho|1
 Logo|Marca da empresa, daqui a pouco|1
-Lona|Teto do circo|1
+Lona|Pneu careca já mostra a dele|2
 Loba|Amamentou Rômulo e Remo|1
 Lote|Terreno, ou processamento em bloco|1
 Luto|Tem cinco estágios|1
@@ -852,7 +846,7 @@ Nome|A coisa mais difícil da programação|1
 Nota|Avalia a prova e a melodia|1
 Novo|Adjetivo do carro que ainda cheira bem|1
 Nuca|Parte de trás do pescoço|1
-Oboé|Dá a nota para a orquestra afinar|1
+Oboé|Sopro de palheta dupla e som anasalado|3
 Olho|Por ele, outro, na lei de Talião|1
 Ogum|Orixá da guerra e do ferro|1
 Olga|Benário, ou a mais velha das Três Irmãs|2
@@ -904,7 +898,7 @@ Sair|Achar a porta do Vim|1
 Sala|Lugar da TV e da reunião|1
 Sapo|Vira príncipe com um beijo|1
 Saúde|Resposta ao espirro|1
-Seca|Expulsa Fabiano e Baleia do sertão|1
+Seca|Expulsa Fabiano e sinhá Vitória do sertão|1
 Seco|Como o martini de James Bond|1
 Selo|Passaporte da carta|1
 Sede|O que a água mata, ou a matriz|1
@@ -939,7 +933,7 @@ Trio|Elétrico, no Carnaval de Salvador|1
 Tubo|A onda perfeita forma um|1
 Tupi|Or not? Eis a questão de Oswald|2
 Útil|Como o dia que não é feriado|1
-Vaca|Foi para o brejo|1
+Vaca|Amarela, pulou a janela|1
 Vaga|Onda do mar, ou sonho do desempregado|1
 Vaso|O (?) ruim não quebra|1
 Vela|Move o barco e ilumina o apagão|1
@@ -951,13 +945,13 @@ Vírus|Resfria gente e computador|1
 Visa|Bandeira de cartão, ou tem em mira|1
 Voto|Só vale se for à urna|1
 Zebu|Boi com corcova|1
-Zero|Invenção que não vale nada à esquerda|1
+Zero|James Bond tem dois no código|1
 Zona|Bagunça, ou setor do mapa|1
 Raul|Seixas, o maluco beleza|1
 Rita|Lee de Desculpe o Auê|1
 Caio|Fernando Abreu, ou levo um tombo|2
 Enzo|O Ferrari de carne e osso|2
-Inês|É morta, e depois foi rainha|1
+Inês|Camões chorou a morte dela|2
 Íris|Flor de Van Gogh, ou a cor do olho|1
 Noel|Rosa da Vila, ou velhinho de dezembro|1
 Omar|Sharif, o Doutor Jivago|2
@@ -975,15 +969,14 @@ Cuba|Ilha do mojito|1
 Omã|Vizinho dos Emirados|2
 Mali|País de Timbuktu|2
 Togo|Vizinho estreito de Gana|2
-Laos|País do Sudeste Asiático sem mar|2
-Lodo|O que fica no fundo do lago|1
+Laos|O Mekong o separa da Tailândia|3
 Lombo|Corte do porco, ou as costas do burro|1
 Ruga|Assinatura do tempo no rosto|1
 Ruim|Pior, antes de piorar|1
 Rota|O GPS vive recalculando|1
 Roda|Invenção que não se deve reinventar|1
 Roxo|Cor de quem prendeu a respiração|1
-Rubi|Pedra vermelha dos sapatos de Dorothy|1
+Rubi|Pedra do anel de advogado|3
 Sebo|Livraria de segunda mão|1
 Tara|Fazenda de E o Vento Levou|2
 Tomo|Volume da enciclopédia|1
@@ -1006,14 +999,14 @@ Adega|Quanto mais velho o acervo, melhor|1
 Agora|O único tempo que existe, diz o monge|1
 Águia|O olhar dela não perde detalhe|1
 Álamo|Árvore, ou forte sitiado no Texas|2
-Álibi|Prova de que se estava em outro lugar|1
+Álibi|Eu estava no cinema, jura o suspeito|1
 Altar|Destino da noiva|1
 Aluno|Quem vai à escola e ao recreio|1
 Amigo|O (?) imaginário não esquece aniversário|1
 Amora|Fruta que mancha a roupa|1
 Andar|Pavimento que se faz com os pés|1
 Anexo|O que o e-mail diz levar e esquece|1
-Anime|Desenho japonês de olhos enormes|1
+Anime|Naruto corre em um|2
 Antro|Caverna mal frequentada|2
 Aorta|Artéria principal|1
 Apelo|Pedido com emoção|1
@@ -1022,7 +1015,7 @@ Areia|Ampulheta e praia têm de sobra|1
 Arena|Palco de gladiadores e de shows|1
 Aroma|Chega antes do café|1
 Arroz|Par constante do feijão|1
-Artur|Tirou a espada da pedra|1
+Artur|Rei da mesa sem cabeceira|2
 Árduo|Adjetivo do trabalho de Hércules|1
 Astro|Brilha no céu ou no cinema|1
 Atriz|Fernanda Montenegro, por exemplo|1
@@ -1081,21 +1074,21 @@ Cifra|Partitura de quem toca violão na praia|1
 Cinco|Quantidade de anéis olímpicos|1
 Circo|O picadeiro fica nele|1
 Civil|Nem militar nem religioso|1
-Clara|Parte do ovo que vira suspiro|1
+Clara|Separa-se da gema com jeito|1
 Claro|O oposto do escuro, óbvio|1
 Clima|O tempo, a longo prazo|1
-Clone|A ovelha Dolly era um|1
+Clone|O golpista faz um do seu cartão|1
 Cobra|Rasteja, e manda a fatura|2
 Coisa|Palavra que serve para tudo|1
 Conta|O garçom traz depois do cafezinho|1
 Conto|Machado escreveu mais de duzentos|1
 Copia|Faz o Ctrl com o C|1
-Coral|Recife, cobra ou grupo de vozes|1
-Corda|Bamba para o equilibrista|1
+Coral|Embranquece quando o mar esquenta|2
+Corda|Dava-se todo dia ao relógio antigo|1
 Corte|Lugar do rei e do alfaiate|1
-Costa|Litoral, ou Gal|1
+Costa|Do Marfim, na África|1
 Couve|Verde que acompanha a feijoada|1
-Cravo|Brigou com a rosa|1
+Cravo|Vai na lapela do padrinho|1
 Credo|Exclamação que também é oração|1
 Creme|Protetor solar, ou recheio do sonho|1
 Crise|Perigo e oportunidade, no slide|1
@@ -1108,7 +1101,7 @@ Dente|O (?) de leite rende moeda|1
 Deusa|Afrodite ou Atena|1
 Diabo|Mora nos detalhes|1
 Digno|Merecedor|1
-Dieta|Sempre começa na segunda-feira|1
+Dieta|Some diante do rodízio|1
 Disco|O (?) voador nunca foi encontrado|1
 Dobra|Origami é uma atrás da outra|1
 Dogma|Verdade que não aceita pergunta|1
@@ -1116,10 +1109,9 @@ Drama|Exagero de quem perdeu o ônibus|1
 Droga|Farmácia vende, polícia apreende|1
 Ducha|Banho com pressão|1
 Duelo|Pôr do sol, dois homens, duas armas|1
-Duque|Título de Caxias|1
+Duque|De Windsor, trocou a coroa por um amor|3
 Ébano|Madeira escura das teclas do piano|1
 Égide|Escudo de Zeus que virou proteção|2
-Elite|O topo da pirâmide|1
 Enfim|Vem antes de sós, na lua de mel|1
 Época|Tempo com nome e figurino|1
 Etapa|Trecho da corrida ou do projeto|1
@@ -1135,7 +1127,7 @@ Fauna|Bichos de uma região|1
 Fauno|O labirinto dele é de Del Toro|1
 Favor|Pede-se por gentileza|1
 Febre|A (?) do ouro levou gente à Califórnia|1
-Feira|Pastel, caldo de cana e verdura|1
+Feira|Vem depois de segunda, terça e quarta|1
 Feliz|Adjetivo do aniversário e do Natal|1
 Fenda|Rachadura, ou tipo de chave|1
 Festa|A (?) no apê é do Latino|1
@@ -1148,8 +1140,8 @@ Fluxo|Desenho cheio de setas e losangos|1
 Folha|Cai no outono, imprime no escritório|1
 Força|Que esteja com você|1
 Forno|Sai pão, entra pizza|1
-Forró|Dança de sanfona, zabumba e triângulo|1
-Fosso|Protege o castelo|1
+Forró|Junho, sanfona e chinelo gasto|1
+Fosso|O (?) do elevador engole chaves|1
 Freio|Pedal do arrependimento|1
 Fruta|Adão e Eva não resistiram a uma|1
 Fugaz|Que mal chega e já passou|1
@@ -1167,7 +1159,7 @@ Greve|Braços cruzados em conjunto|1
 Grego|Língua de quem não se faz entender|1
 Grito|O (?) de Munch não faz barulho|1
 Grupo|O (?) da família tem bom dia com flor|1
-Harpa|Instrumento de anjo|1
+Harpa|Quarenta e sete cordas e sete pedais|3
 Herói|Hércules ou Homem-Aranha|1
 Hiato|Encontro de vogais que se separam|1
 Hiena|Ri sem motivo na savana|1
@@ -1176,13 +1168,13 @@ Horta|Quintal que vira salada|1
 Hotel|O (?) da Califórnia não deixa sair|1
 Humor|O (?) britânico é seco|1
 Ideal|O mundo de Platão|2
-Ideia|Lâmpada acesa sobre a cabeça|1
+Ideia|Boa no banho, esquecida na toalha|1
 Idade|Pergunta que não se faz|1
 Igual|Farinha do mesmo saco|1
 Ímpar|Perde quando os dedos somam quatro|2
 Irmão|Caim teve um|1
 Istmo|Terra estreita entre dois mares|1
-Jarra|Suco para a mesa inteira|1
+Jarra|Flor ou refresco, conforme a visita|1
 Jaula|Quarto do leão no zoológico|1
 Jeito|O brasileiro sempre dá um|1
 Jovem|Werther, que sofria|2
@@ -1196,7 +1188,7 @@ Largo|O (?) do Machado é praça carioca|2
 Laser|Luz de sabre e de leitor|1
 Latim|Língua morta que ainda assina leis|1
 Leigo|Quem não entende do assunto|1
-Leite|Não adianta chorar o derramado|1
+Leite|Vira espuma no cappuccino|1
 Lento|Como a tartaruga que venceu a lebre|1
 Letra|Médico tem uma ilegível|1
 Libra|Moeda inglesa no zodíaco|1
@@ -1248,15 +1240,15 @@ Ofego|Respiração de quem subiu a escada|2
 Ombro|Lugar de chorar e de papagaio|1
 Ópera|O Fantasma mora embaixo dela|1
 Órgão|Coração, ou instrumento de igreja|1
-Ordem|Vem antes do progresso|1
+Ordem|Alfabética, na estante do organizado|1
 Ostra|Transforma incômodo em pérola|1
 Outro|O inferno, para Sartre, no plural|2
 Padre|Ouve confissões e guarda segredo|1
 Palco|O mundo inteiro é um, disse Shakespeare|1
 Palma|Da mão ou do Festival de Cannes|1
 Panda|Urso em preto e branco|1
-Papel|O (?) da impressora acaba na urgência|1
-Parto|Dá à luz, ou vou embora|1
+Papel|O (?) da impressora enrosca na urgência|1
+Parto|Hora de dar à luz, ou vou embora|1
 Pasta|De dente, de arquivos ou de couro|1
 Pátio|Lugar do recreio|1
 Pausa|O café é uma ótima desculpa para ela|1
@@ -1266,7 +1258,7 @@ Peixe|Morre pela boca|1
 Perna|A mentira tem uma curta|1
 Piada|Perde a graça quando se explica|1
 Piano|Preto no branco, com 88 opções|1
-Pilha|O último a entrar é o primeiro a sair|1
+Pilha|O último a entrar é o primeiro a sair|2
 Pinga|Cachaça, ou torneira mal fechada|1
 Pires|Mora embaixo da xícara|1
 Pista|Detetive segue, avião percorre|1
@@ -1297,7 +1289,7 @@ Rival|O Coringa, para o Batman|1
 Rolha|Sai do vinho com estouro ou sem|1
 Rosto|Lugar da máscara|1
 Roupa|Suja se lava em casa|1
-Sabor|O azedo do limão, por exemplo|1
+Sabor|A pizza meio a meio tem mais de um (?)|1
 Salsa|Dança caribenha que tempera|1
 Salto|Alto no sapato, triplo no atletismo|1
 Samba|Quem não gosta bom sujeito não é|1
@@ -1314,8 +1306,8 @@ Susto|Cura soluço, dizem|1
 Tango|Dança argentina para dois|1
 Tarde|Antes isso do que nunca|1
 Tempo|Einstein provou que é relativo|1
-Tenor|A voz de Pavarotti|1
-Terra|Terceiro planeta a partir do Sol|1
+Tenor|Voz do galã na ópera|2
+Terra|Do Nunca, onde Peter Pan mora|1
 Tigre|Calvin tem um de pelúcia|1
 Tinta|O polvo solta, a impressora cobra caro|1
 Torre|A (?) de Babel terminou em confusão|1
@@ -1448,7 +1440,7 @@ Alf|Veio do planeta Melmac|2
 Alf|Forma de vida alienígena da TV (sigla)|2
 Alf|Ramsey, técnico da Inglaterra em 1966|3
 Alf|Hóspede secreto da família Tanner|2
-Alga|Embrulha o sushi|1
+Alga|Embrulha o sushi e esverdeia o aquário|1
 Alho|Dente que não morde|1
 Ali|Nem aqui nem lá|1
 Ali|Babá da caverna dos quarenta ladrões|1
@@ -1826,7 +1818,7 @@ Cã|Fio branco que denuncia a idade|2
 CA|Estado de Hollywood (sigla)|1
 Ca|Final dos sites canadenses|2
 Ca|Símbolo do elemento de número 20|3
-CAC|Índice da bolsa de Paris, seguido de 40|3
+CAC|Índice da bolsa de Paris, antes do 40 (sigla)|3
 CAC|Divide o LTV na conta da startup (sigla)|2
 CAC|Frequenta o clube de tiro (sigla)|2
 CAC|Vem depois do e- no portal da Receita (sigla)|2
@@ -1894,7 +1886,7 @@ CDN|Dólar canadense, na abreviação|3
 CDN|Conselho de Defesa Nacional (sigla)|3
 CE|Estado de Jericoacoara (sigla)|1
 CE|Cério, na tabela periódica|3
-CE|Selo europeu em brinquedos e eletrônicos|2
+CE|Selo europeu em brinquedos (sigla)|2
 CE|Aboliu a escravidão antes do país (sigla)|2
 Cê|Você, engolido na fala|1
 Ceco|Onde o apêndice se pendura|2
@@ -1914,7 +1906,7 @@ CEP|Oito números no fim do endereço (sigla)|1
 CEP|Preenche a rua sozinho no cadastro (sigla)|1
 CEP|Controle estatístico de processo (sigla)|3
 CEP|Comitê de ética em pesquisa (sigla)|3
-Cerf|Evangelista-chefe da internet no Google|3
+Cerf|Foi evangelista-chefe da internet no Google|3
 Cerf|Cervo, em francês|3
 CERN|Tem túnel de 27 km perto de Genebra (sigla)|2
 CERN|Anunciou o bóson de Higgs em 2012 (sigla)|2
@@ -2027,7 +2019,7 @@ Cor|O que o daltônico confunde|1
 Cor|Quark tem, mas não se pinta com ela|3
 Cora|Fica vermelha de vergonha|1
 CORS|Libera a API para outra origem (sigla)|2
-CORS|Erro que some no Postman e volta no Chrome|2
+CORS|Erro no Chrome que some no Postman (sigla)|2
 Cós|Ilha grega de Hipócrates|2
 Cos|Cateto adjacente sobre hipotenusa, abreviado|2
 Cós|Quando baixo, virou moda nos anos 2000|2
@@ -2052,7 +2044,7 @@ Cria|Filho do morro, na gíria carioca|2
 CRM|Produto que fez a fama da Salesforce (sigla)|2
 CRM|Número no carimbo da receita (sigla)|1
 CRM|Casa do funil de vendas (sigla)|2
-CRM|Está para o médico como a OAB ao advogado|1
+CRM|O médico tem, como o advogado tem OAB (sigla)|1
 Crô|Papel de Marcelo Serrado em Fina Estampa|1
 Crô|Saltou da novela para o cinema em 2013|2
 Crô|Chamava a patroa de rainha do Nilo|2
@@ -2102,7 +2094,7 @@ Dalí|Desenhou o logo do Chupa Chups|2
 Dalí|Cenografou um sonho para Hitchcock|3
 Dan|Aykroyd, caça-fantasma|2
 Dan|Abramov, do Redux e do React|2
-Dan|Uma das doze tribos de Israel|3
+Dan|Tribo de Sansão, em Israel|3
 Dar|Melhor que receber, segundo os Atos|2
 Dar|Distribuir as cartas|1
 Dar|O que a mangueira sabe fazer com a manga|2
@@ -2135,7 +2127,7 @@ Dei|Fiz o presente mudar de dono|1
 Del|Toro de O Labirinto do Fauno|2
 Del|Vem entre Lana e Rey|1
 Del|Completa Ctrl e Alt no aperto|1
-Dela|Nem minha, nem sua|1
+Dela|A vez é (?): damas primeiro|1
 Dela|Contração que indica a dona|2
 Dele|Nem meu, nem seu: é do outro moço|1
 DELE|Prova oficial de espanhol (sigla)|3
@@ -2361,8 +2353,7 @@ EP|Capítulo de série, abreviado|1
 EP|Estreia comum de banda independente (sigla)|2
 EP|Energia mgh, na física do colégio (sigla)|2
 EP|Parlamento da Europa, em inglês (sigla)|3
-Epa|Opa com outra vogal|1
-EPA|Ômega-3 do óleo de peixe (sigla)|3
+Epa|Opa de quem estranhou|1
 EPA|Agência ambiental americana (sigla)|3
 Epa|Interjeição que equivale a "alto lá"|1
 EPI|Obrigação do patrão na obra (sigla)|1
@@ -2725,7 +2716,7 @@ Ido|Terminação de quem já comeu e já partiu|3
 Ido|Poço, em japonês|3
 Idos|Tempos que já se foram|2
 Idos|Partidos, e não quebrados|2
-IEEE|Dona do padrão 802.11 do Wi-Fi (sigla)|2
+IEEE|Dono do padrão 802.11 do Wi-Fi (sigla)|2
 IEEE|Na 754, fez 0,1 + 0,2 não dar 0,3 (sigla)|3
 Iena|Cidade alemã das lentes Zeiss|3
 Iene|Tem moeda furada no valor de 50|2
@@ -2968,7 +2959,7 @@ Lê|O que a cigana faz com a sua mão|1
 Lê|Usa SELECT, nunca UPDATE|2
 Lead|Primeiro parágrafo da notícia|2
 Lead|Chumbo, em inglês|2
-Leal|Como se espera do vassalo e do amigo|1
+Leal|Fiel, como bom vassalo e bom amigo|1
 Lear|Edward dos limeriques absurdos|3
 Lear|Vem antes de jet, no jatinho|2
 Leda|Mãe de Helena de Troia|2
@@ -3063,7 +3054,7 @@ Lis|Flor na bandeira do Quebec|2
 Lis|Rio que banha Leiria|3
 Lisa|Sem rugas nem dobras|1
 Lisa|Computador da Apple antes do Macintosh|2
-Liso|Sem um tostão no bolso|1
+Liso|Sem grana, ou como chão recém-encerado|1
 Liso|Cabelo depois da chapinha|1
 Lisp|Emacs fala um dialeto dela|2
 Lisp|Linguagem de John McCarthy|3
@@ -3090,7 +3081,7 @@ Lock|Cadeado, em inglês|1
 Lock|Arquivo que congela as versões do npm|2
 Log|O (?) de mil, na base dez, é três|2
 Log|Tora, em inglês|2
-Log|Comando do git que lista os commits|1
+Log|Comando do git que lista os commits|2
 Lois|Griffin, mulher de Peter|1
 Lois|Mãe do Malcolm, na TV|2
 Loki|Papel de Tom Hiddleston na Marvel|1
@@ -3432,7 +3423,7 @@ Nenê|Hilário, pivô brasileiro da NBA|2
 Neo|Prefixo de novo|1
 Neo|Vem antes de Geo, no fliperama|2
 Neo|Anagrama de um, em inglês|2
-Neon|Abre o título original de Evangelion|2
+Neon|Vem antes de Genesis Evangelion|2
 Nerd|Sheldon Cooper, com orgulho|1
 Nerd|Vingou-se dos atletas no cinema em 1984|2
 Néri|Filipe, santo fundador do Oratório|3
@@ -3819,13 +3810,12 @@ Pif|Abre o nome da revista de Millôr em 1964|3
 Pif|Barulho de rojão molhado|2
 Pina|Bairro de praia no Recife|3
 Piña|Vem antes da colada no coquetel|1
-Ping|Metade do tênis de mesa|1
 Pio|Padre santo de Pietrelcina|2
 Pio|Muito devoto|2
 Pio|Quem fica calado não dá nenhum|1
 Píon|Rendeu o Nobel a Cecil Powell|3
 Píon|Partícula prevista por Yukawa|3
-Pip|Instala pacotes no Python|1
+Pip|Instala pacotes no Python|2
 PiP|Vídeo na janelinha flutuante (sigla)|2
 Pip|Variação mínima na cotação do câmbio|3
 Pip|Vem antes de Boy no pulso, em Fallout|2
@@ -3891,7 +3881,6 @@ Poke|Cutucada do antigo Facebook|2
 Poké|Vem antes de "mon" no desenho do Pikachu|1
 Pole|Vem antes do dance na barra vertical|1
 Pole|Polonês, em inglês|3
-Pong|Metade do nome popular do tênis de mesa|1
 Pong|Beer de festa universitária americana|2
 Pool|Sinuca, no bar americano|2
 Pool|Dead na frente, vira anti-herói tagarela|2
@@ -4155,7 +4144,7 @@ Rol|Na ANS, define o que o plano cobre|2
 Rol|Dados em ordem crescente, na estatística|3
 Rola|Acontece, na gíria|1
 Rola|Faz a pedra de Sísifo, morro abaixo|2
-Rolê|Bife enrolado com cenoura dentro|1
+Rolê|Bife que esconde cenoura e bacon|1
 Rolê|Gola alta de Steve Jobs|2
 ROM|Cópia do cartucho para o emulador|2
 ROM|Onde a BIOS morava (sigla)|2
@@ -4350,12 +4339,12 @@ Slam|Vem antes de Dunk no mangá de basquete|2
 SLO|Parente do SLA, mas sem multa (sigla)|2
 SLO|País de Liubliana, no adesivo do carro (sigla)|3
 SLO|Dele sai o orçamento de erro (sigla)|3
-SLO|99,9% no ar, por exemplo (sigla)|2
+SLO|Alvo de 99,9% no ar, sem contrato (sigla)|2
 Slot|Vem antes de machine nos cassinos|2
 Slot|Espaço do Vue para conteúdo do pai|3
 Sm|Elemento 62, usado em ímãs fortes (símbolo)|3
 SM|Domínio de San Marino na internet (sigla)|3
-SM|Remove impedimentos da sprint (sigla)|1
+SM|Remove impedimentos da sprint (sigla)|2
 SM|Gravadora do Girls' Generation (sigla)|3
 SM|Modelo padrão da física, em inglês (sigla)|3
 SMS|Cabia em 160 caracteres (sigla)|1
@@ -4461,7 +4450,7 @@ Stub|Toco, em inglês|3
 Stub|Esboço de artigo na Wikipédia inglesa|3
 Sua|Pinga na academia|1
 Sua|Vem antes de Santidade, ao citar o papa|2
-Sua|Nem minha, nem dela|1
+Sua|A casa é (?), diz o bom anfitrião|1
 Suã|Espinhaço de porco que vai no arroz|3
 Suco|Leva mais fruta que o néctar|2
 Sudo|Dá poderes de root por um comando|2
@@ -4540,7 +4529,7 @@ TCL|Commit e rollback, na família do SQL (sigla)|3
 TCP|Vem com IP na sigla da internet|1
 TCP|Mais cuidadoso e lento que o UDP (sigla)|2
 TCP|Cerf e Kahn o descreveram em 1974 (sigla)|3
-TDD|Todo dev elogia, nem todo pratica (sigla)|1
+TDD|Todo dev elogia, nem todo pratica (sigla)|2
 TDD|Prática que Kent Beck popularizou (sigla)|2
 TDD|Telefone de texto para surdos (sigla)|3
 Teca|Caixinha dourada da hóstia|3
@@ -4571,7 +4560,7 @@ Tetê|Teresa, em casa|1
 Teu|Vem após "verás que um filho", no hino|1
 Teu|Yours, na boca de um gaúcho|2
 Teu|Amarás o (?) próximo, manda o Evangelho|1
-Teu|Pertence a quem me ouve|2
+Teu|Pertence a quem me ouve, em Porto Alegre|2
 Tex|Avery, animador que moldou o Pernalonga|3
 TeX|Donald Knuth o criou para compor fórmulas|3
 Tex|Vem antes de mex, no chili|2
@@ -4612,8 +4601,8 @@ Titã|Atlas ou Cronos, na mitologia|2
 Tite|Levou o Corinthians ao mundial de 2012|2
 Tite|Técnico que caiu para a Croácia no Catar|2
 Tito|Marechal que governou a Iugoslávia|2
-TLS|Fecha o cadeado do navegador (sigla)|1
-TLS|Aperta as mãos antes de falar (sigla)|2
+TLS|Herdou do SSL o cadeado do navegador (sigla)|2
+TLS|Aperta as mãos antes de cifrar (sigla)|2
 TLS|Suplemento literário londrino (sigla)|3
 TLS|Toulouse no bilhete aéreo (código)|3
 TNT|Canal de filmes da TV paga|1
@@ -4685,7 +4674,6 @@ Tu|Pronome informal em Paris e em Roma|2
 Tua|Afluente do Douro|3
 Tua|Feminino de teu|1
 Tua|Com "toda", assina a carta de amor|2
-Tua|Minha, na boca de quem me responde|2
 Tuba|Sola no tema de Jaws, de John Williams|3
 Tuba|Marca o passo da bandinha alemã|1
 Tule|Tecido furadinho do mosquiteiro|2
@@ -4703,7 +4691,7 @@ Uai|Sô costuma vir logo depois|2
 Uai|Primo mineiro do ué|1
 UAT|Ambiente entre QA e produção (sigla)|2
 UAT|Última chance de o cliente reclamar (sigla)|2
-UAT|Homologação, em inglês (sigla)|1
+UAT|Homologação, em inglês (sigla)|2
 UAT|Alfa e beta são tipos dele (sigla)|3
 Uau|Palíndromo de espanto|2
 Uau|Wow, em bom português|1
@@ -4912,7 +4900,7 @@ Vox|Sobrenome artístico de Bono|1
 Vox|Marca do amplificador dos Beatles|2
 Vox|Site americano de notícias explicadas|3
 Voz|Ativa ou passiva, na gramática|2
-VPL|Positivo, aprova o projeto (sigla)|1
+VPL|Positivo, aprova o projeto (sigla)|2
 VPL|É o NPV em português (sigla)|2
 VPL|Encolhe se a taxa de desconto sobe (sigla)|2
 VPL|A TIR o deixa zerado (sigla)|3
@@ -5012,9 +5000,9 @@ Zoo|O jogo do bicho nasceu em um|2
 Zoo|Completa com TV a turnê do U2|3
 Zoo|Prefixo de quem estuda bicho|2
 Zsh|Shell que ganha temas com o Oh My|2
-Zsh|Prima do bash e do fish (sigla)|1
+Zsh|Prima do bash e última do alfabeto (sigla)|2
 Zsh|Interpretador criado por Paul Falstad|3
-Zsh|Shell sem nenhuma vogal no nome|2
+Zsh|Shell do macOS sem nenhuma vogal no nome|2
 Zum|Repetido, é voo de abelha|1
 Zum|Triplicado, abre o canto "capoeira mata um"|2
 Zum|Dobrado, vira boato|2
@@ -5067,7 +5055,7 @@ Baixa|Soldado fora de combate|2
 Balir|Falar como ovelha|2
 Banzé|Confusão barulhenta|2
 Baque|Barulho seco de queda|2
-Basta|Grito de quem se cansou|1
+Basta|Grito de quem se cansou, igual em italiano|1
 Batom|Prova do crime no colarinho|1
 Bazar|O (?) de Istambul tem milhares de lojas|2
 Beber|Verbo que não combina com dirigir|1
@@ -5111,7 +5099,7 @@ Cavar|Fazer como o tatu|1
 Cegar|Tirar o fio da faca|2
 Cento|Medida de salgadinhos de festa|1
 Cerco|O que os gregos fizeram a Troia|2
-Cerol|Cola com vidro na linha da pipa|1
+Cerol|Corta o céu e dá multa|2
 Cetim|Tecido brilhante da fita de presente|2
 Ceva|Engorda do porco, ou cerveja gaúcha|2
 Chaga|Marca nas mãos de São Francisco|2
@@ -5235,7 +5223,7 @@ Mato|Deste não sai coelho|1
 Maxi|Saia que varre o chão|2
 Mecha|Tira de cabelo descolorido|2
 Menta|Sabor de pasta de dente|1
-Mercê|Estar à dela é não ter defesa|2
+Mercê|Estar à (?) de alguém é não ter defesa|2
 Mero|Simples, ou peixe enorme do mar|2
 Mimar|Estragar o neto com doces|1
 Minar|Sabotar aos poucos|2
@@ -5345,7 +5333,7 @@ Ruela|Caminho estreito de cidade antiga|2
 Rufar|Fazer suspense com tambores|2
 Ruir|Desabar, como um império|2
 Ruivo|Como Ron Weasley|1
-Rumor|Notícia sem fonte|1
+Rumor|Notícia sem fonte, ou ruído de vozes|1
 Sábio|Como o rei Salomão|1
 Sacar|Tirar dinheiro, ou começar o ponto|1
 Sadio|Sem um espirro sequer|1
@@ -5400,7 +5388,7 @@ Trato|Combinado que não sai caro|2
 Treco|Coisa sem nome|1
 Três|Os porquinhos, ou os mosqueteiros|1
 Treva|Ausência total de luz|2
-Trevo|O (?) de quatro folhas dá sorte|1
+Trevo|Cruzamento de estradas em forma de folha|2
 Tudo|O contrário de nada|1
 Tufo|Punhado de cabelo ou de capim|2
 Tuia|Pinheirinho de cerca viva|3
@@ -5630,7 +5618,7 @@ Me|Call (?) Maybe, chiclete de 2012|2
 ME|Microempresa, na Receita (sigla)|2
 ME|Estado do Maine (sigla)|3
 Te|Pronome de "eu (?) amo"|1
-Te|Oblíquo da segunda pessoa|2
+Te|Oblíquo átono da segunda pessoa|2
 Te|(?) Deum, hino latino de ação de graças|3
 Te|(?) Contei?, novela dos anos 70|3
 Te|Telúrio do químico|3
@@ -5649,7 +5637,7 @@ Oh|Interjeição da plateia do mágico|1
 Oh|(?) Happy Day, hino gospel|2
 OH|Hidroxila, na fórmula|3
 OH|Estado de Cleveland (sigla)|3
-Uh|Interjeição de susto|1
+Uh|Vaia de duas letras, uma delas muda|1
 Uh|Quase gol, na arquibancada|1
 Uh|Grito da torcida antes do "tererê"|2
 Ih|Exclamação de quem percebeu o erro|1
@@ -5770,7 +5758,7 @@ UK|Reino Unido, em inglês (sigla)|1
 UK|Saiu da União Europeia no Brexit (sigla)|1
 UK|Fim dos endereços britânicos na web|2
 US|Estados Unidos, em inglês (sigla)|1
-Us|Nós, em inglês|1
+Us|Nós, em inglês, mas nunca sujeito|1
 US|(?) Open, Grand Slam de Nova York|2
 Us|Filme de Jordan Peele com tesouras|3
 Jr|Júnior, depois do nome (abrev.)|1
@@ -5908,7 +5896,7 @@ Pax|Passageiro, no jargão do aeroporto|3
 Quo|Status (?), tudo como está|1
 Quo|(?) vadis, pergunta de Pedro|2
 Van|Leva a turma ao aeroporto|1
-Van|Gogh antes de Gogh|1
+Van|Vem antes de Gogh|1
 Van|Escolar, vem com tia e buzina|1
 Net|Rede, em inglês|1
 Net|A grande rede, para os íntimos|1
@@ -6011,8 +5999,8 @@ Seg|Sessenta por minuto (abrev.)|2
 Qua|Meio da semana (abrev.)|1
 Qua|Dia de cinzas, uma vez por ano (abrev.)|2
 Qui|Véspera da sexta (abrev.)|1
-Qui|Letra grega em forma de X|3
-Sáb|Dia de feijoada (abrev.)|2
+Qui|Letra grega em forma de X, escrita com Q|3
+Sáb|Dia de feijoada, além da quarta (abrev.)|2
 Sáb|Dia de Aleluia, na Páscoa (abrev.)|2
 Jan|Abre o calendário (abrev.)|1
 Jan|Mês das férias e do IPVA (abrev.)|1
@@ -6037,11 +6025,11 @@ Min|O menor valor da lista|2
 Vol|Tomo da enciclopédia (abrev.)|1
 Vol|Botão do som (abrev.)|1
 Vol|Kill Bill tem dois (abrev.)|2
-Cel|Número com DDD (abrev.)|1
+Cel|Número que começa com nove (abrev.)|1
 Cel|Coronel, na farda (abrev.)|2
 Adm|Curso de gestor (abrev.)|1
 Adm|Dono do grupo do zap (abrev.)|1
-Tel|Número de contato (abrev.)|1
+Tel|Número fixo do cartão de visita (abrev.)|1
 Tel|(?) Aviv, cidade israelense|1
 Msg|Recado, no zap (abrev.)|1
 Msg|Glutamato que realça o sabor (sigla)|3
@@ -6077,13 +6065,13 @@ Tai|(?) chi, ginástica lenta dos chineses|1
 Tai|Lung, vilão de Kung Fu Panda|3
 Chi|Tai (?), ginástica lenta dos chineses|1
 Chi|Energia vital, na medicina chinesa|2
-Tam|Aérea que virou Latam|1
+Tam|Aérea que se fundiu com a chilena LAN|1
 Tam|Tamanho (abrev.)|2
 Tap|Aérea portuguesa|1
 Tap|Sapateado de Fred Astaire, em inglês|2
 Tap|Toque rápido na tela|2
 Ted|Palestra de 18 minutos|1
-Ted|Transferência bancária de antes do Pix (sigla)|1
+Ted|Transferência mais rápida que o DOC (sigla)|1
 Ted|Ursinho boca-suja do cinema|2
 Jão|Cantor de "Idiota" e de "Pilantra"|2
 Jaó|Ave de chão do cerrado, de pio triste|3
@@ -6220,14 +6208,13 @@ FPS|Jogo de tiro em primeira pessoa (sigla)|2
 GPT|Modelo que conversa (sigla)|1
 GPT|O T é de transformer (sigla)|3
 UTC|Hora universal dos servidores (sigla)|2
-UTC|Fuso zero (sigla)|2
+UTC|Herdou do GMT o posto de hora zero (sigla)|2
 GMT|Hora de Greenwich (sigla)|1
 GMT|Fuso de Londres no inverno (sigla)|2
 OCR|Lê o texto da foto (sigla)|2
 OCR|Transforma papel escaneado em letras (sigla)|3
 VLC|Player do cone laranja (sigla)|1
 VLC|Toca qualquer vídeo, de graça (sigla)|2
-URI|Identifica o recurso na web (sigla)|3
 Uri|Geller, o entortador de colheres|2
 APT|Instalador do Debian e do Ubuntu (sigla)|3
 APT|Sucesso de Rosé com Bruno Mars|2
@@ -6285,12 +6272,12 @@ EAD|Modalidade de curso com polo e fórum (sigla)|2
 ECG|Exame de eletrodos no peito (sigla)|1
 ECG|Rabisca os batimentos no papel (sigla)|2
 EJA|Supletivo de hoje (sigla)|2
-EJA|Escola para quem voltou depois de adulto|2
+EJA|Escola de quem voltou já adulto (sigla)|2
 ESA|NASA da Europa (sigla)|2
 ESA|Lança foguetes de Kourou (sigla)|3
 ESG|Ambiental, social e governança (sigla)|2
 ESG|Três letras do relatório de sustentabilidade|2
-FAB|Dona dos caças e da Esquadrilha da Fumaça|1
+FAB|Dona da Esquadrilha da Fumaça (sigla)|1
 FAB|Força dos brigadeiros (sigla)|2
 Fat|Gordura, em inglês|2
 FAT|Sistema de arquivos do pen drive (sigla)|3
@@ -6328,7 +6315,7 @@ Her|Filme em que Joaquin Phoenix ama uma voz|2
 Hut|Pizza (?), rede do telhado vermelho|1
 Hut|Cabana, em inglês|3
 IDH|Mede o desenvolvimento do país (sigla)|1
-IDH|Índice que soma renda, estudo e saúde|2
+IDH|Soma renda, estudo e saúde (sigla)|2
 IML|Para onde vai o corpo do crime (sigla)|1
 IML|Faz a autópsia (sigla)|1
 IPI|Imposto da fábrica (sigla)|2
@@ -6339,7 +6326,7 @@ JFK|Filme de Oliver Stone (sigla)|2
 KFC|Frango do coronel (sigla)|1
 KFC|Balde de frango frito (sigla)|1
 KLM|Aérea holandesa azul (sigla)|2
-KLM|A mais antiga companhia aérea em atividade|3
+KLM|Mais antiga aérea em atividade (sigla)|3
 kWh|Unidade da conta de luz|1
 kWh|Mil watts durante uma hora|2
 MBA|Pós de executivo (sigla)|1
@@ -6347,7 +6334,7 @@ MBA|Mestrado em negócios, em inglês (sigla)|2
 MDF|Madeira de móvel planejado (sigla)|1
 MDF|Fibra prensada da marcenaria (sigla)|2
 MGM|Estúdio do leão que ruge (sigla)|1
-MGM|Cassino e arena de lutas em Las Vegas|2
+MGM|Cassino e arena de lutas em Las Vegas (sigla)|2
 MIB|Homens de preto (sigla)|2
 MIB|Agentes do neuralizador (sigla)|3
 MiG|Caça soviético|2
@@ -6370,11 +6357,11 @@ NYC|Cidade de cinco distritos (sigla)|3
 Nhá|Sinhá, encurtada|2
 Nhá|Dona, na fala da fazenda antiga|2
 ODS|Dezessete metas da ONU (sigla)|2
-ODS|Agenda 2030, em quadradinhos coloridos|3
+ODS|Agenda 2030, em quadradinhos coloridos (sigla)|3
 Oui|Sim, em francês|1
 Oui|Resposta de noiva em Paris|2
 PEC|Proposta para mudar a Constituição (sigla)|1
-PEC|Precisa de três quintos em dois turnos|2
+PEC|Pede três quintos em dois turnos (sigla)|2
 PhD|Doutorado, à inglesa (sigla)|1
 PhD|Título de quem defendeu tese (sigla)|2
 PLR|Bônus dividido com os empregados (sigla)|2
@@ -6382,11 +6369,11 @@ PLR|Fatia do lucro no contracheque (sigla)|2
 PUC|Universidade católica (sigla)|1
 PUC|Fica na Gávea ou em Perdizes (sigla)|2
 RAF|Força aérea britânica (sigla)|2
-RAF|Dos Spitfires na Batalha da Inglaterra|3
+RAF|Voou de Spitfire contra os nazistas (sigla)|3
 RBD|Rebelde, na sigla dos fãs|2
 RBD|Grupo mexicano de gravata vermelha (sigla)|2
 SQN|Só que não (sigla)|1
-SQN|Desmente a frase anterior, na internet|2
+SQN|Desmente a frase anterior, na rede (sigla)|2
 Sin|Seno, na calculadora|2
 Sin|Pecado, em inglês|2
 Sin|(?) City, quadrinho noir de Frank Miller|2
@@ -6403,9 +6390,9 @@ Ton|Maquininha verde da Stone|2
 Tut|Faraó menino, para os íntimos|2
 Tut|Rei da tumba que Carter abriu (apelido)|2
 UBS|Postinho de saúde (sigla)|1
-UBS|Banco suíço que engoliu o Credit Suisse|2
+UBS|Banco que engoliu o Credit Suisse (sigla)|2
 UnB|Universidade de Darcy Ribeiro (sigla)|2
-UnB|Tem o Minhocão no campus de Brasília|3
+UnB|Tem o Minhocão em seu campus (sigla)|3
 UPS|Entrega de caminhão marrom (sigla)|2
 UPS|No-break (sigla)|3
 URA|Disque 1 para vendas (sigla)|2
@@ -6440,7 +6427,7 @@ Qual|(?) é a música?, perguntava Silvio Santos|1
 Qual|Pede que se escolha um|1
 Qual|Cada (?) com seu cada um|2
 Pois|(?) é, concorda o desanimado|1
-Pois|(?) não: o sim de Portugal|2
+Pois|(?) não: o sim do balconista brasileiro|2
 Pois|Porque, em versão culta|2
 Pela|Por + a|1
 Pela|(?) hora da morte: caro demais|2
@@ -6470,7 +6457,6 @@ Seja|Ou (?): em outras palavras|1
 Seja|(?) o que Deus quiser|1
 Fica|(?), vai ter bolo|1
 Fica|Não vai embora|1
-FICA|Festival de cinema ambiental de Goiás|3
 Elas|Pronome da fila do banheiro feminino|1
 Elas|(?) por (?): troca justa|1
 Elas|Aí é que são (?): eis a dificuldade|1
@@ -6485,7 +6471,7 @@ Após|Dia (?) dia|1
 Após|(?) a tempestade vem a bonança|1
 Cima|Lado oposto ao de baixo|1
 Cima|Ainda por (?): além de tudo|1
-Cima|Para (?) e avante|1
+Cima|A cama de (?) é a disputada no beliche|1
 Viva|Grito de festa|1
 Viva|(?) la Vida, do Coldplay|2
 Viva|Em carne (?): sem pele|2
@@ -6572,11 +6558,11 @@ Code|VS (?), editor da Microsoft|2
 Bang|(?)-(?): faroeste, para o brasileiro|1
 Bang|Tiro de gibi|1
 Bang|Big (?), o começo de tudo|1
-Diet|Sem açúcar, no rótulo|1
+Diet|Corta um nutriente; o light só diminui|1
 Gate|Portão de embarque, em inglês|1
 Gate|Sufixo de escândalo desde Nixon|2
 Step|Aula de academia de sobe e desce|2
-Step|Estepe, na boca do borracheiro|2
+Step|Pneu reserva, na boca do borracheiro|2
 Tape|Mix(?), seleção gravada para alguém|2
 Tape|Demo (?), gravação de banda iniciante|2
 Rave|Festa eletrônica que vara a noite|1
@@ -6586,12 +6572,12 @@ Lore|Tudo o que o fã sabe e o filme não conta|2
 Plus|(?) size, moda de tamanhos grandes|1
 Plus|Mais, em latim e no plano de assinatura|2
 Golf|Hatch da Volkswagen com versão GTI|2
-Golf|Carro alemão com nome de esporte inglês|2
+Golf|Carro alemão com nome de esporte escocês|2
 Surf|Esporte de Medina, em inglês|1
 Surf|(?) music, som dos Beach Boys|2
 Apex|Ápice, em latim|2
 Apex|(?) Legends, battle royale|3
-Yoga|Prática do cachorro olhando para baixo|2
+Yoga|Prática do cachorro olhando para baixo, com Y|2
 Yoga|Saudação ao sol, na grafia das academias|2
 Jeep|Fabricante do Renegade e do Compass|1
 Jeep|Nasceu militar, na Segunda Guerra|2
@@ -6607,7 +6593,7 @@ Care|Skin (?), rotina de cremes|1
 Here|(?) Comes the Sun, dos Beatles|2
 Here|Aqui, em inglês|1
 Mile|8 (?), filme de Eminem|2
-Vodu|Religião haitiana dos bonecos com alfinetes|1
+Vodu|No Haiti é religião; em Hollywood, alfinete|1
 Vodu|Culto que o cinema encheu de zumbis|2
 Xamã|Cura com ervas, tambor e transe|2
 Xamã|Guia espiritual da tribo|1
@@ -6621,7 +6607,6 @@ Luau|Violão e fogueira na areia|1
 Muco|Secreção do nariz entupido|1
 Muco|Catarro, para o médico|2
 Beca|Veste de formando|1
-Beca|Roupa preta de juiz e de advogado|1
 Beca|Na (?): bem-vestido|2
 Coxo|Manco, em outra palavra|1
 Coxo|O mentiroso é apanhado antes dele|2
@@ -6732,7 +6717,7 @@ Atrás|Onde fica o banco do passageiro tímido|2
 Legal|Dentro da lei|1
 Legal|Bacana, na gíria que não sai de moda|1
 Perto|A dois passos|1
-Perto|Longe dos olhos, (?) do coração|1
+Perto|Longe dos olhos, mas (?) do coração|1
 Papai|(?) Noel, o bom velhinho|1
 Levar|(?) na flauta: não se preocupar|2
 Tirar|(?) o cavalo da chuva: desistir|1
@@ -6777,7 +6762,7 @@ Recém|(?)-nascido: chegou há pouco|1
 Recém|(?)-casados: lua de mel à vista|1
 Poção|Bebida de bruxa|1
 Poção|Mágica, dava força a Asterix|1
-Feroz|Cão que justifica a placa de cuidado|2
+Feroz|Bravo como o cão da placa|2
 Hobby|O que se faz por gosto, não por salário|2
 Tórax|Peito, na anatomia|1
 Tórax|Aparece inteiro no raio X do pulmão|2
@@ -6871,7 +6856,6 @@ One|Xbox (?), console de 2013|2
 One|Air Force (?), avião presidencial|1
 Two|It takes (?) to tango|2
 Two|Vem depois do one|1
-Ten|Ben (?), menino do relógio alienígena|1
 Ten|Top (?): os dez melhores|1
 Ten|Tenente, na farda (abrev.)|2
 You|I love (?), declaração importada|1
@@ -6892,7 +6876,7 @@ Dog|Top (?): o chefão|2
 Hot|(?)mail, e-mail dos anos 90|1
 Hot|(?) Park, parque aquático de Rio Quente|2
 Day|D-(?), o desembarque na Normandia|2
-Qua|Dia de futebol na TV (abrev.)|2
+Qua|Noite de futebol na TV aberta (abrev.)|2
 Qui|Dia de TBT (abrev.)|2
 Sáb|Véspera do domingo (abrev.)|1
 Jan|Mês de Reis (abrev.)|2
@@ -6949,29 +6933,488 @@ Tai|Mai (?), drinque de rum e amêndoa|2
 Chi|(?) Rô, monograma de Cristo|3
 Tam|Dobrado, é tambor ou gongo|2
 Fra|(?) Diavolo, bandido de ópera e de molho|3
-ING|Banco holandês do leão laranja|3
+ING|Banco holandês do leão laranja (sigla)|3
 PIS|Vem com a Cofins na nota fiscal (sigla)|2
 LOL|Bonecas-surpresa dentro de uma bola|2
 OIT|Nobel da Paz de 1969 (sigla)|3
 OMC|O brasileiro Azevêdo a dirigiu (sigla)|3
-RFC|A 1149 manda pacotes por pombo-correio|3
+RFC|A 1149 manda pacotes por pombo-correio (sigla)|3
 JVM|Roda Kotlin e Scala também (sigla)|3
 LCD|(?) Soundsystem, banda de James Murphy|3
 ICQ|"I seek you", lido em voz alta|3
 MSN|Portal que abria com o Internet Explorer|2
 Org|(?)-mode, a agenda dos fãs de Emacs|3
 FPS|Fator do protetor solar (sigla)|1
-GPT|Tabela de partição que sucedeu o MBR|3
-GMT|Relógio de dois fusos, no mostrador|3
 Uri|Cantão suíço de Guilherme Tell|3
 BBC|Gravou os Beatles ao vivo no rádio (sigla)|3
 CNN|Rede neural das imagens (sigla)|3
 DDT|Golpe de luta livre de cabeça no chão|3
 FGV|Banca de concurso e do exame da OAB (sigla)|2
-MGM|Estúdio de "O Mágico de Oz" e de 007|2
+MGM|Estúdio de "O Mágico de Oz" e de 007 (sigla)|2
 ODS|Planilha do LibreOffice, na extensão|3
 Raf|Simons, estilista belga|3
 SQN|Endereço de Brasília, na Asa Norte (sigla)|2
 TMJ|Mangá da turma do Limoeiro adolescente (sigla)|2
-TPM|Chip de segurança que o Windows 11 exige|3
+TPM|Chip que o Windows 11 exige (sigla)|3
 Ups|Opa!, diz quem deixou cair|1
+Cara|Fica amarrada em quem acordou mal|1
+Cama|Elástica, é a rainha da festa infantil|1
+Cama|Arruma-se de manhã para desarrumar à noite|1
+Cal|Virgem só depois de passar pelo forno|2
+Can|Obama garantia: yes, we (?)|1
+Par|Quem vai dançar tira um|1
+Carão|A modelo faz na passarela, a tia passa|2
+Mar|Não está para peixe quando a coisa vai mal|1
+Alça|Sem ela, a mala vira xingamento|1
+Canaã|Moisés só viu de longe|2
+Cão|O carteiro conhece o de cada portão|1
+Cão|Maior ou Menor, no céu|2
+Capa|A chuva pede, o touro ataca|1
+Capa|Faz dupla com a espada no cinema|1
+Parar|O fumante promete toda segunda|1
+Aço|Nervos de quem desarma bomba|1
+Ara|O boi faz isso puxando ferro|2
+Sal|A mulher de Ló virou uma estátua dele|2
+Açores|Aves de rapina com nome de arquipélago|2
+Aramis|Um por todos, com Athos e Porthos|2
+Ana|Maria, Júlia e Clara gostam de vir depois|1
+Casa|Buraco onde o botão mora|1
+Mac|Filho de, nos sobrenomes escoceses|2
+Mac|Rival do PC na propaganda|1
+Arre|Vem antes de égua no espanto do Nordeste|2
+Cana|O caldo dela acompanha o pastel de feira|1
+Calão|O baixo não sai em jornal sério|2
+Carona|Pede-se com o polegar|1
+ESA|Levou a sonda Rosetta a um cometa (sigla)|2
+Arte|O menino fez, o vaso quebrou|1
+Carta|Fora do baralho, é quem já não conta|2
+Carta|O mágico adivinha qual você tirou|1
+Rei|Fica na barriga de quem se acha|1
+Rei|Roberto, em todo especial de Natal|1
+Coro|O estádio forma um para xingar o juiz|1
+Polar|Urso que nunca viu um pinguim|1
+Pão|Dormido, vira rabanada|1
+Man|Vem depois de Iron, Spider e Super|1
+Criar|Ctrl+N, ou educar um filho|2
+Reler|Cuidado de quem vai apertar "enviar"|1
+Corra|Lola ouviu isso duas vezes no título|2
+Anão|De jardim, cuida das flores sem se mexer|1
+Anão|Gimli, entre elfos e hobbits|2
+Anão|Plutão, desde que perdeu o posto de planeta|1
+Raso|Prato que não segura a sopa|1
+Caça|Avião que não leva passageiro|1
+Caça|Aos ovos, na manhã de Páscoa|1
+Oca|Assim é a cabeça de vento|1
+Auto|De infração, estraga o humor do motorista|1
+Paz|Pede-se na passagem de ano, de roupa branca|1
+Luz|Vem na conta e some no temporal|1
+Fio|Dental, depois do almoço|1
+Lua|De mel, depois do casamento|1
+LED|Fita colorida atrás da TV do gamer|1
+Chá|De bebê, de cadeira ou de sumiço|1
+Elo|Banda de Mr. Blue Sky (sigla)|3
+Mão|Lava a outra, no ditado|1
+Tela|Trinca na primeira queda|1
+Cena|Quem a faz quer chamar atenção|1
+Hulk|Esmaga e rasga a camisa, nunca a calça|1
+Thor|Dá nome à quinta-feira inglesa|2
+Papa|Sai na fumaça branca|1
+Anjo|De guarda, protege quem dorme|1
+Lata|De sardinha, cheia como o metrô|1
+Fita|Métrica, na bolsa da costureira|1
+Roda|Capoeira precisa de uma|1
+Fase|No videogame, vem antes do chefão|1
+Dora|Aventureira que pergunta e espera a resposta|1
+Musa|Garota de Ipanema, para Tom e Vinicius|1
+Ceia|Peru, rabanada e parente|1
+Foto|Três por quatro, feia em qualquer documento|1
+Zoom|Pinça dos dedos na tela|1
+Lago|Ness tem um com monstro|1
+Maga|Morgana ou Medeia|2
+Odin|Cavalgava Sleipnir, de oito patas|3
+Elis|Mãe de Maria Rita|1
+Seca|Esvazia o açude|1
+Raul|"Toca (?)!", grita alguém no bar|1
+Beto|Dupla de Ênio na Vila Sésamo|1
+Real|Tem centavos e beija-flor na nota antiga|1
+Hino|Do time, sai na ponta da língua|1
+Saci|Esconde a chave e trança a crina|1
+Ogum|São Jorge, no sincretismo carioca|2
+Tupi|Deu "pipoca" e "abacaxi" ao português|2
+Pajé|Cura com erva e maracá|1
+Trem|Bala, no Japão|1
+Mina|Terrestre, explode se pisada|1
+Gato|Cai em pé|1
+Xuxa|"Beijinho, beijinho, tchau, tchau"|1
+Pipa|Cerol nela é proibido|1
+Zebu|Gado indiano que enche o pasto de Uberaba|2
+Tatu|Anda de armadura e cava buraco|1
+Gari|Varre a rua antes de você acordar|1
+Papo|De anjo, doce de gema|2
+Rifa|O prêmio é uma cesta de chocolate|1
+Rabo|Balança quando o dono chega|1
+Chão|O bebê engatinha nele|1
+Tapa|Mata o mosquito, com sorte|1
+Siri|Vizinho do caranguejo, boca fechada|1
+Veia|A enfermeira procura antes da picada|1
+Pele|Pede hidratante no inverno|1
+Soro|No hospital, pinga devagar|1
+Dose|De reforço, na carteirinha|1
+Ópio|Vício de poeta romântico inglês|3
+Siso|Costuma sair com anestesia|1
+Olho|Pisca, fecha e arde com cebola|1
+Liga|Segura a meia da noiva|2
+Titã|Paulo Miklos já foi um|2
+Peso|Some na dieta e volta no Natal|1
+Zero|Nota de quem colou e foi pego|1
+Nove|Vidas do gato, para os ingleses|2
+Área|De serviço, onde seca a roupa|1
+Eixo|Rio-São Paulo, na cultura e na ponte aérea|2
+Beta|Peixe brigão de aquário|1
+Alfa|Romeo na garagem|2
+Caos|Trânsito em dia de chuva|1
+Mofo|Pinta de preto a parede do banheiro|1
+Sono|O bocejo o denuncia|1
+Lupa|Aumenta a letra da bula|1
+Alça|Sutiã e mochila têm|1
+Vila|Do Chaves, tem barril|1
+Neve|Vira boneco com nariz de cenoura|1
+Sofá|Esconde o controle entre as almofadas|1
+Leão|Signo de juba|1
+Star|Ringo sem um R|2
+Fama|Autógrafo, flash e fofoca|1
+Bota|Cano alto do caubói|1
+Boia|Braçadeira de quem não sabe nadar|1
+Luva|O cirurgião troca a cada operação|1
+Bola|Furada, acaba com a pelada|1
+Ilha|Caras tem uma, Lost também|1
+Feio|Mentir é, diz a mãe|1
+Poço|Elevador sobe e desce dentro de um|1
+Selo|Lambia-se antes de colar no envelope|1
+Orca|Preta e branca do SeaWorld|1
+Borg|Björn de faixa na testa|3
+Chef|Julga pratos no reality|1
+Yoda|Orelhudo da Força|1
+Rémy|Cozinha puxando o cabelo do Linguini|2
+Gema|Vira ovos moles e quindim|1
+Kiwi|Peludo por fora, verde por dentro|1
+Pato|Donald, por espécie|1
+Peru|Terra do ceviche|1
+Atum|Recheio do sanduíche natural|1
+Copa|Tem álbum de figurinha|1
+Angu|Mineiro serve com quiabo|2
+Mole|Gelatina é, prova fácil também|1
+Gelo|Seco, faz fumaça no show|1
+Cabo|De guerra, puxa-se em dois times|1
+Taça|Brinda no Ano-Novo|1
+Boca|Aberta, no dentista|1
+Gula|Faz repetir a sobremesa três vezes|1
+Menu|QR code em cima da mesa|1
+Duna|Buggy sobe e desce em Natal|1
+Elfo|Ajudante de orelha pontuda do Papai Noel|1
+Eros|Ramazzotti de "Più Bella Cosa"|2
+Hugo|Chávez, ou o Boss do perfume|2
+Jazz|Tem sax, improviso e porão|1
+Push|(?) up, sutiã com enchimento|2
+Seda|Pijama de rico|1
+Xale|Cobre a cantora de fado|2
+Alma|Sai do corpo no filme Ghost|1
+Erro|A borracha apaga|1
+Foca|Bate palmas no aquário|1
+Rito|De passagem, como a formatura|2
+Belo|Cantor de "Perfume"|2
+Bote|Inflável, desce a corredeira|1
+Dica|Conselho de quem já viajou para lá|1
+Fato|Terno, em Portugal|2
+Fumo|De corda, no armazém do interior|2
+Judô|Tatame, quimono e queda|1
+Juro|Palavra de quem garante, ou custo do atraso|1
+Lixa|Arredonda a unha|1
+Logo|Maçã mordida, para a Apple|1
+Lote|Terra à venda na praia, sem luz|1
+Luto|Fita preta na camisa do time|1
+Meta|Dona do Instagram|1
+Moça|Leite condensado de latinha|1
+Muda|Troca de pele da cobra|2
+Neto|Ídolo do Corinthians que virou apresentador|1
+Nojo|Cara feia para a barata|1
+Ovni|Luz estranha sobre Varginha (sigla)|1
+Solo|Voo do piloto sem copiloto|2
+Vaga|Flanelinha guarda uma|1
+Vime|Cadeira de varanda da avó|2
+Voto|Secreto e obrigatório|1
+Enzo|Faz par com Valentina no berçário|1
+Inês|Brasil das redes, "graças a Deus!"|3
+Cuba|Pia do banheiro, ou país de Fidel|1
+Togo|País de Adebayor|3
+Ruga|Botox a persegue|1
+Vibe|Boa ou ruim, sente-se na festa|1
+Veto|Presidente risca a lei com ele|1
+Bafo|Mau hálito, na lata|1
+ABNT|Tem norma até para citar a norma (sigla)|2
+Bach|Brandenburgo ganhou concertos dele|2
+Drop|Lançamento de tênis limitado|2
+Pneu|Fura longe do borracheiro|1
+Alva|Edison, no meio do nome|3
+Aqui|"X" do mapa: você está (?)|1
+Dita|Von Teese do burlesco|3
+Dona|(?) Benta, avó do Sítio|1
+Maço|Couve e salsinha vêm em um|1
+Maná|Banda mexicana de "Labios Compartidos"|3
+Ódio|Hater destila|1
+Onde|"(?) está Wally?"|1
+Pior|Sempre pode ficar, diz Murphy|1
+Pomo|De adão, sobe e desce na garganta|1
+Purê|Acompanha o cachorro-quente paulistano|1
+Rodo|Amigo do pano de chão|1
+Roer|Rato faz com o queijo e o fio|1
+Três|Pedidos ao gênio da lâmpada|1
+Tudo|(?) bem? Pergunta que não espera resposta|1
+Vivo|Rival da Tim e da Claro|1
+Veda|Fecha, como a fita na torneira|2
+Gare|Parisiense chama assim a do Norte|3
+Lana|Clark Kent namorou esta Lang|2
+Palco|A banda sobe nele às dez e pouco|1
+Grito|De gol, acorda o prédio|1
+Museu|Lá dentro não se toca em nada|1
+Manga|Lambuza até o cotovelo|1
+Balão|Murcha dois dias depois da festa|1
+Selva|De pedra, é São Paulo|1
+Leite|Sobe na panela quando você se distrai|1
+Piano|Cai na cabeça em desenho animado|1
+Tinta|Seca na parede enquanto você espera|1
+Gesso|Coça por dentro durante um mês|1
+Papel|Higiênico, sumiu do mercado em 2020|1
+Ácido|Corrói e deixa o vilão deformado|1
+Corvo|Pássaro agourento do filme de Brandon Lee|2
+Dança|Dos Famosos, no domingo|1
+Atriz|Ganha o Oscar de vestido longo|1
+Arena|Onde o touro entra e nem sempre sai|2
+Bento|Papa que renunciou em 2013|1
+Pedra|Perde para o papel e ganha da tesoura|1
+Apito|Trilha do trem e do guarda|1
+Globo|Gira na mesa do professor de geografia|1
+Bomba|O esquadrão corta o fio vermelho|1
+Chapa|Hambúrguer chia em cima dela|1
+Cueca|Já serviu para esconder dinheiro|1
+Porre|Acaba no abraço ao vaso sanitário|2
+Varal|Pregador vive pendurado nele|1
+Fiapo|Solta da meia e gruda na roupa preta|1
+Sueca|Greta Garbo, por nascimento|2
+Nervo|Dentista mata um no canal|1
+Febre|Testa quente e pano úmido|1
+Gripe|Chá, cama e lenço de papel|1
+Nariz|Cresce em quem mente, no caso do boneco|1
+Prata|Casal ganha bandeja aos 25 anos|1
+Metro|Quadrado, define o preço do imóvel|1
+Polar|Aurora que pinta o céu da Noruega|1
+Astro|Rei, no apelido do sol|1
+Tempo|A moça dá a previsão no jornal|1
+Laser|Depila e apaga tatuagem|1
+Delta|Asa com esse nome voa em São Conrado|2
+Prova|Costureira marca a segunda com alfinetes|2
+Funil|Chapéu do Homem de Lata|2
+Final|Capítulo que ninguém quer perder|1
+Chuva|Estraga o churrasco no quintal|1
+Porta|Bate com o vento|1
+Balde|Fica embaixo da goteira|1
+Bruxa|Maçã envenenada é com ela|1
+Garfo|Enrola o espaguete|1
+Gênio|Einstein, com a língua de fora|1
+Trono|Fica na sala do rei e no banheiro|1
+Cabra|Queijo forte e berro no pasto|1
+Palma|Batida no parabéns|1
+Aveia|Cavalo e atleta comem flocos dela|1
+Arroz|Joga-se nos recém-casados|1
+Limão|Tequila pede sal e um pedaço|1
+Polvo|Paul que adivinhava jogos da Copa|1
+Lombo|Assado com abacaxi no Natal|2
+Prato|Quebra no casamento grego|1
+Pires|Apara o que transborda do cafezinho|1
+Vapor|Sai da chaleira apitando|1
+Feira|Dias da semana levam no sobrenome|1
+Adeus|Lenço branco na plataforma|1
+Avaro|Tio Patinhas, com cada moeda|2
+Farol|Sinal de trânsito em São Paulo|1
+Nobre|Horário da novela das nove|1
+Pavio|Vela tem, dinamite também|1
+Pódio|Champanhe estoura em cima dele|1
+Saúde|Dito antes do primeiro gole|1
+Sorte|Biscoito chinês traz escrita|1
+Aceno|Miss faz devagar, de luva|2
+Águia|Careca que estampa o dólar|1
+Álamo|John Wayne morreu lá, no cinema|3
+Aluno|Senta no fundão e cola|1
+Amigo|Oculto, troca presente em dezembro|1
+Autor|Dá autógrafo na Bienal|1
+Banho|Gato foge dele|1
+Barão|De Mauá, dono de trilhos e bancos|2
+Borda|Piscina infinita parece não ter|1
+Breve|Até (?), despedida otimista|1
+Bruma|Leve, das paixões que vêm de dentro|3
+Bruto|Com desconto, vira líquido|2
+Calar|Engolir a resposta|2
+Calma|Conte até dez para achar|1
+Carma|Boleto de outra vida|2
+Cauda|Sereia tem no lugar das pernas|1
+Chave|Vive perdida dentro da bolsa|1
+Coral|Morre branqueado com o mar quente|2
+Crise|De riso, em pleno velório|1
+Curva|Placa sinuosa avisa na serra|1
+Dente|Cai aos sete e nasce de novo|1
+Dogma|Papa infalível é um|2
+Elite|Tropa do Capitão Nascimento|1
+Fábio|Júnior de "Alma Gêmea"|1
+Falar|Papagaio aprende|1
+Favor|Por (?), palavra mágica|1
+Feliz|Cachorro com o rabo a mil|1
+Fenda|Fresta na saia ou na rocha|2
+Ficar|Beijar sem compromisso|1
+Firme|(?) e forte, resposta a "como vai?"|1
+Fisco|Quer nota de tudo|2
+Folha|Jornal paulista sem o resto do nome|2
+Fosso|Elevador cai nele em filme de ação|2
+Fruta|Sobremesa de quem faz regime|1
+Furor|Beatles no aeroporto|2
+Galho|Macaco pula de um em outro|1
+Gosto|Azedo, doce ou de quero mais|1
+Greve|Metrô parado e piquete|1
+Herói|Capa, músculo e identidade secreta|1
+Honra|Samurai morria por ela|1
+Horta|Alface, cenoura e espantalho|1
+Humor|Acorda azedo na segunda|1
+Ideia|De jerico, acaba mal|1
+Igual|Dois tracinhos depois da conta|1
+Irmão|Divide o quarto e quebra o brinquedo|1
+Jaula|Domador entra nela com cadeira|1
+Jovem|(?) Guarda, com Roberto e Erasmo|1
+Lábio|Resseca no frio|1
+Latim|Padre rezava a missa nele|1
+Libra|Balança do horóscopo|1
+Lince|Gato selvagem de tufo na orelha|2
+Linha|Ocupada, no telefone fixo|1
+Livro|Tem lombada, capa e orelha|1
+Lousa|Giz e apagador trabalham nela|1
+Lugar|Marcado na fila com a bolsa|1
+Magia|Hogwarts ensina|1
+Miojo|Salvação do estudante que mora só|1
+Monge|Shaolin de cabeça raspada|1
+Morar|(?) junto, passo antes do altar|1
+Morro|Casinhas sobem até o topo dele|1
+Mundo|O (?) é um moinho, cantou Cartola|2
+Padre|Casa os outros e fica solteiro|1
+Pátio|Carro guinchado vai para lá|1
+Pausa|Duas barrinhas no botão|1
+Prosa|Dedinho de (?) com café passado|1
+Rampa|O presidente sobe a do Planalto|1
+Refém|Sai do banco com as mãos para cima|1
+Risco|No disco, faz a música pular|1
+Ritmo|Baterista segura|1
+Roupa|Mala cheia dela e nada para vestir|1
+Salto|Mortal, no solo da ginástica|1
+Santo|Antônio, de cabeça para baixo|1
+Sério|Passaporte exige este rosto|2
+Susto|"Bu!" dá um|1
+Tigre|Tony do cereal|1
+Traça|Naftalina a espanta|1
+Troco|Bala do caixa, na falta de moeda|1
+Turma|Do fundão, na excursão|1
+União|Estável, sem festa nem véu|1
+Velho|Chico, o rio|1
+Verão|Moda praia e horário que acabou|1
+Ânimo|Palestra motivacional promete|1
+Aonde|"(?) você pensa que vai?"|1
+Ardor|Azia ou entusiasmo|2
+Assim|"(?) não dá!"|1
+Baixa|Maré boa para catar marisco|1
+Balir|Chamar a mãe, no caso do cordeiro|2
+Baque|Virado, no maracatu|3
+Beira|Fica à (?) de um ataque de nervos|2
+Bolor|Mancha verde do pão esquecido|1
+Bonzo|Ração antiga de cachorro|3
+Cacho|Bobe ou babyliss faz|1
+Calha|Entope de folha seca|1
+Capuz|Carrasco usa, moletom tem|1
+Casar|Juntar as escovas de dente|1
+Cegar|Luz alta faz, na estrada|2
+Cerco|Polícia fecha em volta da casa|1
+Cetim|Lençol que escorrega|2
+Chalé|Lareira e fondue em Campos do Jordão|1
+Choco|Ovo que não vingou|3
+Ciúme|Olha o celular do outro|1
+Corar|Alvejar roupa ao sol|2
+Culto|Domingo na igreja evangélica|1
+Desde|(?) que o samba é samba|2
+Ditar|Professora faz, com pausa na vírgula|1
+Enjoo|Estrada de serra dá no banco de trás|1
+Espiã|Viúva Negra, na Marvel|1
+Facho|Baixe o seu, diz quem pede sossego|2
+Fácil|Tirar doce de criança|1
+Fator|Protetor solar tem 30 ou 50|1
+Ficha|Orelhão engolia|1
+Forja|Espada nasce ali|2
+Gêmeo|Castor ou Pólux|2
+Gente|Praia no feriado só tem isso|1
+Goela|Médico olha com palitinho|1
+Gorda|Conta bancária de rico|2
+Gosma|Baba do monstro do filme B|1
+Graça|"De (?), até injeção na testa"|1
+Guizo|Gato de madame leva na coleira|1
+Laico|Ensino sem padre nem catecismo|2
+Local|Anestesia que não faz dormir|1
+Loira|Cerveja gelada, no bar|1
+Lorde|Darth Vader entre os Sith|2
+Madre|Superiora que assusta a noviça|1
+Major|Tom, na canção de David Bowie|2
+Mercê|Vossa (?), avó de "você"|2
+Minar|Brotar água da rocha|2
+Míope|Aperta os olhos para ler a placa|1
+Morno|Banho de bebê|1
+Móvel|Montador leva a tarde com um|1
+Paina|Algodão da barriguda|3
+Piche|Gruda no pneu em dia quente|2
+Pingo|Vai em cima do I|1
+Pirar|(?) na batatinha: enlouquecer|2
+Poste|Cartomante cola anúncio nele|1
+Preso|Ficou no elevador|1
+Ranço|Antipatia, na gíria da internet|1
+Rente|Barba feita assim não espeta|2
+Reter|Guardar líquido e inchar|2
+Risca|Seguir a receita à (?)|1
+Rouca|Janis Joplin ou Cássia Eller, no canto|2
+Salvo|Arquivo que não se perdeu|1
+Seita|Líder, fazenda e profecia furada|2
+Sidra|Estoura na virada de quem economiza|1
+Silvo|Apito longo do guarda|2
+Solda|Faísca e máscara de vidro escuro|1
+Sueco|Ibrahimovic ou Björn Borg|2
+Tapar|(?) buraco, serviço da prefeitura|1
+Tecer|Aranha faz de graça|1
+Tonel|Cachaça envelhece nele|1
+Trair|Pular a cerca|1
+Trato|Feito com aperto de mão|1
+Virar|Panqueca pede, no ar|1
+Visco|Cola de pegar passarinho|3
+Visor|Câmera antiga pedia o olho nele|2
+Zunir|Bala faz ao passar perto|2
+Papai|(?) sabe tudo, na TV antiga|1
+Levar|(?) gato por lebre: ser enganado|1
+Tirar|(?) de letra: fazer com facilidade|1
+Tocar|Campainha é para isso|1
+Cheio|Metrô às seis da tarde|1
+Durar|Pilha de coelhinho faz isso|2
+Anual|Assinatura que sai mais barata|2
+Hobby|Selos, aeromodelo ou jardinagem|1
+Amplo|Loft é, quitinete não|2
+Fobia|Aranha, altura ou lugar fechado|1
+Nylon|Corda de violão clássico|2
+Ramal|Recepcionista transfere para ele|1
+Rímel|Escorre quando ela chora|1
+Refil|Sabonete líquido vem mais barato assim|1
+Obeso|Garfield, para o veterinário|2
+Reler|Voltar à primeira página|1
+Pares|As meias perdem os delas na máquina|1
+Santa|Semana de peixe e procissão|1
+Marra|Na (?): à força|1
+Cinto|Afrouxa depois da feijoada|1
+Mania|Bater três vezes na madeira é uma|1

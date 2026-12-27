@@ -15,9 +15,13 @@ const FIT: Record<Level, Record<Level, number | null>> = {
   3: { 1: 0, 2: 4, 3: 8 },
 };
 
-/** Quanto uma palavra perde de preferência ao sair, e em quantos dias recupera tudo. */
+/**
+ * Quanto uma palavra perde de preferência ao sair, e em quantos dias recupera tudo. Com 30 dias, quem joga uma vez por
+ * semana revia 12% das palavras em até cinco rodadas, quase sempre com a mesma dica; com 60, 1 ou 2%. Mais que isso
+ * tira palavras do tema.
+ */
 const TIRED = 40;
-const REST_DAYS = 30;
+const REST_DAYS = 60;
 /** Quantas palavras precisam ir à mesa depois dela para o cansaço cair à metade: umas quinze rodadas. */
 const HALF = 1500;
 
@@ -27,8 +31,17 @@ const ON_THEME = 6;
 /** Dias desde o último uso, ou nulo para o que nunca saiu. */
 type Row = Entry & { word_age: number | null; clue_age: number | null };
 const fatigue = (age: number | null) => (age === null ? 0 : TIRED * Math.max(0, 1 - age / REST_DAYS));
-/** Entre as dicas da mesma palavra, a descansada ganha de qualquer cansada, e das cansadas, a que saiu há mais tempo. */
-const stale = (age: number | null) => (age === null || age >= REST_DAYS ? 0 : 100 - age);
+/**
+ * Quanto perde a dica que a mesa já viu, mesmo depois do descanso. Sem isso, a inédita empatava com a vista, e na Mistura
+ * seis em cada dez palavras que voltavam traziam a mesma dica. Com o desempate, vai a 3,5: em 4, a inédita de outro tema
+ * já tirava da grade a do tema pedido.
+ */
+const SEEN = 3;
+/** Entre as dicas da mesma palavra, a descansada ganha de qualquer cansada, a inédita da já vista, e a mais antiga da mais recente. */
+const stale = (age: number | null) => {
+  if (age === null) return 0;
+  return age < REST_DAYS ? 100 - age : SEEN + REST_DAYS / (age + REST_DAYS);
+};
 
 @Injectable()
 export class WordsService implements OnModuleInit {

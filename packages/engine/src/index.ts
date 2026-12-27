@@ -2,6 +2,7 @@
  * Motor de cruzadas diretas no padrão brasileiro: um retângulo inteiro, em que toda
  * casa é letra ou dica. Não conhece servidor, tela nem banco de dados.
  */
+import { ranked } from './heap.ts';
 
 export interface Entry {
   /** Como se escreve, com acentos. */
@@ -188,6 +189,14 @@ interface Child {
 }
 
 /**
+ * Casas em que a dica não cabe. Na borda, ao lado de outra dica, ela quebra a alternância: na primeira coluna, uma
+ * grade em pé em cada cinco saía assim; na primeira linha, só com um banco minúsculo, mas o custo da dica não é
+ * garantia. Na última coluna, só serve à palavra que desce, e ela pede duas casas.
+ */
+const noClue = (r: number, c: number, v: number, hn: number, right: number, below: number): boolean =>
+  (c === 0 && r > 0 && v === 0) || (r === 0 && c > 0 && hn === 0) || (right === 0 && below < 2);
+
+/**
  * Busca em feixe, da esquerda para a direita e de cima para baixo. Em cada casa entra
  * uma letra ou uma dica, e só sobrevive a grade em que toda sequência aberta ainda pode
  * virar palavra. Garantias, por construção:
@@ -288,7 +297,7 @@ function* search(deal: Deal, w: number, h: number, size: number, rnd: () => numb
           if (below < (c > 1 ? 2 : 1)) break dica;
           f1 |= NEED;
         }
-        if (!right && below < 2) break dica;
+        if (noClue(r, c, v, hn, right, below)) break dica;
         push(HASH, 0, 0, right ? 0 : NEED, f1, f2, across, down, 2.4);
       }
 
@@ -323,7 +332,6 @@ function* search(deal: Deal, w: number, h: number, size: number, rnd: () => numb
       }
     }
     if (!pool.length) return null;
-    pool.sort((a, b) => b.rank - a.rank);
 
     // As melhores seguem, sem fronteiras repetidas e sem uma só família tomar o feixe.
     const seen = new Set<number>();
@@ -331,7 +339,7 @@ function* search(deal: Deal, w: number, h: number, size: number, rnd: () => numb
     const from = new Int32Array(size);
     const put = new Uint8Array(size);
     let n = 0;
-    for (const x of pool) {
+    for (const x of ranked(pool)) {
       if (n === size) break;
       if (seen.has(x.hash) || kids[x.parent] >= KIDS) continue;
       seen.add(x.hash);

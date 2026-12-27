@@ -2,7 +2,7 @@ Recursão|Para entendê-la, primeiro entenda-a|3
 Cache|Difícil não é guardar, é saber invalidar|3
 Ponteiro|Em C, sabe o endereço, não se há gente em casa|2
 Refatorar|Mudar tudo por dentro e nada por fora|3
-Legado|Herança que ninguém disputa e todos mantêm|2
+Legado|Código velho que paga o salário de todos|2
 Monolito|Kubrick o cultua, os microsserviços o fatiam|2
 Deploy|Evento que a prudência proíbe às sextas|3
 Rollback|Marcha a ré de quem publicou com fé demais|3
@@ -26,9 +26,9 @@ Idempotente|Diz-se da operação que, repetida, dá no mesmo|3
 Assíncrono|Promete agora, entrega depois|2
 Booleano|Tipo que não admite talvez|2
 Heap|Monte onde a memória dinâmica se acumula|3
-Pilha|O último a chegar é o primeiro a sair|2
+Pilha|De pratos, de tarefas ou de controle remoto|1
 Grafo|O que Euler enxergou nas pontes de Königsberg|3
-Hash|Digestão sem volta de um dado|2
+Hash|Digestão sem volta de um dado|3
 Índice|Acelera a leitura e cobra na escrita|2
 Middleware|Intermediário que vê toda requisição passar|3
 Linter|Implica com ponto e vírgula por profissão|3
@@ -38,18 +38,20 @@ Turing|Imaginou uma fita infinita e um teste famoso|2
 Lovelace|Filha de Byron que trocou versos por algoritmo|3
 Hopper|Contra-almirante da mariposa no relé|3
 Dijkstra|Achou o caminho mínimo e condenou o GOTO|3
-Torvalds|Batizou um sistema com o próprio nome|3
+Torvalds|Finlandês do "é só um hobby, nada grande"|3
 Backend|Parte do sistema que só é lembrada quando cai|3
 Sintaxe|Com erro nela, o programa nem começa a rodar|1
 Semáforo|Sinal de trânsito de Dijkstra entre processos|2
-Fila|O Kafka organiza, o brasileiro fura|1
+Fila|O Kafka organiza, o brasileiro enfrenta|1
 Kafka|Autor de pesadelos que virou mensageria|2
-Gambiarra|Solução provisória com vocação para eterna|1
+Gambiarra|Fita isolante em forma de código|1
 Overflow|Transbordamento que batizou site de respostas|3
 Java|Ilha que serve café compilado|2
+Java|Sua xícara pedia atualização toda semana|2
 Ruby|Gema japonesa que corre sobre trilhos|3
+Ruby|Matz a fez para deixar o programador feliz|3
 Rust|Ferrugem que zela pela memória|3
-Perl|Pérola sem "a", famosa pela ilegibilidade|3
+Perl|Tem mais cifrão que letreiro de banco|3
 Lua|Satélite de programação nascido na PUC-Rio|2
 Scala|Teatro de Milão que roda na JVM|3
 Kotlin|Ilha russa que conquistou o Android|3
@@ -59,10 +61,10 @@ Elixir|Poção de José Valim para sistemas que não caem|2
 Erlang|Linguagem de telefonista, criada na Ericsson|3
 Haskell|Primeiro nome do senhor Curry, o puro|3
 Lisp|Ceceio, em inglês, cheio de parênteses|3
-Scheme|Dialeto minimalista de Lisp|3
+Scheme|Dialeto com que o MIT ensinava calouros|3
 Racket|Dialeto de Lisp que soa a raquete|3
 Clojure|Lisp que se mudou para a JVM|3
-Prolog|Linguagem que responde "yes" ou "no" a fatos|3
+Prolog|Declara-se o parentesco e ela descobre o avô|3
 Cobol|Idosa que ainda paga o seu salário no banco|2
 Fortran|Tradutora de fórmulas da IBM dos anos 50|3
 Pascal|Filósofo da aposta que ensinou a programar|2
@@ -74,7 +76,7 @@ Julia|Linguagem com nome de moça, amada na ciência|3
 Matlab|Laboratório de matrizes pago por licença|3
 Groovy|Gíria dos anos 60 que escreve o Gradle|3
 Elm|Olmo funcional do frontend|3
-Zig|Faz par com zague e quer aposentar o C|3
+Zig|Faz par com zag e quer aposentar o C|3
 Nim|Jogo de palitos que virou linguagem|3
 Ocaml|Camelo funcional de sotaque francês|3
 Awk|Trio de sobrenomes que fatia colunas no Unix|3
@@ -95,23 +97,23 @@ Javascript|Feita em dez dias em 1995, sem data para sair|3
 Wasm|Leva C e Rust ao navegador (sigla)|3
 Sass|Variáveis no CSS antes de ser moda|3
 Less|Menos, mas é mais que o more|3
-HTML|Esqueleto da página, e não é linguagem, juram|2
-JSON|Fala por chaves e não aceita vírgula sobrando|3
+HTML|Programa? Não, só marca a página (sigla)|2
+JSON|Odeia vírgula sobrando no fim (sigla)|3
 YAML|Um espaço a mais derruba o cluster (sigla)|3
 TOML|Formato do Tom que o Cargo adotou (sigla)|3
-CSV|Separado por vírgulas, até alguém usar uma|3
-SVG|Imagem que cresce sem serrilhar (sigla)|3
+CSV|Vive de vírgulas, até o texto ter uma (sigla)|3
+SVG|Desenho que o editor de texto abre (sigla)|3
 Markdown|Transforma asterisco em negrito|3
 Latex|Diagrama a tese com cara de borracha|3
 APL|Linguagem que pedia teclado próprio (sigla)|3
 ABAP|Língua materna do SAP (sigla)|3
 Tcl|Ferramenta de script que se lê "tickle"|3
 Dialeto|Variante local de Lisp ou de SQL|2
-Vetor|Fila de casas numeradas a partir do zero|2
+Vetor|Seta da física, fila de casas na memória|2
 Array|Coleção em que o primeiro é o zero|3
 Lista|Cada nó só sabe quem é o próximo|2
 Nó|Servidor que o cluster perde sem chorar|2
-Aresta|Liga dois vértices no grafo|2
+Aresta|Estrada, se o vértice é a cidade|2
 Vértice|Ponto de encontro das arestas|1
 Árvore|Na computação, cresce de cabeça para baixo|2
 Raiz|Usuário que tudo pode, ou topo da árvore|2
@@ -126,7 +128,7 @@ Trie|Árvore do autocompletar|3
 Rope|Corda, em inglês, que guarda textos enormes|3
 Bloom|Filtro que diz "talvez" ou "com certeza não"|3
 Struct|Classe do C, sem os métodos|3
-Enum|Tipo que lista todas as opções de antemão|3
+Enum|Os dias da semana cabem bem nele|3
 Union|Em C divide a memória, em SQL soma consultas|3
 Record|Registro imutável do Java moderno|3
 Chave|Abre bloco, porta e tabela|1
@@ -141,7 +143,7 @@ Any|Tipo que desiste da tipagem|3
 Int|Número sem vírgula, encurtado|3
 Float|Boia que soma 0,1 com 0,2 e erra|3
 Double|Boia com o dobro da precisão|3
-Char|Um caractere e nada mais|3
+Char|Só cabe uma letra nele|3
 String|Fio de caracteres|3
 Long|Inteiro comprido|3
 Byte|Oito bits que andam juntos|2
@@ -186,6 +188,7 @@ Dividir|Primeiro passo antes de conquistar|1
 Iterar|Repetir com método|2
 Laço|Nó que prende o programa em voltas|2
 Loop|Volta que, infinita, congela a tela|2
+Loop|Infinite (?), antigo endereço da Apple|3
 For|Repete enquanto souber contar|3
 While|Enquanto, na repetição|2
 Do|Executa primeiro, pergunta depois|3
@@ -216,12 +219,12 @@ Self|Como o objeto Python chama a si mesmo|3
 This|Em JavaScript, ninguém sabe bem a quem aponta|3
 Super|Chama o método dos pais|2
 Static|Pertence à classe, não ao objeto|3
-Final|Em Java, não aceita herdeiros|2
+Final|Em Java, não aceita herdeiros|3
 Const|Promete não mudar, mas o objeto dentro muda|3
 Let|Substituiu o var com escopo de bloco|3
 Var|Declaração que vazava do bloco|3
 Def|Inicia função em Python e Ruby|3
-Del|Apaga no Python e no teclado|2
+Del|Com Shift, não passa pela lixeira|2
 New|Chama o construtor ao trabalho|2
 Eval|Executa texto, e é um perigo|3
 Rede|Pega peixe e pacote|1
@@ -234,7 +237,7 @@ Datagrama|Carta que o UDP manda sem recibo|3
 TCP|Protocolo que exige aperto de mão (sigla)|3
 UDP|Manda e não quer saber se chegou (sigla)|3
 HTTP|Protocolo dos verbos GET e POST (sigla)|2
-HTTPS|O cadeado na barra de endereço (sigla)|2
+HTTPS|Ganhou um S para o vizinho não ler (sigla)|2
 FTP|Porta 21, de mover arquivos (sigla)|3
 SFTP|Move arquivos pelo túnel do SSH (sigla)|3
 SMTP|Carteiro do email (sigla)|3
@@ -248,10 +251,11 @@ WAN|Rede que atravessa cidades (sigla)|3
 MAC|Endereço gravado na placa de rede (sigla)|3
 ARP|Pergunta à rede de quem é aquele IP (sigla)|3
 BGP|Quando erra, some meia internet (sigla)|3
-OSI|Modelo de sete camadas que a prova cobra|3
+OSI|Modelo de camadas que a prova cobra (sigla)|3
 TTL|Prazo de validade do cache (sigla)|3
 RTT|Tempo de ida e volta do pacote (sigla)|3
 VPN|Túnel para o escritório (sigla)|2
+VPN|Cai sempre no meio do home office (sigla)|2
 VLAN|Rede separada no mesmo switch (sigla)|3
 Proxy|Procurador que navega no seu lugar|3
 Gateway|Portão de saída da rede|3
@@ -270,8 +274,9 @@ Unicast|Conversa de um para um|3
 Sub-rede|Fatia que a máscara define|3
 Máscara|Define a sub-rede e esconde a senha|2
 Rota|Caminho do pacote ou da API|1
-Salto|Cada parada que o traceroute revela|2
-Eco|Resposta que o ping espera|1
+Salto|Cada parada que o traceroute revela|3
+Eco|Resposta que o ping espera|3
+Eco|Estraga a chamada de dois na mesma sala|1
 Cabo|O (?) de rede é azul e tem mau contato|1
 Fibra|Luz que leva internet|1
 Coaxial|Cabo que a rede dividia com a TV|2
@@ -287,7 +292,7 @@ Jitter|Tremor no intervalo entre pacotes|3
 Perda|De pacotes, picota a chamada|2
 Hub|Repete tudo para todos, sem critério|2
 Topologia|Estrela, anel ou barramento|3
-Anel|Topologia em que o token circulava|2
+Anel|Topologia em que o token circulava|3
 Malha|Rede em que todos falam com todos|2
 Estrela|Topologia em que tudo passa pelo centro|2
 Arpanet|Vovó militar da internet|2
@@ -304,8 +309,8 @@ Cerf|Vint, um dos pais do TCP/IP|3
 Kahn|Bob, o outro pai do TCP/IP|3
 REST|Descanso de Roy Fielding para APIs|3
 SOAP|Sabão envolto em XML|3
-gRPC|Chamada remota do Google, em binário|3
-Graphql|Cliente pede só os campos que quer|3
+gRPC|Chamada remota do Google, em binário (sigla)|3
+GraphQL|Cliente pede só os campos que quer|3
 RPC|Chama a função que mora longe (sigla)|3
 Endpoint|Ponto final de uma API|3
 Payload|Carga útil da requisição, ou do foguete|3
@@ -318,14 +323,14 @@ Patch|Remendo, em verbo HTTP|3
 Delete|Verbo sem WHERE que custou empregos|2
 Head|Verbo que só quer o cabeçalho|3
 Options|Verbo com que o CORS pede licença|3
-CORS|Bloqueia o fetch e irrita o frontend (sigla)|3
+CORS|Leva a culpa pelo fetch bloqueado (sigla)|3
 Teapot|O 418 avisa que é um bule, em inglês|3
 Bule|Recusa-se a passar café no código 418|3
-Banco|Guarda dados, dinheiro ou jogadores|1
-Tabela|Linhas e colunas com dono|1
+Banco|Fora do ar, nem o Pix nem o sistema andam|1
+Tabela|Excel sem as cores, dentro do banco|2
 Coluna|Dói nas costas e indexa na tabela|1
 Linha|Registro da tabela, ou código contado|2
-Campo|Lugar de um dado, ou de futebol|1
+Campo|Obrigatório, com asterisco vermelho|1
 Registro|Linha de tabela, ou papel de cartório|1
 Esquema|Planta do banco de dados|2
 Visão|Consulta salva que se finge de tabela|2
@@ -373,13 +378,13 @@ Hadoop|Elefante amarelo de pelúcia dos dados|3
 Spark|Faísca que processa dados na memória|3
 Hive|Colmeia que fala SQL sobre o Hadoop|3
 NoSQL|Banco que dispensa a língua das tabelas|3
-Relacional|Modelo de Edgar Codd|3
-Codd|Pai do modelo relacional|3
+Relacional|Banco em que as tabelas se conhecem pela chave|3
+Codd|Trocou ponteiros por tabelas, na IBM|3
 Normalizar|Tirar a redundância, forma por forma|3
 Redundância|Defeito na tabela, virtude no servidor|2
 Chave primária|Identidade que não se repete na tabela|2
-Estrangeira|Chave que aponta para outra tabela|2
-Migração|Leva o banco, ou as aves, a outro lugar|1
+Estrangeira|Assim é a chave que mora na tabela dos outros|3
+Migração|Muda a tabela sem perder o cadastro, em tese|2
 Seed|Semente que popula o banco de teste|3
 Semente|Ela torna previsível o aleatório|2
 Dump|Despejo do banco inteiro num arquivo|3
@@ -392,12 +397,12 @@ Partição|Fatia do disco, ou da tabela|2
 Consulta|Médica ou em SQL, pode demorar|1
 Query|Pergunta que o banco leva a sério|3
 Dado|O (?) pessoal tem lei, o de jogo, seis faces|1
-Metadado|Informação sobre a informação|2
+Metadado|Diz onde e quando a foto foi tirada|2
 Lago|Onde se jogam dados crus à espera de uso|3
 ETL|Extrai, transforma e carrega (sigla)|3
 OLAP|Cubo de quem analisa (sigla)|3
 Cubo|Forma dos dados na análise multidimensional|2
-UUID|Identidade de 128 bits (sigla)|3
+UUID|Identidade universal de 128 bits (sigla)|3
 Serial|Número que o banco incrementa sozinho|3
 Vacuum|Aspirador do Postgres|3
 Explain|Pede ao banco o plano da consulta|3
@@ -410,6 +415,7 @@ Linux|Sistema do pinguim|1
 Tux|Mascote de smoking do Linux|3
 Pinguim|Ave de fraque que Linus escolheu|1
 Unix|Avô de quase todo servidor|3
+Unix|Nasceu nos Laboratórios Bell, quase por hobby|3
 Minix|Sistema didático de Tanenbaum|3
 Debian|Distribuição que eterniza um casal|3
 Ubuntu|Filosofia africana que virou distribuição|2
@@ -420,7 +426,7 @@ Alpine|Distribuição leve que cabe no contêiner|3
 Mint|Linux de menta|3
 Suse|Distribuição alemã do camaleão|3
 Kali|Deusa hindu dos testes de invasão|2
-Slackware|Uma das distribuições mais velhas em atividade|3
+Slackware|Linux de quem gostava de sofrer em 1993|3
 Distro|Sabor de Linux, para os íntimos|3
 Android|Robô verde que pede atualização|1
 Janela|A Microsoft fez fortuna com ela|1
@@ -432,19 +438,21 @@ Cron|Relógio de asteriscos do Unix|3
 Daemon|Demônio que trabalha em segundo plano|3
 Demônio|Serviço de Unix que ninguém exorciza|2
 Zumbi|Processo morto que ainda ocupa a tabela|2
+Zumbi|Só some da tabela quando o pai o reconhece|3
 Órfão|Processo adotado pelo init|2
 Init|Primeiro processo, de PID 1|3
 Processo|Programa em execução, ou papelada na Justiça|1
 Kill|Comando que mata, com ou sem o 9|3
 Sudo|Palavra mágica do sanduíche no xkcd|3
 Root|Raiz que tudo pode no Unix|3
+Root|Login que o servidor não devia aceitar de fora|3
 Grep|Acha a agulha no log|3
 Cat|Gato que despeja o arquivo na tela|2
 Tail|Cauda que acompanha o log ao vivo|3
 Echo|Repete o que você disser, no terminal|2
 Chmod|Quem tem pressa dá a ele um 777|3
-Chown|Muda o dono do arquivo|3
-Mkdir|Cria pasta no terminal|3
+Chown|Transfere a escritura do arquivo|3
+Mkdir|Traz a pasta ao mundo, no terminal|3
 Pwd|Diz em que diretório você está|3
 Man|Manual que o Unix abre sem gentileza|3
 Top|Lista os processos mais gulosos|3
@@ -453,7 +461,7 @@ Gzip|Aperta o arquivo do Unix|3
 Touch|Um toque cria o arquivo vazio|3
 Find|Procura arquivos por todo canto|3
 Xargs|Transforma entrada em argumentos|3
-Pipe|Cano que liga um comando a outro|2
+Pipe|Cachimbo em inglês, emenda no shell|2
 Cano|Leva água, ou a saída de um comando a outro|1
 Stdin|Por onde o programa escuta|3
 Stdout|Por onde o programa fala|3
@@ -465,31 +473,32 @@ Emacs|Rival do Vim que faz até café|3
 Vscode|Editor da Microsoft que tomou o mercado|3
 Editor|Vim ou Emacs, conforme a religião|2
 Plugin|Acessório que deixa o editor lento|2
-Tab|Rival do espaço na guerra da indentação|2
-Espaço|Quatro deles valem um tab, dizem|1
+Tab|Completa o comando de quem tem preguiça|2
+Espaço|Quatro deles valem um tab, dizem|2
 Enter|Tecla de quem tem certeza|1
 Escape|Tecla de quem fugiu do modo de inserção|2
 Tecla|Leva a culpa pelo erro de digitação|1
 Teclado|O (?) mecânico acorda a casa inteira|1
-Mouse|Rato que Engelbart apresentou em 1968|1
+Mouse|O primeiro era de madeira|2
+Mouse|Tinha uma bolinha que juntava sujeira|1
 Rato|O que os portugueses arrastam na mesa|1
 Driver|Motorista da impressora|2
 Arquivo|No Unix, tudo é um|2
 Pasta|Guarda arquivos, ou vai ao forno|1
 Diretório|Pasta com nome de repartição|2
-Caminho|Absoluto começa pela barra|2
+Caminho|Absoluto começa pela barra|3
 Path|Variável em que o comando nunca está|3
 Barra|Invertida no Windows|1
 Disco|Rígido, girava com seus dados|1
-Montar|Tornar o disco visível no Linux|2
+Montar|Fazer com a barraca e com o pendrive no Linux|2
 Inode|Ficha do arquivo no Unix, sem o nome|3
-Symlink|Atalho de Unix que aponta para o vazio|3
+Symlink|Atalho que sobrevive à morte do arquivo|3
 Atalho|Poupa o mouse ou engana na estrada|1
 Swap|Disco que se finge de memória|3
 Página|Unidade da memória virtual e da web|2
 Paginar|Trazer os resultados aos poucos|2
 Memória|Vaza no C, falha no dono|1
-Vazamento|Memória que ninguém devolveu|1
+Vazamento|Memória que ninguém devolveu|3
 Stack|Pilha de panquecas ou de tecnologias|2
 Buffer|Sala de espera dos bytes|3
 Segfault|Pisou na memória do vizinho|3
@@ -497,16 +506,17 @@ Pânico|Reação do kernel ao erro sem volta|2
 Boot|Bota que inicia o computador|2
 Grub|Pergunta qual sistema você quer hoje|3
 BIOS|Acorda antes do sistema (sigla)|3
+BIOS|Tela feia que se abre com F2 ou Del (sigla)|3
 Reiniciar|Primeira sugestão do suporte|1
 Escalonador|Decide de quem é a vez na CPU|3
 Quantum|Fatia de tempo que o processo recebe|3
-Preempção|Tirar a CPU de quem ainda a usava|3
-Inanição|Processo que nunca recebe a CPU|3
+Preempção|Tomada da CPU de quem ainda a usava|3
+Inanição|Mal do processo que nunca recebe a CPU|3
 Filósofo|Jantava com garfos contados, em concorrência|2
 Garfo|Falta na mesa dos filósofos de Dijkstra|2
 Corrida|Condição em que o resultado depende da pressa|2
 Monitor|Mostra tudo, ou sincroniza threads|2
-Barreira|Ponto em que as threads se esperam|2
+Barreira|Nela, a thread rápida espera a lenta|3
 Paralelo|Duas coisas ao mesmo tempo, de verdade|2
 Concorrente|Disputa a CPU ou o seu cliente|2
 Posix|Norma que mantém os Unix parecidos|3
@@ -523,8 +533,10 @@ Malware|Família de vírus, vermes e espiões|2
 Ransomware|Sequestra arquivos e aceita bitcoin|2
 Trojan|Presente de grego em inglês|2
 Troia|Caiu por um cavalo, e o PC também cai|1
+Troia|Batizou o programa que entra disfarçado|1
 Worm|Verme que se espalha sozinho pela rede|2
 Vírus|Precisa de hospedeiro, no corpo ou no PC|1
+Vírus|Chegava no anexo "eu te amo"|1
 Morris|Soltou um verme na internet de 1988|3
 Botnet|Exército de computadores zumbis|3
 Rootkit|Invasor que se esconde no sistema|3
@@ -534,6 +546,7 @@ Keylogger|Anota tudo o que você digita|3
 Exploit|Transforma a falha em entrada|3
 Zero-day|Falha explorada antes de haver correção|3
 DDoS|Multidão que derruba o site (sigla)|3
+DDoS|Milhões de pedidos e nenhum cliente (sigla)|3
 XSS|Script que entrou pelo comentário (sigla)|3
 CSRF|Falsifica pedidos em seu nome (sigla)|3
 SSRF|Faz o servidor pedir o que não devia (sigla)|3
@@ -556,15 +569,15 @@ Rivest|O R do RSA|3
 Shamir|Israelense no meio do RSA|3
 Adleman|Fecha o RSA e já calculou com DNA|3
 AES|Cifra belga que virou padrão americano (sigla)|3
-SHA|Família de hashes da NSA (sigla)|3
+SHA|Família de hashes que a NSA começou (sigla)|3
 Assinatura|Prova a autoria, ou renova todo mês|1
 Certificado|Vence no domingo e derruba o site|2
 TLS|Sucessor do SSL (sigla)|3
 JWT|Token de três partes separadas por ponto|3
-OAuth|Entrar com a conta de outro site|3
+OAuth|Deixa o aplicativo entrar sem ver sua senha|3
 SSO|Um login para todos os sistemas (sigla)|3
 Biometria|Senha que não se troca, só se tem uma|2
-Captcha|Exige que você ache os semáforos|2
+Captcha|Letras tortas que nem gente lia|2
 Robô|O que você jura não ser antes do login|1
 Cofre|Lugar certo para segredos de produção|1
 Segredo|Acaba commitado no repositório|2
@@ -583,12 +596,13 @@ LGPD|Lei que protege seus dados (sigla)|1
 Merge|Une duas linhas do tempo, com ou sem briga|3
 Conflito|Dois mexeram na mesma linha|2
 Push|Empurra os commits para o servidor|3
+Push|Com --force, rende inimigos no time|3
 Pull|Puxa as novidades do servidor|3
 Fetch|Busca, mas não mistura|3
 Clone|Cópia do repositório inteiro, com história|2
 Stash|Gaveta do trabalho pela metade|3
 Tag|Etiqueta da versão ou do HTML|2
-Diff|Mostra o que mudou, em verde e vermelho|3
+Diff|Sinal de mais, sinal de menos, linha a linha|3
 Blame|Culpa que o git atribui linha por linha|3
 Bisect|Acha o commit culpado por busca binária|3
 Squash|Esmaga dez commits em um|3
@@ -606,7 +620,7 @@ Remoto|Repositório ou emprego sem escritório|1
 Repositório|Onde o código mora com seu passado|2
 Github|Casa do gato-polvo|3
 Octocat|Gato com tentáculos do GitHub|3
-Gitlab|Raposa que hospeda repositórios|3
+Gitlab|Cão-guaxinim que hospeda repositórios|3
 Subversion|Versionava com um servidor só|3
 Mercurial|Rival do git, de humor instável|3
 Versão|A (?) 2.0 promete tudo|1
@@ -631,17 +645,19 @@ Netscape|Perdeu a guerra dos navegadores|3
 Mozilla|Fundação da raposa de fogo|2
 Edge|Beirada em que o Explorer renasceu|2
 Aba|Quarenta abertas, e nenhuma lida|1
+Aba|Justo a que toca música ninguém acha|1
 Favicon|Desenhinho que mora na aba|3
 Cookie|Biscoito que lembra quem você é|1
 Biscoito|O que o site pede para aceitar|2
 Sessão|Expira no cinema e no servidor|2
 Link|Sublinhado azul que leva embora|1
+Link|Passe o mouse antes de clicar nele|1
 Href|Atributo que diz para onde vai o link|3
 Div|Caixa genérica que o HTML empilha|3
 Span|Trecho que envolve, em linha, sem peso|3
 Form|Tag que recolhe o que você digitou|3
 Input|Campo onde o usuário digita bobagem|2
-Label|Rótulo que descreve o campo|2
+Label|Clicou nele, marcou a caixinha|3
 Botão|Todos pedem que seja maior e mais azul|1
 Table|Mesa em que se montavam páginas nos anos 90|3
 Marquee|Tag que fazia o texto passear|3
@@ -660,11 +676,12 @@ Rem|Unidade de CSS que perdeu sua religião|3
 Pixel|Um a menos e o designer percebe|1
 Hover|O que acontece quando o mouse pousa|3
 Seletor|Escolhe a vítima do CSS|2
-Cascata|Queda d'água do CSS|2
+Cascata|Queda-d'água do CSS|2
 Sprite|Refrigerante que anima personagens|2
 Fonte|Letra, água ou código aberto|1
+Fonte|Comic Sans, para tristeza do designer|1
 React|Átomo azul nascido no Facebook|3
-Vue|Evan You o criou, e soa como "vista"|3
+Vue|Evan You o criou, e soa como "view"|3
 Angular|Framework do Google cheio de quinas|3
 Svelte|Framework esbelto que some no build|3
 Next|O próximo passo do React|3
@@ -674,6 +691,7 @@ Node|JavaScript que saiu do navegador|3
 Deno|Dinossauro com as letras do Node trocadas|3
 Bun|Pãozinho que roda JavaScript|3
 Npm|Baixa meia internet para um "olá mundo"|3
+Npm|Avisa de 47 vulnerabilidades e segue em frente|3
 Yarn|Novelo de lã que instala pacotes|3
 Vite|"Rápido" em francês, para o frontend|3
 Webpack|Empacotador de configuração infame|3
@@ -689,7 +707,7 @@ Props|O que o componente recebe do pai|3
 Estado|Federal na Constituição, global no Redux|2
 Componente|Peça que se jura reutilizável|2
 Renderizar|Fazer aparecer na tela|2
-Hidratar|Dar vida ao HTML que veio do servidor|2
+Hidratar|Dar vida ao HTML que veio do servidor|3
 Django|Violonista cigano que virou framework Python|3
 Flask|Frasco leve de Python|3
 Rails|Trilhos por onde corre o Ruby|3
@@ -706,7 +724,9 @@ Apache|Povo indígena que serve páginas|2
 Drupal|Rival belga do WordPress|3
 Wordpress|Sustenta uma boa fatia dos sites|2
 Tema|O (?) escuro é o preferido de quem programa|2
-Emoji|Carinha que quebra o banco sem utf8mb4|1
+Tema|Muda a cara do blog sem mudar o texto|1
+Emoji|Carinha que quebra o banco sem utf8mb4|3
+Emoji|Polegar para cima, coração ou foguete|1
 Unicode|Tabela em que cabem todas as escritas|3
 Ascii|Tabela de 128 caracteres que ignora o til|3
 UTF|Codificação que se completa com 8 (sigla)|3
@@ -715,20 +735,20 @@ Til|Leva à pasta pessoal no Unix|2
 Arroba|Peso de boi que foi parar no email|1
 Cerquilha|Comenta em Python e vira hashtag|2
 Lorem|Começa o latim falso das páginas|2
-Ipsum|Vem depois de lorem|1
+Ipsum|Segunda palavra do texto que não diz nada|2
 Spinner|Gira enquanto o servidor pensa|3
 Carregar|Encher o caminhão ou esperar a página|1
 Acessar|Entrar no sistema com crachá digital|1
-Baixar|Trazer da nuvem para a máquina|1
+Baixar|Trazer o filme antes da viagem de avião|1
 Subir|Pôr no ar, ou pegar o elevador|1
-Nuvem|Computador dos outros|1
+Nuvem|Chove fatura no fim do mês|2
 Cloud|Céu alugado por hora, em inglês|2
 AWS|Nuvem da livraria (sigla)|3
 Azure|Nuvem azul de Redmond|3
 Bucket|Balde esquecido aberto na internet|3
-Balde|O S3 os oferece sem alça|2
+Balde|Vem sem alça no S3|2
 Região|Onde a nuvem estaciona seus dados|2
-Zona|De disponibilidade, na nuvem|2
+Zona|Se uma cai, a nuvem muda para outra|3
 Elástico|Cresce com a demanda e segura o cabelo|1
 Escalar|Subir a montanha ou o número de réplicas|2
 Provisionar|Encomendar servidor antes de precisar|2
@@ -745,9 +765,9 @@ Helm|Leme dos pacotes do Kubernetes|3
 Leme|Está no logotipo do Kubernetes|3
 Pod|Vagem onde moram os contêineres|3
 Contêiner|No porto ou no Docker, isola a carga|2
-Imagem|Molde do contêiner|2
+Imagem|Vale mil palavras e alguns megabytes|1
 Baleia|Carrega contêineres no logotipo|2
-Volume|Guarda dados fora do contêiner, ou do som|2
+Volume|Guarda os dados fora do contêiner|3
 Cluster|Cacho de servidores|2
 Orquestrar|Reger contêineres sem batuta|2
 Swarm|Enxame do Docker que perdeu a disputa|3
@@ -756,7 +776,7 @@ Hypervisor|Síndico das máquinas virtuais|3
 Virtual|Máquina que não existe, mas consome|1
 Serverless|A máquina existe, só que você não a vê|3
 Servidor|Atende a todos e não ganha gorjeta|1
-Balanceador|Reparte a carga entre servidores|2
+Balanceador|Guarda de trânsito dos servidores|2
 CDN|Entrega a imagem de perto (sigla)|3
 Jenkins|Mordomo da integração contínua|3
 Travis|Já foi o CI favorito do código aberto|3
@@ -768,7 +788,7 @@ Grafana|Enche de painéis a sua madrugada|3
 Prometheus|Roubou o fogo e coleta métricas|3
 Kibana|Olhos do Elasticsearch|3
 Alerta|Chega às três da manhã|1
-Alarme|Tocou tanto que ninguém mais ouve|1
+Alarme|Cinco no celular, de cinco em cinco minutos|1
 Plantão|Fim de semana ao lado do celular|1
 Uptime|Tempo de pé do servidor, em inglês|3
 Queda|Toda a internet nota, menos o painel de status|2
@@ -779,8 +799,8 @@ Horizontal|Escala que põe mais máquinas lado a lado|2
 Hardware|A parte que se chuta|1
 Software|A parte que se xinga|1
 Firmware|Programa que mora no aparelho|2
-CPU|Cérebro da máquina (sigla)|1
-GPU|Nasceu para jogos e foi parar na IA (sigla)|2
+CPU|Caixa embaixo da mesa, para o seu tio (sigla)|1
+GPU|Desenha o dragão e esquenta o quarto (sigla)|2
 ROM|Memória só de leitura (sigla)|2
 SSD|Disco que não gira (sigla)|2
 NVMe|Disco rápido encaixado na placa (sigla)|3
@@ -789,11 +809,11 @@ Placa|Mãe, de vídeo ou de carro|1
 Chip|Batatinha de silício|1
 Silício|Elemento que dá nome ao vale|1
 Vale|O (?) do Silício fica na Califórnia|1
-Transistor|Aposentou a válvula em 1947|2
+Transistor|Cabe aos bilhões num chip|2
 Válvula|Queimava dentro do ENIAC|2
-Relé|Peça onde Hopper achou a mariposa|3
+Relé|Prendeu a mariposa do primeiro bug|3
 Mariposa|Inseto colado no diário do Mark II|3
-Núcleo|Uma CPU moderna tem vários|1
+Núcleo|Oito num chip, e só um trabalhando|2
 Relógio|Dá o ritmo do processador em gigahertz|1
 Clock|Bate bilhões de vezes por segundo|2
 Hertz|Físico cujo nome mede o ritmo da CPU|2
@@ -801,24 +821,24 @@ Registrador|Memória mais próxima do processador|3
 Opcode|Número que manda o processador agir|3
 Barramento|Via por onde os dados andam na placa|2
 Cooler|Ventilador que denuncia o Chrome aberto|1
-Dissipador|Aletas que esfriam o processador|2
+Dissipador|Radiador em cima do processador|2
 Pasta térmica|Passa-se entre a CPU e o cooler|2
-Bateria|Vicia no celular e batuca na banda|1
+Bateria|Aquela porcentagem vermelha no canto da tela|1
 Gabinete|Caixa do PC, ou sala do ministro|1
 Tela|Azul, no Windows, é má notícia|1
-Impressora|Fareja o medo e o prazo|1
+Impressora|Sem tinta amarela, recusa o preto e branco|1
 Scanner|Copiadora que devolve arquivo|1
 Joystick|Alavanca da alegria, ao pé da letra|1
 Disquete|Virou ícone de salvar|1
 Fita|Turing a imaginou infinita|2
 Cartão|Era perfurado para programar|2
 Jumper|Peça minúscula que se perde no tapete|3
-Pino|Entorta no processador e segura no boliche|1
-Slot|Fenda para a placa|2
+Pino|Entorta no processador e cai no boliche|1
+Slot|Vazio, convida a comprar mais memória|2
 HDMI|Cabo da TV e do projetor (sigla)|1
 VGA|Cabo azul de quinze pinos (sigla)|2
-SATA|Cabo do disco (sigla)|3
-PCI|Slot antigo da placa-mãe (sigla)|3
+SATA|Aposentou o cabo chato dos discos (sigla)|3
+PCI|Slot da placa-mãe que ganhou o Express (sigla)|3
 RISC|Poucas instruções, muito juízo (sigla)|3
 CISC|Processador de instruções complexas (sigla)|3
 ARM|Braço que move quase todo celular|3
@@ -829,6 +849,7 @@ Pentium|Trocou o número 586 por um nome|2
 Overclock|Pressa forçada ao processador|3
 Endian|Grande ou pequeno, como o ovo de Gulliver|3
 Moore|Previu que os transistores dobrariam|3
+Moore|Sua lei anda perdendo o fôlego|3
 Arduino|Placa azul de quem gosta de piscar LED|3
 LED|Piscá-lo é o "olá mundo" da eletrônica|2
 Sensor|Olho ou ouvido da automação|1
@@ -853,9 +874,10 @@ Liskov|Barbara que assina o L de SOLID|3
 Hamilton|Margaret, ao lado da pilha de código da Apollo|3
 Fowler|Martin que popularizou a refatoração|3
 Beck|Kent da programação extrema|3
-Brooks|Provou que mais gente atrasa o projeto|3
+Brooks|Escreveu que não há bala de prata|3
 Conway|Seu jogo da vida não tem jogador|3
 Gates|Fez as janelas de Redmond|1
+Gates|Bill da tela azul|1
 Jobs|Vendia maçãs de gola alta|1
 Wozniak|O engenheiro por trás da primeira Apple|3
 Zuse|Alemão que montou o Z3 em 1941|3
@@ -865,13 +887,15 @@ Amiga|Computador da Commodore, e quem ajuda|2
 Atari|Fez Pong e Asteroids|2
 Commodore|Fez o 64, campeão entre os micros caseiros|3
 Ábaco|Calculadora movida a dedo|1
+Ábaco|Faz conta sem pilha nem tomada|1
 Hal|Computador de Kubrick que não abria a porta|2
+Hal|Cantou Daisy ao ser desligado|3
 Skynet|Rede que ganhou consciência e Schwarzenegger|2
 Matrix|Chuva verde de código no cinema|1
-Deep Blue|Venceu Kasparov em 1997|2
+Deep Blue|Armário da IBM que sabia xadrez|2
 Eliza|Terapeuta de software dos anos 60|3
-Xerox|Inventou a interface gráfica e tirou cópias|2
-Nerd|Sabe Klingon e hexadecimal|1
+Xerox|Tinha mouse e janelas, mas vivia de cópias|2
+Nerd|Sabe Klingon e hexadecimal|2
 Geek|Nerd que virou público-alvo|1
 Doom|Jogo que alguém sempre faz rodar na geladeira|3
 Tetris|Encaixe soviético de Pajitnov|1
@@ -882,14 +906,14 @@ Dilbert|Engenheiro de gravata torta nos quadrinhos|2
 Quarenta e dois|Resposta para a vida e tudo o mais|2
 Toalha|Item essencial do mochileiro das galáxias|2
 Pato|De borracha, escuta e resolve o bug|2
-Café|Combustível que o programador vira em código|1
+Café|O programador o transforma em código|1
 Pizza|Duas devem alimentar o time, diz a Amazon|2
 Bug do milênio|Pânico de dois dígitos em 1999|1
 Fóton|Partícula que leva dados pela fibra|2
 Qubit|Está em zero e um até alguém olhar|3
 Quântico|Computador que calcula em superposição|2
 Bitcoin|Moeda de Satoshi|1
-Satoshi|Nakamoto que ninguém sabe quem é|3
+Satoshi|Pseudônimo mais rico da internet|3
 Bloco|Elo da corrente do bitcoin|2
 Minerar|Gastar energia por moeda digital|1
 Robótica|Asimov lhe deu três leis|1
@@ -924,14 +948,14 @@ Construtor|Pedreiro que ergue o objeto|2
 Instância|Objeto concreto, ou grau da Justiça|2
 Abstrato|Quadro de Pollock, ou o que não se instancia|1
 Público|Aberto a todos, até do outro pacote|1
-Privado|Membro que só a classe enxerga|1
+Privado|Membro que só a classe enxerga|3
 Escopo|Até onde a variável enxerga|2
 Variável|Muda de valor e costuma se chamar x|1
 Tipo|O (?) estático se confere antes de rodar|2
 Tipagem|Forte, fraca, estática ou de pato|2
 Parâmetro|O que a função espera receber|2
 Argumento|Valor passado à função, ou arma do debate|1
-Retorno|O que a função dá de volta|1
+Retorno|Fica a vinte quilômetros de quem erra a saída|1
 Exceção|Lançada quando a regra falha|2
 Erro|Às vezes está entre o teclado e a cadeira|1
 Operador|Soma, compara ou atende o telefone|1
@@ -943,7 +967,7 @@ Colchete|Acessa a posição da lista|2
 Pragma|Instrução dada ao compilador, não ao programa|3
 Macro|Código que escreve código|3
 Bytecode|O que a JVM mastiga|3
-Binário|Só há 10 tipos de gente que o entendem|2
+Binário|Há 10 tipos de gente: os que o entendem ou não|2
 Octal|Base das permissões do chmod|3
 Hexadecimal|Base em que F vale quinze|2
 Decimal|Base de quem conta nos dedos|1
@@ -954,21 +978,22 @@ Truncar|Cortar as casas sem arredondar|2
 Época|Para o Unix, começou em 1970|2
 Fuso|Motivo de todo bug de data|2
 Data|Formato que cada país escreve do seu jeito|1
+Data|1º de janeiro de 1970, quando algo deu errado|2
 Bissexto|Ano que testa a biblioteca de datas|1
 Depurar|Ser detetive do crime que cometeu|2
 Rastrear|Seguir a requisição de serviço em serviço|2
 Printar|Depurar à moda antiga|2
-Compilar|Pausa oficial para duelo de espadas no xkcd|2
+Compilar|Traduzir para a máquina e ir tomar café|2
 Ligar|Etapa do linker, ou telefonar|2
 Linker|Une os objetos depois da compilação|3
 Parser|Transforma texto em árvore|3
 Lexer|Corta o código em tokens|3
 Gramática|Chomsky a pôs em hierarquia|2
 Chomsky|Linguista das hierarquias que o parser usa|3
-Autômato|Máquina de estados finitos|2
-Padrão|A gangue dos quatro catalogou vinte e três|2
+Autômato|Catraca, para a teoria da computação|3
+Padrão|A gangue dos quatro catalogou vinte e três|3
 Singleton|Filho único dos padrões de projeto|3
-Factory|Fábrica de objetos, em inglês|3
+Factory|Faz objetos e poupa você do new|3
 Observer|Padrão que avisa os interessados|3
 Adapter|Padrão que resolve tomada incompatível|3
 Decorador|Enfeita a função com arroba|3
@@ -978,6 +1003,7 @@ Solid|Cinco princípios do tio Bob (sigla)|3
 Dry|Seco: não se repita (sigla)|3
 Yagni|Você não vai precisar disso (sigla)|3
 Kiss|Simplifique, ou banda de cara pintada|2
+Kiss|Princípio que manda o engenheiro não complicar|3
 Coesão|Alta é boa, ao contrário do acoplamento|2
 Acoplamento|Mexeu aqui, quebrou lá|2
 Hexagonal|Arquitetura de portas e adaptadores|3
@@ -1003,6 +1029,330 @@ Fórum|Onde a dúvida já foi marcada como duplicada|1
 Hackathon|Maratona que troca sono por protótipo|2
 Copiar|Metade da técnica do Stack Overflow|1
 Colar|Ctrl+V, ou enfeite de pescoço|1
-Editar|Mexer no texto ou no vídeo|1
+Colar|Programar, segundo o Stack Overflow|2
+Editar|Corrigir o comentário depois de cinco curtidas|1
 Salvar|Ctrl+S, por superstição|1
-Apagar|O código mais seguro nasce deste verbo|2
+Apagar|O commit só de linhas vermelhas faz isso|2
+Mundo|Olá, (?): o primeiro programa de todos|1
+Tomada|Disputada no evento por quem tem notebook|1
+Email|Carta que chega em segundos|1
+Caixa|De entrada, vive lotada de email|1
+Texto|O bloco de notas só guarda isso|1
+Letra|A senha exige uma maiúscula|1
+Número|Par, primo ou de protocolo|1
+Ponto|Vem antes do com no endereço do site|1
+Câmera|Coberta com fita no notebook|1
+Vídeo|Chamada de (?), com alguém sempre mudo|1
+Foto|Vai para a nuvem sem você pedir|1
+Fio|O mouse moderno perdeu o dele|1
+Luz|Quando ela cai, o nobreak assume|1
+Carga|O celular nunca tem no fim do dia|1
+Soma|Um mais um, ou função do Excel|1
+Rosto|Desbloqueia o celular sem toque|1
+Voz|A Alexa obedece a ela|1
+Alexa|Acende a luz quando ouve o próprio nome|1
+Livre|O software (?) pode ser copiado e mudado|1
+Aberto|Assim é o código que qualquer um pode ler|1
+Seta|Aponta no mouse e vira mãozinha no link|1
+Lixo|Spam, em bom português|1
+Google|Buscador que virou verbo|1
+Ordem|Crescente, alfabética ou de chegada|1
+Acesso|Negado a quem erra a senha|1
+Golpe|Chega por SMS fingindo ser o banco|1
+Oculta|Assim vai a cópia que ninguém vê|1
+Online|Status que entrega quem não respondeu|1
+Lento|Assim fica o PC com cem abas|1
+Férias|O sistema espera você sair nelas para cair|1
+Inglês|Língua de quase toda documentação|1
+Ajuda|Pedida na tecla F1|1
+Casa|Escritório de quem trabalha remoto|1
+Selo|Azul, confirma o perfil famoso|1
+Curtir|Dar um joinha na postagem|1
+Seguir|Acompanhar um perfil, ou ir em frente|1
+Troll|Só entra no fórum para provocar|1
+Orkut|Rede das comunidades e dos depoimentos|1
+Nokia|Celular tijolo do jogo da cobrinha|1
+Cobra|Bicho no logotipo do Python|1
+Mario|Encanador que entra pelo cano|1
+Sonic|Ouriço azul e apressado|1
+Moeda|O bitcoin é uma que não tilinta|1
+Célula|Quadradinho do Excel|1
+Olho|Ícone que mostra a senha digitada|1
+Raio|Ícone do celular na tomada|1
+Home|Casa em inglês, e página inicial|1
+Play|Triângulo que começa a música|1
+Base|De dados, ou do triângulo|1
+Reset|Botão do último recurso|1
+Cache|Limpe o (?): conselho de todo suporte|1
+Push|Na porta do shopping, não é puxe|1
+Break|O coffee (?) do evento sempre atrasa|1
+App|Quer atualizar justo na hora de pagar|1
+Bug|Volta depois de corrigido, com saudade|1
+URL|Digitada errado, termina em 404 (sigla)|1
+GIF|Dança no leia-me sem fazer barulho|2
+USB|Carrega o celular ou traz o vírus (sigla)|2
+CSS|Resolve-se com !important e remorso (sigla)|2
+Log|Enche o disco se ninguém olhar|2
+Dev|Estima dois dias e leva duas semanas|1
+Reunião|Rouba a tarde que era do código|1
+Headset|Placa de "não perturbe" na cabeça do dev|1
+Caneca|Traz o logo da empresa e o terceiro café|1
+Sono|Some na véspera do lançamento|1
+Insônia|Traz a solução que o expediente negou|2
+Madrugada|Hora preferida do servidor para cair|1
+Chefe|Pediu "só um botãozinho"|1
+Estagiário|Levou a culpa pelo que o sênior derrubou|1
+Minuto|Falta um há meia hora, na barra de progresso|1
+Medo|O que se sente ao mexer no código antigo|1
+Fé|O que move quem publica sem testar|1
+Ideia|Chega no banho, nunca no teclado|1
+Parafuso|Sempre sobra um ao fechar o gabinete|1
+Caderno|Cofre de senhas que ninguém invade pela rede|1
+Feed|Rola sem nunca chegar ao fim|1
+Jogo|Motivo para aprender a programar aos doze anos|1
+Vida|O jogo dá três e vende mais|1
+Chefão|Espera no fim da fase, com música própria|1
+Drone|Voa, filma e assusta o vizinho|1
+Raposa|De fogo, abre páginas|2
+Polvo|Metade do mascote do GitHub|2
+Aranha|Robô de busca que passeia pela rede|2
+Tijolo|Vira o celular se a atualização falhar|2
+Rubi|Joia que virou linguagem no Japão|2
+Vapor|Loja de jogos, traduzida|2
+Conta|Criar leva um clique; apagar, seis telas|1
+Boleto|Vence no dia em que o site sai do ar|1
+Carrinho|Abandonado cheio no meio do site|1
+Frete|Faz o cliente desistir na última tela|1
+Uber|Mostra o motorista dando voltas no mapa|1
+Ícone|Lupa, sino ou engrenagem|1
+Preto|Fundo do terminal do hacker de cinema|1
+Cinza|O botão assim não aceita clique|1
+Um|Com o zero, escreve todo o resto|1
+Menor|Sinal que abre toda tag HTML|2
+Oi|Chega sozinho no chat, sem dizer o assunto|1
+Ok|Resposta seca que assusta no chat|1
+Sim|O instalador quer ouvir a cada tela|1
+Tchau|Dito cinco vezes até a chamada cair|1
+Entrar|Botão de quem lembrou a senha|1
+Fechar|Fazer com o parêntese que se abriu|1
+Ler|Fazer com o manual, em último caso|1
+Testar|Deixar para o usuário, na pressa|1
+Migrar|Levar tudo para a nuvem e rezar|2
+Voltar|Botão do navegador que apaga o formulário|1
+Contar|O programador começa do zero ao fazer isto|1
+Adiar|Clicar em "lembrar mais tarde"|1
+Curso|Comprado na promoção, parado no módulo dois|1
+Pendrive|Some no bolso com o trabalho da faculdade|1
+Download|Para em 99% quando a internet cai|1
+Upload|Lento justo na hora de entregar o trabalho|1
+Formatar|Última saída do técnico do bairro|1
+Rar|Quarenta dias de teste que duram vinte anos|2
+Alt|Com Tab, esconde o jogo quando o chefe chega|1
+Ctrl|Com Z, desfaz a besteira|1
+Shift|Segura-se para gritar uma letra|1
+IA|Pede desculpas e erra de novo (sigla)|1
+TI|Só é lembrada quando a internet cai (sigla)|1
+HD|Morre levando as fotos da família (sigla)|1
+PC|Torre, monitor e poeira (sigla)|1
+PR|Com mil linhas, é aprovado sem leitura (sigla)|2
+QA|Digita emoji no campo do telefone (sigla)|2
+CI|Fica vermelha e culpa o último commit (sigla)|2
+Wiki|Qualquer um edita, e ninguém atualiza|2
+Print|Jeito de mandar código que não dá para copiar|1
+Celular|Vai ao banheiro com o dono|1
+Carregador|Some quando a bateria chega a dois por cento|1
+Rascunho|Mora na caixa de e-mail e nunca é enviado|1
+Pirata|Assim era o Windows da casa inteira|1
+Porteiro|Firewall de prédio|2
+Receita|Algoritmo que se come|1
+Aceitar|Clicar nos cookies para sair logo dali|1
+Hashtag|Jogo da velha que junta assuntos|1
+Café|Vem em cápsula, coado ou na veia do dev|1
+Chip|Vai no celular e, às vezes, no cachorro|1
+Robô|Aspira a casa e empaca no tapete|1
+Grid|Flex cuida da linha, ele da página inteira|3
+Beck|Autor que faz o teste vir antes do código|3
+Heap|Onde mora o objeto que o coletor recolhe|3
+Hash|Guarda-se no lugar da senha|3
+Void|Vazio que vem antes do main|3
+Pivô|Dente de mentira com pino de verdade|2
+Goto|Comando que leva direto ao espaguete|3
+Fork|Cópia de quem discordou do dono do projeto|3
+SMTP|Só manda, quem busca é o IMAP (sigla)|3
+DHCP|Sem ele, você digita o próprio IP (sigla)|3
+VLAN|Isola o wi-fi da visita (sigla)|3
+Host|Dono da chamada de vídeo, em inglês|2
+Wi-Fi|A visita pede a senha antes do copo d'água|1
+Nmap|Ferramenta de Trinity em Matrix Reloaded|3
+Like|Coração que se dá sem amar ninguém|1
+Hive|Projeto Apache de abelha com tromba|3
+Kill|(?) Bill, vingança de Uma Thurman|1
+Gzip|Encolhe a página antes de ela viajar|3
+Find|(?) My iPhone, para o celular sumido|2
+Worm|Morris soltou o primeiro famoso em 1988|3
+SSRF|Ataque que mira o 169.254.169.254 (sigla)|3
+LGPD|Prima brasileira da GDPR europeia (sigla)|2
+Pull|(?) request, convite para a revisão|3
+Href|Com cerquinha, leva a lugar nenhum|3
+Form|Recarrega a página se ninguém o impedir|3
+HDMI|Fica atrás da TV, onde a mão não vai (sigla)|1
+Doom|Espingarda contra demônios, em 1993|2
+Zork|Começa a oeste de uma casa branca|3
+Fone|Sem fio, perde-se um lado só|1
+Home|(?) office, trabalho de bermuda|1
+Play|Vira pausa depois de apertado|1
+Feed|Mostra o que o algoritmo quer|1
+Uber|Aposentou o braço esticado na calçada|1
+Ctrl|Dá início ao combo com Alt e Del|1
+Wiki|Palavra havaiana para rápido|2
+Ponto|Onde o ônibus talvez pare|1
+Fonte|Peça do PC que queima sem avisar|2
+Barra|De progresso, para em 99%|1
+Latex|Escreve fórmula bonita com barra invertida|3
+Hertz|A tela gamer tem 144|2
+Placa|Tem sete caracteres no para-choque|1
+Frame|O jogo bom tem sessenta por segundo|2
+Caixa|A preta conta como o avião caiu|1
+Julia|O J do Jupyter|3
+Pizza|Chega em caixa quadrada, sendo redonda|1
+Pixel|Celular do Google com nome de pontinho|2
+Aspas|Duplas ou simples, rendem briga no time|2
+Hover|Muda a cor do link antes do clique|3
+Login|Tela que diz "senha incorreta"|1
+Tecla|Gruda quando o café cai no notebook|1
+Macro|Automatiza a planilha do financeiro|2
+Mouse|Pede um tapetinho só dele|1
+Regex|Valida email e não se lê no dia seguinte|3
+Grafo|O mapa de amigos do Facebook, em teoria|3
+Kafka|Fila de eventos que não some depois de lida|3
+Swift|Aposentou o Objective-C|3
+Basic|Linguagem do Bill Gates adolescente|2
+Ocaml|Nela nasceu o primeiro compilador do Rust|3
+Deque|Piscina tem, estrutura de dados também|3
+Bloom|Orlando que foi Legolas|2
+Union|(?) Jack, bandeira britânica|2
+Never|Terra do Nunca de Peter Pan, sem o land|2
+Hanói|Cidade do pho e do trânsito de motos|2
+While|(?) true, laço sem saída|3
+Yield|Cede a vez no gerador do Python|3
+Super|Vem antes de Mario e de homem|1
+Const|Rival moderno do var|3
+Modem|Deixava o telefone ocupado|1
+Fibra|Óptica no poste, alimentar no pão|1
+Banda|Ensaia na garagem|1
+Perda|Total, para o carro que não tem conserto|1
+Patch|Conserto que sai na terça, na Microsoft|3
+Cross|Vem antes do fit, na academia|1
+Order|Pedido em inglês, da Amazon ao juiz|2
+Mongo|Banco da folha verde|3
+Mysql|O M de LAMP|3
+Shard|Arranha-céu pontudo de Londres|3
+Trava|Protege a porta e congela o computador|1
+Minix|Inspirou o Linux e mora dentro de chip Intel|3
+Touch|(?) screen, tela que obedece ao dedo|1
+Enter|Envia a mensagem antes da hora|1
+Stack|Vem depois de full no currículo|2
+Troia|Helena foi parar lá|1
+César|Morreu nos idos de março|2
+Fetch|Aposentou o XMLHttpRequest|3
+Blame|Aponta quem escreveu, e era você|3
+Amend|Com --no-edit, corrige calado|3
+Input|Tag do formulário que não se fecha|3
+Label|Etiqueta do GitHub: bug, urgente, talvez|3
+Blink|182, de "All the Small Things"|2
+Style|Gangnam (?), sucesso de Psy|1
+Props|Só descem, nunca sobem, no React|3
+Flask|Menor que o Django, de propósito|3
+Rails|DHH o tirou do Basecamp|3
+Ascii|Faz arte só com letras e símbolos|3
+Subir|O que o dólar gosta de fazer|1
+Vault|Abrigo subterrâneo de Fallout|3
+Queda|De cabelo, de luz ou de servidor|1
+Clock|Rock Around the (?), hino de 1954|2
+Wirth|Somou algoritmos e dados no título|3
+Guido|Van Rossum, holandês da indentação|3
+Eniac|Seis programadoras o faziam funcionar|3
+Atari|Enterrou fitas de ET no deserto|2
+Eliza|Respondia com outra pergunta, em 1966|3
+Quake|Trent Reznor fez o som dele em 1996|3
+Octal|Nela, 8 se escreve 10|3
+Solid|Snake, espião de Metal Gear|3
+Pleno|Cargo de quem já quebrou produção uma vez|2
+Fórum|Moderador tranca tópico nele|1
+Vídeo|Viraliza com gato ou com tombo|1
+Alexa|Caixinha que obedece e escuta tudo|1
+Livre|Assim está o táxi de luz acesa|1
+Troll|Mora debaixo da ponte, no conto|2
+Orkut|Tinha scrap, fã e "eu odeio acordar cedo"|1
+Nokia|Finlandês que caía e não quebrava|1
+Sonic|Coleciona anéis na corrida|1
+Chefe|Diz que a empresa é uma família|1
+Frete|Custa mais que a capinha comprada|1
+Shift|Com ele, o 2 vira arroba|1
+Print|Primeira linha de todo curso de Python|2
+Pai|Todo nó da árvore tem um, menos a raiz|2
+Par|Quem programa em (?) divide o teclado|2
+Mar|Quem navega na internet dispensa este|1
+Carta|Pulava na tela de quem vencia o Paciência|2
+Normal|Modo do Vim em que digitar não escreve|3
+Cama|Onde o celular é a última luz a apagar|1
+Reino|Link vive salvando o de Zelda|2
+Contra|Jogo do código cima, cima, baixo, baixo|3
+Sub|Inscrito que paga, no papo da Twitch|3
+Serão|Turno de quem fez deploy às seis da tarde|2
+Como|Primeira palavra de quem procura tutorial|1
+Mil|Bytes em um KB, para quem vende HD|2
+Amor|Isca do vírus que lotou e-mails em 2000|3
+Conto|O (?) do vigário hoje chega por SMS|1
+Só|Funciona (?) na minha máquina|1
+Seis|Dígitos do código que chega por SMS|1
+Resumo|Todo mundo pede à IA, de um PDF longo|1
+Terra|Pino do meio da tomada|1
+Átomo|Editor aposentado do GitHub, em português|3
+Testa|O dev jura que (?) antes de subir|1
+Boa|(?) prática: a que ninguém segue na pressa|2
+Roda|O Doom (?) até em calculadora|2
+Rolar|Descer a tela até esquecer o que buscava|1
+Nem|(?) o autor entende o código de um ano atrás|1
+Odor|Code smell, com mais cerimônia|3
+Girar|Única função do ícone de carregando|1
+Dica|Balãozinho que surge sob o mouse|2
+Citar|Responder com o post do outro dentro|2
+Toca|Ninguém mais atende quando (?)|1
+Passa|Compila, (?) nos testes e quebra em produção|2
+Será|(?) que salvou? Ctrl+S de novo|1
+Pré|(?)-visualizar: ver o erro antes de publicar|1
+API|Garçom entre o app e o servidor (sigla)|2
+IDE|Sublinha o erro de quem programa (sigla)|2
+PHP|Dizem que morreu; roda meia internet (sigla)|2
+Doc|Leitura que o dev pula, abreviada|2
+DOS|Nele, DIR mostrava os arquivos (sigla)|2
+MSN|Morada do nick com letra de música (sigla)|1
+Neo|Programador de dia, hacker à noite, em Matrix|1
+Alma|O que o ChatGPT não tem, dizem os poetas|2
+Cor|#FF0000 é uma|2
+Sei|(?) o que estou fazendo, antes do rm -rf|2
+Dia|Zero, é o da falha sem correção|2
+Gato|Anda no teclado durante a chamada|1
+Cabo|Falso, carrega o celular em nove horas|1
+Ar|Comprimido, limpa o teclado|2
+Vez|Desligue e ligue, só mais uma (?)|1
+Lixo|Coletado sem caminhão, em Java|2
+Sono|Autor de metade dos bugs da madrugada|1
+Avô|Diretório ../.., na família|3
+Fundo|(?) de tela: o filho, o gato ou a praia|1
+Noite|Quando o código flui e o sono some|1
+Peixe|O Babel traduz dentro do ouvido|3
+Vício|Só mais uma partida, às duas da manhã|1
+Nick|Nome de guerra no bate-papo|1
+Teclar|Conversar, no bate-papo dos anos 90|1
+Moto|Tron deixa um rastro de luz com a dele|3
+Pressa|Mãe da gambiarra|1
+Herege|Quem indenta com três espaços|3
+Reset|Furinho que só o clipe alcança|1
+Reagir|Mandar um joinha em vez de resposta|1
+Cat|Abre o arquivo e não mia|2
+Case|Upper ou lower, na letra|3
+Serão|Hora extra com pizza por conta da firma|1
+Post|Curtido, comentado e apagado|1
+Carta|De apresentação, hoje escrita por robô|2

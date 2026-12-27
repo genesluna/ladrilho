@@ -27,6 +27,11 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
       - run: pnpm test:qg
+      # Só as dicas que o PR acrescenta: as antigas parecidas entre si não reprovam ninguém.
+      - if: github.base_ref == 'dev'
+        env:
+          ALVO: ${{ github.event.pull_request.base.sha }}
+        run: pnpm --filter @ladrilho/server words:new "$ALVO"
       - if: github.base_ref != 'dev'
         run: pnpm test
       # Num PR para a dev, as suítes rodam uma vez só, já medindo a cobertura para o quality gate.

@@ -49,6 +49,9 @@ function audit(g: Layout) {
   const known = new Set(g.words.map((p) => `${p.dir} ${p.row},${p.col} ${p.entry.grid}`));
   const rows = sketch(g);
   const cols = rows[0].map((_, c) => rows.map((r) => r[c]));
+  // Na borda a dica dobra a esquina: duas letras seguidas deixariam uma sem dica, e duas dicas fogem do desenho de revista.
+  for (const [name, line] of [['linha', rows[0]], ['coluna', cols[0]]] as const)
+    expect(line.map((x) => (x === '#' ? '#' : 'L')).join(''), `primeira ${name} sem alternar dica e letra`).toMatch(/^#(L#)*L?$/);
   for (const [dir, lines] of [['A', rows], ['D', cols]] as const)
     lines.forEach((line, a) => {
       for (const m of line.join('').matchAll(/[A-Z]{2,}/g))
@@ -82,6 +85,12 @@ describe('motor de diretas', () => {
           if (theme !== 'mistura') expect(own(g, theme), 'poucas palavras do tema').toBeGreaterThan(0.25);
         }
       });
+
+  it('alterna a primeira linha mesmo quando todas as respostas começam pela mesma letra', () => {
+    // Com uma inicial só, a busca não tem duas letras para pôr no lugar da dica: saía #P##P na primeira linha.
+    const main = ['PPPPP', 'PABC', 'PPP', 'PA', 'PPB', 'PC', 'PB', 'PPC'].map((grid) => ({ grid, answer: grid, clue: 'Teste', theme: 'teste' }));
+    audit(generate({ main, filler: [] }, { w: 5, h: 3 }, seeded(1)));
+  });
 
   it('aceita outros formatos', () => {
     for (const [w, h] of [[7, 7], [8, 6], [13, 9], [9, 13]]) audit(generate(pick('mistura'), { w, h }, seeded(3)));

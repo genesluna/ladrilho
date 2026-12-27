@@ -72,7 +72,7 @@ Catenaccio|Cadeado tático italiano|3
 Carrossel|Futebol total da Holanda de 1974|2
 Tiqui-taca|Passe, passe, passe, à espanhola|2
 Contra-ataque|Vingança em alta velocidade|1
-Pressing|Sufocar a saída de bola, em inglês|2
+Pressing|Sufoco na saída de bola, em inglês|2
 Carrinho|Desarme que suja o calção|1
 Desarme|Roubo dentro da regra|2
 Bico|Chute de quem não tem técnica|1
@@ -106,7 +106,7 @@ Matada|No peito, amacia a bola|2
 Caneleiro|Jogador que bate mais que joga|2
 Ângulo|Onde a coruja dorme|1
 Coruja|Dorme no canto alto do gol|1
-Gaveta|Canto superior onde ninguém alcança|2
+Gaveta|Canto alto do gol, ou parte da cômoda|2
 Cobertura|Gol por cima do goleiro adiantado|1
 Golaço|Tento no aumentativo|1
 Tento|Gol, em português de locutor|2
@@ -120,7 +120,7 @@ Olímpico|Gol direto do escanteio|1
 Placar|Não mente, mas esconde o jogo|1
 Empate|Um ponto para cada lado|1
 Derrota|Tem poucos pais|2
-Virada|Buscar o jogo quando já estava perdido|1
+Virada|Vitória de quem já dava o jogo por perdido|1
 Acréscimo|Minutos em que mora o milagre|1
 Intervalo|Quinze minutos de bronca|1
 Prorrogação|Trinta minutos a mais de sofrimento|1
@@ -265,7 +265,7 @@ Fenômeno|Ronaldo, para os italianos|1
 Baixinho|Romário, na própria opinião e na dos outros|1
 Galinho|Zico, em Quintino|1
 Rei|Pelé, sem precisar de sobrenome|1
-Edson|Quem Pelé era em casa|1
+Edson|Quem Pelé era no cartório|1
 Mané|Garrincha na intimidade|1
 Elza|Soares, amor de Garrincha|1
 Sissi|Craque careca da Copa de 1999|3
@@ -527,7 +527,7 @@ Marca|Resultado que o atleta persegue|1
 Maratona|Fidípides correu e não voltou|1
 Pista|Oval de quatrocentos metros|1
 Raia|Corredor do nadador e do velocista|1
-Bastão|Passa de mão em mão no revezamento|1
+Bastão|Se cair, adeus revezamento|1
 Revezamento|Corrida em que se entrega o serviço|1
 Largada|Queima quem sai antes do tiro|1
 Queimar|Sair antes do tiro|1
@@ -589,7 +589,7 @@ Braçada|Uma após a outra, até a borda|1
 Pernada|Motor de popa do nadador|2
 Borda|O nadador bate nela para vencer|1
 Mergulho|Entrada de cabeça|1
-Apneia|Prender o ar por esporte|1
+Apneia|Fôlego preso por esporte|1
 Trampolim|Balança antes do salto|1
 Plataforma|Dez metros acima da piscina|1
 Cloro|Perfume da piscina|1
@@ -606,7 +606,7 @@ Ledecky|Americana imbatível nos 800 metros|3
 Weissmuller|Nadador que virou Tarzan|3
 Tarzan|Papel do nadador Johnny Weissmuller|1
 Prancha|Companheira do surfista|1
-Onda|O surfista espera por ela|1
+Onda|Medina entra no tubo dela|1
 Tubo|Corredor de água do surfista|2
 Aéreo|Manobra que tira a prancha da onda|2
 Quilha|Dá rumo à prancha e ao barco|2
@@ -631,7 +631,7 @@ Proa|Nariz do barco|1
 Popa|Vento bom vem dela|1
 Bombordo|Esquerda de quem olha para a proa|2
 Boreste|Direita, a bordo|2
-Bolina|Navegar quase contra o vento|3
+Bolina|Navegação quase contra o vento|3
 Genoa|Vela de proa com nome de cidade|3
 Balão|Vela colorida de vento em popa|2
 Escota|Cabo que controla a vela|3
@@ -659,7 +659,7 @@ Kahena|Parceira de Martine|3
 Scheidt|Robert do Laser|2
 Amyr|Klink, remou da África à Bahia|2
 Klink|Atravessou o Atlântico a remo|2
-Bote|Barco pequeno ou ataque de cobra|1
+Bote|Zagueiro bom dá na hora certa|2
 Skiff|Barco estreito de um remador só|3
 Caiaque|Barco de origem inuíte|1
 Canoagem|Modalidade de Isaquias|1
@@ -757,7 +757,7 @@ Sparring|Apanha para o campeão treinar|2
 Saco|Pendurado, só apanha|1
 Bandagem|Faixa por baixo da luva|2
 Cinturão|Muda de dono a cada desafio|1
-Ali|Flutuava como borboleta|1
+Ali|Recusou a guerra e perdeu o cinturão|2
 Clay|Sobrenome que Ali abandonou|2
 Foreman|George, derrotado no Zaire|3
 Frazier|Joe, rival de Ali em Manila|3
@@ -771,7 +771,7 @@ Rocky|Marciano, Balboa ou Graziano|1
 Louis|Joe que derrubou Schmeling na revanche|3
 Sugar|Ray Robinson, ou açúcar em inglês|3
 Balança|Decide a categoria do lutador|1
-Pluma|Peso de boxeador leve|2
+Pluma|Peso entre o galo e o pena, no jiu-jitsu|2
 Mosca|Peso levíssimo ou centro do alvo|1
 Pena|Categoria entre o galo e o leve|2
 Pesado|Categoria de Ali|1
@@ -831,7 +831,7 @@ Slick|Pneu sem sulcos|2
 Capacete|O (?) de Senna era amarelo|1
 Macacão|Roupa à prova de fogo do piloto|1
 Cockpit|Escritório apertado do piloto|1
-Motor|Coração do carro|1
+Motor|Quebra na última volta do azarado|2
 Asa|Aqui ela segura o carro no chão|2
 Aerofólio|Pressiona o carro contra a pista|1
 Chicane|Curva em ziguezague|2
@@ -1060,7 +1060,7 @@ Giro|Volta italiana da camisa rosa|2
 Merckx|Belga apelidado de Canibal|3
 Indurain|Espanhol de cinco Tours seguidos|3
 Hipismo|Esporte em que um atleta come feno|1
-Sela|Assento do cavaleiro|1
+Sela|Jóquei leva a mais leve possível|2
 Estribo|Apoio do pé do cavaleiro|1
 Rédea|Volante do cavalo|1
 Galope|Mais rápido que o trote|1
@@ -1074,7 +1074,7 @@ Potro|Atleta do turfe na infância|2
 Everest|Pico de quem escala por esporte|1
 Hillary|Chegou ao topo com Tenzing|2
 Alpinista|Sobe porque a montanha está lá|1
-Rapel|Descer pela corda|1
+Rapel|Descida pela corda|1
 Mochila|Casa nas costas do trilheiro|1
 Trilha|Caminho do caminhante e som do filme|1
 Alvo|O arqueiro mira no centro|1
@@ -1105,7 +1105,7 @@ Pelé|Edson que fez mil gols|1
 Zico|Galinho de Quintino|1
 Romário|Baixinho de 1994|1
 Bebeto|Embalou o filho em plena Copa|1
-Dunga|Capitão do tetra com nome de anão|1
+Dunga|Soltou palavrão com a taça na mão, em 1994|2
 Cafu|Capitão do penta que saudou o Jardim Irene|1
 Ronaldo|Fenômeno do corte Cascão|1
 Rivaldo|Craque de pernas arqueadas de 2002|1
@@ -1158,7 +1158,7 @@ Inter|Colorado, para os íntimos|1
 Íbis|Pior time do mundo, com orgulho|2
 Sport|Leão da Ilha do Retiro|2
 Náutico|Timbu do Recife|2
-Santa|A (?) Cruz do Arruda|2
+Santa|(?) Cruz, o tricolor do Arruda|2
 Remo|Rival do Paysandu|2
 Papão|Da Curuzu, em Belém|2
 Chape|Clube catarinense que comoveu o mundo|1
@@ -1206,12 +1206,77 @@ Italo|Primeiro ouro olímpico do surfe|2
 Rayssa|Fadinha do skate|1
 Rebeca|Andrade do ouro no solo|1
 Daiane|Do duplo twist e do "Brasileirinho"|1
-Maguila|Boxeador de Sergipe com nome de gorila|2
+Maguila|Sergipano que enfrentou Holyfield no ringue|2
 Popó|Baiano campeão no boxe|1
 Éder|Jofre, galo de ouro|2
 Meia-lua|Golpe de capoeira ou risco da grande área|1
 Rasteira|Golpe baixo, literal ou não|1
 Frescobol|Esporte de praia em que ninguém perde|1
-Peteca|Não a deixe cair|1
+Peteca|Tem penas, mas só voa no tapa|1
 Bocha|Bolas de madeira dos descendentes de italianos|1
 Sinuca|Mesa de Rui Chapéu ou situação difícil|1
+Tênis|Vantagem, saque e silêncio na plateia|1
+Esqui|Neve, bastão e joelho operado|1
+Round|Gongo separa um do outro|1
+Haka|All Blacks a fazem de língua de fora|1
+Vôlei|Bernardinho grita na beira da quadra|1
+Deuce|Só sai dele quem faz dois seguidos|3
+Racha|Time de camisa contra sem camisa|1
+Finta|Garrincha repetia a mesma, e funcionava|2
+Zico|Ídolo que o Japão também adora|1
+Senna|Ganhou no Brasil só com a sexta marcha|1
+Messi|Levantou a taça de túnica preta no Catar|1
+Vasco|Romário fez o milésimo por ele|1
+Zaga|Xerife mora nela|2
+Feola|Diziam que cochilava no banco|3
+Peito|Mata a bola antes do chute|1
+Biles|Parou em Tóquio e voltou em Paris|1
+Oscar|Nunca jogou na NBA, porque não quis|2
+Passe|Xavi errava um por mês|2
+Pirlo|Cobrava pênalti de cavadinha e vendia vinho|2
+Kaká|Do São Paulo para o Milan, "I belong to Jesus"|2
+Xeque|Vem antes do mate|1
+Mesa|Tênis de (?), febre do escritório|1
+Dojo|Entra-se descalço e com reverência|2
+Moore|Trocou camisa com Pelé em 1970|3
+Volta|Olímpica, com a taça na mão|1
+Rocky|Treinava socando carne no frigorífico|1
+Smash|Encerra o ponto com raiva|2
+Placa|O quarto árbitro ergue com os acréscimos|1
+Cafu|Único a jogar três finais de Copa seguidas|2
+Didi|Apelidado de Mr. Football em 1958|3
+Dardo|Acerta o alvo na parede do pub|1
+Magic|Rival e amigo de Larry Bird|2
+Monza|Os tifosi invadem a pista de lá|2
+Hexa|Promessa brasileira de toda Copa|1
+Saque|Ace é um perfeito|1
+Lance|Armstrong, ciclista que perdeu os títulos|2
+Série|Dez flexões, descansa, outra|1
+Tyson|Campeão mais jovem dos pesos pesados|1
+Timão|Fiel canta para ele em Itaquera|1
+Guga|Desenhou um coração na quadra|1
+Weah|Primeiro africano Bola de Ouro|2
+Bangu|Castor de Andrade mandava lá|2
+Shaq|Enterrava tudo e errava lance livre|2
+Klose|Dava cambalhota depois do gol|2
+Eagle|Águia do golfe vale mais que o birdie|3
+Bueno|Galvão do "é tetra"|1
+Bocha|Vence quem chega mais perto do bolim|2
+Barra|Ginasta gira nela até soltar|1
+Penta|Ronaldo de cabelo de Cascão|1
+Padel|Parede vale, raquete tem furos|2
+Paula|Ouro em 1991 ao lado de Hortência|2
+Seles|Esfaqueada em quadra por fã de Graf|3
+Best|George de Manchester, gênio da noite também|3
+Páreo|Duro, quando os dois são bons|2
+Éder|Bomba de canhota na Copa de 1982|2
+Pivô|Joga de costas para a cesta|1
+Roque|Só vale se o rei ainda não se mexeu|2
+Meião|Esconde a caneleira|1
+Bolão|Quem não entende nada sempre ganha|1
+Kart|Onde Senna começou aos quatro anos|1
+Juiz|Corre os noventa minutos sem tocar na bola|1
+Nurmi|Corria de cronômetro na mão|3
+Paola|Egonu, força do vôlei italiano|3
+Berna|Palco do milagre alemão na Copa de 1954|3
+Rossi|Valentino, o doutor das motos|2

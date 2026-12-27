@@ -61,13 +61,13 @@ Forma|Par da matéria em Aristóteles|2
 Matéria|Pede uma forma, em Aristóteles|2
 Eidos|Forma platônica, em grego|3
 Jarro|O (?) de barro ilustra matéria e forma|2
-Barco|O (?) de Teseu trocou todas as tábuas|1
+Barco|Deixa o (?) correr, diz o estoico de boteco|1
 Teseu|Dono do navio que ainda é o mesmo?|2
 Tábua|Rasa em Locke, trocada em Teseu|1
 Navio|Cabe a pergunta: ainda é o de Teseu?|1
 Navalha|Ferramenta de Ockham|2
 Ockham|Cortava hipóteses sobrando|2
-Papel|A mente ao nascer, em branco, para Locke|2
+Papel|O (?) em branco é a mente ao nascer, em Locke|2
 Locke|Mente sem ideias inatas, governo com aval|2
 Hobbes|Pôs o lobo dentro do homem|2
 Lobo|Bicho que o homem é para o homem, em Hobbes|2
@@ -97,7 +97,7 @@ Tédio|O outro lado da dor, em Schopenhauer|2
 Vontade|Força cega do mundo de Schopenhauer|2
 Espinho|Impede o porco de Schopenhauer de se aquecer|3
 Porco|O espinho dele criou um dilema|2
-Descartes|Duvidou de tudo, menos de que duvidava|1
+Descartes|Duvidou de tudo, menos de que duvidava|2
 Cogito|Latim que garante a existência|2
 Ergo|Conjunção entre pensar e existir|2
 Sum|Conclusão latina de quem pensa|2
@@ -185,7 +185,7 @@ Abraão|Cavaleiro da fé em Kierkegaard|2
 Regina|Noiva que Kierkegaard deixou|3
 Angústia|Vertigem da liberdade|2
 Husserl|Pai da fenomenologia|2
-Epoché|Suspende o juízo e põe o mundo entre aspas|3
+Epoché|Suspende o juízo, põe o mundo entre parênteses|3
 Parênteses|Husserl põe o mundo entre eles|3
 Heidegger|Perguntou pelo ser na Floresta Negra|2
 Dasein|Ser-aí, em alemão|3
@@ -197,13 +197,13 @@ Garçom|Em Sartre, exemplo de má-fé no café|3
 Café|Escritório parisiense do existencialismo|2
 Inferno|São os outros, em Sartre|1
 Outros|São o inferno, na peça de Sartre|1
-Beauvoir|Ninguém nasce mulher, escreveu ela|2
+Beauvoir|O Segundo Sexo é dela|2
 Simone|De Beauvoir ou Weil|2
 Mulher|Torna-se, segundo Beauvoir|1
 Camus|Imaginou Sísifo feliz|2
 Sísifo|Camus o quer feliz com a pedra|1
 Pedra|Sísifo a empurra e ela volta|1
-Morro|Sísifo o sobe para sempre|1
+Morro|Sísifo o sobe para sempre; no Rio, tem samba|1
 Absurdo|Tema de Camus e prova por redução|2
 Weil|Simone que foi operária por escolha|3
 Arendt|Viu a banalidade do mal em Jerusalém|2
@@ -335,7 +335,7 @@ Máquina|O corpo, para Descartes|2
 Dennett|Explicou a consciência e irritou zumbis|3
 Chalmers|Batizou o problema difícil da consciência|3
 Hofstadter|Trançou Gödel, Escher e Bach|3
-Gödel|Provou que nem tudo se prova|2
+Gödel|Provou que nem tudo se prova|3
 Tarski|Definiu verdade com a neve branca|3
 Neve|É branca se e só se é branca|1
 Turing|Trocou "máquinas pensam?" por um teste|2
@@ -429,14 +429,14 @@ Tobias|Barreto, líder da Escola do Recife|3
 Farias Brito|Filósofo cearense do espírito|3
 Milton|Geógrafo-filósofo Santos|2
 Antropofagia|Só ela nos une, diz o manifesto|2
-Tupi|Ou não, eis a questão de Oswald|2
+Tupi|Língua em que Anchieta fez gramática|2
 Benedito|Nunes, filósofo paraense que leu Clarice|3
 Newton|Da Costa, lógico da paraconsistência|3
 Rouanet|Defendeu o Iluminismo e batizou lei|3
 Rubem|Alves, das fábulas e da teologia|2
 Ser|Ou não, na dúvida do príncipe|1
 Ente|Aquilo que é, diferente do ser|2
-Devir|Vir a ser, em Heráclito|2
+Devir|Fluxo que não para, em Heráclito|2
 Rio|Heráclito não o repetia|1
 Ar|Princípio de tudo para Anaxímenes|2
 Terra|Um dos quatro elementos de Empédocles|2
@@ -449,26 +449,26 @@ Cosmos|Ordem, em grego, e o universo inteiro|1
 Arché|Princípio que os pré-socráticos buscavam|3
 Logos|Razão e palavra, em grego|2
 Mito|Par do logos|2
-Physis|Natureza dos gregos, avó da física|2
+Physis|Natureza dos gregos, avó da aula de Newton|2
 Nous|Intelecto, em grego|3
 Doxa|Opinião, longe da episteme|3
 Episteme|Saber firme, em grego|2
-Techné|Arte e ofício, avó da tecnologia|2
+Techné|Arte e ofício dos gregos, avó da engenharia|2
 Práxis|Ação que Marx não separa da teoria|2
 Teoria|Em grego, era contemplar|2
 Telos|Finalidade, em grego|3
 Fim|Kant pede que cada pessoa seja um|2
 Meio|Kant proíbe usar gente só assim|2
-Polis|Cidade grega, raiz da política|1
+Polis|Atenas era uma; Esparta, outra|2
 Ágora|Praça onde Sócrates incomodava|2
-Praça|Escritório de Sócrates|2
+Praça|Escritório de Sócrates, em bom português|2
 Areté|Virtude ou excelência, em grego|3
 Pathos|Paixão, par do ethos e do logos|2
 Ethos|Caráter que convence|2
 Eros|Desejo que sobe a escada do Banquete|2
 Philia|Amizade em grego, vira sufixo de fã|2
 Ágape|Amor sem interesse, em grego|2
-Psiquê|Alma em grego, freguesa da psicologia|2
+Psiquê|Alma em grego, freguesa do divã|2
 Hybris|Desmedida que os deuses castigam|3
 Ataraxia|Alma sem ondas, meta de Epicuro|3
 Apatia|Virtude para o estoico, desânimo para nós|2
@@ -508,7 +508,7 @@ Platônico|Amor que fica só na ideia|1
 Aluno|Aristóteles, para Platão|1
 Mestre|Platão, para Aristóteles|1
 Amigo|De Platão, porém mais da verdade|2
-Lanterna|Diógenes a acendia de dia|1
+Lanterna|Diógenes a acendia de dia|2
 Homem|Diógenes o procurava de lanterna|1
 Tigela|Diógenes a jogou fora: bastavam as mãos|3
 Barril|Endereço de Diógenes na lenda|1
@@ -536,7 +536,7 @@ Mentiroso|Paradoxo de quem confessa|2
 Creta|Ilha de Epimênides e do paradoxo|2
 Epimênides|Cretense que chamou cretenses de mentirosos|3
 Batalha|Naval e de amanhã, em Aristóteles|3
-Amanhã|O sol nascerá? Hume diz que é só hábito|3
+Amanhã|Crer que o sol nascerá (?) é hábito, diz Hume|3
 Asno|O (?) de Buridan morre entre dois fenos|2
 Buridan|Dono do asno indeciso|3
 Feno|Duas pilhas iguais matam o asno|2
@@ -569,8 +569,8 @@ Espírito|Tem fenomenologia em Hegel|2
 Absoluto|Saber no fim da estrada de Hegel|2
 Aufhebung|Suprime e conserva, no alemão de Hegel|3
 Razão|Kant a levou a julgamento|2
-Pura|Razão da primeira crítica de Kant|2
-Prática|Razão da segunda crítica de Kant|2
+Pura|Kant criticou primeiro a razão (?)|2
+Prática|Kant deixou a razão (?) para a segunda crítica|2
 Juízo|Tema da terceira crítica de Kant|2
 Crítica|Kant escreveu três|2
 Dever|Kant age por ele, não por gosto|2
@@ -615,7 +615,7 @@ Mortal|Sócrates, no silogismo|1
 Todo|Quantificador universal|2
 Algum|Pelo menos um, para o lógico|2
 Nenhum|Todo, com sinal trocado|2
-Logo|Anuncia a conclusão|1
+Logo|Penso, (?) existo|1
 Portanto|Palavra que antecede o veredito lógico|1
 Se|Porta de entrada do condicional|1
 Então|Entrega o que o "se" prometeu|1
@@ -656,7 +656,7 @@ Borboleta|Será que ela sonha que é Zhuangzi?|2
 Sonho|Descartes não o distinguia da vigília|2
 Vigília|Como provar que você está nela agora?|2
 Peixe|Não sabe o que é a água, diz a parábola|2
-Yin|Metade escura do equilíbrio|1
+Yin|Preto, com um pingo de branco|2
 Yang|Metade clara do círculo chinês|1
 Vaso|Útil pelo vazio, diz Lao-Tsé|3
 Roda|Útil pelo furo do meio, no Tao Te Ching|3
@@ -673,7 +673,7 @@ Dogen|Mestre zen que escreveu sobre o tempo|3
 Ikigai|Razão japonesa para sair da cama|2
 Wabi-sabi|Beleza japonesa do gasto e imperfeito|3
 Buda|Príncipe que saiu do palácio e acordou|1
-Karma|Conta que atravessa vidas|1
+Karma|Conta que atravessa vidas, com K|1
 Carma|Ação com juros, na Índia|2
 Darma|Dever e lei cósmica, em português|2
 Maia|Véu da ilusão indiana|3
@@ -769,7 +769,7 @@ Meleto|Um dos acusadores de Sócrates|3
 Ânito|Político que acusou Sócrates|3
 Júri|Votou a morte de Sócrates|1
 Réu|Sócrates, diante de quinhentos atenienses|1
-Veneno|Sentença de Sócrates|1
+Veneno|Cicuta, para Sócrates|1
 Xenofonte|Contou outro Sócrates, além de Platão|3
 Laércio|Diógenes das vidas dos filósofos|3
 Escola|Vem do grego para ócio|2
@@ -795,7 +795,7 @@ Quid|Quê, em latim; o busílis|2
 Ad hoc|Remendo para salvar a hipótese|2
 Ipso facto|Pelo próprio fato, em latim|2
 Lato|Sensu amplo, em latim|2
-Ego|Freud o herdou do latim "eu"|2
+Ego|O "eu" de Freud, no latim dos tradutores|2
 Id|Porão da casa de Freud|2
 Freud|Suspeitava com Marx e Nietzsche|2
 Suspeita|Escola de Marx, Nietzsche e Freud|2
@@ -809,8 +809,8 @@ Estética|De Baumgarten, não a do salão|2
 Epistemologia|Pergunta como sabemos que sabemos|2
 Moral|Vem de costume, em latim|2
 Costume|Raiz latina da moral|2
-Norma|Diz o que deveria ser|2
-Livre|Arbítrio que o determinista nega|1
+Norma|Diz o que deveria ser, e a ABNT tem várias|2
+Livre|O (?) arbítrio é negado pelo determinista|1
 Arbítrio|Livre, até prova em contrário|1
 Destino|O estoico o acompanha de bom grado|2
 Acaso|Causa que ninguém planejou|2
@@ -839,7 +839,7 @@ Monismo|Tudo é uma coisa só|2
 Dualismo|Corpo de um lado, mente do outro|2
 Panteísmo|Deus em toda parte, inclusive na pedra|2
 Ateu|Dispensa a hipótese de Deus|1
-Deísmo|Deus deu corda e saiu|2
+Deísmo|Fé num relojoeiro que deu corda e saiu|2
 Agnóstico|Não sabe, e admite|1
 Teísta|Responde que sim à grande pergunta|2
 Materialismo|Histórico, em Marx|2
@@ -871,7 +871,7 @@ Mundo|É tudo o que é o caso, diz o Tractatus|3
 Caso|O mundo é tudo o que ele é, no Tractatus|3
 Ponte|O homem é isso, e não meta, em Zaratustra|3
 Meta|Prefixo do que vem depois da física|2
-Mapa|Não é o território, avisa Korzybski|2
+Mapa|Em Borges, ficou do tamanho do império|3
 Raiz|Espanta Roquentin no parque de Sartre|3
 Roquentin|Sente náusea no romance de Sartre|3
 Bar|Sede da filosofia de botequim|2
@@ -901,7 +901,7 @@ Weber|Sociólogo do desencanto do mundo|2
 Durkheim|Sociólogo que fez do suicídio um fato|2
 Poder|Em Foucault, circula mais do que se possui|2
 Saber|É poder, para Francis Bacon|1
-Biopolítica|Governo dos corpos, em Foucault|2
+Biopolítica|Governo das populações, em Foucault|2
 Discurso|Tem ordem, em Foucault|3
 Arquivo|Foucault escavava nele|3
 Magritte|Trocou cartas com Foucault sobre um cachimbo|2
@@ -916,7 +916,7 @@ Capital|Obra que Marx deixou pela metade|1
 Alienação|Quando o trabalho vira estranho|2
 Mercadoria|Tem fetiche, segundo Marx|2
 Fetiche|Feitiço da mercadoria em Marx|2
-Ópio|Do povo, a religião em Marx|1
+Ópio|Raymond Aron o deu aos intelectuais|3
 Povo|Ópio dele é a religião, em Marx|1
 Mais-valia|O que o patrão não paga, em Marx|2
 Classe|Luta desde sempre, no Manifesto|1
@@ -1004,7 +1004,7 @@ Astrologia|Não falseável, para Popper|2
 Hipótese|Ockham corta a que sobra|2
 Newcomb|Paradoxo de duas caixas e um vidente|3
 Demônio|O (?) de Laplace sabe todo o futuro|2
-Laplace|Dispensou a hipótese de Deus|3
+Laplace|Dono do demônio que prevê tudo|3
 Violinista|Ligado a você no ensaio de Judith Thomson|3
 Bote|Salva-vidas de dilema moral|2
 Omelas|Cidade feliz à custa de uma criança|3
@@ -1012,3 +1012,99 @@ Prisioneiro|Dilema de quem delata ou cala|1
 Pílula|Vermelha ou azul, caverna de Hollywood|1
 Matrix|Caverna de Platão com sobretudo preto|1
 Mente|Fala com o corpo, não se sabe como|2
+Erro|Quem diz que nunca cometeu acaba de cometer|1
+Medo|Faz a sombra do corredor virar monstro|1
+Vida|Sem exame não vale a pena, disse Sócrates|2
+Tudo|Flui, na conta de Heráclito|2
+Livro|Marcado na página 12 desde janeiro|1
+Sábio|Para Sócrates, é quem admite a ignorância|1
+Culpa|Pesa sem ter peso e tira o sono|1
+Exílio|Aristóteles o preferiu à cicuta|2
+Sono|Ataca na página dois do tratado|1
+Dever|Vem antes do lazer, dizia a mãe|1
+Alma|Gêmea, procura-se nos aplicativos|1
+Razão|Na briga do casal, os dois juram ter|1
+Dor|Ensina a gemer, diz o ditado|1
+Fio|Só ele segurava a espada sobre Dâmocles|2
+Maçã|Eva mordeu, embora a Bíblia só diga fruto|2
+Raiva|Loucura breve, para Sêneca|2
+Luxo|Para Diógenes, até a cuia era um|2
+Prova|Quem acusa tem de apresentar|1
+Hora|Kant saía para passear sempre na mesma|2
+Fama|Crie uma e deite-se na cama|1
+Cama|Destino de quem já criou fama|1
+Filho|Cria-se para o mundo, diz a mãe|1
+Mãe|Édipo casou com ela sem saber|2
+Xícara|Cheia, não recebe mais chá, no conto zen|2
+Chá|Transborda no conto do mestre zen|2
+Frase|Atribuída a Clarice, quase nunca é dela|1
+Aspas|Sem elas, a citação vira plágio|1
+Aula|Acontece até quando o aluno dorme|1
+Porquê|A criança sempre quer saber mais um|1
+Ontem|Já foi hoje|1
+Hoje|Ontem, era amanhã|1
+Nunca|Antes tarde do que isso|1
+Dois|Quando um não quer, eles não brigam|1
+Aranha|Arquiteta sem diploma, no canto do teto|1
+Sapo|Engole-se um para evitar briga|1
+Perdão|Se errar é humano, isto é divino|2
+Ciúme|Tempero do namoro que vira veneno|1
+Desejo|Pede-se um ao soprar a velinha|1
+Muro|Quem não se decide sobe nele|1
+Chuva|Cai sobre justos e injustos|2
+Taça|Sócrates esvaziou a dele sem tremer|2
+Robô|Ganhou três leis de Asimov|1
+Sósia|Gêmeo sem parentesco|1
+Boca|Se não fechar, entra mosca|1
+Orelha|Temos duas, para escutar o dobro|1
+Voz|A (?) da consciência costuma falar baixo|1
+Patrão|Fica com a mais-valia|2
+Trono|Quem senta nele raramente é filósofo|2
+Bicho|O homem é um que faz perguntas|1
+Noite|Conselheira de quem dorme antes de decidir|1
+Dia|Colha-o, disse Horácio|2
+Viagem|Kant quase nunca fez uma|2
+Guerra|É de todos contra todos, em Hobbes|2
+Anjo|Dança na cabeça do alfinete|2
+Limbo|Sala de espera de quem não foi batizado|2
+Sopro|Deu vida ao barro, no Gênesis|2
+Adão|Primeiro a pôr a culpa em outra pessoa|1
+Eva|Quis saber mais e perdeu o jardim|2
+Ioga|Filosofia indiana que virou aula na academia|1
+Debate|Nele, ninguém muda de ideia|1
+Sofá|Divã sem analista|1
+Divã|Sofá em que só um fala|1
+Meme|Dawkins criou, a internet espalhou|2
+Bolha|Nela, todos concordam com você|1
+Lei|Igual para todos, no papel|1
+Fim|Justifica os meios, dizem|1
+Sol|Nada de novo debaixo dele|2
+Amigo|Conhece-se no dia da mudança|1
+Sonho|Acaba quando toca o despertador|1
+Peixe|Melhor ensinar a pescar do que dar|1
+Pombo|Joga xadrez, derruba as peças e canta vitória|2
+Ringue|Onde Barthes viu teatro em vez de luta|3
+Senso|O bom, segundo Descartes, todos acham ter|2
+Rumo|Sem ele, qualquer caminho serve|1
+Elogio|A loucura ganhou um de Erasmo|2
+Loteria|Imposto sobre a esperança|2
+Dilúvio|Depois dele, Noé plantou uma vinha|2
+Croce|Italiano que se opôs a Mussolini e a Gentile|3
+Deus|Existe, segundo Anselmo, por definição|2
+Forma|A cadeira perfeita, só no mundo das ideias|2
+Queda|Adão e Eva sofreram a deles|1
+Jonas|Engolido, meditou três dias|1
+Weil|Passou fome por solidariedade em Londres|3
+Morte|Filosofar é aprendê-la, para Montaigne|2
+Hoje|Carpe diem manda colhê-lo|1
+Tédio|Heidegger distingue três, um profundo|3
+Morus|Perdeu a cabeça por Henrique VIII|2
+Hegel|Tese, antítese, síntese, segundo os manuais|2
+Rand|Fez do egoísmo uma virtude|3
+Freud|Terceira ferida no orgulho humano|3
+Fanon|Psiquiatra dos condenados da terra|3
+Zenão|Fundou o estoicismo num pórtico|3
+Marx|Está enterrado em Highgate, com barba e tudo|2
+Limbo|Dante pôs Homero e Platão nele|2
+Juízo|"Todo solteiro é não casado" é um|3
+Pirro|Duvidava até do precipício, dizem|3

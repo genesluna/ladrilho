@@ -2,7 +2,7 @@
 Irã|A Pérsia, desde 1935|2
 Omã|Sultanato na esquina da Arábia|2
 Togo|Tripa de terra entre Gana e Benim|2
-Mali|País de Timbuktu|2
+Mali|Terra do blues do deserto|3
 Peru|Tem Machu Picchu e não tem glu-glu|1
 Cuba|Ilha em forma de crocodilo no Caribe|1
 Chile|País tão comprido que mal cabe no mapa|1
@@ -67,7 +67,7 @@ Malásia|Metade na península, metade em Bornéu|2
 Singapura|Cidade, ilha e país|2
 Indonésia|Mais de 17 mil ilhas|2
 Brunei|Sultanato petrolífero em Bornéu|2
-Filipinas|Arquipélago batizado por um rei espanhol|2
+Filipinas|Arquipélago com nome de rei espanhol|2
 Timor|Leste, onde também se fala português|2
 Austrália|Ilha grande demais para ser ilha|1
 Samoa|Vizinha da linha de data que pulou um dia|2
@@ -154,7 +154,7 @@ Moscou|Terceira Roma, dizem os russos|2
 Budapeste|Duas cidades costuradas pelo Danúbio|2
 Belgrado|Cidade branca onde o Sava encontra o Danúbio|2
 Ancara|Capital turca, para surpresa de Istambul|2
-Istambul|Já foi Bizâncio e Constantinopla|1
+Istambul|Cidade com um pé em cada continente|1
 Cairo|Vizinha das pirâmides|1
 Trípoli|Capital de três cidades, no nome|2
 Túnis|Quase leva o nome do país inteiro|2
@@ -311,7 +311,7 @@ Palmira|Ruínas no deserto sírio|3
 Babel|Torre que explica tanta língua|2
 Ur|Cidade suméria de duas letras|2
 Tiro|Porto fenício da púrpura|3
-Samarcanda|Joia da Rota da Seda|3
+Samarcanda|Azulejo azul no Uzbequistão|3
 # Moedas
 Iene|Paga o sushi em Tóquio|1
 Iuane|Dinheiro com o rosto de Mao|2
@@ -337,14 +337,14 @@ Pula|Moeda de Botsuana que quer dizer chuva|3
 Taka|Paga a costureira em Daca|3
 Peso|Moeda que a balança mexicana aceita|2
 Sol|Moeda do Peru que nasce todo dia|2
-Bolívar|Moeda venezuelana com nome de libertador|2
+Bolívar|Perde zeros em Caracas|2
 Quetzal|Ave e dinheiro da Guatemala|2
 Lempira|Moeda hondurenha com nome de cacique|3
 Colón|Moeda costa-riquenha e um genovês|3
 Balboa|Moeda panamenha que viu o Pacífico|3
 Gourde|Cabaça que virou dinheiro no Haiti|3
 Dólar|Verde, nos Estados Unidos|1
-Euro|Moeda sem rei, só com pontes e janelas|1
+Euro|Dinheiro sem rei na nota, só pontes e janelas|1
 Franco|Moeda suíça e muito sincera|2
 Libra|Moeda, peso e signo|1
 Zloty|Moeda polonesa de nome dourado|3
@@ -404,7 +404,7 @@ Yukon|Rio da corrida do ouro, do Canadá ao Alasca|3
 Zambeze|Rio que despenca em Vitória|2
 Limpopo|Rio do elefante de Kipling|3
 Okavango|Rio que não chega a mar nenhum|3
-Rubicão|Rio que César atravessou sem volta|2
+Rubicão|Riacho italiano de fama enorme|3
 # Rios do Brasil
 Paranaíba|Junta-se ao Grande e forma outro|3
 Parnaíba|Rio do delta entre Piauí e Maranhão|2
@@ -465,7 +465,7 @@ Man|Ilha dos gatos sem rabo|3
 Aruba|Ilha holandesa com sol o ano todo|2
 Curaçao|Ilha do licor azul|2
 Tobago|Ilha sócia minoritária de Trinidad|2
-Martinica|Ilha caribenha que é França|2
+Martinica|Ilha francesa do Caribe e do Monte Pelée|2
 Bermudas|Triângulo ou calça curta|1
 Malvinas|Falklands, para os argentinos|2
 Ceilão|Sri Lanka, no pacote de chá|2
@@ -513,7 +513,7 @@ Malaca|Estreito asiático ou bengala|3
 Golfo|Baía que cresceu|2
 Baía|A (?) de Fundy tem a maior maré do mundo|2
 Fiorde|Vale de geleira invadido pelo mar|2
-Ria|Vale de rio afogado pelo mar|3
+Ria|Vale afogado pelo mar, comum na Galícia|3
 Istmo|Fio de terra que segura dois pedaços|2
 Península|Quase ilha|1
 Cabo|Ponta de terra ou o posto antes de sargento|1
@@ -532,7 +532,7 @@ Preamar|Maré no auge|2
 Baixa-mar|Hora boa de catar siri|2
 Ressaca|Mar bravo ou domingo de manhã|1
 Onda|Sobe, quebra e volta|1
-Corrente|A (?) do Golfo aquece a Europa|2
+Corrente|A (?) do Golfo aquece a Europa|1
 Humboldt|Corrente fria que refresca o Peru|2
 Coral|Animal que constrói barreira|1
 Barreira|A Grande (?) de Corais fica na Austrália|2
@@ -545,7 +545,7 @@ Salinidade|Quase dez vezes maior no Mar Morto|2
 Salina|Lavoura branca de Mossoró|2
 Farol|Pisca na costa para ninguém bater|1
 Atracar|Encostar o navio no cais|1
-Tsunami|Onda de porto, em japonês|1
+Tsunami|O mar recua antes dele|1
 Iceberg|Mostra um décimo do que é|1
 Banquisa|Mar congelado das regiões polares|3
 # Montanhas, desertos e relevo
@@ -562,7 +562,7 @@ Bálcãs|Península de fronteiras complicadas|2
 Rochosas|Montanhas de Denver e de Banff|2
 Etna|Vulcão siciliano que não se aposenta|2
 Vesúvio|Enterrou Pompeia numa tarde|1
-Fuji|Monte sagrado que Hokusai desenhou 36 vezes|1
+Fuji|Ponto mais alto do Japão|1
 Olimpo|Montanha grega de moradores ilustres|2
 Sinai|Península e monte dos dez mandamentos|1
 Ararat|Onde a arca teria encalhado|2
@@ -631,7 +631,7 @@ Caldeira|Vulcão que afundou em si mesmo|2
 Gêiser|Fonte que pontualmente explode|2
 Cinza|Fecha aeroporto quando o vulcão quer|2
 Basalto|Lava fria que deu a terra roxa|2
-Granito|Rocha da pia da cozinha e da lápide|1
+Granito|Rocha da pia que limão não mancha|1
 Gnaisse|Rocha do Corcovado, parente do granito|3
 Arenito|Rocha de Vila Velha|2
 Calcário|Rocha das cavernas e do cimento|2
@@ -644,13 +644,13 @@ Placa|A (?) tectônica anda centímetros por ano|2
 Tremor|A terra o sente antes da mesa|2
 Sismo|Terremoto, para o jornal português|2
 Terremoto|Treino obrigatório nas escolas japonesas|1
-Richter|Americano da escala de terremotos|1
-Epicentro|Bem em cima do foco|2
+Richter|Cada ponto dele treme dez vezes mais|3
+Epicentro|Alfinete no mapa do sismólogo|2
 Pangeia|Continente único antes da separação|2
 Gondwana|Sul da Pangeia|3
 Laurásia|Norte da Pangeia|3
 Manto|Fica entre a crosta e o núcleo|2
-Crosta|Casca do planeta|1
+Crosta|Fina, flutua sobre o manto|2
 Solo|Chão do agrônomo|2
 Húmus|Matéria escura que engorda a terra|2
 Terra roxa|Solo vermelho que italiano batizou|2
@@ -734,7 +734,7 @@ Inverno|Junho no Sul, dezembro no Norte|1
 Verão|Janeiro aqui, julho lá|1
 Solstício|Dia mais longo ou mais curto do ano|2
 Equinócio|Dia e noite empatam|2
-Zênite|Ponto bem acima da cabeça|2
+Zênite|O Sol a pino está nele|2
 Aurora|Boreal, luz dos polos|2
 Isoterma|Linha que une temperaturas iguais|2
 Altitude|Falta de ar em La Paz|2
@@ -863,7 +863,7 @@ Mapuche|Povo que resistiu a incas e espanhóis|3
 Maia|Povo de Chichén Itzá|2
 Asteca|Povo de Tenochtitlán|2
 Inca|Povo de Machu Picchu|1
-Taíno|Povo que recebeu Colombo|3
+Taíno|Deu ao mundo a palavra furacão|3
 Catalão|Língua de Gaudí e de Messi menino|2
 Galego|Quase português, com x em tudo|2
 Farsi|Língua de Teerã|2
@@ -878,7 +878,7 @@ Censo|Pergunta de porta em porta a cada década|1
 Folha|Está na bandeira do Canadá|1
 Dragão|Está na bandeira do Butão|2
 Águia|Pousa na bandeira do México|2
-Cedro|Árvore da bandeira do Líbano|2
+Cedro|Árvore da bandeira do Líbano|1
 Tricolor|Bandeira da França, da Itália e da Irlanda|2
 Listra|A bandeira americana tem treze|1
 Estrela|Cinquenta na bandeira americana|1
@@ -900,7 +900,7 @@ Bandeira|Pico do Caparaó|2
 Marumbi|Pico paranaense de montanhistas|3
 Espinhaço|Serra que corre de Minas à Bahia|3
 Cipó|Serra mineira de cachoeiras|3
-Capivara|Serra piauiense das pinturas|2
+Capivara|Serra em São Raimundo Nonato|3
 Ibiapaba|Serra cearense de clima ameno|3
 Ubajara|Gruta e bondinho no Ceará|3
 Bodoquena|Serra vizinha de Bonito|3
@@ -920,7 +920,7 @@ Saquarema|Lá o surfe tem campeonato mundial|2
 Cabo Frio|Cidade fluminense de água gelada|2
 Arraial do Cabo|Caribe fluminense de água gelada|2
 Bombinhas|Península catarinense de mergulho|3
-Garopaba|Praia catarinense das baleias-francas|3
+Garopaba|Cidade catarinense da Praia da Ferrugem|3
 Imbituba|Porto catarinense das baleias|3
 Cambará|Cidade gaúcha dos cânions|3
 Uruguaiana|Fronteira gaúcha com Paso de los Libres|3
@@ -947,7 +947,7 @@ Holambra|Cidade paulista das flores e dos tamancos|2
 Atibaia|Cidade paulista dos morangos|2
 Campos do Jordão|Inverno chique na serra paulista|1
 Peruíbe|Litoral paulista de lama medicinal|3
-Guarujá|Praia da Baixada Santista|1
+Guarujá|Pérola do Atlântico, na Baixada Santista|1
 Paranaguá|Porto da soja, perto da Ilha do Mel|2
 Morretes|Cidade paranaense do barreado|3
 Suape|Porto pernambucano|3
@@ -999,7 +999,7 @@ Uyuni|Salar boliviano que vira espelho|2
 Lhama|Carteiro peludo dos Andes|1
 Puna|Mal da altitude e planalto andino|3
 Lagoa|Água parada dos Patos|1
-Riacho|Rio que ainda não cresceu|1
+Riacho|Água corrente que ainda não cresceu|1
 Chaco|Planície quente do Paraguai|2
 Llanos|Planícies da Venezuela|3
 Acácia|Árvore onde a girafa almoça|2
@@ -1126,7 +1126,207 @@ Dunas|Atrações móveis de Genipabu|1
 Falésia|Paredão de Canoa Quebrada|1
 Enseada|A (?) de Botafogo tem o Pão de Açúcar ao fundo|1
 Corcovado|Morro de braços abertos|1
-Dedo de Deus|Pico de Teresópolis que aponta para cima|1
+Dedo de Deus|Pico da Serra dos Órgãos que aponta para cima|1
 Minuano|Vento frio do Sul|1
 Terral|Vento que sopra do continente|2
 Milton Santos|Geógrafo baiano que pensou a globalização|2
+Ilha|Cercada de água e de turistas|1
+Rio|Tem leito, mas não dorme|1
+Gelo|Cobre a Antártida e esfria o copo|1
+Frio|Curitiba e Oslo entendem dele|1
+Calor|Assunto de elevador em Cuiabá|1
+Rua|Sem saída, engana o motorista|1
+Hotel|Tem mais estrelas que o céu da cidade|1
+Foto|Nela, o turista segura a torre de Pisa|1
+Guia|Anda na frente do grupo com a bandeirinha|1
+Vila|Cidade pequena, fofoca grande|1
+Sítio|Fim de semana com galinha e mosquito|1
+Camelo|Atravessa o deserto sem parar no posto|1
+Urso|Come mel no desenho e salmão no Alasca|1
+Pizza|Nápoles criou, São Paulo pôs catupiry|1
+Vinho|Leva o nome do Porto, mas nasce no Douro|2
+Régua|Traçou fronteiras na África|2
+Atalho|O canal de Suez é um para os navios|2
+Subida|Em Olinda, espera em toda esquina|1
+Moeda|O euro aposentou várias|1
+Noite|Dura meses no inverno do Polo Norte|1
+Lua|Puxa a maré sem sair do céu|1
+Poeira|O Saara a exporta para a Amazônia|2
+Barco|Em Veneza, para na porta de casa|1
+Âncora|Não deixa o navio passear sozinho|1
+Fonte|Em Roma, engole moedas de turista|1
+Metrô|Em Moscou, parece palácio|2
+Táxi|Amarelo em Nova York, preto em Londres|1
+Bonde|Amarelinho, sobe as ladeiras de Lisboa|1
+Girafa|No safári, espia por cima das árvores|1
+Raio|O Brasil é campeão mundial em receber|2
+Polo|Ali, toda direção é a mesma|2
+Fuso|Faz o réveillon começar na Oceania|2
+Mapa|Dobrado uma vez, nunca mais fecha igual|1
+GPS|Manda virar à direita dentro do rio (sigla)|1
+Onda|Em Nazaré, passa de um prédio|2
+Japão|Lá, o trem pede desculpas por um minuto|1
+Suíça|Neutra, com canivete no bolso|1
+Praia|Mineiro viaja horas por ela|1
+Areia|Volta da viagem dentro do tênis|1
+Mar|Minas tem tudo, menos ele|1
+Fim|Do mundo, para quem chega a Ushuaia|2
+Uva|Pisada com os pés na Serra Gaúcha|1
+Rum|O Caribe em garrafa|2
+Rei|A Suécia tem um, e a França cortou o dela|2
+Via|Expressa, só na madrugada|1
+Voo|Doze horas de joelho espremido até Paris|1
+Ar|Em São Paulo, dá para ver|2
+Taj|(?) Mahal, túmulo feito por amor|1
+Mala|Na volta, nunca fecha como na ida|1
+Fila|Passatempo inglês, por ordem de chegada|2
+Visto|O consulado dá, depois de muita pergunta|1
+Bairro|Em São Paulo, a Liberdade é um|1
+Mirante|Sobe-se até ele para ver de onde se veio|1
+Ponte|Em Veneza, a dos Suspiros dava na cadeia|2
+Cerca|O boi acha o pasto melhor do outro lado dela|1
+Aduana|Quer saber o que você trouxe na mala|2
+Feira|Acorda a rua às cinco da manhã|1
+Banho|De mar, pede sol; de chuva, toalha|1
+Trovão|Assusta o cachorro depois do clarão|1
+Rede|Duas árvores, uma sombra e ela|1
+Onça|Na hora de ela beber água, a coisa é séria|1
+Leão|Cochila enquanto as fêmeas caçam|2
+Zebra|No safári, parece código de barras|1
+Arara|Voa em casal e grita a viagem inteira|1
+Jacaré|Parece tronco boiando, até piscar|1
+Pinguim|Erra a corrente e aparece na praia do Rio|2
+Morsa|Foca de bigode e dentes de elefante|2
+Rena|Na Lapônia, é transporte e também jantar|2
+Canguru|Salta pela Austrália sem dar marcha a ré|1
+Cobra|Não há na Irlanda, e São Patrício leva a fama|2
+Peixe|Cru em Tóquio, moqueca em Vitória|1
+Piranha|Motivo para não pôr o pé na água do Pantanal|1
+Diamante|Vai da mina africana ao dedo da noiva|1
+Sushi|Em Tóquio, come-se com a mão, sem culpa|2
+Queijo|Serro e Canastra disputam o melhor|2
+Tango|Montevidéu jura que também é pai dele|2
+Samba|Nasceu na Bahia ou no Rio, conforme quem conta|1
+Frevo|Olinda inteira no passo, ladeira abaixo|2
+Quimono|Em Quioto, aluga-se por um dia para a foto|2
+Kilt|Mostra o joelho do escocês|2
+Poncho|Cobertor andino com buraco para a cabeça|1
+Chinelo|Sapato social da praia|1
+Barraca|Hotel de lona|1
+Bússola|Aposentada pelo celular, até acabar a bateria|1
+Idioma|A Suíça não se contenta com um: tem quatro|2
+Sotaque|Entrega de onde você é na primeira frase|1
+Navio|Sobe e desce o Panamá por escada de água|2
+Avião|Faz do oceano uma noite mal dormida|1
+Trem|Em Tóquio, tem funcionário para empurrar gente|2
+Ônibus|Na janela dele, o interior passa devagar|1
+Moto|Em Hanói, leva a família inteira|2
+Carro|Em Veneza, não adianta ter|1
+Ciclovia|Faixa vermelha que o pedestre invade|1
+Asfalto|Chega à cidadezinha em ano de eleição|1
+Esquina|Brasília tem fama de não ter|2
+Semáforo|Palco do malabarista|1
+Pedágio|Pausa paga da viagem|1
+Posto|Parada de banheiro e pão de queijo na estrada|1
+Prédio|Tem andar, mas não anda|1
+Janela|Poltrona de quem quer ver a paisagem|1
+Relógio|Londres tem um famoso, com nome de sino|2
+Museu|Em dia de chuva, o turista lembra dele|1
+Castelo|Na Escócia, vem com fantasma|1
+Palácio|Versalhes, com mais espelho que banheiro|2
+Convento|Em Portugal, fazia doce com gema de ovo|2
+Horta|Cheiro-verde a dois passos da cozinha|1
+Pomar|Onde a sobremesa ainda está no pé|1
+Pasto|Derrubou mais Amazônia que qualquer serraria|2
+Palmeira|Dá coco ou açaí, conforme a região|1
+Pinheiro|No Paraná, dá pinhão; na sala, pisca|1
+Bambu|Café da manhã, almoço e jantar do panda|1
+Flor|De cerejeira, faz o Japão parar|2
+Raiz|No mangue, fica de fora da lama|2
+Semente|O vento leva, a chuva acorda|1
+Safra|Alegria na lavoura, fila de caminhão no porto|2
+Milho|No México, vira tortilha; no Nordeste, cuscuz|1
+Cacau|A Bahia planta, a Suíça embrulha|1
+Banana|Carmen Miranda a exportou na cabeça|1
+Pimenta|Na Bahia, "quente" quer dizer que tem|1
+Sombra|Em Cuiabá, a vaga boa é a que tem|1
+Lama|Veste o turista no Mar Morto|2
+Poça|Criança pula dentro, adulto pula por cima|1
+Balde|Com pazinha, faz castelo na areia|1
+Bica|Na trilha, mata a sede sem cobrar|2
+Pouso|Merece palmas de quem tem medo de avião|1
+Bagagem|Vai para Lisboa quando você vai para Roma|2
+Fiscal|Procura queijo na mala de quem desembarca|2
+Turista|Paga para ver o que o morador nem olha mais|1
+Gaúcho|Leva a garrafa térmica até para a praia|1
+Pescador|O peixe dele cresce a cada vez que conta|1
+Quatro|Estações do ano, menos em Belém|1
+Janeiro|Completa o nome do Rio e lota as praias|1
+Siesta|Fecha o comércio espanhol depois do almoço|2
+Azeite|Portugal afoga o bacalhau nele|1
+Trenó|Táxi puxado por cachorros|1
+Esqui|O brasileiro aluga em Bariloche e cai dele|1
+Prancha|Vai no teto do carro e volta com areia|1
+Remo|Cansa o braço de quem alugou o caiaque|1
+Iate|Em Mônaco, fica parado para ser visto|2
+Lancha|Passa rápido e balança o barco dos outros|1
+Timor|Ilha dividida com a Indonésia|2
+Catar|Copa em dezembro|1
+Golfo|México emprestou nome a um|1
+Pouso|Santos Dumont assusta nele|1
+Cheia|Porto Alegre viveu a maior em 2024|2
+Baku|Fórmula 1 entre muralhas e chamas|3
+Onça|Rainha do Pantanal nos passeios de barco|1
+Piauí|Tem o menor litoral do Brasil|2
+Cairo|Trânsito caótico à beira do Nilo|1
+Nauru|País que enriqueceu com cocô de pássaro|3
+Suape|Tubarão, estaleiro e Ipojuca|3
+Minho|Terra do vinho verde|2
+Leito|Seco, vira estrada no sertão|2
+Chuí|Do Oiapoque até ele|1
+Túnis|Fica ao lado das ruínas de Cartago|2
+Chile|Atacama em cima, geleira embaixo|1
+Zloty|Paga o pierogi em Varsóvia|3
+Taiti|Bangalô sobre a água, noivos dentro|1
+Osaka|Rival de Tóquio com letreiro do corredor|3
+Sinop|Capital do Nortão da soja|3
+Geada|Urupema acorda branca com ela|3
+Congo|Brazzaville e Kinshasa se olham pelo rio|2
+Basco|Bilbao fala, Madri não entende|2
+Iglu|Neve por fora, vela por dentro|1
+Souk|Tapete, tempero e pechincha árabe|2
+Sudão|Dois Nilos se encontram na capital|3
+Xingu|Belo Monte barrou|2
+Dinar|Kuwait tem o mais caro|3
+Névoa|São Francisco deu nome próprio à dela|3
+Texas|Alamo, petróleo e chapelão|1
+Rúpia|Bollywood fatura nela|1
+Tietê|Marginal paulistana|1
+Douro|Vinhedo em degraus, barco rabelo|2
+Queda|Iguaçu tem duzentas e tantas|2
+Petra|Indiana Jones foi a cavalo até ela|1
+Havaí|Pearl Harbor e colar de flores|1
+Tejo|Passa por Toledo antes de Lisboa|2
+Utah|Lago salgado e arcos de pedra|3
+Praga|Ponte Carlos e cerveja barata|2
+Angra|Usina nuclear com vista para o mar|1
+Riga|Art nouveau à beira do Báltico|3
+Pampa|Coxilha, minuano e chimarrão|1
+Baía|Todos os Santos cabem nela|1
+Föhn|Derrete a neve suíça num dia|3
+Gruta|Bonito tem uma de lago azul|1
+Samoa|Rugby, tatuagem e The Rock|3
+Belém|Tacacá na hora da chuva|1
+Fiji|Água mineral cara vem de lá|2
+Turfa|Irlandês seca e queima na lareira|3
+Índia|Passou a China em gente|1
+Zulu|Hora de Greenwich, para o piloto|3
+Dique|Sem ele, Amsterdã vira aquário|1
+Rand|Ouro de Joanesburgo e troco na padaria|3
+Horn|Velejador ganha brinco ao dobrar|3
+Esqui|Teleférico leva, gravidade traz|1
+Fuji|Vulcão que sai na foto do trem-bala|1
+Palau|Mergulho com águas-vivas que não queimam|3
+Monte|Roraima, com três países em cima|2
+Assuã|Lago Nasser nasceu dela|3
+Cariri|Fica aos pés da Chapada do Araripe|3

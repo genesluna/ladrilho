@@ -1,6 +1,6 @@
 # Brasil: do barroco ao simbolismo
 Gregório|Matos, o Boca do Inferno|2
-Vieira|Padre que pregou aos peixes|2
+Vieira|Fernando Pessoa o coroou imperador da língua|3
 Sermão|Vieira fez um aos peixes|1
 Boca|Do Inferno, apelido de Gregório de Matos|2
 Marília|Musa de Dirceu|2
@@ -34,7 +34,7 @@ Navio|Negreiro, em Castro Alves|1
 Condor|Ave da poesia de Castro Alves|2
 Sousândrade|Maranhense que pôs Wall Street em verso|3
 Guesa|Errante de Sousândrade|3
-Firmina|Maria dos Reis, autora de Úrsula|3
+Firmina|Maranhense pioneira do romance abolicionista|3
 Olavo|Prenome de quem ouvia estrelas|2
 Estrela|Bilac a ouvia, Macabéa teve a sua hora|2
 Correia|Raimundo, o das pombas|3
@@ -50,9 +50,9 @@ Marfim|Material da torre dos poetas distantes|1
 Simbolismo|Escola da névoa, do som e da sinestesia|2
 Romantismo|Escola do amor fatal e da tosse|1
 Realismo|Brás Cubas o inaugurou depois de morto|1
-Naturalismo|Romance em que o meio explica tudo|2
+Naturalismo|Escola em que o meio explica tudo|2
 Escarro|Sucede o beijo em Augusto dos Anjos|2
-Eu|Único livro de Augusto dos Anjos|2
+Eu|Pronome do narrador-personagem|2
 Bertoleza|Quitandeira traída em O Cortiço|3
 Romão|João, dono do cortiço|2
 Jerônimo|Português que o cortiço abrasileirou|3
@@ -124,7 +124,7 @@ Blau|Vaqueano narrador de Simões Lopes Neto|3
 Salamanca|A (?) do Jarau é lenda gaúcha|3
 Modernismo|Teve a sua semana em 1922|1
 Pauliceia|Mário de Andrade a viu desvairada|2
-Amar|Verbo intransitivo de Mário de Andrade|1
+Amar|Fräulein ensinou a Carlos|3
 Elza|Governanta de Amar, Verbo Intransitivo|3
 Klaxon|Buzina e revista modernista|3
 Antropofagia|Oswald queria devorar a cultura alheia|2
@@ -144,7 +144,7 @@ Porquinho|Da-índia, primeira namorada de Bandeira|2
 Romanceiro|Cecília contou nele a Inconfidência|2
 Murilo|Mendes da poesia ou Rubião dos contos|2
 Jorge|De Lima ou Amado|1
-José|E agora?, perguntou Drummond|1
+José|A festa acabou, a luz apagou|2
 Raimundo|Rima que não seria solução para Drummond|2
 Quadrilha|João amava Teresa nesta de Drummond|1
 Lili|Não amava ninguém na Quadrilha|2
@@ -266,7 +266,7 @@ Raduan|Nassar de Lavoura Arcaica|3
 Nassar|Trocou os romances pela fazenda|3
 Cólera|Nassar pôs num copo, Gabo no amor|2
 Lavoura|A (?) de Raduan Nassar é arcaica|2
-Caio|Fernando Abreu|2
+Caio|Abreu de Morangos Mofados|2
 Morango|Mofado em Caio Fernando Abreu|2
 Abreu|Casimiro ou Caio Fernando|2
 Noll|João Gilberto de Harmada|3
@@ -300,7 +300,7 @@ Avesso|Lado da pele em Jeferson Tenório|1
 Ruffato|Luiz de Eles Eram Muitos Cavalos|3
 Scliar|Pôs um centauro no jardim|2
 Centauro|Nasceu no jardim de Scliar|1
-Alquimista|Paulo Coelho o levou às pirâmides|1
+Alquimista|Paulo Coelho o deixou perto das pirâmides|1
 Brida|Bruxa de Paulo Coelho|2
 # Infantojuvenil brasileiro
 Marmelo|Vem entre Marcelo e Martelo|1
@@ -415,7 +415,7 @@ Safo|Poeta da ilha de Lesbos|2
 Ovídio|Autor das Metamorfoses|2
 Horácio|Mandou aproveitar o dia, em latim|2
 Catulo|Poeta de Lésbia, ou o da Paixão Cearense|3
-Ésquilo|Autor da Oresteia|2
+Ésquilo|Morto por uma tartaruga, diz a lenda|3
 Sófocles|Grego que complicou a família de Édipo|2
 Eurípides|Grego que escreveu As Bacantes|2
 Lisístrata|Líder da greve das esposas gregas|3
@@ -509,7 +509,7 @@ Conrad|Polonês que foi ao coração das trevas|2
 Kurtz|O horror! O horror!, disse no Congo|3
 Jim|Lorde de Conrad|2
 Kipling|Pai de Mogli|2
-Mogli|Menino criado por lobos|1
+Mogli|Kipling o criou, Akela o aceitou|2
 Kim|Espião menino de Kipling|3
 Balu|Urso que ensina a lei da selva|2
 Bagheera|Pantera-negra de Mogli|2
@@ -566,7 +566,7 @@ Toalha|Item indispensável ao mochileiro galáctico|2
 Marvin|Androide paranoide do Guia do Mochileiro|2
 Vogon|Autor da terceira pior poesia do universo|3
 Gaiman|Neil de Coraline e Deuses Americanos|2
-Coraline|Achou outra mãe com olhos de botão|2
+Coraline|Porta trancada e gato falante|2
 Hobbit|Baixinho de pés peludos|1
 Condado|Terra natal de Frodo|2
 Sauron|Senhor dos anéis, no sentido literal|2
@@ -579,7 +579,7 @@ Smaug|Dragão que dormia sobre ouro|3
 Balrog|Demônio de fogo das minas de Moria|3
 Ent|Árvore que fala devagar em Tolkien|3
 Orc|Soldado feioso de Mordor|2
-Anel|Um para a todos governar|1
+Anel|Gollum chama de precioso|1
 # França
 Rabelais|Pai de Gargântua|3
 Gargântua|Gigante comilão de Rabelais|3
@@ -658,7 +658,7 @@ Gregor|Samsa, atrasado para o trabalho|2
 Praga|Cidade de Kafka e do Golem|1
 Processo|Kafka não terminou, e o réu nunca o leu|1
 Castelo|Agrimensor de Kafka nunca entrou nele|2
-Inseto|Forma em que Gregor Samsa acordou|1
+Inseto|Samsa virou um, e Kafka não disse qual|1
 Brod|Amigo que desobedeceu Kafka e o publicou|3
 Heidi|Menina dos Alpes de Johanna Spyri|1
 Ende|Michael da História sem Fim|3
@@ -755,9 +755,9 @@ Alcott|Autora de Mulherzinhas|3
 Jo|A escritora entre as Mulherzinhas|3
 Baum|Inventou um mágico em Oz|3
 Oz|Fim da estrada de tijolos amarelos|1
-Dorothy|Chegou a Oz de furacão|2
-Totó|Cachorro de Dorothy|1
-Espantalho|Queria um cérebro em Oz|1
+Dorothy|Chegou a Oz de tornado|2
+Totó|Mordeu a perna da Bruxa Má|2
+Espantalho|Faz plantão no milharal|1
 Percy|Jackson, filho de Poseidon|2
 Bella|Dividida entre vampiro e lobisomem|2
 # América hispânica e Espanha
@@ -912,7 +912,7 @@ Monóstico|Estrofe de um verso só|3
 Quintilha|Cinco versos numa estrofe|2
 Cancioneiro|Coletânea medieval de cantigas|2
 Poética|Tratado de Aristóteles sobre a tragédia|2
-Estilo|É o homem, disse Buffon|2
+Estilo|Queneau exercitou o dele 99 vezes|3
 # Prosa e gêneros
 Folhetim|Romance em pedaços no rodapé do jornal|1
 Capítulo|Só mais um, promete o leitor|1
@@ -928,7 +928,7 @@ Foco|O (?) narrativo pode ser em primeira pessoa|1
 Digressão|Hábito de Brás Cubas e de Sterne|2
 Desfecho|O spoiler o entrega antes da hora|2
 Suspense|Poe o servia em conta-gotas|1
-Terror|Gênero de Stephen King|1
+Terror|Gênero de Stephen King e fase de Robespierre|1
 Policial|Gênero com cadáver no primeiro capítulo|1
 Gótica|Literatura de castelo, porão e ventania|2
 Fantasia|Gênero de mapas nas primeiras páginas|1
@@ -982,7 +982,7 @@ Volume|Livro, ou botão do rádio|1
 Brochura|Livro de capa mole|2
 Tiragem|Quantos saíram da gráfica|1
 Edição|A primeira (?) vale mais no sebo|1
-Prelo|No (?), prestes a sair|2
+Prelo|O livro sai dele com cheiro de tinta|3
 Prensa|Gutenberg adaptou a do vinho|1
 Gutenberg|Imprimiu a Bíblia de 42 linhas|1
 Tipo|Letra de chumbo|2
@@ -990,7 +990,7 @@ Incunábulo|Livro impresso antes de 1501|3
 Códice|Aposentou o rolo|3
 Pergaminho|Pele que guardava texto|1
 Papiro|Planta do Nilo que virou papel|1
-Palimpsesto|Pergaminho raspado e reescrito|2
+Palimpsesto|Texto por baixo de outro texto|3
 Iluminura|Ornamento de manuscrito medieval|2
 Copista|Impressora humana do mosteiro|1
 Escriba|Funcionário das letras no Egito|1
@@ -1010,8 +1010,8 @@ Editor|Diz ao autor para cortar|1
 Tradutor|Traidor, no trocadilho italiano|1
 Leitor|Baudelaire o chamou de hipócrita|1
 Autor|Morreu, segundo Barthes|1
-Barthes|Decretou a morte do autor|2
-Sebo|Livraria de segunda mão|1
+Barthes|Fragmentou o discurso amoroso|3
+Sebo|Cheiro de papel velho e dedicatória alheia|1
 Traça|Leitora que devora os clássicos|1
 Livraria|Entra-se para olhar, sai-se com sacola|1
 Estante|Mostra o que se leu e o que se comprou|1
@@ -1024,7 +1024,7 @@ ISBN|RG do livro (sigla)|1
 Kindle|Estante inteira que precisa de tomada|1
 Bolso|Formato de livro para ônibus|1
 Antologia|Buquê de textos, na raiz grega|1
-Coletânea|Reunião de textos em um volume|1
+Coletânea|Disco de sucessos, ou reunião de textos|1
 Fac-símile|Cópia que imita até a mancha|2
 Autógrafo|Motivo da fila no lançamento do livro|1
 Encalhe|Pesadelo do editor|2
@@ -1165,7 +1165,7 @@ Frankenstein|Sobrenome do criador, não da criatura|1
 Plágio|Homenagem sem aspas|2
 Ode|Poema de quem veio elogiar|2
 Musa|São nove, e nenhuma cumpre prazo|1
-Poema|Tem pés, mas não anda|2
+Poema|Tem pés e versos, mas não anda|2
 Poeta|Finge a dor que deveras sente, diz Pessoa|1
 Verso|Linha de quem rima, ou costas da folha|1
 Rima|Une "amor" e "dor" há séculos|1
@@ -1222,7 +1222,7 @@ Eurídice|Perdida porque o marido se virou|2
 Édipo|Decifrou a esfinge e não se decifrou|1
 Esfinge|Devora quem não acerta o enigma|1
 Jocasta|Mãe e esposa na peça de Sófocles|2
-Antígona|Enterrou o irmão contra a lei de Creonte|2
+Antígona|Filha e irmã de Édipo|2
 Creonte|Tio de Antígona, rei de Tebas|3
 Tebas|Cidade grega do rei Édipo|2
 Electra|Irmã de Orestes, à espera de vingança|2
@@ -1235,10 +1235,10 @@ Dédalo|Projetista do labirinto de Creta|2
 Ariadne|Deu o fio a Teseu|2
 Teseu|Matou o Minotauro|1
 Minotauro|Morador do labirinto|1
-Narciso|Apaixonou-se pelo próprio reflexo|1
+Narciso|Eco definhou de amor por ele|2
 Eco|Ninfa que só repetia|2
 Pégaso|Cavalo com asas|1
-Sátiro|Metade homem, metade bode, todo festa|2
+Sátiro|Pés de cabra, flauta e segundas intenções|2
 Fauno|Teve a tarde musicada por Debussy|2
 Ninfa|Divindade de bosques e fontes|1
 Apolo|Deus da lira e chefe das musas|1
@@ -1246,12 +1246,12 @@ Eros|Flecheiro que os romanos chamavam Cupido|1
 Hermes|Mensageiro de sandálias aladas|1
 Zeus|Virou touro, cisne e chuva de ouro|1
 Hera|Esposa ciumenta do Olimpo|1
-Leda|Seduzida por um cisne|2
+Leda|Pôs ovos e teve gêmeos|3
 Europa|Princesa levada por um touro|2
 Dafne|Virou loureiro para fugir de Apolo|2
 Psique|Amada de Eros que acendeu a lâmpada|2
 Pandora|Abriu o que não devia|1
-Sísifo|Camus o imaginou feliz, rolando a pedra|1
+Sísifo|Enganou a morte e ganhou uma pedra|3
 Tântalo|Fruta e água fugiam dele|3
 Prometeu|Roubou o fogo e pagou com o fígado|1
 Atlas|Titã que carrega o céu|1
@@ -1307,8 +1307,8 @@ Yorick|Dono do crânio que Hamlet segura|3
 Verona|Cidade de Capuletos e Montecchios|1
 Elsinore|Castelo assombrado de Hamlet|3
 Molière|Passou mal em cena no Doente Imaginário|2
-Tartufo|Falso devoto de Molière|2
-Racine|Autor de Fedra|3
+Tartufo|Molière o pôs a rezar de olho na dona da casa|3
+Racine|Rival de Corneille no palco de Luís XIV|3
 Fedra|Apaixonou-se pelo enteado|3
 Cyrano|Nariz enorme, versos maiores ainda|2
 Roxane|Amada por trás dos versos de Cyrano|3
@@ -1507,3 +1507,77 @@ Katniss|Arqueira dos Jogos Vorazes|2
 Jabuti|Prêmio literário de casco|1
 Nobel|Tolstói nunca ganhou, Dylan sim|1
 Herói|Aquiles, Ulisses ou Batman|1
+Amado|Inventou Quincas, Pedro Bala e Dona Flor|1
+Swann|Sofre por Odette|3
+Snape|"Sempre", respondeu a Dumbledore|2
+Mogli|Shere Khan quer comê-lo|1
+Jacó|Trabalhou sete anos por Raquel|2
+Athos|Amou Milady antes dos outros|3
+Dante|Amou Beatriz de longe|1
+Eliot|Abril é o mais cruel dos meses, para ele|2
+Ítaca|Penélope tece lá|1
+Alice|Tomou chá com o Chapeleiro|1
+Verne|Pôs Nemo no fundo do mar|1
+Lewis|Amigo de Tolkien que criou o guarda-roupa|2
+Lupin|Gentil-homem que deixa cartão ao roubar|2
+Harry|Cicatriz de raio na testa|1
+Smaug|Bilbo rouba uma taça dele|2
+Édipo|Casou sem saber com a mãe|1
+Kafka|Pediu a Max Brod que queimasse tudo|2
+Oskar|Quebra vidro com o grito em Danzig|3
+Lenço|Bordado de morangos que Iago fez roubar|3
+Graal|Percival viu e não perguntou|3
+Hyde|Jekyll some e ele aparece|1
+Twain|Pseudônimo tirado do rio Mississippi|3
+Wonka|Cinco bilhetes dourados levam a ele|1
+Ícaro|O pai mandou voar pela altura do meio|1
+Frost|Muro bom faz bom vizinho, em seu poema|3
+Nobel|Sartre recusou|1
+Romeu|Escalou a sacada dos Capuleto|1
+Chicó|Teve um cavalo bento, garante|2
+Swift|Propôs comer crianças, com ironia|2
+Jasão|Levou o velocino e largou Medeia|2
+Teseu|Abandonou Ariadne em Naxos|2
+Lorca|Fuzilado em Granada em 1936|2
+Palha|Material da casa do porquinho apressado|1
+Gimli|Amigo improvável de Legolas|2
+Wells|Marcianos invadiram o rádio por causa dele|2
+Huck|Desce o Mississippi de jangada com Jim|2
+Benta|Conta histórias no Sítio|1
+Byron|Morreu na Grécia, por ela|2
+Zelda|Escreveu "Esta Valsa É Minha"|3
+Pippi|Levanta o cavalo com um braço|2
+Midas|Transformou o jantar em metal|1
+Satã|No poema, prefere reinar no inferno a servir|3
+Troia|Schliemann a achou com Homero na mão|2
+Pound|Poeta preso numa jaula em Pisa|3
+Index|Galileu e Flaubert foram parar nele|3
+Frodo|Sam o carrega montanha acima|1
+Wendy|Darling que virou mãe dos meninos perdidos|2
+Plath|Esther Greenwood é seu duplo|3
+Gógol|Vendia almas mortas|2
+Tebas|Antígona enterra o irmão às portas dela|2
+Crime|Raskólnikov comete o dele com machado|1
+Hilda|Furacão de Roberto Drummond|2
+Esopo|Pôs lebre e tartaruga para correr|1
+Fênix|Mora no escritório de Dumbledore|1
+Runa|Escrita no mapa do anão Thorin|3
+Páris|Deu a maçã à mais bela|2
+Wilde|Preso em Reading por amar|2
+Rubem|Mandrake, advogado, é criação dele|2
+Defoe|Deixou Crusoé 28 anos na ilha|2
+Doyle|Médico que inventou um detetive|1
+King|Palhaço no bueiro é ideia dele|1
+Atena|Fez de Aracne uma aranha|2
+Luísa|Juliana lhe roubou as cartas|3
+Pamuk|Abriu um museu para seu romance|3
+Piñon|Primeira mulher a presidir a Academia|2
+Brás|Tentou inventar um emplasto|1
+Tanka|Trinta e uma sílabas japonesas|3
+Bilac|Achava a língua "última flor do Lácio"|1
+Górki|Máximo, amigo de Tolstói e de Lênin|3
+Grass|Descascou a cebola da memória|3
+Primo|Levi, o químico de Auschwitz|2
+Dupin|Investigou um orangotango|3
+Contar|Xerazade fazia isso para não morrer|2
+Pata|Mãe de quem virou cisne|2

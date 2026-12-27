@@ -91,6 +91,7 @@ function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeI
   return (
     <fieldset className="themes">
       <legend>Temas</legend>
+      <small>Outras palavras completam os cruzamentos. Com mais temas, a grade varia mais.</small>
       {option(THEMES[0], true)}
       {THEME_GROUPS.map((g) => (
         <div key={g.id} role="group" aria-label={g.name}>
@@ -195,6 +196,11 @@ function SceneryField({ scenery, change }: { scenery: SceneryPick; change: (s: S
   );
 }
 
+function startLabel(dealing: boolean, again: boolean): string {
+  if (dealing) return 'Montando a grade…';
+  return again ? 'Jogar de novo' : 'Começar';
+}
+
 export function Setup() {
   const themes = useStore((s) => s.themes);
   const pages = useStore((s) => s.pages);
@@ -228,7 +234,7 @@ export function Setup() {
       <PagesField pages={pages} change={(next) => pick({ pages: next })} />
       {error && <p className="err" role="alert">{error}</p>}
       <button className="btn primary big" disabled={dealing} onClick={() => send({ t: 'start' })}>
-        {dealing ? 'Montando a grade…' : again ? 'Jogar de novo' : 'Começar'}
+        {startLabel(dealing, again)}
       </button>
     </div>
   );

@@ -2,7 +2,7 @@
 Set|Lugar da filmagem, onde se pede silêncio|1
 Câmera|Encará-la é quebrar a quarta parede|1
 Ação|Grito do diretor, ou gênero de explosões|1
-Lente|Olho de vidro da câmera|1
+Lente|Grande angular, estica o nariz de perto|2
 Foco|Nitidez da imagem ou da reunião|1
 Luz|Vem antes de "câmera, ação"|1
 Filtro|Suaviza a luz, o café e o Instagram|1
@@ -86,9 +86,9 @@ Cliffhanger|Deixa o herói pendurado até a semana que vem|2
 Reviravolta|Especialidade de Shyamalan|1
 Créditos|Passam rápido enquanto a sala esvazia|1
 Letreiro|Hollywood tem um no morro|1
-Título|No Brasil, costuma ganhar subtítulo|1
-Cartaz|Rosto do filme na porta do cinema|1
-Pôster|Saul Bass fez o de Um Corpo que Cai|1
+Título|No Brasil, vira outro e às vezes conta o fim|2
+Cartaz|Filme em (?) ainda está passando|1
+Pôster|Cartaz que vira quadro no quarto do fã|1
 Locação|Set que não foi construído|2
 Estúdio|Fábrica de filmes com cidade falsa|1
 Orçamento|Estoura antes do último dia de filmagem|1
@@ -125,7 +125,7 @@ Cinemão|Produção de muita verba, em tom de desdém|2
 # Gêneros, mercado e prêmios
 Suspense|Bomba sob a mesa, ensinava Hitchcock|1
 Terror|Não desça ao porão|1
-Horror|Gênero de Lovecraft e de casa mal-assombrada|1
+Horror|Cósmico, nos contos de Lovecraft|2
 Comédia|Raramente ganha o Oscar|1
 Aventura|Indiana Jones, sem plano de saúde|1
 Guerra|Gênero de Dunkirk e Platoon|1
@@ -161,7 +161,7 @@ Hollywood|Bairro com letreiro no morro|1
 Bollywood|Mumbai, com canto e dança|1
 Paramount|Estúdio da montanha estrelada|2
 Leão|Ruge antes dos filmes da Metro|1
-Metro|Estúdio do leão, ou cem centímetros|1
+Metro|Estúdio do leão, ou trem da cidade|1
 Fox|Estúdio de holofotes e fanfarra|2
 Warner|Estúdio do Pernalonga e de Harry Potter|1
 Disney|Dono do rato e, hoje, de meio cinema|1
@@ -260,7 +260,7 @@ Napalm|Perfume matinal do coronel Kilgore|2
 Selva|Cenário de Platoon e Predador|1
 Cavalo|Cabeça na cama em O Poderoso Chefão|1
 Cannoli|Leve o doce, deixe a arma|3
-Padrinho|Vito Corleone, no original|1
+Padrinho|O Poderoso Chefão, em Portugal|2
 Máfia|Família que resolve tudo em família|1
 Gato|Ocupa o colo de Vito Corleone na abertura|1
 Táxi|Escritório noturno de Travis Bickle|2
@@ -283,7 +283,7 @@ Pião|Será que para, no fim de A Origem?|2
 Sonho|Matéria-prima de A Origem|1
 Sabão|Produto feito pelo Clube da Luta|2
 Clube|Da Luta, do qual não se fala|1
-Luta|Clube secreto de Tyler Durden|1
+Luta|Tyler Durden abriu um clube dela|2
 Tatuagem|Memória na pele em Amnésia|1
 Amnésia|Filme contado de trás para a frente|2
 Polaroid|Foto que ajuda a memória de Leonard|2
@@ -321,7 +321,7 @@ Veludo|Azul em David Lynch|2
 Orelha|Achada na grama em Veludo Azul|2
 Estrada|De tijolos amarelos ou perdida, em Lynch|2
 Mulholland|Cidade dos Sonhos, no original de Lynch|3
-Sapo|Chovem aos montes em Magnólia|2
+Sapo|Chove aos montes em Magnólia|2
 Magnólia|Flor com chuva de sapos|2
 Pantera|Cor-de-rosa em filme de Peter Sellers|1
 Diamante|A primeira Pantera Cor-de-Rosa era um|1
@@ -350,7 +350,7 @@ Lata|Material do homem sem coração em Oz|1
 Oz|Mágico que era só um homem atrás da cortina|1
 Dorothy|Não estava mais no Kansas|1
 Kansas|Estado sem cores de Dorothy|1
-Totó|Cachorro de Dorothy, ou cineasta mirim|1
+Totó|Menino da cabine em Cinema Paradiso|1
 Tara|Fazenda de Scarlett O'Hara|2
 Cortina|Virou vestido de Scarlett O'Hara|2
 Vento|Levou tudo com Clark Gable|1
@@ -576,7 +576,7 @@ Laura|Retrato que enfeitiça detetive, ou a Palmer|3
 Rebecca|Nunca aparece, mas assombra Manderley|3
 Marnie|Ladra de Hitchcock com pavor de vermelho|3
 Festim|Diabólico em Hitchcock|2
-Corda|Título original de Festim Diabólico|3
+Corda|Arma do crime em Festim Diabólico|3
 Marion|Rouba 40 mil e para no motel errado|3
 Travis|Motorista insone de Taxi Driver|2
 Montana|Tony, o Scarface|2
@@ -657,8 +657,8 @@ Gladiador|Maximus, por força do ofício|1
 Maximus|General que virou escravo que virou gladiador|2
 Coliseu|Local de trabalho do gladiador Maximus|1
 Areia|Maximus a esfrega nas mãos antes da luta|1
-Biga|Carro da corrida mais famosa de Ben-Hur|2
-Ben-Hur|Charlton Heston de biga|1
+Biga|Ben-Hur corria com o dobro de cavalos|3
+Ben-Hur|Charlton Heston de quadriga|1
 Espártaco|Todos dizem ser ele|2
 Lawrence|T. E. no deserto, de olhos azuis|2
 Zelig|Homem-camaleão de Woody Allen|3
@@ -677,7 +677,7 @@ Platoon|Oliver Stone no Vietnã|2
 Dunkirk|Praia cercada, em três tempos, por Nolan|2
 Interestelar|Um pai atravessa o buraco de minhoca|2
 Lebowski|Só queria o tapete de volta|3
-Dude|Apelido do grande Lebowski|3
+Dude|Apelido do Lebowski que joga boliche|3
 Boliche|Esporte do Dude|2
 Whiplash|Baterista contra professor tirano|2
 Birdman|Super-herói em decadência na Broadway|2
@@ -930,7 +930,7 @@ Dustin|Menino sem dentes de Stranger Things|3
 Hawkins|Cidade do Mundo Invertido|3
 Demogorgon|Monstro cuja cabeça abre em flor|3
 Waffle|Café da manhã de Eleven|2
-Coroa|Série de Claire Foy e Olivia Colman|2
+Coroa|Claire Foy a passou para Olivia Colman|2
 Lasso|Ted, técnico otimista|3
 Carmy|Chef estressado de O Urso|3
 Chef|Vem depois do "sim" na cozinha de O Urso|1
@@ -1010,7 +1010,7 @@ Karim|Aïnouz de Madame Satã|3
 Satã|Madame da Lapa, papel de Lázaro Ramos|2
 Lázaro|Ramos que copiava|2
 Ramos|Lázaro, ou o autor filmado em Vidas Secas|2
-Selton|Mello de O Palhaço|2
+Selton|Voz de Kuzco e cara de Chicó|2
 Mello|Selton, o Chicó do cinema|2
 Arraes|Guel de O Auto da Compadecida|3
 Santoro|Rodrigo que foi Xerxes|2
@@ -1018,7 +1018,7 @@ Xerxes|Rei persa de Rodrigo Santoro|3
 Montenegro|Fernanda indicada por Central do Brasil|1
 Torres|Fernanda de Ainda Estou Aqui|1
 Fernanda|Mãe ou filha, as duas foram ao Oscar|1
-Eunice|Paiva em Ainda Estou Aqui|2
+Eunice|Papel de Fernanda, a filha e a mãe|2
 Leila|Diniz de Todas as Mulheres do Mundo|2
 Diniz|Leila que foi grávida à praia de biquíni|2
 Furtado|Jorge de Ilha das Flores|3
@@ -1048,7 +1048,7 @@ Defunto|Sucupira não tinha um para o cemitério|1
 Isaura|Escrava de Lucélia Santos vista na China|1
 Lucélia|Santos, estrela da Escrava Isaura|2
 Leôncio|Senhor cruel da escrava Isaura|2
-Juma|Marruá que vira onça|2
+Juma|Cristiana Oliveira e Alanis Guillen a viveram|2
 Onça|Forma de Juma quando fica com reiva|1
 Pantanal|Novela de águas, onças e banhos de rio|1
 Tufão|Marido enganado de Carminha|2
@@ -1063,7 +1063,7 @@ Crô|Mordomo fiel de Tereza Cristina|2
 Félix|Jogou a sobrinha na caçamba|2
 Caçamba|Berço improvisado por Félix|1
 Fátima|Maria que vendeu a casa da mãe em Vale Tudo|2
-Lineu|Fiscal sanitário da Grande Família|2
+Lineu|Marido da Nenê e sogro do Agostinho|1
 Agostinho|Taxista de camisa estampada, genro de Lineu|2
 Tuco|Filho folgado de Lineu, ou pistoleiro feio|2
 Nenê|Dona da casa da Grande Família|2
@@ -1075,10 +1075,10 @@ Rui|Noivo de Vani|3
 Raimundo|Professor da Escolinha, com salário ó|1
 Anysio|Chico de mais de duzentos personagens|1
 Bozó|Dizia trabalhar na Globo|2
-Jô|Viva o Gordo, e um beijo dele|1
+Jô|Entrevistava com caneca e sexteto|2
 Gordo|Beijo de Jô, ou par do Magro|1
 Magro|Stan Laurel, no Brasil|1
-Nino|Aprendiz de feiticeiro de trezentos anos|2
+Nino|Morava no Castelo Rá-Tim-Bum|1
 Morgana|Bruxa do Castelo Rá-Tim-Bum|2
 Castelo|Rá-Tim-Bum, com porteiro de senhas|1
 Celeste|Cobra cor-de-rosa do Castelo Rá-Tim-Bum|2
@@ -1106,11 +1106,11 @@ Rosebud|Última palavra do cidadão Kane|3
 Hitchcock|Fazia pontas nos próprios filmes de suspense|1
 Kubrick|Dirigiu uma odisseia, um hotel e uma laranja|2
 Kurosawa|Diretor dos sete samurais|2
-Ator|Vive de ser outra pessoa|1
+Ator|Chora quando mandam|1
 Atriz|Fernanda Montenegro, por ofício|1
 Roteiro|O filme antes do filme|1
 Elenco|Escalação do filme|1
-Figurino|Roupa do personagem|1
+Figurino|Entrega a época antes da primeira fala|2
 Cenário|Mobília da ficção|1
 Estreia|Noite de nervos no teatro|1
 Ribalta|Luzes de Chaplin|2
@@ -1141,7 +1141,7 @@ Lumière|Irmãos que filmaram a chegada do trem|2
 Méliès|Acertou um foguete no olho da Lua|3
 Chaplin|Vagabundo de bengala e coco|1
 Carlitos|Nome brasileiro do vagabundo de Chaplin|1
-Garoto|Órfão criado por Carlitos|2
+Garoto|Bebê abandonado que Carlitos criou|2
 Keaton|Buster, o que nunca ria|3
 Eisenstein|Filmou a escadaria de Odessa|2
 Lang|Diretor de Metrópolis|3
@@ -1173,7 +1173,7 @@ Solaris|Planeta oceano de Lem|3
 Ozu|Câmera na altura do tatame|3
 Miyazaki|Mestre da viagem de Chihiro|2
 Totoro|Vizinho peludo da floresta|2
-Akira|Moto vermelha em Neo-Tóquio|2
+Akira|Kurosawa dos sete samurais|2
 Rashomon|Um crime, quatro versões|3
 Godzilla|Lagarto que pisa em Tóquio|1
 Parasita|Família coreana no porão alheio|1
@@ -1216,12 +1216,12 @@ Glauber|Uma câmera na mão, uma ideia na cabeça|2
 Rocha|Sobrenome do diretor de Terra em Transe|2
 Central|Estação de Walter Salles|1
 Salles|Diretor de Ainda Estou Aqui|1
-Dora|Escreve cartas em Central do Brasil|2
+Dora|Exploradora de mochila falante|1
 Josué|Menino que procura o pai em Central do Brasil|2
 Bacurau|Vilarejo que some do mapa|2
 Coutinho|Documentarista de Edifício Master|3
 Mazzaropi|Jeca do cinema nacional|2
-Chanchada|Comédia da Atlântida|2
+Chanchada|Oscarito e Grande Otelo reinavam nela|2
 Oscarito|Parceiro de Grande Otelo|2
 Trapalhões|Didi, Dedé, Mussum e Zacarias|1
 Mussum|Cacildis, era um trapalhão|1
@@ -1229,11 +1229,11 @@ Didi|Trapalhão cearense|1
 Odete|Roitman: quem a matou?|1
 Nazaré|Vilã de escada e meme|2
 Viúva|Porcina, a que foi sem nunca ter sido|2
-Carminha|Vilã de Avenida Brasil|1
+Carminha|Adriana Esteves no lixão|2
 Novela|Vício das nove da noite|1
 Anime|Desenho japonês|1
 Groot|Árvore de uma frase só|2
-Thanos|Estalou os dedos e metade sumiu|1
+Thanos|Colecionava joias do infinito na luva|2
 Dumbo|Elefante que voa com as orelhas|1
 Bambi|Perdeu a mãe e traumatizou gerações|1
 Simba|Hamlet da savana|1
@@ -1283,3 +1283,102 @@ Dalek|Inimigo de Doctor Who que extermina|3
 Sitcom|Comédia de sofá e risadas gravadas|2
 Piloto|Primeiro episódio de uma série|1
 Vilão|Explica o plano antes de executar|1
+Spock|"Vida longa e próspera"|1
+Didi|"Ô psit!"|1
+Jaime|Empurrou Bran da torre|2
+Jack|Cabia na porta com Rose, sim|1
+Wall-E|Cuida de uma plantinha e ama EVA|1
+Sith|Regra de dois: mestre e aprendiz|3
+Emmy|Estatueta que "Succession" colecionou|2
+Arya|Matou o Rei da Noite|2
+Smith|Will do tapa|1
+Dino|Derruba Fred na porta de casa|2
+Regan|Vomita verde no padre|2
+Haku|Esqueceu que era um rio|3
+Dark|Winden, caverna e 33 anos|3
+Oscar|Demora quatro horas e erra o envelope|1
+Mogli|Baguera cuida dele|1
+Varda|Fotografou batatas em forma de coração|3
+Vito|Laranja na boca, morreu no quintal|3
+Fredo|"I know it was you"|3
+Bart|"Ay, caramba!"|1
+Tufão|Jogador de coração mole em "Avenida Brasil"|2
+Buzz|Patrulheiro do Comando Estelar|1
+Noiva|Beatrix Kiddo, até revelarem o nome|2
+Duff|Faz par com a rosquinha no sofá de Springfield|1
+Vilão|Acaricia o gato na poltrona giratória|1
+Laura|Dern que fugiu de dinossauro|2
+Rambo|Costura o próprio braço|1
+Fiona|Canta e o passarinho explode|1
+Kong|Escala o Empire State|1
+Kirk|"Espaço, a fronteira final"|2
+Goose|Morre na ejeção em "Top Gun"|2
+Pixar|Faz adulto chorar em desenho|1
+Moana|O oceano a chamou|1
+Craig|Saiu do mar de sunga azul em "Cassino Royale"|2
+Leila|Grávida de biquíni em 1971|2
+Joey|"How you doin'?"|1
+Howl|Bruxo vaidoso de Miyazaki|3
+Vega|Dança twist descalço com Mia|3
+Zorro|Máscara, capa e o Sargento Garcia|1
+Látex|Máscara do Ethan Hunt|3
+Mushu|Eddie Murphy com escamas|3
+Mulan|Corta o cabelo com a espada|1
+Máfia|Cannoli, cavalo e proposta irrecusável|1
+Ellie|Casou com Carl e sonhou com a cachoeira|2
+Bambi|Escorrega no gelo com Tambor|1
+Trash|Sharknado e tomates assassinos|2
+Fargo|Policial grávida e triturador de madeira|2
+Leone|Close nos olhos, assobio e duelo|2
+Hebe|"Que gracinha!"|1
+Woody|"Tem uma cobra na minha bota!"|1
+Penny|Knock, knock, knock, (?)|1
+Kiki|Gato Jiji vai na garupa dela|3
+Simba|Erguido na pedra ao nascer do sol|1
+Mamãe|"(?) Faz Cem Anos", de Saura|3
+Clube|Dos Cinco, de castigo no sábado|2
+Kane|Sussurrou "Rosebud"|2
+Totó|Descobriu quem estava atrás da cortina|2
+Odete|Vilã que odiava o Brasil da primeira classe|1
+Balu|Dança com Mogli e coça as costas na palmeira|2
+Clint|Poncho, charuto e olhar apertado|1
+Rocky|"Adrian!"|1
+Texto|Improviso foge dele|2
+Jedi|O retorno dele fechou a trilogia|1
+House|Vicodin, bengala e sarcasmo|1
+Jason|Máscara de hóquei|1
+Homer|"D'oh!"|1
+Maui|Puxou ilhas do mar com um anzol mágico|2
+Jones|Chapéu e chicote|1
+Dedé|Escada de Didi|1
+Sven|Divide a cenoura com o dono|2
+Gilda|Rita Hayworth tira a luva|2
+Lucas|Vendeu Star Wars para a Disney|1
+Sting|Cantor de tanga em "Duna"|3
+Velma|Suéter laranja da Mistério S/A|1
+Garbo|"I want to be alone"|3
+Tyler|Não existe, e o narrador custa a saber|2
+Bond|Sean, Roger, Pierce ou Daniel|1
+Piggy|Karatê, luvas e "moi"|2
+Kenny|"Mataram o (?)! Desgraçados!"|1
+Plano|Sequência que não corta|2
+Hank|Careca que colecionava minerais|3
+Café|Holly toma o dela olhando a vitrine da Tiffany|3
+Joel|Metade dos Coen|2
+Lista|A noiva risca nomes nela|2
+Jesse|"Yeah, science!"|2
+Curta|"Ilha das Flores" é um|2
+Boom|Aparece no quadro e estraga o take|3
+Brian|"Olhe o lado bom da vida", crucificado|2
+Quico|"Cale-se, cale-se, você me deixa louco!"|1
+Grant|Foge do avião no milharal|2
+Shrek|Pântano, burro e casamento|1
+Keanu|Tomou a pílula vermelha|1
+Pumba|Hakuna Matata, com cheiro|1
+Dory|"Continue a nadar"|1
+Coque|Princesa Leia usa dois|1
+He-Man|"Pelos poderes de Grayskull!"|1
+Nolan|Bomba, Batman e sonho dentro de sonho|1
+Paolo|Sorrentino de A Grande Beleza|3
+Macaca|Chita, nos filmes de Tarzan|1
+Capone|De Niro o viveu com taco de beisebol|3

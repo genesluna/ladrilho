@@ -86,7 +86,7 @@ Farinha|Do mesmo saco, em geral|1
 Farofa|Se o ventilador liga, acaba a festa|1
 Fécula|Amido da batata|2
 Amido|Engrossa o caldo|1
-Maisena|Marca de amarelo que engrossa mingau|1
+Maisena|Caixinha amarela que engrossa mingau|1
 Levain|Fermento que exige ser alimentado|2
 Fermento|Faz crescer bolo e boato|1
 Açúcar|Mascavo, cristal ou de confeiteiro|1
@@ -191,11 +191,11 @@ Kiwi|Fruta, ave e neozelandês|1
 Figo|Fruta cujo doce em calda é verde|1
 Goiaba|Vira cascão, ou par de queijo|1
 Jaca|Pé nela é exagero|1
-Caqui|Fruta que amarra a boca e cor de calça|1
+Caqui|Fruta que amarra a boca e, com acento, é cor|1
 Coco|Verde na praia, ralado no bolo|1
 Açaí|Na tigela com granola, para horror do paraense|1
 Acerola|Mais vitamina C do que a laranja|1
-Cajá|Fruta amarela do suco nordestino|2
+Cajá|Fruta amarela nordestina, mas sem castanha|2
 Siriguela|Fruta de um caroço e pouca polpa|2
 Graviola|Fruta de espinho mole e polpa branca|2
 Pinha|Fruta-do-conde para o nordestino|2
@@ -230,7 +230,7 @@ Rúcula|Folha picante da pizza com tomate seco|1
 Agrião|Folha do xarope para tosse|1
 Acelga|Verdura do gyoza e da sopa|2
 Repolho|Verde ou roxo, vira chucrute|1
-Espinafre|Força do Popeye|1
+Espinafre|Ganhou fama de ferro que não merecia|3
 Almeirão|Folha amarga do pasto à mesa|2
 Radicchio|Chicória roxa do Vêneto|3
 Salsão|Aipo do suco detox|1
@@ -242,7 +242,7 @@ Quiabo|Baba, mas faz companhia ao frango|1
 Jiló|Amargo que divide a mesa mineira|1
 Berinjela|Emoji roxo e base do babaganuche|1
 Abobrinha|Bobagem dita em fatias|1
-Abóbora|Carruagem de Cinderela depois da meia-noite|1
+Abóbora|Par da carne-seca|1
 Moranga|Abóbora que serve de panela ao camarão|1
 Pepino|Problema que vira picles|1
 Tomate|Fruta tratada como legume|1
@@ -269,7 +269,7 @@ Picles|Pepino que entrou em conserva|1
 Chucrute|Repolho alemão que azedou|1
 Cuxá|Molho maranhense de vinagreira e gergelim|2
 Salada|Prato que a dieta serve todo dia|1
-Sopa|Mafalda detesta|1
+Sopa|Letrinhas nadam nela|1
 Caldo|Dizem que o de galinha não faz mal|1
 Canja|Moleza que cura resfriado|1
 Chicória|Raiz torrada que já fingiu ser café|2
@@ -316,7 +316,7 @@ Enguia|Peixe em forma de cobra no unagi|2
 Cação|Tubarão disfarçado no cardápio|1
 Lula|Molusco em anéis fritos|1
 Polvo|Oito braços à galega|1
-Camarão|Quem dorme, a onda leva|1
+Camarão|Vai ao bobó e à moranga|1
 Lagosta|Crustáceo de fim de ano com champanhe|1
 Siri|Anda de lado e recheia a casquinha|1
 Caranguejo|Pede martelo e babador|1
@@ -359,7 +359,7 @@ Língua|Carne que prova a outra|1
 Rim|Miúdo que filtra|1
 Buchada|Estômago de bode costurado e recheado|1
 Asa|Parte do frango disputada no espeto|1
-Coxa|Vem com a sobrecoxa|1
+Coxa|Vai do quadril ao joelho e pode vir frita|1
 Peito|Parte seca do frango|1
 Osso|Fica para o cachorro ou o caldo|1
 Pernil|Coxa de porco do sanduíche de estádio|1
@@ -462,7 +462,7 @@ Leitoa|Fêmea pururucada da festa paulista|1
 Empada|Desmancha na boca e esconde a azeitona|1
 Empadão|Torta salgada que alimenta a visita toda|1
 Coxinha|Gota frita de frango desfiado|1
-Pastel|Vento frito da feira|1
+Pastel|Com caldo de cana, vira almoço|1
 Esfirra|Aberta ou fechada, com limão|1
 Quibe|Bolinho árabe de trigo com ponta dupla|1
 Rissole|Meia-lua empanada da festinha|1
@@ -491,12 +491,12 @@ Rancho|Refeição de quartel|2
 Larica|Fome que chega depois da fumaça|1
 # Pratos do mundo
 Pizza|Tudo acaba nela, em Brasília|1
-Lasanha|Prato predileto do Garfield|1
+Lasanha|Prédio de massa, molho e queijo|1
 Ravióli|Almofadinha de massa recheada|1
 Capeletti|Chapeuzinho italiano no caldo|2
 Tortellini|Massa que imita o umbigo de Vênus|2
 Espaguete|Fio que o faroeste italiano enrolou|1
-Penne|Massa cortada em bico de pena|1
+Penne|Massa cortada em bico de caneta-tinteiro|1
 Farfalle|Massa em forma de borboleta|2
 Rigatoni|Tubo listrado de massa|2
 Fettuccine|Fita larga de Alfredo|2
@@ -886,7 +886,7 @@ Rolo|Estica a massa, ou confusão|1
 Tábua|Palco da faca|1
 Pilão|Soca paçoca e tempero|1
 Moedor|Transforma grão em pó|1
-Funil|Boca larga, saída estreita|1
+Funil|Enche a garrafa sem derramar|1
 Abridor|Vence a lata e a tampinha da garrafa|1
 Saca-rolhas|Abre vinho girando|1
 Mandolina|Fatia legumes e, com descuido, dedos|2
@@ -935,7 +935,7 @@ Banho-maria|Calor indireto de uma alquimista|1
 Assar|Pôr no forno e esperar|1
 Fritar|Mergulhar em óleo quente|1
 Cozer|Usar a panela, não a agulha|1
-Cozinhar|Pôr em fogo, ou enrolar alguém|1
+Cozinhar|Pôr no fogo, ou enrolar alguém|1
 Ferver|Chegar aos cem graus|1
 Dourar|Fritar a cebola só até ganhar cor|1
 Selar|Fechar o bife na chapa, sem carta|1
@@ -980,7 +980,7 @@ Fritura|Alegria da feira, tristeza do colesterol|1
 Refogado|Cheiro que avisa o prédio do almoço|1
 Assado|Peru pronto, ou bumbum de bebê|1
 Cru|Estado do sashimi|1
-Azedo|Gosto do limão|1
+Azedo|Gosto do limão e do leite que passou|1
 Amargo|Gosto do jiló|1
 Salgado|Gosto do mar e da coxinha|1
 Picante|Arde na boca e na conversa|1
@@ -989,7 +989,7 @@ Crocante|Faz barulho ao morder|1
 Pitada|Medida de dois dedos|1
 Ponto|O (?) do bife é a pergunta do garçom|1
 Neve|Clara bem batida|1
-Crosta|Casca dourada do pão e da Terra|1
+Crosta|Estala quando o pão é fresco|1
 Molho|Conjunto de chaves ou cobertura do macarrão|1
 Tempero|O (?) da avó não tem receita|1
 Receita|Lista de bolo ou alívio do fisco|1
@@ -1014,7 +1014,7 @@ Gorjeta|Dez por cento facultativos|1
 Couvert|Pãozinho que não era de graça|1
 Entrada|Vem antes do prato principal|1
 Café da manhã|Refeição mais importante, dizem|1
-Almoço|Não existe grátis|1
+Almoço|Domingo, começa às três e vai até a noite|1
 Janta|Refeição da noite, sem cerimônia|1
 Buffet|Fila com prato na mão|1
 Bistrô|Restaurante francês pequeno e nada barato|1
@@ -1051,3 +1051,50 @@ Bourdain|Anthony do "Cozinha Confidencial"|3
 Remy|Rato chef da Pixar|2
 Gusteau|Dizia que qualquer um pode cozinhar|3
 Adrià|Ferran das espumas do elBulli|3
+Latte|Vem com coração desenhado na espuma|1
+Trufa|Lasca caríssima sobre o tagliolini|3
+Casca|Vai para o lixo, mas a da laranja vira doce|1
+Ralar|Cenoura e joelho sofrem com isso|1
+Bagel|Pão com buraco, cream cheese e salmão|2
+Caldo|De cana, com pastel|1
+Pisco|Sour, com clara de ovo|2
+Quibe|Cru, com cebola e hortelã|1
+Missô|Dissolve-se no dashi, sem ferver|3
+Borra|Fica no filtro e aduba o vaso|1
+Moela|Ensopada, vai de petisco no boteco|1
+Tutu|Vizinho da couve e do torresmo no prato|2
+Molho|Pão limpa no fim do prato|1
+Óleo|Usado, vai em garrafa PET para reciclar|1
+Chope|Vem da torneira do bar|1
+Mamão|Laxante alaranjado do café da manhã|1
+Nacho|Mergulha no guacamole|1
+Pilão|Mão de (?) amassa o alho|2
+Tábua|De frios, no aniversário|1
+Mochi|Sobremesa japonesa que gruda no céu da boca|2
+Melão|Redondo, amarelo e sem graça fora da época|2
+Ganso|Mais gordo que pato na ceia alemã|3
+Kebab|Matou a fome na saída da balada em Berlim|2
+Pizza|Metade calabresa, metade muçarela|1
+Dendê|Sem ele, moqueca é capixaba|2
+Feta|Mora na salmoura, na Grécia|3
+Pirão|Peixada sem ele fica órfã|2
+Louça|Pilha que ninguém assume na pia|1
+Pinot|Uva teimosa do filme Sideways|3
+Tripa|De porco, veste a linguiça|2
+Pequi|Dá cor e cheiro ao arroz goiano|2
+Pudim|Desenforma com reza|1
+Bacon|Estala na frigideira do café inglês|1
+Homus|Pão sírio mergulha nele|1
+Tofu|Branco, mole e sem gosto até o shoyu|1
+Broa|Portuguesa, acompanha caldo verde|2
+Jabá|Desfia e casa com jerimum|2
+Donut|Policial de filme molha no café|1
+Nozes|Do bolo da rainha à salada Waldorf|3
+Jejum|Exame de sangue pede|1
+Canja|Frango, arroz e paciência para o doente|1
+Cupim|Corte gordo que pede horas no papel-alumínio|2
+Tampa|Sumida do pote de plástico|1
+Hashi|Espetado no arroz, dá azar|1
+Sugo|Nhoque de domingo vai ao (?)|2
+Assar|O peru leva a manhã toda para isso|1
+Porco|Feijoada usa da orelha ao rabo|1

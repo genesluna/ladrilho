@@ -122,9 +122,9 @@ Kaner|Cem, defensor do teste exploratório|3
 Bach|James ou Johann Sebastian, mestre da variação|2
 Bolton|Michael que separa testar de checar|3
 Weinberg|Qualidade é valor para alguém, disse Gerald|3
-Nielsen|Jakob das dez heurísticas|3
+Nielsen|Cinco usuários bastam, garantiu|3
 Dijkstra|Teste não prova ausência de erro, avisou|3
-Hopper|Colou a mariposa no diário, com fita|3
+Hopper|Espalhou a história da mariposa no diário|3
 Mariposa|Primeiro bug com autópsia|3
 Inseto|Seis pernas e um chamado aberto|1
 Barata|Bug de seis pernas e cozinha|1
@@ -174,7 +174,7 @@ Incidente|Eufemismo oficial para desastre em produção|2
 Desastre|Tem plano de recuperação que ninguém testou|2
 Prova|Condena o réu e assusta o aluno|1
 Indício|Aponta, mas sozinho não condena|2
-Pista|O detetive a segue, o avião a usa|1
+Pista|O log deixa uma para quem lê|2
 Rastro|O log deixa, o criminoso tenta apagar|1
 Lupa|Ferramenta de Holmes e ícone da busca|1
 Holmes|Elimina o impossível e fica com a verdade|2
@@ -183,7 +183,7 @@ Doyle|Pai de Holmes que acreditava em fadas|2
 Poirot|Belga de bigode e pequenas células cinzentas|2
 Marple|Solteirona que resolve crimes tricotando|3
 Agatha|Rainha do crime, a Christie|1
-Maigret|Comissário de cachimbo de Simenon|3
+Maigret|Resolve crimes ouvindo e fumando em Paris|3
 Dupin|Detetive de Poe na Rua Morgue|3
 Poe|Inventou o detetive e o corvo que repete|2
 Columbo|Sempre tinha só mais uma pergunta|3
@@ -192,7 +192,7 @@ Detetive|Jogo em que o culpado estava na biblioteca|1
 Mordomo|Suspeito de sempre, e quase nunca foi ele|1
 Crime|O (?) perfeito não deixa log|1
 Cena|Do crime ou da peça, não se mexe nela|1
-Álibi|Estava em outro lugar, em latim|1
+Álibi|O dev estava de férias quando quebrou|2
 Motivo|Holmes o procura, a revisão também|2
 Culpa|O blameless a deixa de fora|2
 Culpado|Volta sempre ao local do crime|1
@@ -243,13 +243,13 @@ Premissa|De duas delas sai a conclusão|2
 Conclusão|Última parte do silogismo e da tese|1
 Silogismo|Prova que Sócrates é mortal|2
 Sócrates|Mortal, conforme todo livro de lógica|2
-Mortal|O que Sócrates é, por silogismo|2
+Mortal|Tem uma vida só e não salva a partida|2
 Axioma|Verdade que dispensa prova|2
 Teorema|O (?) de Fermat esperou 358 anos por prova|2
 Fermat|Disse ter a prova, mas faltou margem|3
 Lema|Pequeno teorema ou frase de bandeira|2
-Falácia|Argumento que engana com elegância|2
-Sofisma|Raciocínio torto com cara de reto|2
+Falácia|A (?) do espantalho engana com elegância|2
+Sofisma|Raciocínio torto de Górgias, com cara de reto|2
 Espantalho|Falácia que põe palha na boca do outro|2
 Ad hominem|Ataca a pessoa, não o argumento|2
 Petição|Falácia quando é de princípio|3
@@ -270,7 +270,7 @@ Quando|Pergunta do prazo e passo do cenário|2
 Paradoxo|Esta frase é falsa|1
 Mentiroso|Se ele diz que é, vira paradoxo|2
 Creta|Ilha de Epimênides e do labirinto|2
-Zenão|Fez Aquiles perder para a tartaruga|3
+Zenão|Corta o caminho ao meio para sempre|3
 Aquiles|Nunca alcança a tartaruga, só na teoria|2
 Tartaruga|Venceu Aquiles por largar na frente|1
 Flecha|Zenão a deixou parada no ar|2
@@ -278,7 +278,7 @@ Russell|Perguntou quem barbeia o barbeiro|3
 Barbeiro|Paradoxo de Russell com espuma e navalha|2
 Teseu|Dono do navio de peças todas trocadas|2
 Navio|O (?) de Teseu trocou todas as tábuas|2
-Gödel|Provou que nem tudo se prova|3
+Gödel|Passeava com Einstein em Princeton|3
 Hempel|Viu nos corvos pretos um paradoxo|3
 Corvo|Preto, confirma a hipótese de Hempel|2
 Cisne|O (?) negro derruba a certeza|2
@@ -300,14 +300,14 @@ Viés|Vê o que esperava ver|2
 Correlação|Não é causa, repita comigo|2
 Bayes|Reverendo que atualizava probabilidades|3
 Média|O rio tem meio metro de fundo, segundo ela|2
-Mediana|Valor do meio da fila|2
+Mediana|Centro da fila em ordem de altura|2
 Moda|O valor mais repetido e a roupa também|1
 Desvio|Afastamento da média ou da estrada|1
 Curva|A (?) normal tem forma de sino|1
 Sino|Forma da distribuição normal|2
 Gauss|Dono da curva em forma de sino|3
 Outlier|Ponto fora da curva, em inglês|3
-Quartil|Cada corte dos dados em quatro partes iguais|2
+Quartil|Divide os dados de 25 em 25 por cento|2
 Percentil|O (?) 95 é o preferido da latência|3
 Taxa|A (?) de falha é medida, a de juro é cobrada|1
 Razão|Resultado de divisão, ou o que o cliente tem|2
@@ -367,7 +367,7 @@ Grama|Masculino na balança, feminina no jardim|1
 Medir|Primeiro passo para melhorar|2
 Medida|Provisória no governo, exata na costura|1
 Métrica|Quando vira meta, deixa de prestar|2
-Meta|Ao virar alvo, estraga a medida|2
+Meta|Quando a medida vira uma, deixa de medir|2
 Goodhart|Medida que vira meta perde valor, notou ele|3
 Exato|Sem casas a mais nem a menos|1
 Preciso|Acerta sempre o mesmo ponto, mesmo errado|2
@@ -432,7 +432,7 @@ Plateia|Aumenta a chance de a demo falhar|2
 Demo|Hora escolhida pelo bug para aparecer|2
 Ambiente|Na homologação, nunca é igual ao real|2
 Espelho|Homologação deveria ser o da produção|2
-Réplica|Cópia fiel, ou resposta no debate|1
+Réplica|Homologação quer ser uma da produção|2
 Clone|Ambiente gêmeo, no sonho do testador|1
 Sujo|Estado do banco depois de cem execuções|2
 Limpar|Deixar o ambiente como se encontrou|1
@@ -467,7 +467,7 @@ Leigo|O melhor testador de usabilidade|2
 Criança|Testadora impiedosa de brinquedo e interface|2
 Avó|Teste de usabilidade com bolo no final|2
 Clique|Duplo, cria dois pedidos iguais|1
-Pressa|Inimiga da perfeição|1
+Pressa|Quem tem come cru|1
 Perfeição|Dela a pressa é inimiga|1
 Pronto|Palavra que cada um define a seu modo|2
 Feito|É melhor que impecável, dizem os apressados|1
@@ -478,14 +478,14 @@ Crosby|Defendeu o zero defeito|3
 Shewhart|Pai das cartas de controle|3
 Feigenbaum|Quis a qualidade total na empresa inteira|3
 Toyota|Fez da parada da linha uma virtude|2
-Kaizen|Melhoria contínua, em japonês|3
+Kaizen|Cem melhorias pequenas, nenhuma revolução|2
 Jidoka|Máquina que para sozinha ao errar, na Toyota|3
 Andon|Cordão que o operário puxa para parar tudo|3
 Kanban|Cartão japonês que puxa o trabalho|2
 Gemba|Lugar onde a coisa acontece, em japonês|3
 Muda|Desperdício japonês, ou planta para o jardim|3
 Poka-yoke|Dispositivo japonês à prova de distração|3
-Sigma|Seis dela dão quase zero defeito|2
+Sigma|Seis deles dão quase zero defeito|2
 Lean|Magro, em inglês, e sem desperdício|2
 PDCA|Planeje, faça, confira, aja (sigla)|3
 Ciclo|O (?) de Deming tem quatro letras|2
@@ -546,7 +546,7 @@ Sentry|Vigia que avisa do erro em produção|3
 Sentinela|Fica de guarda no log|1
 Faker|Inventa nomes e endereços para o teste|3
 Stryker|Põe mutantes à prova|3
-Istanbul|Cidade turca que mede cobertura|3
+Istanbul|Cidade turca, em inglês, que mede cobertura|3
 Lighthouse|Farol do Google que dá nota ao site|3
 Farol|Avisa das pedras antes do navio|1
 Pact|Acordo, em inglês, entre consumidor e API|3
@@ -597,7 +597,7 @@ Sempre|Frequência do defeito fácil de corrigir|2
 Nunca|Frequência do defeito, segundo o dev|2
 Talvez|Resposta que o booleano não aceita|1
 Quase|Assim está pronto tudo o que falta testar|2
-Depende|Resposta padrão do consultor|2
+Depende|Primeira palavra de quem já testou muito|2
 Todos|Quantificador que um contraexemplo derruba|2
 Nenhum|Quantos defeitos restam, dizem os otimistas|1
 Algum|Basta um, para o existencial ser verdadeiro|2
@@ -617,7 +617,7 @@ Filtro|Separa o ruído do sinal, ou coa o café|1
 Ruído|Atrapalha o sinal e a conversa|1
 Sinal|O que se tenta ouvir no meio do ruído|1
 Joio|Separa-se do trigo na triagem|1
-Trigo|Fica depois de separado o joio|1
+Trigo|Vira pão se o joio não atrapalhar|2
 Crivo|Passar por ele é ser examinado|2
 Labirinto|Minotauro no fim, fio na entrada|1
 Fio|Da meada, é preciso achar a ponta|1
@@ -646,7 +646,7 @@ Original|O que a cópia tenta ser|1
 Autêntico|O perito garante que o quadro é|1
 Genuíno|Couro que não é imitação|1
 Legítimo|De direito, como o herdeiro|1
-Quilate|Mede pureza do ouro e peso do diamante|1
+Quilate|Dezoito fazem um bom anel|2
 Diamante|Só outro o risca|1
 Mohs|Escala que risca um mineral com outro|3
 Dureza|Mohs a mediu, o fim do mês também|2
@@ -662,7 +662,7 @@ Cisco|Incomoda no olho e vende roteador|2
 Rasura|Invalida o cheque|1
 Errata|Confissão impressa do editor|1
 Gafe|Defeito social em produção|1
-Lapso|Falha de memória ou espaço de tempo|2
+Lapso|De memória, derruba a senha|2
 Deslize|Erro pequeno que escorregou|1
 Engano|Desculpa de quem ligou errado|1
 Equívoco|Erro com vocabulário melhor|2
@@ -709,7 +709,7 @@ Venn|Seus círculos se cruzam|2
 Diagrama|Explica melhor que mil palavras e setas|2
 Moebius|Fita de um lado só|3
 Escher|Desenhou escadas que sobem sem fim|3
-Penrose|Triângulo impossível e buracos negros|3
+Penrose|Ladrilha sem nunca se repetir|3
 Infinito|Número de quartos no hotel de Hilbert|2
 Hilbert|Dono do hotel lotado que sempre tem vaga|3
 Cantor|Georg que mediu infinitos|3
@@ -760,11 +760,11 @@ Verídico|Baseado em fatos|1
 Sincero|Dá feedback sem anestesia|1
 Honesto|Diógenes o procurava de lanterna|2
 Diógenes|Buscava um homem honesto de lanterna|3
-Lanterna|Diógenes a acendia de dia|2
+Lanterna|Do celular, acha o que caiu atrás do sofá|1
 Curioso|Assim é o testador, e era o gato do ditado|1
 Atento|Quem lê até as letras miúdas|1
 Detalhe|O diabo mora nele|1
-Diabo|Mora nos detalhes|1
+Diabo|O advogado dele acha defeito em tudo|1
 Advogado|Do diabo, discorda por ofício|1
 Teimoso|Defeito que volta a cada versão|2
 Teima|O replay do futebol a tira|2
@@ -830,7 +830,7 @@ Abortar|Interromper a missão antes da ignição|1
 Lançar|Pôr no ar o foguete ou a versão|1
 
 # Reforço
-Aceso|LED que diz "está ligado", e só isso|2
+Aceso|Assim o LED diz que está ligado, e só isso|2
 Apagão|Teste do gerador que a cidade não pediu|1
 Baixa|Prioridade de quem mora no fim da fila|1
 Balela|"Só mudei um comentário", por exemplo|2
@@ -876,12 +876,12 @@ Piscar|O que o cursor faz enquanto você pensa|1
 Poeira|Entope a ventoinha e revela pegadas|1
 Quieto|Defeito que falha sem deixar log|2
 Quina|Canto da mesa achado pelo dedinho|1
-Raso|Lado da piscina onde não se mergulha|1
+Raso|Assim é o teste que só vê a superfície|2
 Recuar|Voltar uma versão, com dignidade|2
 Refugo|Peça que o controle de qualidade descarta|2
 Revés|Golpe da sorte em quem não testou|2
 Romper|Verbo do ligamento no último minuto|2
-Ruir|Verbo do castelo de cartas|1
+Ruir|Desmoronar, como o castelo de cartas|1
 Saída|Depende da entrada, se houver determinismo|2
 Sucata|Destino do lote reprovado|1
 Sumiço|Truque do coelho e da meia na máquina|1
@@ -898,16 +898,16 @@ Vista|O ponto dela muda com quem olha|2
 Zerar|Terminar o jogo ou o contador|1
 Lavar|Tirar a mancha e, com ela, a prova|1
 Expor|Pôr o quadro na parede ou a falha no ar|1
-Aclive|Ladeira vista de baixo|2
+Aclive|Subida na ida, declive na volta|2
 Anular|Dedo da aliança, verbo do VAR|1
 Tranco|Partida de carro com bateria morta|1
 Tranca|O ladrão a testa antes do dono|2
-Apurar|Contar votos ou investigar denúncia|1
-Vasa|Navio sueco que afundou na estreia, em 1628|3
+Apurar|Ouvir os dois lados antes de concluir|2
+Vasa|Canhões demais, teste de menos|3
 Comet|Jato inglês traído pela fadiga do metal|3
 Knight|Corretora que perdeu milhões num deploy|3
 Hubble|Telescópio que subiu com o espelho errado|2
-Fermi|"Onde está todo mundo?", quis saber dos ETs|3
+Fermi|Estimou a bomba com papel picado|3
 Turing|Provou que nem toda parada se prevê|3
 Olbers|Perguntou por que a noite é escura|3
 Jevons|Viu a eficiência gastar mais carvão|3
@@ -926,7 +926,7 @@ Tosca|Ópera de Puccini que automatiza testes|3
 Nessus|Nome de centauro, varre vulnerabilidades|3
 Lint|Fiapo, em inglês, que aponta deslizes|3
 Trace|Rastro, em inglês, deixado pela requisição|3
-Alerta|Toca de madrugada, e era só o disco|2
+Alerta|Notificação de madrugada, e era só o disco|2
 Ajuda|Menu que se abre quando tudo falhou|1
 Atrito|Gasta a sola, o pneu e a equipe|1
 Avesso|Lado em que a costura confessa|2
@@ -960,7 +960,7 @@ Molde|Um defeito nele vira mil peças ruins|2
 Nulo|Valor que Hoare chamou de erro bilionário|3
 Óbvio|Ninguém testa, por isso quebra|2
 Opaco|Não deixa passar luz nem explicação|2
-Parede|Tem ouvidos e, às vezes, infiltração|1
+Parede|Bate-se a cabeça nela quando nada roda|1
 Pedra|Ensaio de impacto do para-brisa|2
 Peça|Sobra uma depois de remontar|1
 Pinça|Ferramenta de quem procura a farpa|1
@@ -1040,3 +1040,124 @@ Contraprova|Segundo frasco do exame antidoping|2
 Sismógrafo|Escreve quando a terra treme|2
 Altímetro|Diz ao piloto quanto falta para o chão|2
 Paquímetro|Mede a porca por dentro e por fora|3
+Senso|(?) crítico: não engole qualquer relatório|2
+Édipo|Matou o pai sem saber|1
+Junit|Barra verde que os javeiros amam|3
+Ileso|Assim o boneco de teste nunca sai|1
+Quase|"Na trave!"|1
+Emoji|Conta como dois caracteres no limite|3
+Dupin|Achou a carta roubada à vista de todos|3
+Bonde|Pega andando quem chega no meio do projeto|2
+Crime|Agatha Christie espalha pistas dele|1
+Duro|Teste (?) de roer, sem pista do erro|2
+Dummy|Boneco que vai no carro da batida|3
+Notar|Reparar no corte de cabelo|1
+ISTQB|Selo de prova com quarenta questões (sigla)|3
+Achar|Dar de cara com a chave perdida|1
+Total|Perda (?), diz a seguradora|1
+Regra|(?) de três resolve proporção|1
+Raio-X|A bagagem de mão passa por um|1
+Sumir|Meia na máquina de lavar costuma|1
+Randi|Ofereceu um milhão a quem provasse poderes|3
+Juiz|O VAR sopra no ouvido dele|1
+Comum|Denominador (?), das frações|1
+Teste|"Um, dois, três, som"|1
+Lance|O VAR revê o duvidoso|1
+Lesão|Tira o craque da Copa|1
+Quilo|Restaurante em que a balança manda|1
+Palmo|A um (?) do nariz e ninguém viu|2
+Teseu|Ariadne lhe deu um novelo|2
+Lista|O Papai Noel confere duas vezes|1
+Ruído|Alerta demais vira isso|2
+Andon|Luz acesa sobre a máquina que falhou|3
+Grave|Acento de quem tem crase|1
+Medir|O carpinteiro faz duas vezes, corta uma|1
+Xeque|Pôr em (?) é duvidar|2
+Juran|Separou os poucos vitais dos muitos triviais|3
+Média|Sete passa, seis fica de recuperação|1
+Multa|Radar manda pelo correio|1
+Grilo|Faz cri-cri quando a piada falha|1
+Placa|"Homens trabalhando" vem escrito numa|1
+Ciclo|Vermelho, verde e refatorar formam um|3
+Lint|Implica com ponto e vírgula|3
+Praga|Gafanhoto no Egito, por exemplo|1
+Vácuo|A embalagem do café é a (?)|1
+Tosca|Mata Scarpia com a faca do jantar|3
+Cadê|(?) o print do erro?|1
+Mas|Passou em tudo, (?) o cliente reclamou|1
+Câmara|A (?) de eco devolve só a sua opinião|2
+Sem|Teste (?) asserção não prova nada|2
+Mola|Peça do colchão que o teste aperta mil vezes|2
+Basta|Um contraexemplo (?) para derrubar a regra|2
+Seis|Meta de sigmas de quem odeia defeito|2
+Tremor|Assusta o sismógrafo|1
+Míope|Falha no teste das letrinhas na parede|1
+Zum|Revela o pixel fora do lugar|2
+Terra|Redonda, apesar de certos vídeos|1
+Testa|O usuário (?) em produção, sem saber|1
+Nem|(?) todo cisne é branco|2
+Galo|Calombo de quem testou a quina com a cabeça|1
+Cento|Cem por (?) de cobertura, zero de garantia|2
+Pingo|Torneira reprovada deixa cair um|1
+Larva|Bug em fase beta|2
+Mente|O polígrafo tenta pegar quem (?)|1
+Passa|Teste que (?) de primeira dá desconfiança|2
+Troco|Convém contar antes de sair da padaria|1
+Chá|Fisher testou se a dama sabia prová-lo|3
+Anti|(?)doping: exame que tira medalha|1
+Tara|Desconta-se antes de confiar na balança|2
+Sob|(?) controle: frase dita antes do incidente|1
+Gás|Espuma de sabão denuncia o vazamento dele|2
+Dar|(?) errado é a vocação do protótipo|2
+Pai|O DNA diz quem é|1
+Pele|O teste de alergia começa nela|1
+Será|(?) que era só cache?|2
+Bar|QA entra em um e pede menos uma cerveja|2
+Sei|Já (?): na sua máquina funciona|2
+Sol|Reprova a tinta barata em um verão|2
+Fio|Vermelho ou azul? O errado explode a bomba|1
+Dor|De 0 a 10, o médico pede a nota dela|1
+DNA|Prova que inocenta anos depois (sigla)|1
+Chuva|Testa o telhado de graça|1
+Ovo|Se boiar no copo d'água, jogue fora|1
+Bolo|Palito limpo, passou no teste|1
+Vinho|Às cegas, o barato às vezes ganha|2
+Vidro|Parece porta aberta, até o teste do nariz|1
+Ponte|Caminhões parados em cima são o teste dela|2
+Carro|Bate de propósito, com boneco dentro|2
+Avião|Jogam frango no motor dele para testar|2
+Blefe|Passa se ninguém pagar para ver|2
+Data|31/02 é a preferida do testador|2
+Nome|Com apóstrofo, derruba o cadastro|2
+Tapa|Consertava televisão antiga|1
+Água|À prova d'(?), até o relógio parar|1
+Pneu|O mecânico mede o sulco; o dono, só chuta|1
+Faca|Tomate maduro é o teste dela|1
+Ímã|Se grudar, não é ouro|2
+Café|O provador suga, faz barulho e cospe|2
+Só|O bug aparece (?) quando o cliente olha|1
+Eu|Quem quebrou? Nunca fui (?)|1
+Cabo|Solto, explica metade dos chamados|1
+Lenda|Urbana, ninguém consegue reproduzir|2
+Limbo|Onde vai parar o bug sem prioridade|2
+Marte|Sonda se perdeu lá por confundir unidades|2
+Poço|A pedra jogada mede a fundura dele|2
+Rabo|Fica de fora quando o gato se esconde mal|1
+Telha|Quebrada, só avisa quando chove|1
+Banho|O dedinho testa antes|1
+Sapato|Dá uma volta na loja antes da compra|1
+Melancia|Toc-toc na casca diz se está boa|1
+Autor|O último a ver o próprio erro|2
+Leitor|Acha a vírgula que o revisor perdeu|2
+Olfato|Detector de leite azedo|1
+Dupla|Quatro olhos diante do mesmo código|2
+Bolha|No meio do nível, diz que está reto|2
+Tomate|Aperta-se na feira, para desgosto do feirante|1
+Pipoca|Os piruás são o que falhou|2
+Caso|Isolado, até chegar o segundo chamado|2
+Caça|Ao bug, abre temporada antes do release|2
+Sem|(?) evidência, o bug vira boato|2
+Meta|Cobertura de 80% é uma|2
+Sino|Avisa que acabou a prova|1
+Raro|Elogio de dev ao QA é assim|2
+Chá|De cadeira, toma quem espera o deploy|2
