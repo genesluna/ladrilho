@@ -1117,6 +1117,8 @@ Raio|Gourmetizador, cobra vinte no brigadeiro|2
 Raio|Faz a avó cobrir o espelho|2
 Rua|Campo de futebol com gol de chinelo|1
 Rua|Criança de antigamente só saía dela no jantar|1
+Refri|Dois litros dele na mesa do aniversário|1
+Refri|Sem gás, sobra na porta da geladeira|1
 Moça|Lenda de Belém, pega táxi e some|2
 Moça|Feirante chama assim até a bisavó|1
 Ano|Novo, lota a academia até fevereiro|1
@@ -1131,8 +1133,6 @@ Missa|De sétimo dia, convite que ninguém quer|1
 Missa|Do Vaqueiro, a cavalo, em Serrita|2
 Ré|O flanelinha rege: vem, vem, vem|2
 Ré|Caminhão apita quando engata|1
-Bola|Dente de leite, voava torta na praia|2
-Bola|Quem é dono dela joga, mesmo sendo ruim|1
 Jiló|Fruto verde que a criança empurra no prato|1
 Jiló|Gonzaga comparou a saudade a ele|2
 Rio|Lavadeira batia roupa na pedra dele|1
@@ -1147,8 +1147,6 @@ Nu|Espanto de Belo Horizonte, roupa à parte|2
 Nu|Dorme assim quem não tem ventilador|1
 Carro|De boi, canta na estrada|1
 Carro|Lavado, chama chuva|1
-Pote|Sem tampa, todo armário tem dez|1
-Pote|Vai à vizinha com bolo e não volta|2
 Gol|Sai bem quando você foi buscar a cerveja|1
 Gol|Quadrado, foi carro de muito tio|2
 Foto|Perde metade quando o namoro acaba|2
@@ -1191,12 +1189,12 @@ Boné|Brinde de loja de ração|2
 Boné|Esconde o corte que deu errado|1
 Pum|"Puxa meu dedo", pede o tio antes dele|1
 Pum|No carro fechado, ninguém assume|1
+Tô|"(?) chegando", mente quem está no banho|1
+Tô|"(?) nem aí", cantava Luka|1
 DJ|No casamento, atende ao pedido do tio (sigla)|1
 DJ|Marlboro é um, sem cigarro (sigla)|2
 Vela|De sete dias, para pedido grande|1
 Vela|Quem sobra ao lado do casal segura|1
-Lei|No Brasil, há a que pega e a que não pega|1
-Lei|De Gérson, quer vantagem em tudo|1
 Táxi|Tem bandeira dois e santinho no painel|1
 Táxi|Perdeu a corrida para o aplicativo|1
 Sol|Desenho de criança o põe no canto da folha|1
@@ -1209,6 +1207,8 @@ Caixa|"Débito ou crédito?", pergunta|1
 Caixa|De fósforos, vira samba na mão|1
 Copa|Fecha o comércio no horário do jogo|1
 Copa|Pinta o asfalto de verde e amarelo|1
+SUS|Zé Gotinha trabalha para ele (sigla)|1
+SUS|Do postinho ao transplante (sigla)|1
 Bar|Lá, o país se conserta em três rodadas|1
 Bar|Cadeira de plástico amarela na calçada|1
 Fã|Dorme na fila para o show|1
