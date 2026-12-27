@@ -1563,7 +1563,6 @@ Esopo|Pôs lebre e tartaruga para correr|1
 Fênix|Mora no escritório de Dumbledore|1
 Runa|Escrita no mapa do anão Thorin|3
 Páris|Deu a maçã à mais bela|2
-Heidi|Neta do velho da montanha|1
 Wilde|Preso em Reading por amar|2
 Rubem|Mandrake, advogado, é criação dele|2
 Defoe|Deixou Crusoé 28 anos na ilha|2

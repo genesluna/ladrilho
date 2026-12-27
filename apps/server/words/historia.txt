@@ -1054,7 +1054,7 @@ Regente|Governa enquanto o rei é criança|2
 Delfim|Herdeiro da França com nome de golfinho|2
 Infante|Filho de rei que não herda o trono|2
 Duque|Acima do marquês|2
-Conde|Logo abaixo do marquês|2
+Conde|Título de Drácula e de Monte Cristo|2
 Aia|Criada da rainha|2
 Pajem|Menino a serviço do cavaleiro|2
 Escudeiro|Quase cavaleiro|2
@@ -1178,7 +1178,6 @@ Tebas|Epaminondas a fez vencer Esparta|3
 Molay|Amaldiçoou o rei na fogueira, diz a lenda|3
 Congo|Fazenda particular de Leopoldo II|2
 Kush|Piiê saiu de lá para tomar o Egito|3
-Lança|Falange de Alexandre vivia de uma comprida|2
 Somme|Vinte mil britânicos mortos num só dia|3
 Toga|Branca, para quem pedia voto em Roma|2
 Plebe|Pedia pão e recebia circo|1

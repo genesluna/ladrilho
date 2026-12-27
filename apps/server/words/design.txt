@@ -1021,7 +1021,7 @@ Copan|Niemeyer com mais de mil apartamentos|2
 Fusca|Volkswagen que virou Herbie|1
 Bolso|Moeda vai para a máquina dentro dele|1
 Bokeh|Luzes de Natal viram bolinhas ao fundo|3
-Moiré|Camisa listrada na televisão|3
+Moiré|Faz tremer a camisa listrada na TV|3
 Nike|Deusa grega da vitória, hoje no pé|1
 Couro|Descasca se for sintético|1
 Braun|Fez a calculadora que o iPhone copiou|3
@@ -1050,7 +1050,6 @@ Grife|Etiqueta para fora, de propósito|2
 Hífen|Micro-ondas ganhou, autoestrada não|2
 Terno|Vai do casamento à entrevista|1
 Canva|Convite de aniversário sai pronto dali|1
-Tênis|Colecionador guarda na caixa|1
 Zíper|Aberto, ninguém tem coragem de avisar|1
 Cruz|Da farmácia, pisca em verde|1
 Toner|Suja a mão de quem troca o cartucho|2
@@ -1062,7 +1061,6 @@ Apple|Vende o carregador à parte|1
 Tufte|Declarou guerra ao PowerPoint|3
 Popup|"Espere! Ganhe dez por cento!"|1
 Pinho|Cheiro de desinfetante|1
-Rolex|Pulso de rapper e de executivo|1
 Dyson|Secador que custa um salário|2
 Layer|Vai trancada no Photoshop, por segurança|3
 Trema|Müller conserva, pinguim perdeu|2

@@ -93,7 +93,7 @@ Diapasão|Garfo que só serve o lá|2
 Afinação|Costuma faltar no chuveiro|1
 Afinador|Visita o piano e discute com cada corda|1
 Afinar|Torcer a cravelha até acertar|1
-Solfejo|Canto das notas pelo próprio nome|2
+Solfejo|Dó-ré-mi cantado antes do instrumento|2
 Ouvido|O (?) absoluto reconhece a nota sem ajuda|1
 Absoluto|Ouvido que dispensa diapasão|1
 Harmônico|Som fantasma de quem só roça a corda|3
@@ -528,7 +528,7 @@ Fubá|Farinha onde o tico-tico faz a festa|1
 Jacob|Do Bandolim, autor de Noites Cariocas|3
 Waldir|Azevedo de Brasileirinho|3
 Brasileirinho|Choro que acelera em cavaquinho|2
-Donga|Registrou Pelo Telefone em 1916|3
+Donga|Registrou Pelo Telefone em 1916|2
 Telefone|Por ele começou o samba gravado|2
 Sinhô|Rei do samba dos anos 20|3
 Radamés|Gnattali no choro, guerreiro em Aida|3
@@ -1280,7 +1280,6 @@ Blues|Robert Johnson vendeu a alma por ele|1
 Dolly|Escreveu "Jolene" e "I Will Always Love You"|2
 Celia|"¡Azúcar!"|2
 Jongo|Tambor caxambu e umbigada na Serrinha|3
-Nina|Queria ser pianista clássica|3
 Fole|Abre e fecha entre o teclado e os baixos|2
 Robô|Voz de vocoder imita um|2
 Jacob|Rival de Waldir Azevedo no choro|3
@@ -1288,7 +1287,6 @@ Preta|Gil, no bloco e na saudade|1
 Jair|Deixava que dissessem, que pensassem|2
 Fossa|Dor de cotovelo com uísque|2
 Conga|Gretchen rebolou com ela|1
-Dylan|Respostas sopradas no vento|1
 Banda|Coreto, domingo e dobrado|1
 Ozzy|Príncipe das Trevas de Birmingham|1
 Satie|Comia só alimentos brancos, dizia|3
@@ -1335,7 +1333,6 @@ Kurt|Ícone de cardigã em Seattle|1
 Baby|Menino do Rio, na voz dela|2
 Bowie|Major Tom é criação dele|2
 Rock|Tem dia, em 13 de julho|1
-Maysa|"Ouça", vá viver sua vida|3
 Dinho|Brasília amarela e roupa de coelho|1
 Jude|"Hey" para ele, no estádio inteiro|1
 Fela|Fundou uma república em Lagos|3
@@ -1343,8 +1340,6 @@ Clave|De sol, tatuada no pulso|1
 Pepeu|Masculino e feminino, cantou|3
 Cohen|Voz grave de "Dance Me to the End of Love"|3
 Banjo|Sapo Caco toca no pântano|2
-Starr|Cantou "Yellow Submarine"|2
-Mick|Boca que inspirou o logotipo, dizem|1
 Keith|Cheirou as cinzas do pai, contou|3
 Kiss|Botas de plataforma e sangue falso|1
 Folia|Bandeira, viola e café de casa em casa|2

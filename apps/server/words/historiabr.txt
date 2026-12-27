@@ -221,7 +221,7 @@ Henrique|Dias, comandante negro em Guararapes|2
 Vidal|De Negreiros, herói de Guararapes|3
 Post|Frans que pintou o Nordeste holandês|3
 Frans|Prenome do paisagista de Nassau|3
-Eckhout|Albert, colega de Frans Post no Recife|3
+Eckhout|Levou tupis e tapuias para a tela|3
 Companhia|A (?) das Índias Ocidentais tomou Olinda|2
 Voador|Boi que Nassau exibiu na ponte|2
 Florim|Moeda do Recife holandês|3
@@ -1072,7 +1072,6 @@ Muda|De café, chegou da Guiana às escondidas|2
 Grão|Vinha antes do Pará e dentro da saca|2
 Tulha|Depósito de café na fazenda|3
 Enxada|Ferramenta do eito|1
-Foice|Ferramenta curva do canavial|1
 Lenha|Alimentava o engenho e a locomotiva|1
 Tamanco|Calçado barulhento do dono da venda|1
 Venda|Mercearia de beira de estrada|1
@@ -1233,17 +1232,13 @@ Jango|Comício da Central, 13 de março|2
 Dote|Pai de filha fazia as contas dele|1
 Légua|Coluna Prestes andou milhares delas|2
 Venda|Fazia fiado ao colono do café|2
-Pinto|Católico que defendeu Prestes|3
 Dadá|Cangaceira que perdeu a perna|3
-Anauê|Braço erguido, com sigma na manga|2
 Bonde|Quebra-quebra de 1904 o usou de barricada|3
 Light|Bonde, luz e telefone cariocas em 1905|3
 Niéde|Arqueóloga que achou gente antiga demais|2
 Daomé|Embaixadores dele visitaram a Bahia em 1750|3
 Borba|Estátua de botas em Santo Amaro|3
-Sinhá|Mandava da varanda, sem ir à rua|2
 Proa|Carranca do São Francisco vai nela|2
 Forte|Copacabana, 1922, dezoito homens|1
 Couro|Gibão, sela e porta da casa do vaqueiro|2
 Foice|Ao lado do martelo no PCB|1
-Dutra|Nome da estrada entre Rio e São Paulo|1

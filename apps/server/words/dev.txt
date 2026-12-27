@@ -107,7 +107,6 @@ Markdown|Transforma asterisco em negrito|3
 Latex|Diagrama a tese com cara de borracha|3
 APL|Linguagem que pedia teclado próprio (sigla)|3
 ABAP|Língua materna do SAP (sigla)|3
-ABAP|Linguagem de consultor de terno (sigla)|3
 Tcl|Ferramenta de script que se lê "tickle"|3
 Dialeto|Variante local de Lisp ou de SQL|2
 Vetor|Seta da física, fila de casas na memória|2
@@ -149,7 +148,6 @@ String|Fio de caracteres|3
 Long|Inteiro comprido|3
 Byte|Oito bits que andam juntos|2
 Bit|Só conhece dois estados|1
-Bit|Quântico, ganha um Q na frente|2
 Bool|Verdade ou mentira, abreviadas|3
 Bubble|Ordenação que sobe como espuma, e devagar|3
 Bolha|Ordenação de aula, ou crise das pontocom|2
@@ -748,7 +746,7 @@ Cloud|Céu alugado por hora, em inglês|2
 AWS|Nuvem da livraria (sigla)|3
 Azure|Nuvem azul de Redmond|3
 Bucket|Balde esquecido aberto na internet|3
-Balde|No S3, guarda arquivo em vez de água|2
+Balde|Vem sem alça no S3|2
 Região|Onde a nuvem estaciona seus dados|2
 Zona|Se uma cai, a nuvem muda para outra|3
 Elástico|Cresce com a demanda e segura o cabelo|1
@@ -1055,7 +1053,7 @@ Voz|A Alexa obedece a ela|1
 Alexa|Acende a luz quando ouve o próprio nome|1
 Livre|O software (?) pode ser copiado e mudado|1
 Aberto|Assim é o código que qualquer um pode ler|1
-Seta|O mouse a move pela tela|1
+Seta|Aponta no mouse e vira mãozinha no link|1
 Lixo|Spam, em bom português|1
 Google|Buscador que virou verbo|1
 Ordem|Crescente, alfabética ou de chegada|1
@@ -1237,7 +1235,6 @@ Never|Terra do Nunca de Peter Pan, sem o land|2
 Hanói|Cidade do pho e do trânsito de motos|2
 While|(?) true, laço sem saída|3
 Yield|Cede a vez no gerador do Python|3
-Raise|Aumento de salário, em inglês|2
 Super|Vem antes de Mario e de homem|1
 Const|Rival moderno do var|3
 Modem|Deixava o telefone ocupado|1

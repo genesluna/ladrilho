@@ -898,7 +898,7 @@ Vista|O ponto dela muda com quem olha|2
 Zerar|Terminar o jogo ou o contador|1
 Lavar|Tirar a mancha e, com ela, a prova|1
 Expor|Pôr o quadro na parede ou a falha no ar|1
-Aclive|Ladeira vista de baixo, para o engenheiro|2
+Aclive|Subida na ida, declive na volta|2
 Anular|Dedo da aliança, verbo do VAR|1
 Tranco|Partida de carro com bateria morta|1
 Tranca|O ladrão a testa antes do dono|2
@@ -1055,7 +1055,6 @@ Notar|Reparar no corte de cabelo|1
 ISTQB|Selo de prova com quarenta questões (sigla)|3
 Achar|Dar de cara com a chave perdida|1
 Total|Perda (?), diz a seguradora|1
-Nunca|Terra de Peter Pan, do (?)|2
 Regra|(?) de três resolve proporção|1
 Raio-X|A bagagem de mão passa por um|1
 Sumir|Meia na máquina de lavar costuma|1
@@ -1064,7 +1063,6 @@ Juiz|O VAR sopra no ouvido dele|1
 Comum|Denominador (?), das frações|1
 Teste|"Um, dois, três, som"|1
 Lance|O VAR revê o duvidoso|1
-Cinto|Passou no teste de colisão, salva no banco|1
 Lesão|Tira o craque da Copa|1
 Quilo|Restaurante em que a balança manda|1
 Palmo|A um (?) do nariz e ninguém viu|2
@@ -1081,9 +1079,7 @@ Multa|Radar manda pelo correio|1
 Grilo|Faz cri-cri quando a piada falha|1
 Placa|"Homens trabalhando" vem escrito numa|1
 Ciclo|Vermelho, verde e refatorar formam um|3
-Todos|"Para (?) os casos", exigência impossível|2
 Lint|Implica com ponto e vírgula|3
-Anzol|A isca esconde|1
 Praga|Gafanhoto no Egito, por exemplo|1
 Vácuo|A embalagem do café é a (?)|1
 Tosca|Mata Scarpia com a faca do jantar|3

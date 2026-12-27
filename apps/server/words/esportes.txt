@@ -1215,8 +1215,6 @@ Frescobol|Esporte de praia em que ninguém perde|1
 Peteca|Não a deixe cair|1
 Bocha|Bolas de madeira dos descendentes de italianos|1
 Sinuca|Mesa de Rui Chapéu ou situação difícil|1
-Campo|Tem marca de cal e dono da bola|1
-Anéis|Ginasta faz o cristo neles|2
 Tênis|Vantagem, saque e silêncio na plateia|1
 Esqui|Neve, bastão e joelho operado|1
 Round|Gongo separa um do outro|1
@@ -1243,13 +1241,11 @@ Dojo|Entra-se descalço e com reverência|2
 Moore|Trocou camisa com Pelé em 1970|3
 Volta|Olímpica, com a taça na mão|1
 Rocky|Treinava socando carne no frigorífico|1
-Kobe|A camisa 8 e a 24 foram aposentadas|2
 Smash|Encerra o ponto com raiva|2
 Placa|O quarto árbitro ergue com os acréscimos|1
 Cafu|Único a jogar três finais de Copa seguidas|2
 Didi|Apelidado de Mr. Football em 1958|3
 Dardo|Acerta o alvo na parede do pub|1
-Ollie|Salto sem as mãos que inventaram para a rampa|3
 Magic|Rival e amigo de Larry Bird|2
 Monza|Os tifosi invadem a pista de lá|2
 Hexa|Promessa brasileira de toda Copa|1
@@ -1260,7 +1256,6 @@ Tyson|Campeão mais jovem dos pesos pesados|1
 Timão|Fiel canta para ele em Itaquera|1
 Guga|Desenhou um coração na quadra|1
 Weah|Primeiro africano Bola de Ouro|2
-Casco|Barco virado mostra|2
 Bangu|Castor de Andrade mandava lá|2
 Shaq|Enterrava tudo e errava lance livre|2
 Klose|Dava cambalhota depois do gol|2

@@ -705,7 +705,7 @@ Vaquinha|Rateio do presente do colega|1
 Rateio|Divisão da conta por igual|1
 Networking|Conhecer gente com cartão na mão|1
 Proativo|Adjetivo obrigatório do currículo|1
-Holístico|Que olha para o todo, no jargão|2
+Holístico|Que vê a floresta e esquece as árvores|2
 Escalável|Cresce sem quebrar, no pitch|2
 Robusto|Sistema que aguenta o tranco sem cair|1
 Paradigma|Kuhn o quebrou antes dos consultores|2
@@ -1049,9 +1049,7 @@ Focar|Fechar as outras quarenta abas|1
 Troca|Loja só faz com a etiqueta|1
 Gerir|Tocar o negócio sem quebrar|2
 Copom|Reúne-se a cada 45 dias e o mercado para|2
-Enron|Derrubou junto a Arthur Andersen|3
 Daily|"Ontem fiz, hoje farei", todo dia|2
-Preço|"Só hoje" abaixa|1
 Zumbi|Empresa que só paga os juros|3
 Dólar|Sobe e encarece a nuvem|1
 Scrum|Tem mestre, mas não é faixa preta|2
@@ -1076,7 +1074,6 @@ Spike|Prego que fura a dúvida técnica|3
 Pizza|Oito pedaços para nove no plantão|1
 BNDES|Empresta a juro camarada (sigla)|2
 Orçar|Multiplicar por três, por segurança|2
-Vento|De popa, ajuda o negócio|1
 FGTS|Ajuda a dar entrada no apartamento (sigla)|1
 Nicho|Padaria só para cachorros é um|2
 Davos|Neve, jatinhos e discurso sobre o clima|2
