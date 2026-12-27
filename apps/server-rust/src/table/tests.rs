@@ -9,8 +9,8 @@ use crate::db::Db;
 use crate::engine::Rng;
 use crate::room::MatchRecord;
 use crate::tables;
-use crate::words::files::read_words;
-use crate::words::{Ask, Bank, Clue, Drawing, Library, Words};
+use crate::words::testing::BANK;
+use crate::words::{Ask, Drawing, Library, Words};
 
 /// Mesas de verdade, com um banco que nunca responde: o histórico falha, e o jogo segue.
 fn tables() -> Arc<Tables> {
@@ -114,21 +114,8 @@ const CAIO: &str = "cccccccccccccccccccccccccccccccc";
 
 /// Duas rodadas diferentes, com as palavras de verdade. Montar uma demora, e por isso os testes dividem as mesmas.
 static ROUNDS: LazyLock<Vec<Round>> = LazyLock::new(|| {
-    let mut clues = vec![];
-    for (theme, list) in read_words().unwrap() {
-        clues.extend(list.into_iter().map(|e| Clue {
-            answer: e.answer,
-            grid: e.grid,
-            clue: e.clue,
-            theme: theme.clone(),
-            level: e.level,
-            word_at: None,
-            clue_at: None,
-        }));
-    }
-    let bank = Bank::new(clues);
     let ask = Ask { themes: vec![MIX], pages: vec![PageKind::Inteira, PageKind::Dividida], level: 2, seen: vec![] };
-    (1..20).filter_map(|seed| bank.round(&ask, &mut Rng::new(seed))).take(2).collect()
+    (1..20).filter_map(|seed| BANK.round(&ask, &mut Rng::new(seed))).take(2).collect()
 });
 
 #[derive(Clone, Debug, PartialEq)]

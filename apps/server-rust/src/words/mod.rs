@@ -2,6 +2,8 @@
 mod bank;
 pub mod files;
 mod generator;
+#[cfg(test)]
+pub mod testing;
 
 use std::pin::Pin;
 use std::sync::{Arc, PoisonError, RwLock};

@@ -74,6 +74,40 @@ class Client {
   }
 }
 
+/** Vota nas duas pontas até a mesa abrir a palavra. */
+async function openWord(who: Client[], word: number, solved: () => Set<number>) {
+  const end = Date.now() + 20_000;
+  while (!solved().has(word)) {
+    if (Date.now() > end) throw new Error('a partida parou');
+    for (const client of who) client.say({ t: 'open', word });
+    for (let k = 0; k < 20 && !solved().has(word); k++) await pause(5);
+  }
+}
+
+/** A partida inteira, abrindo palavra por palavra: é o único jeito de quem está de fora saber as respostas. */
+async function playOut(twin: Client, bia: Client) {
+  const solved = () =>
+    new Set(
+      twin.log
+        .flatMap((m) => (m.t === 'verdict' ? m.items.filter((i) => i.ok) : []))
+        .map((i) => i.word),
+    );
+  while (!twin.log.some((m) => m.t === 'finished')) {
+    const word = bia.game!.puzzle.words.find((w) => !solved().has(w.id));
+    if (word) await openWord([twin, bia], word.id, solved);
+    else await pause(5);
+    if (word?.id === 0) twin.say({ t: 'rate', word: 0, rating: 'boa' });
+  }
+  const words = solved().size;
+  const kinds = new Set<string>();
+  // A conferência automática só acontece em algumas partidas: é ela que manda os jogadores outra vez e pinta palavras.
+  for (const msg of twin.take()) if (msg.t !== 'player') paths(msg, msg.t, kinds);
+  return {
+    words,
+    kinds: [...kinds].filter((path) => !/^page\..*color: number$/.test(path)).sort(),
+  };
+}
+
 async function script(base: string) {
   const notes: [string, unknown][] = [];
   const note = (what: string, value: unknown) => notes.push([what, shape(value)]);
@@ -164,36 +198,8 @@ async function script(base: string) {
   note('a aba antiga', { code: `fechou com ${ana.closed}` });
   note('Bia vê a volta', bia.take());
 
-  // A partida inteira, abrindo palavra por palavra: é o único jeito de quem está de fora saber as respostas.
-  const kinds = new Set<string>();
-  let words = 0;
-  const solved = () =>
-    new Set(
-      twin.log.flatMap((m) =>
-        m.t === 'verdict' ? m.items.filter((i) => i.ok).map((i) => i.word) : [],
-      ),
-    );
-  while (!twin.log.some((m) => m.t === 'finished')) {
-    const word = bia.game!.puzzle.words.find((w) => !solved().has(w.id));
-    if (!word) {
-      await pause(5);
-      continue;
-    }
-    // A mesa vota uma palavra por vez, e uma conferência automática pode estar no meio: insiste até ela sair.
-    for (let k = 0; !solved().has(word.id); k++) {
-      if (k > 2000) throw new Error('a partida parou');
-      if (k % 20 === 0) for (const who of [twin, bia]) who.say({ t: 'open', word: word.id });
-      await pause(5);
-    }
-    if (word.id === 0) twin.say({ t: 'rate', word: 0, rating: 'boa' });
-  }
-  words = solved().size;
-  // A conferência automática só acontece em algumas partidas: é ela que manda os jogadores outra vez e pinta palavras.
-  for (const msg of twin.take()) if (msg.t !== 'player') paths(msg, msg.t, kinds);
-  notes.push([
-    'formatos até o fim',
-    [...kinds].filter((path) => !/^page\..*color: number$/.test(path)).sort(),
-  ]);
+  const { words, kinds } = await playOut(twin, bia);
+  notes.push(['formatos até o fim', kinds]);
   notes.push(['a mesa viu todas as palavras', words === bia.game!.puzzle.words.length]);
   await pause(300);
   await http('/api/ranking');

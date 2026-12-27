@@ -361,10 +361,6 @@ impl Room {
         self.players.len() >= MAX_PLAYERS
     }
 
-    pub fn is_empty(&self) -> bool {
-        self.players.is_empty()
-    }
-
     pub fn phase(&self) -> Phase {
         self.phase
     }

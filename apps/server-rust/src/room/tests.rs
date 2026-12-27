@@ -1,27 +1,11 @@
-use std::sync::LazyLock;
-
 use serde_json::{Value, json};
 
 use super::*;
-use crate::words::{Ask, Bank, Clue, files};
+use crate::words::Ask;
+use crate::words::testing::BANK;
 
 mod game;
 mod options;
-
-/// As palavras de verdade, lidas uma vez para todos os testes.
-static BANK: LazyLock<Bank> = LazyLock::new(|| {
-    let clue = |theme: &str, e: files::Entry| Clue {
-        answer: e.answer,
-        grid: e.grid,
-        clue: e.clue,
-        theme: theme.into(),
-        level: e.level,
-        word_at: None,
-        clue_at: None,
-    };
-    let files = files::read_words().unwrap().into_iter();
-    Bank::new(files.flat_map(|(theme, list)| list.into_iter().map(move |e| clue(&theme, e))).collect())
-});
 
 /// Uma mesa com relógio e sorteio na mão do teste, e tudo o que ela pediu para fora.
 struct Table {
