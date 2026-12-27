@@ -51,3 +51,6 @@ impl Iterator for Ranked<'_> {
         Some(top)
     }
 }
+
+#[cfg(test)]
+mod tests;

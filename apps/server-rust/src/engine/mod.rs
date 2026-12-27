@@ -61,3 +61,6 @@ impl Rng {
         (self.float() * sides as f64) as usize
     }
 }
+
+#[cfg(test)]
+mod tests;

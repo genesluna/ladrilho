@@ -118,3 +118,6 @@ fn quietly(done: Result<(), Error>) {
         eprintln!("Falha ao gravar o histórico: {err}");
     }
 }
+
+#[cfg(test)]
+mod tests;

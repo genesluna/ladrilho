@@ -50,22 +50,3 @@ fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
         }
     }
 }
-
-#[test]
-fn no_leve_as_dificeis_nao_entram() {
-    let bank = bank();
-    let picks = bank.draw(&ask(vec![MIX], 1, vec![]), &mut Rng::new(1));
-    assert!(picks.iter().all(|p| bank.clues[p.clue].level < 3));
-}
-
-#[test]
-fn a_palavra_vista_ontem_perde_a_vez_e_troca_de_dica() {
-    let bank = bank();
-    let word = bank.words.iter().position(|list| list.len() > 2).unwrap();
-    let old = &bank.clues[bank.words[word][0]];
-    let seen = vec![Seen { grid: old.grid.clone(), clue: old.clue.clone(), age: 1.0 }];
-    let picks = bank.draw(&ask(vec![MIX], 2, seen), &mut Rng::new(1));
-    let pick = picks.iter().find(|p| p.word == word).unwrap();
-    assert!(pick.fit < -30.0);
-    assert_ne!(bank.clues[pick.clue].clue, old.clue);
-}

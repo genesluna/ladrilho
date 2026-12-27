@@ -310,6 +310,9 @@ fn identity(name: &str) -> String {
 }
 
 #[cfg(test)]
+pub mod testing;
+
+#[cfg(test)]
 mod tests {
     use super::*;
 
