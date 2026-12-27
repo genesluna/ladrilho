@@ -7208,3 +7208,259 @@ Vivo|Rival da Tim e da Claro|1
 Veda|Fecha, como a fita na torneira|2
 Gare|Parisiense chama assim a do Norte|3
 Lana|Clark Kent namorou esta Lang|2
+Palco|A banda sobe nele às dez e pouco|1
+Grito|De gol, acorda o prédio|1
+Museu|Lá dentro não se toca em nada|1
+Manga|Lambuza até o cotovelo|1
+Balão|Murcha dois dias depois da festa|1
+Selva|De pedra, é São Paulo|1
+Leite|Sobe na panela quando você se distrai|1
+Piano|Cai na cabeça em desenho animado|1
+Tinta|Seca na parede enquanto você espera|1
+Gesso|Coça por dentro durante um mês|1
+Papel|Higiênico, sumiu do mercado em 2020|1
+Ácido|Corrói e deixa o vilão deformado|1
+Corvo|Pássaro agourento do filme de Brandon Lee|2
+Dança|Dos Famosos, no domingo|1
+Atriz|Ganha o Oscar de vestido longo|1
+Arena|Onde o touro entra e nem sempre sai|2
+Bento|Papa que renunciou em 2013|1
+Pedra|Perde para o papel e ganha da tesoura|1
+Apito|Trilha do trem e do guarda|1
+Globo|Gira na mesa do professor de geografia|1
+Bomba|O esquadrão corta o fio vermelho|1
+Chapa|Hambúrguer chia em cima dela|1
+Cueca|Já serviu para esconder dinheiro|1
+Porre|Acaba no abraço ao vaso sanitário|2
+Varal|Pregador vive pendurado nele|1
+Fiapo|Solta da meia e gruda na roupa preta|1
+Sueca|Greta Garbo, por nascimento|2
+Nervo|Dentista mata um no canal|1
+Febre|Testa quente e pano úmido|1
+Gripe|Chá, cama e lenço de papel|1
+Nariz|Cresce em quem mente, no caso do boneco|1
+Prata|Casal ganha bandeja aos 25 anos|1
+Metro|Quadrado, define o preço do imóvel|1
+Polar|Aurora que pinta o céu da Noruega|1
+Astro|Rei, no apelido do sol|1
+Tempo|A moça dá a previsão no jornal|1
+Laser|Depila e apaga tatuagem|1
+Delta|Asa com esse nome voa em São Conrado|2
+Prova|Costureira marca a segunda com alfinetes|2
+Funil|Chapéu do Homem de Lata|2
+Final|Capítulo que ninguém quer perder|1
+Chuva|Estraga o churrasco no quintal|1
+Porta|Bate com o vento|1
+Balde|Fica embaixo da goteira|1
+Bruxa|Maçã envenenada é com ela|1
+Garfo|Enrola o espaguete|1
+Gênio|Einstein, com a língua de fora|1
+Trono|Fica na sala do rei e no banheiro|1
+Cabra|Queijo forte e berro no pasto|1
+Palma|Batida no parabéns|1
+Aveia|Cavalo e atleta comem flocos dela|1
+Arroz|Joga-se nos recém-casados|1
+Limão|Tequila pede sal e um pedaço|1
+Polvo|Paul que adivinhava jogos da Copa|1
+Lombo|Assado com abacaxi no Natal|2
+Prato|Quebra no casamento grego|1
+Adega|Porão do castelo francês|2
+Pires|Apara o que transborda do cafezinho|1
+Vapor|Sai da chaleira apitando|1
+Conta|Luz, água e telefone têm|1
+Feira|Dias da semana levam no sobrenome|1
+Adeus|Lenço branco na plataforma|1
+Avaro|Tio Patinhas, com cada moeda|2
+Farol|Sinal de trânsito em São Paulo|1
+Nobre|Horário da novela das nove|1
+Pavio|Vela tem, dinamite também|1
+Pódio|Champanhe estoura em cima dele|1
+Saúde|Dito antes do primeiro gole|1
+Sorte|Biscoito chinês traz escrita|1
+Aceno|Miss faz devagar, de luva|2
+Águia|Careca que estampa o dólar|1
+Álamo|John Wayne morreu lá, no cinema|3
+Aluno|Senta no fundão e cola|1
+Amigo|Oculto, troca presente em dezembro|1
+Autor|Dá autógrafo na Bienal|1
+Banho|Gato foge dele|1
+Barão|De Mauá, dono de trilhos e bancos|2
+Borda|Piscina infinita parece não ter|1
+Breve|Até (?), despedida otimista|1
+Bruma|Leve, das paixões que vêm de dentro|3
+Bruto|Com desconto, vira líquido|2
+Calar|Engolir a resposta|2
+Calma|Conte até dez para achar|1
+Carma|Boleto de outra vida|2
+Cauda|Sereia tem no lugar das pernas|1
+Chave|Vive perdida dentro da bolsa|1
+Coral|Morre branqueado com o mar quente|2
+Crise|De riso, em pleno velório|1
+Curva|Placa sinuosa avisa na serra|1
+Densa|Mata em que o sol não entra|1
+Dente|Cai aos sete e nasce de novo|1
+Dogma|Papa infalível é um|2
+Elite|Tropa do Capitão Nascimento|1
+Enfim|Suspiro de quem chegou|1
+Ética|Médico jura seguir a dele|2
+Fábio|Júnior de "Alma Gêmea"|1
+Falar|Papagaio aprende|1
+Favor|Por (?), palavra mágica|1
+Feliz|Cachorro com o rabo a mil|1
+Fenda|Fresta na saia ou na rocha|2
+Ficar|Beijar sem compromisso|1
+Firme|(?) e forte, resposta a "como vai?"|1
+Fisco|Quer nota de tudo|2
+Folha|Jornal paulista sem o resto do nome|2
+Fosso|Elevador cai nele em filme de ação|2
+Fruta|Sobremesa de quem faz regime|1
+Furor|Beatles no aeroporto|2
+Galho|Macaco pula de um em outro|1
+Gosto|Azedo, doce ou de quero mais|1
+Greve|Metrô parado e piquete|1
+Herói|Capa, músculo e identidade secreta|1
+Honra|Samurai morria por ela|1
+Horta|Alface, cenoura e espantalho|1
+Humor|Acorda azedo na segunda|1
+Ideia|De jerico, acaba mal|1
+Igual|Dois tracinhos depois da conta|1
+Irmão|Divide o quarto e quebra o brinquedo|1
+Jaula|Domador entra nela com cadeira|1
+Jovem|(?) Guarda, com Roberto e Erasmo|1
+Junho|Santo Antônio, São João e São Pedro|1
+Lábio|Resseca no frio|1
+Latim|Padre rezava a missa nele|1
+Libra|Balança do horóscopo|1
+Lince|Gato selvagem de tufo na orelha|2
+Linha|Ocupada, no telefone fixo|1
+Livro|Tem lombada, capa e orelha|1
+Lousa|Giz e apagador trabalham nela|1
+Lugar|Marcado na fila com a bolsa|1
+Magia|Hogwarts ensina|1
+Miojo|Salvação do estudante que mora só|1
+Monge|Shaolin de cabeça raspada|1
+Morar|(?) junto, passo antes do altar|1
+Morro|Casinhas sobem até o topo dele|1
+Mundo|O (?) é um moinho, cantou Cartola|2
+Natal|Panetone chega às lojas em outubro|1
+Padre|Casa os outros e fica solteiro|1
+Pátio|Carro guinchado vai para lá|1
+Pausa|Duas barrinhas no botão|1
+Poeta|Vinicius, camarada|2
+Prosa|Dedinho de (?) com café passado|1
+Rampa|O presidente sobe a do Planalto|1
+Refém|Sai do banco com as mãos para cima|1
+Risco|No disco, faz a música pular|1
+Ritmo|Baterista segura|1
+Roupa|Mala cheia dela e nada para vestir|1
+Salto|Mortal, no solo da ginástica|1
+Santo|Antônio, de cabeça para baixo|1
+Sério|Passaporte exige este rosto|2
+Susto|"Bu!" dá um|1
+Tigre|Tony do cereal|1
+Traça|Naftalina a espanta|1
+Troco|Bala do caixa, na falta de moeda|1
+Turma|Do fundão, na excursão|1
+União|Estável, sem festa nem véu|1
+Velho|Chico, o rio|1
+Verão|Moda praia e horário que acabou|1
+Abrir|Lata, garrafa ou o coração|1
+Ainda|"(?) não acabei!"|1
+Ânimo|Palestra motivacional promete|1
+Aonde|"(?) você pensa que vai?"|1
+Arder|Pimenta no olho faz|1
+Ardor|Azia ou entusiasmo|2
+Assim|"(?) não dá!"|1
+Baixa|Maré boa para catar marisco|1
+Balir|Chamar a mãe, no caso do cordeiro|2
+Baque|Virado, no maracatu|3
+Beira|Fica à (?) de um ataque de nervos|2
+Bolor|Mancha verde do pão esquecido|1
+Bonzo|Ração antiga de cachorro|3
+Cacho|Bobe ou babyliss faz|1
+Calha|Entope de folha seca|1
+Capuz|Carrasco usa, moletom tem|1
+Casar|Juntar as escovas de dente|1
+Cegar|Luz alta faz, na estrada|2
+Cerco|Polícia fecha em volta da casa|1
+Cetim|Lençol que escorrega|2
+Chalé|Lareira e fondue em Campos do Jordão|1
+Choco|Ovo que não vingou|3
+Ciúme|Olha o celular do outro|1
+Corar|Alvejar roupa ao sol|2
+Culto|Domingo na igreja evangélica|1
+Desde|(?) que o samba é samba|2
+Ditar|Professora faz, com pausa na vírgula|1
+Domar|Montar o potro bravo|1
+Enjoo|Estrada de serra dá no banco de trás|1
+Espiã|Viúva Negra, na Marvel|1
+Facho|Baixe o seu, diz quem pede sossego|2
+Fácil|Tirar doce de criança|1
+Fator|Protetor solar tem 30 ou 50|1
+Ficha|Orelhão engolia|1
+Forja|Espada nasce ali|2
+Gêmeo|Castor ou Pólux|2
+Gente|Praia no feriado só tem isso|1
+Goela|Médico olha com palitinho|1
+Gorda|Conta bancária de rico|2
+Gosma|Baba do monstro do filme B|1
+Graça|"De (?), até injeção na testa"|1
+Guizo|Gato de madame leva na coleira|1
+Laico|Ensino sem padre nem catecismo|2
+Local|Anestesia que não faz dormir|1
+Loira|Cerveja gelada, no bar|1
+Lorde|Darth Vader entre os Sith|2
+Madre|Superiora que assusta a noviça|1
+Major|Tom, na canção de David Bowie|2
+Mercê|Vossa (?), avó de "você"|2
+Minar|Brotar água da rocha|2
+Míope|Aperta os olhos para ler a placa|1
+Moita|Coelho some nela|1
+Morno|Banho de bebê|1
+Móvel|Montador leva a tarde com um|1
+Paina|Algodão da barriguda|3
+Piche|Gruda no pneu em dia quente|2
+Pingo|Vai em cima do I|1
+Pirar|(?) na batatinha: enlouquecer|2
+Poste|Cartomante cola anúncio nele|1
+Preso|Ficou no elevador|1
+Quite|Pagou a última parcela|1
+Ranço|Antipatia, na gíria da internet|1
+Rente|Barba feita assim não espeta|2
+Reter|Guardar líquido e inchar|2
+Risca|Seguir a receita à (?)|1
+Rouca|Janis Joplin ou Cássia Eller, no canto|2
+Salvo|Arquivo que não se perdeu|1
+Seita|Líder, fazenda e profecia furada|2
+Sidra|Estoura na virada de quem economiza|1
+Silvo|Apito longo do guarda|2
+Solda|Faísca e máscara de vidro escuro|1
+Sueco|Ibrahimovic ou Björn Borg|2
+Tapar|(?) buraco, serviço da prefeitura|1
+Tecer|Aranha faz de graça|1
+Tonel|Cachaça envelhece nele|1
+Trair|Pular a cerca|1
+Trato|Feito com aperto de mão|1
+Virar|Panqueca pede, no ar|1
+Visco|Cola de pegar passarinho|3
+Visor|Câmera antiga pedia o olho nele|2
+Zunir|Bala faz ao passar perto|2
+Papai|(?) sabe tudo, na TV antiga|1
+Levar|(?) gato por lebre: ser enganado|1
+Tirar|(?) de letra: fazer com facilidade|1
+Tocar|Campainha é para isso|1
+Cheio|Metrô às seis da tarde|1
+Durar|Pilha de coelhinho faz isso|2
+Frota|Navios de Colombo, no conjunto|2
+Atuar|Fernanda Torres sabe|1
+Anual|Assinatura que sai mais barata|2
+Hobby|Selos, aeromodelo ou jardinagem|1
+Sauna|Seca ou úmida, no clube|1
+Amplo|Loft é, quitinete não|2
+Fobia|Aranha, altura ou lugar fechado|1
+Nylon|Corda de violão clássico|2
+Ramal|Recepcionista transfere para ele|1
+Rímel|Escorre quando ela chora|1
+Refil|Sabonete líquido vem mais barato assim|1
+Obeso|Garfield, para o veterinário|2
+Reler|Voltar à primeira página|1
