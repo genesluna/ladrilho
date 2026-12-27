@@ -1162,15 +1162,12 @@ Sino|Avisa que acabou a prova|1
 Raro|Elogio de dev ao QA é assim|2
 Chá|De cadeira, toma quem espera o deploy|2
 Pé|O (?) de Cinderela passou no teste do cristal|1
-Pó|O perito espalha com pincel e a digital surge|2
 Ué|(?), estava funcionando agora mesmo!|1
 Vão|Medido errado, a geladeira não entra|1
-Voz|A perícia compara a do áudio vazado|2
 Pato|Se grasna feito um, provavelmente é|1
 Fita|Amarela, segura os curiosos do crime|1
 Óleo|Poça dele na garagem entrega o carro|1
 Cego|Duplo, nem o médico sabe quem tomou o quê|2
-Unha|Debaixo dela, o perito acha o agressor|3
 Gol|Contra, é bug do zagueiro|1
 Linha|O erro diz que é a 42, e era a 41|3
 Site|Cai na hora da inscrição do concurso|1
@@ -1184,7 +1181,6 @@ Tem|Aí (?) coisa, desconfia o investigador|1
 Qual|(?) versão você está usando?|1
 Qual|(?) dos dois mente? É o enigma das portas|3
 Com|(?) defeito, sai pela metade do preço|1
-Dente|Sem corpo, ele ainda diz quem era|3
 Viés|O juiz jura que não tem, a estatística acha|2
 Olá|(?), [NOME]!: falhou a mala direta|1
 Né|Testou, (?)? Cobra quem já sabe que não|1

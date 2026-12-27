@@ -7631,7 +7631,6 @@ Carne|Lady Gaga foi vestida dela a um prêmio|2
 Até|(?) tu, Brutus?|1
 Fim|De feira, tem xepa|1
 Oi|Na trilha, todo estranho dá um|1
-Fita|Do Bonfim, leva três nós e três pedidos|1
 Papo|De botequim, conserta o país|1
 Onda|Ou partícula? Depende de como se olha|2
 Vivo|Metade do gato de Schrödinger|2
@@ -7645,3 +7644,5 @@ Só|Robinson ficou assim até a sexta-feira|2
 Moda|Zuzu Angel a usou contra a ditadura|2
 Bala|De prata, resolveria todos os problemas|2
 Paz|Modo avião dá, até o pouso|1
+Fila|Zigue-zague de fitas no aeroporto|1
+Nuvem|Passa, e o céu nem percebe|2

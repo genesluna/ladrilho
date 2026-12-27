@@ -1410,7 +1410,6 @@ Ilha|De calor, é a cidade no meio do mato|2
 Rio|Cava o cânion sem pressa|2
 NY|Broadway entorta a grade das ruas dela (sigla)|2
 Sul|Só fica embaixo por costume do mapa|2
-Fila|Zigue-zague de fitas no aeroporto|1
 Sal|O rio leva, o mar guarda|2
 Voo|Barato, sai às quatro da manhã|1
 Mar|No mapa, azul-escuro é onde ele afunda|2

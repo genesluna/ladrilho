@@ -1516,3 +1516,4 @@ Rabo|Com o (?) do olho, lê a tela do vizinho|1
 Cova|Com um pé nela, há quem dance até tarde|2
 Dono|Da verdade, não admite sócio|1
 Ver|O que não quer o pior dos cegos|1
+Dar|Perder com alegria|2
