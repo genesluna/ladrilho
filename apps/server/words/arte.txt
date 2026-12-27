@@ -1166,13 +1166,10 @@ Hellboy|Demônio de chifres serrados|2
 Vilão|Iago, Coringa ou Odete|1
 Tutu|Bandeja de tule em volta da cintura|2
 Prado|Vizinho do Reina Sofía|2
-Dadá|Duchamp e Hugo Ball sem sentido nenhum|2
-Mucha|Mulheres, flores e art nouveau em Praga|2
 David|Encara Golias em mármore de Carrara|1
 Ícone|Rublev pintou o da Trindade|3
 Orsay|Relógio enorme e impressionistas|2
 Bosch|Pássaro engole gente em seu inferno|2
-Kobra|"Etnias", no porto do Rio|2
 Luffy|Usa chapéu de palha e quer o One Piece|1
 Hergé|Capitão Haddock é cria dele|3
 Volpi|Alfredo dos mastros e das fachadas|2
@@ -1197,12 +1194,10 @@ Azul|Cor da casa de Frida|1
 Pietà|Michelangelo assinou só esta|2
 Logan|Canadense de costeletas e mau humor|2
 Smurf|Só um deles usa gorro vermelho|2
-Manet|"Olympia" encara o visitante|2
 Punch|Bate em Judy com um porrete|3
 Tony|Broadway entrega em junho|2
 MASP|Quadros em cavaletes de vidro (sigla)|2
 Theo|Recebia cartas de Vincent|1
-Gaudí|Casa Batlló, com ossos na fachada|1
 Godot|Beckett não disse quem é|1
 Lance|Banksy se triturou depois do último|2
 Rodin|Pôs dois amantes nus em mármore|2

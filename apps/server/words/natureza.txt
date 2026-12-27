@@ -96,7 +96,6 @@ Cervo|O (?) do Pantanal tem casco de brejo|2
 Veado|Bambi, entre nós|1
 Bisão|Quase sumiu das pradarias|2
 Búfalo|Dá muçarela e domina Marajó|1
-Iaque|Passa mal quando desce a montanha|3
 Boi|Ruminante de carro, de piranha e de bumbá|1
 Vaca|Quatro câmaras no estômago|1
 Cabra|Sobe onde ninguém sobe|1
@@ -722,7 +721,7 @@ Córrego|Rio que a cidade escondeu sob o asfalto|2
 Igarapé|Riacho estreito da Amazônia|1
 Nascente|Onde o rio começa e o Sol aparece|1
 Foz|Fim do rio, cidade das Cataratas|1
-Leito|Pedra redonda mora nele|2
+Leito|O rio passa a vida nele|2
 Margem|A terceira (?) é de Guimarães Rosa|2
 Afluente|Rio que entrega suas águas a outro|1
 Meandro|Um dia se corta e vira lagoa|3
@@ -1019,7 +1018,6 @@ Luar|Prateia o mar sem lâmpada|1
 Husky|Olho azul e saudade da neve|1
 Milho|Cabelo louro, palha verde e dente amarelo|1
 Mosca|Esfrega as mãos antes do almoço|1
-Cação|Moqueca de peixe sem espinha|2
 Faia|Vira um túnel escuro na estrada de Westeros|3
 Sagui|Rouba banana na varanda|1
 Dingo|Suspeito de levar o bebê no deserto|3
@@ -1052,7 +1050,6 @@ Tufão|Gira no Japão com nome próprio|1
 Carpa|Sobe a cachoeira e vira dragão, na lenda|2
 Naja|Abre o capuz quando se irrita|1
 Seiva|Sobe da raiz à folha sem bomba|1
-Cervo|Troca de galhada todo ano|2
 Grilo|Violinista noturno do jardim|1
 Potro|Levanta uma hora depois de nascer|1
 Liana|Elevador do Tarzan|2

@@ -64,7 +64,6 @@ API|Por ela os sistemas conversam (sigla)|2
 App|Programa do celular|1
 CSS|Centraliza a div, em teoria (sigla)|3
 DOM|Árvore dentro do navegador (sigla)|3
-DNS|Catálogo de endereços da internet (sigla)|3
 Era|Período que cabe num verbo|2
 Eco|Ninfa condenada a repetir|2
 Elo|Argola da corrente|1
@@ -114,7 +113,6 @@ VAR|Revisor polêmico do futebol|1
 Véu|Salomé dançou com sete|1
 Via|A Láctea é uma|1
 Voz|Falta a quem está rouco|1
-XML|Marcação cheia de colchetes angulares (sigla)|3
 Zen|Budismo de poucas palavras|1
 Zip|Pasta espremida|2
 Xis|A incógnita, por extenso|1
@@ -139,7 +137,6 @@ Raí|Craque irmão de Sócrates|2
 Rim|Filtro em dose dupla|1
 Rum|Bebida de pirata|1
 Som|Não se propaga no vácuo|1
-Tua|Possessivo feminino da segunda pessoa|1
 Abel|Primeira vítima da Bíblia|1
 Ágil|Adjetivo que virou manifesto|1
 Alfa|Letra do lobo dominante|1
@@ -380,7 +377,6 @@ Ego|Infla sem precisar de ar|1
 Eia|Grito para tocar o cavalo|2
 Eis|Apresenta o que acaba de surgir|1
 Ela|Filme do homem que ama o sistema|2
-Ele|Pronome masculino de quem não está na conversa|1
 Ema|Corre muito e não voa|1
 Emo|Franja, delineador e tristeza|1
 Éon|Tempo que só geólogo conta|2
@@ -553,7 +549,6 @@ Taz|Diabo da Tasmânia no desenho|1
 TCC|Último monstro da graduação (sigla)|1
 TCP|Protocolo que confirma a entrega (sigla)|3
 Tem|Possui|1
-Teu|Possessivo masculino do tu|1
 Tez|A pele do rosto|2
 Tia|Irmã da mãe, ou professora do primário|1
 Tic|Vem antes do tac|1
@@ -711,7 +706,6 @@ Ente|O (?) querido é da família|1
 Erva|A (?) daninha não é convidada|1
 Esaú|Trocou a primogenitura por lentilhas|2
 Esmo|Atirar assim é não mirar|2
-Este|Pronome masculino do que está à mão|1
 Euro|Aposentou o franco e a lira|1
 Exame|Aluno e paciente temem o resultado|1
 Face|Uma das seis do cubo|1
@@ -769,7 +763,7 @@ Inox|Aço que não se deixa enferrujar|1
 Iota|Letra grega pequenina|2
 Irmã|Freira, ou filha da mesma mãe|1
 Isca|Engana o peixe|1
-Isto|Pronome neutro do que está bem aqui|1
+Isto|Neutro entre este e esta|1
 Item|Cada linha da lista|1
 Jaca|Quem exagera enfia o pé nela|1
 Jade|Pedra verde dos imperadores chineses|1
@@ -976,7 +970,6 @@ Omã|Vizinho dos Emirados|2
 Mali|País de Timbuktu|2
 Togo|Vizinho estreito de Gana|2
 Laos|País do Sudeste Asiático sem mar|2
-Lodo|Lama do fundo do lago|1
 Lombo|Corte do porco, ou as costas do burro|1
 Ruga|Assinatura do tempo no rosto|1
 Ruim|Pior, antes de piorar|1
@@ -1119,7 +1112,6 @@ Duelo|Pôr do sol, dois homens, duas armas|1
 Duque|Título de Caxias|1
 Ébano|Madeira escura das teclas do piano|1
 Égide|Escudo de Zeus que virou proteção|2
-Elite|Topo da pirâmide social|1
 Enfim|Vem antes de sós, na lua de mel|1
 Época|Tempo com nome e figurino|1
 Etapa|Trecho da corrida ou do projeto|1
@@ -2135,7 +2127,7 @@ Dei|Fiz o presente mudar de dono|1
 Del|Toro de O Labirinto do Fauno|2
 Del|Vem entre Lana e Rey|1
 Del|Completa Ctrl e Alt no aperto|1
-Dela|Nem minha, nem sua: é da outra moça|1
+Dela|A vez é (?): damas primeiro|1
 Dela|Contração que indica a dona|2
 Dele|Nem meu, nem seu: é do outro moço|1
 DELE|Prova oficial de espanhol (sigla)|3
@@ -2362,7 +2354,6 @@ EP|Estreia comum de banda independente (sigla)|2
 EP|Energia mgh, na física do colégio (sigla)|2
 EP|Parlamento da Europa, em inglês (sigla)|3
 Epa|Opa de quem estranhou|1
-EPA|Ômega-3 que faz dupla com o DHA (sigla)|3
 EPA|Agência ambiental americana (sigla)|3
 Epa|Interjeição que equivale a "alto lá"|1
 EPI|Obrigação do patrão na obra (sigla)|1
@@ -3819,7 +3810,6 @@ Pif|Abre o nome da revista de Millôr em 1964|3
 Pif|Barulho de rojão molhado|2
 Pina|Bairro de praia no Recife|3
 Piña|Vem antes da colada no coquetel|1
-Ping|Começa o nome popular do tênis de mesa|1
 Pio|Padre santo de Pietrelcina|2
 Pio|Muito devoto|2
 Pio|Quem fica calado não dá nenhum|1
@@ -3891,7 +3881,6 @@ Poke|Cutucada do antigo Facebook|2
 Poké|Vem antes de "mon" no desenho do Pikachu|1
 Pole|Vem antes do dance na barra vertical|1
 Pole|Polonês, em inglês|3
-Pong|Termina o nome popular do tênis de mesa|1
 Pong|Beer de festa universitária americana|2
 Pool|Sinuca, no bar americano|2
 Pool|Dead na frente, vira anti-herói tagarela|2
@@ -4461,7 +4450,7 @@ Stub|Toco, em inglês|3
 Stub|Esboço de artigo na Wikipédia inglesa|3
 Sua|Pinga na academia|1
 Sua|Vem antes de Santidade, ao citar o papa|2
-Sua|Nem minha, nem tua|1
+Sua|A casa é (?), diz o bom anfitrião|1
 Suã|Espinhaço de porco que vai no arroz|3
 Suco|Leva mais fruta que o néctar|2
 Sudo|Dá poderes de root por um comando|2
@@ -4685,7 +4674,6 @@ Tu|Pronome informal em Paris e em Roma|2
 Tua|Afluente do Douro|3
 Tua|Feminino de teu|1
 Tua|Com "toda", assina a carta de amor|2
-Tua|Minha, na resposta de um gaúcho|2
 Tuba|Sola no tema de Jaws, de John Williams|3
 Tuba|Marca o passo da bandinha alemã|1
 Tule|Tecido furadinho do mosquiteiro|2
@@ -6220,14 +6208,13 @@ FPS|Jogo de tiro em primeira pessoa (sigla)|2
 GPT|Modelo que conversa (sigla)|1
 GPT|O T é de transformer (sigla)|3
 UTC|Hora universal dos servidores (sigla)|2
-UTC|Fuso zero que sucedeu o GMT (sigla)|2
+UTC|Herdou do GMT o posto de hora zero (sigla)|2
 GMT|Hora de Greenwich (sigla)|1
 GMT|Fuso de Londres no inverno (sigla)|2
 OCR|Lê o texto da foto (sigla)|2
 OCR|Transforma papel escaneado em letras (sigla)|3
 VLC|Player do cone laranja (sigla)|1
 VLC|Toca qualquer vídeo, de graça (sigla)|2
-URI|Engloba a URL e a URN (sigla)|3
 Uri|Geller, o entortador de colheres|2
 APT|Instalador do Debian e do Ubuntu (sigla)|3
 APT|Sucesso de Rosé com Bruno Mars|2
@@ -6470,7 +6457,6 @@ Seja|Ou (?): em outras palavras|1
 Seja|(?) o que Deus quiser|1
 Fica|(?), vai ter bolo|1
 Fica|Não vai embora|1
-FICA|Festival de cinema ambiental de Goiás (sigla)|3
 Elas|Pronome da fila do banheiro feminino|1
 Elas|(?) por (?): troca justa|1
 Elas|Aí é que são (?): eis a dificuldade|1
@@ -6572,7 +6558,7 @@ Code|VS (?), editor da Microsoft|2
 Bang|(?)-(?): faroeste, para o brasileiro|1
 Bang|Tiro de gibi|1
 Bang|Big (?), o começo de tudo|1
-Diet|Aviso de rótulo para quem tem diabetes|1
+Diet|Corta um nutriente; o light só diminui|1
 Gate|Portão de embarque, em inglês|1
 Gate|Sufixo de escândalo desde Nixon|2
 Step|Aula de academia de sobe e desce|2
@@ -6607,7 +6593,7 @@ Care|Skin (?), rotina de cremes|1
 Here|(?) Comes the Sun, dos Beatles|2
 Here|Aqui, em inglês|1
 Mile|8 (?), filme de Eminem|2
-Vodu|Religião haitiana que virou filme de terror|1
+Vodu|No Haiti é religião; em Hollywood, alfinete|1
 Vodu|Culto que o cinema encheu de zumbis|2
 Xamã|Cura com ervas, tambor e transe|2
 Xamã|Guia espiritual da tribo|1
@@ -6621,7 +6607,6 @@ Luau|Violão e fogueira na areia|1
 Muco|Secreção do nariz entupido|1
 Muco|Catarro, para o médico|2
 Beca|Veste de formando|1
-Beca|Roupa preta do advogado no júri|1
 Beca|Na (?): bem-vestido|2
 Coxo|Manco, em outra palavra|1
 Coxo|O mentiroso é apanhado antes dele|2
@@ -6871,7 +6856,6 @@ One|Xbox (?), console de 2013|2
 One|Air Force (?), avião presidencial|1
 Two|It takes (?) to tango|2
 Two|Vem depois do one|1
-Ten|Ben (?), do relógio alienígena, em inglês|1
 Ten|Top (?): os dez melhores|1
 Ten|Tenente, na farda (abrev.)|2
 You|I love (?), declaração importada|1
@@ -6961,8 +6945,6 @@ ICQ|"I seek you", lido em voz alta|3
 MSN|Portal que abria com o Internet Explorer|2
 Org|(?)-mode, a agenda dos fãs de Emacs|3
 FPS|Fator do protetor solar (sigla)|1
-GPT|Tabela de partição que sucedeu o MBR (sigla)|3
-GMT|Relógio de dois fusos (sigla)|3
 Uri|Cantão suíço de Guilherme Tell|3
 BBC|Gravou os Beatles ao vivo no rádio (sigla)|3
 CNN|Rede neural das imagens (sigla)|3
@@ -7027,7 +7009,6 @@ Auto|De infração, estraga o humor do motorista|1
 Paz|Pede-se na passagem de ano, de roupa branca|1
 Luz|Vem na conta e some no temporal|1
 Fio|Dental, depois do almoço|1
-Céu|Cenário da pipa e da lua|1
 Lua|De mel, depois do casamento|1
 LED|Fita colorida atrás da TV do gamer|1
 Chá|De bebê, de cadeira ou de sumiço|1
@@ -7049,14 +7030,12 @@ Ceia|Peru, rabanada e parente|1
 Foto|Três por quatro, feia em qualquer documento|1
 Zoom|Pinça dos dedos na tela|1
 Lago|Ness tem um com monstro|1
-Iago|Vilão de Shakespeare com nome de vizinho|3
 Maga|Morgana ou Medeia|2
 Odin|Cavalgava Sleipnir, de oito patas|3
 Elis|Mãe de Maria Rita|1
 Seca|Esvazia o açude|1
 Raul|"Toca (?)!", grita alguém no bar|1
 Beto|Dupla de Ênio na Vila Sésamo|1
-Noel|Desce pela chaminé|1
 Real|Tem centavos e beija-flor na nota antiga|1
 Hino|Do time, sai na ponta da língua|1
 Saci|Esconde a chave e trança a crina|1
@@ -7066,7 +7045,6 @@ Pajé|Cura com erva e maracá|1
 Trem|Bala, no Japão|1
 Mina|Terrestre, explode se pisada|1
 Gato|Cai em pé|1
-Bico|Cala-se com ele fechado|1
 Xuxa|"Beijinho, beijinho, tchau, tchau"|1
 Pipa|Cerol nela é proibido|1
 Zebu|Gado indiano que enche o pasto de Uberaba|2
@@ -7084,7 +7062,6 @@ Soro|No hospital, pinga devagar|1
 Dose|De reforço, na carteirinha|1
 Ópio|Vício de poeta romântico inglês|3
 Siso|Costuma sair com anestesia|1
-Suor|Escorre na academia|1
 Olho|Pisca, fecha e arde com cebola|1
 Liga|Segura a meia da noiva|2
 Titã|Paulo Miklos já foi um|2
@@ -7111,7 +7088,6 @@ Boia|Braçadeira de quem não sabe nadar|1
 Luva|O cirurgião troca a cada operação|1
 Bola|Furada, acaba com a pelada|1
 Ilha|Caras tem uma, Lost também|1
-Dama|De honra, leva as alianças|1
 Feio|Mentir é, diz a mãe|1
 Poço|Elevador sobe e desce dentro de um|1
 Selo|Lambia-se antes de colar no envelope|1
@@ -7126,7 +7102,6 @@ Pato|Donald, por espécie|1
 Peru|Terra do ceviche|1
 Atum|Recheio do sanduíche natural|1
 Copa|Tem álbum de figurinha|1
-Bife|Acebolado, com arroz e feijão|1
 Angu|Mineiro serve com quiabo|2
 Mole|Gelatina é, prova fácil também|1
 Gelo|Seco, faz fumaça no show|1
@@ -7147,35 +7122,27 @@ Alma|Sai do corpo no filme Ghost|1
 Erro|A borracha apaga|1
 Foca|Bate palmas no aquário|1
 Rito|De passagem, como a formatura|2
-Bebê|Troca de fralda dez vezes por dia|1
 Belo|Cantor de "Perfume"|2
 Bote|Inflável, desce a corredeira|1
 Dica|Conselho de quem já viajou para lá|1
-Euro|Vale mais que o real|1
 Fato|Terno, em Portugal|2
 Fumo|De corda, no armazém do interior|2
 Judô|Tatame, quimono e queda|1
 Juro|Palavra de quem garante, ou custo do atraso|1
-Lama|Porco gosta de rolar nela|1
 Lixa|Arredonda a unha|1
 Logo|Maçã mordida, para a Apple|1
 Lote|Terra à venda na praia, sem luz|1
 Luto|Fita preta na camisa do time|1
-Mago|Tira coelho da cartola, o Paulo é outro|2
 Meta|Dona do Instagram|1
 Moça|Leite condensado de latinha|1
 Muda|Troca de pele da cobra|2
 Neto|Ídolo do Corinthians que virou apresentador|1
 Nojo|Cara feia para a barata|1
 Ovni|Luz estranha sobre Varginha (sigla)|1
-Povo|Vota e paga imposto|1
-Ramo|Buquê, no domingo antes da Páscoa|2
 Solo|Voo do piloto sem copiloto|2
-Tosa|Banho e (?), no salão do cachorro|1
 Vaga|Flanelinha guarda uma|1
 Vime|Cadeira de varanda da avó|2
 Voto|Secreto e obrigatório|1
-Caio|Castro das novelas|2
 Enzo|Faz par com Valentina no berçário|1
 Inês|Brasil das redes, "graças a Deus!"|3
 Cuba|Pia do banheiro, ou país de Fidel|1
@@ -7188,7 +7155,6 @@ ABNT|Tem norma até para citar a norma (sigla)|2
 Bach|Brandenburgo ganhou concertos dele|2
 Drop|Lançamento de tênis limitado|2
 Pneu|Fura longe do borracheiro|1
-Raia|Drogaria que se fundiu com a Drogasil|1
 Alva|Edison, no meio do nome|3
 Aqui|"X" do mapa: você está (?)|1
 Dita|Von Teese do burlesco|3
@@ -7264,10 +7230,8 @@ Limão|Tequila pede sal e um pedaço|1
 Polvo|Paul que adivinhava jogos da Copa|1
 Lombo|Assado com abacaxi no Natal|2
 Prato|Quebra no casamento grego|1
-Adega|Porão do castelo francês|2
 Pires|Apara o que transborda do cafezinho|1
 Vapor|Sai da chaleira apitando|1
-Conta|Luz, água e telefone têm|1
 Feira|Dias da semana levam no sobrenome|1
 Adeus|Lenço branco na plataforma|1
 Avaro|Tio Patinhas, com cada moeda|2
@@ -7297,12 +7261,9 @@ Chave|Vive perdida dentro da bolsa|1
 Coral|Morre branqueado com o mar quente|2
 Crise|De riso, em pleno velório|1
 Curva|Placa sinuosa avisa na serra|1
-Densa|Mata em que o sol não entra|1
 Dente|Cai aos sete e nasce de novo|1
 Dogma|Papa infalível é um|2
 Elite|Tropa do Capitão Nascimento|1
-Enfim|Suspiro de quem chegou|1
-Ética|Médico jura seguir a dele|2
 Fábio|Júnior de "Alma Gêmea"|1
 Falar|Papagaio aprende|1
 Favor|Por (?), palavra mágica|1
@@ -7327,7 +7288,6 @@ Igual|Dois tracinhos depois da conta|1
 Irmão|Divide o quarto e quebra o brinquedo|1
 Jaula|Domador entra nela com cadeira|1
 Jovem|(?) Guarda, com Roberto e Erasmo|1
-Junho|Santo Antônio, São João e São Pedro|1
 Lábio|Resseca no frio|1
 Latim|Padre rezava a missa nele|1
 Libra|Balança do horóscopo|1
@@ -7342,11 +7302,9 @@ Monge|Shaolin de cabeça raspada|1
 Morar|(?) junto, passo antes do altar|1
 Morro|Casinhas sobem até o topo dele|1
 Mundo|O (?) é um moinho, cantou Cartola|2
-Natal|Panetone chega às lojas em outubro|1
 Padre|Casa os outros e fica solteiro|1
 Pátio|Carro guinchado vai para lá|1
 Pausa|Duas barrinhas no botão|1
-Poeta|Vinicius, camarada|2
 Prosa|Dedinho de (?) com café passado|1
 Rampa|O presidente sobe a do Planalto|1
 Refém|Sai do banco com as mãos para cima|1
@@ -7364,11 +7322,8 @@ Turma|Do fundão, na excursão|1
 União|Estável, sem festa nem véu|1
 Velho|Chico, o rio|1
 Verão|Moda praia e horário que acabou|1
-Abrir|Lata, garrafa ou o coração|1
-Ainda|"(?) não acabei!"|1
 Ânimo|Palestra motivacional promete|1
 Aonde|"(?) você pensa que vai?"|1
-Arder|Pimenta no olho faz|1
 Ardor|Azia ou entusiasmo|2
 Assim|"(?) não dá!"|1
 Baixa|Maré boa para catar marisco|1
@@ -7391,7 +7346,6 @@ Corar|Alvejar roupa ao sol|2
 Culto|Domingo na igreja evangélica|1
 Desde|(?) que o samba é samba|2
 Ditar|Professora faz, com pausa na vírgula|1
-Domar|Montar o potro bravo|1
 Enjoo|Estrada de serra dá no banco de trás|1
 Espiã|Viúva Negra, na Marvel|1
 Facho|Baixe o seu, diz quem pede sossego|2
@@ -7415,7 +7369,6 @@ Major|Tom, na canção de David Bowie|2
 Mercê|Vossa (?), avó de "você"|2
 Minar|Brotar água da rocha|2
 Míope|Aperta os olhos para ler a placa|1
-Moita|Coelho some nela|1
 Morno|Banho de bebê|1
 Móvel|Montador leva a tarde com um|1
 Paina|Algodão da barriguda|3
@@ -7424,7 +7377,6 @@ Pingo|Vai em cima do I|1
 Pirar|(?) na batatinha: enlouquecer|2
 Poste|Cartomante cola anúncio nele|1
 Preso|Ficou no elevador|1
-Quite|Pagou a última parcela|1
 Ranço|Antipatia, na gíria da internet|1
 Rente|Barba feita assim não espeta|2
 Reter|Guardar líquido e inchar|2
@@ -7451,11 +7403,8 @@ Tirar|(?) de letra: fazer com facilidade|1
 Tocar|Campainha é para isso|1
 Cheio|Metrô às seis da tarde|1
 Durar|Pilha de coelhinho faz isso|2
-Frota|Navios de Colombo, no conjunto|2
-Atuar|Fernanda Torres sabe|1
 Anual|Assinatura que sai mais barata|2
 Hobby|Selos, aeromodelo ou jardinagem|1
-Sauna|Seca ou úmida, no clube|1
 Amplo|Loft é, quitinete não|2
 Fobia|Aranha, altura ou lugar fechado|1
 Nylon|Corda de violão clássico|2

@@ -769,7 +769,7 @@ Meleto|Um dos acusadores de Sócrates|3
 Ânito|Político que acusou Sócrates|3
 Júri|Votou a morte de Sócrates|1
 Réu|Sócrates, diante de quinhentos atenienses|1
-Veneno|O (?) de Sócrates foi a cicuta|1
+Veneno|Cicuta, para Sócrates|1
 Xenofonte|Contou outro Sócrates, além de Platão|3
 Laércio|Diógenes das vidas dos filósofos|3
 Escola|Vem do grego para ócio|2
@@ -1017,7 +1017,7 @@ Medo|Faz a sombra do corredor virar monstro|1
 Vida|Sem exame não vale a pena, disse Sócrates|2
 Tudo|Flui, na conta de Heráclito|2
 Livro|Marcado na página 12 desde janeiro|1
-Sábio|Fala pouco e ouve muito, diz o provérbio|1
+Sábio|Para Sócrates, é quem admite a ignorância|1
 Culpa|Pesa sem ter peso e tira o sono|1
 Exílio|Aristóteles o preferiu à cicuta|2
 Sono|Ataca na página dois do tratado|1
@@ -1083,7 +1083,7 @@ Amigo|Conhece-se no dia da mudança|1
 Sonho|Acaba quando toca o despertador|1
 Peixe|Melhor ensinar a pescar do que dar|1
 Pombo|Joga xadrez, derruba as peças e canta vitória|2
-Ringue|Rede social com cordas em volta|2
+Ringue|Onde Barthes viu teatro em vez de luta|3
 Senso|O bom, segundo Descartes, todos acham ter|2
 Rumo|Sem ele, qualquer caminho serve|1
 Elogio|A loucura ganhou um de Erasmo|2

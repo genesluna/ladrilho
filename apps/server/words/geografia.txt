@@ -1228,7 +1228,7 @@ Esquina|Brasília tem fama de não ter|2
 Semáforo|Palco do malabarista|1
 Pedágio|Pausa paga da viagem|1
 Posto|Parada de banheiro e pão de queijo na estrada|1
-Prédio|Em Dubai, faz cócegas nas nuvens|1
+Prédio|Tem andar, mas não anda|1
 Janela|Poltrona de quem quer ver a paisagem|1
 Relógio|Londres tem um famoso, com nome de sino|2
 Museu|Em dia de chuva, o turista lembra dele|1
@@ -1274,9 +1274,7 @@ Timor|Ilha dividida com a Indonésia|2
 Catar|Copa em dezembro|1
 Golfo|México emprestou nome a um|1
 Pouso|Santos Dumont assusta nele|1
-Tonga|Porta-bandeira besuntado das Olimpíadas|2
 Cheia|Porto Alegre viveu a maior em 2024|2
-Amapá|Macapá, no meio do mundo|1
 Baku|Fórmula 1 entre muralhas e chamas|3
 Onça|Rainha do Pantanal nos passeios de barco|1
 Piauí|Tem o menor litoral do Brasil|2
@@ -1302,7 +1300,6 @@ Xingu|Belo Monte barrou|2
 Dinar|Kuwait tem o mais caro|3
 Névoa|São Francisco deu nome próprio à dela|3
 Texas|Alamo, petróleo e chapelão|1
-Butão|Taxa cara por dia de turista|3
 Rúpia|Bollywood fatura nela|1
 Tietê|Marginal paulistana|1
 Douro|Vinhedo em degraus, barco rabelo|2
@@ -1315,8 +1312,6 @@ Praga|Ponte Carlos e cerveja barata|2
 Angra|Usina nuclear com vista para o mar|1
 Riga|Art nouveau à beira do Báltico|3
 Pampa|Coxilha, minuano e chimarrão|1
-Sikh|Templo Dourado de Amritsar|3
-Siena|Corrida de cavalos na praça torta|2
 Baía|Todos os Santos cabem nela|1
 Föhn|Derrete a neve suíça num dia|3
 Gruta|Bonito tem uma de lago azul|1
@@ -1329,7 +1324,6 @@ Zulu|Hora de Greenwich, para o piloto|3
 Dique|Sem ele, Amsterdã vira aquário|1
 Rand|Ouro de Joanesburgo e troco na padaria|3
 Horn|Velejador ganha brinco ao dobrar|3
-Igapó|Canoa passa entre as árvores|2
 Esqui|Teleférico leva, gravidade traz|1
 Fuji|Vulcão que sai na foto do trem-bala|1
 Palau|Mergulho com águas-vivas que não queimam|3

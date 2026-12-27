@@ -553,7 +553,7 @@ Espavento|Susto, ou ostentação|3
 Esplim|Melancolia à inglesa|3
 Espúrio|Ilegítimo, falsificado|2
 Esquálido|Sujo e macilento|2
-Esquivo|Foge do contato, como o boxeador|1
+Esquivo|Boxeador difícil de acertar|1
 Estertor|Último respiro do moribundo|2
 Estigma|Marca que pesa na reputação|1
 Estio|Verão de poeta|2
