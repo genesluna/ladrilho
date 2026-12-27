@@ -1029,3 +1029,66 @@ Rubi|Coríndon vermelho|2
 Meitner|Explicou a fissão e ficou sem Nobel|3
 Hooke|Molas, células e brigas com Newton|3
 Halo|Anel de luz em volta da Lua|2
+Hélio|Afina a voz de quem respira o balão|1
+Tesla|Rival de Edison que cuidava de pombos|2
+Tycho|Mediu o céu a olho nu para Kepler|3
+Zinco|"Barracão de (?)", no samba|2
+Carpo|Túnel que dói em quem digita muito|1
+Vega|Alfa da Lira|3
+Éter|Michelson e Morley não o acharam|3
+Dolly|Nasceu em 1996 sem pai|1
+Volt|Tomada paulista tem 127|1
+Gaze|Vai entre a ferida e o esparadrapo|1
+Koch|Seus postulados ligam micróbio à doença|3
+Ameba|Come abraçando|2
+Bohr|Discutiu com Einstein sobre os dados de Deus|3
+Lítio|Estabiliza o humor e o celular|2
+Euler|Trabalhou cego e publicou mais ainda|3
+Útero|A cólica vem dele|1
+Ulna|Faz par com o rádio|2
+Curie|Seus cadernos ainda são radioativos|2
+Laika|Vira-lata de Moscou que foi ao cosmos|1
+Sismo|O Chile sente toda semana|2
+Quark|Existe em cima, embaixo e estranho|2
+Luzia|Rosto feminino mais antigo do Brasil|2
+Germe|De trigo, vai na vitamina|2
+Pauli|Quebrava aparelhos só de entrar no laboratório|3
+Petri|Placa em que Fleming achou o mofo|2
+Snow|Médico do mapa da Broad Street|3
+Ômega|Três vem no óleo de peixe|1
+Úvula|Pendurada, aparece no grito de desenho|2
+Curto|Cheiro de queimado e casa no escuro|1
+Cromo|Dá o verde da esmeralda|3
+Diodo|O D do LED|3
+Amido|O iodo o deixa azul|2
+Zika|Passageira do Aedes que assustou em 2015|1
+Lepra|Isolava gente em colônias|2
+Primo|Dois é o único par|1
+Vácuo|Garrafa térmica guarda entre as paredes|2
+Ânodo|O polo que se desgasta para salvar o navio|3
+Tório|Pode mover usinas no lugar do urânio|3
+Glia|Cola do cérebro, em grego|3
+Dirac|Falava uma palavra por hora, diziam|3
+Joule|Quatro e pouco fazem uma caloria|3
+Tales|Previu um eclipse e caiu no poço|2
+Hertz|440 deles afinam a orquestra|2
+Áxis|Gira o "não" da cabeça|3
+Tênia|Passa do porco mal passado para a gente|2
+Sonda|Voyager, ainda viajando|1
+Umbra|No eclipse, só quem está nela vê o total|3
+Átomo|Quase todo vazio, e tudo é feito dele|1
+Nobel|Suécia entrega, Noruega cuida da paz|1
+Ferro|Feijão e espinafre têm, Popeye que o diga|1
+Gödel|Morreu de fome com medo de veneno|3
+Íngua|Aparece na virilha depois do machucado|3
+Freud|Dono do divã de Viena|1
+Milha|Coiote americano conta a estrada nela|2
+Ureia|Hidrata o pé rachado|2
+Higgs|Chorou em 2012, no CERN|2
+Sacro|Cinco vértebras que viraram uma|3
+Hálux|Joanete é problema dele|3
+Unha|Cresce mais na mão que no pé|1
+Asma|Peito que apita na mudança de tempo|1
+Ebola|Exige médico vestido de astronauta|2
+Jung|Rompeu com Freud e sonhou o resto|2
+Códon|UAG manda parar a proteína|3

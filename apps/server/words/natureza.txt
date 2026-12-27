@@ -1001,3 +1001,66 @@ Acará|Peixe amazônico, bandeira nos aquários|3
 Matrinxã|Peixe amazônico de brasa|3
 Jundiá|Bagre dos rios do Sul|3
 Piau|Peixe de três pintas, quase estado|3
+Névoa|Esconde Londres e Jack|1
+Pampa|Vento minuano corre solto nele|2
+Vespa|Fina na cintura, grossa no trato|2
+Saúva|Corta a folha e planta fungo|2
+Cupim|Come a casa por dentro, em silêncio|1
+Pônei|Maldito, no comercial de caminhonete|1
+Lula|Gigante, briga com cachalote no fundo do mar|2
+Nadar|Gato sabe, mas prefere não|1
+Iaque|Manteiga dele vai no chá tibetano|3
+Larva|Bicho da goiaba é uma|1
+Pinto|Pia, cresce e vira galo|1
+Fruto|Proibido, no Éden|1
+Morsa|Usa as presas para subir no gelo|2
+Gruta|Pinga mil anos para fazer uma estalactite|1
+Luar|Prateia o mar sem lâmpada|1
+Husky|Olho azul e saudade da neve|1
+Milho|Cabelo louro, palha verde e dente amarelo|1
+Mosca|Esfrega as mãos antes do almoço|1
+Cação|Moqueca de peixe sem espinha|2
+Faia|Vira um túnel escuro na estrada de Westeros|3
+Sagui|Rouba banana na varanda|1
+Dingo|Suspeito de levar o bebê no deserto|3
+Curió|Pássaro que dono leva para passear na gaiola|2
+Gibão|Macaco sem rabo que canta em dueto|3
+Geada|Pinta de branco o gramado do Sul|1
+Voar|Avestruz desistiu disso|1
+Sisal|Arranhador de gato é enrolado nele|2
+Tietê|Espuma em Pirapora depois de cruzar a capital|2
+Cinza|Baleia que migra do Ártico ao México|3
+Píton|Aperta em vez de picar|2
+Lírio|Branco, nas mãos do anjo da Anunciação|2
+Ibama|Apreende papagaio e motosserra|1
+Arara|Come barro no paredão da Amazônia|2
+Mogno|Guitarra Gibson é feita dele|3
+Pavão|Abre o leque para impressionar|1
+Bisão|Búfalo Bill caçava, apesar do nome|2
+Adubo|NPK no saco|2
+Lesma|O sal é seu pior inimigo|1
+Âmbar|Lágrima de pinheiro com milhões de anos|2
+Latir|Cão que o faz não morde|1
+Touro|Persegue o pano, não a cor|1
+Miado|Vem do telhado de madrugada|1
+Bordo|Dá o xarope da panqueca|2
+Dendê|Amarela a moqueca baiana|1
+Garça|Branca, no lombo do boi ou na beira do lago|1
+Burro|Empaca no meio da ladeira|1
+Cheia|Lava a várzea e aduba o arroz|2
+Tufão|Gira no Japão com nome próprio|1
+Carpa|Sobe a cachoeira e vira dragão, na lenda|2
+Naja|Abre o capuz quando se irrita|1
+Seiva|Sobe da raiz à folha sem bomba|1
+Cervo|Troca de galhada todo ano|2
+Grilo|Violinista noturno do jardim|1
+Potro|Levanta uma hora depois de nascer|1
+Liana|Elevador do Tarzan|2
+Vento|Semeia dente-de-leão|1
+Gambá|Finge-se de morto com muito cheiro|1
+Baobá|Guarda água no tronco para a seca|2
+Favo|A abelha constrói sem régua nem esquadro|1
+Turfa|Dá gosto de fumaça ao uísque|3
+Urubu|Plana em círculo sobre má notícia|1
+Coala|Abraça a árvore e não solta|1
+Cedro|Gilgamesh derrubou uma floresta dele|3
