@@ -1,0 +1,35 @@
+# O servidor em Rust com um banco só dele, na porta que o `pnpm dev` do cliente espera:
+#   docker compose -f apps/server-rust/compose.yaml up --build
+#   pnpm --filter @ladrilho/web dev
+name: ladrilho-rust
+
+services:
+  app:
+    build:
+      context: ../..
+      dockerfile: apps/server-rust/Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://ladrilho:local@db:5432/ladrilho
+    ports:
+      - '127.0.0.1:${PORT:-3001}:3001'
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ladrilho
+      POSTGRES_DB: ladrilho
+      # Só é alcançável de dentro desta rede.
+      POSTGRES_PASSWORD: local
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'ladrilho', '-d', 'ladrilho']
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  db:

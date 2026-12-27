@@ -1,6 +1,6 @@
 //! Uma conexão WebSocket: uma tarefa lê, outra escreve, e a mesa só conhece a fila de saída.
 use std::sync::Arc;
-use std::sync::atomic::{AtomicU64, Ordering};
+use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
 use std::time::Duration;
 
 use axum::extract::ws::{CloseFrame, Message, Utf8Bytes, WebSocket};
@@ -29,17 +29,19 @@ pub struct Conn {
     /// Distingue esta conexão da que a mesma pessoa tinha antes.
     pub id: u64,
     outbox: UnboundedSender<Message>,
+    /// Já mandamos fechar, mesmo que o outro lado ainda não saiba.
+    closing: Arc<AtomicBool>,
 }
 
 impl Conn {
     pub fn new() -> (Self, UnboundedReceiver<Message>) {
         static NEXT: AtomicU64 = AtomicU64::new(0);
         let (outbox, inbox) = mpsc::unbounded_channel();
-        (Conn { id: NEXT.fetch_add(1, Ordering::Relaxed), outbox }, inbox)
+        (Conn { id: NEXT.fetch_add(1, Ordering::Relaxed), outbox, closing: Arc::default() }, inbox)
     }
 
     pub fn is_open(&self) -> bool {
-        !self.outbox.is_closed()
+        !self.outbox.is_closed() && !self.closing.load(Ordering::Relaxed)
     }
 
     /// Um texto já pronto: numa mesa de doze, a mensagem é escrita uma vez, e cada fila leva um ponteiro para ela.
@@ -48,6 +50,7 @@ impl Conn {
     }
 
     pub fn close(&self, code: u16, reason: &'static str) {
+        self.closing.store(true, Ordering::Relaxed);
         let _ = self.outbox.send(Message::Close(Some(CloseFrame { code, reason: reason.into() })));
     }
 }

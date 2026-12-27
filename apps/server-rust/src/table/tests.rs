@@ -47,6 +47,7 @@ async fn o_token_devolve_o_lugar_e_fecha_a_aba_antiga() {
     tables.join(&second, join(Some(&code), Some(&token))).await.unwrap();
     assert_eq!(read(&mut old).last().unwrap()["close"], 4001);
     assert_eq!(welcome(&read(&mut new)), (code.clone(), token));
+    assert!(tables.join(&first, join(None, None)).await.is_none(), "a aba que mandamos fechar não ganha outro lugar");
     // A aba antiga ainda fala, mas o lugar já não é dela.
     seat.drop();
     tokio::time::sleep(Duration::from_secs(60)).await;

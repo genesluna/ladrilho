@@ -245,13 +245,16 @@ impl Table {
     }
 
     fn away(&mut self, id: &str) {
-        let now = self.now();
         if let Some(seat) = self.seats.get_mut(id) {
             seat.conn = None;
-            seat.until = Some(now + grace(self.room.phase()));
         }
-        self.room.set_online(now, id, false);
+        self.room.set_online(self.now(), id, false);
         self.settle();
+        // O prazo sai depois: esta ausência pode ter fechado um voto e, com ele, a partida.
+        let until = self.now() + grace(self.room.phase());
+        if let Some(seat) = self.seats.get_mut(id) {
+            seat.until = Some(until);
+        }
     }
 
     fn vacate(&mut self, id: &str) {
