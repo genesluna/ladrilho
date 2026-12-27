@@ -57,6 +57,18 @@ it('quem entra no meio passa a ter visto o que já está na mesa', async () => {
   expect(touched[1]).toEqual({ used: touched[0].used, people: [BIA] });
 });
 
+it('entrar e sair em laço com códigos novos não enche o histórico, e quem já entrou continua contando', async () => {
+  const ana = sit('Ana', ANA);
+  await start(ana.socket);
+  const visit = (person: string) => rooms.handle(sit('Visita', person, ana.code).socket, { t: 'leave' });
+  visit(BIA);
+  for (let k = 0; k < 200; k++) visit(String(k).padStart(32, '0'));
+  expect(new Set(touched.flatMap((t) => t.people)).size).toBeLessThan(60);
+  touched.length = 0;
+  visit(BIA);
+  expect(touched.map((t) => t.people)).toEqual([[BIA]]);
+});
+
 it('quem saiu da mesa não pesa no próximo sorteio', async () => {
   const ana = sit('Ana', ANA);
   const bia = sit('Bia', BIA, ana.code);

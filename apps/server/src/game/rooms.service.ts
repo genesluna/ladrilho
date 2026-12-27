@@ -1,6 +1,6 @@
 import { randomBytes, randomInt } from 'node:crypto';
 import { Inject, Injectable } from '@nestjs/common';
-import type { ClientMsg, Invitation, ServerMsg } from '@ladrilho/shared';
+import { MAX_PLAYERS, type ClientMsg, type Invitation, type ServerMsg } from '@ladrilho/shared';
 import type { WebSocket } from 'ws';
 import { WordsService } from '../words/words.service.ts';
 import { Room } from './room.ts';
@@ -10,6 +10,8 @@ const GRACE = { lobby: 25_000, playing: 5 * 60_000, finished: 60_000 };
 const EMPTY_ROOM_TTL = 10 * 60_000;
 const CODE_LETTERS = 'ABCDEFGHJKLMNPQRSTUVXZ';
 const PERSON = /^[\w-]{16,64}$/;
+/** Quantas pessoas por mesa têm o histórico gravado ao entrar no meio: o código vem do cliente, e trocá-lo em laço encheria o banco. */
+const LATE = 4 * MAX_PLAYERS;
 
 interface Seat {
   room: Room;
@@ -26,6 +28,7 @@ export class RoomsService {
   private readonly rooms = new Map<string, Room>();
   private readonly seats = new Map<string, Seat>(); // por id do jogador
   private readonly bySocket = new Map<WebSocket, Seat>();
+  private readonly late = new WeakMap<Room, Set<string>>();
 
   constructor(@Inject(WordsService) private readonly words: WordsService) {}
 
@@ -50,8 +53,16 @@ export class RoomsService {
     this.bySocket.set(socket, seat);
     room.add(seat.id, msg.name, msg.color, msg.avatar);
     this.welcome(seat);
-    // Quem chega no meio também vê o que já está na mesa.
-    if (room.shown.length) void this.words.touch(room.shown, [seat.person]);
+    this.catchUp(seat);
+  }
+
+  /** Quem chega no meio também vê o que já está na mesa. */
+  private catchUp({ room, person }: Seat) {
+    if (!room.shown.length) return;
+    const late = this.late.get(room) ?? new Set();
+    if (!late.has(person) && late.size >= LATE) return;
+    this.late.set(room, late.add(person));
+    void this.words.touch(room.shown, [person]);
   }
 
   invitation(code: string): Invitation | null {
