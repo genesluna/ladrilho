@@ -1293,3 +1293,43 @@ Chefe|Diz que a empresa é uma família|1
 Frete|Custa mais que a capinha comprada|1
 Shift|Com ele, o 2 vira arroba|1
 Print|Primeira linha de todo curso de Python|2
+Pai|Todo nó da árvore tem um, menos a raiz|2
+Par|Quem programa em (?) divide o teclado|2
+Mar|Quem navega na internet dispensa este|1
+Carta|Pulava na tela de quem vencia o Paciência|2
+Normal|Modo do Vim em que digitar não escreve|3
+Cama|Onde o celular é a última luz a apagar|1
+Reino|Link vive salvando o de Zelda|2
+Contra|Jogo do código cima, cima, baixo, baixo|3
+Sub|Inscrito que paga, no papo da Twitch|3
+Serão|Turno de quem fez deploy às seis da tarde|2
+Como|Primeira palavra de quem procura tutorial|1
+Mil|Bytes em um KB, para quem vende HD|2
+Amor|Isca do vírus que lotou e-mails em 2000|3
+Conto|O (?) do vigário hoje chega por SMS|1
+Só|Funciona (?) na minha máquina|1
+Seis|Dígitos do código que chega por SMS|1
+Resumo|Todo mundo pede à IA, de um PDF longo|1
+Terra|Pino do meio da tomada|1
+Átomo|Editor aposentado do GitHub, em português|3
+Testa|O dev jura que (?) antes de subir|1
+Boa|(?) prática: a que ninguém segue na pressa|2
+Roda|O Doom (?) até em calculadora|2
+Rolar|Descer a tela até esquecer o que buscava|1
+Nem|(?) o autor entende o código de um ano atrás|1
+Odor|Code smell, com mais cerimônia|3
+Girar|Única função do ícone de carregando|1
+Dica|Balãozinho que surge sob o mouse|2
+Citar|Responder com o post do outro dentro|2
+Toca|Ninguém mais atende quando (?)|1
+Passa|Compila, (?) nos testes e quebra em produção|2
+Será|(?) que salvou? Ctrl+S de novo|1
+Pré|(?)-visualizar: ver o erro antes de publicar|1
+API|Garçom entre o app e o servidor (sigla)|2
+IDE|Sublinha o erro de quem programa (sigla)|2
+PHP|Dizem que morreu; roda meia internet (sigla)|2
+Doc|Leitura que o dev pula, abreviada|2
+DOS|Nele, DIR mostrava os arquivos (sigla)|2
+MSN|Morada do nick com letra de música (sigla)|1
+Neo|Programador de dia, hacker à noite, em Matrix|1
+Alma|O que o ChatGPT não tem, dizem os poetas|2

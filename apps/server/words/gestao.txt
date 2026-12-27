@@ -1088,3 +1088,66 @@ Líder|Come por último, no livro de Sinek|3
 Porto|Greve nele para a exportação|2
 Churn|Pesadelo de quem vive de assinatura|3
 Bezos|Vendia livros na garagem|1
+Ala|A (?) jovem da empresa chegou há dez anos|2
+Pôr|(?) no papel: passo que falta à ideia|1
+Até|(?) sexta: prazo dado na quinta|1
+Pai|O projeto que deu certo tem mais de um|2
+Carta|A (?) de demissão cabe em duas linhas|1
+Contra|Voto do único que leu a proposta|2
+Lar|Virou escritório em 2020|1
+Além|Ir (?): entregar mais pelo mesmo salário|1
+Semi|(?)presencial: casa segunda, baia terça|2
+Será|(?) que dá tempo?, pensa quem já disse sim|1
+Tem|(?) um minuto?, e lá se vai a tarde|1
+Maio|Começa com folga, em nome do trabalho|1
+Normal|O novo (?) foi promessa de 2020|1
+Mal|(?) necessário: a reunião de segunda|1
+Chat|Canal em que o urgente chega com gif|1
+Dar|(?) um tapa: arrumar a apresentação|1
+Serão|Jornada com pizza paga pela empresa|1
+Saco|Enche na terceira reunião do dia|1
+Oco|Discurso cheio de jargão é assim|1
+Coroa|Cara ou (?): método de decisão sem ata|1
+Como|A meta diz o quê; o plano, (?)|2
+Sem|(?) verba, (?) prazo, mas com meta|1
+Coro|Equipe que concorda com o chefe em uníssono|2
+Raia|Cada área na sua, no fluxograma de processo|3
+Reto|Caminho que o projeto nunca faz|2
+Polo|Camisa do gerente na sexta casual|1
+Casar|(?) a agenda de três diretores é milagre|2
+Curto|Assim nasce todo prazo|1
+Mil|O K de um salário de 20K|2
+Amor|(?) à camisa: benefício que não paga conta|1
+Nós|Sujeito da frase quando o erro é do chefe|1
+Carro|Benefício com tanque cheio para o diretor|1
+Só|(?) mais um slide, jura o palestrante|1
+Três|Orçamentos que o setor de compras exige|1
+Seis|Fim do expediente, menos para você|1
+Oito|Horas de trabalho, na teoria|1
+Chorar|Pedir desconto ao fornecedor com drama|1
+Era|Nova (?): anúncio de todo CEO recém-chegado|2
+Pacto|(?) de silêncio: ninguém assume o atraso|2
+Resumo|Página que a diretoria lê; o resto é anexo|1
+Míope|Visão do gestor que só vê o trimestre|2
+Insone|Empreendedor às vésperas da folha|2
+Tabu|Falar do salário no almoço ainda é um|1
+Boa|(?) pergunta!, diz quem não sabe a resposta|1
+Fome|Encurta a reunião do meio-dia|1
+Vira|(?) e mexe, a meta muda|1
+Ronco|Som do webinar obrigatório|1
+Roda|(?) de conversa: reunião sem mesa|1
+Unir|(?) forças: nome bonito da fusão|2
+Adotar|(?) o método ágil e manter a cascata|2
+Colega|Vira concorrente quando abre a vaga|2
+Todo|(?) mundo é dono, ninguém faz|1
+Citar|(?) Drucker sem ter lido|2
+Durar|O que reunião rápida insiste em fazer|1
+Passa|O feriado (?), a pilha de e-mails fica|1
+Década|Vinte balanços semestrais|2
+Voar|O que o prazo faz e a reunião não|1
+Panela|Grupinho que decide antes da reunião|1
+Acima|Meta (?) do possível, salário abaixo|2
+Fora|(?) da caixa: onde mandam pensar|1
+Cupom|Traz o cliente que some sem ele|2
+MBA|Networking com mensalidade (sigla)|2
+PLR|Dá sentido à meta uma vez por ano (sigla)|2
