@@ -96,9 +96,27 @@ export function tidyThemes(ids: readonly unknown[]): ThemeId[] {
   return !out.length || out.includes('mistura') ? ['mistura'] : out;
 }
 
+export type GroupId = (typeof THEME_GROUPS)[number]['id'];
+
+export const hasGroup = (ids: readonly ThemeId[], group: GroupId): boolean => THEMES.every((t) => t.group !== group || ids.includes(t.id));
+
+/** Marca a categoria inteira, sem mexer nos outros temas. Se ela já está toda marcada, desmarca. */
+export function toggleGroup(ids: readonly ThemeId[], group: GroupId): ThemeId[] {
+  const own = THEMES.filter((t) => t.group === group).map((t) => t.id);
+  const rest = ids.filter((id) => id !== 'mistura' && !own.includes(id));
+  return tidyThemes(hasGroup(ids, group) ? rest : [...rest, ...own]);
+}
+
+/** A categoria inteira aparece com o nome dela, e não tema por tema. */
 export function themeLabel(ids: readonly ThemeId[]): string {
-  const names = ids.map((id) => THEMES.find((t) => t.id === id)?.name ?? id);
-  return names.length > 2 ? `${names[0]} e mais ${names.length - 1}` : names.join(' e ');
+  const name = (id: ThemeId) => {
+    const theme = THEMES.find((t) => t.id === id);
+    const group = THEME_GROUPS.find((g) => g.id === theme?.group);
+    return group && hasGroup(ids, group.id) ? group.name : theme?.name ?? id;
+  };
+  const names = [...new Set(ids.map(name))];
+  if (names.length > 2) return `${names[0]} e mais ${names.length - 1}`;
+  return names.join(names.some((n) => n.includes(' e ')) ? ', ' : ' e ');
 }
 
 export interface Scenery {

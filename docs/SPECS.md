@@ -17,7 +17,7 @@ Mudou uma regra ou um número? Atualize este arquivo no mesmo PR.
 
 | Opção | Valores | Padrão |
 | --- | --- | --- |
-| Temas | um ou mais de `THEMES`; a Mistura anula os outros | Mistura |
+| Temas | um ou mais de `THEMES`, um a um ou a categoria inteira; a Mistura anula os outros | Mistura |
 | Páginas | de 1 a 4, cada uma inteira ou dividida | uma inteira e uma dividida |
 | Dificuldade | Leve, Médio ou Difícil | Médio |
 | Cenário | um de `SCENERIES` ou automático | automático |
@@ -114,6 +114,9 @@ Um tema novo precisa do arquivo `<id>.txt` e de um item em `THEMES`, em `package
 As palavras dos temas pedidos têm preferência, e as demais fecham os cruzamentos. A mesa escolhe quantos temas quiser.
 Um terceiro tema enche mais a grade de temas marcados, mas tira lugar dos outros dois: Código + Qualidade ocupa 49% dela
 sozinho e 37% com Design ou Projetos junto. Para um tema aparecer mais, escreva respostas curtas dele.
+
+"Marcar todos" marca a categoria inteira num toque. Numa rodada por semana, no médio, um tema sozinho ocupa de 26% a 36% da
+grade; Mundo e gente inteira, 48%, e as outras três categorias, 62% ou 63%. A repetição de dicas não cai com isso.
 
 A Mistura prefere um terço de palavras do ofício (Código, Qualidade, Design e Projetos).
 

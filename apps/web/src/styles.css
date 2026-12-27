@@ -242,8 +242,10 @@ h2 small { font: 500 0.88rem 'Figtree Variable'; color: var(--ink-2); margin-lef
 .swatch[data-of='auto'] { background: conic-gradient(#d09a5c 0 45deg, #2b5a70 0 90deg, #8a2c42 0 135deg, #e8dfc6 0 180deg, #1f5a3c 0 225deg, #30343c 0 270deg, #2b8a83 0 315deg, #6b3490 0); }
 .scenery small { color: var(--ink-2); font-size: 0.88rem; }
 .themes { display: grid; gap: 12px; }
-.themes h3 { margin: 0 0 6px; font: 600 0.84rem 'Figtree Variable'; color: var(--ink-2); }
-.themes div > div { display: flex; flex-wrap: wrap; gap: 7px; }
+.themes [role='group'] { display: grid; grid-template-columns: 1fr auto; align-items: center; }
+.themes h3 { margin: 0; font: 600 0.84rem 'Figtree Variable'; color: var(--ink-2); }
+.themes button { min-height: 36px; padding: 0 4px; font-size: 0.84rem; font-weight: 600; color: var(--cobalt); }
+.themes div > div { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 7px; }
 .themes label:not(.full) b { font-weight: 600; }
 .themes label, .pages label { cursor: pointer; display: grid; }
 .themes label > span, .pages label > span {

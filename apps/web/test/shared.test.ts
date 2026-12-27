@@ -1,4 +1,4 @@
-import { clueBends, clueCell, gridOf, plain, wordCells } from '@ladrilho/shared';
+import { clueBends, clueCell, gridOf, hasGroup, plain, themeLabel, toggleGroup, wordCells } from '@ladrilho/shared';
 import { describe, expect, it } from 'vitest';
 import { AMOR, CACA, GATO, GRIDS, TEMPO, TIO, TREM, WORDS } from './round.ts';
 
@@ -41,5 +41,29 @@ describe('geometria da rodada', () => {
     expect(plain('Pão de queijo')).toBe('PAODEQUEIJO');
     expect(plain('pré-sal, 2ª')).toBe('PRESAL');
     expect(plain('123 !?')).toBe('');
+  });
+});
+
+describe('categoria inteira', () => {
+  it('um toque marca todos os temas dela e mantém os de fora', () => {
+    expect(toggleGroup(['cozinha', 'dev'], 'mundo')).toEqual(['brasil', 'cozinha', 'esportes', 'dev']);
+  });
+
+  it('outro toque desmarca só os dela', () => {
+    expect(toggleGroup(['brasil', 'cozinha', 'esportes', 'dev'], 'mundo')).toEqual(['dev']);
+  });
+
+  it('marcar uma categoria tira a Mistura, e desmarcar a última volta para ela', () => {
+    const all = toggleGroup(['mistura'], 'mundo');
+    expect(all).toEqual(['brasil', 'cozinha', 'esportes']);
+    expect(toggleGroup(all, 'mundo')).toEqual(['mistura']);
+  });
+
+  it('na partida, aparece com o nome da categoria só quando está completa', () => {
+    expect(hasGroup(['brasil', 'cozinha'], 'mundo')).toBe(false);
+    expect(themeLabel(['brasil', 'cozinha'])).toBe('Brasil e Cozinha');
+    expect(themeLabel(['brasil', 'cozinha', 'esportes'])).toBe('Mundo e gente');
+    expect(themeLabel(['filosofia', 'brasil', 'cozinha', 'esportes'])).toBe('Filosofia, Mundo e gente');
+    expect(themeLabel(['mistura'])).toBe('Mistura');
   });
 });
