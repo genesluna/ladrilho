@@ -71,7 +71,7 @@ describe('palavras no Postgres', () => {
     await rested();
   });
 
-  it('o que saiu perde a preferência e a recupera em um mês, sem sumir da partida', async () => {
+  it('o que saiu perde a preferência e a recupera em dois meses, sem sumir da partida', async () => {
     const word = files.arte.find((e) => e.grid.length === 9)!;
     const fit = async () => {
       const { main, filler } = await words.deal(['arte']);
@@ -80,9 +80,11 @@ describe('palavras no Postgres', () => {
     const before = await fit();
     await words.touch([word]);
     const tired = await fit();
-    await db.query(`update words set last_used_at = now() - interval '15 days', clue_used_at = now() - interval '15 days' where grid = $1`, [word.grid]);
+    const age = (days: number) => db.query(`update words set last_used_at = now() - make_interval(days => $2), clue_used_at = now() - make_interval(days => $2) where grid = $1`, [word.grid, days]);
+    // Cinco semanas: quem joga uma vez por semana ainda se lembra dela.
+    await age(35);
     const halfway = await fit();
-    await db.query(`update words set last_used_at = now() - interval '31 days', clue_used_at = now() - interval '31 days' where grid = $1`, [word.grid]);
+    await age(61);
     expect([tired < halfway, halfway < before, await fit()]).toEqual([true, true, before]);
     await rested();
   });

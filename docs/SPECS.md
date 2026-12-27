@@ -128,7 +128,7 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
 
 ### Rodízio
 
-- A palavra que vai à mesa perde preferência e a recupera em 30 dias, a que saiu há mais tempo antes da mais recente
+- A palavra que vai à mesa perde preferência e a recupera em 60 dias, a que saiu há mais tempo antes da mais recente
   (`TIRED`, `REST_DAYS` e `HALF`).
 - **Nada é retirado do sorteio.** Sem as curtas, nenhuma grade fecha, e tirar à força as que saíram há pouco já deixou
   grades sem fechar.
