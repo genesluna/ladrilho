@@ -1161,3 +1161,26 @@ Meta|Cobertura de 80% é uma|2
 Sino|Avisa que acabou a prova|1
 Raro|Elogio de dev ao QA é assim|2
 Chá|De cadeira, toma quem espera o deploy|2
+Pé|O (?) de Cinderela passou no teste do cristal|1
+Ué|(?), estava funcionando agora mesmo!|1
+Vão|Medido errado, a geladeira não entra|1
+Pato|Se grasna feito um, provavelmente é|1
+Fita|Amarela, segura os curiosos do crime|1
+Óleo|Poça dele na garagem entrega o carro|1
+Cego|Duplo, nem o médico sabe quem tomou o quê|2
+Gol|Contra, é bug do zagueiro|1
+Linha|O erro diz que é a 42, e era a 41|3
+Site|Cai na hora da inscrição do concurso|1
+Sopro|O (?) do lobo reprovou a casa de palha|1
+Vaia|Relatório de defeito da plateia|1
+Como|(?) isso passou no teste?|1
+Onde|(?) o senhor estava na noite do crime?|1
+Deu|(?) certo? Então não mexe|1
+Deu|(?) erro, e a mensagem não diz qual|1
+Tem|Aí (?) coisa, desconfia o investigador|1
+Qual|(?) versão você está usando?|1
+Qual|(?) dos dois mente? É o enigma das portas|3
+Com|(?) defeito, sai pela metade do preço|1
+Viés|O juiz jura que não tem, a estatística acha|2
+Olá|(?), [NOME]!: falhou a mala direta|1
+Né|Testou, (?)? Cobra quem já sabe que não|1

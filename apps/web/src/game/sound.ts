@@ -1,4 +1,5 @@
 import { emit, onFx, WAVE, type Fx } from './fx.ts';
+import { kept, read } from './kept.ts';
 import { activeScenery, useStore } from './store.ts';
 
 /**
@@ -6,7 +7,7 @@ import { activeScenery, useStore } from './store.ts';
  * revista é gravado. Cada toque sai um pouco diferente do anterior, como peças de verdade.
  */
 const KEY = 'ladrilho.som';
-const stored = JSON.parse(localStorage.getItem(KEY) ?? 'null') as { volume: number; muted: boolean } | null;
+const stored = read<{ volume: number; muted: boolean }>(kept, KEY);
 let prefs = stored ?? { volume: 0.7, muted: false };
 const watchers = new Set<() => void>();
 
@@ -110,7 +111,7 @@ export const sound = {
   },
   set(next: Partial<typeof prefs>) {
     prefs = { ...prefs, ...next };
-    localStorage.setItem(KEY, JSON.stringify(prefs));
+    kept.set(KEY, JSON.stringify(prefs));
     master.gain.setTargetAtTime(level(), ctx!.currentTime, 0.02);
     watchers.forEach((w) => w());
   },

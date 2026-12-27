@@ -1089,3 +1089,102 @@ Ebola|Exige médico vestido de astronauta|2
 Jung|Rompeu com Freud e sonhou o resto|2
 Códon|UAG manda parar a proteína|3
 Solar|Painel, sistema ou protetor|1
+Mãe|Dolly teve três|3
+Mãe|Passa o daltonismo ao filho sem ter|3
+Mãe|Dá o primeiro anticorpo de graça|2
+Rio|Voador, leva chuva da Amazônia|3
+Pó|Na Lua, guarda a pegada de Armstrong|2
+Céu|Na Lua, é preto até de dia|2
+Céu|O planetário guarda um debaixo do teto|2
+Rato|Percorre o labirinto pela ciência|1
+Rato|Skinner o ensinou a apertar alavanca|2
+Sapo|Vivo, já serviu de teste de gravidez|3
+Mosca|Das frutas, estrela da genética|2
+Mosca|Primeira a chegar à cena do crime|2
+Água|Ferve antes dos cem graus em La Paz|2
+Água|Boia em si mesma quando congela|2
+Cola|Fraca demais, virou o Post-it|2
+Salto|Quântico, é minúsculo, apesar da fama|3
+Salto|Gigantesco para a humanidade, disse Armstrong|1
+Ponte|De safena, contorna o entupimento|2
+Ponte|Em Tacoma, dançou com o vento até cair|3
+Pé|Mede a altura do avião no céu|2
+Dedo|Vai ao oxímetro no hospital|1
+Braço|De Órion, endereço do Sol na galáxia|3
+Perna|Chuta sozinha quando o martelinho bate|1
+Corpo|Mergulhado, perde peso, viu Arquimedes|2
+Fogo|O potássio deixa violeta|3
+Fogo|Primeira química da cozinha|2
+Vento|Ar com pressa|1
+Vento|Gira a turbina e não manda conta|1
+Areia|Derretida, vira janela|1
+Areia|Movediça, não engole ninguém inteiro|2
+Sexo|No ovo do jacaré, o calor decide|3
+Sexo|Peixe-palhaço troca de (?) quando precisa|3
+Papel|De tornassol, cora no ácido|2
+Menos|Dois deles multiplicados dão mais|1
+Mais|Polo da pilha com biquinho|1
+Mais|Tombado, vira vezes|2
+Hora|Tem 3.600 segundos, na fila parece mais|1
+Hora|O Sol dá, a sombra do ponteiro mostra|2
+Ilha|De Langerhans, faz insulina no pâncreas|3
+Norte|Magnético, muda de lugar todo ano|2
+Pombo|Skinner treinou um para guiar míssil|3
+Pombo|Sujou a antena que ouviu o Big Bang|3
+Vidro|Deixa a luz entrar e o vento não|1
+Vidro|Raio que cai na praia às vezes faz um|3
+Pedra|No rim, sai chorando|1
+Pedra|Pomes, boia na água|2
+Trem|Flutua sobre ímãs em Xangai|2
+Trem|Apito dele muda de tom quando passa|2
+Trem|Einstein pôs raio nas duas pontas de um|3
+Sabão|Faz a água e a gordura se darem bem|1
+Sabão|Estoura a capa do vírus|2
+Balde|Girado depressa, não derrama|2
+Balde|Newton girou um e viu a água subir|3
+Riso|Cócega arranca, mas não a própria|2
+Riso|Mexe com o diafragma e a vizinhança|2
+Asa|Do morcego, é mão esticada|2
+Limão|Vira tinta invisível de espião|2
+Limão|Derruba o pH da salada|2
+Azul|O mar parece, o copo d'água não|2
+Azul|Olho dessa cor não tem pigmento dela|3
+Fim|Do dinossauro, veio do céu|2
+Fim|Pi não tem|1
+Banco|De genes, congela o futuro|3
+Prego|Vira ímã com pilha e fio de cobre|2
+Prego|Enferruja no copo da feira de ciências|1
+Pena|Na Lua, caiu junto com o martelo|3
+Pena|Archaeopteryx deixou a sua na pedra|3
+Avô|Matá-lo, no passado, dá paradoxo|2
+Avô|Darwin tinha um que já falava em evolução|3
+Sala|Limpa, fabrica chip sem poeira|3
+Rosto|Marte parecia ter um, era só sombra|3
+Rosto|O cérebro vê um até na tomada|2
+Maré|Vermelha, é alga, não sangue|2
+Teste|Duplo-cego: nem o médico sabe|3
+Teste|De gravidez, duas listras mudam a vida|1
+Peixe|Celacanto, que todos davam por extinto|3
+Peixe|Bexiga natatória é o elevador dele|3
+Vento|Sopra no túnel contra o carro parado|2
+Rato|Prova o remédio antes de você|1
+Sal|Na lupa, vira um monte de cubinhos|2
+Pi|Se fosse três, a roda seria um hexágono|3
+Óvni|Muitas vezes, é só Vênus (sigla)|2
+Olho|Do furacão, é o lugar mais calmo|2
+Ciclo|Chove, escorre, evapora e chove|1
+Pi|Tem trilhões de casas e nenhum morador|2
+Fio|Passarinho pousa nele e não leva choque|1
+Trem|Sai de A e cruza com o de B, na prova|2
+Vê|Galileu olha Júpiter e (?) quatro luas|2
+Pi|Indiana quase o mudou por lei em 1897|2
+Boi|Galton viu a multidão acertar o peso de um|3
+Ímã|Vira as costas para o seu igual|2
+Pi|Arquimedes o cercou com 96 lados|3
+Oca|A Terra era assim, para Halley|3
+Terra|Vista da Lua, cabe atrás do polegar|2
+Onda|Esquenta o almoço sem aparecer|2
+Pó|O perito espalha com pincel e a digital surge|2
+Voz|A perícia compara a do áudio vazado|2
+Unha|Debaixo dela, o perito acha o agressor|3
+Dente|Sem corpo, ele ainda diz quem era|3

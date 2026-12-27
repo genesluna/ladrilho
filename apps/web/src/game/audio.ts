@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { kept, read } from './kept.ts';
 import { sound } from './sound.ts';
 
 /**
@@ -26,7 +27,7 @@ interface AudioStore extends Prefs {
   problem: string | null;
 }
 
-const saved = JSON.parse(localStorage.getItem(KEY) ?? 'null') as Partial<Prefs> | null;
+const saved = read<Partial<Prefs>>(kept, KEY);
 export const useAudio = create<AudioStore>(() => ({
   mic: '', out: '', clean: true, voices: 1, ...saved, mics: [], outs: [], test: 'off', problem: null,
 }));
@@ -38,7 +39,7 @@ export const canRoute = 'setSinkId' in HTMLMediaElement.prototype;
 export function setAudio(next: Partial<Prefs>) {
   useAudio.setState(next);
   const { mic, out, clean, voices } = useAudio.getState();
-  localStorage.setItem(KEY, JSON.stringify({ mic, out, clean, voices }));
+  kept.set(KEY, JSON.stringify({ mic, out, clean, voices }));
   if (next.out !== undefined) sound.route(out);
   if (test && (next.mic !== undefined || next.clean !== undefined)) void startTest();
 }

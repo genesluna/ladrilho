@@ -4,7 +4,7 @@ Postgres (17, no `compose.yaml`) e, em desenvolvimento sem `DATABASE_URL`, um Po
 `apps/server/.data`. Não há ORM: o SQL fica em `apps/server/src/db/db.ts` (tabelas) e
 `apps/server/src/words/words.service.ts` (consultas).
 
-O banco guarda **as palavras e o histórico das partidas terminadas**. Mesas, jogadores e partidas em andamento ficam na
+O banco guarda **as palavras, o que cada navegador já viu, o que se achou das dicas e o histórico das partidas terminadas**. Mesas, jogadores e partidas em andamento ficam na
 memória do servidor.
 
 ## Tabelas
@@ -25,6 +25,26 @@ erDiagram
         smallint level
         timestamptz last_used_at
         timestamptz clue_used_at
+    }
+    seen_clues {
+        text person PK
+        text grid PK
+        text clue PK
+        timestamptz seen_at
+    }
+    clue_votes {
+        text person PK
+        text grid PK
+        text clue PK
+        text rating
+        text themes
+        timestamptz voted_at
+    }
+    opened_clues {
+        text grid PK
+        text clue PK
+        integer times
+        timestamptz opened_at
     }
     matches {
         serial id PK
@@ -67,14 +87,21 @@ A tabela `migrations` guarda o número das migrações já aplicadas. Apagar uma
 | `words.answer` e `words.grid` | a mesma resposta como se escreve (`Açaí`) e como vai à grade (`ACAI`) |
 | `words.origin` | `arquivo` acompanha `words/*.txt`; `manual` nunca é sobrescrita pela carga |
 | `words.active` | `false` tira a linha do sorteio. É o que acontece com o que saiu do arquivo |
-| `words.last_used_at` | última vez que a **palavra** foi à mesa, com qualquer dica e em qualquer tema |
-| `words.clue_used_at` | última vez que **esta dica** foi à mesa |
+| `words.last_used_at` e `clue_used_at` | históricos: a última saída da palavra e da dica em qualquer mesa, antes de existir `seen_clues`. Ninguém mais os grava; o sorteio os lê até completarem 60 dias |
+| `seen_clues.person` | código aleatório que cada navegador cria e guarda. Não diz quem é a pessoa nem se liga ao ranking: não o envie a outros nem o registre em log |
+| `seen_clues.seen_at` | última vez que essa pessoa viu esta dica. A palavra conta como vista com qualquer uma |
+| `clue_votes.person` | o mesmo código de `seen_clues`, com os mesmos cuidados |
+| `clue_votes.rating` | um de `RATINGS`, em `packages/shared`. `ruim` é o voto sem motivo |
+| `clue_votes.themes` | os temas que a mesa pediu, unidos por `+`, e não o da palavra |
+| `opened_clues.times` | quantas mesas pediram a resposta, sem dizer quem. É um contador, e não uma linha por vez, para a tabela não crescer sem fim |
 | `matches.theme` e `matches.pages` | listas unidas por `+`: `dev+qa`, `inteira+dividida` |
 | `match_players.who` | o nome sem acento e em maiúsculas. É o que identifica a pessoa no ranking |
 | `match_players.color` e `avatar` | posição em `GLAZES` e em `ANIMALS` |
 | `match_topics.theme` | o tema da palavra, que pode não ser um dos pedidos. Inclui `curtas`, que não aparece no ranking |
 
 - `words` é única por tema, `grid` e dica: a mesma resposta pode estar em vários temas e ter várias dicas.
+- `seen_clues`, `clue_votes` e `opened_clues` guardam o texto da resposta e da dica, sem chave estrangeira: a mesma dica
+  pode estar em vários temas, e reescrevê-la no arquivo não apaga que a palavra já foi vista.
 - Os temas não têm tabela. Eles são os de `THEMES`, em `packages/shared`.
 - `match_topics` e `match_players` se relacionam por `match_id` e `who`, sem chave estrangeira. Duas pessoas com o mesmo
   nome na mesma partida têm o mesmo `who`, e por isso esse par não é único.

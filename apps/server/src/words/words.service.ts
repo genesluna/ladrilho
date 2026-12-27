@@ -1,8 +1,8 @@
 import { Inject, Injectable, Logger, type OnModuleInit } from '@nestjs/common';
 import type { Deal } from '@ladrilho/engine';
-import { CRAFT_THEMES, LEVEL_DEFAULT, plain, type Level, type RankRow, type ThemeId } from '@ladrilho/shared';
+import { CRAFT_THEMES, LEVEL_DEFAULT, plain, type Level, type RankRow, type Rating, type ThemeId } from '@ladrilho/shared';
 import { DB, type Db } from '../db/db.ts';
-import type { MatchRecord } from '../game/room.ts';
+import type { MatchRecord, Used } from '../game/room.ts';
 import { readWords, type Entry } from './files.ts';
 
 /**
@@ -28,7 +28,7 @@ const HALF = 1500;
 /** Na escolha da dica, quanto vale ela ser de um dos temas pedidos. */
 const ON_THEME = 6;
 
-/** Dias desde o último uso, ou nulo para o que nunca saiu. */
+/** Dias desde que alguém da mesa viu a palavra ou a dica, ou nulo se ninguém viu. */
 type Row = Entry & { word_age: number | null; clue_age: number | null };
 const fatigue = (age: number | null) => (age === null ? 0 : TIRED * Math.max(0, 1 - age / REST_DAYS));
 /**
@@ -37,11 +37,23 @@ const fatigue = (age: number | null) => (age === null ? 0 : TIRED * Math.max(0, 
  * já tirava da grade a do tema pedido.
  */
 const SEEN = 3;
-/** Entre as dicas da mesma palavra, a descansada ganha de qualquer cansada, a inédita da já vista, e a mais antiga da mais recente. */
+/**
+ * Entre as dicas da mesma palavra, a descansada ganha de qualquer cansada. No mesmo nível e tema, a inédita ganha da já
+ * vista, e a mais antiga da mais recente.
+ */
 const stale = (age: number | null) => {
   if (age === null) return 0;
   return age < REST_DAYS ? 100 - age : SEEN + REST_DAYS / (age + REST_DAYS);
 };
+
+/** Uma dica que incomodou alguém, com os arquivos em que ela está hoje. */
+export interface Review {
+  themes: string[];
+  answer: string;
+  clue: string;
+  opened: number;
+  votes: Partial<Record<Rating, number>>;
+}
 
 @Injectable()
 export class WordsService implements OnModuleInit {
@@ -82,16 +94,26 @@ export class WordsService implements OnModuleInit {
    * preferência na grade, as demais fecham os cruzamentos. A Mistura leva um terço de
    * palavras do ofício.
    *
-   * O que saiu há pouco perde a preferência e a recupera aos poucos, a mais antiga
-   * antes da mais recente. Nada é retirado: toda grade depende das curtas, e sem elas
-   * nenhuma fecha.
+   * O que alguém da mesa (`people`) viu há pouco perde a preferência e a recupera aos
+   * poucos, a mais antiga antes da mais recente. Nada é retirado: toda grade depende das
+   * curtas, e sem elas nenhuma fecha.
+   *
+   * `last_used_at` e `clue_used_at` são de antes de existir `seen_clues`, quando o descanso
+   * era do servidor inteiro. Ninguém mais os grava, e eles valem para todos até vencer.
    */
-  async deal(themes: ThemeId[], level: Level = LEVEL_DEFAULT): Promise<Deal> {
+  async deal(themes: ThemeId[], level: Level = LEVEL_DEFAULT, people: string[] = []): Promise<Deal> {
     const { rows } = await this.db.query<Row>(
-      `select answer, grid, clue, theme, level,
-              (extract(epoch from now() - last_used_at) / 86400)::float8 as word_age,
-              (extract(epoch from now() - clue_used_at) / 86400)::float8 as clue_age
-       from words where active order by random()`,
+      `with clues as (select grid, clue, max(seen_at) as at from seen_clues where person = any($1) group by grid, clue),
+            grids as (select grid, max(at) as at from clues group by grid),
+            old as (select now() - make_interval(days => $2) as at)
+       select w.answer, w.grid, w.clue, w.theme, w.level,
+              (extract(epoch from now() - greatest(g.at, case when w.last_used_at > old.at then w.last_used_at end)) / 86400)::float8 as word_age,
+              (extract(epoch from now() - greatest(c.at, case when w.clue_used_at > old.at then w.clue_used_at end)) / 86400)::float8 as clue_age
+       from words w cross join old
+       left join grids g on g.grid = w.grid
+       left join clues c on c.grid = w.grid and c.clue = w.clue
+       where w.active order by random()`,
+      [people, REST_DAYS],
     );
     const mix = themes.includes('mistura');
     const asked = (e: Entry) => !mix && (themes as string[]).includes(e.theme);
@@ -114,15 +136,53 @@ export class WordsService implements OnModuleInit {
     return { main: [...main], filler: chosen.filter((e) => !main.has(e)) };
   }
 
-  /** Marca o que foi à mesa: a palavra descansa em todos os temas, e a dica, onde estiver. */
-  async touch(used: { grid: string; clue: string }[]) {
+  /** Marca o que estas pessoas viram: para elas, a palavra descansa em todos os temas, e a dica, onde estiver. */
+  async touch(used: Used[], people: string[]) {
     await this.quietly(
       this.db.query(
-        `update words w set last_used_at = now(), clue_used_at = case when w.clue = t.clue then now() else w.clue_used_at end
-         from unnest($1::text[], $2::text[]) as t(grid, clue) where w.grid = t.grid`,
-        [used.map((u) => u.grid), used.map((u) => u.clue)],
+        `insert into seen_clues (person, grid, clue)
+         select distinct p, t.grid, t.clue from unnest($1::text[]) as p, unnest($2::text[], $3::text[]) as t(grid, clue)
+         on conflict (person, grid, clue) do update set seen_at = excluded.seen_at`,
+        [people, used.map((u) => u.grid), used.map((u) => u.clue)],
       ),
     );
+  }
+
+  /** Um voto por pessoa e dica: votar de novo troca o anterior. */
+  async rate(person: string, word: Used, themes: ThemeId[], rating: Rating) {
+    await this.quietly(
+      this.db.query(
+        `insert into clue_votes (person, grid, clue, themes, rating) values ($1, $2, $3, $4, $5)
+         on conflict (person, grid, clue) do update set rating = excluded.rating, themes = excluded.themes, voted_at = excluded.voted_at`,
+        [person, word.grid, word.clue, themes.join('+'), rating],
+      ),
+    );
+  }
+
+  /** Uma mesa travou nesta dica e pediu a resposta. Só conta: uma linha por vez, e abrir palavras em laço encheria o banco. */
+  async opened(word: Used) {
+    await this.quietly(
+      this.db.query(
+        `insert into opened_clues (grid, clue) values ($1, $2)
+         on conflict (grid, clue) do update set times = opened_clues.times + 1, opened_at = excluded.opened_at`,
+        [word.grid, word.clue],
+      ),
+    );
+  }
+
+  /** As dicas que travaram uma mesa ou receberam voto ruim, das piores para as melhores. A que foi reescrita ou saiu some daqui. */
+  async toReview(): Promise<Review[]> {
+    const { rows } = await this.db.query<Review>(
+      `with votes as (select grid, clue, rating, count(*)::int as n from clue_votes group by grid, clue, rating),
+            tally as (select grid, clue, jsonb_object_agg(rating, n) as votes, coalesce(sum(n) filter (where rating <> 'boa'), 0)::int as bad from votes group by grid, clue)
+       select array_agg(w.theme order by w.theme) as themes, min(w.answer) as answer, w.clue,
+              coalesce(s.times, 0) as opened, coalesce(t.votes, '{}') as votes
+       from words w left join tally t on t.grid = w.grid and t.clue = w.clue left join opened_clues s on s.grid = w.grid and s.clue = w.clue
+       where w.active and (t.bad > 0 or s.times > 0)
+       group by w.grid, w.clue, t.votes, t.bad, s.times
+       order by coalesce(s.times, 0) + coalesce(t.bad, 0) desc, opened desc, w.clue`,
+    );
+    return rows;
   }
 
   async record(m: MatchRecord) {

@@ -1063,3 +1063,113 @@ Coala|Abraça a árvore e não solta|1
 Cedro|Gilgamesh derrubou uma floresta dele|3
 Carajás|Floresta sobre a maior mina de ferro|3
 Canoro|Como o canário e o sabiá|2
+Cor|Cachorro vê pouca, mas vê|2
+Cor|No sapo venenoso, serve de aviso|2
+Colo|O gato é quem decide quando quer o seu|1
+Colo|Filhote de mico dispensa: vai nas costas|2
+Casa|O caranguejo-ermitão troca quando cresce|2
+Casa|O cuco nunca construiu uma|2
+Aroma|Terra molhada tem um chamado petricor|2
+Aroma|Dama-da-noite só solta o seu no escuro|2
+Ciclo|Ovo, lagarta, pupa, borboleta, ovo|2
+Pai|Pinguim que choca o ovo em jejum|2
+Pai|Na ninhada da gata, pode ser mais de um|2
+Doce|Água de rio, sem levar açúcar|1
+Doce|O néctar é, e a formiga sabe|1
+Raso|Onde a garça pesca sem molhar a barriga|1
+Raso|Mar assim deixa o coral pegar sol|2
+Mãe|O jacaré viaja na boca da sua|2
+Mãe|Para o patinho, é quem ele vê primeiro|2
+Alga|Faz o mar brilhar à noite|2
+Alga|Há floresta submarina feita dela|2
+Cílio|O camelo tem dois andares dele contra a areia|2
+Cílio|Remo do paramécio|3
+Anel|Cobra-coral tem vários e nenhum dedo|1
+Anel|No pé do passarinho, vale por identidade|2
+Raiva|Morcego passa, vacina evita|1
+Raiva|Doença que dá medo de água|2
+Cola|A lagartixa anda no teto sem usar|2
+Cola|O mexilhão fabrica uma que pega na água|3
+Coco|Cai de vinte metros sem avisar|1
+Coco|Tem três olhos e não enxerga|2
+Sal|A tartaruga marinha chora para se livrar dele|2
+Sal|Vaca lambe um bloco dele|1
+Mão|Está escondida na nadadeira da baleia|3
+Mão|A toupeira cava com uma que parece pá|2
+Pele|O sapo respira por ela|2
+Pele|A cobra larga a sua inteira no mato|1
+Boca|De-leão: flor que morde de brincadeira|2
+Boca|Berçário dos filhotes da tilápia|3
+Dente|(?)-de-leão: voa quando a criança sopra|1
+Dente|O narval tem um que passa por chifre|2
+Rabo|A lagartixa larga o dela e foge|1
+Rabo|Quinta mão do macaco-aranha|2
+Calor|Faz o cachorro pôr a língua para fora|1
+Calor|O hipopótamo foge dele dentro do rio|1
+Frio|Manda a andorinha embora|1
+Frio|Motivo da reunião dos pinguins|1
+Verde|Cor que a clorofila devolve|2
+Verde|A preguiça fica assim por causa da alga|2
+Azul|Baleia mais pesada que qualquer dinossauro|1
+Azul|Cor do sangue do polvo|2
+Preto|Urubu veste todo dia|1
+Preto|O panda usa em volta dos olhos|1
+Bolsa|A gambá também tem, e não é australiana|2
+Bolsa|O coala sai dela para as costas da mãe|2
+Perna|O grilo ouve com a dele|2
+Perna|O flamingo dorme numa só|1
+Nariz|Digital do cachorro|2
+Nariz|Certa toupeira tem um em forma de estrela|3
+Couro|Armadura do rinoceronte|1
+Couro|Tartaruga-de-(?): gigante sem casco duro|2
+Pé|De jabuticaba, aluga-se na safra|2
+Banho|De lama, é o protetor solar do porco|1
+Banho|O pardal toma na poeira|2
+Leite|O pombo também dá aos filhotes|3
+Leite|Agrada ao gato e faz mal a ele|1
+Mato|Esconde a cobra e a bola do menino|1
+Osso|Tubarão não tem nenhum|2
+Osso|A hiena tritura e digere|2
+Dedo|O panda tem um a mais, para o bambu|2
+Dedo|O cavalo galopa sobre um só em cada pata|2
+Caça|Ilegal, esvazia a mata|1
+Caça|A coruja sai para ela em silêncio|2
+Gás|O arroto da vaca, que esquenta o planeta|2
+Gás|O pântano borbulha por causa dele|2
+Ponte|Formigas fazem uma com o próprio corpo|2
+Ponte|Na Índia, há uma viva, feita de raízes|3
+Banco|De areia, encalha a baleia|2
+Banco|De sementes, tem uma floresta em envelopes|2
+Salto|O golfinho dá um, e o barco aplaude|1
+Salto|Do salmão, é contra a cachoeira|2
+Fungo|Transforma formiga em zumbi|2
+Fungo|Nem planta nem bicho, e vai na pizza|1
+Noz|Parece um cérebro dentro da casca|1
+Noz|O corvo joga na rua para o carro abrir|2
+Lã|Casaco que a ovelha empresta|1
+Lã|A lhama aquece os Andes com a sua|2
+Ar|A baleia sobe para buscar|1
+Ar|Quente, levanta o urubu de graça|2
+Olho|O camaleão aponta cada um para um lado|2
+Olho|Da mosca, tem milhares de lentes|2
+Dança|Do acasalamento: errou o passo, noite só|2
+Cuspe|Certa ave faz ninho com ele, e vira sopa|3
+Cuspe|No pernilongo, é ele que faz a gente coçar|2
+Voz|A girafa quase não usa a sua|2
+Voz|O papagaio pega emprestada a sua|1
+Hotel|De insetos, cabe no jardim|2
+Sapo|Troca guelra por pulmão quando cresce|2
+Porco|Molinha atrás e focinho de tomada|1
+Maré|O pescador consulta antes de sair|1
+Rato|Farejou minas no Camboja e virou herói|2
+Lixo|Volta da trilha na mochila|1
+Ninho|O pássaro faz um sem nunca ter tido aula|1
+Zebra|Preta de risca branca ou o contrário?|1
+Calma|Mora no olho do furacão|2
+Asa|Do beija-flor, bate mais que o olho vê|2
+Cor|O camaleão não se decide por uma|1
+Oi|O papagaio diz sem saber o que significa|1
+Zebra|Nenhuma repete a estampa da vizinha|2
+Polvo|Muda de cor até dormindo, talvez sonhando|2
+Mel|Vale a picada, na filosofia do urso|1
+Gato|Sofá novo, para ele, é lixa de unha|1

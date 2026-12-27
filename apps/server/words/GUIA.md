@@ -30,9 +30,10 @@ acostumado às cruzadas diretas de revista. A dica aparece dentro de uma casa pe
 - Varie a forma: não comece várias seguidas do mesmo jeito.
 
 ## Várias dicas para a mesma resposta
-As curtas voltam sempre, porque toda grade depende delas. O sorteio escolhe a dica que está há mais tempo sem sair,
-então cada uma deve partir de outro sentido ou referência; trocar palavras de lugar não vale. As que não são de um
-tema ficam em `curtas.txt`. Meta: seis dicas para as de 2 letras, cinco para as de 3 e três para as de 4 mais usadas.
+As curtas voltam sempre, porque toda grade depende delas. Entre dicas do mesmo nível, o sorteio prefere a que está
+há mais tempo sem sair, então cada uma deve partir de outro sentido ou referência; trocar palavras de lugar não vale.
+As que não são de um tema ficam em `curtas.txt`. Meta: seis dicas para as de 2 letras, cinco para as de 3 e três para
+as de 4 mais usadas.
 
 As de 2 letras são as que mais voltam: a grade usa umas quatro, e o banco tem menos de duzentas. Resposta nova de
 2 letras vale mais que dica nova para uma que já existe. Ela precisa de ao menos uma dica de nível 1 ou 2, ou fica
@@ -55,7 +56,8 @@ banco inteiro; sem tema, confere tudo.
 - **Aviso (`?`), que você decide:** o mesmo par com níveis diferentes, e a resposta de 4 letras ou mais dentro de outra
   palavra da dica. `Coxa` em "sobrecoxa" entrega; `Riga` em "não é briga" é a graça.
 
-Sem aviso não quer dizer dica boa: fato errado e outra resposta possível só aparecem na leitura.
+Sem aviso não quer dizer dica boa: fato errado e outra resposta possível só aparecem na leitura. O que quem joga achou ruim
+aparece em `pnpm --filter @ladrilho/server votes`, e é por ali que se começa a reescrever.
 
 No PR, `words:new` reprova a dica nova igual a outra da mesma resposta, ou com duas palavras cheias em comum com ela, em
 qualquer tema: quase sempre é a mesma ideia. As que já estavam no banco não contam, nem se você retocar uma ou mudá-la de tema.
@@ -63,6 +65,10 @@ qualquer tema: quase sempre é a mesma ideia. As que já estavam no banco não c
 ## Lote novo
 **Os três filtros são o mínimo, e não a meta.** Eles tiram a dica errada, ambígua ou repetida. Se ela é tão boa quanto as
 melhores que já temos, só a releitura diz. Crescer não vale perder qualidade: na dúvida, o lote fica menor.
+
+**A dica precisa lembrar o tema em que está.** Quem escolheu Qualidade e recebe "Estoura sempre no feriado" (Cano) não sente que
+jogou o tema. Esconda o tema e pergunte em qual dos 18 a resposta e a dica cairiam. Se não for o seu, ela vai para o tema certo
+ou para `curtas.txt`. Por isso não há cota por tema: cada um recebe só o que rende.
 
 Um lote passa por três filtros e pela releitura antes de entrar, e **quem sai não volta reescrito**: escreva com sobra, duas vezes e meia
 o que você quer. O roteiro completo, com o que dizer a cada leitor, está na skill

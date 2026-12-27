@@ -17,11 +17,12 @@ Mudou uma regra ou um número? Atualize este arquivo no mesmo PR.
 
 | Opção | Valores | Padrão |
 | --- | --- | --- |
-| Temas | um ou mais de `THEMES`; a Mistura anula os outros | Mistura |
+| Temas | um ou mais de `THEMES`, um a um ou a categoria inteira; a Mistura anula os outros | Mistura |
 | Páginas | de 1 a 4, cada uma inteira ou dividida | uma inteira e uma dividida |
 | Dificuldade | Leve, Médio ou Difícil | Médio |
 | Cenário | um de `SCENERIES` ou automático | automático |
 | Revelar letras | permitido ou não | permitido |
+| Ver a resposta | permitido ou não | permitido |
 
 ### Fases
 
@@ -60,7 +61,9 @@ servidor reinicia.
 - A letra revelada trava a casa e não rende pontos.
 - Todo mundo escreve na mesma grade, com o lápis da sua cor, e pode apagar ou trocar a letra dos outros até a casa
   travar.
-- A casa trava quando a letra é revelada ou quando uma palavra que passa por ela é confirmada.
+- A letra revelada fica branca mesmo depois da conferência, sem a cor de quem acertou a palavra.
+- A casa trava quando a letra é revelada ou quando uma palavra que passa por ela é confirmada ou aberta pela mesa.
+- Revelar uma letra e pedir a resposta não têm volta: o botão pede um segundo toque em até 4 segundos (`SURE_MS`).
 
 ## Conferência
 
@@ -75,6 +78,20 @@ conferência anterior derrubou e em que ninguém mexeu.
 A palavra certa trava, com a cor de quem a resolveu. A errada fica marcada até alguém mexer nela, e o chat conta quem
 jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez; enquanto isso ninguém escreve.
 
+### Ver a resposta
+
+É a saída para a palavra em que a mesa travou: sem ela, uma dica ruim impediria a rodada de terminar.
+
+- Alguém pede a resposta de uma palavra, e ela abre quando mais da metade de quem está conectado concorda, com os mesmos 30
+  segundos da conferência. Sozinha na mesa, a pessoa não espera ninguém.
+- Se a grade já estava cheia, a pausa da conferência automática só começa depois que a mesa vê a resposta (`OPENING_MS`).
+- Só há um voto por vez. Enquanto ele corre, pedir a conferência ou outra palavra não faz nada; se a grade enche, a
+  conferência automática toma o lugar dele.
+- A resposta entra na grade, trava e fica com veios dourados. **Ninguém pontua por ela**, nem conta como erro.
+- Nas palavras que a cruzam, as letras que a mesa abriu valem como reveladas. A que já estava certa continua de quem a
+  escreveu.
+- Com a opção desligada, uma palavra que ninguém acerte trava a rodada.
+
 ### Pontos
 
 - **Dono do palpite:** quem escreveu mais letras da palavra. No empate, a pessoa cuja primeira letra vem depois na
@@ -82,6 +99,16 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
 - O dono ganha 10 pontos por letra da palavra, menos as reveladas, inclusive pelas que outra pessoa escreveu.
 - Cada outra pessoa que escreveu letras dela ganha 5 pontos por letra, como assistência.
 - O palpite errado não tira pontos. Conta como erro do dono.
+
+## Opinião sobre as dicas
+
+- Quando a mesa vê uma resposta, cada pessoa pode dizer se a dica era boa ou ruim e, se ruim, por quê: confusa, errada ou fora
+  do tema.
+- No fim da rodada a pergunta volta para as palavras abertas e, até completar três, para as que mais deram trabalho: palpites
+  errados, letras reveladas e pedidos de ajuda. Um botão mostra todas as outras.
+- Só dá para votar em palavra já resolvida. O voto não vale pontos, ninguém na mesa o vê, e votar de novo troca o anterior.
+- Só as primeiras 48 pessoas diferentes de cada mesa têm o voto gravado (`LATE`), pelo mesmo motivo do rodízio.
+- `pnpm --filter @ladrilho/server votes` lista as dicas a rever. A que foi reescrita ou saiu do arquivo some da lista.
 
 ## Ranking
 
@@ -115,6 +142,9 @@ As palavras dos temas pedidos têm preferência, e as demais fecham os cruzament
 Um terceiro tema enche mais a grade de temas marcados, mas tira lugar dos outros dois: Código + Qualidade ocupa 49% dela
 sozinho e 37% com Design ou Projetos junto. Para um tema aparecer mais, escreva respostas curtas dele.
 
+"Marcar todos" marca a categoria inteira num toque. Numa rodada por semana, no médio, um tema sozinho ocupa de 26% a 36% da
+grade; Mundo e gente inteira, 48%, e as outras três categorias, 62% ou 63%. A repetição de dicas não cai com isso.
+
 A Mistura prefere um terço de palavras do ofício (Código, Qualidade, Design e Projetos).
 
 ### Dificuldade
@@ -131,13 +161,27 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
 
 ### Rodízio
 
-- A palavra que vai à mesa perde preferência e a recupera em 60 dias, a que saiu há mais tempo antes da mais recente
-  (`TIRED`, `REST_DAYS` e `HALF`).
+- **O descanso é de quem joga, não do servidor.** Só se cansa a palavra que alguém sentado à mesa já viu, mesmo que tenha
+  sido em outra. A partida de desconhecidos não gasta as palavras de ninguém.
+- Essa palavra perde preferência e a recupera em 60 dias, a que saiu há mais tempo antes da mais recente (`TIRED`,
+  `REST_DAYS` e `HALF`). Se várias pessoas a viram, conta a vez mais recente.
+- Não há login: cada navegador guarda um código aleatório (`ladrilho.pessoa`) e o envia ao entrar. Trocar de aparelho, abrir
+  uma aba anônima ou limpar os dados começa outro, sem passado; o que os demais da mesa viram continua valendo.
 - **Nada é retirado do sorteio.** Sem as curtas, nenhuma grade fecha, e tirar à força as que saíram há pouco já deixou
   grades sem fechar.
-- Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair. A que nunca
-  saiu passa na frente mesmo das que já descansaram (`SEEN`), mas não tira o lugar da dica do tema pedido.
-- Conta como saída a página que abriu. As palavras de uma página que a mesa não chegou a ver não se cansam.
+- Por isso as de até 5 letras aceitam várias dicas, e o sorteio compara as que a dificuldade permite. A que saiu há menos
+  de 60 dias perde para qualquer uma que a mesa não viu ou que já descansou.
+- Entre as demais, contam o peso do nível (`FIT`), o bônus de quem é do tema pedido (`ON_THEME`) e o tempo desde a última
+  saída. Com o mesmo nível e o mesmo bônus, a inédita passa na frente (`SEEN`) e, entre as vistas, a que saiu há mais tempo.
+  Uma dica bem mais adequada à dificuldade pode ganhar da inédita e da dica do tema. A Mistura não dá bônus de tema.
+- Conta como saída a página que abriu, e só para quem a recebeu. As palavras de uma página que a mesa não chegou a ver
+  não se cansam. Para quem entra no meio ou volta de uma queda de conexão, contam as páginas já abertas. Quem perdeu
+  uma rodada inteira não a viu.
+- Só as primeiras 48 pessoas diferentes que entram com a rodada em andamento têm registradas as páginas que já
+  estavam abertas (`LATE`), contadas na vida toda da mesa. As páginas seguintes contam para todas. O código vem do
+  navegador, e trocá-lo em laço encheria o banco.
+- O que saiu antes de existir esse código foi gravado para o servidor inteiro e ainda cansa para todos, até completar 60
+  dias. Veja [DATABASE.md](DATABASE.md).
 
 Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o
 `repeat` de antes e depois. Acrescentou muitas curtas? Compare também: resposta nova ainda não saiu, o rodízio a

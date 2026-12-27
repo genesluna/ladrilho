@@ -7418,3 +7418,231 @@ Santa|Semana de peixe e procissão|1
 Marra|Na (?): à força|1
 Cinto|Afrouxa depois da feijoada|1
 Mania|Bater três vezes na madeira é uma|1
+Uva|Fantasia de balões roxos|1
+Giz|Range no quadro e arrepia a turma|1
+Vaga|Apertada, testa a baliza|1
+Item|Raro, cai do monstro uma vez em mil|2
+Bula|Nunca volta à caixa dobrada igual|1
+TNT|Pano barato do painel de aniversário (sigla)|2
+Fila|Quem tem pressa sempre escolhe a mais lenta|1
+Com|Só abro (?) mandado, avisa o suspeito|1
+Sino|Acorda a cidadezinha para a missa das seis|1
+Cá|Vem (?), é só um minutinho|1
+Lei|Do silêncio, a primeira que a festa quebra|2
+Hotel|Para cachorro, tem diária e saudade|1
+Não|Indicador que balança de um lado para o outro|1
+Bola|Foca de circo a equilibrava no nariz|1
+Preço|Some do cardápio do restaurante chique|2
+Vivo|Ao (?): tarja vermelha da transmissão|1
+Zero|Açúcar do refrigerante de rótulo preto|1
+Ar|Foge do pneu, e a bacia d'água dedura|2
+Uber|"É o Carlos?", você pergunta ao entrar|1
+Mar|Vista dele dobra o preço do aluguel|1
+Pausa|A mãe pedia uma no jogo on-line|1
+Cobra|Sai do cesto quando a flauta chama|1
+Cano|Estoura sempre no feriado|1
+Trem|Atrasa, e a voz agradece a compreensão|1
+Bola|Esfera, na hora do recreio|1
+Rua|Pokémon Go levou o gamer para ela|1
+Sala|De parto: entram dois, saem três|1
+Fim|Do arco-íris, guarda o pote de ouro|1
+Óvni|Some quando a câmera acha o foco (sigla)|1
+Mala|Diplomática, ninguém pode abrir|2
+Só|(?) uma olhadinha, mente quem vai comprar|1
+Olho|De gato, brilha na faixa da estrada|2
+TV|De madrugada, só dava listra colorida (sigla)|2
+Oi|O devedor atravessa a rua para não dar|1
+Sim|Às vezes, é um "não" envergonhado|1
+Perna|Formiga quando fica muito tempo cruzada|1
+Unha|Roída enquanto o resultado não sai|1
+Táxi|Perdeu a corrida para o aplicativo|1
+Cera|Deixa o chão pronto para o tombo|1
+Logo|(?) agora que eu sentei?|1
+Lê|O âncora (?) o teleprompter e disfarça|1
+Sob|(?) a cama mora o monstro da criança|1
+Alça|A transparente acha que ninguém vê|2
+Pia|Dupla no banheiro, salva casamento|2
+Ninho|Vazio, aperta o peito dos pais|1
+Fila|Quem a fura declara guerra a todos|1
+Juiz|Ouve os dois lados e desagrada um|1
+Nome|A gente esquece o (?), nunca o rosto|1
+Pai|Abaixa o som do carro para achar a rua|1
+Teia|Decora de graça o castelo mal-assombrado|1
+Píer|Pescador em cima, surfista embaixo|1
+Ruga|Riso guardado no canto do olho|2
+Tom|De deboche, estraga a desculpa|1
+Peso|Na consciência, depois do terceiro bombom|1
+Medo|De avião, passa com a mão de um estranho|2
+Ré|Caminhão apita quando engata|1
+Pó|De giz, nevava no professor|1
+Pé|De atleta, dá micose até em quem não corre|2
+Ano|"Esse (?) voou", diz todo mundo em dezembro|1
+Mau|(?) jeito que trava o pescoço|1
+Lã|Vira cachecol entre um capítulo e outro|2
+Pé|Da mesa bamba, pede papel dobrado|1
+Bula|Traz indicação, mas não de leitura|1
+Mão|Do canhoto, vai borrando o que escreve|1
+Caixa|"Débito ou crédito?", pergunta|1
+Bula|Médico receita, ela assusta|1
+Nu|Pesadelo: você no palco, de crachá e (?)|1
+Festa|Cachorro faz quando você volta|1
+Gota|Torneira da pia a solta às três da manhã|1
+Ar|Preso no cano, faz a torneira tossir|1
+Bebê|Não sabe que existe, e já manda na casa|1
+Avião|Colher que pousa na boca do bebê|1
+Mãe|Acha o que você jurou que não estava lá|1
+Nuvem|Cada um vê nela um bicho diferente|1
+Lixo|Já foi desejo de alguém na vitrine|2
+Vento|Leva a culpa da porta que bateu|1
+Dança|Da chuva, apela para a nuvem|1
+Já|Volto (?), jura o papel na porta da loja|1
+Foto|Do ídolo, colada na porta do armário|1
+Rato|Barulho no forro às duas da manhã|1
+Vento|Só se vê no que ele balança|2
+Boné|Esconde o corte que deu errado|1
+Gato|Acena sem parar no balcão do restaurante|1
+Avião|De papel, aterrissa na mesa da professora|1
+Luva|Descartável, sai do avesso|1
+Xis|Vai na alternativa que parece certa|1
+Uva|Cacho de plástico na mesa da avó|1
+Vaga|Aparece quando você já parou longe|1
+VIP|Cordão vermelho o separa do fã (sigla)|2
+Eu|Assunto preferido do vaidoso|1
+Dó|Dá (?) rasgar o papel de presente|1
+Aula|Gravada, assiste-se em 2x|1
+Lua|Linda no céu, borrão na foto do celular|1
+Capa|Do celular, leva o tombo por ele|1
+Mãe|Ela diz que não tem fome e dá o último pedaço|1
+Mau|(?) perdedor vira o tabuleiro|1
+Pé|De galinha, nasce no canto do olho|1
+Calma|Quem manda ter deixa o outro mais nervoso|1
+Asa|Cupido tem duas, e nenhuma pontaria|1
+Fé|Leva guarda-chuva à reza por chuva|2
+Senha|Abre o cadeado da mala, se você lembrar|1
+Dono|Liga para o próprio celular, achado na rua|1
+Ano|Novo, lota a academia até fevereiro|1
+Bola|De cristal, previsão sem método|2
+Aula|On-line, tinha trinta câmeras desligadas|1
+Bebê|Acha que você sumiu atrás da mão|1
+Rei|Dono da coroa de papel na hamburgueria|1
+Teto|Mancha nele acusa o vizinho de cima|1
+Braço|Oferecido à vacina de olho fechado|1
+Vento|Faz o guarda-sol correr pela praia|1
+Dono|O gato não reconhece ter um|1
+Óleo|A vareta mede, o dono esquece|1
+Sol|Choveu no feriado, voltou na segunda|1
+Hora|O cassino esconde de quem joga|2
+Pau|O (?) da barraca leva chute na sexta|1
+Lixo|Revela mais de você que o diário|2
+Ás|Coração sozinho na mão do jogador|1
+Resto|O (?) é detalhe, suspira o apaixonado|1
+Tênis|Branco, só fica limpo um dia|1
+Trono|Papai Noel atende em um, no shopping|1
+Bula|Literatura que o hipocondríaco decora|1
+Corpo|Estranho, sai com pinça no pronto-socorro|1
+Tênis|Pisca a cada passo da criança|1
+Dedo|Aparece borrado no canto da foto|1
+Tinta|Mancha a nota do caixa explodido|2
+Tampa|Lambida antes do iogurte|1
+Mundo|Já acabou em 2012, na profecia|2
+Cego|Ponto do retrovisor que esconde a moto|1
+Banco|De leite, salva prematuro|2
+Calo|Na corda vocal, deixa o professor rouco|2
+Blefe|Mentira permitida na mesa verde|1
+Teto|Da garagem, reprova o carro alto|1
+Dente|Mole, a linha e a maçaneta resolvem|1
+Pó|Do extintor, branqueia a cozinha inteira|2
+Fita|Vermelha, pede tesoura e prefeito|1
+Unha|Encravada, atrai todo pisão|1
+Peça|De Lego, encontra o pé do pai no escuro|1
+Porco|Cofrinho com fenda nas costas|1
+Eu|Grita quem quer o último pedaço|1
+Fonte|Da juventude, ninguém achou o endereço|1
+Nu|Dorme assim quem não tem ventilador|1
+Só|(?) dói quando eu rio|1
+Blefe|Só funciona com quem pensa demais|2
+Globo|Sacudido, faz nevar na lembrancinha|1
+Paz|Dois dedos levantados na foto|1
+Irmão|Mais velho, ficava com o controle 1|1
+Bala|O vidro do papamóvel a segura|2
+Mãe|Pelo tom do alô, descobre a mentira|1
+Chuva|De verão, amor que passa logo|2
+Tombo|Quem leva olha em volta antes de doer|1
+Foto|Do prato, antes da primeira garfada|1
+Logo|(?) eu?, reclama o sorteado|1
+Eu|Atrapalha a paisagem na minha selfie|1
+Lado|O direito da escada rolante é de quem para|1
+Teto|Ventilador dele faz o guardanapo fugir|1
+Voz|Treme no meio da mentira|1
+Luva|De látex, vira balão na mão do dentista|1
+Mel|Na borda do copo, disfarça o remédio|2
+Pum|No carro fechado, ninguém assume|1
+Dedo|O (?) mínimo acha a quina no escuro|1
+Menos|Sinal do saldo no fim do mês|1
+Oi|Escrito no capacho da porta|1
+Boi|Tapete da fazenda que já teve chifre|2
+Pé|Dá na parte rasa da piscina|1
+Medo|Palhaço dá em muita gente grande|1
+Mesa|Lugar proibido para cotovelo|1
+Pai|Responde "pergunte à sua mãe"|1
+TCC|Sua única leitora entusiasmada é a mãe (sigla)|1
+Copo|Batuca-se nele com a faca, antes do brinde|1
+Linha|Cruzada, deixava ouvir a conversa alheia|2
+Já|(?) que está em pé, traz água|1
+Pato|Alvo de lata no parque de diversões|1
+Fã|Pede selfie ao palestrante|1
+Boi|Fura a cerca e aparece na estrada|1
+Menos|Vem antes do número no freezer|1
+Cola|Branca, sai do dedo feito pele|1
+Gogó|Sobe e desce quando se engole|1
+TCC|Começa com "desde os primórdios" (sigla)|1
+Luz|Na geladeira, só acorda com a porta aberta|1
+Oi|Ninguém passa disso com o ex no elevador|1
+Gafe|Abraçar quem só estendeu a mão|2
+Batom|Carimbo na borda da taça|1
+Sei|Só (?) que não fui eu|1
+Xixi|No banho, economiza descarga|1
+Voo|Rasante, despenteia a praia|2
+Nós|Embaraçam cabelo e fone de ouvido|1
+Fita|Vira cachinho na lâmina da tesoura|2
+Pé|Descalço, ferve na areia ao meio-dia|1
+Cobra|Deu um conselho no Éden e perdeu as pernas|2
+Navio|Quebra-se uma garrafa nele ao estrear|1
+Porta|Giratória, implica com a moeda do bolso|1
+Tinta|Fresca, o dedo não resiste a conferir|1
+Prego|O faquir dorme em cima dele e de mil iguais|2
+Foto|Perde metade quando o namoro acaba|2
+Cano|O prego do quadro acha sem querer|1
+Refri|Sem gás, sobra na porta da geladeira|1
+Boia|Manda a caixa-d'água parar de encher|2
+Onde|(?) foi parar o outro pé da meia?|1
+Prata|Bombom veste, lobisomem teme|1
+Azar|O gato preto também acha que você dá|1
+Vão|Embaixo da porta, a barata aprova|2
+Dia|De chuva, esvazia a praia e enche o shopping|1
+Tom|Um acima, e a conversa já é briga|1
+Mês|Primeiro grátis, e depois a cobrança|1
+Terra|Estrada dela vira sabão na chuva|1
+Luva|Gilda tirou uma, e Hollywood parou|2
+Mãe|Bambi a perdeu, e a plateia nunca superou|1
+Trem|Espantou a plateia dos Lumière, diz a lenda|2
+Papel|De bala, faz barulho no cinema|1
+Carne|Lady Gaga foi vestida dela a um prêmio|2
+Até|(?) tu, Brutus?|1
+Fim|De feira, tem xepa|1
+Oi|Na trilha, todo estranho dá um|1
+Papo|De botequim, conserta o país|1
+Onda|Ou partícula? Depende de como se olha|2
+Vivo|Metade do gato de Schrödinger|2
+Bolo|Andares sem elevador e cobertura branca|1
+Café|Turco, deixa borra para ler o futuro|2
+Saia|Marilyn a segurou sobre o respiro do metrô|1
+Norte|Polo com urso e sem pinguim|1
+Pedra|Quem tirou a espada dela virou rei|1
+Avô|Mora nos Alpes e amolece com Heidi|1
+Só|Robinson ficou assim até a sexta-feira|2
+Moda|Zuzu Angel a usou contra a ditadura|2
+Bala|De prata, resolveria todos os problemas|2
+Paz|Modo avião dá, até o pouso|1
+Fila|Zigue-zague de fitas no aeroporto|1
+Nuvem|Passa, e o céu nem percebe|2

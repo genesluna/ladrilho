@@ -1,15 +1,16 @@
-import { gridOf, plain, themeLabel, wordCells, type Dir, type WordView } from '@ladrilho/shared';
+import { gridOf, plain, themeLabel, wordCells, type Dir, type Verdict, type WordView } from '@ladrilho/shared';
 import { useEffect, useRef, useState } from 'react';
-import { arrow, askCheck, askHelp, cycle, erase, openGrid, openWord, reveal, turn, type as typeLetter } from '../game/play.ts';
+import { arrow, askCheck, askHelp, askOpen, cycle, erase, openGrid, openWord, peek, reveal, turn, type as typeLetter } from '../game/play.ts';
 import { activeGrid, activeWord, hasGuess, player, set, useStore } from '../game/store.ts';
 import { toggleMute } from '../game/voice.ts';
 import { toggleZoom } from '../scene/view.ts';
 import { useBack } from './back.ts';
 import { Chat } from './Chat.tsx';
 import { LeaveButton, ShortcutsButton, AudioControl, VoiceControl } from './Controls.tsx';
-import { Backspace, Chat as ChatIcon, Check, Close, Expand, Hand, Keys, KeysDown, Left, List, Lock, Reveal, Right } from './icons.tsx';
+import { Backspace, Chat as ChatIcon, Check, Close, Expand, Eye, Hand, Keys, KeysDown, Left, List, Lock, Reveal, Right } from './icons.tsx';
 import { Invite } from './Lobby.tsx';
-import { Avatar, glazeVar, PlayerList, portrait } from './Players.tsx';
+import { Avatar, glazeVar, goldVar, PlayerList, portrait } from './Players.tsx';
+import { AskCard } from './Rate.tsx';
 import { Stage } from './Stage.tsx';
 
 export const clock = (ms: number) => {
@@ -29,6 +30,12 @@ function Timer() {
   return <time className="timer" aria-label="Tempo de partida">{clock(Date.now() - since)}</time>;
 }
 
+/** A cor de quem resolveu a palavra, ou o ouro se a mesa a abriu. */
+function solvedVar(w?: WordView) {
+  if (!w?.answer) return undefined;
+  return w.opened ? goldVar : glazeVar(w.color!);
+}
+
 /** Quanto falta para fechar a página aberta por último. */
 function Progress() {
   const { words: all, grids } = useStore((s) => s.game!.puzzle);
@@ -37,7 +44,7 @@ function Progress() {
   const done = words.filter((w) => w.answer);
   return (
     <div className={`progress${words.length > 40 ? ' dense' : ''}`} role="img" aria-label={`${done.length} de ${words.length} palavras desta página`}>
-      {words.map((_, i) => <i key={i} className={done[i] ? 'on' : ''} style={done[i] ? glazeVar(done[i].color!) : undefined} />)}
+      {words.map((_, i) => <i key={i} className={done[i] ? 'on' : ''} style={solvedVar(done[i])} />)}
     </div>
   );
 }
@@ -95,7 +102,7 @@ function Clue({ w, active }: { w: WordView; active: boolean }) {
   }, [active]);
   return (
     <li>
-      <button ref={ref} className={`clue${active ? ' active' : ''}${w.answer ? ' solved' : ''}`} style={w.answer ? glazeVar(w.color!) : undefined} aria-current={active || undefined} onClick={() => openWord(w)}>
+      <button ref={ref} className={`clue${active ? ' active' : ''}${w.answer ? ' solved' : ''}`} style={solvedVar(w)} aria-current={active || undefined} onClick={() => openWord(w)}>
         <span>{w.clue}{w.answer ? <b>{w.answer}</b> : /[A-Z]/.test(guess) ? <span className={`guess${wrong ? ' wrong' : ''}`}>{guess}</span> : <small>{w.len} letras</small>}</span>
         {others && <span className="here">{others.split(',').map((id) => <Dot key={id} id={id} />)}</span>}
       </button>
@@ -124,24 +131,33 @@ export function Clues({ onPick }: { onPick?: () => void }) {
   return <nav className="clues" aria-label="Dicas">{part('A', 'Horizontais')}{part('D', 'Verticais')}</nav>;
 }
 
+function stateOf(w: WordView) {
+  if (w.opened) return 'aberta pela mesa';
+  return w.answer ? 'confirmada' : `${w.len} letras`;
+}
+
 function ClueBar() {
   const word = useStore(activeWord);
   const hints = useStore((s) => s.game?.hints ?? 0);
   const allowed = useStore((s) => s.allowHints);
+  const opens = useStore((s) => s.allowOpen);
   const wrong = useStore((s) => !!word && !!s.game?.wrong.includes(word.id));
   const ready = useStore(hasGuess);
   const asked = useStore((s) => !!s.vote);
+  const sureHint = useStore((s) => s.sure?.what === 'hint' && s.sure.at === s.sel?.cell);
+  const sureOpen = useStore((s) => s.sure?.what === 'open' && s.sure.at === word?.id);
   if (!word) return null;
   return (
     <div className="panel cluebar">
       <button className="icon-btn" onClick={() => cycle(-1)} aria-label="Palavra anterior"><Left /></button>
       <button className="now" onClick={turn} title="Trocar a direção">
-        <span className="where">{word.dir === 'A' ? 'Horizontal' : 'Vertical'} <small className={wrong ? 'err' : ''}>{wrong ? 'não era essa' : `${word.len} letras`}</small></span>
+        <span className="where">{word.dir === 'A' ? 'Horizontal' : 'Vertical'} <small className={wrong ? 'err' : ''}>{wrong ? 'não era essa' : stateOf(word)}</small></span>
         <span className="text" aria-live="polite">{word.clue}</span>
       </button>
       <span className="acts">
         <button className="btn quiet" onClick={askHelp} disabled={!!word.answer} aria-label="Pedir ajuda com esta palavra" title="Chamar a mesa para esta palavra (3)"><Hand /></button>
-        {allowed && <button className="btn quiet" onClick={reveal} disabled={!hints || !!word.answer} aria-label={`Revelar a letra desta casa, restam ${hints}`} title="Revelar a letra desta casa (2)"><Reveal /><b>{hints}</b></button>}
+        {allowed && <button className={`btn quiet${sureHint ? ' sure' : ''}`} onClick={reveal} disabled={!hints || !!word.answer} aria-label={sureHint ? 'Toque de novo para revelar a letra' : `Revelar a letra desta casa, restam ${hints}`} title="Revelar a letra desta casa (2)"><Reveal />{sureHint ? 'Toque de novo' : <b>{hints}</b>}</button>}
+        {opens && <button className={`btn quiet peek-btn${sureOpen ? ' sure' : ''}`} onClick={() => peek(word.id)} disabled={asked || !!word.answer} aria-label={sureOpen ? 'Toque de novo para pedir a resposta à mesa' : 'Ver a resposta'} title="Votar para ver a resposta desta palavra"><Eye />{sureOpen ? 'Toque de novo' : <span>Resposta</span>}</button>}
         <button className="btn primary check" onClick={askCheck} disabled={!ready || asked} title="Propor que a mesa confira os palpites (4)"><Check /><span>Conferir</span></button>
       </span>
       <button className="icon-btn" onClick={() => cycle(1)} aria-label="Próxima palavra"><Right /></button>
@@ -153,6 +169,7 @@ function VoteCard() {
   const vote = useStore((s) => s.vote);
   const me = useStore((s) => s.me);
   const players = useStore((s) => s.players);
+  const clues = useStore((s) => s.game!.puzzle.words);
   const [now, setNow] = useState(Date.now());
   const [hidden, setHidden] = useState(false);
   const open = !!vote;
@@ -173,22 +190,36 @@ function VoteCard() {
       </div>
     );
   const voted = vote.ids.includes(me);
+  const { word } = vote;
+  const wants = word === undefined ? 'quer conferir.' : 'quer ver a resposta.';
   const first = players.find((p) => p.id === vote.ids[0]);
   return (
     <div className="panel vote" role="status">
       <span className="stack">{vote.ids.map((id) => players.find((p) => p.id === id)).map((p) => p && <Avatar key={p.id} p={p} small />)}</span>
       <p>
-        <b>{first?.id === me ? 'Você quer conferir.' : `${first?.name ?? 'Alguém'} quer conferir.`}</b>{' '}
+        <b>{first?.id === me ? `Você ${wants}` : `${first?.name ?? 'Alguém'} ${wants}`}</b>{' '}
+        {word !== undefined && `“${clues[word].clue}” não valerá pontos. `}
         {vote.need - vote.ids.length === 1 ? 'Falta 1 voto.' : `Faltam ${vote.need - vote.ids.length} votos.`}
       </p>
       {!voted && (
         <span className="row">
           <button className="btn quiet" onClick={() => setHidden(true)}>Ainda não</button>
-          <button className="btn primary" onClick={askCheck}>Conferir</button>
+          <button className="btn primary" onClick={() => (word === undefined ? askCheck() : askOpen(word))}>{word === undefined ? 'Conferir' : 'Ver a resposta'}</button>
         </span>
       )}
     </div>
   );
+}
+
+function opening(items: Verdict[]) {
+  if (items[0].opened) return 'A mesa quis ver a resposta…';
+  return `Conferindo ${items.length} ${items.length === 1 ? 'palpite' : 'palpites'}…`;
+}
+const guessOf = (v: Verdict) => (v.opened ? '?' : plain(v.text));
+function stampOf(v: Verdict, shown: boolean) {
+  if (v.opened) return 'Aberta pela mesa';
+  if (!shown) return `Palpite de ${v.name}`;
+  return v.ok ? `${v.name} acertou` : `${v.name} jurava que era`;
 }
 
 /** Durante a revelação, o lugar da dica vira palco: o palpite, o autor e a verdade. */
@@ -204,7 +235,7 @@ function RevealBar() {
   if (!now || !word)
     return (
       <div key={key} className="panel cluebar reveal" role="status">
-        <p className="lead-in">{reveal.at < 0 ? `Conferindo ${left} ${left === 1 ? 'palpite' : 'palpites'}…` : `Página ${page} completa! Vem aí a ${page + 1} de ${pages.length}.`}</p>
+        <p className="lead-in">{reveal.at < 0 ? opening(reveal.items) : `Página ${page} completa! Vem aí a ${page + 1} de ${pages.length}.`}</p>
       </div>
     );
   // Rápido demais para ler uma a uma: só os erros ganham o palco.
@@ -214,12 +245,13 @@ function RevealBar() {
         <p className="lead-in">Conferindo {reveal.at + 1} de {left}…</p>
       </div>
     );
+  const result = now.ok ? 'ok' : 'no';
   return (
-    <div key={key} className={`panel cluebar reveal ${reveal.shown ? (now.ok ? 'ok' : 'no') : ''}`} style={glazeVar(now.color)}>
+    <div key={key} className={`panel cluebar reveal ${reveal.shown ? result : ''}`} style={now.opened ? goldVar : glazeVar(now.color)}>
       <span className="text">{word.clue}</span>
       <span className="guess-line">
-        <strong>{reveal.shown ? now.text : plain(now.text)}</strong>
-        <span className="stamp" role="status">{reveal.shown ? (now.ok ? `${now.name} acertou` : `${now.name} jurava que era`) : `Palpite de ${now.name}`}</span>
+        <strong>{reveal.shown ? now.text : guessOf(now)}</strong>
+        <span className="stamp" role="status">{stampOf(now, reveal.shown)}</span>
       </span>
       <span className="step">{reveal.at + 1} de {left}</span>
     </div>
@@ -263,7 +295,8 @@ function useKeys(openChat: () => void) {
       if (e.key === 'ArrowDown') return run(() => arrow(0, 1));
       if (e.key === 'Backspace' || e.key === 'Delete') return run(erase);
       if (e.key === '1') return run(toggleMute);
-      if (e.key === '2') return run(reveal);
+      // Segurar a tecla não conta como segundo toque.
+      if (e.key === '2') return run(() => e.repeat || reveal());
       if (e.key === '3') return run(askHelp);
       if (e.key === '4') return run(askCheck);
       if (free && e.key === ' ') return run(turn);
@@ -349,6 +382,7 @@ export function Play({ wide }: { wide: boolean }) {
         <Stage>
           <PageNav />
           <VoteCard />
+          <AskCard />
           <button className="icon-btn raised corner" onClick={toggleZoom} aria-label="Aproximar ou ver a grade inteira" title="Aproximar ou ver a grade inteira"><Expand /></button>
         </Stage>
         {revealing ? <RevealBar /> : <ClueBar />}
@@ -383,6 +417,7 @@ export function Play({ wide }: { wide: boolean }) {
         <PageNav />
         <ChatToast open={() => setSheet('chat')} />
         <VoteCard />
+        <AskCard />
         <div className="float-tools">
           {!keys && !revealing && <button className="icon-btn raised" onClick={() => set({ keys: true })} aria-label="Abrir o teclado"><Keys /></button>}
           <button className="icon-btn raised" onClick={toggleZoom} aria-label="Aproximar ou ver a grade inteira"><Expand /></button>

@@ -1,4 +1,4 @@
-import { LEVELS, MAX_PLAYERS, PAGES, PAGES_MAX, SCENERIES, THEME_GROUPS, THEMES, tidyThemes, type PageKind, type ThemeId, type Level, type SceneryPick } from '@ladrilho/shared';
+import { hasGroup, LEVELS, MAX_PLAYERS, PAGES, PAGES_MAX, SCENERIES, THEME_GROUPS, THEMES, tidyThemes, toggleGroup, type PageKind, type ThemeId, type Level, type SceneryPick } from '@ladrilho/shared';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { send } from '../game/net.ts';
 import { sound } from '../game/sound.ts';
@@ -93,12 +93,20 @@ function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeI
       <legend>Temas</legend>
       <small>Outras palavras completam os cruzamentos. Com mais temas, a grade varia mais.</small>
       {option(THEMES[0], true)}
-      {THEME_GROUPS.map((g) => (
-        <div key={g.id} role="group" aria-label={g.name}>
-          <h3>{g.name}</h3>
-          <div>{THEMES.filter((t) => t.group === g.id).map((t) => option(t))}</div>
-        </div>
-      ))}
+      {THEME_GROUPS.map((g) => {
+        const all = hasGroup(themes, g.id);
+        const own = THEMES.filter((t) => t.group === g.id);
+        const chosen = own.filter((t) => themes.includes(t.id));
+        return (
+          <div key={g.id} role="group" aria-label={g.name}>
+            <h3>{g.name}</h3>
+            <button type="button" onClick={() => change(toggleGroup(themes, g.id))} aria-label={`${all ? 'Desmarcar' : 'Marcar'} todos de ${g.name}`}>{all ? 'Desmarcar todos' : 'Marcar todos'}</button>
+            <div>{own.map((t) => option(t))}</div>
+            {/* Embaixo, para o tema tocado não sair do lugar. No celular não há como ver o `title`. */}
+            {chosen.length > 0 && <ul>{chosen.map((t) => <li key={t.id}><b>{t.name}</b> {t.blurb}</li>)}</ul>}
+          </div>
+        );
+      })}
     </fieldset>
   );
 }
@@ -121,14 +129,19 @@ function LevelField({ level, change }: { level: Level; change: (l: Level) => voi
 }
 
 /** As letras que a lâmpada revela, não as definições da grade. */
-function HintsField({ on, pages, change }: { on: boolean; pages: PageKind[]; change: (on: boolean) => void }) {
+function HintsField({ on, open, pages, change }: { on: boolean; open: boolean; pages: PageKind[]; change: (next: { allowHints?: boolean; allowOpen?: boolean }) => void }) {
   const total = pages.reduce((n, k) => n + PAGES[k].hints * PAGES[k].grids, 0);
   return (
     <fieldset className="hints">
       <legend>Dicas</legend>
       <label>
         <span><b>Permitir revelar letras</b><small>{on ? `${total} na rodada, para a mesa toda` : 'Ninguém revela nada: só os palpites valem'}</small></span>
-        <input type="checkbox" role="switch" checked={on} onChange={(e) => change(e.target.checked)} />
+        <input type="checkbox" role="switch" checked={on} onChange={(e) => change({ allowHints: e.target.checked })} />
+        <i aria-hidden="true" />
+      </label>
+      <label>
+        <span><b>Permitir ver a resposta</b><small>{open ? 'Se a mesa travar, a maioria pode abrir uma palavra' : 'Uma palavra que ninguém acerte trava a rodada'}</small></span>
+        <input type="checkbox" role="switch" checked={open} onChange={(e) => change({ allowOpen: e.target.checked })} />
         <i aria-hidden="true" />
       </label>
     </fieldset>
@@ -207,20 +220,21 @@ export function Setup() {
   const level = useStore((s) => s.level);
   const scenery = useStore((s) => s.scenery);
   const allowHints = useStore((s) => s.allowHints);
+  const allowOpen = useStore((s) => s.allowOpen);
   const isHost = useStore((s) => s.host === s.me);
   const dealing = useStore((s) => s.dealing);
   const error = useStore((s) => s.error);
   const again = useStore((s) => s.phase === 'finished');
   const host = useStore((s) => player(s.host)?.name);
-  const pick = (next: { themes?: ThemeId[]; pages?: PageKind[]; level?: Level; scenery?: SceneryPick; allowHints?: boolean }) => {
+  const pick = (next: { themes?: ThemeId[]; pages?: PageKind[]; level?: Level; scenery?: SceneryPick; allowHints?: boolean; allowOpen?: boolean }) => {
     sound.press();
-    send({ t: 'options', themes, pages, level, scenery, allowHints, ...next });
+    send({ t: 'options', themes, pages, level, scenery, allowHints, allowOpen, ...next });
   };
   if (!isHost) {
     const names = themes.map((id) => THEMES.find((t) => t.id === id)!);
     return (
       <div className="setup">
-        <p className="chosen"><b>{names.map((t) => t.name).join(', ')}</b>{names.length === 1 && ` ${names[0].blurb}`}. Nível {LEVELS.find((l) => l.id === level)!.name.toLowerCase()}, {allowHints ? '' : 'sem revelar letras, '}{summary(pages)}.</p>
+        <p className="chosen"><b>{names.map((t) => t.name).join(', ')}</b>{names.length === 1 && ` ${names[0].blurb}`}. Nível {LEVELS.find((l) => l.id === level)!.name.toLowerCase()}, {allowHints ? '' : 'sem revelar letras, '}{allowOpen ? '' : 'sem ver respostas, '}{summary(pages)}.</p>
         <p className="waiting" role="status">{dealing ? 'Montando a grade…' : `Esperando ${host ?? 'alguém'} começar`}</p>
       </div>
     );
@@ -228,7 +242,7 @@ export function Setup() {
   return (
     <div className="setup">
       <LevelField level={level} change={(next) => pick({ level: next })} />
-      <HintsField on={allowHints} pages={pages} change={(next) => pick({ allowHints: next })} />
+      <HintsField on={allowHints} open={allowOpen} pages={pages} change={pick} />
       <ThemesField themes={themes} change={(next) => pick({ themes: next })} />
       <SceneryField scenery={scenery} change={(next) => pick({ scenery: next })} />
       <PagesField pages={pages} change={(next) => pick({ pages: next })} />

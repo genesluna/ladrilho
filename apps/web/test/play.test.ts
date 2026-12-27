@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { send } from '../src/game/net.ts';
-import { arrow, askCheck, askHelp, cycle, erase, openGrid, openWord, reveal, select, turn, type } from '../src/game/play.ts';
+import { arrow, askCheck, askHelp, cycle, erase, openGrid, openWord, peek, rate, reveal, select, turn, type } from '../src/game/play.ts';
 import { activeWord, apply, get, set } from '../src/game/store.ts';
 import { AMOR, bad, CACA, cell, GATO, heard, reset, room, TEMPO, TIO, TREM, welcome, WORDS, wordText } from './round.ts';
 
@@ -233,11 +233,41 @@ describe('escolher a palavra', () => {
 describe('pedidos à mesa', () => {
   it('a dica vai para a casa do cursor ou, se travada, para a primeira livre da palavra', () => {
     enter(room({ hinted: { 5: 'T' } }));
+    vi.useFakeTimers();
+    const twice = () => (reveal(), vi.advanceTimersByTime(500), reveal());
+    select(8, 'A');
+    twice();
+    select(5, 'A');
+    twice();
+    vi.useRealTimers();
+    expect(sent('hint')).toEqual([{ t: 'hint', cell: 8 }, { t: 'hint', cell: 6 }]);
+  });
+
+  it('revelar e ver a resposta só valem no segundo toque, no mesmo lugar e a tempo', () => {
+    vi.useFakeTimers();
     select(8, 'A');
     reveal();
-    select(5, 'A');
+    // Toque duplo sem querer, outra casa e demora não confirmam.
+    vi.advanceTimersByTime(100);
     reveal();
-    expect(sent('hint')).toEqual([{ t: 'hint', cell: 8 }, { t: 'hint', cell: 6 }]);
+    vi.advanceTimersByTime(500);
+    select(7, 'A');
+    reveal();
+    vi.advanceTimersByTime(5000);
+    reveal();
+    expect(sent('hint')).toEqual([]);
+    peek(TEMPO);
+    vi.advanceTimersByTime(500);
+    peek(TEMPO);
+    vi.useRealTimers();
+    expect(sent('open')).toEqual([{ t: 'open', word: TEMPO }]);
+  });
+
+  it('o voto na dica vai para o servidor, e o último é o que fica', () => {
+    rate(TEMPO, 'ruim');
+    rate(TEMPO, 'confusa');
+    expect(sent('rate')).toEqual([{ t: 'rate', word: TEMPO, rating: 'ruim' }, { t: 'rate', word: TEMPO, rating: 'confusa' }]);
+    expect(get().ratings).toEqual({ [TEMPO]: 'confusa' });
   });
 
   it('sem dicas sobrando não pede', () => {

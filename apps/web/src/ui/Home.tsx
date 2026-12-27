@@ -1,5 +1,6 @@
 import { ANIMALS, GLAZES, MAX_PLAYERS, NAME_MAX, type Invitation } from '@ladrilho/shared';
 import { useEffect, useState } from 'react';
+import { kept } from '../game/kept.ts';
 import { join, resume } from '../game/net.ts';
 import { seatLeft, type Seat } from '../game/seat.ts';
 import { get, useStore } from '../game/store.ts';
@@ -12,9 +13,9 @@ import { RankingButton } from './Ranking.tsx';
 const link = new URLSearchParams(location.search).get('mesa')?.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4) || null;
 
 export const profile = {
-  name: localStorage.getItem('ladrilho.nome') ?? '',
-  color: Number(localStorage.getItem('ladrilho.cor') ?? Math.floor(Math.random() * GLAZES.length)),
-  avatar: Number(localStorage.getItem('ladrilho.bicho') ?? Math.floor(Math.random() * ANIMALS.length)),
+  name: kept.get('ladrilho.nome') ?? '',
+  color: Number(kept.get('ladrilho.cor') ?? Math.floor(Math.random() * GLAZES.length)),
+  avatar: Number(kept.get('ladrilho.bicho') ?? Math.floor(Math.random() * ANIMALS.length)),
 };
 if (!GLAZES[profile.color]) profile.color = 0;
 if (!ANIMALS[profile.avatar]) profile.avatar = 0;
@@ -101,7 +102,7 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
       return document.getElementById('code')?.focus();
     }
     setMissing(null);
-    localStorage.setItem('ladrilho.nome', name.trim());
+    kept.set('ladrilho.nome', name.trim());
     saveLook(look);
     join({ name: name.trim(), ...look }, target, left);
   };

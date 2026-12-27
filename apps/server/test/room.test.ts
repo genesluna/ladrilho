@@ -9,17 +9,23 @@ const deal = { main: bank.dev, filler: Object.entries(bank).flatMap(([theme, lis
 let log: { to: string; msg: ServerMsg }[];
 let room: Room;
 let finished: MatchRecord[];
+let opened: unknown[][];
+let rated: unknown[][];
 const got = <T extends ServerMsg['t']>(to: string, t: T) =>
   log.filter((l) => l.to === to && l.msg.t === t).map((l) => l.msg as Extract<ServerMsg, { t: T }>);
 
 beforeEach(() => {
   log = [];
   finished = [];
+  opened = [];
+  rated = [];
   // Um código que nunca é resposta: MESA está no banco e passaria por solução vazada.
   room = new Room('XKQZ', {
     send: (to, msg) => log.push({ to, msg: structuredClone(msg) }),
     deal: async () => deal,
     onFinished: (m) => finished.push(m),
+    onOpened: (...args) => opened.push(args),
+    onRated: (...args) => rated.push(args),
   });
   room.add('ana', 'Ana', 0, 5);
   room.add('bia', 'Bia', 0, 5);
@@ -150,6 +156,98 @@ describe('sala', () => {
     free.slice(0, 5).forEach((c) => room.handle('bia', { t: 'hint', cell: c.i }));
     expect(room.view().game!.hints).toBe(0);
     expect(got('ana', 'hint')).toHaveLength(4);
+  });
+
+  it('a mesa vê a resposta de uma palavra só com a maioria, e ninguém pontua por ela', async () => {
+    await room.start();
+    const w = longest();
+    const word = () => room.view().game!.puzzle.words[w.id];
+    room.handle('ana', { t: 'open', word: w.id });
+    expect(got('bia', 'vote').at(-1)!.vote).toMatchObject({ ids: ['ana'], need: 2, word: w.id });
+    expect(got('bia', 'verdict')).toHaveLength(0);
+    // Um voto é para uma coisa só: pedir outra palavra ou a conferência não conta como apoio.
+    room.handle('bia', { t: 'open', word: room.solution().find((x) => x.id !== w.id)!.id });
+    type('bia', w.cells, 'X'.repeat(w.grid.length));
+    room.handle('bia', { t: 'check' });
+    expect(word().answer).toBeUndefined();
+    room.handle('bia', { t: 'open', word: w.id });
+    expect(got('bia', 'verdict').at(-1)!.items).toMatchObject([{ word: w.id, ok: true, opened: true, gains: [] }]);
+    expect(word()).toMatchObject({ opened: true });
+    const cells = new Map(room.view().game!.cells.map((c) => [c.i, c]));
+    expect(w.cells.map((i) => cells.get(i)!.ch).join('')).toBe(w.grid);
+    expect(w.cells.every((i) => cells.get(i)!.locked)).toBe(true);
+    expect([...room.players.values()].every((p) => p.score === 0 && p.words === 0 && p.misses === 0)).toBe(true);
+  });
+
+  it('só dá para opinar sobre a dica de uma palavra já resolvida, e a mesa não fica sabendo', async () => {
+    await room.start();
+    const w = longest();
+    const word = { grid: w.grid, clue: room.view().game!.puzzle.words[w.id].clue };
+    const themes = room.view().game!.puzzle.themes;
+    room.handle('ana', { t: 'rate', word: w.id, rating: 'confusa' });
+    expect(rated).toEqual([]);
+    for (const who of ['ana', 'bia']) room.handle(who, { t: 'open', word: w.id });
+    expect(opened).toEqual([[word]]);
+    const sent = log.length;
+    room.handle('ana', { t: 'rate', word: w.id, rating: 'confusa' });
+    room.handle('ana', { t: 'rate', word: w.id, rating: 'pessima' as never });
+    room.handle('ana', { t: 'rate', word: '__proto__' as never, rating: 'boa' });
+    expect(rated).toEqual([['ana', word, themes, 'confusa']]);
+    expect(log).toHaveLength(sent);
+  });
+
+  it('com a opção desligada, ninguém vê a resposta, nem com todos os votos', async () => {
+    room.handle('ana', { t: 'options', themes: ['dev'], pages: ['dividida'], level: 2, allowOpen: false });
+    expect(got('bia', 'options').at(-1)).toMatchObject({ allowOpen: false });
+    await room.start();
+    const w = longest();
+    for (const who of ['ana', 'bia']) room.handle(who, { t: 'open', word: w.id });
+    expect(got('bia', 'verdict')).toHaveLength(0);
+    expect(room.view().game!.puzzle.words[w.id].answer).toBeUndefined();
+  });
+
+  it('abrir uma palavra com a grade cheia só chama a conferência se sobrou palpite para julgar', async () => {
+    await room.start();
+    vi.useFakeTimers();
+    // Duas palavras que não se cruzam, erradas numa casa que é só delas.
+    const all = room.solution();
+    const own = (w: (typeof all)[number]) => w.cells.findIndex((i) => all.every((x) => x === w || !x.cells.includes(i)));
+    const [w, other] = all.filter((x) => own(x) >= 0);
+    for (const x of all) type('ana', x.cells, x.grid);
+    for (const x of [w, other]) type('ana', [x.cells[own(x)]], x.grid[own(x)] === 'X' ? 'Z' : 'X');
+    vi.advanceTimersByTime(6000);
+    expect(room.view().game!.wrong).toEqual([w.id, other.id]);
+    for (const who of ['ana', 'bia']) room.handle(who, { t: 'open', word: w.id });
+    expect(room.view().game!).toMatchObject({ wrong: [other.id], vote: null });
+    vi.useRealTimers();
+  });
+
+  it('com a grade cheia, a mesa vê a resposta aberta e ainda tem a pausa para corrigir os cruzamentos', async () => {
+    await room.start();
+    vi.useFakeTimers();
+    const all = room.solution();
+    // A casa trocada derruba as duas palavras que passam por ela.
+    const w = all.find((x) => x.cells.some((i) => all.some((y) => y !== x && y.cells.includes(i))))!;
+    const at = w.cells.findIndex((i) => all.some((y) => y !== w && y.cells.includes(i)));
+    for (const x of all) type('ana', x.cells, x.grid);
+    type('ana', [w.cells[at]], w.grid[at] === 'X' ? 'Z' : 'X');
+    vi.advanceTimersByTime(6000);
+    for (const who of ['ana', 'bia']) room.handle(who, { t: 'open', word: w.id });
+    vi.advanceTimersByTime(7000);
+    expect(room.view().game!.vote).toMatchObject({ full: true });
+    vi.advanceTimersByTime(1000);
+    expect(room.phase).toBe('finished');
+    vi.useRealTimers();
+  });
+
+  it('uma palavra que ninguém acerta não prende a rodada', async () => {
+    await room.start();
+    const w = longest();
+    for (const who of ['ana', 'bia']) room.handle(who, { t: 'open', word: w.id });
+    finishPage(0);
+    expect(room.phase).toBe('finished');
+    expect(finished).toHaveLength(1);
+    expect(room.players.get('ana')!.words).toBe(room.solution().length - 1);
   });
 
   it('com a grade cheia, confere sozinha depois de uma pausa que qualquer mudança adia', async () => {

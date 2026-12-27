@@ -1,4 +1,4 @@
-import { gridOf, type Dir, type WordView } from '@ladrilho/shared';
+import { gridOf, type Dir, type Rating, type WordView } from '@ladrilho/shared';
 import { emit } from './fx.ts';
 import { send } from './net.ts';
 import { activeWord, cellsOf, clearWrong, get, markPending, patchCell, player, set, wordAt, type Selection } from './store.ts';
@@ -124,17 +124,51 @@ export function cycle(step: 1 | -1) {
   }
 }
 
+/** Tempo para o segundo toque, e o mínimo entre os dois: um toque duplo sem querer não confirma. */
+const SURE_MS = 4000;
+const TWICE_MS = 350;
+let asked = 0;
+let unsure: ReturnType<typeof setTimeout> | undefined;
+
+/** Lâmpada e resposta não têm volta: só o segundo toque no mesmo lugar vale. */
+function sure(what: 'hint' | 'open', at: number): boolean {
+  const old = get().sure;
+  const again = old?.what === what && old.at === at;
+  if (again && Date.now() - asked < TWICE_MS) return false;
+  clearTimeout(unsure);
+  asked = Date.now();
+  set({ sure: again ? null : { what, at } });
+  if (!again) unsure = setTimeout(() => set({ sure: null }), SURE_MS);
+  return again;
+}
+
 export function reveal() {
   const { game, sel } = get();
   if (!game || !sel || !game.hints || !open()) return;
   const cells = cellsOf(activeWord(get())!);
   const target = game.cells[sel.cell].locked ? cells.find((i) => !game.cells[i].locked) : sel.cell;
-  if (target !== undefined) send({ t: 'hint', cell: target });
+  if (target !== undefined && sure('hint', sel.cell)) send({ t: 'hint', cell: target });
 }
 
 export function askHelp() {
   const word = activeWord(get());
   if (word && !word.answer) send({ t: 'help', word: word.id });
+}
+
+/** Pede à mesa a resposta da palavra; o voto só abre no segundo toque. */
+export function peek(word: number) {
+  if (open() && sure('open', word)) askOpen(word);
+}
+
+/** Ver a resposta de uma palavra em que a mesa travou. */
+export function askOpen(word: number) {
+  if (open()) send({ t: 'open', word });
+}
+
+/** A opinião sobre a dica vai só para o servidor: ninguém na mesa a vê. */
+export function rate(word: number, rating: Rating) {
+  set({ ratings: { ...get().ratings, [word]: rating } });
+  send({ t: 'rate', word, rating });
 }
 
 export function askCheck() {

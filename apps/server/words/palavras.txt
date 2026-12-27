@@ -1448,3 +1448,72 @@ Tédio|Fila do cartório sem celular|1
 Urbe|Metrópole, no discurso do prefeito|3
 Crase|Vai "à praia", não vai "a pé"|2
 Ramos|Domingo de (?): palmas antes da Páscoa|1
+Oi|Sobra do boi quando foge o bê|2
+Ou|Liga a bolsa à vida, no assalto|1
+Ou|Palavra que trava o indeciso|1
+Há|Dispensa o "atrás" em "dez anos atrás"|2
+Há|(?) controvérsias, diz quem vai discordar|1
+Dó|É masculino, mas todos dizem "uma (?)"|2
+Nó|Mora na garganta de quem segura o choro|1
+Nó|O esperto dá até em pingo d'água|2
+Pé|Do ouvido, recebe segredo|1
+Pé|Fica atrás, no desconfiado|1
+Amar|Tem o mar dentro e faz sofrer|2
+Amar|Armar que perdeu a guerra e um erre|3
+Ter|Tomou o lugar de haver na fala|2
+Ter|Seguido de "que", vira obrigação|2
+Era|Imperfeito de quem já não é|2
+Era|Com agá na frente, sobe pela parede|2
+Sob|Sobre que perdeu o fim e foi para baixo|3
+Eme|Tem uma perna a mais que o ene|1
+Eme|Vem antes de pê e bê, nunca o ene|2
+Pão|Duro, não paga nem o café|1
+Pão|O diabo amassou, e alguém comeu|1
+Fio|Do bigode, valia mais que contrato|2
+Casa|De ferreiro, tem espeto de pau|1
+Erro|De digitação, culpa do corretor|1
+Erro|"Perca de tempo" tem um|2
+Até|(?) logo, jacaré!|1
+Choro|É livre, dizem ao perdedor|1
+Pior|"Mais ruim", dito direito|1
+Pior|Saiu a emenda, comparada ao soneto|2
+Papo|A galinha enche de grão em grão|1
+Vaca|De presépio, só balança a cabeça|2
+Vaca|Tosse no dia de São Nunca|2
+Meu|(?) Deus!, escapa até do ateu|1
+Meu|Vira nosso depois do casamento|1
+Nós|A gente, de terno e gravata|2
+Onde|Só serve para lugar, reclama o professor|2
+Menos|Não tem feminino, por mais que tentem|2
+Nome|Feio, a avó manda lavar a boca|1
+Papel|De trouxa, ninguém quer fazer|1
+Olho|Gordo, seca até a planta|1
+Dente|Do cavalo dado, não se olha|1
+Chuva|Você não é de açúcar para fugir dela|1
+Diabo|Não é tão feio quanto se pinta|1
+Diabo|Faz a panela, mas não a tampa|2
+Porta|Arrombada, só então ganha tranca|2
+Bem|(?) feito!, diz quem avisou|1
+Letra|O agá é uma muda|2
+Sete|Palmos até o fundo da cova|2
+Sete|Vidas do gato, em português|1
+Cera|Falta em "sincero", segundo a lenda|3
+Mundo|Dá voltas, avisa o rancoroso|1
+Nariz|Entupido, troca o eme pelo bê|2
+Verbo|Sem ele, a frase não faz nada|1
+Golpe|Do baú, casa-se com a conta bancária|2
+Nome|Adão deu um a cada bicho|2
+Cá|(?) entre nós: assim começa a fofoca|1
+Sala|Quem recebe faz, mesmo sem ser pedreiro|2
+Fim|Da picada, lugar aonde o GPS não vai|1
+Tom|A ironia mora nele, não na frase|2
+Unha|Com carne, faz amizade|1
+Sede|De vingança, copo nenhum resolve|1
+Lã|Fantasia que o lobo veste para passar batido|2
+OK|Nasceu de piada num jornal de Boston em 1839|2
+Tom|Some na mensagem e causa mal-entendido|1
+Rabo|Com o (?) do olho, lê a tela do vizinho|1
+Cova|Com um pé nela, há quem dance até tarde|2
+Dono|Da verdade, não admite sócio|1
+Ver|O que não quer o pior dos cegos|1
+Dar|Perder com alegria|2

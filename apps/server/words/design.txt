@@ -1154,3 +1154,55 @@ Dor|Nas costas, culpa da cadeira bonita|1
 Aba|Do boné, faz sombra no rosto|1
 Loop|O GIF não sai dele|2
 Cru|Tom do linho sem tinta|2
+Pneu|O boneco da Michelin é feito disso|1
+Não|Traço diagonal sobre o cigarro|1
+Globo|Espelhado, picota a luz da discoteca|1
+Bebê|"(?) a bordo", pede a placa amarela|1
+Sal|Luminária cor-de-rosa do Himalaia|1
+Gelo|Cubo que a foto do drinque faz de acrílico|3
+Gelo|Branco encardido do apartamento alugado|2
+Ás|No de espadas, o naipe sai gigante|2
+Erro|Frase vermelha embaixo do campo|1
+Rio|Falha branca que desce pelo texto justificado|3
+Rio|Cidade do logo olímpico de mãos dadas|2
+Dedo|Largo demais para o botão miúdo|2
+Fila|Adesivos de pezinho no chão a desenham|1
+VW|"Pense pequeno", dizia o anúncio (sigla)|3
+VW|Uma letra sobre a outra no círculo (sigla)|2
+Eu|Usuário que o designer imagina sem querer|2
+Crocs|Feio, confortável e cheio de broches|2
+Crocs|Sapato furado de fábrica|1
+Som|Três risquinhos saindo do alto-falante|1
+Som|A montadora afina o da porta do carro|3
+XD|App da Adobe com nome de risada (sigla)|3
+Ímã|Fecha a caixa de luxo com um estalo|2
+Pele|O emoji oferece cinco tons dela|1
+Pele|Papel do tatuador|1
+Avião|Ícone que cala o celular|1
+Xis|Fecha a janela no canto da tela|1
+Navio|Leva as caixas de metal que viram casa|2
+Alça|Sacola de papel arrebenta por ela|1
+UV|Verniz que brilha só no título (sigla)|3
+UV|Desbota o pôster da vitrine (sigla)|2
+Hoje|Dia pintado no calendário do celular|1
+Luz|O decorador esconde uma na sanca|2
+Hora|No anúncio de relógio, é sempre dez e dez|1
+Oi|Abre o balão do robô de atendimento|1
+Trono|Encosto mais alto que a cabeça do dono|2
+Lua|Divide bandeiras com uma estrela|2
+Lua|Ícone do modo noturno|1
+TNT|Tecido que jura não ser tecido (sigla)|2
+Prato|Já foi quadrado no restaurante moderninho|2
+Prato|De parede, nunca viu comida|1
+Paz|Pé de galinha no colar do hippie|2
+Batom|Gira, sobe e pinta|1
+Pepsi|Lata azul que venceu o teste às cegas|2
+Tampa|Tem furo na Bic para salvar quem engole|3
+Café|Xícara com três fumacinhas na placa|1
+Café|Anel marrom em cima do projeto|1
+Cor|O cliente só pediu para mudar a (?)|1
+Cor|A loja de tintas inventa nome para cada uma|1
+PDF|No celular, cada frase pede um zoom (sigla)|1
+Tom|(?) sobre (?), a roupa que não erra|2
+Tem|(?) certeza?, pergunta o botão de apagar|1
+Porta|Manda puxar, e todos empurram|1

@@ -1215,3 +1215,66 @@ Duomo|Milão tem um cheio de agulhas|2
 Ibsen|Pai de Hedda e do inimigo do povo|3
 Goku|Procura sete esferas|1
 Rapto|O (?) das sabinas é cena de Poussin|3
+Pau|De selfie, é vetado em muito museu|1
+Cor|Rothko a deixava flutuar na tela|2
+Mão|Escher desenhou uma desenhando a outra|2
+Pão|Dalí o pôs na cabeça de um busto|3
+Mãe|Louise Bourgeois fez da sua uma aranha|3
+Mar|Hokusai pôs uma onda dele na frente do Fuji|2
+Mar|Vênus chega por ele, em pé na concha|2
+Rei|Velázquez o deixou no espelho do fundo|3
+Céu|Van Gogh o fez girar em redemoinhos|1
+Bar|Manet pôs uma moça cansada atrás de um|2
+Ala|Leva o nome do milionário que a doou|2
+Voz|O ventríloquo a joga no boneco|1
+Mesa|Treze jantam do mesmo lado dela, em Leonardo|2
+Mesa|O mágico puxa a toalha, e a louça fica nela|1
+Flor|Georgia O'Keeffe a pintou gigante|3
+Flor|Esguicha água na lapela do palhaço|1
+Cone|Cézanne via tudo em cilindro, esfera e (?)|3
+Bola|Picasso pôs uma menina de pé nela|3
+Corte|Tinha pintor oficial e bobo de plantão|2
+Carne|Bacon pintou um papa entre dois pedaços dela|3
+Autor|Desconhecido, na plaquinha do museu|1
+Autor|Grita da plateia que mudaram o texto dele|2
+Preto|Kapoor comprou o direito ao mais escuro|3
+Preto|Veste o contrarregra, para ninguém o ver|2
+Barba|Falsa, coça no ator|1
+Perna|De pau, faz o artista ficar gigante|1
+Perna|Degas a pintou esticada na barra|2
+Tigre|Rousseau o escondeu numa tempestade na selva|3
+Tigre|Pula da boca de um peixe, em Dalí|3
+Vidro|Caco dele vira santo na janela da igreja|1
+Vidro|Murano o sopra há sete séculos|2
+Banco|No museu, a obra preferida de quem cansou|1
+Nome|Duchamp assinou outro no mictório|3
+Medo|De palco, gela a mão do estreante|1
+Rua|Banksy expõe nela, sem convite|1
+Rua|Palco de quem passa o chapéu|1
+Trem|Magritte o fez sair da lareira|3
+Peixe|Escher o fez virar ave aos poucos|3
+Pombo|Crítico de arte das estátuas|1
+Peso|O bailarino finge que não tem|1
+Peso|O halterofilista do circo traz um de isopor|2
+Prego|Sem ele, a obra-prima fica no chão|1
+Robô|Dança em que o braço trava no ar|1
+Sono|Visita a plateia no terceiro ato|1
+Verso|Da tela, guarda carimbos e segredos|3
+Rosto|Francis Bacon o borrava no retrato|3
+Rosto|Magritte o escondeu atrás de uma maçã|2
+Salto|Yves Klein deu um no vazio, em foto montada|3
+Salto|Sem ele, a drag perde quinze centímetros|2
+Bolo|De noiva, apelido maldoso de prédio enfeitado|3
+Mosca|O velho mestre pintava uma para enganar o olho|3
+Vivo|Modelo (?): cobra para ficar parado|2
+Museu|Parede branca, banquinho e silêncio|1
+Ato|O segundo começa sem quem ficou no bar|2
+Nome|Artístico, esconde o da certidão|1
+ONU|Niemeyer ajudou a desenhar a sede (sigla)|2
+Museu|Termina na lojinha|1
+Uva|Baco andava com ela na cabeça|1
+Erro|Acidente feliz, para o pintor Bob Ross|3
+Rir|O que a plateia faz e o comediante não|2
+Sol|Desenho de criança o põe no canto da folha|1
+Bebê|Anne Geddes o fotografava no repolho|3
+Eu|Modelo do autorretrato, para o pintor|2

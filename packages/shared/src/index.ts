@@ -77,7 +77,7 @@ export const THEMES = [
   { id: 'musica', name: 'Música', group: 'artes', blurb: 'Da partitura ao vinil' },
   { id: 'literatura', name: 'Literatura', group: 'artes', blurb: 'Autores, tramas e personagens' },
   { id: 'cinema', name: 'Cinema', group: 'artes', blurb: 'Cenas, sets e diretores' },
-  { id: 'palavras', name: 'Léxico', group: 'artes', blurb: 'Vocabulário para esnobar' },
+  { id: 'palavras', name: 'Léxico', group: 'artes', blurb: 'Palavras, sentidos e expressões' },
   { id: 'brasil', name: 'Brasil', group: 'mundo', blurb: 'Festas, falas e costumes' },
   { id: 'cozinha', name: 'Cozinha', group: 'mundo', blurb: 'Técnicas e ingredientes' },
   { id: 'esportes', name: 'Esportes', group: 'mundo', blurb: 'Da várzea ao tatame' },
@@ -96,9 +96,27 @@ export function tidyThemes(ids: readonly unknown[]): ThemeId[] {
   return !out.length || out.includes('mistura') ? ['mistura'] : out;
 }
 
+export type GroupId = (typeof THEME_GROUPS)[number]['id'];
+
+export const hasGroup = (ids: readonly ThemeId[], group: GroupId): boolean => THEMES.every((t) => t.group !== group || ids.includes(t.id));
+
+/** Marca a categoria inteira, sem mexer nos outros temas. Se ela já está toda marcada, desmarca. */
+export function toggleGroup(ids: readonly ThemeId[], group: GroupId): ThemeId[] {
+  const own = THEMES.filter((t) => t.group === group).map((t) => t.id);
+  const rest = ids.filter((id) => id !== 'mistura' && !own.includes(id));
+  return tidyThemes(hasGroup(ids, group) ? rest : [...rest, ...own]);
+}
+
+/** A categoria inteira aparece com o nome dela, e não tema por tema. */
 export function themeLabel(ids: readonly ThemeId[]): string {
-  const names = ids.map((id) => THEMES.find((t) => t.id === id)?.name ?? id);
-  return names.length > 2 ? `${names[0]} e mais ${names.length - 1}` : names.join(' e ');
+  const name = (id: ThemeId) => {
+    const theme = THEMES.find((t) => t.id === id);
+    const group = THEME_GROUPS.find((g) => g.id === theme?.group);
+    return group && hasGroup(ids, group.id) ? group.name : theme?.name ?? id;
+  };
+  const names = [...new Set(ids.map(name))];
+  if (names.length > 2) return `${names[0]} e mais ${names.length - 1}`;
+  return names.join(names.some((n) => n.includes(' e ')) ? ', ' : ' e ');
 }
 
 export interface Scenery {
@@ -152,6 +170,8 @@ export interface WordView {
   /** Preenchidos só depois que a conferência confirma a palavra. */
   answer?: string;
   color?: number;
+  /** A mesa desistiu dela e votou para ver a resposta. */
+  opened?: boolean;
 }
 
 export interface GridView {
@@ -181,6 +201,8 @@ export interface CellView {
   color: number | null;
   /** Lápis de quem escreveu a letra. */
   pen: number | null;
+  /** Dada pela lâmpada ou aberta pela mesa. */
+  hint?: boolean;
 }
 
 export interface Player {
@@ -214,6 +236,8 @@ export interface Vote {
   need: number;
   /** A grade encheu: a conferência acontece sozinha se ninguém mudar nada. */
   full: boolean;
+  /** O voto é para ver a resposta desta palavra, e não para conferir. */
+  word?: number;
   /** Tempo restante. */
   ms: number;
 }
@@ -229,7 +253,13 @@ export interface Verdict {
   name: string;
   color: number;
   gains: { id: string; points: number }[];
+  /** A mesa votou para ver a resposta: ninguém acertou. */
+  opened?: boolean;
 }
+
+/** O que se acha de uma dica. `ruim` é sem dizer o motivo; os outros três são motivos. */
+export const RATINGS = ['boa', 'ruim', 'confusa', 'errada', 'tema'] as const;
+export type Rating = (typeof RATINGS)[number];
 
 export interface ChatMsg {
   id: number;
@@ -253,6 +283,8 @@ export interface RoomView {
   draw: number;
   /** Se a partida dá letras reveladas. */
   allowHints: boolean;
+  /** A mesa pode votar para ver a resposta de uma palavra em que travou. */
+  allowOpen: boolean;
   players: Player[];
   chat: ChatMsg[];
   game: GameView | null;
@@ -268,12 +300,13 @@ export interface Invitation {
 }
 
 export type ClientMsg =
-  | { t: 'join'; code?: string; name: string; color: number; avatar: number; token?: string }
+  /** `person` é o código aleatório do navegador: diz quais palavras ele já viu, e nunca chega aos outros. */
+  | { t: 'join'; code?: string; name: string; color: number; avatar: number; token?: string; person?: string }
   | { t: 'leave' }
   /** Trocar de bicho ou de cor, fora da partida. */
   | { t: 'look'; color: number; avatar: number }
-  /** Sem `scenery` ou `allowHints`, eles ficam como estão. */
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick; allowHints?: boolean }
+  /** Sem `scenery`, `allowHints` ou `allowOpen`, eles ficam como estão. */
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery?: SceneryPick; allowHints?: boolean; allowOpen?: boolean }
   | { t: 'start' }
   | { t: 'lobby' }
   | { t: 'cursor'; cell: number; dir: Dir }
@@ -281,6 +314,10 @@ export type ClientMsg =
   | { t: 'hint'; cell: number }
   | { t: 'help'; word: number }
   | { t: 'check' }
+  /** Pede, ou apoia, ver a resposta de uma palavra em que a mesa travou. */
+  | { t: 'open'; word: number }
+  /** Opinião sobre a dica de uma palavra já resolvida. Não vai para os outros; votar de novo troca o voto. */
+  | { t: 'rate'; word: number; rating: Rating }
   | { t: 'chat'; text: string }
   | { t: 'voice'; state: VoiceState }
   | { t: 'signal'; to: string; data: unknown };
@@ -291,7 +328,7 @@ export type ServerMsg =
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
-  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; draw: number; allowHints: boolean }
+  | { t: 'options'; themes: ThemeId[]; pages: PageKind[]; level: Level; scenery: SceneryPick; draw: number; allowHints: boolean; allowOpen: boolean }
   | { t: 'dealing'; on: boolean }
   | { t: 'game'; game: GameView }
   /** A página atual fechou: a mesma partida, com a próxima página aberta. */

@@ -1,5 +1,6 @@
 import { ANIMALS, GLAZES } from '@ladrilho/shared';
 import { useEffect, useRef, useState } from 'react';
+import { kept } from '../game/kept.ts';
 import { send } from '../game/net.ts';
 import { sound } from '../game/sound.ts';
 import { player, useStore } from '../game/store.ts';
@@ -12,8 +13,8 @@ export interface Look {
 }
 
 export function saveLook({ color, avatar }: Look) {
-  localStorage.setItem('ladrilho.cor', String(color));
-  localStorage.setItem('ladrilho.bicho', String(avatar));
+  kept.set('ladrilho.cor', String(color));
+  kept.set('ladrilho.bicho', String(avatar));
 }
 
 export function GlazePicker({ value, pick, taken }: { value: number; pick: (color: number) => void; taken?: ReadonlySet<number> }) {

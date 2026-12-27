@@ -1,7 +1,7 @@
 import type { ServerMsg, Verdict } from '@ladrilho/shared';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { erase, select, type } from '../src/game/play.ts';
-import { activeGrid, apply, get, hasGuess, player, useStore } from '../src/game/store.ts';
+import { activeGrid, apply, get, hasGuess, player, troubled, useStore } from '../src/game/store.ts';
 import { AMOR, ANA, bad, BIA, CACA, cell, cellsOfWord, fx, GATO, heard, person, reset, right, room, talk, TEMPO, TIO, TREM, welcome, wordText, WORDS } from './round.ts';
 
 vi.mock('../src/game/net.ts', () => ({ send: vi.fn() }));
@@ -27,6 +27,18 @@ describe('entrar na mesa', () => {
   it('numa rodada terminada mostra o tempo final', () => {
     welcome({ ...room(), phase: 'finished' });
     expect(get().game!.took).toBe(5000);
+  });
+
+  it('o que deu trabalho e os votos ficam ao reconectar, e não passam para outra mesa', () => {
+    welcome();
+    apply({ t: 'help', word: TREM, by: 'bia' });
+    useStore.setState({ ratings: { [TEMPO]: 'boa' } });
+    welcome();
+    expect(troubled(get())).toEqual([TREM]);
+    expect(get().ratings).toEqual({ [TEMPO]: 'boa' });
+    welcome(room(), 'caio');
+    expect(troubled(get())).toEqual([]);
+    expect(get().ratings).toEqual({});
   });
 
   it('quem reconecta na mesma partida mantém o cursor; em outra partida, não', () => {
@@ -205,6 +217,31 @@ describe('revelação', () => {
     for (const i of cellsOfWord(CACA)) expect(cell(i)).toMatchObject({ locked: true, color: ANA.color });
     expect(cell(7).color).toBe(BIA.color);
     expect(get().game!.puzzle.words[CACA]).toMatchObject({ answer: 'caça', color: ANA.color });
+  });
+
+  it('a palavra que a mesa abriu entra na grade sem dono nem pontos, e a tela pergunta da dica', () => {
+    welcome(room({ written: { [TEMPO]: 'TEMPO', [GATO]: 'GATA' }, wrong: [GATO] }));
+    apply({ t: 'help', word: TREM, by: 'bia' });
+    judge({ ...right(GATO, 'gato'), by: null, gains: [], opened: true });
+    shown(0);
+    expect(get().asking).toBeNull();
+    over();
+    expect(wordText(GATO)).toBe('GATO');
+    for (const i of cellsOfWord(GATO)) expect(cell(i)).toMatchObject({ locked: true, color: null, pen: null });
+    expect(get()).toMatchObject({ asking: GATO, game: { wrong: [] } });
+    expect(player('bia')!.score).toBe(BIA.score);
+    expect(heard('solve')).toEqual([]);
+    // No fim, as abertas vêm antes das que só deram trabalho.
+    expect(troubled(get())).toEqual([GATO, TREM]);
+  });
+
+  it('o prazo do voto que chegou durante a revelação já vem descontado', () => {
+    judge(right(TEMPO, 'tempo'));
+    const from = Date.now();
+    apply({ t: 'vote', vote: { ids: [], need: 2, full: true, ms: 7500 } });
+    over();
+    expect(Date.now()).toBeGreaterThan(from);
+    expect(get().vote!.until).toBe(from + 7500);
   });
 
   it('a palavra errada entra em wrong e continua editável', () => {

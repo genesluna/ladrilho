@@ -4,7 +4,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { openWord, select } from '../game/play.ts';
-import { activeGrid, activeWord, cellsOf, get, player, set, useStore, type Game } from '../game/store.ts';
+import { activeGrid, activeWord, cellsOf, get, player, set, useStore, type Cell, type Game } from '../game/store.ts';
 import { emit } from '../game/fx.ts';
 import { BoardModel, type BoardSpec } from './BoardModel.ts';
 import { Decor } from './Decor.tsx';
@@ -12,7 +12,7 @@ import { useLook } from './scenery.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
 import { table, type Table } from './table.ts';
 import { bakeFormica, bakeLeather, bakeSteel, bakeWood, glyphAtlas } from './textures.ts';
-import { boardMaterial, deck, glaze, MARGIN, ringGeometry, setCover, tileMaterial, wellMaterial, type Cover } from './tile.ts';
+import { boardMaterial, deck, glaze, GOLD, MARGIN, ringGeometry, setCover, tileMaterial, wellMaterial, type Cover } from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
 function codeBoard(code: string): BoardSpec {
@@ -103,6 +103,22 @@ const FINISH = {
   marquee: { bake: bakeWood, bumpy: false, roughness: 0.68, metalness: 0 },
 } satisfies Record<Cover, object>;
 
+/** A cor do realce: a da palavra em revelação ou a de quem está jogando. */
+function lightOf({ reveal, me }: Pick<ReturnType<typeof get>, 'reveal' | 'me'>) {
+  const now = reveal?.items[reveal.at];
+  if (now) return now.opened ? GOLD : glaze(now.color);
+  return glaze(player(me)?.color ?? 0);
+}
+
+/** A letra da lâmpada não é de ninguém: fica branca mesmo depois da conferência. */
+function finishOf(c: Cell, mended: boolean, wrong: number[]) {
+  return {
+    color: c.hint && !mended ? null : c.color,
+    pen: c.locked && (c.hint || c.color === null) ? null : c.pen,
+    wrong: !c.locked && c.words.some((w) => wrong.includes(w)),
+  };
+}
+
 export function Boards() {
   const gl = useThree((s) => s.gl);
   const mats = useMemo(() => {
@@ -183,17 +199,19 @@ export function Boards() {
       const now = s.reveal?.items[s.reveal.at];
       const word = now ? game.puzzle.words[now.word] : s.reveal || s.phase !== 'playing' ? null : activeWord(s);
       const solved = new Set(game.puzzle.words.filter((w) => w.answer).map((w) => w.id));
+      const mended = new Set(game.puzzle.words.filter((w) => w.opened).flatMap(cellsOf));
       const highlight = {
         id: word?.id ?? null,
         word: new Set(word ? cellsOf(word) : []),
         cursor: word && !now ? s.sel!.cell : null,
-        color: glaze(now ? now.color : (player(s.me)?.color ?? 0)),
+        color: lightOf(s),
       };
       for (const { model } of boards) {
         for (const i of model.cells.keys()) {
           const c = game.cells[i];
           model.setLetter(i, c.ch);
-          model.setFinish(i, c.color, c.locked && c.color === null ? null : c.pen, !c.locked && c.words.some((w) => game.wrong.includes(w)));
+          const { color, pen, wrong } = finishOf(c, mended.has(i), game.wrong);
+          model.setFinish(i, color, pen, wrong, mended.has(i));
         }
         model.setSolved(solved);
         model.setHighlight(highlight);
