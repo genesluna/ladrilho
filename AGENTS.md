@@ -61,7 +61,7 @@ parecer exigir quebrar uma delas, pare e pergunte.
 
 ```sh
 pnpm dev                                        # cliente em 5173, servidor em 3001
-pnpm format                                     # formata o código com o Prettier
+pnpm format                                     # formata tudo com o Prettier; o commit já formata o que leva
 pnpm check                                      # tipos em todos os pacotes
 pnpm test                                       # todos os testes
 pnpm --filter @ladrilho/server test room        # só os arquivos de teste com "room" no nome
