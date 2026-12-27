@@ -1,6 +1,6 @@
 /**
- * `pnpm --filter @ladrilho/server batch <tema> <pasta>` passa um lote de candidatas pelos três filtros do GUIA.md.
- * O comando é o mesmo nas três vezes: ele olha o que já há na pasta e escreve o arquivo seguinte.
+ * `pnpm --filter @ladrilho/server batch <tema> <pasta>` passa um lote de candidatas pelos três filtros e pela releitura do GUIA.md.
+ * O comando é o mesmo todas as vezes: ele olha o que já há na pasta e escreve o arquivo seguinte.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -104,6 +104,17 @@ export function voted(list: Source[], text: string): Sorted {
   });
 }
 
+/** Releitura: quem cuida do lote tira o que passou nos filtros, mas ficou abaixo do que o banco já tem. */
+export function reread(list: Source[], text: string): Sorted {
+  const cuts = new Map(text.split(/\r?\n/).filter((line) => line.trim()).map((line) => {
+    const [number, why = ''] = line.split('|');
+    return [Number(number), why.trim()];
+  }));
+  const strange = [...cuts].find(([number, why]) => !why || !list.some((e) => e.line === number));
+  if (strange) throw new Error(`cortes.txt: ${strange[0]} não está em finalistas.txt ou não diz o motivo.`);
+  return sort(list, (e) => cuts.get(e.line));
+}
+
 const row = (e: Source) => `${e.answer}|${e.clue}|${e.level}`;
 
 /** O que vai na descrição do PR. */
@@ -134,9 +145,13 @@ export function advance(theme: string, dir: string, bank: Record<string, Source[
   const votes = read('votos.txt');
   if (votes === undefined) return `às cegas: ${blind.kept.length} de ${rules.kept.length} passaram. Falta votos.txt, a partir de leitura.txt.`;
   const judged = voted(blind.kept, votes);
-  writeFileSync(at('aprovadas.txt'), judged.kept.map((e) => `${row(e)}\n`).join(''));
-  writeFileSync(at('resumo.md'), summary(list.length, judged.kept, [['Regras', rules.out], ['Às cegas', blind.out], ['Critérios', judged.out]]));
-  return `critérios: ${judged.kept.length} de ${blind.kept.length} passaram. Veja aprovadas.txt e resumo.md.`;
+  freeze('finalistas.txt', judged.kept.map((e) => `${e.line}|${row(e)}`).join('\n'));
+  const cuts = read('cortes.txt');
+  if (cuts === undefined) return `critérios: ${judged.kept.length} de ${blind.kept.length} passaram. Falta cortes.txt, da releitura de finalistas.txt.`;
+  const final = reread(judged.kept, cuts);
+  writeFileSync(at('aprovadas.txt'), final.kept.map((e) => `${row(e)}\n`).join(''));
+  writeFileSync(at('resumo.md'), summary(list.length, final.kept, [['Regras', rules.out], ['Às cegas', blind.out], ['Critérios', judged.out], ['Releitura', final.out]]));
+  return `releitura: ficaram ${final.kept.length} de ${judged.kept.length}. Veja aprovadas.txt e resumo.md.`;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

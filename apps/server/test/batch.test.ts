@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { plain } from '@ladrilho/shared';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { advance, crossed, exam, sheet, sift, solved, voted } from '../src/words/batch.ts';
+import { advance, crossed, exam, reread, sheet, sift, solved, voted } from '../src/words/batch.ts';
 import { echo } from '../src/words/echo.ts';
 import type { Source } from '../src/words/files.ts';
 import { echoes } from '../src/words/fresh.ts';
@@ -84,6 +84,20 @@ describe('critérios', () => {
   });
 });
 
+describe('releitura', () => {
+  const list = [e('Fio', 'x', { line: 3 }), e('Voz', 'x', { line: 8 })];
+
+  it('tira o que foi cortado, com o motivo', () => {
+    expect(reread(list, '8|definição\n')).toMatchObject({ kept: [list[0]], out: [{ entry: list[1], why: 'definição' }] });
+    expect(reread(list, '').kept).toEqual(list);
+  });
+
+  it('recusa corte sem motivo ou de número que não está na lista', () => {
+    expect(() => reread(list, '8')).toThrow('8');
+    expect(() => reread(list, '5|definição')).toThrow('5');
+  });
+});
+
 describe('lote na pasta', () => {
   let dir: string;
   const put = (name: string, text: string) => writeFileSync(join(dir, name), text);
@@ -101,6 +115,9 @@ describe('lote na pasta', () => {
     expect(get('leitura.txt')).not.toContain('Cabo');
     put('votos.txt', '1|sim, sim, sim, sim, sim\n3|sim, sim, sim, não, sim\n');
     expect(advance('dev', dir, {})).toContain('critérios: 1 de 2');
+    expect(get('finalistas.txt')).toBe('1|Email|Carta que chega em segundos|1');
+    put('cortes.txt', '');
+    expect(advance('dev', dir, {})).toContain('ficaram 1 de 1');
     expect(get('aprovadas.txt')).toBe('Email|Carta que chega em segundos|1\n');
     expect(get('resumo.md')).toContain('4 candidatas, 1 aprovadas.');
   });

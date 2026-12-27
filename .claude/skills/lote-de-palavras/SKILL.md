@@ -1,12 +1,15 @@
 ---
 name: lote-de-palavras
-description: Escreve palavras e dicas novas para um tema do Ladrilho e as passa pelos três filtros de qualidade (regras, prova às cegas e critérios) sem pedir revisão a ninguém. Use quando pedirem lote novo, mais palavras, mais dicas, curtas de um tema ou reforço do banco. Não serve para corrigir uma ou duas dicas.
+description: Escreve palavras e dicas novas para um tema do Ladrilho e as passa pelos três filtros de qualidade (regras, prova às cegas e critérios) e por uma releitura contra as melhores do banco, sem pedir revisão a ninguém. Use quando pedirem lote novo, mais palavras, mais dicas, curtas de um tema ou reforço do banco. Não serve para corrigir uma ou duas dicas.
 ---
 
 # Lote de palavras
 
 Leia antes [GUIA.md](../../../apps/server/words/GUIA.md): lá estão o padrão da resposta, da dica e do nível, e as cinco
 perguntas. Aqui está só a ordem do trabalho.
+
+**Os filtros são o mínimo, e não a meta.** O acervo cresce sem perder o nível que já tem. Lote pequeno e bom vale mais que lote
+cheio.
 
 **Uma passada só.** Dica reprovada sai do lote; não a conserte nem repita a leitura para salvá-la. Nos dois
 primeiros testes ficou menos da metade: escreva duas vezes e meia o que foi pedido.
@@ -32,7 +35,7 @@ Grave `Resposta|Dica|nível`, uma por linha, em `.data/lotes/<tema>-<n>/candidat
 
 ## 3. Filtrar
 
-O comando é o mesmo três vezes. Ele olha o que há na pasta, escreve o arquivo seguinte e diz o que falta:
+O comando é o mesmo todas as vezes. Ele olha o que há na pasta, escreve o arquivo seguinte e diz o que falta:
 
 ```sh
 pnpm --filter @ladrilho/server batch <tema> .data/lotes/<tema>-<n>
@@ -42,7 +45,8 @@ pnpm --filter @ladrilho/server batch <tema> .data/lotes/<tema>-<n>
 | --- | --- | --- |
 | 1ª | `prova.txt` | `respostas.txt`, do leitor às cegas |
 | 2ª | `leitura.txt` | `votos.txt`, do leitor crítico |
-| 3ª | `aprovadas.txt` e `resumo.md` | nada |
+| 3ª | `finalistas.txt` | `cortes.txt`, da sua releitura |
+| 4ª | `aprovadas.txt` e `resumo.md` | nada |
 
 Os dois leitores são subagentes novos, sem o contexto desta conversa: quem escreveu a dica não consegue lê-la como quem não
 sabe a resposta. Não lhes diga quem escreveu, quantas devem passar nem o que você achou.
@@ -80,6 +84,13 @@ Copie as respostas para a pasta do lote sem mudar nada. Se ele abriu outro arqui
 >
 > Escreva em `<pasta do lote>/votos.txt` uma linha por item, `número|voto1, voto2, voto3, voto4, voto5`. No fim, dê em uma linha o
 > motivo de cada voto que não foi `sim`.
+
+### Releitura
+
+Esta é sua, e não de um subagente. Leia `finalistas.txt` ao lado de umas quarenta dicas que o tema já tem e da
+[régua do guia](../../../apps/server/words/GUIA.md#a-régua-da-releitura). Corte o que ficaria abaixo delas na mesma grade, o fato em
+que você não poria a mão no fogo e a que repete a cena de outra do lote. Grave `número|motivo`, um por linha, em `cortes.txt`.
+Se nada cair, grave o arquivo vazio e diga isso no PR.
 
 ## 4. Incluir
 

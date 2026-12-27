@@ -28,7 +28,8 @@ Leia antes as [regras de jogo inquebráveis](../AGENTS.md#regras-de-jogo-inquebr
 | Saber como nomear, testar e tratar datas | [CONVENTIONS.md](CONVENTIONS.md) |
 | Publicar uma versão ou cuidar do servidor | [README.md](../README.md#produção-com-docker) |
 
-Palavras e dicas são o melhor começo: não exigem programar, e o comando `words` confere o que você escreveu.
+Palavras e dicas são o melhor começo: não exigem programar, e o comando `words` confere o que você escreveu. Passar nele é o
+mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/server/words/GUIA.md#a-régua-da-releitura).
 
 ## Da mudança ao PR
 

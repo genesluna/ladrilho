@@ -58,7 +58,10 @@ No PR, `words:new` reprova a dica nova com duas palavras cheias iguais às de ou
 sempre é a mesma ideia. As que já estavam no banco não contam.
 
 ## Lote novo
-Um lote passa por três filtros antes de entrar, e **quem sai não volta reescrito**: escreva com sobra, duas vezes e meia
+**Os três filtros são o mínimo, e não a meta.** Eles tiram a dica errada, ambígua ou repetida. Se ela é tão boa quanto as
+melhores que já temos, só a releitura diz. Crescer não vale perder qualidade: na dúvida, o lote fica menor.
+
+Um lote passa por três filtros e pela releitura antes de entrar, e **quem sai não volta reescrito**: escreva com sobra, duas vezes e meia
 o que você quer. O roteiro completo, com o que dizer a cada leitor, está na skill
 [lote-de-palavras](../../../.claude/skills/lote-de-palavras/SKILL.md).
 
@@ -66,6 +69,8 @@ o que você quer. O roteiro completo, com o que dizer a cada leitor, está na sk
 2. **Prova às cegas.** Quem não viu a resposta recebe a dica, o tamanho e, fora da leve, metade das letras. Tem de chegar à
    resposta, e só a ela.
 3. **Critérios.** Outro leitor responde às cinco perguntas. Só passa quem tem "sim" em todas; dúvida reprova.
+4. **Releitura.** Quem cuida do lote relê as que sobraram ao lado das que o tema já tem e corta as que ficam abaixo delas,
+   com o motivo.
 
 ### As cinco perguntas
 1. **Fato:** tudo o que a dica afirma está certo?
@@ -75,4 +80,24 @@ o que você quer. O roteiro completo, com o que dizer a cada leitor, está na sk
    ideia de outra dica dita com outras palavras.
 5. **Respeito:** está livre de ofensa e de estereótipo de grupo, povo, idade, gênero ou corpo?
 
-O primeiro filtro dá sempre o mesmo resultado. Os outros dois dependem de leitura: reduzem o erro, mas não o eliminam.
+O primeiro filtro dá sempre o mesmo resultado. O resto depende de leitura: reduz o erro, mas não o elimina.
+
+### A régua da releitura
+Pergunte de cada uma: **se ela saísse na grade ao lado destas, alguém notaria a queda?** São do próprio banco:
+
+| Entrada | O que ela faz |
+| --- | --- |
+| `Selo\|Passaporte da carta\|1` | define de lado, numa imagem só |
+| `Coruja\|Dorme no canto alto do gol\|1` | leva a outro sentido, e a resposta continua fácil |
+| `Siri\|Crustáceo que atende no iPhone\|1` | junta dois mundos numa cena |
+| `E-mail\|O que aquela reunião poderia ter sido\|1` | lembra algo que a mesa já viveu |
+| `Demócrito\|Chegou ao átomo sem microscópio\|2` | conta um fato com surpresa |
+
+Estas passaram perto e ficaram de fora, com o motivo:
+
+| Entrada | Por que sai |
+| --- | --- |
+| `Quase\|Faltou só um pouquinho\|1` | é definição |
+| `Igual\|Cada um é, perante a lei\|1` | frase feita, sem ângulo novo |
+| `Ira\|Sêneca escreveu um tratado contra ela\|2` | informa, e mais nada |
+
