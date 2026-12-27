@@ -10,41 +10,69 @@ import { calm, clampView, maxZoom, view } from './view.ts';
 const FOV = 26;
 const TAN = Math.tan(THREE.MathUtils.degToRad(FOV / 2));
 
+/** Um enquadramento: metade da região e o centro dela, na mesa; o centro da área livre, na tela; e o ponteiro. */
+interface Shot {
+  hw: number;
+  hh: number;
+  cx: number;
+  cz: number;
+  top: number;
+  elev: number;
+  sx: number;
+  sy: number;
+  px: number;
+  py: number;
+}
+
+/** O enquadramento que a vista pede agora. */
+function goalOf(playing: boolean, headroom: number): Shot {
+  const { stage, pointer } = view;
+  return {
+    hw: view.hw / view.zoom,
+    hh: view.hh / view.zoom,
+    cx: view.ox + view.cx,
+    cz: view.oz + view.cz,
+    top: view.zoom < 1.05 ? headroom : 0,
+    elev: playing ? 1.16 : 1.02,
+    sx: stage.x + stage.w / 2,
+    sy: stage.y + stage.h / 2,
+    px: calm.matches ? 0 : pointer.x,
+    py: calm.matches ? 0 : pointer.y,
+  };
+}
+
+/** Aproxima o enquadramento do pedido; o ponteiro, mais devagar. */
+function follow(n: Shot, goal: Shot, dt: number) {
+  const k = calm.matches ? 1 : 1 - Math.exp(-dt * 6);
+  for (const key of Object.keys(goal) as (keyof Shot)[])
+    n[key] += (goal[key] - n[key]) * (key[0] === 'p' ? k * 0.4 : k);
+}
+
 /** Enquadra o tabuleiro na área livre da interface e cuida dos gestos. */
 export function Rig({ glaze }: { glaze: number }) {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
   const dom = useThree((s) => s.gl.domElement);
   const playing = useStore((s) => !!s.game);
-  const now = useRef<{ hw: number; hh: number; cx: number; cz: number; top: number; elev: number; sx: number; sy: number; px: number; py: number } | null>(null);
+  const now = useRef<Shot | null>(null);
 
   useFrame(({ size }, raw) => {
     const dt = Math.min(raw, 0.05);
     const { stage } = view;
     const roomy = stage.w > 560 && stage.h > 420;
-    const goal = {
-      hw: view.hw / view.zoom,
-      hh: view.hh / view.zoom,
-      cx: view.ox + view.cx,
-      cz: view.oz + view.cz,
-      // Com espaço sobrando, os bichos entram no quadro.
-      top: view.zoom < 1.05 && (roomy || !playing) ? 1.7 : 0,
-      elev: playing ? 1.16 : 1.02,
-      sx: stage.x + stage.w / 2,
-      sy: stage.y + stage.h / 2,
-      px: calm.matches ? 0 : view.pointer.x,
-      py: calm.matches ? 0 : view.pointer.y,
-    };
+    // Com espaço sobrando, os bichos entram no quadro.
+    const headroom = roomy || !playing ? 1.7 : 0;
+    const goal = goalOf(playing, headroom);
     if (!now.current) now.current = { ...goal };
     const n = now.current;
-    const k = calm.matches ? 1 : 1 - Math.exp(-dt * 6);
-    for (const key of Object.keys(goal) as (keyof typeof goal)[]) n[key] += (goal[key] - n[key]) * (key[0] === 'p' ? k * 0.4 : k);
+    follow(n, goal, dt);
 
     const aspect = size.width / size.height;
     const hx = Math.max(0.1, stage.w / size.width);
     const hy = Math.max(0.1, stage.h / size.height);
     // Mede com o tabuleiro inteiro e parado: se dependesse da câmera em movimento, o zoom
     // automático perseguiria a si mesmo e nunca assentaria.
-    const whole = frame(camera, { ...goal, hw: view.hw, hh: view.hh, top: roomy || !playing ? 1.7 : 0, px: 0, py: 0 }, aspect, hx, hy);
+    const still = { ...goal, hw: view.hw, hh: view.hh, top: headroom, px: 0, py: 0 };
+    const whole = frame(camera, still, aspect, hx, hy);
     const fit = size.height / 2 / (whole * TAN);
     if (playing && view.manual && Math.abs(fit / view.fitPx - 1) > 0.02) {
       // O teclado abriu ou fechou: o que se lia continua do mesmo tamanho.
@@ -75,7 +103,7 @@ const v = new THREE.Vector3();
 /** Posiciona a câmera para a região caber em (hx, hy) da tela; devolve a distância. */
 function frame(
   camera: THREE.PerspectiveCamera,
-  n: { hw: number; hh: number; cx: number; cz: number; top: number; elev: number; px: number; py: number },
+  n: Omit<Shot, 'sx' | 'sy'>,
   aspect: number,
   hx: number,
   hy: number,
@@ -154,7 +182,8 @@ function gestures(dom: HTMLElement, camera: THREE.Camera, color: () => number) {
     card.classList.toggle('on', id !== null);
     if (id === null) return;
     const w = game!.puzzle.words[id];
-    card.textContent = `${w.clue} (${w.answer ?? `${w.len} letras`})`;
+    const size = `${w.len} letras`;
+    card.textContent = `${w.clue} (${w.answer ?? size})`;
     card.style.left = `${Math.min(innerWidth - 150, Math.max(150, e.clientX))}px`;
     card.style.top = `${e.clientY}px`;
   };

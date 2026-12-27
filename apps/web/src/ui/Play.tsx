@@ -1,8 +1,20 @@
 import { gridOf, plain, themeLabel, wordCells, type Dir, type Verdict, type WordView } from '@ladrilho/shared';
 import { useEffect, useRef, useState } from 'react';
-import { arrow, askCheck, askHelp, askOpen, cycle, erase, openGrid, openWord, peek, reveal, turn, type as typeLetter } from '../game/play.ts';
+import { press } from '../game/keys.ts';
+import {
+  askCheck,
+  askHelp,
+  askOpen,
+  cycle,
+  erase,
+  openGrid,
+  openWord,
+  peek,
+  reveal,
+  turn,
+  type as typeLetter,
+} from '../game/play.ts';
 import { activeGrid, activeWord, hasGuess, player, set, useStore } from '../game/store.ts';
-import { toggleMute } from '../game/voice.ts';
 import { toggleZoom } from '../scene/view.ts';
 import { useBack } from './back.ts';
 import { Chat } from './Chat.tsx';
@@ -17,7 +29,8 @@ export const clock = (ms: number) => {
   const s = Math.max(0, Math.floor(ms / 1000));
   const h = Math.floor(s / 3600);
   const mm = String(Math.floor(s / 60) % 60).padStart(h ? 2 : 1, '0');
-  return `${h ? `${h}:` : ''}${mm}:${String(s % 60).padStart(2, '0')}`;
+  const hours = h ? `${h}:` : '';
+  return `${hours}${mm}:${String(s % 60).padStart(2, '0')}`;
 };
 
 function Timer() {
@@ -49,6 +62,13 @@ function Progress() {
   );
 }
 
+/** Só a página dividida tem mais de uma grade. */
+function gridName(page: number, grids: number, k: number) {
+  const name = `Página ${page + 1}`;
+  if (grids < 2) return name;
+  return k ? `${name}, grade de baixo` : `${name}, grade de cima`;
+}
+
 /** As páginas da rodada em miniatura: onde estou, quanto falta, quem está em cada grade e as que ainda vão abrir. */
 function PageNav() {
   const { pages, grids, words } = useStore((s) => s.game!.puzzle);
@@ -72,12 +92,14 @@ function PageNav() {
               const all = words.filter((w) => w.on === on);
               const done = all.filter((w) => w.answer).length;
               const here = players.filter((p) => p.id !== me && p.online && p.cursor && gridOf(p.cursor.cell, grids) === on);
-              const name = `Página ${page + 1}${mine.length > 1 ? (k ? ', grade de baixo' : ', grade de cima') : ''}`;
+              const company = here.length ? `. Com ${here.map((p) => p.name).join(', ')}` : '';
+              const label = `${gridName(page, mine.length, k)}: ${done} de ${all.length} palavras`;
               return (
                 <button
                   key={on} className={g.h > g.w ? 'tall' : ''} aria-current={now === on || undefined} onClick={() => openGrid(on)}
-                  aria-label={`${name}: ${done} de ${all.length} palavras${here.length ? `. Com ${here.map((p) => p.name).join(', ')}` : ''}`}
-                  title={`${name}: ${done} de ${all.length} palavras`} style={{ '--done': done / all.length } as React.CSSProperties}
+                  aria-label={label + company}
+                  title={label}
+                  style={{ '--done': done / all.length } as React.CSSProperties}
                 >
                   <span>{here.slice(0, 4).map((p) => <img key={p.id} src={portrait(p.avatar)} alt="" style={glazeVar(p.color)} />)}</span>
                 </button>
@@ -88,6 +110,13 @@ function PageNav() {
       })}
     </nav>
   );
+}
+
+/** A resposta confirmada, o palpite a lápis ou, na falta dos dois, o tamanho da palavra. */
+function Written({ w, guess, wrong }: { w: WordView; guess: string; wrong: boolean }) {
+  if (w.answer) return <b>{w.answer}</b>;
+  if (/[A-Z]/.test(guess)) return <span className={`guess${wrong ? ' wrong' : ''}`}>{guess}</span>;
+  return <small>{w.len} letras</small>;
 }
 
 function Clue({ w, active }: { w: WordView; active: boolean }) {
@@ -103,7 +132,10 @@ function Clue({ w, active }: { w: WordView; active: boolean }) {
   return (
     <li>
       <button ref={ref} className={`clue${active ? ' active' : ''}${w.answer ? ' solved' : ''}`} style={solvedVar(w)} aria-current={active || undefined} onClick={() => openWord(w)}>
-        <span>{w.clue}{w.answer ? <b>{w.answer}</b> : /[A-Z]/.test(guess) ? <span className={`guess${wrong ? ' wrong' : ''}`}>{guess}</span> : <small>{w.len} letras</small>}</span>
+        <span>
+          {w.clue}
+          <Written w={w} guess={guess} wrong={wrong} />
+        </span>
         {others && <span className="here">{others.split(',').map((id) => <Dot key={id} id={id} />)}</span>}
       </button>
     </li>
@@ -278,33 +310,11 @@ function Keyboard() {
   );
 }
 
-/** Atalhos globais. Botões focados continuam respondendo a Espaço, Enter e Tab. */
 function useKeys(openChat: () => void) {
   const chat = useRef(openChat);
   chat.current = openChat;
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      const at = document.activeElement as HTMLElement | null;
-      if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
-      if (at?.matches('input, textarea, select') || document.querySelector('dialog[open]')) return;
-      const free = !at || at === document.body || at.tagName === 'CANVAS';
-      const run = (f: () => void) => (e.preventDefault(), f());
-      if (e.key === 'ArrowLeft') return run(() => arrow(-1, 0));
-      if (e.key === 'ArrowRight') return run(() => arrow(1, 0));
-      if (e.key === 'ArrowUp') return run(() => arrow(0, -1));
-      if (e.key === 'ArrowDown') return run(() => arrow(0, 1));
-      if (e.key === 'Backspace' || e.key === 'Delete') return run(erase);
-      if (e.key === '1') return run(toggleMute);
-      // Segurar a tecla não conta como segundo toque.
-      if (e.key === '2') return run(() => e.repeat || reveal());
-      if (e.key === '3') return run(askHelp);
-      if (e.key === '4') return run(askCheck);
-      if (free && e.key === ' ') return run(turn);
-      if (free && e.key === 'Tab') return run(() => cycle(e.shiftKey ? -1 : 1));
-      if (free && e.key === 'Enter') return run(() => chat.current());
-      const letter = e.key.length === 1 ? plain(e.key) : '';
-      if (letter) run(() => typeLetter(letter));
-    };
+    const onKey = (e: KeyboardEvent) => press(e, () => chat.current());
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, []);
@@ -331,6 +341,12 @@ function ChatToast({ open }: { open: () => void }) {
 }
 
 const SHEETS = { chat: 'Conversa', clues: 'Dicas', people: 'À mesa' };
+type Sheet = keyof typeof SHEETS;
+
+function SheetBody({ sheet, onPick }: { sheet: Sheet; onPick: () => void }) {
+  if (sheet === 'chat') return <Chat />;
+  return sheet === 'people' ? <PlayerList scores /> : <Clues onPick={onPick} />;
+}
 
 /** No celular cabem você, com os seus pontos, e uns poucos dos outros; o toque abre a lista inteira. */
 const FACES = 2;
@@ -354,7 +370,7 @@ function Faces({ open }: { open: () => void }) {
 export function Play({ wide }: { wide: boolean }) {
   const theme = useStore((s) => themeLabel(s.game!.puzzle.themes));
   const unread = useStore((s) => s.unread);
-  const [sheet, setSheet] = useState<'chat' | 'clues' | 'people' | null>(null);
+  const [sheet, setSheet] = useState<Sheet | null>(null);
   const [tab, setTab] = useState<'chat' | 'clues'>('chat');
   const revealing = useStore((s) => !!s.reveal);
   const keys = useStore((s) => s.keys);
@@ -437,7 +453,7 @@ export function Play({ wide }: { wide: boolean }) {
               {sheet !== 'clues' && <Invite compact />}
               <button className="icon-btn" onClick={() => setSheet(null)} aria-label="Fechar"><Close /></button>
             </header>
-            {sheet === 'chat' ? <Chat /> : sheet === 'people' ? <PlayerList scores /> : <Clues onPick={() => (setSheet(null), set({ keys: true }))} />}
+            <SheetBody sheet={sheet} onPick={() => (setSheet(null), set({ keys: true }))} />
           </section>
         </div>
       )}

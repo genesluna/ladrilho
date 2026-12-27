@@ -57,9 +57,15 @@ export class Secrets {
 
   /** `name`: tocou o nome do jogo em ordem. `all`: não falta nenhuma letra. */
   tap(cell: number): 'name' | 'all' | null {
-    this.spelled = cell === NAME[this.spelled] ? this.spelled + 1 : cell === NAME[0] ? 1 : 0;
+    this.spelled = this.spell(cell);
     if (this.left.delete(cell) && !this.left.size) return 'all';
     return this.spelled === NAME.length ? 'name' : null;
+  }
+
+  /** Quantas letras do nome estão em ordem depois deste toque. Errar no L já recomeça por ele. */
+  private spell(cell: number): number {
+    if (cell === NAME[this.spelled]) return this.spelled + 1;
+    return cell === NAME[0] ? 1 : 0;
   }
 
   /** As últimas que faltam, para chamarem a atenção; antes disso, nenhuma. */

@@ -29,6 +29,9 @@ export const INK = new THREE.Color('#17368f');
 export const GOLD = new THREE.Color('#8a6a24');
 export const glaze = (i: number) => new THREE.Color(GLAZES[i]?.hex ?? '#17368f');
 
+/** Onde entram as declarações: o primeiro trecho de todo shader do three. */
+const COMMON = '#include <common>';
+
 const GLYPH = /* glsl */ `
   uniform sampler2D uGlyphs;
   float glyph(float id, vec2 uv) {
@@ -63,14 +66,14 @@ export function tileMaterial(glyphs: THREE.Texture) {
     s.uniforms.uInk = { value: INK };
     s.uniforms.uGrad = { value: 1.55 };
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>
+      .replace(COMMON, `${COMMON}
         attribute vec4 aFace; attribute vec4 aGlaze; attribute vec4 aGlow; attribute vec4 aPen;
         varying vec4 vFace, vGlaze, vGlow, vPen; varying vec2 vLocal; varying float vTop; varying float vSeed;`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>
         vFace = aFace; vGlaze = aGlaze; vGlow = aGlow; vPen = aPen; vLocal = position.xz; vTop = normal.y;
         vSeed = fract(sin(float(gl_InstanceID) * 12.9898) * 43758.5453);`);
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>
+      .replace(COMMON, `${COMMON}
         uniform vec3 uInk; uniform float uGrad;
         varying vec4 vFace, vGlaze, vGlow, vPen; varying vec2 vLocal; varying float vTop; varying float vSeed; ${GLYPH} ${VEINS}
         float grain(vec2 p) { return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }`)
@@ -130,14 +133,14 @@ export function wellMaterial(rest: THREE.Color, lit: THREE.Color, glyphs: THREE.
     s.uniforms.uGrad = { value: 1.3 };
     s.uniforms.uPaper = deck.paper;
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>
+      .replace(COMMON, `${COMMON}
         attribute vec4 aFace; attribute vec4 aGlow; attribute vec4 aLetter; attribute vec4 aGlaze; attribute vec4 aPen;
         varying vec4 vFace, vGlow, vLetter, vGlaze, vPen; varying vec2 vLocal; varying float vSeed;`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>
         vFace = aFace; vGlow = aGlow; vLetter = aLetter; vGlaze = aGlaze; vPen = aPen; vLocal = position.xz;
         vSeed = fract(sin(float(gl_InstanceID) * 12.9898) * 43758.5453);`);
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>
+      .replace(COMMON, `${COMMON}
         uniform vec3 uRest, uLit, uInk; uniform float uGrad, uPaper;
         varying vec4 vFace, vGlow, vLetter, vGlaze, vPen; varying vec2 vLocal; varying float vSeed; ${GLYPH}
         float grain(vec2 p) { return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }`)
@@ -181,10 +184,10 @@ export function boardMaterial() {
     s.uniforms.uCover = deck.cover;
     s.uniforms.uTime = deck.time;
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>\nattribute vec2 aGrid; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
+      .replace(COMMON, `${COMMON}\nattribute vec2 aGrid; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>\nvGrid = aGrid; vAt = position.xz + aGrid * .5; vUp = normal.y; vHigh = position.y;`);
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>\nuniform float uPaper, uTime; uniform int uCover; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
+      .replace(COMMON, `${COMMON}\nuniform float uPaper, uTime; uniform int uCover; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
       .replace('#include <color_fragment>', `#include <color_fragment>
         float gilt = 0., wet = 0.;
         vec3 lamp = vec3(0.);
@@ -314,13 +317,13 @@ export function clueMaterial(tex: THREE.Texture, cols: number, rows: number) {
     s.uniforms.uPaper = deck.paper;
     s.uniforms.uInk = { value: INK };
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>
+      .replace(COMMON, `${COMMON}
         attribute vec4 aClue; attribute vec4 aAcross; attribute vec4 aDown; attribute vec2 aDone;
         varying vec4 vClue, vAcross, vDown; varying vec2 vDone; varying vec2 vLocal; varying float vTop;`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>
         vClue = aClue; vAcross = aAcross; vDown = aDown; vDone = aDone; vLocal = position.xz; vTop = normal.y;`);
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>
+      .replace(COMMON, `${COMMON}
         uniform sampler2D uText; uniform vec2 uSize; uniform vec3 uInk; uniform float uPaper;
         varying vec4 vClue, vAcross, vDown; varying vec2 vDone; varying vec2 vLocal; varying float vTop;`)
       .replace('#include <color_fragment>', `

@@ -116,6 +116,18 @@ describe('sala', () => {
     expect(room.view().game!.cells.find((c) => c.i === w.cells[0])!.ch).toBe(w.grid[0]);
   });
 
+  it('no empate, o palpite é de quem tem a primeira letra mais adiante na palavra, não de quem escreveu por último', async () => {
+    await room.start();
+    const w = room.solution().find((x) => x.grid.length % 2 === 0)!;
+    const half = w.grid.length / 2;
+    type('bia', w.cells.slice(half), w.grid.slice(half));
+    type('ana', w.cells.slice(0, half), w.grid);
+    check();
+    expect(got('ana', 'verdict')[0].items).toMatchObject([{ word: w.id, ok: true, by: 'bia', color: 1 }]);
+    expect(room.players.get('bia')).toMatchObject({ words: 1, score: w.grid.length * 10, assists: 0 });
+    expect(room.players.get('ana')).toMatchObject({ words: 0, score: half * 5, assists: half });
+  });
+
   it('derruba o palpite errado, diz de quem era e deixa corrigir', async () => {
     await room.start();
     const w = longest();

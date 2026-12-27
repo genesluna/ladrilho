@@ -111,11 +111,14 @@ export function openGrid(on: number) {
   if (words?.length) openWord(words.find((w) => !w.answer) ?? words[0]);
 }
 
+const listed = (a: WordView, b: WordView) =>
+  a.on - b.on || a.dir.localeCompare(b.dir) || a.id - b.id;
+
 /** Próxima palavra em aberto, na ordem das listas: grade a grade, horizontais e depois verticais. */
 export function cycle(step: 1 | -1) {
   const { game } = get();
   if (!game) return;
-  const list = [...game.puzzle.words].sort((a, b) => a.on - b.on || (a.dir === b.dir ? a.id - b.id : a.dir < b.dir ? -1 : 1));
+  const list = [...game.puzzle.words].sort(listed);
   const now = activeWord(get());
   const at = now ? list.findIndex((w) => w.id === now.id) : -1;
   for (let k = 1; k <= list.length; k++) {

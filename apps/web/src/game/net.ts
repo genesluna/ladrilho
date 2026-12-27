@@ -48,6 +48,11 @@ export function leave() {
   set({ conn: 'idle', me: '', code: '', players: [], chat: [], game: null, sel: null, phase: 'lobby', unread: 0, error: null, vote: null, reveal: null });
 }
 
+/** Tenta de novo, cada vez com mais calma. */
+function reopen(code?: string, token?: string) {
+  timer = window.setTimeout(() => open(code, token), Math.min(8000, 500 * 2 ** retry++));
+}
+
 function open(code?: string, token?: string) {
   clearTimeout(timer);
   const old = socket;
@@ -83,11 +88,11 @@ function open(code?: string, token?: string) {
     if (e.code === 4001) return set({ conn: 'idle', code: '', me: '', game: null, reveal: null, error: 'Esta mesa foi aberta em outra janela.' });
     if (!get().code || !seat) {
       // Servidor reiniciando ou rede oscilando: insiste um pouco antes de reclamar.
-      if (retry < 4) return void (timer = window.setTimeout(() => open(code, token), 500 * 2 ** retry++));
+      if (retry < 4) return reopen(code, token);
       return set({ conn: 'idle', error: 'O servidor não respondeu. Confira sua conexão e tente de novo.' });
     }
     set({ conn: 'lost' });
-    timer = window.setTimeout(() => open(seat.code, seat.token), Math.min(8000, 500 * 2 ** retry++));
+    reopen(seat.code, seat.token);
   };
 }
 

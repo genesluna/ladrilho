@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { dice } from './dice.ts';
 
 const NOISE = /* glsl */ `
   float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
@@ -551,10 +552,18 @@ function write(c: CanvasRenderingContext2D, text: string, x: number, y: number, 
   const fit = Math.max(1, Math.floor(h / (size * 0.96)));
   if (lines.length > fit) {
     lines = lines.slice(0, fit);
-    lines[fit - 1] = `${lines[fit - 1].replace(/[\s,;.:]*\S{0,2}$/, '')}…`;
+    lines[fit - 1] = `${shorten(lines[fit - 1])}…`;
   }
   const top = y + h / 2 - ((lines.length - 1) * size * 0.96) / 2;
   lines.forEach((l, k) => c.fillText(l, x + w / 2, top + k * size * 0.96));
+}
+
+/** Abre lugar para as reticências: tira até duas letras do fim e a pontuação que ficar solta antes delas. */
+function shorten(line: string): string {
+  let end = line.length;
+  while (end > Math.max(0, line.length - 2) && /\S/.test(line[end - 1])) end--;
+  while (end > 0 && /[\s,;.:]/.test(line[end - 1])) end--;
+  return line.slice(0, end);
 }
 
 function wrap(c: CanvasRenderingContext2D, text: string, w: number): string[] {
@@ -579,8 +588,7 @@ export function leafMask(): THREE.Texture {
   c.fillStyle = '#fff';
   c.fillRect(0, 0, s, s);
   c.fillStyle = '#000';
-  let seed = 7;
-  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const rnd = dice(7);
   for (let b = 0; b < 9; b++) {
     let x = rnd() * s;
     let y = rnd() * s;
@@ -611,6 +619,42 @@ export function leafMask(): THREE.Texture {
   return tex;
 }
 
+type Point = [x: number, y: number];
+
+/** Um par de folíolos, um de cada lado da nervura. */
+function leaflets(c: CanvasRenderingContext2D, [x, y]: Point, a: number, u: number, rnd: () => number) {
+  const len = 27 * Math.sin(Math.PI * Math.min(1, 0.18 + u * 0.8)) + 4;
+  c.lineWidth = 4;
+  for (const side of [-1, 1]) {
+    const b = a + side * (0.95 - u * 0.4) + (rnd() - 0.5) * 0.12;
+    c.beginPath();
+    c.moveTo(x, y);
+    c.lineTo(x + Math.cos(b) * len, y + Math.sin(b) * len);
+    c.stroke();
+  }
+}
+
+/** Uma folha de coqueiro: a nervura se curva e afina até a ponta. */
+function frond(c: CanvasRenderingContext2D, from: Point, angle: number, rnd: () => number) {
+  let a = angle;
+  let [x, y] = from;
+  const bend = (rnd() < 0.5 ? -1 : 1) * (0.012 + rnd() * 0.02);
+  const count = 22 + Math.floor(rnd() * 7);
+  for (let k = 0; k < count; k++) {
+    const u = k / count;
+    const next: Point = [x + Math.cos(a) * 4.4, y + Math.sin(a) * 4.4];
+    c.lineWidth = 3 - 2 * u;
+    c.beginPath();
+    c.moveTo(x, y);
+    c.lineTo(next[0], next[1]);
+    c.stroke();
+    [x, y] = next;
+    a += bend;
+    // Folíolos separados: juntos, a sombra viraria uma mancha.
+    if (k >= 3 && k % 2 === 0) leaflets(c, next, a, u, rnd);
+  }
+}
+
 /** Copas de coqueiro vistas de cima, uma à esquerda e outra embaixo, à direita: a sombra pega só a beira da grade. */
 export function palmMask(): THREE.Texture {
   const s = 512;
@@ -621,38 +665,13 @@ export function palmMask(): THREE.Texture {
   c.fillRect(0, 0, s, s);
   c.strokeStyle = '#000';
   c.lineCap = 'round';
-  let seed = 11;
-  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-  for (const [x0, y0] of [[0.743, 0.764], [0.485, 0.17]]) {
-    for (let f = 0; f < 11; f++) {
-      let a = (f / 11) * 6.2832 + rnd() * 0.3;
-      const bend = (rnd() < 0.5 ? -1 : 1) * (0.012 + rnd() * 0.02);
-      const steps = 22 + Math.floor(rnd() * 7);
-      let [x, y] = [x0 * s, y0 * s];
-      for (let k = 0; k < steps; k++) {
-        const u = k / steps;
-        const next = [x + Math.cos(a) * 4.4, y + Math.sin(a) * 4.4];
-        c.lineWidth = 3 - 2 * u;
-        c.beginPath();
-        c.moveTo(x, y);
-        c.lineTo(next[0], next[1]);
-        c.stroke();
-        [x, y] = next;
-        a += bend;
-        // Folíolos separados: juntos, a sombra viraria uma mancha.
-        if (k < 3 || k % 2) continue;
-        const len = 27 * Math.sin(Math.PI * Math.min(1, 0.18 + u * 0.8)) + 4;
-        c.lineWidth = 4;
-        for (const side of [-1, 1]) {
-          const b = a + side * (0.95 - u * 0.4) + (rnd() - 0.5) * 0.12;
-          c.beginPath();
-          c.moveTo(x, y);
-          c.lineTo(x + Math.cos(b) * len, y + Math.sin(b) * len);
-          c.stroke();
-        }
-      }
-    }
-  }
+  const rnd = dice(11);
+  const crowns: Point[] = [
+    [0.743 * s, 0.764 * s],
+    [0.485 * s, 0.17 * s],
+  ];
+  for (const crown of crowns)
+    for (let f = 0; f < 11; f++) frond(c, crown, (f / 11) * 6.2832 + rnd() * 0.3, rnd);
   const tex = new THREE.CanvasTexture(canvas);
   tex.colorSpace = THREE.NoColorSpace;
   return tex;

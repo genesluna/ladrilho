@@ -181,7 +181,8 @@ export function activeWord(s: Pick<State, 'game' | 'sel'>): WordView | null {
 export function activeGrid(s: Pick<State, 'game' | 'sel' | 'reveal'>): number {
   if (!s.game) return 0;
   const now = s.reveal?.items[s.reveal.at];
-  return now ? s.game.puzzle.words[now.word].on : s.sel ? gridOf(s.sel.cell, s.game.puzzle.grids) : 0;
+  if (now) return s.game.puzzle.words[now.word].on;
+  return s.sel ? gridOf(s.sel.cell, s.game.puzzle.grids) : 0;
 }
 
 /** Cenário em cena. Fora de uma mesa vale a madeira, a cara do jogo. */
@@ -191,6 +192,14 @@ export const player = (id: string | null) => get().players.find((p) => p.id === 
 
 const localVote = (v: Vote | null) => v && { ids: v.ids, need: v.need, full: v.full, word: v.word, until: Date.now() + v.ms };
 
+/** Quem só reconectou continua com o cursor onde estava. */
+function keptCursor(before: State, game: Game): Selection | null {
+  const { sel } = before;
+  if (!before.game || !sel || !game.cells[sel.cell]) return null;
+  const clues = (g: Game) => JSON.stringify(g.puzzle.words.map((w) => w.clue));
+  return clues(before.game) === clues(game) ? sel : null;
+}
+
 function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   stopReveal();
   const before = get();
@@ -198,15 +207,18 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   if (game && room.phase === 'finished') game.took = room.game!.elapsed;
   // Uma página pode ter virado enquanto a conexão caiu: basta que as de antes sejam as mesmas.
   const round = before.me === you && !!before.game && before.game.puzzle.words.every((w, k) => w.clue === game?.puzzle.words[k]?.clue);
-  // Quem só reconectou continua com o cursor onde estava.
-  const same = before.me === you && before.game && game && JSON.stringify(before.game.puzzle.words.map((w) => w.clue)) === JSON.stringify(game.puzzle.words.map((w) => w.clue)) && before.sel && game.cells[before.sel.cell];
+  const cursor = before.me === you && game ? keptCursor(before, game) : null;
   set({
     conn: 'open', error: null, me: you, code: room.code, host: room.host, phase: room.phase,
     themes: room.themes, pages: room.pages, level: room.level, scenery: room.scenery, draw: room.draw, allowHints: room.allowHints, allowOpen: room.allowOpen, players: room.players, chat: room.chat, dealing: false, asking: null, sure: null,
     // Os números das palavras são da partida: os de outra mesa apontariam para o lugar errado.
     ...(!round && { ratings: {}, trouble: {} }),
-    unread: 0, ice, game: game && same ? { ...game, id: before.game!.id } : game,
-    sel: same ? before.sel : game ? firstOpen(game) : null, reveal: null, vote: room.game ? localVote(room.game.vote) : null,
+    unread: 0,
+    ice,
+    game: game && cursor ? { ...game, id: before.game!.id } : game,
+    sel: cursor ?? (game && firstOpen(game)),
+    reveal: null,
+    vote: room.game ? localVote(room.game.vote) : null,
   });
 }
 
@@ -330,93 +342,148 @@ function hold(msg: ServerMsg): ServerMsg | null {
   return { t: 'player', player: { ...msg.player, score, words, assists, misses } };
 }
 
+type Msg<T extends ServerMsg['t']> = Extract<ServerMsg, { t: T }>;
+
+function takePlayer({ player: next }: Msg<'player'>) {
+  const { players } = get();
+  const known = players.some((p) => p.id === next.id);
+  if (!known) emit({ t: 'arrive' });
+  set({ players: known ? players.map((p) => (p.id === next.id ? next : p)) : [...players, next] });
+}
+
+function takeGame(msg: Msg<'game'>) {
+  const game = loadGame(msg.game);
+  set({
+    ratings: {},
+    trouble: {},
+    asking: null,
+    sure: null,
+    game,
+    phase: 'playing',
+    dealing: false,
+    sel: firstOpen(game),
+    vote: null,
+    error: null,
+  });
+}
+
+/** A mesma partida: as grades prontas ficam onde estão e a nova entra ao lado. */
+function takePage(msg: Msg<'page'>) {
+  const { game: old, players } = get();
+  // O tempo recebido é de antes da revelação: vale o relógio que já estava correndo.
+  const next = loadGame(msg.game);
+  const game = { ...next, id: old?.id ?? next.id, since: old?.since ?? next.since };
+  // Quem ainda não escolheu casa na página nova já não está na antiga.
+  const { grids } = game.puzzle;
+  const here = (p: Player) =>
+    !!p.cursor && grids[gridOf(p.cursor.cell, grids)]?.page === grids.at(-1)!.page;
+  set({
+    game,
+    sel: firstOpen(game),
+    vote: null,
+    players: players.map((p) => (here(p) ? p : { ...p, cursor: null })),
+  });
+}
+
+function takeCell({ cell: at, ch, by }: Msg<'cell'>) {
+  const { me, game } = get();
+  const mine = by === me;
+  const left = pending.get(at) ?? 0;
+  if (mine && left > 0) pending.set(at, left - 1);
+  if (left > (mine ? 1 : 0)) return;
+  const cell = game?.cells[at];
+  if (!cell) return;
+  if (cell.ch === ch) return clearWrong(at);
+  patchCell(at, { ch, pen: ch ? (player(by)?.color ?? null) : null });
+  clearWrong(at);
+  emit({ t: ch ? 'place' : 'erase', cell: at, mine: false });
+}
+
+function takeHint({ cell, ch, hints }: Msg<'hint'>) {
+  const { game } = get();
+  if (!game) return;
+  pending.delete(cell);
+  patchCell(cell, { ch, locked: true, pen: null, hint: true });
+  trouble('hints', game.cells[cell]?.words ?? []);
+  clearWrong(cell);
+  set({ game: { ...get().game!, hints } });
+  emit({ t: 'hint', cell });
+}
+
+function takeHelp(msg: Msg<'help'>) {
+  const who = player(msg.by);
+  // Pode ser de uma página que esta tela ainda não abriu.
+  const word = get().game?.puzzle.words[msg.word];
+  if (word) trouble('helps', [word.id]);
+  if (word && who) emit({ t: 'help', cells: cellsOf(word), color: who.color });
+}
+
+function takeChat({ msg }: Msg<'chat'>) {
+  const { me, chat, chatVisible, unread } = get();
+  const talk = msg.kind !== 'event' && msg.from !== me;
+  if (talk && msg.kind === 'chat') emit({ t: 'message' });
+  set({ chat: [...chat.slice(-119), msg], unread: talk && !chatVisible ? unread + 1 : unread });
+}
+
 export function apply(msg: ServerMsg) {
+  const now = get().reveal ? hold(msg) : msg;
+  if (now) take(now);
+}
+
+function take(msg: ServerMsg) {
   const s = get();
-  const now = s.reveal ? hold(msg) : msg;
-  if (!now) return;
-  msg = now;
   switch (msg.t) {
     case 'welcome':
       return enter(msg.room, msg.you, msg.ice);
     case 'error':
       return set({ error: msg.text, dealing: false });
-    case 'player': {
-      const known = s.players.some((p) => p.id === msg.player.id);
-      const next = msg.player;
-      if (!known) emit({ t: 'arrive' });
-      return set({ players: known ? s.players.map((p) => (p.id === next.id ? next : p)) : [...s.players, next] });
-    }
+    case 'player':
+      return takePlayer(msg);
     case 'left':
       emit({ t: 'depart' });
       return set({ players: s.players.filter((p) => p.id !== msg.id) });
     case 'host':
       return set({ host: msg.id });
     case 'options':
-      return set({ error: null, themes: msg.themes, pages: msg.pages, level: msg.level, scenery: msg.scenery, draw: msg.draw, allowHints: msg.allowHints, allowOpen: msg.allowOpen });
+      return set({
+        error: null,
+        themes: msg.themes,
+        pages: msg.pages,
+        level: msg.level,
+        scenery: msg.scenery,
+        draw: msg.draw,
+        allowHints: msg.allowHints,
+        allowOpen: msg.allowOpen,
+      });
     case 'dealing':
       return set({ dealing: msg.on });
-    case 'game': {
-      const game = loadGame(msg.game);
-      return set({ ratings: {}, trouble: {}, asking: null, sure: null, game, phase: 'playing', dealing: false, sel: firstOpen(game), vote: null, error: null });
-    }
-    case 'page': {
-      // A mesma partida: as grades prontas ficam onde estão e a nova entra ao lado.
-      // O tempo recebido é de antes da revelação: vale o relógio que já estava correndo.
-      const next = loadGame(msg.game);
-      const game = { ...next, id: s.game?.id ?? next.id, since: s.game?.since ?? next.since };
-      // Quem ainda não escolheu casa na página nova já não está na antiga.
-      const { grids } = game.puzzle;
-      const here = (p: Player) => !!p.cursor && grids[gridOf(p.cursor.cell, grids)]?.page === grids.at(-1)!.page;
-      return set({ game, sel: firstOpen(game), vote: null, players: s.players.map((p) => (here(p) ? p : { ...p, cursor: null })) });
-    }
+    case 'game':
+      return takeGame(msg);
+    case 'page':
+      return takePage(msg);
     case 'lobby':
       return set({ phase: 'lobby', game: null, sel: null, vote: null, asking: null });
-    case 'cursor':
-      return set({ players: s.players.map((p) => (p.id === msg.id ? { ...p, cursor: { cell: msg.cell, dir: msg.dir } } : p)) });
-    case 'cell': {
-      const mine = msg.by === s.me;
-      const left = pending.get(msg.cell) ?? 0;
-      if (mine && left > 0) pending.set(msg.cell, left - 1);
-      if (left > (mine ? 1 : 0)) return;
-      const cell = s.game?.cells[msg.cell];
-      if (!cell) return;
-      if (cell.ch === msg.ch) return clearWrong(msg.cell);
-      patchCell(msg.cell, { ch: msg.ch, pen: msg.ch ? (player(msg.by)?.color ?? null) : null });
-      clearWrong(msg.cell);
-      return emit({ t: msg.ch ? 'place' : 'erase', cell: msg.cell, mine: false });
+    case 'cursor': {
+      const cursor = { cell: msg.cell, dir: msg.dir };
+      return set({ players: s.players.map((p) => (p.id === msg.id ? { ...p, cursor } : p)) });
     }
-    case 'hint': {
-      if (!s.game) return;
-      pending.delete(msg.cell);
-      patchCell(msg.cell, { ch: msg.ch, locked: true, pen: null, hint: true });
-      trouble('hints', s.game.cells[msg.cell]?.words ?? []);
-      clearWrong(msg.cell);
-      set({ game: { ...get().game!, hints: msg.hints } });
-      return emit({ t: 'hint', cell: msg.cell });
-    }
-    case 'vote': {
+    case 'cell':
+      return takeCell(msg);
+    case 'hint':
+      return takeHint(msg);
+    case 'vote':
       if (msg.vote && !s.vote) emit({ t: 'vote' });
       return set({ vote: localVote(msg.vote) });
-    }
     case 'verdict':
       trouble('misses', msg.items.filter((i) => !i.ok).map((i) => i.word));
       return runReveal(msg.items);
     case 'finished':
       if (s.game) set({ phase: 'finished', game: { ...s.game, took: msg.elapsed } });
       return emit({ t: 'finish' });
-    case 'help': {
-      const who = player(msg.by);
-      // Pode ser de uma página que esta tela ainda não abriu.
-      const word = s.game?.puzzle.words[msg.word];
-      if (word) trouble('helps', [word.id]);
-      if (word && who) emit({ t: 'help', cells: cellsOf(word), color: who.color });
-      return;
-    }
-    case 'chat': {
-      const talk = msg.msg.kind !== 'event' && msg.msg.from !== s.me;
-      if (talk && msg.msg.kind === 'chat') emit({ t: 'message' });
-      return set({ chat: [...s.chat.slice(-119), msg.msg], unread: talk && !s.chatVisible ? s.unread + 1 : s.unread });
-    }
+    case 'help':
+      return takeHelp(msg);
+    case 'chat':
+      return takeChat(msg);
   }
 }
 

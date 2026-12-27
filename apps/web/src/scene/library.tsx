@@ -2,6 +2,7 @@ import { useFrame } from '@react-three/fiber';
 import { useLayoutEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import { dice } from './dice.ts';
 import { Glasses, hoop, lathe, Part, PLAIN, useTicking } from './props.tsx';
 import { calm } from './view.ts';
 
@@ -89,8 +90,7 @@ export function Dust() {
     const n = 46;
     const g = new THREE.BufferGeometry();
     const p = new Float32Array(n * 3);
-    let seed = 91;
-    const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+    const rnd = dice(91);
     for (let i = 0; i < n; i++) p.set([(rnd() - 0.5) * 6, rnd(), (rnd() - 0.5) * 8], i * 3);
     return g.setAttribute('position', new THREE.BufferAttribute(p, 3));
   }, []);

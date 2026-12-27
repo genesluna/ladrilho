@@ -7,6 +7,11 @@ import { dismissNotice, joinVoice, leaveVoice, toggleMute, useVoice } from '../g
 import { useBack } from './back.ts';
 import { Close, Exit, HangUp, Headset, Keys, Mic, MicOff, Muted, Tune, Volume } from './icons.tsx';
 
+function micTitle(on: boolean, listenOnly: boolean) {
+  if (listenOnly) return 'Sem microfone: só ouvindo';
+  return on ? 'Desligar microfone (1)' : 'Ligar microfone (1)';
+}
+
 export function VoiceControl({ compact }: { compact?: boolean }) {
   const { state, joining, listenOnly } = useVoice();
   if (state === 'off')
@@ -18,7 +23,14 @@ export function VoiceControl({ compact }: { compact?: boolean }) {
   const on = state === 'on';
   return (
     <span className="joined">
-      <button className={`icon-btn ${on ? 'live' : 'off'}`} onClick={toggleMute} disabled={listenOnly} aria-pressed={!on} aria-label={on ? 'Desligar microfone' : 'Ligar microfone'} title={listenOnly ? 'Sem microfone: só ouvindo' : on ? 'Desligar microfone (1)' : 'Ligar microfone (1)'}>
+      <button
+        className={`icon-btn ${on ? 'live' : 'off'}`}
+        onClick={toggleMute}
+        disabled={listenOnly}
+        aria-pressed={!on}
+        aria-label={on ? 'Desligar microfone' : 'Ligar microfone'}
+        title={micTitle(on, listenOnly)}
+      >
         {on ? <Mic /> : <MicOff />}
       </button>
       {!compact && (
@@ -45,14 +57,20 @@ export function VoiceNotice() {
 export function AudioControl({ label }: { label?: string }) {
   const { muted, volume } = useSyncExternalStore(sound.watch, () => sound.prefs);
   const [open, setOpen] = useState(false);
+  const Speaker = muted || volume === 0 ? Muted : Volume;
   return (
     <>
       <button type="button" className={label ? 'btn quiet' : 'icon-btn'} onClick={() => setOpen(true)} aria-label={label ? undefined : 'Áudio: microfone, fone e volumes'} title="Microfone, fone e volumes">
-        {label ? <Tune /> : muted || volume === 0 ? <Muted /> : <Volume />} {label}
+        {label ? <Tune /> : <Speaker />} {label}
       </button>
       {open && <AudioDialog close={() => setOpen(false)} />}
     </>
   );
+}
+
+function echoLabel(test: ReturnType<typeof useAudio.getState>['test']) {
+  if (test === 'recording') return 'Gravando, fale algo…';
+  return test === 'playing' ? 'Tocando de volta…' : 'Gravar 3 segundos e ouvir';
 }
 
 const percent = (v: number) => `${Math.round(v * 100)}%`;
@@ -104,7 +122,7 @@ function AudioDialog({ close }: { close: () => void }) {
           <>
             <div className="meter" role="img" aria-label="Volume captado pelo microfone"><i ref={bar} /></div>
             <button type="button" className="btn quiet" disabled={a.test !== 'on'} onClick={() => void hearMyself()}>
-              {a.test === 'recording' ? 'Gravando, fale algo…' : a.test === 'playing' ? 'Tocando de volta…' : 'Gravar 3 segundos e ouvir'}
+              {echoLabel(a.test)}
             </button>
           </>
         )}

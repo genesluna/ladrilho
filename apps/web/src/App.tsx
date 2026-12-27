@@ -12,6 +12,19 @@ import { Stage } from './ui/Stage.tsx';
 const Scene = lazy(() => import('./scene/Scene.tsx'));
 const wideQuery = matchMedia('(min-width: 1080px) and (min-height: 560px)');
 
+interface SideProps {
+  seated: boolean;
+  finished: boolean;
+  look: Look;
+  setLook: (look: Look) => void;
+}
+
+/** Fora da partida, o painel ao lado do tabuleiro. */
+function Side({ seated, finished, look, setLook }: SideProps) {
+  if (!seated) return <Home look={look} setLook={setLook} />;
+  return finished ? <Finish /> : <Lobby />;
+}
+
 export function App() {
   const [look, setLook] = useState<Look>({ color: profile.color, avatar: profile.avatar });
   const [wide, setWide] = useState(wideQuery.matches);
@@ -43,7 +56,12 @@ export function App() {
         ) : (
           <main className="split">
             <Stage />
-            {!seated ? <Home look={look} setLook={setLook} /> : phase === 'finished' && hasGame ? <Finish /> : <Lobby />}
+            <Side
+              seated={seated}
+              finished={phase === 'finished' && hasGame}
+              look={look}
+              setLook={setLook}
+            />
           </main>
         )}
         {seated && <LeaveDialog />}

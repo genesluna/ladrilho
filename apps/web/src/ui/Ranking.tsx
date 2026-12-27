@@ -21,6 +21,42 @@ export function RankingButton({ label }: { label?: string }) {
   );
 }
 
+/** `rows` é nulo enquanto a primeira resposta não chega. */
+function HallOfFame({ rows, topic }: { rows: RankRow[] | null; topic: string }) {
+  if (rows?.length === 0)
+    return (
+      <p className="empty">
+        {topic
+          ? 'Ninguém pontuou neste tema ainda.'
+          : 'Terminem a primeira partida e o placar começa aqui.'}
+      </p>
+    );
+  return (
+    <ol className="halloffame" key={topic} aria-busy={!rows}>
+      {rows?.map((r, i) => (
+        <li key={r.name} style={{ ...glazeVar(r.color), '--i': i } as React.CSSProperties}>
+          <span className="place">{i + 1}</span>
+          <Avatar p={{ id: '', avatar: r.avatar, color: r.color, online: true }} small />
+          <div>
+            <b>{r.name}</b>
+            <small>
+              {[
+                count(r.matches, 'partida', 'partidas'),
+                !topic && r.wins > 0 && count(r.wins, 'vitória', 'vitórias'),
+                count(r.words, 'palavra', 'palavras'),
+                r.misses > 0 && count(r.misses, 'furo', 'furos'),
+              ]
+                .filter(Boolean)
+                .join(', ')}
+            </small>
+          </div>
+          <output className="score">{r.points.toLocaleString('pt-BR')}</output>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 /** Tudo o que já se jogou aqui, no geral ou contando só as palavras de um tema. */
 function Ranking({ close }: { close: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
@@ -32,7 +68,8 @@ function Ranking({ close }: { close: () => void }) {
   useEffect(() => {
     const stop = new AbortController();
     setFailed(false);
-    fetch(`/api/ranking${topic && `?tema=${topic}`}`, { signal: stop.signal })
+    const query = topic && `?tema=${topic}`;
+    fetch(`/api/ranking${query}`, { signal: stop.signal })
       .then((r) => (r.ok ? (r.json() as Promise<RankRow[]>) : Promise.reject(new Error(String(r.status)))))
       .then(setRows)
       .catch(() => !stop.signal.aborted && setFailed(true));
@@ -61,29 +98,8 @@ function Ranking({ close }: { close: () => void }) {
           <p>Não deu para carregar o ranking.</p>
           <button type="button" className="btn quiet" onClick={() => retry((n) => n + 1)}>Tentar de novo</button>
         </div>
-      ) : rows?.length === 0 ? (
-        <p className="empty">{topic ? 'Ninguém pontuou neste tema ainda.' : 'Terminem a primeira partida e o placar começa aqui.'}</p>
       ) : (
-        <ol className="halloffame" key={topic} aria-busy={!rows}>
-          {rows?.map((r, i) => (
-            <li key={r.name} style={{ ...glazeVar(r.color), '--i': i } as React.CSSProperties}>
-              <span className="place">{i + 1}</span>
-              <Avatar p={{ id: '', avatar: r.avatar, color: r.color, online: true }} small />
-              <div>
-                <b>{r.name}</b>
-                <small>
-                  {[
-                    count(r.matches, 'partida', 'partidas'),
-                    !topic && r.wins > 0 && count(r.wins, 'vitória', 'vitórias'),
-                    count(r.words, 'palavra', 'palavras'),
-                    r.misses > 0 && count(r.misses, 'furo', 'furos'),
-                  ].filter(Boolean).join(', ')}
-                </small>
-              </div>
-              <output className="score">{r.points.toLocaleString('pt-BR')}</output>
-            </li>
-          ))}
-        </ol>
+        <HallOfFame rows={rows} topic={topic} />
       )}
     </dialog>
   );

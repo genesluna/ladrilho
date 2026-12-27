@@ -78,10 +78,16 @@ function PagesField({ pages, change }: { pages: PageKind[]; change: (p: PageKind
   );
 }
 
-/** Quantos temas quiserem. Mistura vale por todos: marcá-la limpa os outros, e escolher um tema a desmarca. */
+/** Mistura vale por todos: marcá-la limpa os outros, e escolher um tema a desmarca. */
+function toggled(themes: ThemeId[], id: ThemeId): ThemeId[] {
+  if (id === 'mistura') return [];
+  if (themes.includes(id)) return themes.filter((t) => t !== id);
+  return [...themes.filter((t) => t !== 'mistura'), id];
+}
+
+/** Quantos temas quiserem. */
 function ThemesField({ themes, change }: { themes: ThemeId[]; change: (t: ThemeId[]) => void }) {
-  const toggle = (id: ThemeId) =>
-    change(tidyThemes(id === 'mistura' ? [] : themes.includes(id) ? themes.filter((t) => t !== id) : [...themes.filter((t) => t !== 'mistura'), id]));
+  const toggle = (id: ThemeId) => change(tidyThemes(toggled(themes, id)));
   const option = (t: (typeof THEMES)[number], full?: boolean) => (
     <label key={t.id} className={full ? 'full' : ''} title={t.blurb}>
       <input type="checkbox" checked={themes.includes(t.id)} onChange={() => toggle(t.id)} />
