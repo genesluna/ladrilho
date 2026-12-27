@@ -133,7 +133,7 @@ Tinta|Cartucho dela custa quase uma impressora|1
 Relevo|Imprime sem tinta, para ler com o dedo|2
 Refile|Corte final das aparas na gráfica|3
 Grampo|Une as folhas do fanzine|1
-Prelo|No dele está o livro prestes a sair|2
+Prelo|Prensa; no (?), o livro está quase pronto|3
 Prensa|Gutenberg adaptou a de uvas|1
 Logo|Marca que o cliente quer sempre maior|1
 Marca|A (?) de ferro em gado deu origem à do produto|2

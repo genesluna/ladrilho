@@ -350,7 +350,7 @@ Lata|Material do homem sem coração em Oz|1
 Oz|Mágico que era só um homem atrás da cortina|1
 Dorothy|Não estava mais no Kansas|1
 Kansas|Estado sem cores de Dorothy|1
-Totó|Cachorro de Dorothy, ou cineasta mirim|1
+Totó|Menino da cabine em Cinema Paradiso|1
 Tara|Fazenda de Scarlett O'Hara|2
 Cortina|Virou vestido de Scarlett O'Hara|2
 Vento|Levou tudo com Clark Gable|1
