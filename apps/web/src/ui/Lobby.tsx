@@ -196,6 +196,12 @@ function SceneryField({ scenery, change }: { scenery: SceneryPick; change: (s: S
   );
 }
 
+function startLabel(dealing: boolean, missing: number, again: boolean): string {
+  if (dealing) return 'Montando a grade…';
+  if (missing) return missing === 1 ? 'Falta 1 tema' : `Faltam ${missing} temas`;
+  return again ? 'Jogar de novo' : 'Começar';
+}
+
 export function Setup() {
   const themes = useStore((s) => s.themes);
   const pages = useStore((s) => s.pages);
@@ -230,7 +236,7 @@ export function Setup() {
       <PagesField pages={pages} change={(next) => pick({ pages: next })} />
       {error && <p className="err" role="alert">{error}</p>}
       <button className="btn primary big" disabled={dealing || missing > 0} onClick={() => send({ t: 'start' })}>
-        {dealing ? 'Montando a grade…' : missing === 1 ? 'Falta 1 tema' : missing ? `Faltam ${missing} temas` : again ? 'Jogar de novo' : 'Começar'}
+        {startLabel(dealing, missing, again)}
       </button>
     </div>
   );

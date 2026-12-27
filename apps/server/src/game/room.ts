@@ -253,9 +253,8 @@ export class Room {
         if (typeof msg.allowHints === 'boolean') this.allowHints = msg.allowHints;
         return this.tellOptions();
       case 'start':
-        if (id !== this.host || this.phase === 'playing') return;
-        if (themesMissing(this.themes)) return this.send(id, { t: 'error', code: 'deal', text: `Escolha ao menos ${THEMES_MIN} temas, ou a Mistura.` });
-        return void this.start();
+        if (id === this.host && this.phase !== 'playing') this.askStart();
+        return;
       case 'lobby':
         if (id !== this.host || this.phase === 'lobby' || this.dealing) return;
         this.closeVote();
@@ -306,6 +305,12 @@ export class Room {
   }
 
   // ---------- partida ----------
+
+  /** A tela já não deixa começar com poucos temas; aqui é para quem fala direto com o servidor. */
+  private askStart() {
+    if (themesMissing(this.themes)) this.send(this.host, { t: 'error', code: 'deal', text: `Escolha ao menos ${THEMES_MIN} temas, ou a Mistura.` });
+    else void this.start();
+  }
 
   async start() {
     if (this.dealing) return;
