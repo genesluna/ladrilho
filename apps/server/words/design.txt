@@ -1168,14 +1168,10 @@ Sal|Luminária cor-de-rosa do Himalaia|1
 Sal|Na lupa, vira um monte de cubinhos|2
 Gelo|Cubo que a foto do drinque faz de acrílico|3
 Gelo|Branco encardido do apartamento alugado|2
-CPF|"Na nota?", pergunta o caixa (sigla)|1
-CPF|Campo que recusa seus pontos e traço (sigla)|2
 Ás|Coração sozinho na mão do jogador|1
 Ás|No de espadas, o naipe sai gigante|2
 Erro|Acidente feliz, para o pintor Bob Ross|3
 Erro|Frase vermelha embaixo do campo|1
-It|(?) girl: todo mundo copia a roupa dela|2
-It|Palhaço do bueiro, no título original|2
 Rio|Falha branca que desce pelo texto justificado|3
 Rio|Cidade do logo olímpico de mãos dadas|2
 Bolo|Andares sem elevador e cobertura branca|1
@@ -1190,16 +1186,18 @@ Uva|Fantasia de balões roxos|1
 Uva|Cacho de plástico na mesa da avó|1
 VW|"Pense pequeno", dizia o anúncio (sigla)|3
 VW|Uma letra sobre a outra no círculo (sigla)|2
-Festa|Arco de balões e mesa em que não se toca|2
-Festa|Chapeuzinho de cone e língua de sogra|1
+Eu|Modelo do autorretrato, para o pintor|2
+Eu|Usuário que o designer imagina sem querer|2
 Crocs|Feio, confortável e cheio de broches|2
 Crocs|Sapato furado de fábrica|1
+NY|Broadway entorta a grade das ruas dela (sigla)|2
+NY|Escada de ferro na fachada, nos filmes (sigla)|2
+Ler|Encher a estante é mais fácil que isso|2
+Ler|A bula exige lupa para isso|1
 Porco|Molinha atrás e focinho de tomada|1
 Porco|Cofrinho com fenda nas costas|1
 Som|Três risquinhos saindo do alto-falante|1
 Som|A montadora afina o da porta do carro|3
-Cão|O palhaço torce um balão, e sai um|1
-Cão|Escuta o gramofone no selo da RCA|2
 Zero|Bolinha que o Excel come à esquerda|2
 Zero|Açúcar do refrigerante de rótulo preto|1
 XD|App da Adobe com nome de risada (sigla)|3
@@ -1228,14 +1226,16 @@ Mar|No mapa, azul-escuro é onde ele afunda|2
 Mar|Vista dele dobra o preço do aluguel|1
 Hora|No anúncio de relógio, é sempre dez e dez|1
 Hora|O cassino esconde de quem joga|2
+Oi|Escrito no capacho da porta|1
+Oi|Abre o balão do robô de atendimento|1
+Trono|Papai Noel atende em um, no shopping|1
+Trono|Encosto mais alto que a cabeça do dono|2
 Lua|Divide bandeiras com uma estrela|2
 Lua|Ícone do modo noturno|1
 Neve|Rolo macio do mordomo Alfredo|2
 Neve|Algodão no pinheiro de Natal finge ser|1
 Boi|Tapete da fazenda que já teve chifre|2
 Boi|Mapa de cortes na parede do açougue|1
-Banca|Esquina forrada de capas|2
-Banca|Três professores contra um TCC|1
 Prato|Já foi quadrado no restaurante moderninho|2
 Prato|De parede, nunca viu comida|1
 Paz|Pé de galinha no colar do hippie|2
