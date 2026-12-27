@@ -92,6 +92,126 @@ function flawOf(p: Piece) {
   return p.wrong ? 1 : 0;
 }
 
+/** Como a peça aparece num quadro. */
+interface Pose {
+  x: number;
+  y: number;
+  rx: number;
+  rz: number;
+  s: number;
+  /** No papel: quanto da letra já foi escrito e quanto ela salta. */
+  drawn: number;
+  pop: number;
+}
+
+/** Avança um relógio de animação; no fim, ele para. */
+const tick = (t: number, len: number, dt: number) => (t >= len ? OFF : t + dt);
+
+const animated = (p: Piece) =>
+  p.drop !== OFF || p.leave !== OFF || p.hop !== OFF || p.shake !== OFF || p.nudge !== OFF;
+
+function restPose(o: Pose, p: Piece) {
+  o.x = p.x;
+  o.y = REST;
+  o.rx = o.rz = o.pop = 0;
+  o.s = o.drawn = p.shown ? 1 : 0;
+}
+
+/** A queda sobre a casa. Devolve se a peça já bateu na mesa. */
+function dropPose(o: Pose, p: Piece, dt: number): boolean {
+  const u = Math.min(1, p.drop / DROP);
+  o.drawn = Math.max(0, p.drop / DROP);
+  if (p.drop < 0) o.s = 0;
+  else {
+    const tilt = 1 - Math.min(1, u * 1.6);
+    o.y += fall(u) * p.dropFrom;
+    o.rz = tilt * 0.22 * (p.i % 2 ? 1 : -1);
+    o.rx = tilt * 0.16;
+  }
+  p.drop = tick(p.drop, DROP, dt);
+  return u >= 0.45;
+}
+
+/** A peça apagada sobe e some. */
+function leavePose(o: Pose, p: Piece, dt: number) {
+  const u = Math.min(1, p.leave / LEAVE);
+  o.y += u * 0.7;
+  o.s = 1 - u * u;
+  o.drawn = 1 - u;
+  p.leave = tick(p.leave, LEAVE, dt);
+  if (p.leave === OFF) p.shown = false;
+}
+
+/** O salto com cambalhota. Devolve se a peça já pousou. */
+function hopPose(o: Pose, p: Piece, dt: number): boolean {
+  if (p.hop >= 0 && !calm.matches) {
+    const u = Math.min(1, p.hop / HOP);
+    o.y += Math.sin(Math.PI * u) * 1.05;
+    o.pop = Math.sin(Math.PI * u) * 0.3;
+    o.rx = -(u * u * (3 - 2 * u)) * Math.PI * 2;
+  }
+  p.hop = tick(p.hop, HOP, dt);
+  return p.hop === OFF;
+}
+
+function shakePose(o: Pose, p: Piece, dt: number) {
+  const u = p.shake / SHAKE;
+  if (!calm.matches) {
+    o.x += Math.sin(u * 26) * 0.06 * (1 - u);
+    o.y += Math.sin(u * Math.PI) * 0.22;
+    o.rz += Math.sin(u * Math.PI * 3) * 0.16 * (1 - u);
+    o.pop = Math.sin(u * Math.PI * 4) * 0.16 * (1 - u);
+  }
+  p.shake = tick(p.shake, SHAKE, dt);
+}
+
+function nudgePose(o: Pose, p: Piece, dt: number) {
+  o.y += Math.sin((p.nudge / 0.2) * Math.PI) * 0.09;
+  p.nudge = tick(p.nudge, 0.2, dt);
+}
+
+/** Troca a cor de quem pulou e faz o esmalte correr. Ele só corre quando a peça já está no ar. */
+function fire(p: Piece, dt: number) {
+  if (p.next !== undefined) {
+    p.color = p.next;
+    p.flood = 0;
+    p.next = undefined;
+  }
+  p.flood = p.color === null ? 0 : Math.min(1, p.flood + dt / 0.45);
+}
+
+/** Acende ou apaga aos poucos. Devolve se o brilho mudou. */
+function warm(p: Piece, ease: number): boolean {
+  const before = p.glow;
+  p.glow += (p.glowT - p.glow) * ease;
+  if (Math.abs(p.glow - p.glowT) < 0.002) p.glow = p.glowT;
+  return before !== p.glow;
+}
+
+/** O brilho que vai e volta na palavra em que alguém pediu ajuda. */
+function pulseOf(p: Piece, dt: number): number {
+  if (p.pulse === OFF) return 0;
+  p.pulse = tick(p.pulse, 2.4, dt);
+  if (p.pulse <= 0 || p.pulse === OFF) return 0;
+  return Math.sin((p.pulse / 2.4) * Math.PI * 3) ** 2 * 0.85;
+}
+
+/** Cor de um jogador num atributo, com a força em `a`; sem cor, preto. */
+function setGlaze(attr: THREE.InstancedBufferAttribute, k: number, color: number | null, a: number) {
+  if (color === null) {
+    attr.setXYZW(k, 0, 0, 0, a);
+    return;
+  }
+  const { r, g, b } = glaze(color);
+  attr.setXYZW(k, r, g, b, a);
+}
+
+/** Por onde saem as palavras da dica, como o shader lê: 0 só pela direita, 1 só por baixo, 2 pelos dois. */
+function exitsOf(c: ClueSpec) {
+  if (c.right && c.down) return 2;
+  return c.down ? 1 : 0;
+}
+
 export class BoardModel {
   readonly group = new THREE.Group();
   readonly cells = new Map<number, Piece>();
@@ -107,6 +227,10 @@ export class BoardModel {
   private readonly wellGlow: THREE.InstancedBufferAttribute;
   private highlight: Highlight = { id: null, word: new Set(), cursor: null, color: new THREE.Color() };
   private readonly m = new THREE.Object3D();
+  /** Um objeto só para todas as peças: criar um por peça, a cada quadro, daria trabalho ao coletor de lixo. */
+  private readonly pose: Pose = { x: 0, y: 0, rx: 0, rz: 0, s: 0, drawn: 0, pop: 0 };
+  /** Quantas peças pousaram neste quadro, por nota. */
+  private readonly landed = new Map<number, number>();
   /** Alguma peça se mexeu neste quadro: a sombra precisa ser refeita. */
   moving = true;
 
@@ -144,17 +268,23 @@ export class BoardModel {
     this.board.castShadow = this.board.receiveShadow = true;
 
     const attr = () => new THREE.InstancedBufferAttribute(new Float32Array(n * 4), 4).setUsage(THREE.DynamicDrawUsage) as THREE.InstancedBufferAttribute;
+    this.face = attr();
+    this.glazeAttr = attr();
+    this.penAttr = attr();
+    this.glowAttr = attr();
+    this.wellFace = attr();
+    this.wellGlow = attr();
     const tg = tileGeometry.clone();
-    tg.setAttribute('aFace', (this.face = attr()));
-    tg.setAttribute('aGlaze', (this.glazeAttr = attr()));
-    tg.setAttribute('aPen', (this.penAttr = attr()));
-    tg.setAttribute('aGlow', (this.glowAttr = attr()));
+    tg.setAttribute('aFace', this.face);
+    tg.setAttribute('aGlaze', this.glazeAttr);
+    tg.setAttribute('aPen', this.penAttr);
+    tg.setAttribute('aGlow', this.glowAttr);
     this.tiles = new THREE.InstancedMesh(tg, mats.tile, n);
     this.tiles.castShadow = this.tiles.receiveShadow = true;
     this.tiles.frustumCulled = false;
     const wg = wellGeometry.clone();
-    wg.setAttribute('aFace', (this.wellFace = attr()));
-    wg.setAttribute('aGlow', (this.wellGlow = attr()));
+    wg.setAttribute('aFace', this.wellFace);
+    wg.setAttribute('aGlow', this.wellGlow);
     wg.setAttribute('aLetter', this.face);
     wg.setAttribute('aGlaze', this.glazeAttr);
     wg.setAttribute('aPen', this.penAttr);
@@ -210,7 +340,7 @@ export class BoardModel {
     mesh.frustumCulled = false;
     list.forEach((c, k) => {
       this.clueAt.set(c.cell, c);
-      info.setXYZW(k, k, c.right && c.down ? 2 : c.down ? 1 : 0, ((c.cell * 7919) % 17) / 17, 0);
+      info.setXYZW(k, k, exitsOf(c), ((c.cell * 7919) % 17) / 17, 0);
       const [x, z] = this.spot(c.cell);
       this.m.position.set(x, BOARD_H + CLUE_H / 2 - 0.045, z);
       this.m.rotation.set(0, 0, 0);
@@ -230,7 +360,8 @@ export class BoardModel {
     const spec = c >= 0 && c < w ? this.clueAt.get(this.spec.at + r * w + c) : undefined;
     if (!spec) return null;
     const lower = z + (h - 1) / 2 - r > 0;
-    return (spec.right && spec.down ? (lower ? spec.down : spec.right) : (spec.right ?? spec.down))!.id;
+    if (spec.right && spec.down) return (lower ? spec.down : spec.right).id;
+    return (spec.right ?? spec.down)!.id;
   }
 
   setSolved(ids: ReadonlySet<number>) {
@@ -288,7 +419,10 @@ export class BoardModel {
 
   setHighlight(h: Highlight) {
     this.highlight = h;
-    for (const p of this.pieces) p.glowT = p.i === h.cursor ? 1 : h.word.has(p.i) ? 0.62 : 0;
+    for (const p of this.pieces) {
+      const lit = h.word.has(p.i) ? 0.62 : 0;
+      p.glowT = p.i === h.cursor ? 1 : lit;
+    }
   }
 
   play(fx: Fx) {
@@ -361,125 +495,69 @@ export class BoardModel {
   update(dt: number) {
     for (const a of this.acts) if ((a.wait -= dt) <= 0) a.run();
     this.acts = this.acts.filter((a) => a.wait > 0);
-    let moving = false;
-    const landed = new Map<number, number>();
-    const land = (p: Piece) => {
-      if (p.ring >= 0) landed.set(p.ring, (landed.get(p.ring) ?? 0) + 1);
-      p.ring = -1;
-    };
+    this.landed.clear();
     // Na revista a folha é rasa e as dicas descem até ela.
     this.board.scale.y = deck.h / BOARD_H;
     this.board.castShadow = this.tiles.visible = !deck.paper.value;
     if (this.clues) this.clues.mesh.position.y = deck.paper.value ? deck.h - BOARD_H - 0.042 : 0;
-    const { m } = this;
     const ease = 1 - Math.exp(-dt * 16);
+    let moving = false;
     for (const p of this.pieces) {
-      let y = REST;
-      let x = p.x;
-      let rx = 0;
-      let rz = 0;
-      let s = p.shown ? 1 : 0;
-      /** No papel: quanto da letra já foi escrito e quanto ela salta. */
-      let drawn = s;
-      let pop = 0;
-      const tick = (t: number, len: number) => (t >= len ? OFF : t + dt);
-
-      if (p.drop !== OFF) {
-        moving = true;
-        drawn = Math.max(0, p.drop / DROP);
-        if (p.drop < 0) s = 0;
-        else {
-          const u = Math.min(1, p.drop / DROP);
-          const tilt = 1 - Math.min(1, u * 1.6);
-          y += fall(u) * p.dropFrom;
-          rz = tilt * 0.22 * (p.i % 2 ? 1 : -1);
-          rx = tilt * 0.16;
-          if (u >= 0.45) land(p);
-        }
-        p.drop = tick(p.drop, DROP);
-      }
-      if (p.leave !== OFF) {
-        moving = true;
-        const u = Math.min(1, p.leave / LEAVE);
-        y += u * 0.7;
-        s = 1 - u * u;
-        drawn = 1 - u;
-        p.leave = tick(p.leave, LEAVE);
-        if (p.leave === OFF) p.shown = false;
-      }
-      const waiting = p.hop < 0;
-      if (p.hop !== OFF) {
-        moving = true;
-        if (!waiting && !calm.matches) {
-          const u = Math.min(1, p.hop / HOP);
-          y += Math.sin(Math.PI * u) * 1.05;
-          pop = Math.sin(Math.PI * u) * 0.3;
-          rx = -(u * u * (3 - 2 * u)) * Math.PI * 2;
-        }
-        p.hop = tick(p.hop, HOP);
-        if (p.hop === OFF) land(p);
-      }
-      if (!waiting && p.next !== undefined) {
-        p.color = p.next;
-        p.flood = 0;
-        p.next = undefined;
-      }
-      // O esmalte só corre quando a peça já está no ar.
-      if (p.color === null) p.flood = 0;
-      else if (!waiting) p.flood = Math.min(1, p.flood + dt / 0.45);
-      if (p.shake !== OFF) {
-        moving = true;
-        const u = p.shake / SHAKE;
-        if (!calm.matches) {
-          x += Math.sin(u * 26) * 0.06 * (1 - u);
-          y += Math.sin(u * Math.PI) * 0.22;
-          rz += Math.sin(u * Math.PI * 3) * 0.16 * (1 - u);
-          pop = Math.sin(u * Math.PI * 4) * 0.16 * (1 - u);
-        }
-        p.shake = tick(p.shake, SHAKE);
-      }
-      if (p.nudge !== OFF) {
-        moving = true;
-        y += Math.sin((p.nudge / 0.2) * Math.PI) * 0.09;
-        p.nudge = tick(p.nudge, 0.2);
-      }
-
-      const before = p.glow;
-      p.glow += (p.glowT - p.glow) * ease;
-      if (Math.abs(p.glow - p.glowT) < 0.002) p.glow = p.glowT;
-      if (before !== p.glow) moving = true;
-      y += p.glow * 0.075;
-
-      let pulse = 0;
-      if (p.pulse !== OFF) {
-        p.pulse = tick(p.pulse, 2.4);
-        if (p.pulse > 0 && p.pulse !== OFF) pulse = Math.sin((p.pulse / 2.4) * Math.PI * 3) ** 2 * 0.85;
-      }
-
-      m.position.set(x, y, p.z);
-      m.rotation.set(rx, p.yaw, rz);
-      m.scale.setScalar(Math.max(s, 1e-4));
-      m.updateMatrix();
-      this.tiles.setMatrixAt(p.k, m.matrix);
-
-      // A letra manuscrita vira letra pintada quando o esmalte passa por ela.
-      const hand = deck.paper.value || (p.pen !== null && p.flood < 0.5) ? HAND : 0;
-      this.face.setXYZW(p.k, glyphOf(p, hand, this.face.getX(p.k)), Math.min(1, drawn), flawOf(p), pop);
-      const pen = p.pen === null ? null : glaze(p.pen);
-      this.penAttr.setXYZW(p.k, pen?.r ?? 0, pen?.g ?? 0, pen?.b ?? 0, pen ? 1 : 0);
-      const g = p.color === null ? null : glaze(p.color);
-      this.glazeAttr.setXYZW(p.k, g?.r ?? 0, g?.g ?? 0, g?.b ?? 0, p.flood);
-      const hot = pulse > 0 ? p.pulseColor : this.highlight.color;
-      this.glowAttr.setXYZW(p.k, hot.r, hot.g, hot.b, Math.max(pulse, p.glow));
-      this.wellFace.setXYZW(p.k, 0, 0, Math.min(1, p.glow * 1.5), 0);
-      const isCursor = p.i === this.highlight.cursor;
-      this.wellGlow.setXYZW(p.k, hot.r, hot.g, hot.b, Math.max(pulse, isCursor ? p.glow * 0.42 : 0));
+      if (animated(p)) moving = true;
+      this.act(p, dt);
+      if (warm(p, ease)) moving = true;
+      this.pose.y += p.glow * 0.075;
+      this.place(p);
+      this.paint(p, pulseOf(p, dt));
     }
     this.moving = moving;
-    for (const [note, count] of landed) emit({ t: 'land', count, note });
+    for (const [note, count] of this.landed) emit({ t: 'land', count, note });
     this.warmClues(ease);
     this.tiles.instanceMatrix.needsUpdate = true;
     for (const a of [this.face, this.penAttr, this.glazeAttr, this.glowAttr, this.wellFace, this.wellGlow]) a.needsUpdate = true;
+  }
+
+  private land(p: Piece) {
+    if (p.ring >= 0) this.landed.set(p.ring, (this.landed.get(p.ring) ?? 0) + 1);
+    p.ring = -1;
+  }
+
+  /** Soma à pose de descanso as animações em curso. A ordem importa: a cor só troca depois da espera do salto. */
+  private act(p: Piece, dt: number) {
+    const o = this.pose;
+    restPose(o, p);
+    if (p.drop !== OFF && dropPose(o, p, dt)) this.land(p);
+    if (p.leave !== OFF) leavePose(o, p, dt);
+    const waiting = p.hop < 0;
+    if (p.hop !== OFF && hopPose(o, p, dt)) this.land(p);
+    if (!waiting) fire(p, dt);
+    else if (p.color === null) p.flood = 0;
+    if (p.shake !== OFF) shakePose(o, p, dt);
+    if (p.nudge !== OFF) nudgePose(o, p, dt);
+  }
+
+  private place(p: Piece) {
+    const { m, pose } = this;
+    m.position.set(pose.x, pose.y, p.z);
+    m.rotation.set(pose.rx, p.yaw, pose.rz);
+    m.scale.setScalar(Math.max(pose.s, 1e-4));
+    m.updateMatrix();
+    this.tiles.setMatrixAt(p.k, m.matrix);
+  }
+
+  private paint(p: Piece, pulse: number) {
+    const { drawn, pop } = this.pose;
+    // A letra manuscrita vira letra pintada quando o esmalte passa por ela.
+    const hand = deck.paper.value || (p.pen !== null && p.flood < 0.5) ? HAND : 0;
+    const glyph = glyphOf(p, hand, this.face.getX(p.k));
+    this.face.setXYZW(p.k, glyph, Math.min(1, drawn), flawOf(p), pop);
+    setGlaze(this.penAttr, p.k, p.pen, p.pen === null ? 0 : 1);
+    setGlaze(this.glazeAttr, p.k, p.color, p.flood);
+    const hot = pulse > 0 ? p.pulseColor : this.highlight.color;
+    this.glowAttr.setXYZW(p.k, hot.r, hot.g, hot.b, Math.max(pulse, p.glow));
+    this.wellFace.setXYZW(p.k, 0, 0, Math.min(1, p.glow * 1.5), 0);
+    const isCursor = p.i === this.highlight.cursor;
+    this.wellGlow.setXYZW(p.k, hot.r, hot.g, hot.b, Math.max(pulse, isCursor ? p.glow * 0.42 : 0));
   }
 
   height(i: number): number {

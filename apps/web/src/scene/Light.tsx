@@ -76,7 +76,7 @@ export function Light() {
 
   useLayoutEffect(() => {
     const leaves = look.leaves();
-    const size = !look.indoors ? 640 : lively ? 448 : 320;
+    const size = shadeSize(look.indoors, lively);
     target.setSize(size, size);
     mat.uniforms.leaves.value = leaves;
     mat.uniforms.indoors.value = look.indoors;
@@ -114,6 +114,12 @@ export function Light() {
 }
 
 /** Ambiente refletido pelo esmalte. */
+/** Lado da textura das sombras: quanto mais nítidas as folhas, mais pontos. */
+function shadeSize(indoors: boolean, lively: boolean): number {
+  if (!indoors) return 640;
+  return lively ? 448 : 320;
+}
+
 function room(gl: THREE.WebGLRenderer, { walls, lamps }: Pick<(typeof LOOKS)['madeira'], 'walls' | 'lamps'>): THREE.WebGLRenderTarget {
   const room = new THREE.Scene();
   const box = new THREE.BoxGeometry();

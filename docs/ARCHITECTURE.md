@@ -62,7 +62,8 @@ recebe um erro e pode tentar de novo.
 
 - **`game/store.ts`** guarda o estado, em Zustand, e `apply` é o único lugar que transforma mensagem do servidor em
   estado.
-- **`game/net.ts`** abre a conexão, reconecta e envia. **`game/play.ts`** traduz teclado e toque em ações.
+- **`game/net.ts`** abre a conexão, reconecta e envia. **`game/keys.ts`** e a tela traduzem tecla e toque nas
+  ações de **`game/play.ts`**.
 - **`game/fx.ts`** avisa a cena e o som do que é momentâneo (uma peça que pousa, um erro) e não faz parte do estado.
 - **`ui/`** e **`scene/`** leem o estado e chamam `game/`. O `game/` não importa nenhuma das duas.
 

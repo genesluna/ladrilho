@@ -209,7 +209,8 @@ export function Microscope() {
   const clock = useRef(0);
   useFrame((_, dt) => {
     if (calm.matches || !knob.current || !tube.current) return;
-    const t = (clock.current += Math.min(dt, 0.1)) * 0.5;
+    clock.current += Math.min(dt, 0.1);
+    const t = clock.current * 0.5;
     // Fica parado a maior parte do tempo.
     const now = Math.max(-1, Math.min(1, Math.sin(t) * 2.2));
     knob.current.rotation.z = now * 0.9;
@@ -278,7 +279,11 @@ export function Lens() {
   const clock = useRef(0);
   const gone = useRef(0.6);
   // As sombras ficam guardadas, e a dela ficaria para trás: leva uma mancha própria.
-  useLayoutEffect(() => walk.current?.traverse((o) => void (o.castShadow = false)), []);
+  useLayoutEffect(() => {
+    walk.current?.traverse((o) => {
+      o.castShadow = false;
+    });
+  }, []);
   useFrame((_, dt) => {
     if (calm.matches || !walk.current || !legs.current) return;
     const step = Math.min(dt, 0.1);

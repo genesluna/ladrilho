@@ -3,6 +3,7 @@ import { useLayoutEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import { SPAN, steps } from './dice.ts';
 import { lathe, Part, PLAIN } from './props.tsx';
 import { calm } from './view.ts';
 
@@ -18,7 +19,8 @@ function useClock(each: (t: number, dt: number) => void, start = 0) {
   useFrame((_, dt) => {
     if (calm.matches) return;
     const step = Math.min(dt, 0.1);
-    each((clock.current += step), step);
+    clock.current += step;
+    each(clock.current, step);
   });
 }
 
@@ -58,7 +60,11 @@ export function Gel({ color, phase }: { color: string; phase: number }) {
 
 /* Pipoca */
 
-const random = (seed: number) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+/** Como `dice`, mas podendo dar zero: trocar um pelo outro mudaria o monte de pipoca. */
+function random(seed: number) {
+  const next = steps(seed);
+  return () => (next() - 1) / (SPAN - 1);
+}
 /** Um milho estourado: quatro gomos claros e um miolo dourado. */
 function kernel(rnd: () => number) {
   const lobe = (r: number, x: number, y: number, z: number, color: THREE.Color) => {
@@ -122,6 +128,12 @@ const SLATE_FACE = new THREE.PlaneGeometry(3.6, 2.4).rotateX(-Math.PI / 2).trans
 const STICK = new RoundedBoxGeometry(3.7, 0.16, 0.42, 2, 0.04).translate(1.85, 0, -0.21);
 const STICK_FACE = new THREE.PlaneGeometry(3.66, 0.38).rotateX(-Math.PI / 2).translate(1.85, 0.083, -0.21);
 
+/** Quanto o braço está aberto: abre devagar, espera e bate. */
+function openness(u: number): number {
+  if (u < 1.2) return (u / 1.2) ** 2 * (3 - (2 * u) / 1.2);
+  return u < 6.2 ? 1 : Math.max(0, 1 - ((u - 6.2) / 0.13) ** 2);
+}
+
 /** Só as linhas dos campos: nada escrito, para nada parecer dica. */
 export function Clapper() {
   const slate = usePaint(() => paint(720, 480, (c) => {
@@ -165,11 +177,9 @@ export function Clapper() {
   const arm = useRef<THREE.Group>(null);
   useClock((t) => {
     if (!arm.current) return;
-    // Abre devagar, espera e bate.
-    const u = t % 8;
-    const open = u < 1.2 ? (u / 1.2) ** 2 * (3 - (2 * u) / 1.2) : u < 6.2 ? 1 : Math.max(0, 1 - ((u - 6.2) / 0.13) ** 2);
-    if (arm.current.rotation.y === 0.34 * open) return;
-    arm.current.rotation.y = 0.34 * open;
+    const angle = 0.34 * openness(t % 8);
+    if (Math.abs(arm.current.rotation.y - angle) < 1e-9) return;
+    arm.current.rotation.y = angle;
     // As sombras ficam guardadas: só se refazem enquanto o braço anda.
     gl.shadowMap.needsUpdate = true;
   }, 2);

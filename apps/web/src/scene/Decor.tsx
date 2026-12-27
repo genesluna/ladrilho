@@ -120,7 +120,9 @@ function Leaf({ make, of, x, z, w, h }: { make: () => THREE.Texture; of: Placed;
   const mesh = useRef<THREE.Mesh>(null);
   const [tex, geo] = useMemo(() => [make(), new THREE.BoxGeometry(w, SHEET_Y, h).translate(0, SHEET_Y / 2, 0)], [w, h]);
   useLayoutEffect(() => () => (tex.dispose(), geo.dispose()), [tex, geo]);
-  useFrame(() => void (mesh.current && (mesh.current.position.x = of.group.position.x + x - of.x)));
+  useFrame(() => {
+    if (mesh.current) mesh.current.position.x = of.group.position.x + x - of.x;
+  });
   return (
     <mesh ref={mesh} geometry={geo} position={[x, 0, z]} castShadow receiveShadow>
       {[0, 1, 2, 3, 4, 5].map((k) => <meshStandardMaterial key={k} attach={`material-${k}`} map={k === 2 ? tex : null} color={k === 2 ? '#ffffff' : '#b9ae92'} roughness={0.95} />)}
@@ -132,7 +134,9 @@ function Leaf({ make, of, x, z, w, h }: { make: () => THREE.Texture; of: Placed;
 function Bound({ of }: { of: Placed }) {
   const group = useRef<THREE.Group>(null);
   const left = -of.w / 2 - MARGIN;
-  useFrame(() => void (group.current && (group.current.position.x = of.group.position.x + left)));
+  useFrame(() => {
+    if (group.current) group.current.position.x = of.group.position.x + left;
+  });
   return <group ref={group} position={[of.x + left, 0, of.z]}><Spine length={of.h + MARGIN * 2} /></group>;
 }
 
@@ -173,7 +177,9 @@ export function Decor({ boards, playing }: { boards: Placed[]; playing: boolean 
 
   useLayoutEffect(() => {
     gl.shadowMap.needsUpdate = true;
-    return () => void (gl.shadowMap.needsUpdate = true);
+    return () => {
+      gl.shadowMap.needsUpdate = true;
+    };
   }, [gl, props]);
   useFrame((_, dt) => {
     const t = trip.current;

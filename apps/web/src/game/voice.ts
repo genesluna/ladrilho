@@ -172,23 +172,27 @@ async function offer(id: string, restart = false) {
   signal(id, { kind: 'offer', sdp: desc.sdp! });
 }
 
+async function answer(from: string, sdp: string) {
+  // Uma oferta nova de quem recomeçou substitui a conexão antiga.
+  const old = peers.get(from);
+  const fresh =
+    !old ||
+    old.pc.signalingState === 'closed' ||
+    !sdp.includes(fingerprint(old.pc.remoteDescription?.sdp));
+  if (old && fresh) hangup(from);
+  const peer = fresh ? connect(from) : old;
+  await peer.pc.setRemoteDescription({ type: 'offer', sdp });
+  if (fresh && mic) peer.pc.addTrack(mic.getAudioTracks()[0], mic);
+  await flush(peer);
+  const desc = await peer.pc.createAnswer();
+  await peer.pc.setLocalDescription(desc);
+  signal(from, { kind: 'answer', sdp: desc.sdp! });
+}
+
 async function receive(from: string, data: unknown) {
   const msg = data as Signal;
   if (useVoice.getState().state === 'off' || !player(from)) return;
-  if (msg.kind === 'offer') {
-    // Uma oferta nova de quem recomeçou substitui a conexão antiga.
-    const old = peers.get(from);
-    const fresh = !old || old.pc.signalingState === 'closed' || !msg.sdp.includes(fingerprint(old.pc.remoteDescription?.sdp));
-    if (old && fresh) hangup(from);
-    const peer = fresh ? connect(from) : old!;
-    await peer.pc.setRemoteDescription({ type: 'offer', sdp: msg.sdp });
-    if (fresh && mic) peer.pc.addTrack(mic.getAudioTracks()[0], mic);
-    await flush(peer);
-    const desc = await peer.pc.createAnswer();
-    await peer.pc.setLocalDescription(desc);
-    signal(from, { kind: 'answer', sdp: desc.sdp! });
-    return;
-  }
+  if (msg.kind === 'offer') return answer(from, msg.sdp);
   const peer = peers.get(from);
   if (!peer) return;
   if (msg.kind === 'answer') {

@@ -44,11 +44,16 @@ const OPENING_MS = 3_500;
 /** Cor da palavra que ninguém acertou: Ardósia, a mais neutra. */
 const OPENED = 7;
 
+/** O que o cliente pede numa mensagem desse tipo. */
+type Asked<T extends ClientMsg['t']> = Extract<ClientMsg, { t: T }>;
+
+type Word = WordView & { grid: string; full: string; topic: string };
+
 interface Puzzle {
   pages: PageKind[];
   grids: GridView[];
   themes: ThemeId[];
-  words: (WordView & { grid: string; full: string; topic: string })[];
+  words: Word[];
 }
 
 interface Cell {
@@ -59,6 +64,12 @@ interface Cell {
   locked: boolean;
   color: number | null;
   words: number[];
+}
+
+/** Uma palavra completa, com as casas dela. */
+interface Guess {
+  w: Word;
+  cells: Cell[];
 }
 
 interface Game {
@@ -191,8 +202,7 @@ export class Room {
       p.cursor = null;
     }
     this.others(id, { t: 'player', player: p });
-    if (!online) this.rehost();
-    else if (!this.players.get(this.host)?.online) this.rehost();
+    this.rehost();
     this.recount();
   }
 
@@ -255,60 +265,84 @@ export class Room {
     if (!p) return;
     switch (msg.t) {
       case 'look':
-        // No meio da partida a cor já está nas letras escritas.
-        if (this.phase === 'playing') return;
-        p.color = this.free('color', msg.color, GLAZES.length, p);
-        p.avatar = this.free('avatar', msg.avatar, ANIMALS.length, p);
-        return this.all({ t: 'player', player: p });
+        return this.look(p, msg);
       case 'options':
         return this.setOptions(id, msg);
       case 'start':
         if (id === this.host && this.phase !== 'playing') void this.start();
         return;
       case 'lobby':
-        if (id !== this.host || this.phase === 'lobby' || this.dealing) return;
-        this.closeVote();
-        this.phase = 'lobby';
-        this.game = null;
-        this.redraw();
-        return this.all({ t: 'lobby' });
-      case 'cursor': {
-        if (!this.game?.cells.has(msg.cell) || (msg.dir !== 'A' && msg.dir !== 'D')) return;
-        p.cursor = { cell: msg.cell, dir: msg.dir };
-        return this.others(id, { t: 'cursor', id, cell: msg.cell, dir: msg.dir });
-      }
+        return this.backToLobby(id);
+      case 'cursor':
+        return this.moveCursor(p, msg);
       case 'set':
         return this.setLetter(p, msg.cell, typeof msg.ch === 'string' ? plain(msg.ch).slice(0, 1) : '');
       case 'hint':
         return this.hint(p, msg.cell);
-      case 'help': {
-        const w = this.game?.puzzle.words[msg.word];
-        if (!w || this.game!.solved.has(w.id)) return;
-        this.all({ t: 'help', word: w.id, by: id });
-        return this.say({ kind: 'help', from: id, name: p.name, color: p.color, text: 'pediu ajuda com', word: w.id });
-      }
+      case 'help':
+        return this.askHelp(p, msg.word);
       case 'check':
         return this.askCheck(p);
       case 'open':
         return this.askOpen(p, msg.word);
       case 'rate':
         return this.rate(p, msg.word, msg.rating);
-      case 'chat': {
-        const text = clean(msg.text, CHAT_MAX);
-        if (text) this.say({ kind: 'chat', from: id, name: p.name, color: p.color, text });
-        return;
-      }
+      case 'chat':
+        return this.talk(p, msg.text);
       case 'voice':
-        if (msg.state !== 'off' && msg.state !== 'on' && msg.state !== 'muted') return;
-        p.voice = msg.state;
-        return this.all({ t: 'player', player: p });
+        return this.setVoice(p, msg.state);
       case 'signal':
-        if (msg.to !== id && this.players.get(msg.to)?.online) this.send(msg.to, { t: 'signal', from: id, data: msg.data });
-        return;
+        return this.relay(id, msg);
     }
   }
 
-  private setOptions(id: string, msg: Extract<ClientMsg, { t: 'options' }>) {
+  private look(p: Player, msg: Asked<'look'>) {
+    // No meio da partida a cor já está nas letras escritas.
+    if (this.phase === 'playing') return;
+    p.color = this.free('color', msg.color, GLAZES.length, p);
+    p.avatar = this.free('avatar', msg.avatar, ANIMALS.length, p);
+    this.all({ t: 'player', player: p });
+  }
+
+  private backToLobby(id: string) {
+    if (id !== this.host || this.phase === 'lobby' || this.dealing) return;
+    this.closeVote();
+    this.phase = 'lobby';
+    this.game = null;
+    this.redraw();
+    this.all({ t: 'lobby' });
+  }
+
+  private moveCursor(p: Player, { cell, dir }: Asked<'cursor'>) {
+    if (!this.game?.cells.has(cell) || (dir !== 'A' && dir !== 'D')) return;
+    p.cursor = { cell, dir };
+    this.others(p.id, { t: 'cursor', id: p.id, cell, dir });
+  }
+
+  private askHelp(p: Player, word: number) {
+    const w = this.game?.puzzle.words[word];
+    if (!w || this.game!.solved.has(w.id)) return;
+    this.all({ t: 'help', word: w.id, by: p.id });
+    this.say({ kind: 'help', from: p.id, name: p.name, color: p.color, text: 'pediu ajuda com', word: w.id });
+  }
+
+  private talk(p: Player, raw: unknown) {
+    const text = clean(raw, CHAT_MAX);
+    if (text) this.say({ kind: 'chat', from: p.id, name: p.name, color: p.color, text });
+  }
+
+  private setVoice(p: Player, state: Player['voice']) {
+    if (state !== 'off' && state !== 'on' && state !== 'muted') return;
+    p.voice = state;
+    this.all({ t: 'player', player: p });
+  }
+
+  /** Leva a conversa da voz de um navegador ao outro, sem olhar o que há nela. */
+  private relay(from: string, { to, data }: Asked<'signal'>) {
+    if (to !== from && this.players.get(to)?.online) this.send(to, { t: 'signal', from, data });
+  }
+
+  private setOptions(id: string, msg: Asked<'options'>) {
     if (id !== this.host || this.phase === 'playing' || this.dealing) return;
     if (!Array.isArray(msg.themes) || !validPages(msg.pages)) return;
     this.themes = tidyThemes(msg.themes);
@@ -449,7 +483,7 @@ export class Room {
   // ---------- conferência ----------
 
   /** Palavras completas que ainda ninguém confirmou. */
-  private guesses() {
+  private guesses(): Guess[] {
     const g = this.game!;
     return g.puzzle.words
       .filter((w) => !g.solved.has(w.id) && !g.wrong.has(w.id))
@@ -544,74 +578,107 @@ export class Room {
   /** A hora da verdade: confirma as certas, marca as erradas e conta os pontos. */
   private judge() {
     const g = this.game!;
-    const items: Verdict[] = [];
-    for (const { w, cells } of this.guesses()) {
-      const text = cells.map((c) => c.ch).join('');
-      const ok = text === w.grid;
-      const letters = new Map<string, number>();
-      for (const c of cells) if (c.by && this.players.has(c.by)) letters.set(c.by, (letters.get(c.by) ?? 0) + 1);
-      // Dono do palpite: quem escreveu mais letras; no empate, quem escreveu depois.
-      const by = [...letters].reduce<[string, number] | null>((top, x) => (!top || x[1] >= top[1] ? x : top), null)?.[0] ?? null;
-      const owner = by ? this.players.get(by)! : null;
-      const gains: Verdict['gains'] = [];
-      if (ok) {
-        g.solved.add(w.id);
-        w.answer = w.full;
-        w.color = owner?.color ?? 0;
-        if (owner) {
-          owner.words++;
-          gains.push({ id: owner.id, points: cells.filter((c) => !c.hint).length * POINTS.letter });
-        }
-        for (const [id, n] of letters) {
-          if (id === by) continue;
-          this.players.get(id)!.assists += n;
-          gains.push({ id, points: n * POINTS.assist });
-        }
-        for (const { id, points } of gains) {
-          this.players.get(id)!.score += points;
-          const t = this.topic(id, w.topic);
-          t.points += points;
-          if (id === by) t.words++;
-        }
-      } else {
-        g.wrong.add(w.id);
-        if (owner) {
-          owner.misses++;
-          this.topic(owner.id, w.topic).misses++;
-        }
-      }
-      items.push({ word: w.id, ok, text: ok ? w.full : text, by, name: owner?.name ?? 'Alguém', color: owner?.color ?? 0, gains });
-    }
-    // Só trava depois de julgar tudo, para a autoria das letras valer nos dois sentidos.
-    for (const { word, ok, color } of items)
-      if (ok)
-        for (const i of wordCells(g.puzzle.words[word], g.puzzle.grids)) {
-          const c = g.cells.get(i)!;
-          c.locked = true;
-          c.color ??= color;
-        }
+    const items = this.guesses().map((guess) => this.verdict(guess));
     if (!items.length) return;
+    // Só trava depois de julgar tudo, para a autoria das letras valer nos dois sentidos.
+    for (const item of items) if (item.ok) this.lock(item);
     this.all({ t: 'verdict', items });
     for (const p of this.players.values()) this.all({ t: 'player', player: p });
-    const right = items.filter((i) => i.ok).length;
+    this.report(items);
+    if (g.solved.size === g.puzzle.words.length) this.turnPage();
+  }
+
+  private verdict({ w, cells }: Guess): Verdict {
+    const text = cells.map((c) => c.ch).join('');
+    const ok = text === w.grid;
+    const letters = this.authors(cells);
+    const owner = this.ownerOf(letters);
+    const gains = ok ? this.reward(w, cells, letters, owner) : [];
+    if (!ok) this.blame(w, owner);
+    return {
+      word: w.id,
+      ok,
+      text: ok ? w.full : text,
+      by: owner?.id ?? null,
+      name: owner?.name ?? 'Alguém',
+      color: owner?.color ?? 0,
+      gains,
+    };
+  }
+
+  /** Quantas letras são de cada pessoa que ainda está na mesa, na ordem em que aparecem na palavra. */
+  private authors(cells: Cell[]): Map<string, number> {
+    const letters = new Map<string, number>();
+    for (const { by } of cells)
+      if (by && this.players.has(by)) letters.set(by, (letters.get(by) ?? 0) + 1);
+    return letters;
+  }
+
+  /** Dono do palpite: quem escreveu mais letras; no empate, quem tem a primeira letra mais adiante na palavra. */
+  private ownerOf(letters: Map<string, number>): Player | null {
+    let top: string | null = null;
+    for (const [id, n] of letters) if (top === null || n >= letters.get(top)!) top = id;
+    return top === null ? null : this.players.get(top)!;
+  }
+
+  /** Confirma a palavra e paga: o dono pela palavra inteira, menos as letras reveladas, e os outros pelas que escreveram. */
+  private reward(w: Word, cells: Cell[], letters: Map<string, number>, owner: Player | null): Verdict['gains'] {
+    this.game!.solved.add(w.id);
+    w.answer = w.full;
+    w.color = owner?.color ?? 0;
+    if (!owner) return [];
+    owner.words++;
+    this.topic(owner.id, w.topic).words++;
+    const gains = [{ id: owner.id, points: cells.filter((c) => !c.hint).length * POINTS.letter }];
+    for (const [id, n] of letters) {
+      if (id === owner.id) continue;
+      this.players.get(id)!.assists += n;
+      gains.push({ id, points: n * POINTS.assist });
+    }
+    for (const { id, points } of gains) {
+      this.players.get(id)!.score += points;
+      this.topic(id, w.topic).points += points;
+    }
+    return gains;
+  }
+
+  private blame(w: Word, owner: Player | null) {
+    this.game!.wrong.add(w.id);
+    if (!owner) return;
+    owner.misses++;
+    this.topic(owner.id, w.topic).misses++;
+  }
+
+  private lock({ word, color }: Verdict) {
+    const { puzzle, cells } = this.game!;
+    for (const i of wordCells(puzzle.words[word], puzzle.grids)) {
+      const c = cells.get(i)!;
+      c.locked = true;
+      c.color ??= color;
+    }
+  }
+
+  /** Conta no chat quantas estavam certas e quem jurava o quê nas erradas. */
+  private report(items: Verdict[]) {
+    const wrong = items.filter((i) => !i.ok);
+    const right = items.length - wrong.length;
     const say = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
     this.say({
       kind: 'event', from: null, name: 'Conferência', color: 5,
-      text: [right && say(right, 'certa', 'certas'), items.length - right && say(items.length - right, 'errada', 'erradas')].filter(Boolean).join(' e '),
+      text: [right && say(right, 'certa', 'certas'), wrong.length && say(wrong.length, 'errada', 'erradas')].filter(Boolean).join(' e '),
     });
-    for (const i of items) {
-      if (i.ok) continue;
-      const w = g.puzzle.words[i.word];
-      this.say({ kind: 'event', from: i.by, name: i.name, color: i.color, text: `jurava que "${w.clue}" era ${i.text}` });
+    for (const { word, by, name, color, text } of wrong) {
+      const { clue } = this.game!.puzzle.words[word];
+      this.say({ kind: 'event', from: by, name, color, text: `jurava que "${clue}" era ${text}` });
     }
-    if (g.solved.size === g.puzzle.words.length) this.turnPage();
   }
 
   private topic(id: string, theme: string) {
     const { topics } = this.game!;
     const mine = topics.get(id) ?? {};
     topics.set(id, mine);
-    return (mine[theme] ??= { points: 0, words: 0, misses: 0 });
+    mine[theme] ??= { points: 0, words: 0, misses: 0 };
+    return mine[theme];
   }
 
   private finish() {
@@ -680,7 +747,6 @@ function validPages(pages: unknown): pages is PageKind[] {
 
 function clean(raw: unknown, max: number): string {
   if (typeof raw !== 'string') return '';
-  // eslint-disable-next-line no-control-regex
   return [...raw.replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim()].slice(0, max).join('');
 }
 
