@@ -1192,8 +1192,6 @@ Crocs|Feio, confortável e cheio de broches|2
 Crocs|Sapato furado de fábrica|1
 NY|Broadway entorta a grade das ruas dela (sigla)|2
 NY|Escada de ferro na fachada, nos filmes (sigla)|2
-Ler|Encher a estante é mais fácil que isso|2
-Ler|A bula exige lupa para isso|1
 Porco|Molinha atrás e focinho de tomada|1
 Porco|Cofrinho com fenda nas costas|1
 Som|Três risquinhos saindo do alto-falante|1
@@ -1236,6 +1234,8 @@ Neve|Rolo macio do mordomo Alfredo|2
 Neve|Algodão no pinheiro de Natal finge ser|1
 Boi|Tapete da fazenda que já teve chifre|2
 Boi|Mapa de cortes na parede do açougue|1
+TNT|Pano barato do painel de aniversário (sigla)|2
+TNT|Tecido que jura não ser tecido (sigla)|2
 Prato|Já foi quadrado no restaurante moderninho|2
 Prato|De parede, nunca viu comida|1
 Paz|Pé de galinha no colar do hippie|2
