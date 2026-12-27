@@ -61,6 +61,7 @@ parecer exigir quebrar uma delas, pare e pergunte.
 
 ```sh
 pnpm dev                                        # cliente em 5173, servidor em 3001
+pnpm format                                     # formata o código com o Prettier
 pnpm check                                      # tipos em todos os pacotes
 pnpm test                                       # todos os testes
 pnpm --filter @ladrilho/server test room        # só os arquivos de teste com "room" no nome
@@ -76,7 +77,7 @@ pnpm build                                      # cliente e servidor
 pnpm qg                                         # quality gate do que está commitado, contra a origin/dev
 ```
 
-Antes de entregar, rode `pnpm check` e `pnpm test`. O PR para a `dev` passa também pelo
+Antes de entregar, rode `pnpm format`, `pnpm check` e `pnpm test`. O PR para a `dev` passa também pelo
 [quality gate](.github/quality-gate/README.md): code smells, duplicação e segurança bloqueiam, e a cobertura só avisa.
 
 Estas mudanças pedem a comparação de um comando antes e depois; o porquê está em [SPECS.md](docs/SPECS.md#palavras):
