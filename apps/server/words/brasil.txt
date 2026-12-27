@@ -1118,92 +1118,57 @@ Raio|Faz a avó cobrir o espelho|2
 Rua|Campo de futebol com gol de chinelo|1
 Rua|Criança de antigamente só saía dela no jantar|1
 Refri|Dois litros dele na mesa do aniversário|1
-Refri|Sem gás, sobra na porta da geladeira|1
 Moça|Lenda de Belém, pega táxi e some|2
 Moça|Feirante chama assim até a bisavó|1
-Ano|Novo, lota a academia até fevereiro|1
-Ano|"Esse (?) voou", diz todo mundo em dezembro|1
 Mãe|Grita "leva o casaco" da porta|1
 Mãe|Larga a criança na fila do caixa e some|1
 Lua|Cabeleireira consulta antes do corte|2
-Lua|Linda no céu, borrão na foto do celular|1
-Fim|Sexta às seis começa o da semana|1
-Fim|Da picada, lugar aonde o GPS não vai|1
 Missa|De sétimo dia, convite que ninguém quer|1
 Missa|Do Vaqueiro, a cavalo, em Serrita|2
 Ré|O flanelinha rege: vem, vem, vem|2
-Ré|Caminhão apita quando engata|1
 Jiló|Fruto verde que a criança empurra no prato|1
-Jiló|Gonzaga comparou a saudade a ele|2
 Rio|Lavadeira batia roupa na pedra dele|1
 Rio|Quarenta graus, no filme e na calçada|1
 Gogó|Feirante vende nele, sem microfone|1
-Gogó|Sobe e desce quando se engole|1
 Mé|Berro de cabrito que também se bebe|2
 Mé|Cachaça, na língua do Mussum|1
 TV|Interior tinha uma na praça para todos (sigla)|2
 TV|Ganhava paninho e bibelô em cima (sigla)|1
 Nu|Espanto de Belo Horizonte, roupa à parte|2
-Nu|Dorme assim quem não tem ventilador|1
 Carro|De boi, canta na estrada|1
 Carro|Lavado, chama chuva|1
-Gol|Sai bem quando você foi buscar a cerveja|1
 Gol|Quadrado, foi carro de muito tio|2
-Foto|Perde metade quando o namoro acaba|2
-Foto|Do prato, antes da primeira garfada|1
 Ovo|Em abril, pende do teto do supermercado|1
-Ovo|Frito por cima, faz do arroz um jantar|1
-Três|Corações, terra de Pelé|1
 Três|Beijinhos na visita, para casar|2
-Tênis|Pisca a cada passo da criança|1
-Tênis|Branco, só fica limpo um dia|1
-Tombo|Quem leva olha em volta antes de doer|1
 Tombo|Videocassetada sem ele não tem graça|1
 Muro|Caco de vidro em cima, à moda antiga|1
 Muro|Menino pula para buscar a bola|1
 Bife|A manicure tira sem querer|2
 Bife|Batido na tábua, avisa o prédio|1
 Uber|Cinco estrelas e bala de brinde|1
-Uber|"É o Carlos?", você pergunta ao entrar|1
 Miojo|O saquinho dele tempera até pipoca|1
 Miojo|Receita dele foi parar em redação do Enem|1
-Jaca|Seu visgo só sai da faca com óleo|2
-Jaca|Verde, passa por frango na coxinha|1
-Sala|Quem recebe faz, mesmo sem ser pedreiro|2
 Sala|Fica arrumada para visita que nunca vem|1
 Pix|Cartaz com QR code no isopor do ambulante|1
 Pix|Racha a pizza sem ninguém abrir a carteira|1
 Faca|Cega, espera o amolador de rua|1
 Faca|Presente que pede moeda em troca|2
 Pai|Dorme no sofá e jura que viu o jogo todo|1
-Pai|Abaixa o som do carro para achar a rua|1
 Xixi|Na cama, culpa de quem brincou com fogo|1
-Xixi|No banho, economiza descarga|1
 Sete|Belo, na bala de framboesa|2
 Sete|O menino levado pinta sem tinta|1
-Unha|Encravada, atrai todo pisão|1
-Unha|Com carne, faz amizade|1
 Vaia|Fortaleza deu uma no sol, em 1942|2
-Vaia|Boas-vindas ao cantor atrasado|1
 Boné|Brinde de loja de ração|2
-Boné|Esconde o corte que deu errado|1
 Pum|"Puxa meu dedo", pede o tio antes dele|1
-Pum|No carro fechado, ninguém assume|1
 Tô|"(?) chegando", mente quem está no banho|1
-Tô|"(?) nem aí", cantava Luka|1
 DJ|No casamento, atende ao pedido do tio (sigla)|1
-DJ|Marlboro é um, sem cigarro (sigla)|2
 Vela|De sete dias, para pedido grande|1
 Vela|Quem sobra ao lado do casal segura|1
 Táxi|Tem bandeira dois e santinho no painel|1
-Táxi|Perdeu a corrida para o aplicativo|1
-Sol|Desenho de criança o põe no canto da folha|1
 Sol|Assina a marca do biquíni|1
 Noivo|Tem "socorro" na sola do sapato|1
 Noivo|A gravata dele é cortada e vendida|1
 Medo|Loira do banheiro, homem do saco e escuro|1
-Medo|De avião, passa com a mão de um estranho|2
-Caixa|"Débito ou crédito?", pergunta|1
 Caixa|De fósforos, vira samba na mão|1
 Copa|Fecha o comércio no horário do jogo|1
 Copa|Pinta o asfalto de verde e amarelo|1
@@ -1211,5 +1176,41 @@ SUS|Zé Gotinha trabalha para ele (sigla)|1
 SUS|Do postinho ao transplante (sigla)|1
 Bar|Lá, o país se conserta em três rodadas|1
 Bar|Cadeira de plástico amarela na calçada|1
-Fã|Dorme na fila para o show|1
-Fã|Sabe a idade do cachorro do cantor|1
+Ué|Diz quem abre a geladeira e não acha o bolo|1
+Beijo|No rosto: um em São Paulo, dois no Rio|1
+Tio|Do cachorro-quente na porta da escola|1
+Café|Com leite, brinca mas não pode ser pego|2
+Nota|De cem, o taxista nunca tem troco para ela|1
+ENEM|Fecha o portão na cara do atrasado (sigla)|1
+Rua|Sem ela, o Carnaval fica trancado no salão|1
+Gás|Caminhão que toca Beethoven o entrega|1
+Boi|Da cara preta, nina o bebê na base do medo|1
+Opala|Quatro portas, banco inteiro e chapa branca|2
+Três|(?) vezes na madeira, contra azar|1
+Três|Pulinhos para São Longuinho|1
+Ano|Só engrena depois do Carnaval|1
+RG|Guarda sua assinatura de adolescente (sigla)|1
+Eu|(?) fui a Porto Seguro, diz a camiseta|1
+Urucu|Batom e filtro solar da aldeia|2
+Pau|Bate em outro e vira maculelê|2
+Pau|De sebo, palco de quem escorrega em junho|2
+Choro|Pedido de desconto na feira|2
+Fusca|Pé de Boi era a versão pelada dele|3
+Fé|Faz subir de joelhos os degraus da Penha|1
+Golpe|Começa com "oi, mãe, troquei de número"|1
+Ano|Fim de (?): amigo secreto e rabanada|1
+Pepsi|"Só tem (?), pode ser?", diz o garçom|1
+Boi|Miolo é quem dança dentro dele|3
+ENEM|Dá nota mil a pouca redação (sigla)|2
+Casa|Onde a visita deve fingir que está|1
+Kombi|Despediu-se em 2013, depois de 56 anos|2
+Ala|Das baianas, gira por obrigação|1
+Rei|Abre o Carnaval com a chave da cidade|1
+Bicho|Papão, manda criança dormir|1
+Neve|Algodão no pinheiro de Natal finge ser|1
+Samba|Já deu cadeia, hoje é patrimônio|2
+Pia|Cortininha embaixo dela esconde os baldes|2
+RG|Sua foto nele nunca é a sua cara (sigla)|1
+Céu|Última casa da amarelinha|1
+Neve|Rolo macio do mordomo Alfredo|2
+Pneu|Pintado de cores, vira canteiro na praça|1

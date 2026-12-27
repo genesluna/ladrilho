@@ -1583,15 +1583,12 @@ Contar|Xerazade fazia isso para não morrer|2
 Pata|Mãe de quem virou cisne|2
 Ficha|A biblioteca antiga guardava em gavetinhas|2
 Ficha|De leitura, copiada do colega|1
-TCC|Sua única leitora entusiasmada é a mãe (sigla)|1
-TCC|Começa com "desde os primórdios" (sigla)|1
 Gibi|Escondido dentro do caderno na aula|1
 Gibi|Cebolinha troca letras nele|1
 Papel|De parede amarelo, enlouquece a narradora|3
 Papel|Cheirado por quem não troca livro por tela|1
 Fila|O best-seller tem uma na biblioteca pública|2
 Fila|Dava a volta no quarteirão por um Harry Potter|1
-Lã|Vira cachecol entre um capítulo e outro|2
 Lã|Miss Marple puxa o fio dela e o do crime|2
 Rato|Algernon, que ganhou flores|3
 Rato|Seguiu a flauta para fora de Hamelin|2
@@ -1619,7 +1616,6 @@ Bar|Hemingway ganhou estátua num de Havana|2
 Bar|A Catedral onde se conversa, em Vargas Llosa|3
 Grifo|Dança com a Tartaruga Falsa em Alice|3
 Grifo|Alheio, vem de brinde no livro do sebo|1
-Céu|Última casa da amarelinha|1
 Céu|Dante só chega a ele no terceiro volume|2
 Cor|Rimbaud deu uma a cada vogal|3
 Cor|A estante arrumada por ela irrita o leitor|2
@@ -1629,10 +1625,7 @@ HQ|Machado e Kafka já viraram uma (sigla)|2
 HQ|Alfabetizou muita gente com a Mônica (sigla)|1
 Já|(?) li, mente quem só viu o filme|1
 Já|(?) sei quem matou, diz o leitor na página dez|1
-Nó|Com ele, sem papel, os incas faziam registros|2
 Nó|O desfecho do enredo o desata|2
-Bula|Traz indicação, mas não de leitura|1
-Bula|Literatura que o hipocondríaco decora|1
 Clube|Dos Anjos, come até morrer em Verissimo|3
 Clube|Do livro: um lê, os outros levam vinho|1
 ABL|Recusou Quintana três vezes (sigla)|2
@@ -1652,9 +1645,7 @@ Mala|Cheia de livro, estoura a balança do embarque|1
 Urso|Shakespeare o fez perseguir um ator para fora|3
 Urso|Dono do mingau que Cachinhos provou|1
 Bicho|Bandeira o viu catando comida, e era gente|2
-Bicho|Papão, manda criança dormir|1
 Mão|Lady Macbeth vê sangue na dela até dormindo|2
-Mão|Do canhoto, vai borrando o que escreve|1
 Ego|Murcha quando a oficina lê o seu conto|2
 Ego|Faz o poeta citar a si mesmo na epígrafe|2
 Tédio|Faz contar quantas páginas faltam|1
@@ -1663,13 +1654,11 @@ Prazo|Vence, e a biblioteca cobra multa|1
 Prazo|Dostoiévski ditou O Jogador para cumpri-lo|3
 Não|Um revisor o enfiou na História, em Saramago|3
 Não|A editora leva três parágrafos para dizê-lo|2
-PDF|No celular, cada frase pede um zoom (sigla)|1
 PDF|Livro sem lombada e sem cheiro (sigla)|2
 Chuva|Fabiano olha o céu atrás dela|2
 Chuva|No romance, cai sempre na hora do enterro|1
 Cama|Proust escrevia sem sair dela|2
 Cama|Vinte colchões, uma ervilha e nenhum sono|1
-Má|A Bruxa do Oeste, até ganhar um musical|2
 Má|A única crítica que o autor decora|2
 Lei|Javert a ama mais que a qualquer pessoa|2
 Lei|Kafka pôs um porteiro na frente dela|3
@@ -1681,3 +1670,31 @@ Cão|Seu silêncio à noite deu a pista a Holmes|3
 Cão|Flush, biografado por Virginia Woolf|3
 Poção|Fez Julieta parecer morta|2
 Poção|O doutor Jekyll bebe e vira outro|2
+Festa|No céu, o sapo foi dentro da viola|2
+Pedra|Medusa transformava visita nisso|1
+Fonte|Narciso não conseguiu sair de perto de uma|2
+Pai|Hamlet conversa com o fantasma do seu|2
+Rã|Quis ficar do tamanho do boi e estourou|1
+Teia|Charlotte escreveu nela e salvou um porco|3
+Monge|Vendeu a Ferrari no best-seller|2
+Sono|A Bela Adormecida teve um de cem anos|1
+Rima|Dá música ao cordel e trabalho ao tradutor|2
+Óbvio|Só uma criança o disse ao rei pelado|2
+Luz|Mais (?), teria pedido Goethe ao morrer|2
+Irmão|O Grande vigia pela teletela|2
+ABL|Só abriu a porta a mulher em 1977 (sigla)|2
+Barba|Azul, no conto das esposas sumidas|2
+Ler|Verbo de quem diz "o livro é melhor"|1
+Asa|Mercúrio a usava no pé|2
+Verso|Cyrano o sopra, e outro leva o beijo|3
+Herói|Infeliz a terra que precisa de um, diz Brecht|3
+Sonho|Ovelha elétrica, para o androide|3
+Sede|Tântalo a sentia dentro do lago|2
+Resto|É silêncio, na despedida de Hamlet|2
+Wally|Some na praia de camisa listrada|1
+Esopo|Fez bicho dar lição de moral|1
+Wally|Procurado que nunca cometeu crime|2
+Lobo|Sopra, sopra, e perde para uma casa de tijolo|1
+Nome|Sem ele, a rosa cheira igual, diz Julieta|2
+Morte|Mark Twain chamou a notícia dela de exagero|2
+Comer|Vem antes de rezar e amar, no livro|1

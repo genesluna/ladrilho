@@ -1108,103 +1108,42 @@ Marx|Está enterrado em Highgate, com barba e tudo|2
 Limbo|Dante pôs Homero e Platão nele|2
 Juízo|"Todo solteiro é não casado" é um|3
 Pirro|Duvidava até do precipício, dizem|3
-Blefe|Mentira permitida na mesa verde|1
-Blefe|Só funciona com quem pensa demais|2
-Dono|Da verdade, não admite sócio|1
-Dono|O gato não reconhece ter um|1
-Meu|Passa a ser seu quando o problema aparece|1
 Meu|A propriedade privada em três letras|2
-Mel|Na borda do copo, disfarça o remédio|2
-Mel|Vale a picada, na filosofia do urso|1
-Cobra|Deu um conselho no Éden e perdeu as pernas|2
 Cobra|Morde a própria cauda e vira símbolo|2
 Sorte|Nascer rico é, mas passa por mérito|2
-Sorte|O perdedor vê muita no vencedor|1
-Fila|Quem a fura declara guerra a todos|1
-Fila|Quem tem pressa sempre escolhe a mais lenta|1
 Ver|Não garante nada: que o diga a miragem|2
-Ver|O que não quer o pior dos cegos|1
 Sul|Paulo Freire o preferia ao norte de nortear|3
-Sul|Só fica embaixo por costume do mapa|2
 Dar|Perder com alegria|2
 Dar|O que uma mão faz sem a outra saber|2
-Ler|Verbo de quem diz "o livro é melhor"|1
 Ler|Ambrósio fazia calado, e Agostinho estranhou|3
 Só|Dá para estar assim no meio da multidão|1
-Só|Robinson ficou assim até a sexta-feira|2
-Herói|Sem vilão, fica desempregado|1
-Herói|Infeliz a terra que precisa de um, diz Brecht|3
 Monge|Faz voto de silêncio e não perde debate|2
-Monge|Vendeu a Ferrari no best-seller|2
 Rã|Vive no poço e acha o céu pequeno|2
-Rã|Quis ficar do tamanho do boi e estourou|1
-Resto|O (?) é detalhe, suspira o apaixonado|1
-Resto|É silêncio, na despedida de Hamlet|2
 Ator|Comove mais quando não sente, diz Diderot|3
 Ator|Epicteto: você é um, e outro fez a peça|3
-Fonte|Da juventude, ninguém achou o endereço|1
-Fonte|Narciso não conseguiu sair de perto de uma|2
 Amar|Dar o que não se tem, para Lacan|3
 Amar|Ao próximo é fácil; difícil é o vizinho|1
-Lixo|Revela mais de você que o diário|2
-Lixo|Já foi desejo de alguém na vitrine|2
 Cova|Iguala o rei e o mendigo|2
-Cova|Com um pé nela, há quem dance até tarde|2
-Esopo|Fez bicho dar lição de moral|1
 Esopo|Sócrates o pôs em verso na prisão|3
 Jó|Os amigos juravam que ele tinha culpa|3
 Jó|Virou aposta entre Deus e o diabo|2
-Nome|Adão deu um a cada bicho|2
-Nome|Sem ele, a rosa cheira igual, diz Julieta|2
-Calma|Mora no olho do furacão|2
-Calma|Quem manda ter deixa o outro mais nervoso|1
 Óbvio|Só o especialista consegue não ver|2
-Óbvio|Só uma criança o disse ao rei pelado|2
-Ninho|O pássaro faz um sem nunca ter tido aula|1
-Ninho|Vazio, aperta o peito dos pais|1
-Oi|O devedor atravessa a rua para não dar|1
-Oi|O papagaio diz sem saber o que significa|1
 Ri|A gente (?) do tombo alheio, notou Bergson|2
 Ri|Demócrito (?), Heráclito chora, na pintura|3
-Rir|O que a plateia faz e o comediante não|2
 Rir|Só o homem faz isso, dizia Aristóteles|2
 Vento|Derruba o carvalho e poupa o junco|2
-Vento|Só se vê no que ele balança|2
-Verbo|Sem ele, a frase não faz nada|1
 Verbo|Ser é um, antes de ser problema|2
 Polvo|Cru, teria matado Diógenes|3
-Polvo|Muda de cor até dormindo, talvez sonhando|2
-Sede|De vingança, copo nenhum resolve|1
-Sede|Tântalo a sentia dentro do lago|2
 Vivo|Ninguém sai assim desta vida|1
-Vivo|Metade do gato de Schrödinger|2
-Pé|Dá na parte rasa da piscina|1
 Pé|O argumento ruim não tem, nem cabeça|1
-Tom|Some na mensagem e causa mal-entendido|1
-Tom|A ironia mora nele, não na frase|2
-Azar|Desculpa de quem perdeu e não treinou|1
-Azar|O gato preto também acha que você dá|1
 Rival|Melhora a gente mais que o amigo|2
-Rival|Estuda você com mais atenção que o fã|1
 Ruga|Montaigne temia mais a do espírito|3
-Ruga|Riso guardado no canto do olho|2
-Bebê|Não sabe que existe, e já manda na casa|1
-Bebê|Acha que você sumiu atrás da mão|1
-Pai|Responde "pergunte à sua mãe"|1
-Pai|Hamlet conversa com o fantasma do seu|2
-Preço|Some do cardápio do restaurante chique|2
 Preço|O que tem dignidade não tem, dizia Kant|2
 Ódio|Não se apaga com mais dele, ensinou Buda|2
 Ódio|Amarra você a quem mais quer longe|2
 Boi|Se pintasse um deus, seria com chifres|2
-Boi|Cem deles faziam uma hecatombe|3
-Sim|Às vezes, é um "não" envergonhado|1
 Sim|Nietzsche o dizia à vida, até à dor|3
-Nuvem|Cada um vê nela um bicho diferente|1
 Nuvem|Passa, e o céu nem percebe|2
 Viés|Óculos que a gente esquece que usa|2
-Viés|O juiz jura que não tem, a estatística acha|2
 Ímã|Tales achava que ele tinha alma|2
-Ímã|Vira as costas para o seu igual|2
 Juiz|Salomão foi um, e quase dividiu um bebê|2
-Juiz|Ouve os dois lados e desagrada um|1

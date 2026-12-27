@@ -1162,102 +1162,29 @@ Sino|Avisa que acabou a prova|1
 Raro|Elogio de dev ao QA é assim|2
 Chá|De cadeira, toma quem espera o deploy|2
 Pé|O (?) de Cinderela passou no teste do cristal|1
-Pé|Da mesa bamba, pede papel dobrado|1
 Pó|O perito espalha com pincel e a digital surge|2
-Pó|Do extintor, branqueia a cozinha inteira|2
-Lã|Fantasia que o lobo veste para passar batido|2
-Lã|De aço, encara a panela teimosa|1
-Ar|Foge do pneu, e a bacia d'água dedura|2
-Ar|Preso no cano, faz a torneira tossir|1
-RG|Sua foto nele nunca é a sua cara (sigla)|1
-RG|Guarda sua assinatura de adolescente (sigla)|1
 Ué|(?), estava funcionando agora mesmo!|1
-Ué|Diz quem abre a geladeira e não acha o bolo|1
-Mãe|Pelo tom do alô, descobre a mentira|1
-Mãe|Acha o que você jurou que não estava lá|1
-Mel|Cristaliza, e o freguês jura que é falso|2
-Mel|Vai no pote que serve de isca para hacker|2
 Vão|Medido errado, a geladeira não entra|1
-Vão|Embaixo da porta, a barata aprova|2
-Voz|Treme no meio da mentira|1
 Voz|A perícia compara a do áudio vazado|2
-Giz|Contorna o corpo no chão, em filme policial|1
-Giz|Range no quadro e arrepia a turma|1
-Capa|Do celular, leva o tombo por ele|1
-Capa|Bege e amassada, no tenente Columbo|3
 Pato|Se grasna feito um, provavelmente é|1
-Pato|Alvo de lata no parque de diversões|1
-Tinta|Fresca, o dedo não resiste a conferir|1
-Tinta|Mancha a nota do caixa explodido|2
 Fita|Amarela, segura os curiosos do crime|1
-Fita|Destrói-se em cinco segundos, na missão|2
 Óleo|Poça dele na garagem entrega o carro|1
-Óleo|A vareta mede, o dono esquece|1
-VAR|Acha o impedimento pelo ombro (sigla)|1
-VAR|Faz a torcida esperar para comemorar (sigla)|1
-CSI|Nela, o DNA fica pronto em dez minutos (sigla)|2
-CSI|Horatio põe os óculos e abre o caso (sigla)|3
-CIA|Testou LSD em gente que não sabia (sigla)|3
-CIA|Jason Bourne esqueceu que era dela (sigla)|2
-Wally|Some na praia de camisa listrada|1
-Wally|Procurado que nunca cometeu crime|2
-Vento|Leva a culpa da porta que bateu|1
-Vento|Sopra no túnel contra o carro parado|2
-Onda|Ou partícula? Depende de como se olha|2
-Onda|Esquenta o almoço sem aparecer|2
-Óvni|Some quando a câmera acha o foco (sigla)|1
-Óvni|Muitas vezes, é só Vênus (sigla)|2
-Golpe|Começa com "oi, mãe, troquei de número"|1
-Golpe|Do baú, casa-se com a conta bancária|2
-Cego|Ponto do retrovisor que esconde a moto|1
 Cego|Duplo, nem o médico sabe quem tomou o quê|2
-Cano|Estoura sempre no feriado|1
-Cano|O prego do quadro acha sem querer|1
-Teto|Mancha nele acusa o vizinho de cima|1
-Teto|Da garagem, reprova o carro alto|1
-Vaga|Apertada, testa a baliza|1
-Vaga|Aparece quando você já parou longe|1
 Unha|Debaixo dela, o perito acha o agressor|3
-Unha|Roída enquanto o resultado não sai|1
 Gol|Contra, é bug do zagueiro|1
-Gol|Da Alemanha!, e foram sete|1
-Linha|Cruzada, deixava ouvir a conversa alheia|2
 Linha|O erro diz que é a 42, e era a 41|3
-Chip|Faltou no mundo e parou montadoras|2
-Chip|Clonado, atende pelo dono do número|2
 Site|Cai na hora da inscrição do concurso|1
-Site|Tem cadeado e pode ser falso mesmo assim|2
-ENEM|Fecha o portão na cara do atrasado (sigla)|1
-ENEM|Dá nota mil a pouca redação (sigla)|2
-Sopro|Consertava o cartucho de videogame|1
 Sopro|O (?) do lobo reprovou a casa de palha|1
 Vaia|Relatório de defeito da plateia|1
-Vaia|A Sagração da Primavera estreou com uma|3
-Abrir|Um vinho, um chamado ou uma exceção|2
-Abrir|Verbo do paraquedas, de preferência|1
 Como|(?) isso passou no teste?|1
-Como|(?) assim?, diz quem ouviu o prazo|1
 Onde|(?) o senhor estava na noite do crime?|1
-Onde|(?) foi que eu salvei?|1
 Deu|(?) certo? Então não mexe|1
 Deu|(?) erro, e a mensagem não diz qual|1
-Tem|(?) certeza?, pergunta o botão de apagar|1
 Tem|Aí (?) coisa, desconfia o investigador|1
 Qual|(?) versão você está usando?|1
 Qual|(?) dos dois mente? É o enigma das portas|3
 Com|(?) defeito, sai pela metade do preço|1
-Com|Só abro (?) mandado, avisa o suspeito|1
-Rato|Prova o remédio antes de você|1
-Rato|Barulho no forro às duas da manhã|1
-Boi|Galton viu a multidão acertar o peso de um|3
-Boi|Fura a cerca e aparece na estrada|1
-Bala|De prata, resolveria todos os problemas|2
-Bala|O vidro do papamóvel a segura|2
-Trem|Sai de A e cruza com o de B, na prova|2
-Trem|Atrasa, e a voz agradece a compreensão|1
 Dente|Sem corpo, ele ainda diz quem era|3
-Dente|Mole, a linha e a maçaneta resolvem|1
-Forno|De luz acesa, vira TV de quem fez bolo|1
-Forno|O termômetro dele mente dez graus|2
-Boia|Afundou de repente? É peixe|1
-Boia|Manda a caixa-d'água parar de encher|2
+Viés|O juiz jura que não tem, a estatística acha|2
+Olá|(?), [NOME]!: falhou a mala direta|1
+Né|Testou, (?)? Cobra quem já sabe que não|1

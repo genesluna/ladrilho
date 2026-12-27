@@ -9,7 +9,7 @@ Leia antes [GUIA.md](../../../apps/server/words/GUIA.md): lá estão o padrão d
 perguntas. Aqui está só a ordem do trabalho.
 
 **Os filtros são o mínimo, e não a meta.** O acervo cresce sem perder o nível que já tem. Lote pequeno e bom vale mais que lote
-cheio.
+cheio. Se o tema não render o que pediram, entregue menos.
 
 **Uma passada só.** Dica reprovada sai do lote; não a conserte nem repita a leitura para salvá-la. Nos dois
 primeiros testes ficou menos da metade: escreva duas vezes e meia o que foi pedido.
@@ -46,7 +46,7 @@ pnpm --filter @ladrilho/server batch <tema> .data/lotes/<tema>-<n>
 | 1ª | `prova.txt` | `respostas.txt`, do leitor às cegas |
 | 2ª | `leitura.txt` | `votos.txt`, do leitor crítico |
 | 3ª | `finalistas.txt` | `cortes.txt`, da sua releitura |
-| 4ª | `aprovadas.txt` e `resumo.md` | nada |
+| 4ª | `aprovadas.txt` e `resumo.md` | o [teste de tema](#teste-de-tema) |
 
 Os dois leitores são subagentes novos, sem o contexto desta conversa: quem escreveu a dica não consegue lê-la como quem não
 sabe a resposta. Não lhes diga quem escreveu, quantas devem passar nem o que você achou.
@@ -91,6 +91,17 @@ Esta é sua, e não de um subagente. Leia `finalistas.txt` ao lado de umas quare
 [régua do guia](../../../apps/server/words/GUIA.md#a-régua-da-releitura). Corte o que ficaria abaixo delas na mesma grade, o fato em
 que você não poria a mão no fogo, a que repete a cena de outra do lote e a segunda dica mais fraca que a primeira. Grave
 `número|motivo`, um por linha, em `cortes.txt`. Se nada cair, grave o arquivo vazio e diga isso no PR.
+
+### Teste de tema
+
+Antes de incluir, dê a um leitor novo só `número|resposta|dica` das aprovadas, embaralhadas com dicas de outros temas e sem dizer de
+que tema é o lote. Peça:
+
+> Diga que tema de jogo cada dupla lembra: até dois, o mais forte primeiro, ou `nenhum`. Não force: `nenhum` é uma resposta tão boa
+> quanto as outras. Os temas são `<os 18, com a descrição de cada um>`.
+
+A que não cair no tema do lote passa por um segundo leitor. Se os dois disserem outro tema, ela vai para ele. Se não concordarem ou
+disserem `nenhum`, vai para `curtas.txt`. Confira a escolha deles: comida de verdade é Cozinha, mesmo sem técnica.
 
 ## 4. Incluir
 
