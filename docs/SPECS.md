@@ -135,7 +135,8 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
   (`TIRED`, `REST_DAYS` e `HALF`).
 - **Nada é retirado do sorteio.** Sem as curtas, nenhuma grade fecha, e tirar à força as que saíram há pouco já deixou
   grades sem fechar.
-- Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair.
+- Por isso as de até 5 letras aceitam várias dicas, e o sorteio escolhe a que está há mais tempo sem sair. A que nunca
+  saiu passa na frente mesmo das que já descansaram (`SEEN`), mas não tira o lugar da dica do tema pedido.
 - Conta como saída a página que abriu. As palavras de uma página que a mesa não chegou a ver não se cansam.
 
 Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o
