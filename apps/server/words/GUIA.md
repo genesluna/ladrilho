@@ -1,5 +1,8 @@
 # Como escrever o banco de palavras
 
+**É aqui que o jogo fica bom ou ruim.** A pessoa volta pela dica que a fez rir, lembrar ou dizer "claro!", e desiste pela que
+pareceu injusta, seca ou já vista. Este arquivo é o padrão do que mais importa no Ladrilho.
+
 Um arquivo por tema, uma entrada por linha: `Resposta|Dica|nível`. Linhas com `#` são comentários.
 
 Quem joga é um grupo de software (QA, dev, design, gestão), adulto, de nível médio-alto a alto,

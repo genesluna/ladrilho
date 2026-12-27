@@ -1,5 +1,8 @@
 # Como contribuir
 
+O que faz o Ladrilho ser bom ou ruim é a **qualidade das palavras e das dicas**. É o nosso diferencial, e por isso a
+contribuição que mais vale é uma boa dica.
+
 Dica nova, correção de bug, cenário, documentação: tudo é bem-vindo. Para mudanças grandes ou de regra do jogo,
 [abra uma issue](https://github.com/genesluna/ladrilho/issues) antes, para combinar o rumo.
 

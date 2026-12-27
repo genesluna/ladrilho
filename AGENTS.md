@@ -3,6 +3,10 @@
 Ladrilho é um jogo cooperativo de cruzadas diretas, com voz e chat. Monorepo pnpm 9, Node 26.13 ou mais
 novo, TypeScript. Para instalar, rodar e publicar, veja o [README](README.md).
 
+**O que faz este jogo ser bom ou ruim é a qualidade das palavras e das dicas.** É o nosso foco e o nosso diferencial: grade,
+cena, som e código existem para levar uma boa dica à mesa. Entre duas tarefas, a que melhora o acervo vem antes; e nenhuma
+quantidade compensa dica fraca, errada ou repetida. A régua está no [GUIA.md](apps/server/words/GUIA.md#a-régua-da-releitura).
+
 Aqui fica só o que vale para qualquer tarefa. Leia o documento do assunto **antes** de mexer nele, e atualize-o no mesmo PR
 se a mudança o desmentir:
 
