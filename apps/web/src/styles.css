@@ -357,7 +357,9 @@ h2 {
   min-width: 21px;
   padding: 0 5px;
   border-radius: 11px;
-  font: 700 0.76rem/21px 'Figtree Variable';
+  font:
+    700 0.76rem/21px 'Figtree Variable',
+    sans-serif;
   color: #fff;
   background: var(--alert);
 }
@@ -437,7 +439,9 @@ input::placeholder {
 }
 .home h1 small {
   display: block;
-  font: 500 1rem 'Figtree Variable';
+  font:
+    500 1rem 'Figtree Variable',
+    sans-serif;
   color: var(--ink-2);
   margin-top: 3px;
 }
@@ -512,7 +516,9 @@ input::placeholder {
   translate: -50% 0;
   padding: 1px 9px 2px;
   border-radius: 9px;
-  font: 650 0.78rem 'Figtree Variable';
+  font:
+    650 0.78rem 'Figtree Variable',
+    sans-serif;
   color: #fff;
   background: var(--ink);
 }
@@ -665,7 +671,9 @@ input::placeholder {
   flex: none;
 }
 h2 small {
-  font: 500 0.88rem 'Figtree Variable';
+  font:
+    500 0.88rem 'Figtree Variable',
+    sans-serif;
   color: var(--ink-2);
   margin-left: 6px;
 }
@@ -1041,7 +1049,9 @@ h2 small {
 }
 .themes h3 {
   margin: 0;
-  font: 600 0.84rem 'Figtree Variable';
+  font:
+    600 0.84rem 'Figtree Variable',
+    sans-serif;
   color: var(--ink-2);
 }
 .themes button {
@@ -1599,7 +1609,9 @@ h2 small {
   color: var(--cobalt);
 }
 .cluebar .where small {
-  font: 500 0.88rem 'Figtree Variable';
+  font:
+    500 0.88rem 'Figtree Variable',
+    sans-serif;
   color: var(--ink-2);
   margin-left: 5px;
 }
@@ -1849,7 +1861,9 @@ h2 small {
   margin-left: 6px;
   padding: 1px 7px;
   border-radius: 9px;
-  font: 700 0.76rem 'Figtree Variable';
+  font:
+    700 0.76rem 'Figtree Variable',
+    sans-serif;
   background: var(--alert);
   color: #fff;
 }
@@ -2410,7 +2424,9 @@ h2 small {
   margin: 0;
 }
 kbd {
-  font: 600 0.88rem 'Figtree Variable';
+  font:
+    600 0.88rem 'Figtree Variable',
+    sans-serif;
   padding: 3px 9px;
   border-radius: 7px;
   background: #fff;
