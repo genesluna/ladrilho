@@ -223,9 +223,10 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const before = get();
   const game = room.game && loadGame(room.game);
   if (game && room.phase === 'finished') game.took = room.game!.elapsed;
-  // Uma página pode ter virado enquanto a conexão caiu: basta que as de antes sejam as mesmas.
+  // Uma página pode ter virado enquanto a conexão caiu: basta que as de antes sejam as mesmas. O jogador pode ser outro:
+  // quem demora a voltar perde o lugar, e não os votos que deu nas dicas.
   const round =
-    before.me === you &&
+    before.code === room.code &&
     !!before.game &&
     before.game.puzzle.words.every((w, k) => w.clue === game?.puzzle.words[k]?.clue);
   const cursor = before.me === you && game ? keptCursor(before, game) : null;

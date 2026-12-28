@@ -436,6 +436,30 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
 }
 
 #[tokio::test]
+async fn quem_muda_de_ideia_depressa_fica_com_o_ultimo_voto() {
+    let desk = Desk::new().await;
+    let list = shown(desk.files["arte"].iter().take(200));
+    let words = Words::new(desk.test.db.clone(), vec![]);
+    let vote = |who: &str, word: &Used, rating: &str| words.rate(who.into(), word.clone(), vec!["arte"], rating.into());
+    for word in &list {
+        vote("Ana", word, "errada");
+        vote("Ana", word, "boa");
+    }
+    vote("Bia", &list[0], "tema");
+    // As gravações correm por fora, e o voto de Bia é o último da fila.
+    let count = "select count(*)::int from clue_votes where person = $1 and rating = $2";
+    let count = async |who: &str, rating: &str| desk.test.sql(count, &[&who, &rating]).await[0].get::<_, i32>(0);
+    for _ in 0..200 {
+        if count("Bia", "tema").await == 1 {
+            break;
+        }
+        tokio::time::sleep(Duration::from_millis(50)).await;
+    }
+    assert_eq!(count("Ana", "errada").await, 0);
+    assert_eq!(count("Ana", "boa").await, 200);
+}
+
+#[tokio::test]
 async fn a_dica_a_rever_diz_quantas_pessoas_a_viram() {
     let desk = Desk::new().await;
     let list = shown(desk.files["arte"].iter().filter(|e| e.grid.len() >= 8).take(1));

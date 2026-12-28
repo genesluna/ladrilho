@@ -118,6 +118,7 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
   errados, letras reveladas e pedidos de ajuda. Um botão mostra todas as outras.
 - Só dá para votar em palavra já resolvida. O voto não vale pontos, ninguém na mesa o vê, e votar de novo troca o anterior. Só o
   voto sem motivo não apaga um motivo já dado, nem numa partida seguinte.
+- Quem vota sem conexão não perde o voto: ele vai quando ela volta, se a rodada ainda for a mesma.
 - Só as primeiras 48 pessoas diferentes de cada mesa têm o voto gravado (`LATE`), pelo mesmo motivo do rodízio.
 - `pnpm votes`, com o `pnpm dev` rodando, lista as dicas a rever e quantas pessoas viram cada uma. A que foi reescrita ou saiu do
   arquivo some da lista. Cada navegador conta como uma pessoa, como no rodízio.
