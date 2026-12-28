@@ -1,10 +1,8 @@
-use super::lexicon::Lexicon;
+use super::lexicon::{Lexicon, ROOT};
 use super::{Candidate, Rng};
 
-/// Tamanhos da palavra do canto. As letras dela não cruzam com nada: longa, gastaria a borda inteira.
-const ONE: &[usize] = &[3, 4, 5];
-/// Com duas palavras, as letras sem cruzamento dobram, e elas precisam ser menores.
-const TWO: &[usize] = &[3, 4];
+/// Tamanhos da palavra que segue pela borda. Só a última letra dela cruza com outra: longa, seriam letras demais sem cruzamento.
+const SIZES: [usize; 2] = [3, 4];
 /// Menor lado em que cabem a palavra, a dica do fim dela e o começo da alternância.
 const ROOM: usize = 7;
 
@@ -41,16 +39,16 @@ pub struct Opening<'a> {
 }
 
 impl<'a> Opening<'a> {
-    /// Sorteia as palavras do canto. Como nada cruza com elas, basta o peso: as do tema saem mais, e as cansadas, menos.
+    /// Sorteia as palavras do canto pelo peso: as do tema saem mais, e as cansadas, menos.
     pub fn draw(corner: Corner, lex: &Lexicon, list: &[Candidate<'a>], rng: &mut Rng) -> Self {
-        let mut word = |sizes, not| pick(sizes, not, lex, list, rng);
+        let mut word = |not| pick(not, lex, list, rng);
         match corner {
             Corner::Clue => Opening::default(),
-            Corner::Across => Opening { across: word(ONE, &[]), ..Opening::default() },
-            Corner::Down => Opening { down: word(ONE, &[]), ..Opening::default() },
+            Corner::Across => Opening { across: word(&[]), ..Opening::default() },
+            Corner::Down => Opening { down: word(&[]), ..Opening::default() },
             Corner::Both => {
-                let across = word(TWO, &[]);
-                let down = word(TWO, across);
+                let across = word(&[]);
+                let down = word(across);
                 // Uma sem a outra não fecha: a dica do canto e a da casa 2 × 2 contam com as duas.
                 if across.is_empty() || down.is_empty() {
                     Opening::default()
@@ -69,10 +67,23 @@ impl<'a> Opening<'a> {
         across.or(down).map(|ch| usize::from(ch - b'A'))
     }
 
-    /// Casa encostada numa palavra do canto: só dica, ou a letra ao lado viraria uma palavra sem lugar para a dica.
+    /// Casa encostada numa palavra do canto: só dica, ou a letra ao lado viraria uma palavra sem lugar para a dica. A última letra
+    /// escapa: a palavra que nasce nela é anunciada pela casa de dica seguinte.
     pub fn wall(&self, r: usize, c: usize) -> bool {
-        (r == 1 && self.letter(0, c).is_some() && !self.across.is_empty())
-            || (c == 1 && self.letter(r, 0).is_some() && !self.down.is_empty())
+        let along = |word: &[u8], k: usize| k >= self.from && k + 1 < self.from + word.len();
+        (r == 1 && along(self.across, c)) || (c == 1 && along(self.down, r))
+    }
+
+    /// A última letra da palavra do canto, onde nasce outra que cruza com ela.
+    pub fn is_last(&self, r: usize, c: usize) -> bool {
+        let last = |word: &[u8], k: usize| !word.is_empty() && k + 1 == self.from + word.len();
+        (r == 0 && last(self.across, c)) || (c == 0 && last(self.down, r))
+    }
+
+    /// Só dica, se a sequência vertical (`down`) ou a horizontal que chega aqui tem uma letra: a casa que a anunciaria já anuncia a
+    /// palavra que nasce na última letra do canto.
+    pub fn cuts(&self, r: usize, c: usize, down: bool) -> bool {
+        if down { r == 2 && c > 0 && self.is_last(0, c - 1) } else { c == 2 && r > 0 && self.is_last(r - 1, 0) }
     }
 
     /// A casa à esquerda desta não é dica à espera de uso: é letra da palavra em pé ou a dica que já a anuncia.
@@ -81,12 +92,13 @@ impl<'a> Opening<'a> {
     }
 }
 
-/// Uma palavra de um destes tamanhos, diferente de `not`. Nenhuma, se o banco não tem.
-fn pick<'a>(sizes: &[usize], not: &[u8], lex: &Lexicon, list: &[Candidate<'a>], rng: &mut Rng) -> &'a [u8] {
-    // Primeiro o tamanho: no banco há bem mais palavras de cinco letras que de três.
-    let size = sizes[rng.dice(sizes.len())];
+/// Uma palavra para a borda, diferente de `not` e com uma última letra que comece outra. Nenhuma, se o banco não tem.
+fn pick<'a>(not: &[u8], lex: &Lexicon, list: &[Candidate<'a>], rng: &mut Rng) -> &'a [u8] {
+    // Primeiro o tamanho: no banco há bem mais palavras de quatro letras que de três.
+    let size = SIZES[rng.dice(SIZES.len())];
+    let starts = |grid: &[u8]| lex.nodes[ROOT].mask & (1 << (grid[size - 1] - b'A')) != 0;
     let words = || lex.words.iter().map(|word| (list[word.id as usize].grid, word.weight));
-    let fits = || words().filter(|(grid, _)| grid.len() == size && *grid != not);
+    let fits = || words().filter(|(grid, _)| grid.len() == size && *grid != not && starts(grid));
     let mut left = rng.float() * fits().map(|(_, weight)| weight).sum::<f64>();
     let chosen = fits().find(|(_, weight)| {
         left -= weight;

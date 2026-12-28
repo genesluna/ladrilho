@@ -209,19 +209,23 @@ impl<'a> Search<'a> {
         }
     }
 
-    /// Uma letra de palavra do canto. Só a sequência dela fica aberta: na outra direção vem a dica.
+    /// Uma letra de palavra do canto. Na outra direção vem a dica, menos na última letra: ali nasce a palavra que cruza com ela.
     fn open(&mut self, ch: usize) {
         // A casa do canto pode ser de uma ou de outra: se a seguinte, na linha, também tem letra, é da deitada.
         let across = self.r == 0 && self.opening.letter(0, self.c.max(1)).is_some();
         let node = self.lex.child(if across { self.hn } else { self.v }.max(ROOT), ch);
-        let (nv, nh) = if across { (0, node) } else { (node, 0) };
-        self.add(ch as u8, nv, nh, 0, self.p1, self.p2, NONE, NONE, 0.0);
+        let crossing = if self.opening.is_last(self.r, self.c) { self.lex.child(ROOT, ch) } else { 0 };
+        let (nv, nh) = if across { (crossing, node) } else { (node, crossing) };
+        let f0 = if across && crossing > 0 { MUST } else { 0 };
+        self.add(ch as u8, nv, nh, f0, self.p1, self.p2, NONE, NONE, 0.0);
     }
 
     /// Casas em que a letra não cabe: o canto, o contorno das palavras dele, o que quebraria a alternância das bordas e a última
     /// linha sob uma dica sem uso.
     fn only_clue(&self) -> bool {
-        if self.wall {
+        let one = |node: usize| self.lex.nodes[node].depth == 1;
+        let cut = |down, node| one(node) && self.opening.cuts(self.r, self.c, down);
+        if self.wall || cut(true, self.v) || cut(false, self.hn) {
             return true;
         }
         if self.r == 0 {
@@ -536,10 +540,8 @@ impl<'a> Search<'a> {
     }
 }
 
-/// Dá para ir de qualquer palavra a qualquer outra pelos cruzamentos? As que seguem pela borda, no canto, não cruzam com
-/// nenhuma e ficam fora da conta.
+/// Dá para ir de qualquer palavra a qualquer outra pelos cruzamentos?
 fn connected(words: &[Placement], w: usize, h: usize) -> bool {
-    let words: Vec<&Placement> = words.iter().filter(|p| if p.down { p.col > 0 } else { p.row > 0 }).collect();
     let cells = |p: &Placement| {
         let (at, step, len) = (p.row * w + p.col, if p.down { w } else { 1 }, p.len);
         (0..len).map(move |k| at + k * step)
@@ -556,7 +558,7 @@ fn connected(words: &[Placement], w: usize, h: usize) -> bool {
     let mut n = 0;
     while let Some(id) = queue.pop() {
         n += 1;
-        for i in cells(words[id]) {
+        for i in cells(&words[id]) {
             for &o in &owners[i] {
                 if !seen[o] {
                     seen[o] = true;

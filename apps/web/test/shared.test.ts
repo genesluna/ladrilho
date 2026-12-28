@@ -1,7 +1,5 @@
 import {
-  clueCell,
-  clueExit,
-  clueTurn,
+  clueSpot,
   gridOf,
   hasGroup,
   plain,
@@ -20,53 +18,80 @@ describe('geometria da rodada', () => {
     expect(wordCells(WORDS[CACA], GRIDS)).toEqual([31, 35, 39, 43]);
   });
 
+  const spot = (id: number) => clueSpot(WORDS[id], WORDS, GRIDS);
+
   it('põe a dica logo antes da palavra', () => {
-    expect(clueCell(WORDS[TREM], GRIDS)).toBe(15);
-    expect(clueCell(WORDS[TIO], GRIDS)).toBe(11);
+    expect(spot(TREM)).toEqual({ cell: 15, turn: 'straight', exit: 'right' });
+    expect(spot(TIO)).toEqual({ cell: 11, turn: 'straight', exit: 'down' });
   });
 
   it('na borda a dica dobra a esquina: de cima para a horizontal, da esquerda para a vertical', () => {
-    expect(clueCell(WORDS[TEMPO], GRIDS)).toBe(0);
-    expect(clueCell(WORDS[AMOR], GRIDS)).toBe(1);
-    expect(clueCell(WORDS[GATO], GRIDS)).toBe(30);
-    expect(clueCell(WORDS[CACA], GRIDS)).toBe(30);
-    expect(WORDS.map(clueTurn)).toEqual(['bent', 'bent', 'straight', 'straight', 'bent', 'bent']);
+    expect(spot(TEMPO)).toEqual({ cell: 0, turn: 'bent', exit: 'down' });
+    expect(spot(AMOR)).toEqual({ cell: 1, turn: 'bent', exit: 'right' });
+    expect(spot(GATO)).toEqual({ cell: 30, turn: 'bent', exit: 'down' });
+    expect(spot(CACA)).toEqual({ cell: 30, turn: 'bent', exit: 'right' });
+  });
+
+  /** Cada palavra como [direção, linha, coluna, tamanho], numa grade só. */
+  const spots = (...list: ['A' | 'D', number, number, number][]) => {
+    const words = list.map(([dir, row, col, len]) => ({ on: 0, dir, row, col, len }));
+    return words.map((w) => {
+      const { cell, turn, exit } = clueSpot(w, words, GRIDS);
+      return [cell, turn, exit];
+    });
+  };
+
+  /*
+   *   S O L # A
+   *   # # U . .
+   *   P . Z . .
+   */
+  it('deitada no canto: a dica fica embaixo, e a que nasce na última letra é anunciada da direita', () => {
+    expect(spots(['A', 0, 0, 3], ['D', 0, 2, 3], ['D', 0, 4, 3], ['A', 2, 0, 5])).toEqual([
+      [5, 'back', 'right'],
+      [3, 'back', 'down'],
+      [3, 'bent', 'right'],
+      [5, 'bent', 'down'],
+    ]);
   });
 
   /*
-   *   S O L # A      M # A #
-   *   # # # C .      A # . .
-   *   P . . . .      R # . .
+   *   M # P
+   *   A # .
+   *   R U A
+   *   # . .
+   *   O . .
    */
-  it('a palavra do canto é anunciada do outro lado dela, por uma saída que ninguém mais usa', () => {
-    const sol = { on: 0, dir: 'A', row: 0, col: 0 } as const;
-    expect([clueCell(sol, GRIDS), clueTurn(sol), clueExit(sol)]).toEqual([5, 'back', 'right']);
-    const below = { on: 0, dir: 'A', row: 2, col: 0 } as const;
-    expect([clueCell(below, GRIDS), clueExit(below)]).toEqual([5, 'down']);
-
-    const mar = { on: 1, dir: 'D', row: 0, col: 0 } as const;
-    expect([clueCell(mar, GRIDS), clueTurn(mar), clueExit(mar)]).toEqual([31, 'back', 'down']);
-    const beside = { on: 1, dir: 'D', row: 0, col: 2 } as const;
-    expect([clueCell(beside, GRIDS), clueExit(beside)]).toEqual([31, 'right']);
+  it('em pé no canto: a dica fica à direita, e a que nasce na última letra é anunciada de baixo', () => {
+    expect(spots(['D', 0, 0, 3], ['A', 2, 0, 3], ['D', 0, 2, 3], ['A', 4, 0, 3])).toEqual([
+      [1, 'back', 'down'],
+      [15, 'back', 'right'],
+      [1, 'bent', 'right'],
+      [15, 'bent', 'down'],
+    ]);
   });
 
   /*
    *   # S O L #
-   *   M # # # C
-   *   A # . . .
+   *   M # # U .
+   *   A # . Z .
+   *   R U A . .
+   *   # . . . .
    */
-  it('com uma deitada e uma em pé a partir do canto, cada uma tem a sua casa de dica', () => {
-    const sol = { on: 0, dir: 'A', row: 0, col: 1 } as const;
-    expect([clueCell(sol, GRIDS), clueTurn(sol), clueExit(sol)]).toEqual([0, 'straight', 'right']);
-    const mar = { on: 0, dir: 'D', row: 1, col: 0 } as const;
-    expect([clueCell(mar, GRIDS), clueTurn(mar), clueExit(mar)]).toEqual([6, 'back', 'down']);
+  it('uma deitada e uma em pé a partir do canto: a segunda é anunciada da direita', () => {
+    expect(spots(['A', 0, 1, 3], ['D', 1, 0, 3], ['D', 0, 3, 3], ['A', 3, 0, 3])).toEqual([
+      [0, 'straight', 'right'],
+      [6, 'back', 'down'],
+      [4, 'back', 'down'],
+      [20, 'back', 'right'],
+    ]);
   });
 
   it('nenhuma dica cai sobre letra nem fora da grade da palavra', () => {
     const letters = new Set(WORDS.flatMap((w) => wordCells(w, GRIDS)));
     for (const w of WORDS) {
-      expect(letters.has(clueCell(w, GRIDS))).toBe(false);
-      expect(gridOf(clueCell(w, GRIDS), GRIDS)).toBe(w.on);
+      expect(letters.has(spot(w.id).cell)).toBe(false);
+      expect(gridOf(spot(w.id).cell, GRIDS)).toBe(w.on);
     }
   });
 

@@ -7,17 +7,22 @@ fn ask(themes: Vec<ThemeId>, level: u8, seen: Vec<Seen>) -> Ask {
     Ask { themes, pages: vec![PageKind::Inteira, PageKind::Dividida], level, seen }
 }
 
-/// A dica fica antes da primeira letra ou, na borda, dobra a esquina. A de quem segue pela borda a partir do canto fica do outro
-/// lado da palavra.
-fn clue_cell(row: usize, col: usize, down: bool, w: usize) -> usize {
-    let start = row * w + col;
-    match (row, col) {
-        (_, 0) if down => start + 1,
-        (0, 0) => w,
-        (0, _) => start - 1,
-        (_, 0) => start - w,
-        _ => start - if down { w } else { 1 },
+fn cells_of(v: &WordView, w: usize) -> impl Iterator<Item = usize> {
+    let (start, step) = (v.row * w + v.col, if v.dir == Dir::D { w } else { 1 });
+    (0..v.len).map(move |k| start + k * step)
+}
+
+/// A dica fica antes da primeira letra ou, na borda, dobra a esquina. Sem casa ali, ou com uma letra nela, fica do outro lado.
+fn clue_cell(v: &WordView, letters: &HashSet<usize>, w: usize) -> usize {
+    let (start, down) = (v.row * w + v.col, v.dir == Dir::D);
+    let edge = if down { v.row == 0 } else { v.col == 0 };
+    let above = down != edge;
+    let inside = if above { v.row > 0 } else { v.col > 0 };
+    let before = start.wrapping_sub(if above { w } else { 1 });
+    if inside && !letters.contains(&before) && !(down && v.col == 0) {
+        return before;
     }
+    start + if down { 1 } else { w }
 }
 
 /// Depois das palavras do canto, se houver, a borda alterna dica e letra?
@@ -34,19 +39,19 @@ fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
         let unique: HashSet<&str> = round.words.iter().map(|w| w.grid.as_str()).collect();
         assert_eq!((round.grids.len(), unique.len()), (3, round.words.len()));
         for (on, g) in round.grids.iter().enumerate() {
+            let words: Vec<_> = round.words.iter().filter(|w| w.view.on == on).collect();
             let mut cells = vec![' '; g.w * g.h];
-            for w in round.words.iter().filter(|w| w.view.on == on) {
-                let (v, down) = (&w.view, w.view.dir == Dir::D);
-                let start = v.row * g.w + v.col;
-                let clue = clue_cell(v.row, v.col, down, g.w);
-                assert!(!cells[clue].is_ascii_uppercase());
-                cells[clue] = '#';
-                for (k, ch) in w.grid.chars().enumerate() {
-                    let i = start + k * if down { g.w } else { 1 };
+            for w in &words {
+                for (i, ch) in cells_of(&w.view, g.w).zip(w.grid.chars()) {
                     assert!(cells[i] == ' ' || cells[i] == ch, "{} não cruza", w.grid);
                     cells[i] = ch;
                 }
             }
+            let letters = cells.iter().enumerate().filter(|(_, x)| **x != ' ').map(|(i, _)| i).collect();
+            for w in &words {
+                cells[clue_cell(&w.view, &letters, g.w)] = '#';
+            }
+            assert!(letters.iter().all(|&i| cells[i] != '#'), "dica sobre letra");
             assert!(!cells.contains(&' '), "casa vazia");
             assert!(alternates(&cells[..g.w]), "a primeira linha alterna");
             assert!(alternates(&cells.iter().step_by(g.w).copied().collect::<Vec<_>>()), "a primeira coluna alterna");
