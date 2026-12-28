@@ -189,6 +189,9 @@ export function askOpen(word: number) {
 
 /** A opinião sobre a dica vai só para o servidor: ninguém na mesa a vê. */
 export function rate(word: number, rating: Rating) {
+  const given = get().ratings[word];
+  // Tocar de novo em "Dica ruim" só reabre a pergunta: o motivo já dado diz mais que o voto sem motivo.
+  if (rating === 'ruim' && given && given !== 'boa') return;
   set({ ratings: { ...get().ratings, [word]: rating } });
   send({ t: 'rate', word, rating });
 }

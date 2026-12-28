@@ -213,10 +213,11 @@ impl Db {
         Ok(())
     }
 
-    /// Um voto por pessoa e dica: votar de novo troca o anterior.
+    /// Um voto por pessoa e dica: votar de novo troca o anterior. Só o voto sem motivo não apaga um motivo já dado.
     pub async fn rate(&self, person: &str, word: &Used, themes: &[ThemeId], rating: &str) -> Result<(), Error> {
         let sql = "insert into clue_votes (person, grid, clue, themes, rating) values ($1, $2, $3, $4, $5)
-             on conflict (person, grid, clue) do update set rating = excluded.rating, themes = excluded.themes, voted_at = excluded.voted_at";
+             on conflict (person, grid, clue) do update set rating = excluded.rating, themes = excluded.themes, voted_at = excluded.voted_at
+             where excluded.rating <> 'ruim' or clue_votes.rating in ('boa', 'ruim')";
         self.pool.get().await?.execute(sql, &[&person, &word.grid, &word.clue, &themes.join("+"), &rating]).await?;
         Ok(())
     }

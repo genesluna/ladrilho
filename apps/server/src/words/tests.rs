@@ -387,8 +387,14 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
     for (who, word, themes, rating) in [
         ("Ana", bad, &["arte", "brasil"][..], "ruim"),
         ("Ana", bad, &["arte", "brasil"], "confusa"),
+        // O voto sem motivo não apaga o motivo que ela já deu.
+        ("Ana", bad, &["arte"], "ruim"),
+        ("Bia", bad, &["arte"], "errada"),
         ("Bia", bad, &["arte"], "boa"),
+        ("Ana", good, &["arte"], "confusa"),
         ("Ana", good, &["arte"], "boa"),
+        ("Bia", good, &["arte"], "boa"),
+        ("Bia", good, &["arte"], "ruim"),
         ("Ana", &rewritten, &["arte"], "errada"),
     ] {
         db.rate(who, word, themes, rating).await.unwrap();
@@ -399,7 +405,7 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
     assert_eq!(opened, [(stuck.grid.as_str(), stuck.clue.as_str(), 2)]);
 
     let votes = desk.test.sql("select grid, clue, person, themes, rating from clue_votes", &[]).await;
-    assert_eq!(votes.len(), 4);
+    assert_eq!(votes.len(), 5);
     let votes: HashSet<[&str; 5]> = votes.iter().map(|r| std::array::from_fn(|k| r.get(k))).collect();
     assert_eq!(
         votes,
@@ -407,6 +413,7 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
             [&bad.grid, &bad.clue, "Ana", "arte+brasil", "confusa"],
             [&bad.grid, &bad.clue, "Bia", "arte", "boa"],
             [&good.grid, &good.clue, "Ana", "arte", "boa"],
+            [&good.grid, &good.clue, "Bia", "arte", "ruim"],
             [&gone.grid, "Já reescrita", "Ana", "arte", "errada"],
         ])
     );
@@ -419,8 +426,11 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
         opened,
         votes: votes.iter().map(|&(id, n)| (id.into(), n)).collect(),
     };
-    let expected = [review(stuck, 2, &[]), review(bad, 0, &[("confusa", 1), ("boa", 1)])];
-    assert_eq!(db.to_review().await.unwrap(), expected);
+    let list = db.to_review().await.unwrap();
+    assert_eq!(list.len(), 3);
+    assert_eq!(list[0], review(stuck, 2, &[]));
+    assert!(list.contains(&review(bad, 0, &[("confusa", 1), ("boa", 1)])));
+    assert!(list.contains(&review(good, 0, &[("ruim", 1), ("boa", 1)])));
 }
 
 /// Pontos, palavras e erros de uma pessoa em cada tema.
