@@ -9,16 +9,15 @@ const PREFIX = 'qualitygate.';
 export const DEFAULTS = {
   'coverage.threshold': '60',
   'coverage.blocking': 'true',
-  'coverage.workspaces': 'packages/engine,apps/nest-server,apps/web',
-  'coverage.sourceRoots':
-    'packages/engine/src,packages/shared/src,apps/nest-server/src,apps/web/src',
+  'coverage.workspaces': 'apps/web',
+  'coverage.sourceRoots': 'packages/shared/src,apps/web/src',
   'coverage.exclusions': '',
   'smells.globs': '*.ts,*.tsx',
   'smells.cognitiveComplexity': '15',
-  'duplication.paths': 'packages/engine/src,packages/shared/src,apps/nest-server/src,apps/web/src',
+  'duplication.paths': 'packages/shared/src,apps/server-rust/src,apps/web/src',
   'sast.configs': 'p/typescript,p/javascript,p/security-audit',
   'sast.paths':
-    'packages/engine/src,packages/shared/src,apps/nest-server/src,apps/web/src,scripts,deploy,Dockerfile,.github/workflows',
+    'packages/shared/src,apps/server-rust,apps/web/src,scripts,deploy,Dockerfile,.github/workflows',
   enforce: 'false',
 };
 

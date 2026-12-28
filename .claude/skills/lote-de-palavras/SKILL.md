@@ -5,7 +5,7 @@ description: Escreve palavras e dicas novas para um tema do Ladrilho e as passa 
 
 # Lote de palavras
 
-Leia antes [GUIA.md](../../../apps/nest-server/words/GUIA.md): lá estão o padrão da resposta, da dica e do nível, e as cinco
+Leia antes [GUIA.md](../../../words/GUIA.md): lá estão o padrão da resposta, da dica e do nível, e as cinco
 perguntas. Aqui está só a ordem do trabalho.
 
 **Os filtros são o mínimo, e não a meta.** O acervo cresce sem perder o nível que já tem. Lote pequeno e bom vale mais que lote
@@ -24,7 +24,7 @@ Rode `pnpm words check <tema>`. Sem outro pedido, prefira nesta ordem:
 Antes de escrever a dica de uma resposta, procure-a no banco inteiro e parta de um ângulo que nenhum tema usou:
 
 ```sh
-grep -inE "^v.{1,2}nus\|" apps/nest-server/words/*.txt
+grep -inE "^v.{1,2}nus\|" words/*.txt
 ```
 
 Maiúscula e acento variam de um arquivo para outro, e `.{1,2}` no lugar da letra acentuada acha as duas formas.
@@ -76,7 +76,7 @@ Copie as respostas para a pasta do lote sem mudar nada. Se ele abriu outro arqui
 ### Leitor crítico
 
 > Você é o leitor crítico de um lote de dicas para cruzadas diretas brasileiras, que você não escreveu. Leia "Dica", "Nível" e
-> "As cinco perguntas" em `apps/nest-server/words/GUIA.md`, e depois `<pasta do lote>/leitura.txt`. Não abra outros arquivos da pasta
+> "As cinco perguntas" em `words/GUIA.md`, e depois `<pasta do lote>/leitura.txt`. Não abra outros arquivos da pasta
 > do lote e não use scripts: leia uma a uma.
 >
 > Cada item é `número|resposta|dica|nível`, seguido das dicas que a resposta já tem no banco. Responda às cinco perguntas, na
@@ -88,7 +88,7 @@ Copie as respostas para a pasta do lote sem mudar nada. Se ele abriu outro arqui
 ### Releitura
 
 Esta é sua, e não de um subagente. Leia `finalistas.txt` ao lado de umas quarenta dicas que o tema já tem e da
-[régua do guia](../../../apps/nest-server/words/GUIA.md#a-régua-da-releitura). Corte o que ficaria abaixo delas na mesma grade, o fato em
+[régua do guia](../../../words/GUIA.md#a-régua-da-releitura). Corte o que ficaria abaixo delas na mesma grade, o fato em
 que você não poria a mão no fogo, a que repete a cena de outra do lote e a segunda dica mais fraca que a primeira. Grave
 `número|motivo`, um por linha, em `cortes.txt`. Se nada cair, grave o arquivo vazio e diga isso no PR.
 
@@ -106,7 +106,7 @@ disserem `nenhum`, vai para `curtas.txt`. Confira a escolha deles: comida de ver
 ## 4. Incluir
 
 ```sh
-cat .data/lotes/<tema>-<n>/aprovadas.txt >> apps/nest-server/words/<tema>.txt
+cat .data/lotes/<tema>-<n>/aprovadas.txt >> words/<tema>.txt
 pnpm words check <tema>
 pnpm words:new
 pnpm cargo test --example words

@@ -189,10 +189,6 @@ export const THEMES = [
   { id: 'design', name: 'Design', group: 'oficio', blurb: 'Tipos, telas e escolas' },
   { id: 'gestao', name: 'Projetos', group: 'oficio', blurb: 'Leis, ritos e prazos' },
 ] as const;
-/** Temas do ofício: aparecem dosados na Mistura. */
-export const CRAFT_THEMES: readonly string[] = THEMES.filter((t) => t.group === 'oficio').map(
-  (t) => t.id,
-);
 export type ThemeId = (typeof THEMES)[number]['id'];
 
 /** Temas da rodada em ordem fixa e sem repetição; vazio ou com Mistura, vale só a Mistura. */
@@ -249,10 +245,6 @@ export const SCENERIES = [
 export type SceneryId = (typeof SCENERIES)[number]['id'];
 /** A escolha da mesa: um cenário ou deixar que os temas decidam. */
 export type SceneryPick = SceneryId | 'auto';
-
-export function isSceneryPick(v: unknown): v is SceneryPick {
-  return v === 'auto' || SCENERIES.some((s) => s.id === v);
-}
 
 /** No automático vale o sorteio da mesa, entre os cenários que mais combinam com os temas. */
 export function sceneryOf(pick: SceneryPick, themes: readonly ThemeId[], draw: number): SceneryId {

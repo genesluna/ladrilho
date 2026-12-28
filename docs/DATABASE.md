@@ -116,8 +116,8 @@ banco.
   seguinte.
 - **Cada migração vale inteira ou não vale.** O Postgres roda os comandos dela juntos, e uma falha no meio desfaz todos. A
   exceção é a queda entre a migração e a anotação do número dela: por isso, onde der, use `if not exists`.
-- **Só em `db.rs`.** A lista do servidor antigo, em `apps/nest-server/src/db/db.ts`, parou nas seis primeiras, e um teste
-  confere que as duas começam iguais: os bancos que ele criou já as têm aplicadas.
+- **Um teste guarda a assinatura de cada uma.** Migração nova acrescenta a sua ao fim de `SIGNED`; se ele acusar outra, uma que
+  os bancos já aplicaram foi mudada.
 
 Cada teste de banco cria um Postgres vazio e aplica todas elas. Para experimentar numa cópia local, rode `pnpm dev`;
 `docker compose -f apps/server-rust/compose.yaml down -v` recomeça do zero.

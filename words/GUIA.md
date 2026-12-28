@@ -72,7 +72,7 @@ ou para `curtas.txt`. Por isso não há cota por tema: cada um recebe só o que 
 
 Um lote passa por três filtros e pela releitura antes de entrar, e **quem sai não volta reescrito**: escreva com sobra, duas vezes e meia
 o que você quer. O roteiro completo, com o que dizer a cada leitor, está na skill
-[lote-de-palavras](../../../.claude/skills/lote-de-palavras/SKILL.md).
+[lote-de-palavras](../.claude/skills/lote-de-palavras/SKILL.md).
 
 1. **Regras.** O conferidor, com os avisos valendo como erro, e nenhuma palavra cheia em comum com outra dica da resposta.
 2. **Prova às cegas.** Quem não viu a resposta recebe a dica, o tamanho e, fora da leve, metade das letras. Tem de chegar à

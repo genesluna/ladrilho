@@ -110,7 +110,7 @@ jobs:
             Dockerfile .dockerignore compose.yaml .github/workflows/ci.yml \
             package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.base.json \
             apps/server-rust/Cargo.toml apps/server-rust/Cargo.lock apps/server-rust/src \
-            apps/nest-server/package.json apps/nest-server/words apps/web packages e2e/package.json \
+            words apps/web packages e2e/package.json \
             ':(exclude)*.md'
           then
             echo 'igual=sim' >> "$GITHUB_OUTPUT"

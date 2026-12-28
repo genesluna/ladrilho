@@ -126,12 +126,12 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
 
 ## Palavras
 
-Como escrever respostas e dicas está em [GUIA.md](../apps/nest-server/words/GUIA.md). Aqui está como elas são sorteadas, em
+Como escrever respostas e dicas está em [GUIA.md](../words/GUIA.md). Aqui está como elas são sorteadas, em
 `Bank::draw`, no servidor.
 
 ### Origem
 
-Ao subir, o servidor alinha o banco com os arquivos `apps/nest-server/words/*.txt`. O que saiu do arquivo é desativado, não
+Ao subir, o servidor alinha o banco com os arquivos `words/*.txt`. O que saiu do arquivo é desativado, não
 apagado, e linhas com `origin = 'manual'` nunca são sobrescritas.
 
 Um tema novo precisa do arquivo `<id>.txt` e de um item em `THEMES`, em `packages/shared`.

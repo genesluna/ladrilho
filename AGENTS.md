@@ -5,7 +5,7 @@ novo, cliente em TypeScript e servidor em Rust, que roda no Docker. Para instala
 
 **O que faz este jogo ser bom ou ruim é a qualidade das palavras e das dicas.** É o nosso foco e o nosso diferencial: grade,
 cena, som e código existem para levar uma boa dica à mesa. Entre duas tarefas, a que melhora o acervo vem antes; e nenhuma
-quantidade compensa dica fraca, errada ou repetida. A régua está no [GUIA.md](apps/nest-server/words/GUIA.md#a-régua-da-releitura).
+quantidade compensa dica fraca, errada ou repetida. A régua está no [GUIA.md](words/GUIA.md#a-régua-da-releitura).
 
 Aqui fica só o que vale para qualquer tarefa. Leia o documento do assunto **antes** de mexer nele, e atualize-o no mesmo PR
 se a mudança o desmentir:
@@ -17,7 +17,7 @@ se a mudança o desmentir:
 | Servidor | [apps/server-rust/README.md](apps/server-rust/README.md) |
 | Tabela, consulta ou migração | [docs/DATABASE.md](docs/DATABASE.md) |
 | Nomes, datas e tempo, testes | [docs/CONVENTIONS.md](docs/CONVENTIONS.md) |
-| Palavras e dicas | [apps/nest-server/words/GUIA.md](apps/nest-server/words/GUIA.md) |
+| Palavras e dicas | [words/GUIA.md](words/GUIA.md) |
 | Commit, PR, teste com várias pessoas ou roteiro de `e2e/` | [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) |
 
 ## Regras de jogo inquebráveis
@@ -54,11 +54,9 @@ parecer exigir quebrar uma delas, pare e pergunte.
 | `apps/server-rust/src/contract.rs` | O espelho, em Rust, de `packages/shared` |
 | `apps/server-rust/src/engine/` | Gerador das grades: `lexicon.rs` dá nota às palavras, `search.rs` busca a grade. Não conhece servidor, tela nem banco |
 | `apps/server-rust/src/words/` e `db.rs` | Leitura dos arquivos, sorteio, histórico, ranking e tabelas |
-| `apps/nest-server/words/*.txt` | Banco de palavras |
+| `words/*.txt` | Banco de palavras |
 | `apps/server-rust/examples/` | As medidas do sorteio e do gerador: `bench.rs`, `levels.rs` e `repeat.rs` |
 | `apps/server-rust/examples/words/` | Ferramentas de quem escreve dicas |
-| `packages/engine/` | Gerador antigo, em TypeScript, usado só pelo servidor antigo |
-| `apps/nest-server/` (o resto) | O servidor antigo, em NestJS, **depreciado**. Nada novo entra ali: veja o [README](apps/nest-server/README.md) |
 | `apps/web/src/game/` | Estado, rede, teclado, som e voz |
 | `apps/web/src/scene/` | Cena 3D |
 | `apps/web/src/ui/` | Telas e painéis em React |
@@ -70,7 +68,7 @@ pnpm dev                                        # cliente em 5173, servidor em 3
 pnpm format                                     # formata tudo com o Prettier; o commit já formata o que leva
 pnpm lint                                       # erros que os tipos não pegam e os code smells do quality gate
 pnpm check                                      # tipos em todos os pacotes
-pnpm test                                       # cliente, palavras e ferramentas
+pnpm test                                       # o cliente
 pnpm cargo test                                 # o servidor e as dicas; `pnpm cargo test room` roda só os de `room`
 pnpm cargo fmt                                  # formata o Rust
 pnpm cargo clippy --all-targets                 # o linter do Rust
@@ -80,7 +78,6 @@ pnpm words batch dev .data/lotes/dev-1          # passa um lote de candidatas pe
 pnpm cargo run --release --example levels dev qa  # o que cada dificuldade põe na grade
 pnpm cargo run --release --example repeat dev+qa+gestao 2 20 168  # quanto as palavras se repetem em 20 rodadas, uma por semana
 pnpm votes                                      # as dicas que travaram uma mesa ou receberam voto ruim, com o `pnpm dev` rodando
-pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal
 pnpm cargo run --release --example bench        # tempo do gerador e o que ele põe na grade, em 60 rodadas
 pnpm build                                      # só o cliente; o servidor é compilado no Dockerfile
 pnpm qg                                         # quality gate do que está commitado, contra a origin/dev
@@ -96,8 +93,6 @@ Estas mudanças pedem a comparação de um comando antes e depois; o porquê est
 - gerador: `bench`;
 - níveis das palavras ou tabela `FIT`: `levels`;
 - rodízio (`TIRED`, `REST_DAYS`, `HALF`), `TINY_COST`, `SHORT_COST` ou muitas respostas curtas novas: `repeat`.
-
-Os três medem o sorteio e o gerador do jogo, em Rust. Os de TypeScript pararam no tempo, e não é preciso mexer neles.
 
 ## Convenções
 

@@ -1,4 +1,4 @@
-//! As variáveis de ambiente, lidas uma vez só, na partida. Os nomes e os padrões são os do servidor em TypeScript.
+//! As variáveis de ambiente, lidas uma vez só, na partida. A lista completa está em `.env.example`.
 use std::env;
 use std::path::PathBuf;
 

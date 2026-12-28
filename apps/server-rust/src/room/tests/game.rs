@@ -1,4 +1,4 @@
-//! A partida com as palavras de verdade. Porte de `room.test.ts`, teste a teste e na mesma ordem.
+//! A partida com as palavras de verdade.
 use super::*;
 
 /// Ana, que é a anfitriã, e Bia, que pediu a mesma cor e o mesmo bicho.
@@ -420,7 +420,6 @@ fn o_nivel_vai_para_o_sorteio_e_para_o_historico_e_so_vale_um_que_exista() {
     assert_eq!(table.room.view().options.level, 3);
     table.start();
     assert_eq!(table.asked.iter().map(|a| a.level).collect::<Vec<_>>(), [3]);
-    // O teste em TypeScript promete o histórico no nome, mas não o confere.
     table.finish_page(0);
     assert_eq!(table.finished[0].level, 3);
 }

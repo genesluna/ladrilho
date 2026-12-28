@@ -99,8 +99,7 @@ migrações de verdade. Os de mesa usam o relógio parado do tokio: cinco minuto
 Alguns leem o lado de fora da pasta, e quebram quando os dois se separam:
 
 - `contract.rs` contra as listas de `packages/shared`;
-- `db.rs` contra as migrações do servidor antigo, que os bancos já têm aplicadas;
-- os testes de `examples/words` contra as dicas do jogo.
+- os testes de `examples/words` contra as dicas de `words/`.
 
 ## Medir o gerador
 
@@ -121,7 +120,7 @@ mudança que é só de velocidade, ela precisa ficar igual.
 Para medir a espera com várias mesas começando juntas, suba o servidor e rode:
 
 ```sh
-pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/load.ts http://localhost:3001 10
+node apps/server-rust/load.ts http://localhost:3001 10
 ```
 
 O terceiro número, se houver, é quanto as mesas ficam na sala de espera antes do clique, em milissegundos: com 300, o padrão, nenhuma

@@ -2,9 +2,9 @@
  * Quanto se espera quando várias mesas começam juntas, e se quem já está jogando sente. O último número é quanto elas ficam na
  * sala de espera antes do clique, em milissegundos: a rodada é montada nesse tempo.
  *
- *   pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/load.ts http://localhost:3102 10 5000
+ *   node apps/server-rust/load.ts http://localhost:3001 10 5000
  */
-import type { ServerMsg } from '../../../packages/shared/src/index.ts';
+import type { ServerMsg } from '../../packages/shared/src/index.ts';
 
 const [base, count = '10', lobby = '300'] = process.argv.slice(2);
 

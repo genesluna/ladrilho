@@ -37,7 +37,7 @@ Não use "duplicar aba", que copia a sessão e toma o lugar da original.
 pnpm format                               # formata o código com o Prettier
 pnpm lint                                 # erros que os tipos não pegam
 pnpm check                                # tipos
-pnpm test                                 # cliente, palavras e ferramentas
+pnpm test                                 # o cliente
 pnpm cargo test                           # o servidor e as dicas: regras da mesa, sorteio, gerador e banco
 pnpm words check                          # confere as dicas; aceita nomes de temas
 ```
@@ -159,9 +159,7 @@ docker compose start app
 | --- | --- |
 | `apps/web` | Cliente: Vite, React e three.js |
 | `apps/server-rust` | Servidor em Rust: WebSocket, regras da mesa, gerador das grades, Postgres; em produção também entrega o cliente ([README](apps/server-rust/README.md)) |
-| `apps/nest-server` | Servidor antigo, em NestJS, **depreciado** ([o que ainda se usa](apps/nest-server/README.md)) |
-| `apps/nest-server/words` | Banco de palavras, um arquivo por tema ([guia](apps/nest-server/words/GUIA.md)) |
-| `packages/engine` | Gerador antigo das grades, em TypeScript, usado só pelo servidor antigo |
+| `words` | Banco de palavras, um arquivo por tema ([guia](words/GUIA.md)) |
 | `packages/shared` | Protocolo e constantes comuns ao cliente e ao servidor |
 | `e2e` | Roteiros de Playwright |
 | `deploy` | Configuração do Caddy e job do Nomad |
