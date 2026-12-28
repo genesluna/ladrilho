@@ -77,12 +77,14 @@ convertida em texto uma vez só.
 
 ## Como uma rodada nasce
 
-1. A mesa pede uma rodada e continua atendendo.
+1. A mesa pede a rodada antes do clique, depois de 1 segundo sem mudar as opções nem as pessoas (`Table::foresee`), e continua
+   atendendo. O pedido (`Order`) diz tudo o que decide a rodada: se ele muda, a mesa solta o que pediu e pede de novo.
 2. `words/` busca no Postgres o que as pessoas da mesa já viram. As dicas já estão na memória.
 3. O pedido entra na fila do gerador, uma thread só, que sorteia as candidatas e monta uma rodada por vez. Isso ocupa um núcleo por
    mais de 100 ms; a VPS tem dois, e o outro fica para quem está jogando.
-4. Para cada lugar da rodada, ele monta cinco grades e fica com a melhor. Se outra mesa entra na fila, para de comparar e atende.
-5. A rodada volta para a mesa. Se ela esvaziou enquanto isso, o gerador pula o pedido.
+4. Para cada lugar da rodada, ele monta cinco grades e fica com a melhor. Se alguém que já clicou entra na fila,
+   ele para de comparar e o atende antes das rodadas adiantadas (`Hurry`).
+5. A rodada volta para a mesa e espera o clique. Se a mesa desistiu dela enquanto isso, o gerador pula o pedido.
 
 A memória das dicas é relida a cada 5 minutos: é quanto uma edição feita à mão no banco pode demorar para valer.
 
@@ -107,6 +109,9 @@ Para medir a espera com várias mesas começando juntas, suba o servidor e rode:
 ```sh
 pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/load.ts http://localhost:3001 10
 ```
+
+O terceiro número, se houver, é quanto as mesas ficam na sala de espera antes do clique, em milissegundos: com 300, o padrão, nenhuma
+rodada foi montada antes.
 
 Na VPS, ARM de 2 núcleos, com 512 MB para o servidor, em 27/12/2026:
 

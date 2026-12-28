@@ -97,10 +97,11 @@ sequenceDiagram
     B->>S: join com o código
     S-->>B: welcome
     S-->>A: player (Bia sentou)
+    Note over S: 1 s sem mudanças: sorteia palavras e monta todas as páginas
     A->>S: start
     S-->>A: dealing
     S-->>B: dealing
-    Note over S: sorteia palavras e monta todas as páginas
+    Note over S: usa a rodada pronta, ou espera por ela
     S-->>A: game (só a primeira página, sem respostas)
     S-->>B: game
     B->>S: set (casa, letra)
