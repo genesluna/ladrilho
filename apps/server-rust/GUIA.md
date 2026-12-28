@@ -36,8 +36,7 @@ cada uma é uma **tarefa** com uma **fila**, e só ela mexe no que é dela:
 
 ```text
 conexão da Ana ──┐
-conexão da Bia ──┼──> fila da mesa ──> Table (dona da Room e dos lugares) ──> fila de saída de cada conexão
-gerador ─────────┘
+conexão da Bia ──┴──> fila da mesa ──> Table (dona da Room e dos lugares) ──> fila de saída de cada conexão
 ```
 
 O coração é o laço de `Table::run`:
@@ -45,11 +44,12 @@ O coração é o laço de `Table::run`:
 ```rust
 tokio::select! {
     Some(event) = inbox.recv() => self.on(event),
+    round = drawn(&mut self.drawing) => self.dealt(round),
     () = sleep_until(wake), if tem_hora_marcada => self.tick(),
 }
 ```
 
-É o equivalente a um `Promise.race` entre "chegou um pedido" e "deu a hora". Dentro de uma mesa tudo continua em sequência, como
+É o equivalente a um `Promise.race` entre "chegou um pedido", "a rodada ficou pronta" e "deu a hora". Dentro de uma mesa tudo continua em sequência, como
 no Node; entre mesas, tudo corre em paralelo. Uma tarefa parada custa alguns kilobytes, e não uma thread.
 
 Consequências que valem conhecer:
@@ -58,6 +58,8 @@ Consequências que valem conhecer:
   Some o `clearTimeout` esquecido, e nenhum temporizador velho dispara sobre um estado novo.
 - **Perguntar é mandar um envelope com resposta.** Para entrar, a conexão manda `Event::Join` com um `oneshot`, um canal de uma
   mensagem só, e espera por ele. É uma `Promise` cujo `resolve` viaja dentro do pedido.
+- **Cancelar é soltar.** Uma `Promise` corre até o fim mesmo que ninguém a espere. Um futuro só anda enquanto alguém o guarda: quando
+  a mesa esvazia, ela solta a rodada que pediu, e o gerador pula o pedido.
 - **A única tranca** é a do registro em `Tables`, que acha a mesa pelo código. Ela dura uma consulta ao mapa e nunca atravessa um
   `await`: o compilador recusaria, porque a tarefa poderia continuar em outra thread com a tranca na mão.
 - **Um erro grave fica na mesa em que aconteceu.** Se uma tarefa morrer, o `impl Drop for Table` a tira do registro, e as outras
@@ -71,7 +73,7 @@ O `ws` do Node entrega eventos: `on('message')`, `on('close')`. Aqui a conexão 
 `socket.split()` separa a leitura da escrita, e cada metade vai para uma tarefa:
 
 - **Quem escreve** só esvazia uma fila. Um navegador lento atrasa a própria fila, e não a mesa.
-- **Quem lê** cuida do limite de mensagens, do ping a cada 25 s, e repassa o resto à mesa.
+- **Quem lê** cuida do limite de mensagens, do ping a cada 25 s, que precisa voltar com o mesmo conteúdo, e repassa o resto à mesa.
 
 A mesa não conhece o socket, só um `Conn`, que é a ponta da fila. Por isso os testes criam conexões sem rede nenhuma.
 
@@ -115,6 +117,7 @@ mais de 100 ms, e por isso roda numa thread comum, em `words/generator.rs`, com 
 | Banco no desenvolvimento | Postgres embutido (PGlite) se faltar `DATABASE_URL` | `DATABASE_URL` é obrigatória |
 | Palavras editadas à mão no Postgres | Valem na rodada seguinte | Valem em até 5 minutos, quando a memória é relida |
 | Número mandado como texto (`"word": "3"`) | Às vezes aceito, por acaso | Recusado; o cliente não manda isso |
+| Mesa que esvazia enquanto a rodada é montada | A partida começa sem ninguém, e quem chega a encontra em curso | Desiste da rodada; quem chega começa quando quiser |
 | Mensagem ilegível | Não conta no limite por segundo | Conta |
 | Mensagem maior que 64 KB | Fecha com 1009 | Fecha sem código (1006); o cliente reconecta nos dois casos |
 

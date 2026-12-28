@@ -35,3 +35,19 @@ fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
         }
     }
 }
+
+#[test]
+fn linha_estragada_no_postgres_fica_de_fora_e_as_outras_continuam() {
+    let clue = |grid: &str, level| Clue {
+        answer: grid.into(),
+        grid: grid.into(),
+        clue: "Escrita à mão".into(),
+        theme: "dev".into(),
+        level,
+        word_at: None,
+        clue_at: None,
+    };
+    let bank = Bank::new(vec![clue("SOL", 4), clue("LUA", 1), clue("MAR", 0), clue("açaí", 2), clue("", 2)]);
+    assert_eq!(bank.clues.iter().map(|c| c.grid.as_str()).collect::<Vec<_>>(), ["LUA"]);
+    assert_eq!(bank.draw(&ask(vec!["dev"], 2, vec![]), &mut Rng::new(1)).len(), 1);
+}

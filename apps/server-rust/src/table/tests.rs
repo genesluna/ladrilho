@@ -10,7 +10,7 @@ use crate::engine::Rng;
 use crate::room::MatchRecord;
 use crate::tables;
 use crate::words::testing::BANK;
-use crate::words::{Ask, Drawing, Library, Words};
+use crate::words::{Ask, Library, Words};
 
 /// Mesas de verdade, com um banco que nunca responde: o histórico falha, e o jogo segue.
 fn tables() -> Arc<Tables> {
@@ -166,6 +166,26 @@ impl Library for Notes {
     fn rate(&self, person: String, _: Used, _: Vec<ThemeId>, rating: String) {
         self.votes.lock().unwrap().push((person, rating));
     }
+
+    fn opened(&self, _: Used) {}
+
+    fn record(&self, _: MatchRecord) {}
+}
+
+/// Um gerador que nunca termina: guarda por onde responderia, e assim se vê quem ainda espera.
+#[derive(Default)]
+struct Stuck(Mutex<Vec<oneshot::Sender<Option<Round>>>>);
+
+impl Library for Stuck {
+    fn round(self: Arc<Self>, _: Vec<ThemeId>, _: Vec<PageKind>, _: u8, _: Vec<String>) -> Drawing {
+        let (reply, round) = oneshot::channel();
+        self.0.lock().unwrap().push(reply);
+        Box::pin(async { round.await.ok()? })
+    }
+
+    fn touch(&self, _: Vec<Used>, _: Vec<String>) {}
+
+    fn rate(&self, _: String, _: Used, _: Vec<ThemeId>, _: String) {}
 
     fn opened(&self, _: Used) {}
 
@@ -419,4 +439,24 @@ async fn o_voto_na_dica_leva_o_codigo_de_quem_votou_e_troca_lo_em_laco_nao_enche
     vote(&ana, "boa");
     quiet().await;
     assert_eq!(notes.votes().last(), Some(&(ANA.into(), "boa".into())));
+}
+
+#[tokio::test(start_paused = true)]
+async fn a_mesa_que_esvazia_desiste_da_rodada_e_quem_chega_depois_pode_comecar() {
+    let stuck = Arc::new(Stuck::default());
+    let tables = Tables::new(stuck.clone(), vec![]);
+    let waiting = || stuck.0.lock().unwrap().iter().map(|reply| !reply.is_closed()).collect::<Vec<_>>();
+    let ana = sit(&tables, "Ana", ANA, None, None).await;
+    let bia = sit(&tables, "Bia", BIA, Some(&ana.code), None).await;
+    ana.play(ClientMsg::Start);
+    bia.seat.leave();
+    quiet().await;
+    assert_eq!(waiting(), [true], "ainda há quem espere");
+    ana.seat.leave();
+    quiet().await;
+    assert_eq!(waiting(), [false]);
+    let caio = sit(&tables, "Caio", CAIO, Some(&ana.code), None).await;
+    caio.play(ClientMsg::Start);
+    quiet().await;
+    assert_eq!(waiting(), [false, true]);
 }

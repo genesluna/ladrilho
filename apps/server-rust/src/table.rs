@@ -1,6 +1,7 @@
 //! Uma mesa em funcionamento: uma tarefa que é dona das regras (`Room`) e dos lugares, e atende uma fila, um pedido por vez.
 //! Só ela mexe no que é dela, e por isso não há tranca nenhuma aqui.
 use std::collections::{HashMap, HashSet};
+use std::future::pending;
 use std::sync::Arc;
 use std::time::Duration;
 
@@ -13,6 +14,7 @@ use crate::contract::{ClientMsg, Invitation, Join, MAX_PLAYERS, Phase, PlayerId,
 use crate::room::{Effect, Room, Round, Used};
 use crate::socket::{Conn, encode};
 use crate::tables::Tables;
+use crate::words::Drawing;
 
 const EMPTY_TABLE_TTL: u64 = 10 * 60_000;
 /// Quantas pessoas por mesa têm gravado o histórico de quem entra no meio, ou o voto nas dicas: o código vem do cliente, e
@@ -67,7 +69,6 @@ pub enum Event {
         conn: u64,
     },
     Invite(oneshot::Sender<Invitation>),
-    Dealt(Option<Round>),
 }
 
 struct Seat {
@@ -100,8 +101,8 @@ pub struct Table {
     /// Sem ninguém, quando a mesa some.
     empty_until: Option<u64>,
     tables: Arc<Tables>,
-    /// A própria fila, para a rodada voltar por ela.
-    me: UnboundedSender<Event>,
+    /// A rodada que está sendo montada. Soltá-la desiste dela, e o gerador passa à próxima da fila.
+    drawing: Option<Drawing>,
     clock: Instant,
 }
 
@@ -125,7 +126,7 @@ impl Table {
             voters: HashSet::new(),
             empty_until: Some(EMPTY_TABLE_TTL),
             tables,
-            me: me.clone(),
+            drawing: None,
             clock: Instant::now(),
         };
         tokio::spawn(table.run(inbox));
@@ -138,6 +139,7 @@ impl Table {
             let wake = self.wake().map(|ms| self.clock + Duration::from_millis(ms));
             tokio::select! {
                 Some(event) = inbox.recv() => self.on(event),
+                round = drawn(&mut self.drawing) => self.dealt(round),
                 () = sleep_until(wake.unwrap_or(self.clock)), if wake.is_some() => self.tick(),
             }
         }
@@ -176,13 +178,15 @@ impl Table {
             Event::Invite(reply) => {
                 let _ = reply.send(self.room.invitation());
             }
-            Event::Dealt(round) => {
-                self.room.dealt(self.now(), round);
-                self.settle();
-            }
             // Veio de uma conexão que já perdeu o lugar para outra.
             Event::Play { .. } | Event::Leave { .. } | Event::Drop { .. } => {}
         }
+    }
+
+    fn dealt(&mut self, round: Option<Round>) {
+        self.drawing = None;
+        self.room.dealt(self.now(), round);
+        self.settle();
     }
 
     /// O lugar é desta conexão?
@@ -264,6 +268,10 @@ impl Table {
         self.settle();
         if self.seats.is_empty() {
             self.empty_until = Some(self.now() + EMPTY_TABLE_TTL);
+            // Ninguém mais espera a rodada: montá-la só atrasaria as outras mesas.
+            if self.drawing.is_some() {
+                self.dealt(None);
+            }
         }
     }
 
@@ -286,12 +294,8 @@ impl Table {
                 }
             }
             Effect::Deal { themes, pages, level } => {
-                let (words, me, people) = (words.clone(), self.me.clone(), self.people(|_| true));
-                // A mesa não espera a rodada: quem está nela continua conversando, e o resultado volta pela fila.
-                tokio::spawn(async move {
-                    let round = words.round(themes, pages, level, people).await;
-                    let _ = me.send(Event::Dealt(round));
-                });
+                // A mesa não para por causa dela: `run` a acompanha enquanto atende os pedidos.
+                self.drawing = Some(words.clone().round(themes, pages, level, self.people(|_| true)));
             }
             Effect::Shown(used) => self.shown(used),
             Effect::Finished(record) => words.record(record),
@@ -319,6 +323,14 @@ impl Table {
         seats.sort_by_key(|s| s.order);
         let mut known = HashSet::new();
         seats.into_iter().filter(|s| known.insert(&s.person)).map(|s| s.person.clone()).collect()
+    }
+}
+
+/// A rodada pedida, quando ficar pronta. Sem pedido, nunca chega.
+async fn drawn(drawing: &mut Option<Drawing>) -> Option<Round> {
+    match drawing {
+        Some(drawing) => drawing.await,
+        None => pending().await,
     }
 }
 

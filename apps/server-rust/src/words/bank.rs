@@ -83,8 +83,21 @@ fn latest(a: Option<f64>, b: Option<f64>) -> Option<f64> {
     a.into_iter().chain(b).min_by(f64::total_cmp)
 }
 
+impl Clue {
+    /// O arquivo é conferido na leitura, mas no Postgres qualquer um escreve, e a tabela aceita quase tudo.
+    fn is_sound(&self) -> bool {
+        (1..=3).contains(&self.level) && !self.grid.is_empty() && self.grid.bytes().all(|b| b.is_ascii_uppercase())
+    }
+}
+
 impl Bank {
-    pub fn new(clues: Vec<Clue>) -> Self {
+    /// Uma linha estragada fica de fora: no sorteio, ela derrubaria a rodada de todas as mesas.
+    pub fn new(mut clues: Vec<Clue>) -> Self {
+        let total = clues.len();
+        clues.retain(Clue::is_sound);
+        if clues.len() < total {
+            eprintln!("{} linhas de `words` com nível ou grade inválida ficaram de fora", total - clues.len());
+        }
         let mut by_grid = HashMap::new();
         let mut words: Vec<Vec<usize>> = Vec::new();
         let mut word_of = Vec::with_capacity(clues.len());

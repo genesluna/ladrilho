@@ -60,6 +60,30 @@ pub fn encode(msg: &ServerMsg) -> Utf8Bytes {
     serde_json::to_string(msg).unwrap_or_default().into()
 }
 
+/// Prova de vida. O pong precisa devolver o que foi no ping: quem não lê o que recebe não tem como saber, e a fila de saída
+/// dele não cresce para sempre.
+#[derive(Default)]
+struct Pulse {
+    waiting: Option<[u8; 8]>,
+}
+
+impl Pulse {
+    /// O próximo ping, ou nada se o anterior ficou sem resposta.
+    fn beat(&mut self) -> Option<[u8; 8]> {
+        if self.waiting.is_some() {
+            return None;
+        }
+        self.waiting = Some(rand::random());
+        self.waiting
+    }
+
+    fn pong(&mut self, echo: &[u8]) {
+        if self.waiting.is_some_and(|ping| ping == echo) {
+            self.waiting = None;
+        }
+    }
+}
+
 struct Bucket {
     tokens: f64,
     at: Instant,
@@ -103,24 +127,21 @@ pub async fn serve(socket: WebSocket, tables: Arc<Tables>) {
 async fn listen(stream: &mut SplitStream<WebSocket>, conn: &Conn, tables: &Arc<Tables>, seat: &mut Option<Seat>) {
     let mut bucket = Bucket::new();
     let mut beat = interval_at(Instant::now() + HEARTBEAT, HEARTBEAT);
-    let mut alive = true;
+    let mut pulse = Pulse::default();
     loop {
         let msg = tokio::select! {
             msg = stream.next() => msg,
             _ = beat.tick() => {
-                if !alive {
-                    return;
-                }
-                alive = false;
-                let _ = conn.outbox.send(Message::Ping(Default::default()));
+                let Some(ping) = pulse.beat() else { return };
+                let _ = conn.outbox.send(Message::Ping(ping.to_vec().into()));
                 continue;
             }
         };
         let raw = match &msg {
             Some(Ok(Message::Text(text))) => text.as_bytes(),
             Some(Ok(Message::Binary(bytes))) => bytes,
-            Some(Ok(Message::Pong(_))) => {
-                alive = true;
+            Some(Ok(Message::Pong(echo))) => {
+                pulse.pong(echo);
                 continue;
             }
             Some(Ok(Message::Ping(_))) => continue,
@@ -150,6 +171,19 @@ async fn listen(stream: &mut SplitStream<WebSocket>, conn: &Conn, tables: &Arc<T
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn so_o_pong_que_devolve_o_ping_prova_que_alguem_esta_lendo() {
+        let mut pulse = Pulse::default();
+        pulse.pong(b"");
+        let ping = pulse.beat().unwrap();
+        for forged in [&b""[..], b"12345678", &ping[..7]] {
+            pulse.pong(forged);
+            assert!(pulse.beat().is_none());
+        }
+        pulse.pong(&ping);
+        assert!(pulse.beat().is_some());
+    }
 
     #[tokio::test(start_paused = true)]
     async fn a_reserva_acaba_e_volta_com_o_tempo() {
