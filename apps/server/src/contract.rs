@@ -1,4 +1,5 @@
-//! O contrato com o cliente, espelho de `packages/shared/src/index.ts`. Mudou lá, muda aqui: `cargo test` compara as listas.
+//! O contrato com o cliente, espelho de `packages/shared/src/index.ts`. Mudou lá, muda aqui: `cargo test` compara as listas e as
+//! mensagens.
 use serde::de::DeserializeOwned;
 use serde::{Deserialize, Deserializer, Serialize};
 use serde_json::Value;
@@ -408,6 +409,7 @@ pub struct RankRow {
 
 /// O que o cliente pede. Todo campo é suspeito: o que vier com o tipo errado chega como `None`, e quem trata decide.
 #[derive(Clone, Debug, Deserialize)]
+#[cfg_attr(test, derive(Serialize))]
 #[serde(tag = "t", rename_all = "lowercase")]
 pub enum ClientMsg {
     Join(Join),
@@ -469,6 +471,7 @@ pub enum ClientMsg {
 }
 
 #[derive(Clone, Debug, Default, Deserialize)]
+#[cfg_attr(test, derive(Serialize))]
 pub struct Join {
     /// Presente, mas com outro tipo, é um código que não existe; ausente, é pedido de mesa nova.
     #[serde(default, deserialize_with = "code")]
@@ -487,6 +490,7 @@ pub struct Join {
 }
 
 #[derive(Clone, Debug, Default, Deserialize)]
+#[cfg_attr(test, derive(Serialize))]
 #[serde(rename_all = "camelCase")]
 pub struct Asked {
     #[serde(default, deserialize_with = "lenient")]
@@ -520,6 +524,9 @@ fn code<'de, D: Deserializer<'de>>(from: D) -> Result<Option<String>, D::Error> 
         _ => "?".into(),
     }))
 }
+
+#[cfg(test)]
+mod samples;
 
 #[cfg(test)]
 mod tests {

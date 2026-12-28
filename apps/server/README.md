@@ -98,7 +98,7 @@ migrações de verdade. Os de mesa usam o relógio parado do tokio: cinco minuto
 
 Alguns leem o lado de fora da pasta, e quebram quando os dois se separam:
 
-- `contract.rs` contra as listas de `packages/shared`;
+- `contract.rs` contra as listas de `packages/shared` e contra os exemplos de cada mensagem, em `packages/shared/test/messages.ts`;
 - os testes de `examples/words` contra as dicas de `words/`.
 
 ## Medir o gerador
