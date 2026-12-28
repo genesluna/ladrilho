@@ -315,6 +315,17 @@ describe('pedidos à mesa', () => {
     expect(get().ratings).toEqual({ [TEMPO]: 'confusa' });
   });
 
+  it('tocar de novo em "Dica ruim" não apaga o motivo já dado', () => {
+    rate(TEMPO, 'confusa');
+    rate(TEMPO, 'ruim');
+    expect(sent('rate')).toEqual([{ t: 'rate', word: TEMPO, rating: 'confusa' }]);
+    expect(get().ratings).toEqual({ [TEMPO]: 'confusa' });
+    // Quem mudou de ideia pode mudar de novo.
+    rate(TEMPO, 'boa');
+    rate(TEMPO, 'ruim');
+    expect(get().ratings).toEqual({ [TEMPO]: 'ruim' });
+  });
+
   it('sem dicas sobrando não pede', () => {
     set({ game: { ...get().game!, hints: 0 } });
     reveal();
