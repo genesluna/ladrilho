@@ -161,7 +161,7 @@ Sobra|Bola que ninguém quis e alguém chutou|2
 Rebote|Segunda chance debaixo da tabela|1
 Bate-pronto|Chute no instante em que a bola quica|2
 Ligação|A (?) direta pula o meio de campo|2
-Sola|Entrada que dá cartão|2
+Sola|Quem entra de (?) sai mais cedo do jogo|2
 Cera|Demora de quem está ganhando|1
 Cai-cai|Atacante que desaba com o vento|1
 Salto alto|Calçado do favorito que perde|1
