@@ -88,7 +88,7 @@ impl Table {
     #[track_caller]
     fn deal(&mut self) {
         assert!(self.room.dealing);
-        let round = BANK.round(self.asked.last().unwrap(), &mut self.rng).unwrap();
+        let round = BANK.round(self.asked.last().unwrap(), &mut self.rng, &|_| false).unwrap();
         self.room.dealt(self.now, Some(round));
         self.absorb();
     }

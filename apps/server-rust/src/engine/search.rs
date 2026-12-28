@@ -1,7 +1,7 @@
 use super::lexicon::{Lexicon, ROOT};
 use super::seen::Seen;
 use super::top::{ranked, top};
-use super::{Placement, Rng};
+use super::{Grid, Placement, Rng};
 
 /// A sequência vertical desta coluna precisa passar de uma letra.
 const MUST: u8 = 1;
@@ -148,7 +148,7 @@ impl<'a> Search<'a> {
         }
     }
 
-    pub fn run(mut self) -> Option<Vec<Placement>> {
+    pub fn run(mut self) -> Option<Grid> {
         for cell in 0..self.w * self.h {
             self.r = cell / self.w;
             self.c = cell % self.w;
@@ -164,7 +164,7 @@ impl<'a> Search<'a> {
             }
             self.keep();
         }
-        (0..self.now.n).map(|s| self.read(&self.text(s))).find(|words| connected(words, self.w, self.h))
+        (0..self.now.n).map(|s| self.read(&self.text(s))).find(|grid| connected(&grid.words, self.w, self.h))
     }
 
     /// Tudo o que cabe na casa da vez, para uma das grades do feixe.
@@ -465,13 +465,15 @@ impl<'a> Search<'a> {
         text
     }
 
-    /// Lê as palavras de uma grade pronta, na ordem da leitura.
-    fn read(&self, text: &[u8]) -> Vec<Placement> {
+    /// Lê as palavras de uma grade pronta, na ordem da leitura. A nota é a da busca sem o sorteio, que muda a cada tentativa.
+    fn read(&self, text: &[u8]) -> Grid {
         let lex = self.lex;
         let word = |part: &[u8]| {
             let node = part.iter().fold(ROOT, |n, ch| lex.child(n, usize::from(ch - b'A')));
-            lex.words[lex.nodes[node].end as usize].id as usize
+            &lex.words[lex.nodes[node].end as usize]
         };
+        let clues = text.iter().filter(|&&ch| ch == b'#').count();
+        let mut score = -CLUE_COST * clues as f64;
         let mut out = Vec::new();
         for down in [false, true] {
             let (lines, len) = if down { (self.w, self.h) } else { (self.h, self.w) };
@@ -482,14 +484,16 @@ impl<'a> Search<'a> {
                 for part in line.split(|&ch| ch == b'#') {
                     if part.len() >= 2 {
                         let (row, col) = if down { (b, a) } else { (a, b) };
-                        out.push(Placement { word: word(part), down, row, col, len: part.len() });
+                        let word = word(part);
+                        score += word.fixed;
+                        out.push(Placement { word: word.id as usize, down, row, col, len: part.len() });
                     }
                     b += part.len() + 1;
                 }
             }
         }
         out.sort_by_key(|p| (p.row, p.col, p.down));
-        out
+        Grid { words: out, score }
     }
 }
 

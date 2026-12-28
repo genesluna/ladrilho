@@ -204,8 +204,9 @@ impl Bank {
         (word_age, clue_age)
     }
 
-    /// Monta as grades de todas as páginas, sem repetir palavra entre elas. Nada, se alguma não fechou.
-    pub fn round(&self, ask: &Ask, rng: &mut Rng) -> Option<Round> {
+    /// Monta as grades de todas as páginas, sem repetir palavra entre elas. Nada, se alguma não fechou. Cada grade é a melhor
+    /// das que `another` pedir.
+    pub fn round(&self, ask: &Ask, rng: &mut Rng, another: &dyn Fn(usize) -> bool) -> Option<Round> {
         let mut picks = self.draw(ask, rng);
         let mut round = Round { pages: ask.pages.clone(), themes: ask.themes.clone(), grids: vec![], words: vec![] };
         let mut at = 0;
@@ -215,7 +216,7 @@ impl Bank {
                 let candidate =
                     |p: &Pick| Candidate { grid: self.clues[p.clue].grid.as_bytes(), fit: p.fit, main: p.main };
                 let list: Vec<Candidate> = picks.iter().map(candidate).collect();
-                let placed = generate(&list, w, h, rng)?;
+                let placed = generate(&list, w, h, rng, another)?.words;
                 let on = round.grids.len();
                 round.grids.push(GridView { w, h, page, at });
                 at += w * h;

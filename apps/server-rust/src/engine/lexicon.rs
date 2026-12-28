@@ -70,7 +70,7 @@ pub struct Word {
     pub id: u32,
     /// A nota nesta tentativa: a parte fixa e o sorteio.
     pub value: f64,
-    fixed: f64,
+    pub fixed: f64,
     pub(super) weight: f64,
 }
 

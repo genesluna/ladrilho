@@ -115,7 +115,7 @@ const CAIO: &str = "cccccccccccccccccccccccccccccccc";
 /// Duas rodadas diferentes, com as palavras de verdade. Montar uma demora, e por isso os testes dividem as mesmas.
 static ROUNDS: LazyLock<Vec<Round>> = LazyLock::new(|| {
     let ask = Ask { themes: vec![MIX], pages: vec![PageKind::Inteira, PageKind::Dividida], level: 2, seen: vec![] };
-    (1..20).filter_map(|seed| BANK.round(&ask, &mut Rng::new(seed))).take(2).collect()
+    (1..20).filter_map(|seed| BANK.round(&ask, &mut Rng::new(seed), &|_| false)).take(2).collect()
 });
 
 #[derive(Clone, Debug, PartialEq)]

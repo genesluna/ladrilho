@@ -10,7 +10,7 @@ fn ask(themes: Vec<ThemeId>, level: u8, seen: Vec<Seen>) -> Ask {
 #[test]
 fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
     for (seed, themes) in [vec!["dev", "qa", "gestao"], vec![MIX], vec!["cozinha"]].into_iter().enumerate() {
-        let round = BANK.round(&ask(themes, 2, vec![]), &mut Rng::new(seed as u32)).unwrap();
+        let round = BANK.round(&ask(themes, 2, vec![]), &mut Rng::new(seed as u32), &|_| false).unwrap();
         let unique: HashSet<&str> = round.words.iter().map(|w| w.grid.as_str()).collect();
         assert_eq!((round.grids.len(), unique.len()), (3, round.words.len()));
         for (on, g) in round.grids.iter().enumerate() {
