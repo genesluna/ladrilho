@@ -3,8 +3,8 @@
 Postgres 17: o do `compose.yaml` em produção e, no desenvolvimento, um só do `pnpm dev`, em `apps/server-rust/compose.yaml`. Não
 há ORM: o SQL das tabelas e das consultas fica em `apps/server-rust/src/db.rs`.
 
-O banco guarda **as palavras, o que cada navegador já viu, o que se achou das dicas e o histórico das partidas terminadas**. Mesas, jogadores e partidas em andamento ficam na
-memória do servidor.
+O banco guarda **as palavras, o que cada navegador já viu, o que se achou das dicas e o histórico das partidas terminadas**.
+Mesas, jogadores e partidas em andamento ficam na memória do servidor.
 
 ## Tabelas
 

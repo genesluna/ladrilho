@@ -13,6 +13,8 @@ ARG TARGETARCH
 ARG LTO=fat
 WORKDIR /app/apps/server-rust
 COPY apps/server-rust .
+# O cache é dividido por todas as cópias do repositório, e o cargo só olha a data dos arquivos. Sem o `touch`, uma cópia
+# mais antiga levaria o binário da outra.
 RUN --mount=type=cache,target=/usr/local/cargo/registry \
     --mount=type=cache,target=/target \
     set -e; \
@@ -22,6 +24,7 @@ RUN --mount=type=cache,target=/usr/local/cargo/registry \
       rustup target add "$target"; \
       export "CARGO_TARGET_$(echo "$target" | tr a-z- A-Z_)_LINKER=rust-lld"; \
     fi; \
+    touch src/main.rs src/lib.rs; \
     CARGO_PROFILE_RELEASE_LTO="$LTO" cargo build --release --locked --target "$target" --target-dir /target; \
     cp "/target/$target/release/ladrilho-server" /
 

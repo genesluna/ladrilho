@@ -119,9 +119,9 @@ e o título do PR vira o do commit. O caminho até o ar tem dois passos:
 Mudança que não gera versão, como `docs` ou `chore`, espera a próxima. Para publicar sem versão nova, rode o workflow
 *CI* pela aba *Actions*, no branch `main`.
 
-O deploy passa pelos testes dos dois lados, constrói a imagem do servidor em Rust com o cliente dentro e vai para <https://ladrilho.genesluna.dev>, pelo [workflow](.github/workflows/ci.yml) e pelo
-[job do Nomad](deploy/nomad.hcl). A versão nova só assume quando responde em `/health`; se não responder, a atual
-continua. A troca encerra as partidas em andamento.
+O deploy passa pelos testes dos dois lados, constrói a imagem do servidor em Rust com o cliente dentro e vai para
+<https://ladrilho.genesluna.dev>, pelo [workflow](.github/workflows/ci.yml) e pelo [job do Nomad](deploy/nomad.hcl). A versão
+nova só assume quando responde em `/health`; se não responder, a atual continua. A troca encerra as partidas em andamento.
 
 Durante a troca, as duas versões usam o mesmo banco por alguns segundos, e a antiga continua com ele se a nova
 falhar. Por isso, uma migração só acrescenta: apagar ou renomear fica para um deploy seguinte.

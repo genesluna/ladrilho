@@ -20,8 +20,8 @@ perde: ou o arquivo tem erro de sintaxe, ou só parte dele foi escolhida e a for
 hook do React fora do lugar ou com dependência faltando, e os mesmos code smells do quality gate, que ali só olha o que o
 PR mudou. As regras, e o motivo de cada uma desligada, estão em `oxlint.config.ts`.
 
-No Rust, o linter é o clippy (`pnpm cargo clippy --all-targets`), com o mesmo limite de complexidade por função, em `clippy.toml`. No
-CI, qualquer aviso dele reprova.
+No Rust, o linter é o clippy (`pnpm cargo clippy --all-targets`), com o mesmo limite de complexidade por função, em
+`clippy.toml`. No CI, qualquer aviso dele reprova.
 
 Achado se conserta no código. Se a regra não serve para o projeto, desligue-a lá, com o motivo, e não linha a linha.
 

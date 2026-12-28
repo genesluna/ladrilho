@@ -1,7 +1,7 @@
 # O servidor em Rust, para quem vem do NestJS
 
-É o servidor do jogo. Ele nasceu como uma reescrita do antigo, em NestJS ([`apps/nest-server`](../nest-server), hoje depreciado): mesmo
-protocolo, mesmo banco, mesmo cliente. Este guia explica o que muda de uma linguagem para a outra, com o código daqui.
+É o servidor do jogo. Ele nasceu como uma reescrita do antigo, em NestJS ([`apps/nest-server`](../nest-server), hoje depreciado):
+mesmo protocolo, mesmo banco, mesmo cliente. Este guia explica o que muda de uma linguagem para a outra, com o código daqui.
 
 ## Rodar
 
