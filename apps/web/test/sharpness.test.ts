@@ -91,7 +91,29 @@ describe('nitidez da mesa', () => {
 
   it('ignora a pausa de uma aba em segundo plano', () => {
     const s = new Sharpness();
-    for (let i = 0; i < 500; i++) s.tick(1, FULL);
+    // Escondida, a aba não desenha: ao voltar vem um quadro longo, e os seguintes são normais.
+    for (let i = 0; i < 500; i++) {
+      s.tick(60, FULL);
+      draw(s, 0.1, () => 1 / 60);
+    }
     expect(s.limit).toBeNull();
+  });
+
+  it('ignora as travadas da montagem da mesa', () => {
+    const s = new Sharpness();
+    for (let i = 0; i < 5; i++) s.tick(0.6, FULL);
+    expect(draw(s, 60, () => 1 / 60)).toEqual([FULL]);
+  });
+
+  it('em quem está quase parado, vai direto ao mínimo', () => {
+    expect(draw(new Sharpness(), 15, gpu(1))).toEqual([FULL, 0.75]);
+  });
+
+  it('chega ao mínimo em menos de vinte segundos, mesmo a um segundo por quadro', () => {
+    for (const pace of [0.1, 0.2, 0.3, 1]) {
+      const s = new Sharpness();
+      draw(s, 20, () => pace);
+      expect(now(s), `${pace} s por quadro`).toBe(0.75);
+    }
   });
 });

@@ -3,6 +3,12 @@ const FLOOR = 0.75;
 /** Quadros de cada medição; a da prova é mais curta, porque a mesa fica borrada. */
 const WINDOW = 90;
 const PROBE = 45;
+/** Segundos que uma medição pode durar: contada só em quadros, ela levaria quase um minuto no aparelho mais lento. */
+const LIMIT = 3;
+/** Segundos sem quadro que tanto podem ser uma pausa, como a da aba em segundo plano, quanto lentidão. */
+const PAUSE = 0.25;
+/** Pausas seguidas a partir das quais é lentidão. A montagem da mesa também trava algumas vezes, em qualquer aparelho. */
+const STALLS = 8;
 /** Segundos por quadro a partir dos quais a mesa perde fluidez. */
 const SLOW = 1 / 42;
 /** Medições boas seguidas antes de tentar mais nitidez. */
@@ -22,6 +28,8 @@ export class Sharpness {
   limit: number | null = null;
   private sum = 0;
   private n = 0;
+  /** Pausas seguidas até aqui. */
+  private stalls = 0;
   private full = 1;
   private good = 0;
   /** Teto e resolução de antes da prova em andamento. */
@@ -36,9 +44,10 @@ export class Sharpness {
 
   /** Um quadro desenhado em `dt` segundos, na resolução `dpr`. */
   tick(dt: number, dpr: number) {
-    if (dt > 0.25) return; // aba em segundo plano
+    this.stalls = dt > PAUSE ? this.stalls + 1 : 0;
+    if (this.stalls > 0 && this.stalls < STALLS) return;
     this.sum += dt;
-    if (++this.n < (this.probe ? PROBE : WINDOW)) return;
+    if (++this.n < (this.probe ? PROBE : WINDOW) && this.sum < LIMIT) return;
     const pace = this.sum / this.n;
     this.sum = this.n = 0;
     if (this.probe) this.conclude(pace);
@@ -65,6 +74,8 @@ export class Sharpness {
     if (this.climbed) this.heavy = dpr;
     this.climbed = false;
     if (dpr <= FLOOR) this.capped = halved(pace);
+    else if (pace > PAUSE)
+      this.limit = FLOOR; // um degrau só não salva quem está quase parado
     else if (halved(pace) && !this.eased) {
       this.probe = { limit: this.limit, dpr };
       this.limit = FLOOR;
