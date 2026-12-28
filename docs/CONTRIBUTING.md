@@ -29,7 +29,6 @@ Leia antes as [regras de jogo inquebráveis](../AGENTS.md#regras-de-jogo-inquebr
 | Criar um cenário | [SPECS.md, em Cenários](SPECS.md#cenários) |
 | Entender o código ou criar uma mensagem | [ARCHITECTURE.md](ARCHITECTURE.md) |
 | Mexer no servidor | [README.md](../apps/server-rust/README.md) dele |
-| Entender o Rust daqui vindo do NestJS | [RUST.md](RUST.md) |
 | Mexer no banco | [DATABASE.md](DATABASE.md) |
 | Saber como nomear, testar e tratar datas | [CONVENTIONS.md](CONVENTIONS.md) |
 | Publicar uma versão ou cuidar do servidor | [README.md](../README.md#produção-com-docker) |

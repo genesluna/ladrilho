@@ -32,9 +32,8 @@ o usa direto, e o servidor tem um espelho dele em `contract.rs`; um teste acusa 
 
 Em produção é um processo só: o servidor também entrega o cliente compilado.
 
-O servidor já foi em NestJS. Esse, em `apps/nest-server`, está **depreciado**, mas a pasta ainda guarda o banco de palavras e
-as ferramentas dele: veja o [README](../apps/nest-server/README.md). Quem conhece NestJS encontra em
-[RUST.md](RUST.md) a comparação de cada parte.
+A pasta `apps/nest-server` guarda o banco de palavras, as ferramentas dele e o servidor antigo, **depreciado**: veja o
+[README](../apps/nest-server/README.md).
 
 ## Decisões que explicam o resto
 

@@ -9,7 +9,7 @@ use ladrilho_server::web::{App, router};
 use ladrilho_server::words::Words;
 use tokio::net::TcpListener;
 
-/// O que o Nest montava com módulos e injeção é este bloco: cada peça recebe as de que precisa, na ordem.
+/// Monta o servidor: cada peça recebe as de que precisa, na ordem.
 #[tokio::main]
 async fn main() -> Result<(), Error> {
     let config = Config::from_env()?;
@@ -28,7 +28,7 @@ async fn main() -> Result<(), Error> {
 
     // Só aqui a porta abre: antes disso, faltariam as migrações ou as palavras.
     let listener = TcpListener::bind(("0.0.0.0", config.port)).await?;
-    // Sem isto o sistema junta mensagens pequenas antes de enviar, e cada letra digitada é uma. O Node já desliga sozinho.
+    // Sem isto o sistema junta mensagens pequenas antes de enviar, e cada letra digitada é uma.
     let listener = listener.tap_io(|tcp| {
         let _ = tcp.set_nodelay(true);
     });

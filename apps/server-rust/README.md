@@ -4,8 +4,7 @@ Em Rust, com axum e tokio. Atende o WebSocket das mesas, aplica as regras do jog
 histórico no Postgres. Em produção também entrega o cliente compilado.
 
 As regras do jogo estão em [SPECS.md](../../docs/SPECS.md); as mensagens e a divisão entre as partes, em
-[ARCHITECTURE.md](../../docs/ARCHITECTURE.md); as tabelas, em [DATABASE.md](../../docs/DATABASE.md). Nunca escreveu Rust? O
-[RUST.md](../../docs/RUST.md) explica este código para quem vem do NestJS.
+[ARCHITECTURE.md](../../docs/ARCHITECTURE.md); as tabelas, em [DATABASE.md](../../docs/DATABASE.md).
 
 ## Rodar
 
@@ -99,8 +98,21 @@ Alguns leem o lado de fora da pasta, e quebram quando os dois se separam:
 **O sorteio e o gerador ainda existem nos dois lados**, porque o `levels`, o `repeat` e o `bench` medem os de TypeScript. Mudou um? Mude o
 outro: os testes comparam os números (`FIT`, `TIRED`, `TINY_COST`...), mas não a lógica.
 
+## Desempenho
+
 Para medir a espera com várias mesas começando juntas, suba o servidor e rode:
 
 ```sh
 pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/load.ts http://localhost:3001 10
 ```
+
+Na VPS, ARM de 2 núcleos, com 512 MB para o servidor, em 27/12/2026:
+
+| | |
+| --- | --- |
+| Uma mesa começa | 0,3 a 0,5 s |
+| Dez juntas, a última começa | 3,3 a 3,9 s |
+| Pior atraso de quem conversa enquanto isso | 4 a 10 ms |
+| Pico de memória | 32 MB |
+
+O alocador `mimalloc` montaria as grades mais depressa, ao custo do triplo de memória e de uma dependência em C. Ficou de fora.

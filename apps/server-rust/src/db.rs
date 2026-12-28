@@ -1,4 +1,4 @@
-//! O Postgres: migrações e consultas. O banco é o mesmo que o servidor em NestJS usava.
+//! O Postgres: migrações e consultas.
 use std::collections::BTreeMap;
 use std::error;
 

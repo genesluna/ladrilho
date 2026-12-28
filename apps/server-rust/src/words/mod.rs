@@ -75,7 +75,7 @@ impl Words {
     }
 }
 
-/// O que as mesas pedem às palavras. É o ponto de troca que no Nest era o provider: nos testes entra outro no lugar.
+/// O que as mesas pedem às palavras. É um trait porque, nos testes das mesas, entra outro no lugar.
 pub trait Library: Send + Sync {
     /// Sorteia e monta uma rodada para estas pessoas, na fila do gerador.
     fn round(self: Arc<Self>, themes: Vec<ThemeId>, pages: Vec<PageKind>, level: u8, people: Vec<String>) -> Drawing;
