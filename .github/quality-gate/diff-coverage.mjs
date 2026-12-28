@@ -3,8 +3,8 @@
 //
 // Uso:
 //   node diff-coverage.mjs --base origin/dev \
-//     --lcov apps/nest-server/coverage/lcov.info --lcov apps/web/coverage/lcov.info \
-//     --threshold 80 [--source-root apps/nest-server/src] [--exclude 'glob'] \
+//     --lcov apps/web/coverage/lcov.info \
+//     --threshold 80 [--source-root apps/web/src] [--exclude 'glob'] \
 //     [--markdown-report report.md] [--non-blocking]
 //
 // Saídas: 0 no mínimo ou acima, 1 abaixo dele, 2 erro da ferramenta, e EXIT_BELOW_NON_BLOCKING

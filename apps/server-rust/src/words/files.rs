@@ -49,7 +49,7 @@ fn read(path: &Path) -> io::Result<Lines> {
 }
 
 pub fn dir() -> PathBuf {
-    let near = concat!(env!("CARGO_MANIFEST_DIR"), "/../nest-server/words");
+    let near = concat!(env!("CARGO_MANIFEST_DIR"), "/../../words");
     env::var_os("WORDS_DIR").map_or_else(|| near.into(), PathBuf::from)
 }
 

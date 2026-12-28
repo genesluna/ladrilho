@@ -435,11 +435,9 @@ describe('the exclusions configured in quality-gate.properties', () => {
 
   it('skip tests, entry points, terminal commands and the 3D scene', () => {
     for (const file of [
-      'apps/nest-server/test/room.test.ts',
+      'apps/web/test/store.test.ts',
       'apps/web/src/ui/Play.test.tsx',
-      'apps/nest-server/src/main.ts',
       'apps/web/src/main.tsx',
-      'packages/engine/src/bench.ts',
       'apps/web/src/scene/Boards.tsx',
     ]) {
       assert.equal(isExcluded(file), true, `expected ${file} to be excluded`);
@@ -448,8 +446,6 @@ describe('the exclusions configured in quality-gate.properties', () => {
 
   it('keep real source files in the gate', () => {
     for (const file of [
-      'packages/engine/src/index.ts',
-      'apps/nest-server/src/game/room.ts',
       'apps/web/src/ui/Play.tsx',
       'apps/web/src/game/store.ts',
       'apps/web/src/scene/tile.ts',

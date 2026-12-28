@@ -24,7 +24,7 @@ Leia antes as [regras de jogo inquebráveis](../AGENTS.md#regras-de-jogo-inquebr
 
 | Você quer | Leia |
 | --- | --- |
-| Escrever ou corrigir palavras e dicas | [GUIA.md](../apps/nest-server/words/GUIA.md) |
+| Escrever ou corrigir palavras e dicas | [GUIA.md](../words/GUIA.md) |
 | Mudar uma regra, a dificuldade ou o sorteio | [SPECS.md](SPECS.md) |
 | Criar um cenário | [SPECS.md, em Cenários](SPECS.md#cenários) |
 | Entender o código ou criar uma mensagem | [ARCHITECTURE.md](ARCHITECTURE.md) |
@@ -34,7 +34,7 @@ Leia antes as [regras de jogo inquebráveis](../AGENTS.md#regras-de-jogo-inquebr
 | Publicar uma versão ou cuidar do servidor | [README.md](../README.md#produção-com-docker) |
 
 Palavras e dicas são o melhor começo: não exigem programar, e o comando `words` confere o que você escreveu. Passar nele é o
-mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/nest-server/words/GUIA.md#a-régua-da-releitura).
+mínimo: a dica precisa estar no nível das [melhores que já temos](../words/GUIA.md#a-régua-da-releitura).
 
 ## Da mudança ao PR
 
@@ -108,7 +108,7 @@ Para entrar, ele precisa de uma aprovação e destas verificações:
 
 | Verificação | O que confere |
 | --- | --- |
-| `testes` | no TypeScript: formatação, linter, tipos e testes |
+| `testes` | o cliente: formatação, linter, tipos e testes |
 | `titulo` | se o título segue o formato |
 | `gate / quality-gate` | o servidor (formatação, clippy, testes e, se o PR muda algo que entra na imagem, se ela sobe), as dicas (as regras e se as novas repetem a ideia de outra), code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
 

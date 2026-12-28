@@ -32,8 +32,7 @@ o usa direto, e o servidor tem um espelho dele em `contract.rs`; um teste acusa 
 
 Em produção é um processo só: o servidor também entrega o cliente compilado.
 
-A pasta `apps/nest-server` guarda o banco de palavras, as ferramentas dele e o servidor antigo, **depreciado**: veja o
-[README](../apps/nest-server/README.md).
+O banco de palavras fica em `words/`, na raiz, um arquivo por tema. O servidor o carrega ao subir.
 
 ## Decisões que explicam o resto
 

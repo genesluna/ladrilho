@@ -3,8 +3,8 @@ import { chromium } from '@playwright/test';
 import { readdirSync, readFileSync } from 'node:fs';
 const out = process.argv[2];
 const words = new Map();
-for (const f of readdirSync('../apps/nest-server/words').filter((f) => f.endsWith('.txt')))
-  for (const l of readFileSync(`../apps/nest-server/words/${f}`, 'utf8').split('\n'))
+for (const f of readdirSync('../words').filter((f) => f.endsWith('.txt')))
+  for (const l of readFileSync(`../words/${f}`, 'utf8').split('\n'))
     if (l.includes('|')) {
       const [a, c] = l.split('|');
       words.set(

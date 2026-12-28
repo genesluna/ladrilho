@@ -1,5 +1,4 @@
-//! O contrato com o cliente, espelho de `packages/shared/src/index.ts`. Mudou lá, muda aqui: `cargo test` compara as listas,
-//! e o teste de paridade compara as mensagens.
+//! O contrato com o cliente, espelho de `packages/shared/src/index.ts`. Mudou lá, muda aqui: `cargo test` compara as listas.
 use serde::de::DeserializeOwned;
 use serde::{Deserialize, Deserializer, Serialize};
 use serde_json::Value;

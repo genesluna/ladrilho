@@ -37,9 +37,7 @@ RUN npm install -g corepack@0.37.0 && corepack enable
 WORKDIR /app
 # Só os manifestos: mudar código não refaz a instalação.
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
-COPY apps/nest-server/package.json apps/nest-server/
 COPY apps/web/package.json apps/web/
-COPY packages/engine/package.json packages/engine/
 COPY packages/shared/package.json packages/shared/
 COPY e2e/package.json e2e/
 RUN --mount=type=cache,id=pnpm,target=/pnpm-store \
@@ -54,7 +52,7 @@ RUN pnpm build
 FROM scratch AS api
 ENV PORT=3001 WEB_DIST=/app/web WORDS_DIR=/app/words
 COPY --from=server /ladrilho-server /usr/local/bin/
-COPY apps/nest-server/words/*.txt /app/words/
+COPY words/*.txt /app/words/
 # O usuário "nobody", pelo número: aqui não existe a lista de nomes.
 USER 65534:65534
 EXPOSE 3001

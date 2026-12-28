@@ -1,4 +1,4 @@
-//! O que a mesa combina antes da partida: dicas, cenário e lugares. Porte de `hints`, `scenery` e `seats.test.ts`.
+//! O que a mesa combina antes da partida: dicas, cenário e lugares.
 use super::*;
 
 /// Ana, que é a anfitriã, e Bia.

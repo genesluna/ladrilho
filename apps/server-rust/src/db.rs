@@ -349,15 +349,23 @@ pub mod testing;
 mod tests {
     use super::*;
 
+    /// A assinatura (FNV-1a) de cada migração, sem contar os espaços. A nova acrescenta a sua ao fim; as outras não mudam.
+    const SIGNED: &[u64] = &[
+        0x598783f8909115bf,
+        0xf3b288c2038b01f3,
+        0xdb019261caff237b,
+        0xfe3ee7538b75172c,
+        0x6a8bf3454e56b3b1,
+        0xcb93188b86d6249d,
+    ];
+
     #[test]
-    fn as_migracoes_comecam_pelas_do_nest() {
-        let tight = |s: &str| s.split_whitespace().collect::<Vec<_>>().join(" ");
-        let theirs = include_str!("../../nest-server/src/db/db.ts");
-        let from = theirs.find("const MIGRATIONS = [").unwrap();
-        let list = &theirs[from..][..theirs[from..].find("\n];").unwrap()];
-        let list: Vec<String> = list.split('`').skip(1).step_by(2).map(tight).collect();
-        // Bancos que ele criou já têm estas aplicadas. As novas só existem aqui.
-        assert!(list.len() <= MIGRATIONS.len(), "migração nova entra em db.rs, não no servidor depreciado");
-        assert_eq!(list, MIGRATIONS[..list.len()].iter().map(|m| tight(m)).collect::<Vec<_>>());
+    fn migracao_publicada_nao_muda_porque_os_bancos_ja_a_aplicaram() {
+        let byte = |hash: u64, b: &u8| (hash ^ u64::from(*b)).wrapping_mul(0x0100_0000_01b3);
+        let sign = |sql: &&str| {
+            let tight = sql.split_whitespace().collect::<Vec<_>>().join(" ");
+            tight.as_bytes().iter().fold(0xcbf2_9ce4_8422_2325, byte)
+        };
+        assert_eq!(MIGRATIONS.iter().map(sign).collect::<Vec<_>>(), SIGNED);
     }
 }
