@@ -93,15 +93,16 @@ const MIGRATIONS: &[&str] = &[
 /// Uma dica que travou uma mesa ou recebeu voto ruim.
 #[derive(Debug, PartialEq)]
 pub struct Review {
+    /// Os temas dos arquivos em que ela está.
     pub themes: Vec<String>,
     pub answer: String,
     pub clue: String,
     /// Quantas mesas pediram a resposta.
     pub opened: i32,
-    /// Quantas pessoas a viram: dois votos ruins pesam mais em três pessoas que em trinta.
+    /// Em quantos navegadores ela apareceu: dois votos ruins pesam mais em três que em trinta.
     pub seen: i32,
-    /// Quantos votos em cada opinião.
-    pub votes: BTreeMap<String, u32>,
+    /// Em cada opinião, quantos votos vieram de mesas com cada pedido de temas, como `dev+qa`.
+    pub votes: BTreeMap<String, BTreeMap<String, u32>>,
 }
 
 #[derive(Clone)]
@@ -235,8 +236,10 @@ impl Db {
     /// As dicas a rever, das piores para as melhores. A que saiu do arquivo ou foi reescrita não entra.
     pub async fn to_review(&self) -> Result<Vec<Review>, Error> {
         let sql =
-            "with votes as (select grid, clue, rating, count(*)::int as n from clue_votes group by grid, clue, rating),
-                  tally as (select grid, clue, jsonb_object_agg(rating, n) as votes,
+            "with asked as (select grid, clue, rating, themes, count(*)::int as n from clue_votes group by grid, clue, rating, themes),
+                  votes as (select grid, clue, rating, jsonb_object_agg(themes, n) as themes, sum(n) as n from asked
+                            group by grid, clue, rating),
+                  tally as (select grid, clue, jsonb_object_agg(rating, themes) as votes,
                                    coalesce(sum(n) filter (where rating <> 'boa'), 0)::int as bad from votes group by grid, clue),
                   views as (select grid, clue, count(*)::int as n from seen_clues group by grid, clue)
              select array_agg(w.theme order by w.theme), min(w.answer), w.clue, coalesce(s.times, 0) as opened,
