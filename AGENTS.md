@@ -55,7 +55,7 @@ parecer exigir quebrar uma delas, pare e pergunte.
 | `apps/server-rust/src/engine/` | Gerador das grades: `lexicon.rs` dá nota às palavras, `search.rs` busca a grade. Não conhece servidor, tela nem banco |
 | `apps/server-rust/src/words/` e `db.rs` | Leitura dos arquivos, sorteio, histórico, ranking e tabelas |
 | `apps/nest-server/words/*.txt` | Banco de palavras |
-| `apps/server-rust/examples/` | As medidas do sorteio: `levels.rs` e `repeat.rs` |
+| `apps/server-rust/examples/` | As medidas do sorteio e do gerador: `bench.rs`, `levels.rs` e `repeat.rs` |
 | `apps/nest-server/src/words/` | Ferramentas de quem escreve dicas |
 | `packages/engine/` | Gerador antigo, em TypeScript, usado só pelo servidor antigo |
 | `apps/nest-server/` (o resto) | O servidor antigo, em NestJS, **depreciado**. Nada novo entra ali: veja o [README](apps/nest-server/README.md) |

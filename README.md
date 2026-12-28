@@ -27,7 +27,7 @@ O banco é só do desenvolvimento e continua entre uma vez e outra. Para recome�
 `docker compose -f apps/server-rust/compose.yaml down -v`.
 
 Só vai mexer em palavras e dicas? O Docker não é preciso: as ferramentas delas rodam no Node. Só as medidas do
-sorteio, `levels` e `repeat`, rodam nele.
+sorteio e do gerador, `bench`, `levels` e `repeat`, rodam nele.
 
 Para jogar com mais gente na mesma máquina, abra o convite em outras abas: cada aba é um jogador.
 Não use "duplicar aba", que copia a sessão e toma o lugar da original.

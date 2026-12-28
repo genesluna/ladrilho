@@ -32,8 +32,8 @@ pub fn themes(line: &str) -> Vec<ThemeId> {
     themes
 }
 
-/// Monta uma rodada, com a melhor de `grids` grades em cada lugar, e diz quanto demorou. Cada palavra vem com um aviso: é das preferidas do pedido? Nada, se alguma grade
-/// não fechou.
+/// Monta uma rodada, com a melhor de `grids` grades em cada lugar, e diz quanto demorou. Cada palavra vem com um aviso: é das
+/// preferidas do pedido? Nada, se alguma grade não fechou.
 pub fn play<'a>(bank: &'a Bank, ask: &Ask, seed: u32, grids: usize) -> (Option<Vec<(&'a Clue, bool)>>, Duration) {
     let start = Instant::now();
     let round = bank.round(ask, &mut Rng::new(seed), &|ready| ready < grids);
