@@ -99,7 +99,12 @@ fn audit(g: &Layout) {
     assert_eq!(unique.len(), g.words.len(), "palavra repetida");
 
     lines_are_known(g);
-    assert_eq!(reached(g, &owners), g.words.len(), "grade em pedaços");
+    all_cross(g, &owners);
+}
+
+/// Toda palavra cruza com alguma outra, e juntas elas formam um corpo só.
+fn all_cross(g: &Layout, owners: &HashMap<(usize, usize), Vec<usize>>) {
+    assert_eq!(reached(g, owners), g.words.len(), "grade em pedaços");
     for (id, (word, p)) in g.words.iter().enumerate() {
         assert!(cells(p).any(|at| owners[&at].iter().any(|&o| o != id)), "{} não cruza com nenhuma", text(word.grid));
     }
