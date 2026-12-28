@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.5.0](https://github.com/genesluna/ladrilho/compare/v0.4.0...v0.5.0) (2026-12-28)
+
+
+### Novidades
+
+* abre a partida mais rápido, com a rodada montada enquanto a mesa se prepara ([#115](https://github.com/genesluna/ladrilho/issues/115)) ([01e745e](https://github.com/genesluna/ladrilho/commit/01e745ec16a6f5a6e5201012b101e5223ae42f39))
+* monta grades com mais palavras do tema e menos respostas de duas letras ([#113](https://github.com/genesluna/ladrilho/issues/113)) ([80682f3](https://github.com/genesluna/ladrilho/commit/80682f3ca4b7e2dcb06ce4d07886d33ef639e7e5))
+* reescreve o servidor em Rust para aumentar o desempenho em até 4 vezes ([#109](https://github.com/genesluna/ladrilho/issues/109)) ([7b429d9](https://github.com/genesluna/ladrilho/commit/7b429d9bff0a1a1ea83e7eb98915454ebb45b94f))
+
+
+### Correções
+
+* mantém o placar firme enquanto os pontos são contados ([#102](https://github.com/genesluna/ladrilho/issues/102)) ([869c52d](https://github.com/genesluna/ladrilho/commit/869c52d11d7095f6f267ad5d58f916947e88ed2a))
+* quem chega a uma mesa sem ninguém conectado vira anfitrião ([#108](https://github.com/genesluna/ladrilho/issues/108)) ([1a2a6fc](https://github.com/genesluna/ladrilho/commit/1a2a6fcb71ceaad43a58509d6f01b0352e55f28c))
+
+
+### Desempenho
+
+* monta a grade em menos da metade do tempo ([#112](https://github.com/genesluna/ladrilho/issues/112)) ([2160cee](https://github.com/genesluna/ladrilho/commit/2160ceef50135988b274990465430a3793475b54))
+
 ## [0.4.0](https://github.com/genesluna/ladrilho/compare/v0.3.0...v0.4.0) (2026-12-27)
 
 
