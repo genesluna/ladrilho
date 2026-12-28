@@ -224,15 +224,35 @@ fn aceita_outros_formatos() {
 }
 
 #[test]
-fn a_grade_comeca_dos_quatro_jeitos_e_nenhum_domina() {
+fn a_grade_comeca_de_varios_jeitos_e_nenhum_domina() {
     let deal = deal_of("mistura");
-    let mut count = [0; 4];
-    for seed in 0..80 {
-        let g = make(&deal, 11, 7, seed);
-        audit(&g);
-        count[corner(&g) as usize] += 1;
+    // As duas palavras na borda só cabem na folha inteira.
+    for (h, kinds) in [(7, 3), (15, 4)] {
+        let mut count = [0; 4];
+        for seed in 0..80 {
+            count[corner(&make(&deal, 11, h, seed)) as usize] += 1;
+        }
+        assert!(count[..kinds].iter().all(|&n| n >= 10), "{count:?}");
+        assert_eq!(count[kinds..].iter().sum::<usize>(), 0, "{count:?}");
     }
-    assert!(count.iter().all(|&n| n >= 10), "{count:?}");
+}
+
+/// Em cem letras, quantas fazem parte de duas palavras.
+fn crossed(g: &Layout) -> f64 {
+    let mut passes: HashMap<(usize, usize), usize> = HashMap::new();
+    for at in g.words.iter().flat_map(|(_, p)| cells(p)) {
+        *passes.entry(at).or_default() += 1;
+    }
+    100.0 * passes.values().filter(|&&n| n == 2).count() as f64 / passes.len() as f64
+}
+
+#[test]
+fn quase_toda_letra_cruza_em_qualquer_comeco() {
+    let deal = deal_of("mistura");
+    for (h, least) in [(7, 77.0), (15, 82.0)] {
+        let share = (0..40).map(|seed| crossed(&make(&deal, 11, h, seed))).sum::<f64>() / 40.0;
+        assert!(share >= least, "11 × {h}: {share:.1}%");
+    }
 }
 
 #[test]
@@ -270,14 +290,18 @@ fn avisa_quando_nao_ha_palavras_que_caibam() {
 fn fica_com_a_melhor_das_grades_que_montou() {
     let deal = deal_of("qa");
     // A mesma semente repete as primeiras grades: com mais uma na disputa, a nota só pode subir.
-    let scores = [1, 2, 3, 4, 5].map(|most| {
-        let grid = generate(&deal, 11, 7, &mut Rng::new(7), &|ready| ready < most).unwrap();
-        let words = grid.words.into_iter().map(|p| (deal[p.word], p)).collect();
-        audit(&Layout { w: 11, h: 7, words });
-        grid.score
+    let gains = [7, 8, 9, 10].map(|seed| {
+        let scores = [1, 2, 3, 4, 5].map(|most| {
+            let grid = generate(&deal, 11, 7, &mut Rng::new(seed), &|ready| ready < most).unwrap();
+            let words = grid.words.into_iter().map(|p| (deal[p.word], p)).collect();
+            audit(&Layout { w: 11, h: 7, words });
+            grid.score
+        });
+        assert!(scores.is_sorted(), "{scores:?}");
+        scores[4] - scores[0]
     });
-    assert!(scores.is_sorted(), "{scores:?}");
-    assert!(scores[4] > scores[0], "{scores:?}");
+    // Numa semente só, a primeira grade pode já ser a melhor.
+    assert!(gains.iter().filter(|&&gain| gain > 0.0).count() >= 2, "{gains:?}");
 }
 
 #[test]

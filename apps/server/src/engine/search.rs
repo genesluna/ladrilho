@@ -12,6 +12,9 @@ const HASH: u8 = 26;
 /// Na assinatura, o lugar da sequência horizontal, depois do das colunas.
 const ACROSS: usize = 255;
 pub(super) const CLUE_COST: f64 = 2.4;
+/// Quanto custa uma letra que só faz parte de uma palavra: quem erra ou trava nela não tem o cruzamento para ajudar. Mais que
+/// isto, e as respostas de duas letras voltam a crescer.
+pub(super) const LONE_COST: f64 = 8.0;
 /// Nenhuma palavra fecha aqui, e a sequência pode parar assim mesmo.
 const NONE: i32 = -1;
 /// A sequência não pode parar aqui.
@@ -251,15 +254,17 @@ impl<'a> Search<'a> {
         }
         let owed = if self.right > 0 { 0 } else { NEED };
         let (p1, p2, hn) = (self.p1, self.p2, self.hn);
+        let cost = CLUE_COST + if self.lex.nodes[self.v].depth == 1 { LONE_COST } else { 0.0 };
         if self.lex.nodes[hn].depth >= 2 {
             let across = self.lex.nodes[hn].end;
             if across >= 0 {
-                self.push(HASH, 0, 0, owed, p1, p2, across, down, CLUE_COST);
+                self.push(HASH, 0, 0, owed, p1, p2, across, down, cost);
             }
             return;
         }
         if let Some((f1, f2)) = self.cut_left() {
-            self.push(HASH, 0, 0, owed, f1, f2, NONE, down, CLUE_COST);
+            let cost = cost + if hn > 0 { LONE_COST } else { 0.0 };
+            self.push(HASH, 0, 0, owed, f1, f2, NONE, down, cost);
         }
     }
 
@@ -327,14 +332,15 @@ impl<'a> Search<'a> {
             return;
         }
         let down = if self.below == 0 && long { lex.nodes[nv].end } else { NONE };
+        let cost = if self.below == 0 && !long { LONE_COST } else { 0.0 };
         let (p1, p2, ch) = (self.p1, self.p2, ch as u8);
         if self.right > 0 {
-            self.push(ch, nv, nh, f0, p1, p2, NONE, down, 0.0);
+            self.push(ch, nv, nh, f0, p1, p2, NONE, down, cost);
         } else if lex.nodes[nh].depth >= 2 {
             let across = lex.nodes[nh].end;
-            self.push(ch, nv, 0, f0, p1, p2, across, down, 0.0);
+            self.push(ch, nv, 0, f0, p1, p2, across, down, cost);
         } else if let Some((f0, f1)) = self.single(self.c, f0, p1, nv) {
-            self.push(ch, nv, 0, f0, f1, p2, NONE, down, 0.0);
+            self.push(ch, nv, 0, f0, f1, p2, NONE, down, cost + LONE_COST);
         }
     }
 
@@ -517,6 +523,9 @@ impl<'a> Search<'a> {
         };
         let clues = text.iter().filter(|&&ch| ch == b'#').count();
         let mut score = -CLUE_COST * clues as f64;
+        // Quantas palavras passam por cada letra: uma ou duas.
+        let letters = text.len() - clues;
+        let mut passes = 0;
         let mut out = Vec::new();
         for down in [false, true] {
             let (lines, len) = if down { (self.w, self.h) } else { (self.h, self.w) };
@@ -529,12 +538,14 @@ impl<'a> Search<'a> {
                         let (row, col) = if down { (b, a) } else { (a, b) };
                         let word = word(part);
                         score += word.fixed;
+                        passes += part.len();
                         out.push(Placement { word: word.id as usize, down, row, col, len: part.len() });
                     }
                     b += part.len() + 1;
                 }
             }
         }
+        score -= LONE_COST * (2 * letters - passes) as f64;
         out.sort_by_key(|p| (p.row, p.col, p.down));
         Grid { words: out, score }
     }

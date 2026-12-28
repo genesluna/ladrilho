@@ -5,6 +5,8 @@ use super::{Candidate, Rng};
 const SIZES: [usize; 2] = [3, 4];
 /// Menor lado em que cabem a palavra, a dica do fim dela e o começo da alternância.
 const ROOM: usize = 7;
+/// Menor lado para duas palavras na borda. Na folha dividida, elas deixariam letras demais sem cruzamento.
+const ROOM_FOR_TWO: usize = 11;
 
 /// Como a grade começa. Sem variar, eram sempre uma palavra em pé na primeira linha e uma deitada na primeira coluna.
 #[derive(Clone, Copy, PartialEq)]
@@ -25,7 +27,8 @@ impl Corner {
         if w.min(h) < ROOM {
             return Corner::Clue;
         }
-        [Corner::Clue, Corner::Across, Corner::Down, Corner::Both][rng.dice(4)]
+        let kinds = if w.min(h) < ROOM_FOR_TWO { 3 } else { 4 };
+        [Corner::Clue, Corner::Across, Corner::Down, Corner::Both][rng.dice(kinds)]
     }
 }
 
