@@ -91,8 +91,8 @@ mod testing {
 
     #[test]
     fn a_pasta_pedida_e_a_partir_da_raiz_do_repositorio() {
-        assert!(from_root("apps/server-rust/Cargo.toml").exists());
-        assert_eq!(from_root(r"apps\server-rust"), from_root("apps/server-rust"));
+        assert!(from_root("apps/server/Cargo.toml").exists());
+        assert_eq!(from_root(r"apps\server"), from_root("apps/server"));
         assert_eq!(from_root("/tmp/lote"), Path::new("/tmp/lote"));
     }
 }

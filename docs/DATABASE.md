@@ -1,7 +1,7 @@
 # Banco de dados
 
-Postgres 17: o do `compose.yaml` em produção e, no desenvolvimento, um só do `pnpm dev`, em `apps/server-rust/compose.yaml`. Não
-há ORM: o SQL das tabelas e das consultas fica em `apps/server-rust/src/db.rs`.
+Postgres 17: o do `compose.yaml` em produção e, no desenvolvimento, um só do `pnpm dev`, em `apps/server/compose.yaml`. Não
+há ORM: o SQL das tabelas e das consultas fica em `apps/server/src/db.rs`.
 
 O banco guarda **as palavras, o que cada navegador já viu, o que se achou das dicas e o histórico das partidas terminadas**.
 Mesas, jogadores e partidas em andamento ficam na memória do servidor.
@@ -120,7 +120,7 @@ banco.
   os bancos já aplicaram foi mudada.
 
 Cada teste de banco cria um Postgres vazio e aplica todas elas. Para experimentar numa cópia local, rode `pnpm dev`;
-`docker compose -f apps/server-rust/compose.yaml down -v` recomeça do zero.
+`docker compose -f apps/server/compose.yaml down -v` recomeça do zero.
 
 ## Consultas
 

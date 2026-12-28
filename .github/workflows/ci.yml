@@ -79,7 +79,7 @@ jobs:
       TEST_DATABASE_URL: postgres://postgres:local@127.0.0.1:5432/postgres
     defaults:
       run:
-        working-directory: apps/server-rust
+        working-directory: apps/server
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -90,7 +90,7 @@ jobs:
       - run: rustup toolchain install
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
-          workspaces: apps/server-rust
+          workspaces: apps/server
       - run: cargo fmt --check
       - run: cargo clippy --locked --all-targets -- -D warnings
       - run: cargo test --locked
@@ -109,7 +109,7 @@ jobs:
           if git diff --quiet HEAD^1 HEAD -- \
             Dockerfile .dockerignore compose.yaml .github/workflows/ci.yml \
             package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.base.json \
-            apps/server-rust/Cargo.toml apps/server-rust/Cargo.lock apps/server-rust/src \
+            apps/server/Cargo.toml apps/server/Cargo.lock apps/server/src \
             words apps/web packages e2e/package.json \
             ':(exclude)*.md'
           then

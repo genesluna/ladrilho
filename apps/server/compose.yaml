@@ -60,7 +60,7 @@ services:
         [ -f /repo/.git ] && tree=$$(basename "$$(cat /repo/.git)")
         CARGO_TARGET_DIR=/target/$${tree:-principal} exec cargo "$$@"
       - cargo
-    working_dir: /repo/apps/server-rust
+    working_dir: /repo/apps/server
     volumes:
       - ../..:/repo
       - crates:/usr/local/cargo/registry
