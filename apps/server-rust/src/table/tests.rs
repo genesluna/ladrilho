@@ -613,3 +613,17 @@ async fn a_montagem_adiantada_que_falha_fica_em_silencio_e_o_clique_tenta_de_nov
     quiet().await;
     assert_eq!((stuck.waiting(), stuck.hurried()), (vec![false, true], vec![false, true]));
 }
+
+#[tokio::test(start_paused = true)]
+async fn a_rodada_pronta_ha_muito_tempo_nao_serve_porque_o_grupo_pode_ter_jogado_em_outra_mesa() {
+    for (wait, asked) in [(FRESH - 10, 1), (FRESH + 10, 2)] {
+        let (stuck, tables) = stuck();
+        let ana = sit(&tables, "Ana", ANA, None, None).await;
+        pause().await;
+        stuck.answer(Some(ROUNDS[0].clone())).await;
+        tokio::time::sleep(Duration::from_millis(wait)).await;
+        ana.play(ClientMsg::Start);
+        quiet().await;
+        assert_eq!(stuck.waiting().len(), asked);
+    }
+}

@@ -20,6 +20,8 @@ use crate::words::{Drawing, Hurry, Order};
 const EMPTY_TABLE_TTL: u64 = 10 * 60_000;
 /// Quanto a mesa precisa ficar sem mudar nada para a próxima rodada começar a ser montada.
 const PAUSE: u64 = 1_000;
+/// Por quanto tempo a rodada pronta vale. Depois disso, a mesa pode ter visto as palavras dela em outra.
+const FRESH: u64 = 10 * 60_000;
 /// Quantas pessoas por mesa têm gravado o histórico de quem entra no meio, ou o voto nas dicas: o código vem do cliente, e
 /// trocá-lo em laço encheria o banco.
 const LATE: usize = 4 * MAX_PLAYERS;
@@ -117,7 +119,8 @@ struct Next {
     order: Order,
     /// Quando começar a montá-la. Nada, se já começou.
     at: Option<u64>,
-    ready: Option<Round>,
+    /// A rodada, e até quando ela vale.
+    ready: Option<(u64, Round)>,
 }
 
 /// A mesa sai da lista quando a tarefa termina, mesmo que seja por um erro: `drop` roda nos dois casos.
@@ -215,10 +218,11 @@ impl Table {
     /// Uma rodada ficou pronta. Se ainda não a pediram, ela espera pelo clique.
     fn drew(&mut self, round: Option<Round>) {
         self.drawing = None;
+        let until = self.now() + FRESH;
         if self.room.dealing() {
             self.dealt(round);
         } else if let Some(next) = &mut self.next {
-            next.ready = round;
+            next.ready = round.map(|round| (until, round));
         }
     }
 
@@ -238,10 +242,10 @@ impl Table {
         }
     }
 
-    /// Começa com a rodada adiantada, se ela é exatamente a que a mesa pede agora.
+    /// Começa com a rodada adiantada, se ela é exatamente a que a mesa pede agora e ainda vale.
     fn deal(&mut self, order: Order) {
         match self.next.take().filter(|next| next.order == order) {
-            Some(Next { ready: Some(round), .. }) => self.dealt(Some(round)),
+            Some(Next { ready: Some((until, round)), .. }) if self.now() < until => self.dealt(Some(round)),
             Some(_) if self.drawing.is_some() => self.hurry.store(true, Relaxed),
             _ => self.draw(order, true),
         }
