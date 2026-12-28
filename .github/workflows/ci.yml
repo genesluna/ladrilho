@@ -89,6 +89,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # O commit do PR e o da dev de que ele parte, para saber o que mudou.
+          fetch-depth: 2
       # A versão e os componentes vêm do rust-toolchain.toml.
       - run: rustup toolchain install
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
@@ -97,9 +99,27 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --locked --all-targets -- -D warnings
       - run: cargo test --locked
+      # Num PR para a dev, a imagem só é montada quando muda algo que entra nela: o que o Dockerfile copia, e como ela sobe.
+      # Se a lista ficar para trás, o PR da dev para a main ainda a monta sempre. Na dúvida, o git falha e ela é montada.
+      - id: imagem
+        name: A imagem mudou?
+        if: github.base_ref == 'dev'
+        working-directory: .
+        run: |
+          if git diff --quiet HEAD^1 HEAD -- \
+            Dockerfile .dockerignore compose.yaml .github/workflows/ci.yml \
+            package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.base.json \
+            apps/server-rust/Cargo.toml apps/server-rust/Cargo.lock apps/server-rust/src \
+            apps/nest-server/package.json apps/nest-server/words apps/web packages e2e/package.json \
+            ':(exclude)*.md'
+          then
+            echo 'igual=sim' >> "$GITHUB_OUTPUT"
+          fi
       # As camadas ficam no cache do GitHub: sem mudança no Rust, nada dele é recompilado.
-      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
-      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+      - if: steps.imagem.outputs.igual != 'sim'
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - if: steps.imagem.outputs.igual != 'sim'
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           context: .
           load: true
@@ -107,6 +127,7 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
       - name: A imagem de produção sobe e entrega o jogo
+        if: steps.imagem.outputs.igual != 'sim'
         working-directory: .
         env:
           POSTGRES_PASSWORD: local

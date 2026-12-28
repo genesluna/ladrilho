@@ -8,7 +8,7 @@ branch desde a `origin/dev`, como o PR mostra, e não o resto do repositório.
 | --- | --- | --- | --- |
 | Testes | Vitest | uma suíte falha ou não gera o lcov | **sim** |
 | Cobertura do patch | `diff-coverage.mjs` | menos de 60% das linhas novas foram executadas | **não**, só avisa |
-| Servidor em Rust | rustfmt, clippy, `cargo test` e a imagem | a formatação, o linter (com o mesmo limite de complexidade) ou um teste falha, ou a imagem de produção não sobe | **sim** |
+| Servidor em Rust | rustfmt, clippy, `cargo test` e, se o PR muda algo dela, a imagem | a formatação, o linter (com o mesmo limite de complexidade) ou um teste falha, ou a imagem de produção não sobe | **sim** |
 | Code smells e complexidade | `eslint-plugin-sonarjs` | o PR traz um smell novo, ou uma função passa de 15 ou piora | **sim** |
 | Duplicação | `jscpd` | um trecho repetido inclui linhas que o PR acrescentou | **sim** |
 | Segurança | Semgrep, no Docker | há achado `ERROR` no código alterado | **sim** |

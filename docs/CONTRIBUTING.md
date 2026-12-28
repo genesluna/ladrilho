@@ -112,7 +112,7 @@ Para entrar, ele precisa de uma aprovação e destas verificações:
 | --- | --- |
 | `testes` | no TypeScript: formatação, linter, tipos, testes e se as dicas novas repetem a ideia de outra |
 | `titulo` | se o título segue o formato |
-| `gate / quality-gate` | o servidor em Rust (formatação, clippy, testes e se a imagem sobe), code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
+| `gate / quality-gate` | o servidor em Rust (formatação, clippy, testes e, se o PR muda algo que entra na imagem, se ela sobe), code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
 
 No seu primeiro PR vindo de um fork, elas só rodam depois que alguém do projeto autoriza. Os detalhes do gate estão no
 [README dele](../.github/quality-gate/README.md).
