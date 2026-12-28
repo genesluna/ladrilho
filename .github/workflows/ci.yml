@@ -6,6 +6,12 @@ on:
     branches: [main, dev]
   workflow_dispatch:
 
+# Um commit novo no PR cancela a execução do anterior. Fora dos PRs cada execução é um grupo só dela: nada interrompe um
+# deploy, nem a conferência da dev e da main.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 permissions:
   contents: read
 
@@ -91,12 +97,21 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --locked --all-targets -- -D warnings
       - run: cargo test --locked
+      # As camadas ficam no cache do GitHub: sem mudança no Rust, nada dele é recompilado.
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          load: true
+          tags: ladrilho:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
       - name: A imagem de produção sobe e entrega o jogo
         working-directory: .
         env:
           POSTGRES_PASSWORD: local
         run: |
-          docker compose up --detach --build --wait || { docker compose logs; exit 1; }
+          docker compose up --detach --no-build --wait || { docker compose logs; exit 1; }
           curl --fail --silent --show-error http://127.0.0.1:3001/ | grep '<div id="root">'
           curl --fail --silent --show-error http://127.0.0.1:3001/api/ranking
 

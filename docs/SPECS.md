@@ -220,7 +220,7 @@ O `cover` diz do que é feito o tabuleiro:
 - `marquee`, um letreiro de lâmpadas;
 - `paper`, uma folha impressa. As páginas saem de `newsprint.ts`, e a letra é escrita à mão na casa, em `wellMaterial`:
   a lápis no palpite e a caneta, com a casa tingida, depois da conferência. O som também muda:
-  `public/sounds/pencil.wav`, recortado em `sound.ts`.
+  `public/sounds/pencil.flac`, recortado em `sound.ts`.
 
 A moldura é desenhada em `boardMaterial`, e o acabamento está em `FINISH`, em `Boards.tsx`.
 
