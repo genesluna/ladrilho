@@ -57,9 +57,13 @@ servidor reinicia.
 | Dividida | 2 | 11 × 7 | 4 (2 por grade) |
 
 - Todas as grades são montadas no começo, mas as páginas abrem uma por vez, quando a atual está toda confirmada.
-- Cada grade começa de um de três jeitos, sorteados por igual: com uma casa de dica no canto ou com uma palavra de 3 a 5 letras
-  que nasce nele, deitada ou em pé. As letras dessa palavra não cruzam com nenhuma outra, e a dica dela fica do outro lado,
-  com uma seta que volta para o canto: embaixo da deitada, à direita da que está em pé.
+- Cada grade começa de um de quatro jeitos, sorteados por igual:
+  1. dica no canto, uma palavra em pé ao lado e uma deitada embaixo;
+  2. o inverso: dica no canto, uma palavra deitada pela primeira linha e uma em pé pela primeira coluna, de 3 ou 4 letras;
+  3. uma palavra deitada, de 3 a 5 letras, que nasce no próprio canto;
+  4. uma palavra em pé, de 3 a 5 letras, que nasce no próprio canto.
+- As palavras que seguem pela borda, nos três últimos, não cruzam com nenhuma outra. Quando não há casa antes da primeira
+  letra, a dica fica do outro lado, com uma seta que volta: embaixo da deitada, à direita da que está em pé.
 - As letras reveladas de cada página se somam às que sobraram. São da mesa, não de cada pessoa.
 - A letra revelada trava a casa e não rende pontos.
 - Todo mundo escreve na mesma grade, com o lápis da sua cor, e pode apagar ou trocar a letra dos outros até a casa
@@ -199,25 +203,25 @@ O sorteio é aleatório: diferença pequena entre duas execuções não quer diz
 
 Para cada lugar da rodada, o servidor monta cinco grades (`GRIDS`) e fica com a de maior nota. A nota sobe com palavra longa, do tema,
 descansada e no nível pedido, e desce com as de duas e três letras e com as casas de dica. Só a escolhida vai para a mesa.
-As cinco começam do mesmo jeito: comparando cantos diferentes, o de melhor nota ganharia quase sempre.
+As cinco começam do mesmo jeito: se cada uma tivesse o seu, o que costuma dar nota maior sairia mais que os outros.
 
 Se alguém de outra mesa já clicou e espera na fila, o servidor para de comparar e fica com a melhor que já tem: a espera pesa
 mais que uma grade um pouco melhor. Em 60 rodadas de três grades, no médio e sem histórico:
 
 | Grades por lugar | Respostas de duas letras | Palavras do tema ou preferidas da Mistura |
 | --- | --- | --- |
-| 1 | 9,5 | 81,6 de 110 |
-| 3 | 7,3 | 84,4 de 109 |
-| 5 | 6,6 | 85,4 de 109 |
+| 1 | 9,9 | 80,8 de 109 |
+| 3 | 8,0 | 84,0 de 109 |
+| 5 | 6,5 | 84,8 de 108 |
 
 A repetição também cai, porque a grade com palavra cansada tem nota menor. Em 20 rodadas de Código, Qualidade e Projetos, no médio,
 média de seis execuções:
 
 | | Várias numa noite, 1 grade | 5 grades | Uma por semana, 1 grade | 5 grades |
 | --- | --- | --- | --- | --- |
-| Palavras que voltam em até 5 rodadas | 22 | 7 | 29 | 17 |
-| Dessas, com dica já vista | 2 | 0 | 3 | 3 |
-| Palavras do tema, nas 5 últimas rodadas | 38% | 39% | 55% | 58% |
+| Palavras que voltam em até 5 rodadas | 22 | 6 | 27 | 16 |
+| Dessas, com dica já vista | 3 | 1 | 3 | 3 |
+| Palavras do tema, nas 5 últimas rodadas | 38% | 38% | 55% | 58% |
 
 Para refazer as contas com três, o número de grades é o último argumento: `bench 60 3` e `repeat dev+qa+gestao 2 20 168 3`.
 

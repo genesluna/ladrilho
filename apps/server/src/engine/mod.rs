@@ -51,7 +51,7 @@ pub fn generate(
     another: &dyn Fn(usize) -> bool,
 ) -> Option<Grid> {
     let mut lex = lexicon(words, w.max(h));
-    // Um canto só para todas as tentativas: comparando cantos diferentes, o de melhor nota ganharia quase sempre.
+    // Um começo só para todas as tentativas: se cada uma tivesse o seu, o que costuma dar nota maior sairia mais.
     let corner = Corner::draw(w, h, rng);
     let mut best: Option<Grid> = None;
     let (mut ready, mut failed) = (0, 0);

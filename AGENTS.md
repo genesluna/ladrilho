@@ -32,7 +32,8 @@ parecer exigir quebrar uma delas, pare e pergunte.
    conferência confirma a palavra ou a maioria vota para vê-la. No servidor, a solução fica em `room::Word`, que não
    implementa `Serialize`: não o implemente, nem copie a resposta para um tipo de `contract.rs`.
 3. **A grade é sempre um retângulo cheio.** Toda casa é letra ou dica, sem casa vazia nem espaço entre
-   palavras. A primeira linha e a primeira coluna alternam dica e letra, a partir do canto ou da palavra que começa nele.
+   palavras. A primeira linha e a primeira coluna alternam dica e letra, a partir do canto ou da
+   palavra que segue pela borda a partir dele.
 4. **Nenhuma palavra repete na rodada**, nem entre páginas diferentes.
 5. **Cor e bicho são únicos na mesa.** Se o pedido já tem dono, sai o próximo livre. Por isso
    `MAX_PLAYERS` não pode passar do número de cores em `GLAZES`.

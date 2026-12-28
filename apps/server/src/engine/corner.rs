@@ -1,75 +1,90 @@
-use std::ops::RangeInclusive;
-
 use super::lexicon::Lexicon;
 use super::{Candidate, Rng};
 
 /// Tamanhos da palavra do canto. As letras dela não cruzam com nada: longa, gastaria a borda inteira.
-const SIZES: RangeInclusive<usize> = 3..=5;
+const ONE: &[usize] = &[3, 4, 5];
+/// Com duas palavras, as letras sem cruzamento dobram, e elas precisam ser menores.
+const TWO: &[usize] = &[3, 4];
+/// Menor lado em que cabem a palavra, a dica do fim dela e o começo da alternância.
+const ROOM: usize = 7;
 
-/// O que há no canto de cima, à esquerda. Sem variar, a grade começava sempre igual.
+/// Como a grade começa. Sem variar, eram sempre uma palavra em pé na primeira linha e uma deitada na primeira coluna.
 #[derive(Clone, Copy, PartialEq)]
 pub enum Corner {
-    /// Uma casa de dica, com uma palavra em pé ao lado e uma deitada embaixo.
+    /// Dica no canto, e as bordas já alternam a partir dele.
     Clue,
-    /// A primeira letra de uma palavra deitada. A dica dela fica embaixo.
+    /// Uma palavra deitada nasce no canto. A dica dela fica embaixo.
     Across,
-    /// A primeira letra de uma palavra em pé. A dica dela fica à direita.
+    /// Uma palavra em pé nasce no canto. A dica dela fica à direita.
     Down,
+    /// Dica no canto, com uma palavra deitada seguindo pela primeira linha e uma em pé descendo pela primeira coluna. A casa de
+    /// dica da segunda linha com a segunda coluna anuncia a que está em pé.
+    Both,
 }
 
 impl Corner {
     pub fn draw(w: usize, h: usize, rng: &mut Rng) -> Self {
-        if w.min(h) <= *SIZES.end() {
+        if w.min(h) < ROOM {
             return Corner::Clue;
         }
-        [Corner::Clue, Corner::Across, Corner::Down][rng.dice(3)]
+        [Corner::Clue, Corner::Across, Corner::Down, Corner::Both][rng.dice(4)]
     }
 }
 
-/// As letras da palavra que começa no canto, se houver. No máximo uma das duas tem alguma.
+/// As letras das palavras que seguem pela borda a partir do canto, se houver.
 #[derive(Clone, Copy, Default)]
 pub struct Opening<'a> {
-    pub across: &'a [u8],
-    pub down: &'a [u8],
+    across: &'a [u8],
+    down: &'a [u8],
+    /// Onde elas começam: 0 no canto, 1 logo depois da dica que está nele.
+    from: usize,
 }
 
 impl<'a> Opening<'a> {
-    /// Sorteia a palavra do canto. Como nada cruza com ela, basta o peso: as do tema saem mais, e as cansadas, menos.
+    /// Sorteia as palavras do canto. Como nada cruza com elas, basta o peso: as do tema saem mais, e as cansadas, menos.
     pub fn draw(corner: Corner, lex: &Lexicon, list: &[Candidate<'a>], rng: &mut Rng) -> Self {
-        if corner == Corner::Clue {
-            return Opening::default();
+        let mut word = |sizes, not| pick(sizes, not, lex, list, rng);
+        match corner {
+            Corner::Clue => Opening::default(),
+            Corner::Across => Opening { across: word(ONE, &[]), ..Opening::default() },
+            Corner::Down => Opening { down: word(ONE, &[]), ..Opening::default() },
+            Corner::Both => {
+                let across = word(TWO, &[]);
+                Opening { across, down: word(TWO, across), from: 1 }
+            }
         }
-        // Primeiro o tamanho: no banco há bem mais palavras de cinco letras que de três.
-        let size = SIZES.start() + rng.dice(SIZES.count());
-        let fits =
-            || lex.words.iter().map(|word| (list[word.id as usize].grid, word.weight)).filter(|x| x.0.len() == size);
-        let mut left = rng.float() * fits().map(|(_, weight)| weight).sum::<f64>();
-        let chosen = fits().find(|(_, weight)| {
-            left -= weight;
-            left < 0.0
-        });
-        let word = chosen.map_or(&[][..], |(grid, _)| grid);
-        if corner == Corner::Across { Opening { across: word, down: &[] } } else { Opening { across: &[], down: word } }
     }
 
     /// A letra que esta casa precisa ter.
     pub fn letter(&self, r: usize, c: usize) -> Option<usize> {
-        let ch = match (r, c) {
-            (0, 0) => self.across.first().or(self.down.first()),
-            (0, _) => self.across.get(c),
-            (_, 0) => self.down.get(r),
-            _ => None,
-        };
-        ch.map(|ch| usize::from(ch - b'A'))
+        let at = |word: &[u8], k: usize| word.get(k.checked_sub(self.from)?).copied();
+        let across = if r == 0 { at(self.across, c) } else { None };
+        let down = if c == 0 { at(self.down, r) } else { None };
+        across.or(down).map(|ch| usize::from(ch - b'A'))
     }
 
-    /// Casa encostada na palavra do canto: só dica, ou a letra ao lado viraria uma palavra sem lugar para a dica.
+    /// Casa encostada numa palavra do canto: só dica, ou a letra ao lado viraria uma palavra sem lugar para a dica.
     pub fn wall(&self, r: usize, c: usize) -> bool {
-        (r == 1 && c < self.across.len()) || (c == 1 && r < self.down.len())
+        (r == 1 && self.letter(0, c).is_some() && !self.across.is_empty())
+            || (c == 1 && self.letter(r, 0).is_some() && !self.down.is_empty())
     }
 
-    /// Há uma palavra solta no canto? Ela é sempre a primeira da leitura.
-    pub fn is_word(&self) -> bool {
-        !self.across.is_empty() || !self.down.is_empty()
+    /// A casa à esquerda desta não é dica à espera de uso: é letra da palavra em pé ou a dica que já a anuncia.
+    pub fn settled_left(&self, r: usize, c: usize) -> bool {
+        !self.down.is_empty() && self.wall(r, c) && (c == 1 || (r, c) == (1, 2))
     }
+}
+
+/// Uma palavra de um destes tamanhos, diferente de `not`. Nenhuma, se o banco não tem.
+fn pick<'a>(sizes: &[usize], not: &[u8], lex: &Lexicon, list: &[Candidate<'a>], rng: &mut Rng) -> &'a [u8] {
+    // Primeiro o tamanho: no banco há bem mais palavras de cinco letras que de três.
+    let size = sizes[rng.dice(sizes.len())];
+    let words = || lex.words.iter().map(|word| (list[word.id as usize].grid, word.weight));
+    let fits = || words().filter(|(grid, _)| grid.len() == size && *grid != not);
+    let mut left = rng.float() * fits().map(|(_, weight)| weight).sum::<f64>();
+    let chosen = fits().find(|(_, weight)| {
+        left -= weight;
+        left < 0.0
+    });
+    chosen.map_or(&[], |(grid, _)| grid)
 }

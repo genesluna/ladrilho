@@ -500,10 +500,11 @@ export type ClueTurn = 'straight' | 'bent' | 'back';
 
 /**
  * Na primeira coluna a horizontal é anunciada de cima; na primeira linha a vertical é anunciada da esquerda. A palavra que
- * começa no canto não tem casa antes nem acima: a deitada é anunciada de baixo, e a em pé, da direita.
+ * começa no canto não tem casa antes nem acima: a deitada é anunciada de baixo, e a em pé, da direita. Quando a dica do canto
+ * já anuncia uma deitada pela primeira linha, a que desce embaixo dela também é anunciada da direita.
  */
 export function clueTurn(w: Spot): ClueTurn {
-  if (w.row === 0 && w.col === 0) return 'back';
+  if (w.col === 0 && (w.dir === 'D' || w.row === 0)) return 'back';
   const onEdge = w.dir === 'A' ? w.col === 0 : w.row === 0;
   return onEdge ? 'bent' : 'straight';
 }

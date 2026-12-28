@@ -77,8 +77,8 @@ struct Child {
 ///  - toda casa de dica serve a uma ou duas palavras, uma por saída (direita e baixo).
 ///
 /// Na borda não há casa antes da palavra, e a dica dobra a esquina. Por isso, como nas revistas, a primeira linha alterna
-/// dica e letra (cada letra desce) e a primeira coluna também (cada letra segue para a direita). O canto é dica ou, conforme a
-/// `Opening`, a primeira letra de uma palavra já escolhida; a alternância começa depois dela.
+/// dica e letra (cada letra desce) e a primeira coluna também (cada letra segue para a direita). Conforme a `Opening`,
+/// a borda começa por uma palavra já escolhida, e a alternância vem depois dela.
 pub struct Search<'a> {
     lex: &'a Lexicon,
     w: usize,
@@ -103,9 +103,9 @@ pub struct Search<'a> {
     c: usize,
     below: usize,
     right: usize,
-    /// A letra da palavra do canto que cai nesta casa.
+    /// A letra de uma palavra do canto que cai nesta casa.
     given: Option<usize>,
-    /// Esta casa encosta na palavra do canto, e por isso é dica.
+    /// Esta casa encosta em uma palavra do canto, e por isso é dica.
     wall: bool,
 
     // A grade da vez e o que a fronteira dela diz sobre a casa: os nós abertos na vertical e na horizontal,
@@ -176,9 +176,7 @@ impl<'a> Search<'a> {
             }
             self.keep();
         }
-        // A palavra do canto não cruza com nenhuma: a ligação se cobra das outras.
-        let loose = usize::from(self.opening.is_word());
-        (0..self.now.n).map(|s| self.read(&self.text(s))).find(|grid| connected(&grid.words[loose..], self.w, self.h))
+        (0..self.now.n).map(|s| self.read(&self.text(s))).find(|grid| connected(&grid.words, self.w, self.h))
     }
 
     /// Tudo o que cabe na casa da vez, para uma das grades do feixe.
@@ -211,15 +209,17 @@ impl<'a> Search<'a> {
         }
     }
 
-    /// Uma letra da palavra do canto. Só a sequência dela fica aberta: na outra direção vem a dica.
+    /// Uma letra de palavra do canto. Só a sequência dela fica aberta: na outra direção vem a dica.
     fn open(&mut self, ch: usize) {
-        let across = !self.opening.across.is_empty();
+        // A casa do canto pode ser de uma ou de outra: se a seguinte, na linha, também tem letra, é da deitada.
+        let across = self.r == 0 && self.opening.letter(0, self.c.max(1)).is_some();
         let node = self.lex.child(if across { self.hn } else { self.v }.max(ROOT), ch);
         let (nv, nh) = if across { (0, node) } else { (node, 0) };
         self.add(ch as u8, nv, nh, 0, self.p1, self.p2, NONE, NONE, 0.0);
     }
 
-    /// Casas em que a letra não cabe: o canto, o contorno da palavra dele, o que quebraria a alternância das bordas e a última linha sob uma dica sem uso.
+    /// Casas em que a letra não cabe: o canto, o contorno das palavras dele, o que quebraria a alternância das bordas e a última
+    /// linha sob uma dica sem uso.
     fn only_clue(&self) -> bool {
         if self.wall {
             return true;
@@ -275,8 +275,7 @@ impl<'a> Search<'a> {
         if self.hn > 0 {
             return self.single(c - 1, self.p1, self.p2, self.now.v[self.at + c - 1] as usize);
         }
-        // Ao lado da palavra em pé do canto, a casa da esquerda é letra dela, e não dica à espera de uso.
-        if c == 0 || (self.wall && !self.opening.down.is_empty()) {
+        if c == 0 || self.opening.settled_left(self.r, c) {
             return Some((self.p1, self.p2));
         }
         self.can_serve_below(c).then_some((self.p1 | NEED, self.p2))
@@ -285,7 +284,7 @@ impl<'a> Search<'a> {
     /// Há altura para a palavra que desceria da dica à esquerda da coluna `c`? Na primeira coluna, ela dobra a esquina. Ao lado da
     /// palavra em pé do canto, a casa de baixo também é dica.
     fn can_serve_below(&self, c: usize) -> bool {
-        if c == 2 && self.r + 1 < self.opening.down.len() {
+        if c == 2 && self.opening.wall(self.r + 1, 1) {
             return false;
         }
         self.below >= if c > 1 { 2 } else { 1 }
@@ -537,8 +536,10 @@ impl<'a> Search<'a> {
     }
 }
 
-/// Dá para ir de qualquer palavra a qualquer outra pelos cruzamentos?
+/// Dá para ir de qualquer palavra a qualquer outra pelos cruzamentos? As que seguem pela borda, no canto, não cruzam com
+/// nenhuma e ficam fora da conta.
 fn connected(words: &[Placement], w: usize, h: usize) -> bool {
+    let words: Vec<&Placement> = words.iter().filter(|p| if p.down { p.col > 0 } else { p.row > 0 }).collect();
     let cells = |p: &Placement| {
         let (at, step, len) = (p.row * w + p.col, if p.down { w } else { 1 }, p.len);
         (0..len).map(move |k| at + k * step)
@@ -555,7 +556,7 @@ fn connected(words: &[Placement], w: usize, h: usize) -> bool {
     let mut n = 0;
     while let Some(id) = queue.pop() {
         n += 1;
-        for i in cells(&words[id]) {
+        for i in cells(words[id]) {
             for &o in &owners[i] {
                 if !seen[o] {
                     seen[o] = true;

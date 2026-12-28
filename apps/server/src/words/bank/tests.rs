@@ -18,10 +18,11 @@ fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
             for w in round.words.iter().filter(|w| w.view.on == on) {
                 let (v, down) = (&w.view, w.view.dir == Dir::D);
                 let start = v.row * g.w + v.col;
-                // A dica fica antes da primeira letra ou, na borda, dobra a esquina. A do canto fica do outro lado da palavra.
+                // A dica fica antes da primeira letra ou, na borda, dobra a esquina. A de quem segue pela borda
+                // a partir do canto fica do outro lado da palavra.
                 let clue = match (start, down) {
-                    (0, true) => 1,
                     (0, false) => g.w,
+                    (_, true) if v.col == 0 => start + 1,
                     (_, true) if v.row > 0 => start - g.w,
                     (_, false) if v.col == 0 => start - g.w,
                     _ => start - 1,
@@ -36,7 +37,9 @@ fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
             }
             assert!(!cells.contains(&' '), "casa vazia");
             let alternates = |line: Vec<char>| {
-                let edge = line.into_iter().skip_while(|&x| x != '#');
+                // As palavras do canto vêm antes da alternância.
+                let from = usize::from(line[1] != '#' && line[2] != '#');
+                let edge = line.into_iter().skip(from).skip_while(|&x| x != '#');
                 edge.enumerate().all(|(k, x)| (x == '#') == (k % 2 == 0))
             };
             assert!(alternates(cells[..g.w].to_vec()), "a primeira linha alterna");

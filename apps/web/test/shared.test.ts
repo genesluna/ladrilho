@@ -50,6 +50,18 @@ describe('geometria da rodada', () => {
     expect([clueCell(beside, GRIDS), clueExit(beside)]).toEqual([31, 'right']);
   });
 
+  /*
+   *   # S O L #
+   *   M # # # C
+   *   A # . . .
+   */
+  it('com uma deitada e uma em pé a partir do canto, cada uma tem a sua casa de dica', () => {
+    const sol = { on: 0, dir: 'A', row: 0, col: 1 } as const;
+    expect([clueCell(sol, GRIDS), clueTurn(sol), clueExit(sol)]).toEqual([0, 'straight', 'right']);
+    const mar = { on: 0, dir: 'D', row: 1, col: 0 } as const;
+    expect([clueCell(mar, GRIDS), clueTurn(mar), clueExit(mar)]).toEqual([6, 'back', 'down']);
+  });
+
   it('nenhuma dica cai sobre letra nem fora da grade da palavra', () => {
     const letters = new Set(WORDS.flatMap((w) => wordCells(w, GRIDS)));
     for (const w of WORDS) {
