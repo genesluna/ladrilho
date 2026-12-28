@@ -1,6 +1,7 @@
 import {
-  clueBends,
   clueCell,
+  clueExit,
+  clueTurn,
   gridOf,
   hasGroup,
   plain,
@@ -29,7 +30,24 @@ describe('geometria da rodada', () => {
     expect(clueCell(WORDS[AMOR], GRIDS)).toBe(1);
     expect(clueCell(WORDS[GATO], GRIDS)).toBe(30);
     expect(clueCell(WORDS[CACA], GRIDS)).toBe(30);
-    expect(WORDS.map(clueBends)).toEqual([true, true, false, false, true, true]);
+    expect(WORDS.map(clueTurn)).toEqual(['bent', 'bent', 'straight', 'straight', 'bent', 'bent']);
+  });
+
+  /*
+   *   S O L # A      M # A #
+   *   # # # C .      A # . .
+   *   P . . . .      R # . .
+   */
+  it('a palavra do canto é anunciada do outro lado dela, por uma saída que ninguém mais usa', () => {
+    const sol = { on: 0, dir: 'A', row: 0, col: 0 } as const;
+    expect([clueCell(sol, GRIDS), clueTurn(sol), clueExit(sol)]).toEqual([5, 'back', 'right']);
+    const below = { on: 0, dir: 'A', row: 2, col: 0 } as const;
+    expect([clueCell(below, GRIDS), clueExit(below)]).toEqual([5, 'down']);
+
+    const mar = { on: 1, dir: 'D', row: 0, col: 0 } as const;
+    expect([clueCell(mar, GRIDS), clueTurn(mar), clueExit(mar)]).toEqual([31, 'back', 'down']);
+    const beside = { on: 1, dir: 'D', row: 0, col: 2 } as const;
+    expect([clueCell(beside, GRIDS), clueExit(beside)]).toEqual([31, 'right']);
   });
 
   it('nenhuma dica cai sobre letra nem fora da grade da palavra', () => {

@@ -32,7 +32,7 @@ parecer exigir quebrar uma delas, pare e pergunte.
    conferência confirma a palavra ou a maioria vota para vê-la. No servidor, a solução fica em `room::Word`, que não
    implementa `Serialize`: não o implemente, nem copie a resposta para um tipo de `contract.rs`.
 3. **A grade é sempre um retângulo cheio.** Toda casa é letra ou dica, sem casa vazia nem espaço entre
-   palavras. A primeira linha e a primeira coluna alternam dica e letra.
+   palavras. A primeira linha e a primeira coluna alternam dica e letra, a partir do canto ou da palavra que começa nele.
 4. **Nenhuma palavra repete na rodada**, nem entre páginas diferentes.
 5. **Cor e bicho são únicos na mesa.** Se o pedido já tem dono, sai o próximo livre. Por isso
    `MAX_PLAYERS` não pode passar do número de cores em `GLAZES`.
@@ -52,7 +52,7 @@ parecer exigir quebrar uma delas, pare e pergunte.
 | `apps/server/src/table.rs` e `tables.rs` | Quem está em qual mesa, reconexão, servidores de voz |
 | `apps/server/src/socket.rs` | WebSocket em `/ws`: limite de mensagens e leitura do protocolo |
 | `apps/server/src/contract.rs` | O espelho, em Rust, de `packages/shared` |
-| `apps/server/src/engine/` | Gerador das grades: `lexicon.rs` dá nota às palavras, `search.rs` busca a grade. Não conhece servidor, tela nem banco |
+| `apps/server/src/engine/` | Gerador das grades: `lexicon.rs` dá nota às palavras, `corner.rs` escolhe como ela começa, `search.rs` busca a grade. Não conhece servidor, tela nem banco |
 | `apps/server/src/words/` e `db.rs` | Leitura dos arquivos, sorteio, histórico, ranking e tabelas |
 | `words/*.txt` | Banco de palavras |
 | `apps/server/examples/` | As medidas do sorteio e do gerador: `bench.rs`, `levels.rs` e `repeat.rs` |

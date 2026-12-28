@@ -1,6 +1,7 @@
 import {
-  clueBends,
   clueCell,
+  clueExit,
+  clueTurn,
   wordCells,
   type Dir,
   type GridView,
@@ -17,8 +18,7 @@ export function clueSpecs(
   for (const word of words) {
     const cell = clueCell(word, grids);
     const spec = clues.get(cell) ?? { cell };
-    const bent = clueBends(word);
-    spec[(word.dir === 'A') !== bent ? 'right' : 'down'] = { id: word.id, text: word.clue, bent };
+    spec[clueExit(word)] = { id: word.id, text: word.clue, turn: clueTurn(word) };
     clues.set(cell, spec);
   }
   return [...clues.values()];

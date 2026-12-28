@@ -486,16 +486,31 @@ export interface RankRow {
 type Spot = Pick<WordView, 'row' | 'col' | 'dir' | 'on'>;
 type Grids = readonly Pick<GridView, 'w' | 'h' | 'at'>[];
 
-/** Casa que guarda a dica: logo antes da primeira letra ou, na borda, dobrando a esquina. */
+/** Casa que guarda a dica: antes da primeira letra, dobrando a esquina na borda ou, no canto, do outro lado da palavra. */
 export function clueCell(w: Spot, grids: Grids): number {
   const g = grids[w.on];
   const start = g.at + w.row * g.w + w.col;
-  return clueBends(w) === (w.dir === 'A') ? start - g.w : start - 1;
+  const turn = clueTurn(w);
+  if (turn === 'back') return w.dir === 'A' ? start + g.w : start + 1;
+  return (turn === 'bent') === (w.dir === 'A') ? start - g.w : start - 1;
 }
 
-/** Na primeira coluna a horizontal é anunciada de cima; na primeira linha a vertical é anunciada da esquerda. */
-export function clueBends(w: Spot): boolean {
-  return w.dir === 'A' ? w.col === 0 : w.row === 0;
+/** Caminho da seta entre a dica e a primeira letra: reta, dobrando a esquina ou voltando para o canto. */
+export type ClueTurn = 'straight' | 'bent' | 'back';
+
+/**
+ * Na primeira coluna a horizontal é anunciada de cima; na primeira linha a vertical é anunciada da esquerda. A palavra que
+ * começa no canto não tem casa antes nem acima: a deitada é anunciada de baixo, e a em pé, da direita.
+ */
+export function clueTurn(w: Spot): ClueTurn {
+  if (w.row === 0 && w.col === 0) return 'back';
+  const onEdge = w.dir === 'A' ? w.col === 0 : w.row === 0;
+  return onEdge ? 'bent' : 'straight';
+}
+
+/** Por qual saída da casa de dica a palavra é anunciada. A do canto usa a que daria para o contorno dela, sempre livre. */
+export function clueExit(w: Spot): 'right' | 'down' {
+  return (w.dir === 'A') === (clueTurn(w) !== 'bent') ? 'right' : 'down';
 }
 
 /** Tira acentos e cedilha: na grade, "AÇAÍ" vira "ACAI". */

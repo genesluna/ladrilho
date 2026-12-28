@@ -1,3 +1,4 @@
+use super::corner::Opening;
 use super::lexicon::{Lexicon, ROOT};
 use super::seen::Seen;
 use super::top::{ranked, top};
@@ -76,12 +77,14 @@ struct Child {
 ///  - toda casa de dica serve a uma ou duas palavras, uma por saída (direita e baixo).
 ///
 /// Na borda não há casa antes da palavra, e a dica dobra a esquina. Por isso, como nas revistas, a primeira linha alterna
-/// dica e letra (cada letra desce) e a primeira coluna também (cada letra segue para a direita). O canto é sempre dica.
+/// dica e letra (cada letra desce) e a primeira coluna também (cada letra segue para a direita). O canto é dica ou, conforme a
+/// `Opening`, a primeira letra de uma palavra já escolhida; a alternância começa depois dela.
 pub struct Search<'a> {
     lex: &'a Lexicon,
     w: usize,
     h: usize,
     size: usize,
+    opening: Opening<'a>,
     rng: &'a mut Rng,
     now: Beam,
     next: Beam,
@@ -100,6 +103,10 @@ pub struct Search<'a> {
     c: usize,
     below: usize,
     right: usize,
+    /// A letra da palavra do canto que cai nesta casa.
+    given: Option<usize>,
+    /// Esta casa encosta na palavra do canto, e por isso é dica.
+    wall: bool,
 
     // A grade da vez e o que a fronteira dela diz sobre a casa: os nós abertos na vertical e na horizontal,
     // as marcas desta coluna e das duas anteriores, e a folga sem contar esses nós.
@@ -114,7 +121,7 @@ pub struct Search<'a> {
 }
 
 impl<'a> Search<'a> {
-    pub fn new(lex: &'a Lexicon, w: usize, h: usize, size: usize, rng: &'a mut Rng) -> Self {
+    pub fn new(lex: &'a Lexicon, w: usize, h: usize, size: usize, opening: Opening<'a>, rng: &'a mut Rng) -> Self {
         let mut now = Beam::new(size, w);
         now.n = 1;
         let next = Beam::new(size, w);
@@ -123,6 +130,7 @@ impl<'a> Search<'a> {
             w,
             h,
             size,
+            opening,
             rng,
             now,
             next,
@@ -137,6 +145,8 @@ impl<'a> Search<'a> {
             c: 0,
             below: 0,
             right: 0,
+            given: None,
+            wall: false,
             s: 0,
             at: 0,
             v: 0,
@@ -154,6 +164,8 @@ impl<'a> Search<'a> {
             self.c = cell % self.w;
             self.below = self.h - 1 - self.r;
             self.right = self.w - 1 - self.c;
+            self.given = self.opening.letter(self.r, self.c);
+            self.wall = self.opening.wall(self.r, self.c);
             self.pool.clear();
             self.order.clear();
             for s in 0..self.now.n {
@@ -164,7 +176,9 @@ impl<'a> Search<'a> {
             }
             self.keep();
         }
-        (0..self.now.n).map(|s| self.read(&self.text(s))).find(|grid| connected(&grid.words, self.w, self.h))
+        // A palavra do canto não cruza com nenhuma: a ligação se cobra das outras.
+        let loose = usize::from(self.opening.is_word());
+        (0..self.now.n).map(|s| self.read(&self.text(s))).find(|grid| connected(&grid.words[loose..], self.w, self.h))
     }
 
     /// Tudo o que cabe na casa da vez, para uma das grades do feixe.
@@ -181,6 +195,10 @@ impl<'a> Search<'a> {
         self.slack = now.slack[s]
             - if self.v > 0 { lex.room(self.v, self.below + 1) } else { 0.0 }
             - if self.hn > 0 { lex.room(self.hn, self.right + 1) } else { 0.0 };
+        if let Some(ch) = self.given {
+            self.open(ch);
+            return;
+        }
         self.clue();
         if self.only_clue() {
             return;
@@ -193,8 +211,19 @@ impl<'a> Search<'a> {
         }
     }
 
-    /// Casas em que a letra não cabe: o canto, o que quebraria a alternância das bordas e a última linha sob uma dica sem uso.
+    /// Uma letra da palavra do canto. Só a sequência dela fica aberta: na outra direção vem a dica.
+    fn open(&mut self, ch: usize) {
+        let across = !self.opening.across.is_empty();
+        let node = self.lex.child(if across { self.hn } else { self.v }.max(ROOT), ch);
+        let (nv, nh) = if across { (0, node) } else { (node, 0) };
+        self.add(ch as u8, nv, nh, 0, self.p1, self.p2, NONE, NONE, 0.0);
+    }
+
+    /// Casas em que a letra não cabe: o canto, o contorno da palavra dele, o que quebraria a alternância das bordas e a última linha sob uma dica sem uso.
     fn only_clue(&self) -> bool {
+        if self.wall {
+            return true;
+        }
         if self.r == 0 {
             return self.c == 0 || self.hn > 0;
         }
@@ -204,9 +233,8 @@ impl<'a> Search<'a> {
     /// Casas em que a dica não cabe. Na borda, ao lado de outra dica, ela quebra a alternância; na última coluna, só serve à
     /// palavra que desce, e ela pede duas casas.
     fn only_letter(&self) -> bool {
-        (self.c == 0 && self.r > 0 && self.v == 0)
-            || (self.r == 0 && self.c > 0 && self.hn == 0)
-            || (self.right == 0 && self.below < 2)
+        let edge = (self.c == 0 && self.r > 0 && self.v == 0) || (self.r == 0 && self.c > 0 && self.hn == 0);
+        (edge && !self.wall) || (self.right == 0 && self.below < 2)
     }
 
     fn clue(&mut self) {
@@ -247,14 +275,19 @@ impl<'a> Search<'a> {
         if self.hn > 0 {
             return self.single(c - 1, self.p1, self.p2, self.now.v[self.at + c - 1] as usize);
         }
-        if c == 0 {
+        // Ao lado da palavra em pé do canto, a casa da esquerda é letra dela, e não dica à espera de uso.
+        if c == 0 || (self.wall && !self.opening.down.is_empty()) {
             return Some((self.p1, self.p2));
         }
         self.can_serve_below(c).then_some((self.p1 | NEED, self.p2))
     }
 
-    /// Há altura para a palavra que desceria da dica à esquerda da coluna `c`? Na primeira coluna, ela dobra a esquina.
+    /// Há altura para a palavra que desceria da dica à esquerda da coluna `c`? Na primeira coluna, ela dobra a esquina. Ao lado da
+    /// palavra em pé do canto, a casa de baixo também é dica.
     fn can_serve_below(&self, c: usize) -> bool {
+        if c == 2 && self.r + 1 < self.opening.down.len() {
+            return false;
+        }
         self.below >= if c > 1 { 2 } else { 1 }
     }
 
@@ -315,6 +348,13 @@ impl<'a> Search<'a> {
         if self.right > 0 && !self.goes_on(nv, nh) {
             return;
         }
+        self.add(ch, nv, nh, f0, f1, f2, across, down, cost);
+    }
+
+    /// Guarda a grade sem conferir nada.
+    #[allow(clippy::too_many_arguments)]
+    #[inline]
+    fn add(&mut self, ch: u8, nv: usize, nh: usize, f0: u8, f1: u8, f2: u8, across: i32, down: i32, cost: f64) {
         let lex = self.lex;
         let value = |w: i32| if w >= 0 { lex.words[w as usize].value } else { 0.0 };
         let base = self.now.base[self.s] + value(across) + value(down) - cost;

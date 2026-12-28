@@ -40,8 +40,12 @@ fn cells(p: &Placement) -> impl Iterator<Item = (usize, usize)> {
     (0..p.len).map(move |k| (row + dr * k, col + dc * k))
 }
 
-/// Onde fica a dica: antes da primeira letra ou, na borda, dobrando a esquina. Nada, se ela cairia fora da grade.
+/// Onde fica a dica: antes da primeira letra ou, na borda, dobrando a esquina. A do canto fica do outro lado da palavra: embaixo
+/// da deitada e à direita da que está em pé. Nada, se ela cairia fora da grade.
 fn clue_spot(p: &Placement) -> Option<(usize, usize)> {
+    if (p.row, p.col) == (0, 0) {
+        return Some(if p.down { (0, 1) } else { (1, 0) });
+    }
     let left = if p.down { p.row == 0 } else { p.col > 0 };
     if left { Some((p.row, p.col.checked_sub(1)?)) } else { Some((p.row.checked_sub(1)?, p.col)) }
 }
@@ -73,7 +77,9 @@ fn audit(g: &Layout) {
             owners.entry(at).or_default().push(id);
         }
         let clue = clue_spot(p).unwrap_or_else(|| panic!("{name} sem casa de dica"));
-        exits.entry(clue).or_default().push(if clue.0 == p.row { "direita" } else { "baixo" });
+        // A do canto usa a saída que o contorno deixa livre: a deitada, a da direita; a em pé, a de baixo.
+        let right = if (p.row, p.col) == (0, 0) { !p.down } else { clue.0 == p.row };
+        exits.entry(clue).or_default().push(if right { "direita" } else { "baixo" });
     }
     for (at, list) in &exits {
         assert!(!letters.contains_key(at), "dica sobre letra em {at:?}");
@@ -85,17 +91,30 @@ fn audit(g: &Layout) {
     assert_eq!(unique.len(), g.words.len(), "palavra repetida");
 
     lines_are_known(g);
-    assert_eq!(reached(g, &owners), g.words.len(), "grade em pedaços");
+    // A palavra do canto não cruza com nenhuma, por construção. Todas as outras formam um corpo só.
+    let loose = usize::from(corner(g) != Corner::Clue);
+    assert_eq!(reached(g, &owners, loose), g.words.len() - loose, "grade em pedaços");
 }
 
-/// As bordas alternam dica e letra, e toda sequência de letras é uma palavra da lista, no lugar em que a lista diz.
+/// O que ficou no canto, lido da grade pronta.
+fn corner(g: &Layout) -> Corner {
+    match g.words.iter().find(|(_, p)| (p.row, p.col) == (0, 0)) {
+        None => Corner::Clue,
+        Some((_, p)) if p.down => Corner::Down,
+        Some(_) => Corner::Across,
+    }
+}
+
+/// Depois da palavra do canto, se houver, as bordas alternam dica e letra. E toda sequência de letras é uma palavra da lista, no lugar em que a lista diz.
 fn lines_are_known(g: &Layout) {
     let known: HashSet<_> = g.words.iter().map(|(word, p)| (p.down, p.row, p.col, text(word.grid))).collect();
     let rows = sketch(g);
     let cols: Vec<String> = (0..g.w).map(|c| rows.iter().map(|row| char::from(row.as_bytes()[c])).collect()).collect();
     // Na borda a dica dobra a esquina: duas letras seguidas deixariam uma sem dica, e duas dicas fogem do desenho de revista.
     for (name, line) in [("linha", &rows[0]), ("coluna", &cols[0])] {
-        let alternates = line.bytes().enumerate().all(|(k, x)| (x == b'#') == (k % 2 == 0));
+        let start = line.find('#').unwrap();
+        assert!([0, 1, 3, 4, 5].contains(&start), "palavra do canto com tamanho estranho: {line}");
+        let alternates = line.bytes().skip(start).enumerate().all(|(k, x)| (x == b'#') == (k % 2 == 0));
         assert!(alternates, "primeira {name} sem alternar dica e letra: {line}");
     }
     for (down, lines) in [(false, &rows), (true, &cols)] {
@@ -110,10 +129,10 @@ fn lines_are_known(g: &Layout) {
     }
 }
 
-/// A quantas palavras se chega pelos cruzamentos, partindo da primeira.
-fn reached(g: &Layout, owners: &HashMap<(usize, usize), Vec<usize>>) -> usize {
-    let mut seen = HashSet::from([0]);
-    let mut todo = vec![0];
+/// A quantas palavras se chega pelos cruzamentos, partindo da `first`.
+fn reached(g: &Layout, owners: &HashMap<(usize, usize), Vec<usize>>, first: usize) -> usize {
+    let mut seen = HashSet::from([first]);
+    let mut todo = vec![first];
     while let Some(id) = todo.pop() {
         for &other in cells(&g.words[id].1).flat_map(|at| &owners[&at]) {
             if seen.insert(other) {
@@ -183,6 +202,18 @@ fn aceita_outros_formatos() {
     for (w, h) in [(7, 7), (8, 6), (13, 9), (9, 13)] {
         audit(&make(&deal, w, h, 3));
     }
+}
+
+#[test]
+fn a_grade_comeca_dos_tres_jeitos_e_nenhum_domina() {
+    let deal = deal_of("mistura");
+    let mut count = [0; 3];
+    for seed in 0..60 {
+        let g = make(&deal, 11, 7, seed);
+        audit(&g);
+        count[corner(&g) as usize] += 1;
+    }
+    assert!(count.iter().all(|&n| n >= 10), "{count:?}");
 }
 
 #[test]
