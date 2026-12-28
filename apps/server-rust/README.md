@@ -123,16 +123,14 @@ pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/load.ts http:
 O terceiro número, se houver, é quanto as mesas ficam na sala de espera antes do clique, em milissegundos: com 300, o padrão, nenhuma
 rodada foi montada antes.
 
-Na VPS, ARM de 2 núcleos, com 512 MB para o servidor, em 27/12/2026:
+Na VPS, ARM de 2 núcleos, com 512 MB para o servidor, em 28/12/2026, com prioridade baixa e ao lado do jogo no ar:
 
-| | |
-| --- | --- |
-| Uma mesa começa | 0,3 a 0,5 s |
-| Dez juntas, a última começa | 3,3 a 3,9 s |
-| Pior atraso de quem conversa enquanto isso | 4 a 10 ms |
-| Pico de memória | 32 MB |
+| | Sem rodada pronta | Com a rodada pronta |
+| --- | --- | --- |
+| Uma mesa começa | 0,5 a 0,8 s | 1 a 2 ms |
+| Dez juntas, a última começa | 2,3 a 2,4 s | 8 a 9 ms |
 
-A tabela é de antes de o gerador ficar mais rápido. Na mesma VPS e no mesmo dia, isolado e com um núcleo, montar uma rodada caiu de
-0,40 s para 0,17 s em média.
+Quem conversava enquanto isso esperou no pior caso 11 ms, e o servidor usava 18 MB no fim. Dez mesas abertas ao mesmo tempo levam alguns
+segundos para ficar todas prontas: clicando 3 segundos depois, a última ainda esperou 1,9 s.
 
 O alocador `mimalloc` montaria as grades mais depressa, ao custo do triplo de memória e de uma dependência em C. Ficou de fora.
