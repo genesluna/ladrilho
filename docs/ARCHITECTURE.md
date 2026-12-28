@@ -33,8 +33,8 @@ o usa direto, e o servidor tem um espelho dele em `contract.rs`; um teste acusa 
 Em produção é um processo só: o servidor também entrega o cliente compilado.
 
 O servidor já foi em NestJS. Esse, em `apps/nest-server`, está **depreciado**, mas a pasta ainda guarda o banco de palavras e
-as ferramentas dele: veja o [README](../apps/nest-server/README.md). Quem conhece NestJS encontra no
-[guia do servidor](../apps/server-rust/GUIA.md) a comparação de cada parte.
+as ferramentas dele: veja o [README](../apps/nest-server/README.md). Quem conhece NestJS encontra em
+[RUST.md](RUST.md) a comparação de cada parte.
 
 ## Decisões que explicam o resto
 
@@ -63,9 +63,9 @@ as ferramentas dele: veja o [README](../apps/nest-server/README.md). Quem conhec
 
 Os endereços HTTP estão em `web.rs`: `/health`, `/api/ranking` e `/api/mesa/{code}`, que diz de quem é o convite.
 
-O gerador faz uma busca em feixe, casa a casa. Como ela ocupa um núcleo por mais de 100 ms, roda em threads próprias
-(`words/generator.rs`), com uma fila, e sempre sobra um núcleo para quem está jogando. Se nenhuma tentativa fecha, quem é
-anfitrião recebe um erro e pode tentar de novo.
+O gerador faz uma busca em feixe, casa a casa. Como ela ocupa um núcleo por mais de 100 ms, roda numa thread
+só dela (`words/generator.rs`), uma rodada por vez, e o outro núcleo da VPS fica para quem está jogando. Se nenhuma
+tentativa fecha, quem é anfitrião recebe um erro e pode tentar de novo.
 
 As dicas ficam na memória, e o Postgres só diz, a cada rodada, o que as pessoas da mesa já viram. O que alguém editar à mão
 no banco vale em até 5 minutos, quando a memória é relida.

@@ -1,22 +1,8 @@
 # O servidor em Rust, para quem vem do NestJS
 
-É o servidor do jogo. Ele nasceu como uma reescrita do antigo, em NestJS ([`apps/nest-server`](../nest-server), hoje depreciado):
-mesmo protocolo, mesmo banco, mesmo cliente. Este guia explica o que muda de uma linguagem para a outra, com o código daqui.
-
-## Rodar
-
-Não precisa instalar Rust: tudo roda no Docker, a partir da raiz do repositório.
-
-```sh
-pnpm dev                          # o jogo inteiro: servidor em 3001, com um banco só dele, e cliente em 5173
-pnpm cargo test                   # os testes; `pnpm cargo test mesa` roda só os que têm "mesa" no nome
-pnpm cargo clippy --all-targets   # o linter
-pnpm cargo fmt                    # a formatação
-```
-
-Ao salvar um arquivo em `src`, o `pnpm dev` refaz o servidor e o reinicia, em cerca de meio minuto. Com o Rust instalado, o `cargo`
-direto também serve: defina `DATABASE_URL` para rodar e `TEST_DATABASE_URL` para testar. A versão vem do `rust-toolchain.toml`, e o
-`Dockerfile` da raiz usa a mesma: mude as duas juntas.
+O servidor do jogo nasceu como uma reescrita do antigo, em NestJS ([`apps/nest-server`](../apps/nest-server), hoje depreciado): mesmo
+protocolo, mesmo banco, mesmo cliente. Aqui está o que muda de uma linguagem para a outra, com o código daqui. Para rodar, mexer e
+testar, veja o [README dele](../apps/server-rust/README.md).
 
 ## Onde foi parar cada coisa
 
@@ -109,7 +95,7 @@ para usar. O `?` faz o papel do `await` que propaga o erro, mas aparece na assin
 precisam trocar o serviço de palavras. `Arc<dyn Library>` é a interface do TS, com a implementação decidida em tempo de execução.
 
 **O que é secreto não tem como sair.** `room::Word`, que guarda a solução, não implementa `Serialize`: mandá-la ao cliente por engano
-é erro de compilação. Em TS, a regra 2 do [AGENTS.md](../../AGENTS.md) depende de alguém lembrar de tirar os campos em `gameView()`.
+é erro de compilação. Em TS, a regra 2 do [AGENTS.md](../AGENTS.md) depende de alguém lembrar de tirar os campos em `gameView()`.
 
 **Assíncrono não é paralelo.** Uma tarefa do tokio só cede a vez no `await`, como no Node. Montar uma grade ocupa o processador por
 mais de 100 ms, e por isso roda numa thread comum, em `words/generator.rs`, com uma fila. Fica um núcleo livre para quem joga.
@@ -125,31 +111,33 @@ mais de 100 ms, e por isso roda numa thread comum, em `words/generator.rs`, com 
 | Mensagem ilegível | Não conta no limite por segundo | Conta |
 | Mensagem maior que 64 KB | Fecha com 1009 | Fecha sem código (1006); o cliente reconecta nos dois casos |
 
-As ferramentas de palavras (`words`, `batch`, `levels`, `repeat`...) continuam em TypeScript, com os testes delas. O `votes` veio
-para cá: é o próprio servidor, chamado como `ladrilho-server votes`.
-
-**O sorteio e o gerador ainda existem nos dois lados**, porque o `levels`, o `repeat` e o `bench` medem os de TypeScript. Mudou um?
-Mude o outro. Os testes comparam os números (`FIT`, `TIRED`, `TINY_COST`...), mas não a lógica.
-
 ## Como sabemos que é igual
 
 - **Testes:** os de mesa, pessoas, palavras, leitura dos arquivos e motor foram portados um a um. Ficaram em TypeScript os das
   ferramentas de palavras e os três do cenário automático, que é decidido no cliente.
-- **Partidas sorteadas:** [`parity/record.ts`](parity/record.ts) joga na mesa em TypeScript, com jogadas certas, erradas e malformadas, e
-  [`examples/replay.rs`](examples/replay.rs) repete tudo na de Rust e compara cada mensagem.
-- **Ao vivo:** [`parity/live.ts`](parity/live.ts) passa o mesmo roteiro pelos dois servidores no ar, por WebSocket e HTTP.
+- **Partidas sorteadas:** [`parity/record.ts`](../apps/server-rust/parity/record.ts) joga na mesa em TypeScript, com jogadas certas, erradas e malformadas, e
+  [`examples/replay.rs`](../apps/server-rust/examples/replay.rs) repete tudo na de Rust e compara cada mensagem.
+- **Ao vivo:** [`parity/live.ts`](../apps/server-rust/parity/live.ts) passa o mesmo roteiro pelos dois servidores no ar, por WebSocket e HTTP.
 
-Isso valeu para a troca. Daqui em diante as regras mudam só aqui, e as duas últimas comparações vão acusar cada diferença nova.
+Isso valeu para a troca. Daqui em diante as regras mudam só no Rust, e as duas últimas comparações vão acusar cada diferença nova.
 
 ## Medições
 
-Num PC, cada servidor com 2 núcleos e 512 MB, em 27/12/2026, com [`parity/load.ts`](parity/load.ts). A VPS é mais lenta e ainda não foi medida.
+Em 27/12/2026, com [`parity/load.ts`](../apps/server-rust/parity/load.ts) e 512 MB para cada servidor. Na VPS, ARM de 2 núcleos, o NestJS
+era a imagem que estava em produção, e os dois rodaram com prioridade baixa ao lado do jogo. No PC, também com 2 núcleos.
 
-| | TypeScript | Rust |
+| Na VPS | NestJS | Rust |
+| --- | --- | --- |
+| Uma mesa começa | 1,4 a 3,8 s | 0,3 a 0,5 s |
+| Dez juntas, a última começa | 21,0 a 21,5 s | 3,3 a 3,9 s |
+| Pior atraso de quem conversa enquanto isso | 700 a 860 ms | 4 a 10 ms |
+| Pico de memória | 372 MB | 32 MB |
+
+| No PC | NestJS | Rust |
 | --- | --- | --- |
 | Uma mesa começa | 420 a 540 ms | 140 a 170 ms |
 | Dez juntas, a última começa | 7,0 a 7,9 s | 1,5 a 1,9 s |
 | Pior atraso de quem conversa enquanto isso | 260 a 370 ms | 1 ms |
 | Pico de memória | 399 MB | 33 MB |
 
-O alocador `mimalloc` baixaria as dez mesas em mais 25%, ao custo do triplo de memória e de uma dependência em C. Ficou de fora.
+O alocador `mimalloc` baixaria as dez mesas em mais 25% no PC, ao custo do triplo de memória e de uma dependência em C. Ficou de fora.

@@ -1,4 +1,4 @@
-//! O servidor do Ladrilho em Rust. O GUIA.md desta pasta compara cada parte com a do NestJS.
+//! O servidor do Ladrilho em Rust. O README.md desta pasta explica cada parte.
 pub mod config;
 pub mod contract;
 pub mod db;

@@ -158,7 +158,7 @@ docker compose start app
 | Pasta | O que é |
 | --- | --- |
 | `apps/web` | Cliente: Vite, React e three.js |
-| `apps/server-rust` | Servidor em Rust: WebSocket, regras da mesa, gerador das grades, Postgres; em produção também entrega o cliente ([guia](apps/server-rust/GUIA.md)) |
+| `apps/server-rust` | Servidor em Rust: WebSocket, regras da mesa, gerador das grades, Postgres; em produção também entrega o cliente ([README](apps/server-rust/README.md)) |
 | `apps/nest-server` | Servidor antigo, em NestJS, **depreciado** ([o que ainda se usa](apps/nest-server/README.md)) |
 | `apps/nest-server/words` | Banco de palavras, um arquivo por tema ([guia](apps/nest-server/words/GUIA.md)) |
 | `packages/engine` | Gerador das grades em TypeScript, usado pelas ferramentas de palavras |

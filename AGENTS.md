@@ -14,6 +14,7 @@ se a mudança o desmentir:
 | --- | --- |
 | Regra da mesa, pontos, dificuldade, sorteio das palavras ou cenário | [docs/SPECS.md](docs/SPECS.md) |
 | Mensagem do protocolo, estado do cliente ou divisão entre as partes | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
+| Servidor | [apps/server-rust/README.md](apps/server-rust/README.md) |
 | Tabela, consulta ou migração | [docs/DATABASE.md](docs/DATABASE.md) |
 | Nomes, datas e tempo, testes | [docs/CONVENTIONS.md](docs/CONVENTIONS.md) |
 | Palavras e dicas | [apps/nest-server/words/GUIA.md](apps/nest-server/words/GUIA.md) |
@@ -102,7 +103,7 @@ mas não a lógica.
 - **`Room` é pura:** não importa tokio, axum nem banco. Relógio e sorteio entram por argumento, o que ela quer do mundo sai
   como `Effect`, e é assim que os testes a controlam.
 - **Cada mesa é uma tarefa com uma fila.** Só ela mexe no próprio estado: nada de tranca em volta de uma mesa, nem de conta
-  demorada dentro dela. O porquê está no [GUIA.md](apps/server-rust/GUIA.md#como-uma-mesa-funciona).
+  demorada dentro dela. O porquê está no [README](apps/server-rust/README.md#como-uma-mesa-funciona).
 - **Mensagem do protocolo muda em dois lugares:** `packages/shared` e `contract.rs`. Um teste do Rust compara as listas.
 - **O servidor é a autoridade.** Tudo o que chega do cliente é suspeito: valide em `Room::handle`.
 - **Em TypeScript, imports relativos levam a extensão `.ts`** (ou `.tsx`).
