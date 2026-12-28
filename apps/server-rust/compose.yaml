@@ -1,15 +1,22 @@
-# O servidor em Rust com um banco só dele, na porta que o `pnpm dev` do cliente espera:
-#   docker compose -f apps/server-rust/compose.yaml up --build
-#   pnpm --filter @ladrilho/web dev
-# Os testes, sem instalar Rust na máquina:
-#   docker compose -f apps/server-rust/compose.yaml run --rm cargo test
+# O desenvolvimento do servidor, sem instalar Rust na máquina. Os atalhos estão no package.json da raiz:
+#   pnpm dev                 o jogo, com um banco só dele
+#   pnpm cargo test          os testes; vale para qualquer comando do cargo
 name: ladrilho-rust
 
 services:
   app:
     build:
       context: ../..
-      dockerfile: apps/server-rust/Dockerfile
+      target: api
+      args:
+        LTO: 'off'
+    # Salvou um arquivo? O servidor é refeito e reiniciado, e as mesas abertas se perdem.
+    develop:
+      watch:
+        - action: rebuild
+          path: src
+        - action: rebuild
+          path: Cargo.toml
     depends_on:
       db:
         condition: service_healthy
@@ -37,7 +44,6 @@ services:
   cargo:
     build:
       context: ../..
-      dockerfile: apps/server-rust/Dockerfile
       target: tools
     profiles: [tools]
     depends_on:

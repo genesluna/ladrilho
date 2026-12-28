@@ -1,7 +1,7 @@
 /**
  * Quanto se espera quando várias mesas começam juntas, e se quem já está jogando sente.
  *
- *   pnpm --filter @ladrilho/server exec tsx ../server-rust/parity/load.ts http://localhost:3102 10
+ *   pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/load.ts http://localhost:3102 10
  */
 import type { ServerMsg } from '../../../packages/shared/src/index.ts';
 

@@ -214,3 +214,24 @@ fn palavra_em_baixa_cede_o_lugar_as_outras() {
 fn avisa_quando_nao_ha_palavras_que_caibam() {
     assert!(generate(&[], 11, 7, &mut Rng::new(1)).is_none());
 }
+
+/// O `bench`, o `levels` e o `repeat` medem o gerador em TypeScript.
+#[test]
+fn os_custos_da_busca_sao_os_que_as_ferramentas_medem() {
+    let theirs = concat!(
+        include_str!("../../../../packages/engine/src/lexicon.ts"),
+        include_str!("../../../../packages/engine/src/search.ts")
+    );
+    for (name, ours) in [
+        ("THEME_BONUS", lexicon::THEME_BONUS),
+        ("THEME_WEIGHT", lexicon::THEME_WEIGHT),
+        ("TINY_COST", lexicon::TINY_COST),
+        ("SHORT_COST", lexicon::SHORT_COST),
+        ("FADE", lexicon::FADE),
+        ("CLUE_COST", search::CLUE_COST),
+    ] {
+        assert!(theirs.contains(&format!("\nconst {name} = {ours};")), "{name} mudou só de um lado");
+    }
+    let options = include_str!("../../../../packages/engine/src/index.ts");
+    assert!(options.contains(&format!("beam = {BEAM}, tries = {TRIES}")));
+}

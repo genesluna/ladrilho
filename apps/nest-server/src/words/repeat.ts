@@ -1,5 +1,5 @@
 /**
- * `pnpm --filter @ladrilho/server repeat [temas] [nível] [rodadas] [horas entre rodadas]`: joga várias
+ * `pnpm --filter @ladrilho/nest-server repeat [temas] [nível] [rodadas] [horas entre rodadas]`: joga várias
  * rodadas seguidas, como um grupo que volta sempre, e mostra quanto as palavras se repetem.
  *
  * Os temas vão juntos, como `dev+qa+gestao`: a mesa escolhe quantos quiser, ou a Mistura.

@@ -4,14 +4,14 @@ use super::{Candidate, Rng};
 
 pub const ROOT: usize = 1;
 /// Quanto uma palavra do tema vale a mais, na nota e na folga. Calibrado com o `bench` do servidor em TypeScript.
-const THEME_BONUS: f64 = 9.0;
-const THEME_WEIGHT: f64 = 30.0;
+pub(super) const THEME_BONUS: f64 = 9.0;
+pub(super) const THEME_WEIGHT: f64 = 30.0;
 /// Quanto custa uma palavra de duas letras. Com 16, uma grade em pé leva umas 4, que é o que a borda exige.
-const TINY_COST: f64 = 16.0;
+pub(super) const TINY_COST: f64 = 16.0;
 /// Quanto custa uma palavra de três letras: menos que isso, e cada resposta curta nova no banco tira lugar das maiores.
-const SHORT_COST: f64 = 4.0;
+pub(super) const SHORT_COST: f64 = 4.0;
 /// Em quantos pontos de nota negativa a palavra perde quase dois terços da atração.
-const FADE: f64 = 6.0;
+pub(super) const FADE: f64 = 6.0;
 
 /// Árvore de prefixos em vetores planos. O nó 0 quer dizer "nenhuma sequência aberta"; o 1 é a raiz.
 pub struct Lexicon {

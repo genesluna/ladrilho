@@ -4,7 +4,7 @@
     {
       "name": "server",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["--filter", "@ladrilho/server", "dev"],
+      "runtimeArgs": ["dev:server"],
       "port": 3001
     },
     {

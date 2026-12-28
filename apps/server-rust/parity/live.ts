@@ -2,7 +2,7 @@
  * Passa o mesmo roteiro por dois servidores no ar, pelo WebSocket e pelo HTTP, e compara o formato de tudo o que respondem.
  * As grades são sorteadas, então letras, códigos e números viram só o tipo deles.
  *
- *   pnpm --filter @ladrilho/server exec tsx ../server-rust/parity/live.ts http://localhost:3101 http://localhost:3102
+ *   pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/live.ts http://localhost:3101 http://localhost:3102
  */
 import type { ClientMsg, GameView, ServerMsg } from '../../../packages/shared/src/index.ts';
 

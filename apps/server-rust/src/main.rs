@@ -1,6 +1,9 @@
+use std::env;
+
 use axum::serve::ListenerExt;
 use ladrilho_server::config::Config;
 use ladrilho_server::db::{Db, Error};
+use ladrilho_server::review;
 use ladrilho_server::tables::Tables;
 use ladrilho_server::web::{App, router};
 use ladrilho_server::words::Words;
@@ -11,6 +14,14 @@ use tokio::net::TcpListener;
 async fn main() -> Result<(), Error> {
     let config = Config::from_env()?;
     let db = Db::connect(&config.database_url).await?;
+    match env::args().nth(1).as_deref() {
+        None => {}
+        Some("votes") => {
+            print!("{}", review::report(&db.to_review().await?));
+            return Ok(());
+        }
+        Some(other) => return Err(format!("comando desconhecido: {other}. Só existe `votes`").into()),
+    }
     let words = Words::load(db).await?;
     let tables = Tables::new(words.clone(), config.ice);
     let app = router(App { tables, words }, config.web.as_deref());

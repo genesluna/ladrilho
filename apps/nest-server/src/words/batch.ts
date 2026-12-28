@@ -1,5 +1,5 @@
 /**
- * `pnpm --filter @ladrilho/server batch <tema> <pasta>` passa um lote de candidatas pelos três filtros e pela releitura do GUIA.md.
+ * `pnpm --filter @ladrilho/nest-server batch <tema> <pasta>` passa um lote de candidatas pelos três filtros e pela releitura do GUIA.md.
  * O comando é o mesmo todas as vezes: ele olha o que já há na pasta e escreve o arquivo seguinte.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';

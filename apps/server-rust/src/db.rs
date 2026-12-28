@@ -1,5 +1,5 @@
-//! O mesmo Postgres do servidor em TypeScript. As migrações e as consultas são as de `apps/server/src`: os dois podem dividir
-//! um banco.
+//! O Postgres: migrações e consultas. O banco é o mesmo que o servidor em NestJS usava.
+use std::collections::BTreeMap;
 use std::error;
 
 use deadpool_postgres::{Manager, Pool};
@@ -12,7 +12,7 @@ use crate::words::{Clue, Seen};
 
 pub type Error = Box<dyn error::Error + Send + Sync>;
 
-/// A posição é o identificador gravado no banco: só acrescente ao fim, e nos dois servidores.
+/// A posição é o identificador gravado no banco: só acrescente ao fim.
 const MIGRATIONS: &[&str] = &[
     "create table words (
      id serial primary key,
@@ -89,6 +89,18 @@ const MIGRATIONS: &[&str] = &[
      primary key (grid, clue)
    );",
 ];
+
+/// Uma dica que travou uma mesa ou recebeu voto ruim.
+#[derive(Debug, PartialEq)]
+pub struct Review {
+    pub themes: Vec<String>,
+    pub answer: String,
+    pub clue: String,
+    /// Quantas mesas pediram a resposta.
+    pub opened: i32,
+    /// Quantos votos em cada opinião.
+    pub votes: BTreeMap<String, u32>,
+}
 
 #[derive(Clone)]
 pub struct Db {
@@ -217,6 +229,27 @@ impl Db {
         Ok(())
     }
 
+    /// As dicas a rever, das piores para as melhores. A que saiu do arquivo ou foi reescrita não entra.
+    pub async fn to_review(&self) -> Result<Vec<Review>, Error> {
+        let sql =
+            "with votes as (select grid, clue, rating, count(*)::int as n from clue_votes group by grid, clue, rating),
+                  tally as (select grid, clue, jsonb_object_agg(rating, n) as votes,
+                                   coalesce(sum(n) filter (where rating <> 'boa'), 0)::int as bad from votes group by grid, clue)
+             select array_agg(w.theme order by w.theme), min(w.answer), w.clue, coalesce(s.times, 0) as opened,
+                    coalesce(t.votes, '{}')::text
+             from words w left join tally t on t.grid = w.grid and t.clue = w.clue
+                          left join opened_clues s on s.grid = w.grid and s.clue = w.clue
+             where w.active and (t.bad > 0 or s.times > 0)
+             group by w.grid, w.clue, t.votes, t.bad, s.times
+             order by coalesce(s.times, 0) + coalesce(t.bad, 0) desc, opened desc, w.clue";
+        let rows = self.pool.get().await?.query(sql, &[]).await?;
+        let review = |r: &tokio_postgres::Row| {
+            let votes = serde_json::from_str(r.get(4))?;
+            Ok(Review { themes: r.get(0), answer: r.get(1), clue: r.get(2), opened: r.get(3), votes })
+        };
+        rows.iter().map(review).collect()
+    }
+
     pub async fn record(&self, m: &MatchRecord) -> Result<(), Error> {
         // Vitória só conta contra alguém; empate no topo vale para os dois.
         let top = m.players.iter().map(|p| p.score).max().unwrap_or_default();
@@ -317,12 +350,14 @@ mod tests {
     use super::*;
 
     #[test]
-    fn as_migracoes_sao_as_mesmas_do_typescript() {
+    fn as_migracoes_comecam_pelas_do_nest() {
         let tight = |s: &str| s.split_whitespace().collect::<Vec<_>>().join(" ");
-        let theirs = include_str!("../../server/src/db/db.ts");
+        let theirs = include_str!("../../nest-server/src/db/db.ts");
         let from = theirs.find("const MIGRATIONS = [").unwrap();
         let list = &theirs[from..][..theirs[from..].find("\n];").unwrap()];
         let list: Vec<String> = list.split('`').skip(1).step_by(2).map(tight).collect();
-        assert_eq!(list, MIGRATIONS.iter().map(|m| tight(m)).collect::<Vec<_>>());
+        // Bancos que ele criou já têm estas aplicadas. As novas só existem aqui.
+        assert!(list.len() <= MIGRATIONS.len(), "migração nova entra em db.rs, não no servidor depreciado");
+        assert_eq!(list, MIGRATIONS[..list.len()].iter().map(|m| tight(m)).collect::<Vec<_>>());
     }
 }

@@ -9,7 +9,7 @@ const MUST: u8 = 1;
 /// A casa de dica logo acima ainda não serve a ninguém.
 const NEED: u8 = 2;
 const HASH: u8 = 26;
-const CLUE_COST: f64 = 2.4;
+pub(super) const CLUE_COST: f64 = 2.4;
 /// Nenhuma palavra fecha aqui, e a sequência pode parar assim mesmo.
 const NONE: i32 = -1;
 /// A sequência não pode parar aqui.

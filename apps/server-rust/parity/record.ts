@@ -2,11 +2,11 @@
  * Joga mesas sorteadas no servidor em TypeScript e grava, passo a passo, o que entrou e tudo o que saiu.
  * Quem confere é `examples/replay.rs`, que passa as mesmas entradas pela mesa em Rust.
  *
- *   pnpm --filter @ladrilho/server exec tsx ../server-rust/parity/record.ts 60 > partidas.jsonl
+ *   pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/record.ts 60 > partidas.jsonl
  */
 import { SCENERIES, THEMES, type ClientMsg } from '../../../packages/shared/src/index.ts';
-import { Room, type Used } from '../../server/src/game/room.ts';
-import { readWords } from '../../server/src/words/files.ts';
+import { Room, type Used } from '../../nest-server/src/game/room.ts';
+import { readWords } from '../../nest-server/src/words/files.ts';
 
 type Json = Record<string, unknown>;
 interface Timer {

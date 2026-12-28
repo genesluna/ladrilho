@@ -1,4 +1,4 @@
-/** `pnpm --filter @ladrilho/server words [tema…]` confere o banco e mostra quantas palavras há de cada tamanho. */
+/** `pnpm --filter @ladrilho/nest-server words [tema…]` confere o banco e mostra quantas palavras há de cada tamanho. */
 import { pathToFileURL } from 'node:url';
 import { LEVELS, plain } from '@ladrilho/shared';
 import { readWords, type Source } from './files.ts';

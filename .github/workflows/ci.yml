@@ -33,7 +33,7 @@ jobs:
       - if: github.base_ref == 'dev'
         env:
           ALVO: ${{ github.event.pull_request.base.sha }}
-        run: pnpm --filter @ladrilho/server words:new "$ALVO"
+        run: pnpm --filter @ladrilho/nest-server words:new "$ALVO"
       - if: github.base_ref != 'dev'
         run: pnpm test
       # Num PR para a dev, as suítes rodam uma vez só, já medindo a cobertura para o quality gate.
@@ -57,9 +57,10 @@ jobs:
             echo '__QG__'
           } >> "$GITHUB_OUTPUT"
 
-  # Roda sempre, e não só quando o Rust muda: os testes dele leem o contrato, as migrações e as palavras do outro servidor.
+  # Roda sempre, e não só quando o servidor muda: os testes dele leem o contrato e as palavras, que ficam fora da pasta.
+  # Em arm64, como a VPS: a imagem testada é a mesma do deploy.
   rust:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-24.04-arm
     timeout-minutes: 20
     services:
       db:
@@ -90,6 +91,14 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --locked --all-targets -- -D warnings
       - run: cargo test --locked
+      - name: A imagem de produção sobe e entrega o jogo
+        working-directory: .
+        env:
+          POSTGRES_PASSWORD: local
+        run: |
+          docker compose up --detach --build --wait || { docker compose logs; exit 1; }
+          curl --fail --silent --show-error http://127.0.0.1:3001/ | grep '<div id="root">'
+          curl --fail --silent --show-error http://127.0.0.1:3001/api/ranking
 
   # Só nos PRs para a dev: o que chega à main já passou por aqui.
   gate:
@@ -107,7 +116,7 @@ jobs:
   # Só a pedido, na main: do release.yml, quando sai uma versão, ou de alguém, em Actions.
   # A troca de versão encerra as partidas em andamento, que ficam só na memória.
   deploy:
-    needs: testes
+    needs: [testes, rust]
     if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04-arm
     concurrency:

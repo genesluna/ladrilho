@@ -46,7 +46,7 @@ fn read(path: &Path) -> io::Result<Vec<Entry>> {
 }
 
 fn dir() -> PathBuf {
-    let near = concat!(env!("CARGO_MANIFEST_DIR"), "/../server/words");
+    let near = concat!(env!("CARGO_MANIFEST_DIR"), "/../nest-server/words");
     env::var_os("WORDS_DIR").map_or_else(|| near.into(), PathBuf::from)
 }
 

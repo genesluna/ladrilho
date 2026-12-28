@@ -1,4 +1,4 @@
-/** `pnpm --filter @ladrilho/server levels [tema…]`: o que cada nível de partida põe na grade, e em quanto tempo. */
+/** `pnpm --filter @ladrilho/nest-server levels [tema…]`: o que cada nível de partida põe na grade, e em quanto tempo. */
 import { generateSoftly } from '@ladrilho/engine';
 import { LEVELS } from '@ladrilho/shared';
 import { PGlite } from '@electric-sql/pglite';

@@ -1,3 +1,7 @@
+/**
+ * O servidor antigo, em NestJS.
+ * @deprecated O jogo usa o `apps/server-rust`. Regra, mensagem ou tabela nova entra lá, e não aqui.
+ */
 import 'reflect-metadata';
 import { existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -70,4 +74,6 @@ app.enableShutdownHooks();
 
 const port = Number(process.env.PORT ?? 3001);
 await app.listen(port);
-new Logger('Ladrilho').log(`Mesa posta em http://localhost:${port}`);
+const log = new Logger('Ladrilho');
+log.warn('Este servidor está depreciado: o jogo usa o de apps/server-rust (pnpm dev).');
+log.log(`Mesa posta em http://localhost:${port}`);

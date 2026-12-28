@@ -3,8 +3,8 @@ import { chromium } from '@playwright/test';
 import { readdirSync, readFileSync } from 'node:fs';
 const out = process.argv[2];
 const words = new Map();
-for (const f of readdirSync('../apps/server/words').filter((f) => f.endsWith('.txt')))
-  for (const l of readFileSync(`../apps/server/words/${f}`, 'utf8').split('\n'))
+for (const f of readdirSync('../apps/nest-server/words').filter((f) => f.endsWith('.txt')))
+  for (const l of readFileSync(`../apps/nest-server/words/${f}`, 'utf8').split('\n'))
     if (l.includes('|')) {
       const [a, c] = l.split('|');
       words.set(
@@ -118,7 +118,7 @@ const bad = words
   .map((c, i) => (i === 1 ? (c === 'E' ? 'A' : 'E') : c))
   .join('');
 await typeWord(caio, long[1], bad);
-await pickWord(caio, g.words.find((w) => w.on === 1).id);
+await pickWord(caio, long[3].id);
 await caio.fill('#chat-input', 'essa eu tenho certeza');
 await caio.keyboard.press('Enter');
 await pickWord(ana, long[2].id);

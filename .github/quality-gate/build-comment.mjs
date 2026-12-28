@@ -21,7 +21,7 @@ export function lanes(env = process.env) {
       blocking: true,
     },
     // Vem do job `rust` do ci.yml. Não tem relatório: a falha está nos logs dele.
-    { key: 'rust', label: 'Servidor em Rust (formato, clippy e testes)', blocking: true },
+    { key: 'rust', label: 'Servidor em Rust (formato, clippy, testes e imagem)', blocking: true },
     { key: 'sonar', label: 'Code smells e complexidade', blocking: true },
     { key: 'jscpd', label: 'Duplicação', blocking: true },
     { key: 'semgrep', label: 'Segurança (Semgrep)', blocking: true },

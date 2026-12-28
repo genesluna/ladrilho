@@ -1,51 +1,61 @@
 # syntax=docker/dockerfile:1
 
-# As etapas de construção rodam na arquitetura de quem constrói: o resultado é só
-# JavaScript, então serve para arm64 e amd64 sem compilar sob emulação.
-FROM --platform=$BUILDPLATFORM node:26-alpine AS base
+# As etapas de construção rodam na arquitetura de quem constrói: o Rust compila para a outra sem emulação, e o cliente
+# é só JavaScript.
+
+# A versão é a do apps/server-rust/rust-toolchain.toml. É também a etapa dos testes (apps/server-rust/compose.yaml).
+FROM --platform=$BUILDPLATFORM rust:1.100.1-alpine AS tools
+RUN apk add --no-cache musl-dev && rustup component add clippy rustfmt
+
+FROM tools AS server
+ARG TARGETARCH
+# Desligada no desenvolvimento, em que compilar depressa vale mais.
+ARG LTO=fat
+WORKDIR /app/apps/server-rust
+COPY apps/server-rust .
+RUN --mount=type=cache,target=/usr/local/cargo/registry \
+    --mount=type=cache,target=/target \
+    set -e; \
+    case "$TARGETARCH" in arm64) cpu=aarch64 ;; *) cpu=x86_64 ;; esac; \
+    target="$cpu-unknown-linux-musl"; \
+    if [ "$cpu" != "$(uname -m)" ]; then \
+      rustup target add "$target"; \
+      export "CARGO_TARGET_$(echo "$target" | tr a-z- A-Z_)_LINKER=rust-lld"; \
+    fi; \
+    CARGO_PROFILE_RELEASE_LTO="$LTO" cargo build --release --locked --target "$target" --target-dir /target; \
+    cp "/target/$target/release/ladrilho-server" /
+
+FROM --platform=$BUILDPLATFORM node:26-alpine AS web
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0 CI=true
 # O Node não traz mais o corepack. A versão do pnpm continua vindo do packageManager.
 RUN npm install -g corepack@0.37.0 && corepack enable
 WORKDIR /app
 # Só os manifestos: mudar código não refaz a instalação.
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
-COPY apps/server/package.json apps/server/
+COPY apps/nest-server/package.json apps/nest-server/
 COPY apps/web/package.json apps/web/
 COPY packages/engine/package.json packages/engine/
 COPY packages/shared/package.json packages/shared/
 COPY e2e/package.json e2e/
-
-FROM base AS build
 RUN --mount=type=cache,id=pnpm,target=/pnpm-store \
-    pnpm install --frozen-lockfile --store-dir /pnpm-store \
-      --filter "@ladrilho/web..." --filter "@ladrilho/server..."
+    pnpm install --frozen-lockfile --store-dir /pnpm-store --filter "@ladrilho/web..."
 COPY tsconfig.base.json ./
 COPY packages packages
-COPY apps apps
+COPY apps/web apps/web
 RUN pnpm build
 
-# Dependências de produção do servidor, nas versões do lockfile. Todas são JavaScript puro;
-# uma dependência nativa exigiria tirar daqui o $BUILDPLATFORM.
-FROM base AS deps
-RUN --mount=type=cache,id=pnpm,target=/pnpm-store \
-    pnpm install --prod --frozen-lockfile --ignore-scripts --store-dir /pnpm-store \
-      --filter "@ladrilho/server"
-
-FROM node:26-alpine
-# O Nest se despede reenviando o sinal a si mesmo, e o kernel ignora isso no PID 1: o tini ocupa esse lugar.
-RUN apk add --no-cache tini
-ENV NODE_ENV=production PORT=3001 WEB_DIST=/app/apps/web/dist WORDS_DIR=/app/apps/server/words
-WORKDIR /app
-COPY --from=deps /app/node_modules node_modules
-COPY --from=deps /app/apps/server/node_modules apps/server/node_modules
-COPY --from=build /app/apps/server/package.json apps/server/
-COPY --from=build /app/apps/server/dist apps/server/dist
-COPY --from=build /app/apps/web/dist apps/web/dist
-COPY apps/server/words/*.txt apps/server/words/
-USER node
+# O servidor sozinho, sem o cliente: é o do `pnpm dev`, em que o Vite entrega as telas.
+# O binário não depende de nada instalado: não há Node nem node_modules aqui.
+FROM alpine:3 AS api
+ENV PORT=3001 WEB_DIST=/app/web WORDS_DIR=/app/words
+COPY --from=server /ladrilho-server /usr/local/bin/
+COPY apps/nest-server/words/*.txt /app/words/
+USER nobody
 EXPOSE 3001
 # O servidor só atende depois das migrações e da carga de palavras.
 HEALTHCHECK --interval=15s --timeout=3s --start-period=40s --start-interval=2s --retries=3 \
-  CMD ["node", "-e", "fetch(`http://127.0.0.1:${process.env.PORT}/health`).then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
-ENTRYPOINT ["tini", "--"]
-CMD ["node", "apps/server/dist/main.js"]
+  CMD wget -qO /dev/null "http://127.0.0.1:$PORT/health"
+CMD ["ladrilho-server"]
+
+FROM api
+COPY --from=web /app/apps/web/dist /app/web

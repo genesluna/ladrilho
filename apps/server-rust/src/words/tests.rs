@@ -4,6 +4,7 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 use super::files::{Entry, read_words};
 use super::*;
 use crate::contract::{CRAFT_THEMES, MIX};
+use crate::db::Review;
 use crate::db::testing::TestDb;
 use crate::engine::Rng;
 use crate::room::{Record, Topic, Topics};
@@ -372,7 +373,6 @@ async fn o_historico_de_antes_dos_codigos_vale_para_todos_ate_vencer() {
     assert_eq!(desk.drawn(&word.grid, &["Ana"]).await.0, fit);
 }
 
-/// Listar as dicas a rever é da ferramenta `votes`, em TypeScript. Aqui se confere o que ela lê: os contadores e os votos.
 #[tokio::test]
 async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
     let desk = Desk::new().await;
@@ -409,6 +409,17 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
             [&gone.grid, "Já reescrita", "Ana", "arte", "errada"],
         ])
     );
+
+    // Para rever: as que travaram a mesa ou receberam voto ruim, e só enquanto estão no arquivo.
+    let review = |word: &Used, opened, votes: &[(&str, u32)]| Review {
+        themes: vec!["arte".into()],
+        answer: desk.files["arte"].iter().find(|e| e.grid == word.grid).unwrap().answer.clone(),
+        clue: word.clue.clone(),
+        opened,
+        votes: votes.iter().map(|&(id, n)| (id.into(), n)).collect(),
+    };
+    let expected = [review(stuck, 2, &[]), review(bad, 0, &[("confusa", 1), ("boa", 1)])];
+    assert_eq!(db.to_review().await.unwrap(), expected);
 }
 
 /// Pontos, palavras e erros de uma pessoa em cada tema.

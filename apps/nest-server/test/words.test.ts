@@ -322,28 +322,6 @@ describe('palavras no Postgres', () => {
     await rested();
   });
 
-  it('lista as dicas a rever: as que travaram a mesa ou receberam voto ruim, e só enquanto estão no arquivo', async () => {
-    const [stuck, bad, good, gone] = files.arte.filter((e) => e.grid.length >= 8);
-    await words.opened(stuck);
-    await words.opened(stuck);
-    // Quem muda de ideia tem um voto só.
-    await words.rate('Ana', bad, ['arte', 'brasil'], 'ruim');
-    await words.rate('Ana', bad, ['arte', 'brasil'], 'confusa');
-    await words.rate('Bia', bad, ['arte'], 'boa');
-    await words.rate('Ana', good, ['arte'], 'boa');
-    await words.rate('Ana', { ...gone, clue: 'Já reescrita' }, ['arte'], 'errada');
-    expect(await words.toReview()).toEqual([
-      { themes: ['arte'], answer: stuck.answer, clue: stuck.clue, opened: 2, votes: {} },
-      {
-        themes: ['arte'],
-        answer: bad.answer,
-        clue: bad.clue,
-        opened: 0,
-        votes: { confusa: 1, boa: 1 },
-      },
-    ]);
-  });
-
   it('acumula o ranking geral e por tema, reconhecendo a pessoa pelo nome', async () => {
     const p = (name: string, score: number, topics = {}) => ({
       name,

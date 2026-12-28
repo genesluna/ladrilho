@@ -1,4 +1,4 @@
-/** `pnpm --filter @ladrilho/server words:new [ref]` confere só as dicas que não estavam em `ref` (padrão: origin/dev). */
+/** `pnpm --filter @ladrilho/nest-server words:new [ref]` confere só as dicas que não estavam em `ref` (padrão: origin/dev). */
 import { execFileSync } from 'node:child_process';
 import { basename } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -46,14 +46,17 @@ export function echoes(before: Source[], now: Source[]): Finding[] {
 
 /** O banco como estava quando a branch saiu de `ref`. */
 function wordsAt(ref: string): Source[] {
-  const cwd = fileURLToPath(new URL('../../words', import.meta.url));
+  const cwd = fileURLToPath(new URL('.', import.meta.url));
   const git = (...args: string[]) =>
     execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 1 << 26 });
   const base = git('merge-base', ref, 'HEAD').trim();
-  const files = git('ls-tree', '--name-only', base, './')
-    .split('\n')
-    .filter((f) => f.endsWith('.txt'));
-  return files.flatMap((f) => entries(basename(f, '.txt'), git('show', `${base}:./${f}`)));
+  // A pasta já se chamou `apps/server`, e a base pode ser de antes da mudança.
+  const files = ['apps/nest-server/words/', 'apps/server/words/']
+    .map((dir) => git('ls-tree', '--name-only', '--full-tree', base, dir).split('\n'))
+    .map((list) => list.filter((f) => f.endsWith('.txt')))
+    .find((list) => list.length);
+  if (!files) throw new Error(`Não achei o banco de palavras em ${ref}`);
+  return files.flatMap((f) => entries(basename(f, '.txt'), git('show', `${base}:${f}`)));
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

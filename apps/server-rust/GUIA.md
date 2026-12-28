@@ -1,18 +1,22 @@
 # O servidor em Rust, para quem vem do NestJS
 
-É o mesmo servidor de [`apps/server`](../server), reescrito: mesmo protocolo, mesmo banco, mesmo cliente. Os dois existem lado
-a lado, e a produção ainda usa o de TypeScript. Este guia explica o que muda de uma linguagem para a outra, com o código daqui.
+É o servidor do jogo. Ele nasceu como uma reescrita do antigo, em NestJS ([`apps/nest-server`](../nest-server), hoje depreciado): mesmo
+protocolo, mesmo banco, mesmo cliente. Este guia explica o que muda de uma linguagem para a outra, com o código daqui.
 
 ## Rodar
 
 Não precisa instalar Rust: tudo roda no Docker, a partir da raiz do repositório.
 
 ```sh
-docker compose -f apps/server-rust/compose.yaml up --build             # servidor na porta 3001, com um banco só dele
-pnpm --filter @ladrilho/web dev                                        # o cliente de sempre, em 5173
-docker compose -f apps/server-rust/compose.yaml run --rm cargo test    # os testes
-docker compose -f apps/server-rust/compose.yaml run --rm cargo clippy --all-targets -- -D warnings  # o linter
+pnpm dev                          # o jogo inteiro: servidor em 3001, com um banco só dele, e cliente em 5173
+pnpm cargo test                   # os testes; `pnpm cargo test mesa` roda só os que têm "mesa" no nome
+pnpm cargo clippy --all-targets   # o linter
+pnpm cargo fmt                    # a formatação
 ```
+
+Ao salvar um arquivo em `src`, o `pnpm dev` refaz o servidor e o reinicia, em cerca de meio minuto. Com o Rust instalado, o `cargo`
+direto também serve: defina `DATABASE_URL` para rodar e `TEST_DATABASE_URL` para testar. A versão vem do `rust-toolchain.toml`, e o
+`Dockerfile` da raiz usa a mesma: mude as duas juntas.
 
 ## Onde foi parar cada coisa
 
@@ -28,7 +32,7 @@ docker compose -f apps/server-rust/compose.yaml run --rm cargo clippy --all-targ
 
 ## Como uma mesa funciona
 
-No Node há uma linha de execução. Duas mensagens nunca rodam ao mesmo tempo, e por isso o `RoomsService` pode guardar tudo em
+No servidor antigo havia uma linha de execução. Duas mensagens nunca rodam ao mesmo tempo, e por isso o `RoomsService` pode guardar tudo em
 `Map` sem pensar em concorrência. O preço é que uma conta demorada para todo mundo.
 
 O tokio roda em todos os núcleos, então duas mensagens podem chegar no mesmo instante. Em vez de pôr trancas em volta da mesa,
@@ -121,7 +125,11 @@ mais de 100 ms, e por isso roda numa thread comum, em `words/generator.rs`, com 
 | Mensagem ilegível | Não conta no limite por segundo | Conta |
 | Mensagem maior que 64 KB | Fecha com 1009 | Fecha sem código (1006); o cliente reconecta nos dois casos |
 
-As ferramentas de palavras (`words`, `batch`, `levels`, `repeat`, `votes`...) continuam em TypeScript, com os testes delas.
+As ferramentas de palavras (`words`, `batch`, `levels`, `repeat`...) continuam em TypeScript, com os testes delas. O `votes` veio
+para cá: é o próprio servidor, chamado como `ladrilho-server votes`.
+
+**O sorteio e o gerador ainda existem nos dois lados**, porque o `levels`, o `repeat` e o `bench` medem os de TypeScript. Mudou um?
+Mude o outro. Os testes comparam os números (`FIT`, `TIRED`, `TINY_COST`...), mas não a lógica.
 
 ## Como sabemos que é igual
 
@@ -131,7 +139,7 @@ As ferramentas de palavras (`words`, `batch`, `levels`, `repeat`, `votes`...) co
   [`examples/replay.rs`](examples/replay.rs) repete tudo na de Rust e compara cada mensagem.
 - **Ao vivo:** [`parity/live.ts`](parity/live.ts) passa o mesmo roteiro pelos dois servidores no ar, por WebSocket e HTTP.
 
-Mudou uma regra no servidor em TypeScript? Mude aqui e rode o segundo item: ele aponta o campo que ficou para trás.
+Isso valeu para a troca. Daqui em diante as regras mudam só aqui, e as duas últimas comparações vão acusar cada diferença nova.
 
 ## Medições
 
