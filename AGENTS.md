@@ -55,7 +55,9 @@ parecer exigir quebrar uma delas, pare e pergunte.
 | `apps/server-rust/src/engine/` | Gerador das grades: `lexicon.rs` dá nota às palavras, `search.rs` busca a grade. Não conhece servidor, tela nem banco |
 | `apps/server-rust/src/words/` e `db.rs` | Leitura dos arquivos, sorteio, histórico, ranking e tabelas |
 | `apps/nest-server/words/*.txt` | Banco de palavras |
-| `apps/nest-server/src/words/` e `packages/engine/` | Ferramentas de palavras, e o sorteio e o gerador que elas medem |
+| `apps/server-rust/examples/` | As medidas do sorteio: `levels.rs` e `repeat.rs` |
+| `apps/nest-server/src/words/` | Ferramentas de quem escreve dicas |
+| `packages/engine/` | Gerador antigo, em TypeScript, usado só pelo servidor antigo |
 | `apps/nest-server/` (o resto) | O servidor antigo, em NestJS, **depreciado**. Nada novo entra ali: veja o [README](apps/nest-server/README.md) |
 | `apps/web/src/game/` | Estado, rede, teclado, som e voz |
 | `apps/web/src/scene/` | Cena 3D |
@@ -75,8 +77,8 @@ pnpm cargo clippy --all-targets                 # o linter do Rust
 pnpm --filter @ladrilho/nest-server words dev qa   # confere as dicas desses temas
 pnpm --filter @ladrilho/nest-server words:new      # as dicas novas repetem a ideia de outra?
 pnpm --filter @ladrilho/nest-server batch dev .data/lotes/dev-1  # passa um lote de candidatas pelos filtros do guia
-pnpm --filter @ladrilho/nest-server levels dev qa  # o que cada dificuldade põe na grade
-pnpm --filter @ladrilho/nest-server repeat dev+qa+gestao 2 20 168  # quanto as palavras se repetem em 20 rodadas, uma por semana
+pnpm cargo run --release --example levels dev qa  # o que cada dificuldade põe na grade
+pnpm cargo run --release --example repeat dev+qa+gestao 2 20 168  # quanto as palavras se repetem em 20 rodadas, uma por semana
 pnpm votes                                      # as dicas que travaram uma mesa ou receberam voto ruim, com o `pnpm dev` rodando
 pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal
 pnpm cargo run --release --example bench        # tempo do gerador e o que ele põe na grade, em 60 rodadas
@@ -95,7 +97,7 @@ Estas mudanças pedem a comparação de um comando antes e depois; o porquê est
 - níveis das palavras ou tabela `FIT`: `levels`;
 - rodízio (`TIRED`, `REST_DAYS`, `HALF`), `TINY_COST`, `SHORT_COST` ou muitas respostas curtas novas: `repeat`.
 
-O gerador que vale é o do Rust, e o `bench` mede ele. O `levels` e o `repeat` ainda medem a cópia antiga, em TypeScript.
+Os três medem o sorteio e o gerador do jogo, em Rust. Os de TypeScript pararam no tempo, e não é preciso mexer neles.
 
 ## Convenções
 

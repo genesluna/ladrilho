@@ -26,7 +26,8 @@ meio minuto, e as mesas abertas se perdem.
 O banco é só do desenvolvimento e continua entre uma vez e outra. Para recomeçar do zero:
 `docker compose -f apps/server-rust/compose.yaml down -v`.
 
-Só vai mexer em palavras e dicas? O Docker não é preciso: as ferramentas delas rodam no Node.
+Só vai mexer em palavras e dicas? O Docker não é preciso: as ferramentas delas rodam no Node. Só as medidas do
+sorteio, `levels` e `repeat`, rodam nele.
 
 Para jogar com mais gente na mesma máquina, abra o convite em outras abas: cada aba é um jogador.
 Não use "duplicar aba", que copia a sessão e toma o lugar da original.
@@ -161,7 +162,7 @@ docker compose start app
 | `apps/server-rust` | Servidor em Rust: WebSocket, regras da mesa, gerador das grades, Postgres; em produção também entrega o cliente ([README](apps/server-rust/README.md)) |
 | `apps/nest-server` | Servidor antigo, em NestJS, **depreciado** ([o que ainda se usa](apps/nest-server/README.md)) |
 | `apps/nest-server/words` | Banco de palavras, um arquivo por tema ([guia](apps/nest-server/words/GUIA.md)) |
-| `packages/engine` | Gerador das grades em TypeScript, usado pelas ferramentas de palavras |
+| `packages/engine` | Gerador antigo das grades, em TypeScript, usado só pelo servidor antigo |
 | `packages/shared` | Protocolo e constantes comuns ao cliente e ao servidor |
 | `e2e` | Roteiros de Playwright |
 | `deploy` | Configuração do Caddy e job do Nomad |

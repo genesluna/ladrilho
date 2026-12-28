@@ -48,7 +48,7 @@ pub struct Ask {
 
 /// Todas as dicas, na memória: elas quase nunca mudam, e lê-las do Postgres a cada partida era a parte mais lenta do sorteio.
 pub struct Bank {
-    pub(super) clues: Vec<Clue>,
+    pub clues: Vec<Clue>,
     /// Para cada palavra, as dicas dela.
     words: Vec<Vec<usize>>,
     /// A palavra de cada dica.
@@ -57,11 +57,13 @@ pub struct Bank {
 }
 
 /// Uma palavra sorteada, já com a dica escolhida.
-pub(super) struct Pick {
+pub struct Pick {
     word: usize,
-    pub(super) clue: usize,
+    /// Posição em `Bank::clues`.
+    pub clue: usize,
     pub(super) fit: f64,
-    pub(super) main: bool,
+    /// É das preferidas do pedido, e não só das que fecham a grade.
+    pub main: bool,
 }
 
 fn fatigue(age: Option<f64>) -> f64 {
@@ -125,7 +127,7 @@ impl Bank {
     ///
     /// O que alguém da mesa viu há pouco perde a preferência e a recupera aos poucos, a mais antiga antes da mais recente.
     /// Nada é retirado: toda grade depende das curtas, e sem elas nenhuma fecha.
-    pub(super) fn draw(&self, ask: &Ask, rng: &mut Rng) -> Vec<Pick> {
+    pub fn draw(&self, ask: &Ask, rng: &mut Rng) -> Vec<Pick> {
         let mix = ask.themes.contains(&MIX);
         let asked = |c: &Clue| !mix && ask.themes.contains(&c.theme.as_str());
         let fit = |c: &Clue| FIT[usize::from(ask.level) - 1][usize::from(c.level) - 1];
