@@ -19,7 +19,12 @@ export default function Scene({ glaze, avatar }: { glaze: number; avatar: number
       shadows={{ type: THREE.PCFShadowMap, autoUpdate: false }}
       dpr={[Math.min(1, sharpest), sharpest]}
       camera={{ fov: 26, position: [0, 24, 14] }}
-      gl={{ antialias: true, powerPreference: 'high-performance', toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.02 }}
+      gl={{
+        antialias: true,
+        powerPreference: 'high-performance',
+        toneMapping: THREE.ACESFilmicToneMapping,
+        toneMappingExposure: 1.02,
+      }}
       aria-label="Tabuleiro de palavras cruzadas. Use a lista de dicas para navegar por texto."
       role="img"
     >
@@ -41,7 +46,13 @@ function Table() {
   useLayoutEffect(() => {
     const ground = look.ground(gl);
     ground.texture.repeat.setScalar(look.repeat);
-    Object.assign(mat.current!, { map: ground.texture, bumpMap: ground.texture, bumpScale: look.bump, roughness: look.roughness, needsUpdate: true });
+    Object.assign(mat.current!, {
+      map: ground.texture,
+      bumpMap: ground.texture,
+      bumpScale: look.bump,
+      roughness: look.roughness,
+      needsUpdate: true,
+    });
     return () => ground.dispose();
   }, [gl, look]);
   return (
@@ -59,10 +70,13 @@ function Backdrop() {
   const before = useRef(scenery);
   useEffect(() => {
     document.documentElement.dataset.scenery = scenery;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', getComputedStyle(document.body).backgroundColor);
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute('content', getComputedStyle(document.body).backgroundColor);
     if (before.current === scenery) return;
     before.current = scenery;
-    if (!calm.matches) canvas.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, easing: 'ease-out' });
+    if (!calm.matches)
+      canvas.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 600, easing: 'ease-out' });
   }, [canvas, scenery]);
   return null;
 }

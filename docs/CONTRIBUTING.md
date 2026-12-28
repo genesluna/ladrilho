@@ -8,7 +8,8 @@ Dica nova, correção de bug, cenário, documentação: tudo é bem-vindo. Para 
 
 ## Preparar
 
-Siga [Desenvolvimento](../README.md#desenvolvimento), no README. Não é preciso instalar banco.
+Siga [Desenvolvimento](../README.md#desenvolvimento), no README. O servidor e o banco rodam no Docker: não é preciso instalar
+Rust nem Postgres. Para escrever palavras e dicas, nem o Docker é preciso.
 
 Sem permissão de escrita no repositório? Faça um fork, clone-o e ligue o original:
 
@@ -23,26 +24,37 @@ Leia antes as [regras de jogo inquebráveis](../AGENTS.md#regras-de-jogo-inquebr
 
 | Você quer | Leia |
 | --- | --- |
-| Escrever ou corrigir palavras e dicas | [GUIA.md](../apps/server/words/GUIA.md) |
+| Escrever ou corrigir palavras e dicas | [GUIA.md](../words/GUIA.md) |
 | Mudar uma regra, a dificuldade ou o sorteio | [SPECS.md](SPECS.md) |
 | Criar um cenário | [SPECS.md, em Cenários](SPECS.md#cenários) |
 | Entender o código ou criar uma mensagem | [ARCHITECTURE.md](ARCHITECTURE.md) |
+| Mexer no servidor | [README.md](../apps/server/README.md) dele |
 | Mexer no banco | [DATABASE.md](DATABASE.md) |
 | Saber como nomear, testar e tratar datas | [CONVENTIONS.md](CONVENTIONS.md) |
 | Publicar uma versão ou cuidar do servidor | [README.md](../README.md#produção-com-docker) |
 
 Palavras e dicas são o melhor começo: não exigem programar, e o comando `words` confere o que você escreveu. Passar nele é o
-mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/server/words/GUIA.md#a-régua-da-releitura).
+mínimo: a dica precisa estar no nível das [melhores que já temos](../words/GUIA.md#a-régua-da-releitura).
 
 ## Da mudança ao PR
 
 1. Crie um branch a partir da `dev`, com um nome curto: `cenario-sorteado`. No fork, parta da `upstream/dev`.
 2. Faça a mudança com os testes dela. Mudou o comportamento, uma tabela ou uma convenção? Atualize o documento junto.
-3. Rode os tipos e os testes:
+3. Formate o código e rode o linter, os tipos e os testes:
 
    ```sh
+   pnpm format
+   pnpm lint
    pnpm check
    pnpm test
+   ```
+
+   Mexeu no servidor? Faça o mesmo com o Rust:
+
+   ```sh
+   pnpm cargo fmt
+   pnpm cargo clippy --all-targets
+   pnpm cargo test
    ```
 
 4. Mexeu nas palavras, no gerador ou no sorteio? Compare também as medidas da tabela abaixo.
@@ -57,10 +69,10 @@ mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/ser
 
 | Mexeu em | Compare antes e depois |
 | --- | --- |
-| Palavras e dicas | `pnpm --filter @ladrilho/server words <tema>` não aponta problemas, nem `words:new` |
-| Níveis ou tabela `FIT` | `pnpm --filter @ladrilho/server levels dev qa` |
-| Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/server repeat dev+qa+gestao 2 20 2` e `… 168` (horas entre rodadas) |
-| Gerador | `pnpm --filter @ladrilho/engine bench dev 11 15` |
+| Palavras e dicas | `pnpm words check <tema>` não aponta problemas, nem `pnpm words:new` |
+| Níveis ou tabela `FIT` | `pnpm cargo run --release --example levels dev qa` |
+| Rodízio, custo das curtas ou muitas curtas novas | `pnpm cargo run --release --example repeat dev+qa+gestao 2 20 2` e `… 168` (horas entre rodadas) |
+| Gerador | `pnpm cargo run --release --example bench` |
 
 ## Commits
 
@@ -96,9 +108,9 @@ Para entrar, ele precisa de uma aprovação e destas verificações:
 
 | Verificação | O que confere |
 | --- | --- |
-| `testes` | tipos, testes e se as dicas novas repetem a ideia de outra |
+| `testes` | o cliente: formatação, linter, tipos e testes |
 | `titulo` | se o título segue o formato |
-| `gate / quality-gate` | code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
+| `gate / quality-gate` | o servidor (formatação, clippy, testes e, se o PR muda algo que entra na imagem, se ela sobe), as dicas (as regras e se as novas repetem a ideia de outra), code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
 
 No seu primeiro PR vindo de um fork, elas só rodam depois que alguém do projeto autoriza. Os detalhes do gate estão no
 [README dele](../.github/quality-gate/README.md).

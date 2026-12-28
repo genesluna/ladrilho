@@ -1,7 +1,18 @@
 import { gridOf, type Dir, type Rating, type WordView } from '@ladrilho/shared';
 import { emit } from './fx.ts';
 import { send } from './net.ts';
-import { activeWord, cellsOf, clearWrong, get, markPending, patchCell, player, set, wordAt, type Selection } from './store.ts';
+import {
+  activeWord,
+  cellsOf,
+  clearWrong,
+  get,
+  markPending,
+  patchCell,
+  player,
+  set,
+  wordAt,
+  type Selection,
+} from './store.ts';
 
 /** Letras travadas que o cursor acabou de pular: se a pessoa as digitar, são engolidas. */
 let skipped: { ch: string; cell: number }[] = [];
@@ -32,7 +43,10 @@ export function openWord(word: WordView) {
   const { game } = get();
   if (!game) return;
   const cells = cellsOf(word);
-  select(cells.find((i) => !game.cells[i].ch) ?? cells.find((i) => !game.cells[i].locked) ?? cells[0], word.dir);
+  select(
+    cells.find((i) => !game.cells[i].ch) ?? cells.find((i) => !game.cells[i].locked) ?? cells[0],
+    word.dir,
+  );
 }
 
 export function type(ch: string) {
@@ -53,7 +67,8 @@ export function type(ch: string) {
   const cells = cellsOf(word);
   let k = cells.indexOf(sel.cell) + 1;
   const jumped: typeof skipped = [];
-  while (k < cells.length && game.cells[cells[k]].locked) jumped.push({ ch: game.cells[cells[k]].ch, cell: cells[k++] });
+  while (k < cells.length && game.cells[cells[k]].locked)
+    jumped.push({ ch: game.cells[cells[k]].ch, cell: cells[k++] });
   if (k < cells.length) {
     move({ cell: cells[k], dir: sel.dir });
   } else {
@@ -97,7 +112,11 @@ export function arrow(dx: number, dy: number) {
   let c = ((sel.cell - at) % w) + dx;
   let r = Math.floor((sel.cell - at) / w) + dy;
   for (; c >= 0 && c < w && r >= 0 && r < h; c += dx, r += dy)
-    if (game.cells[at + r * w + c]) return move({ cell: at + r * w + c, dir: wordAt(game, at + r * w + c, dir) ? dir : flip(dir) });
+    if (game.cells[at + r * w + c])
+      return move({
+        cell: at + r * w + c,
+        dir: wordAt(game, at + r * w + c, dir) ? dir : flip(dir),
+      });
 }
 
 export function turn() {
@@ -111,11 +130,14 @@ export function openGrid(on: number) {
   if (words?.length) openWord(words.find((w) => !w.answer) ?? words[0]);
 }
 
+const listed = (a: WordView, b: WordView) =>
+  a.on - b.on || a.dir.localeCompare(b.dir) || a.id - b.id;
+
 /** Próxima palavra em aberto, na ordem das listas: grade a grade, horizontais e depois verticais. */
 export function cycle(step: 1 | -1) {
   const { game } = get();
   if (!game) return;
-  const list = [...game.puzzle.words].sort((a, b) => a.on - b.on || (a.dir === b.dir ? a.id - b.id : a.dir < b.dir ? -1 : 1));
+  const list = [...game.puzzle.words].sort(listed);
   const now = activeWord(get());
   const at = now ? list.findIndex((w) => w.id === now.id) : -1;
   for (let k = 1; k <= list.length; k++) {

@@ -1,11 +1,10 @@
 # Banco de dados
 
-Postgres (17, no `compose.yaml`) e, em desenvolvimento sem `DATABASE_URL`, um Postgres embutido (pglite) em
-`apps/server/.data`. Não há ORM: o SQL fica em `apps/server/src/db/db.ts` (tabelas) e
-`apps/server/src/words/words.service.ts` (consultas).
+Postgres 17: o do `compose.yaml` em produção e, no desenvolvimento, um só do `pnpm dev`, em `apps/server/compose.yaml`. Não
+há ORM: o SQL das tabelas e das consultas fica em `apps/server/src/db.rs`.
 
-O banco guarda **as palavras, o que cada navegador já viu, o que se achou das dicas e o histórico das partidas terminadas**. Mesas, jogadores e partidas em andamento ficam na
-memória do servidor.
+O banco guarda **as palavras, o que cada navegador já viu, o que se achou das dicas e o histórico das partidas terminadas**.
+Mesas, jogadores e partidas em andamento ficam na memória do servidor.
 
 ## Tabelas
 
@@ -108,24 +107,23 @@ A tabela `migrations` guarda o número das migrações já aplicadas. Apagar uma
 
 ## Migrações
 
-Elas ficam na lista `MIGRATIONS`, em `db.ts`, e rodam sozinhas quando o servidor sobe. Para mudar o banco, **acrescente
+Elas ficam na lista `MIGRATIONS`, em `db.rs`, e rodam sozinhas quando o servidor sobe. Para mudar o banco, **acrescente
 um item ao fim da lista**. Nunca edite, remova ou reordene um que já existe: a posição é o identificador gravado no
 banco.
 
 - **Só acrescente.** Durante o deploy, a versão antiga e a nova usam o mesmo banco por alguns segundos, e a antiga
   continua se a nova falhar. Coluna nova precisa de `default` ou aceitar nulo; apagar ou renomear fica para um deploy
   seguinte.
-- **Um `;` sempre termina o comando.** O texto é cortado em cada um, então ele não pode aparecer dentro de uma string
-  nem de uma função.
-- **Não há transação em volta.** Se um comando falha no meio, os anteriores ficam aplicados e a migração inteira roda de
-  novo na próxima subida. Prefira migrações curtas e, onde der, `if not exists`.
+- **Cada migração vale inteira ou não vale.** O Postgres roda os comandos dela juntos, e uma falha no meio desfaz todos. A
+  exceção é a queda entre a migração e a anotação do número dela: por isso, onde der, use `if not exists`.
+- **Um teste guarda a assinatura de cada uma.** Migração nova acrescenta a sua ao fim de `SIGNED`; se ele acusar outra, uma que
+  os bancos já aplicaram foi mudada.
 
-Os testes de `apps/server/test/words.test.ts` aplicam todas as migrações num banco vazio. Para experimentar numa cópia
-local, rode `pnpm dev`; apagar `apps/server/.data` recomeça do zero.
+Cada teste de banco cria um Postgres vazio e aplica todas elas. Para experimentar numa cópia local, rode `pnpm dev`;
+`docker compose -f apps/server/compose.yaml down -v` recomeça do zero.
 
 ## Consultas
 
 - Valores sempre por parâmetro (`$1`), nunca colados no texto.
-- Use só SQL que rode no Postgres e no pglite.
 - Listas vão numa consulta só, com `unnest`, em vez de uma por linha.
-- Gravar o histórico é secundário: passa por `quietly`, que registra a falha e deixa a partida seguir.
+- Gravar o histórico é secundário: passa por `quietly`, em `words/mod.rs`, que registra a falha e deixa a partida seguir.

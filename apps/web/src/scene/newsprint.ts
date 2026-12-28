@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { dice } from './dice.ts';
 import { PAPER } from './tile.ts';
 
 /** Tinta preta desbotada, a segunda cor da impressão e a caneta de quem já andou jogando. */
@@ -13,8 +14,6 @@ const H = 1700;
 
 type Draw = CanvasRenderingContext2D;
 
-const dice = (seed: number) => () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-
 function sheet(w: number, h: number): [HTMLCanvasElement, Draw] {
   const canvas = document.createElement('canvas');
   canvas.width = Math.round(w);
@@ -22,7 +21,16 @@ function sheet(w: number, h: number): [HTMLCanvasElement, Draw] {
   return [canvas, canvas.getContext('2d')!];
 }
 
-function text(c: Draw, s: string, x: number, y: number, size: number, color = INK, font = '"Barlow Condensed", sans-serif', align: CanvasTextAlign = 'left') {
+function text(
+  c: Draw,
+  s: string,
+  x: number,
+  y: number,
+  size: number,
+  color = INK,
+  font = '"Barlow Condensed", sans-serif',
+  align: CanvasTextAlign = 'left',
+) {
   c.font = `600 ${size}px ${font}`;
   c.fillStyle = color;
   c.textAlign = align;
@@ -50,13 +58,20 @@ function wordSearch(c: Draw, x: number, y: number) {
   const cell = 500 / n;
   const rnd = dice(41);
   // Poucas vogais: assim nenhuma palavra aparece por acaso.
-  const grid = Array.from({ length: n }, () => Array.from({ length: n }, () => 'BCDFGLMNPRSTVXZQJH'[Math.floor(rnd() * 18)]));
-  const put = (word: string, col: number, row: number, dx: number, dy: number) => [...word].forEach((ch, k) => (grid[row + dy * k][col + dx * k] = ch));
+  const grid = Array.from({ length: n }, () =>
+    Array.from({ length: n }, () => 'BCDFGLMNPRSTVXZQJH'[Math.floor(rnd() * 18)]),
+  );
+  const put = (word: string, col: number, row: number, dx: number, dy: number) =>
+    [...word].forEach((ch, k) => (grid[row + dy * k][col + dx * k] = ch));
   put('LADRILHO', 2, 2, 1, 0);
   put('PALAVRA', 0, 4, 1, 1);
   put('LETRA', 10, 5, 0, 1);
   box(c, x, y + 72, 500, 500);
-  grid.forEach((line, r) => line.forEach((ch, k) => text(c, ch, x + (k + 0.5) * cell, y + 72 + (r + 0.76) * cell, 34, INK, undefined, 'center')));
+  grid.forEach((line, r) =>
+    line.forEach((ch, k) =>
+      text(c, ch, x + (k + 0.5) * cell, y + 72 + (r + 0.76) * cell, 34, INK, undefined, 'center'),
+    ),
+  );
   c.strokeStyle = PEN;
   c.lineWidth = 5;
   c.beginPath();
@@ -111,41 +126,118 @@ function crossword(c: Draw, x: number, y: number) {
   box(c, x, y + 74, 500, 500, 5);
 }
 
+type Spot = [x: number, y: number];
+
+/** Um dos quadros dos sete erros: só o que muda de um para o outro. */
+interface Picture {
+  chimney: boolean;
+  door: number;
+  /** Primeiro raio do sol, de oito: começar do segundo apaga um. */
+  ray: number;
+  crown: Spot[];
+  clouds: Spot[];
+  birds: Spot[];
+  balls: Spot[];
+}
+
 /** Dois quadros quase iguais, com sete diferenças de verdade: chaminé, porta, raio de sol, copa, nuvem, pássaro e bola. */
+const PICTURES: Picture[] = [
+  {
+    chimney: true,
+    door: 196,
+    ray: 0,
+    crown: [
+      [372, 142],
+      [408, 142],
+      [390, 120],
+    ],
+    clouds: [
+      [70, 60],
+      [330, 40],
+    ],
+    birds: [
+      [60, 130],
+      [96, 112],
+    ],
+    balls: [[60, 222]],
+  },
+  {
+    chimney: false,
+    door: 238,
+    ray: 1,
+    crown: [
+      [372, 142],
+      [408, 142],
+    ],
+    clouds: [[70, 60]],
+    birds: [[60, 130]],
+    balls: [
+      [60, 222],
+      [440, 224],
+    ],
+  },
+];
+
+function line(c: Draw, ...p: number[]) {
+  c.beginPath();
+  for (let i = 0; i < p.length; i += 2) c.lineTo(p[i], p[i + 1]);
+  c.stroke();
+}
+
+function round(c: Draw, x: number, y: number, r: number, from = 0, to = 6.2832) {
+  c.beginPath();
+  c.arc(x, y, r, from, to);
+  c.stroke();
+}
+
+function landscape(c: Draw, { chimney, door, ray, crown, clouds, birds, balls }: Picture) {
+  line(c, 0, 200, 500, 200);
+  line(c, 150, 200, 150, 120, 290, 120, 290, 200);
+  line(c, 130, 124, 220, 58, 310, 124);
+  line(c, door, 200, door, 152, door + 34, 152, door + 34, 200);
+  if (chimney) line(c, 262, 88, 262, 54, 284, 54, 284, 104);
+  round(c, 410, 62, 28);
+  for (let k = ray; k < 8; k++) {
+    const [dx, dy] = [Math.cos(k * 0.785), Math.sin(k * 0.785)];
+    line(c, 410 + dx * 36, 62 + dy * 36, 410 + dx * 48, 62 + dy * 48);
+  }
+  line(c, 390, 200, 390, 150);
+  for (const [x, y] of crown) round(c, x, y, 25);
+  for (const [x, y] of clouds) {
+    round(c, x, y, 17, Math.PI, 0);
+    round(c, x + 30, y, 13, Math.PI, 0);
+    line(c, x - 17, y, x + 43, y);
+  }
+  for (const [x, y] of birds) {
+    round(c, x - 9, y, 9, Math.PI, 0);
+    round(c, x + 9, y, 9, Math.PI, 0);
+  }
+  for (const [x, y] of balls) round(c, x, y, 9);
+}
+
 function spotIt(c: Draw, x: number, y: number) {
   title(c, 'JOGO DOS SETE ERROS', x, y, 500);
-  for (const second of [false, true]) {
+  PICTURES.forEach((picture, k) => {
     c.save();
-    c.translate(x, y + 74 + (second ? 262 : 0));
+    c.translate(x, y + 74 + k * 262);
     box(c, 0, 0, 500, 248);
     c.strokeStyle = INK;
     c.lineWidth = 4;
-    const line = (...p: number[]) => {
-      c.beginPath();
-      for (let i = 0; i < p.length; i += 2) c.lineTo(p[i], p[i + 1]);
-      c.stroke();
-    };
-    const round = (cx: number, cy: number, r: number, from = 0, to = 6.2832) => (c.beginPath(), c.arc(cx, cy, r, from, to), c.stroke());
-    line(0, 200, 500, 200);
-    line(150, 200, 150, 120, 290, 120, 290, 200);
-    line(130, 124, 220, 58, 310, 124);
-    const door = second ? 238 : 196;
-    line(door, 200, door, 152, door + 34, 152, door + 34, 200);
-    if (!second) line(262, 88, 262, 54, 284, 54, 284, 104);
-    round(410, 62, 28);
-    for (let k = second ? 1 : 0; k < 8; k++) line(410 + Math.cos(k * 0.785) * 36, 62 + Math.sin(k * 0.785) * 36, 410 + Math.cos(k * 0.785) * 48, 62 + Math.sin(k * 0.785) * 48);
-    line(390, 200, 390, 150);
-    for (const [a, b] of second ? [[372, 142], [408, 142]] : [[372, 142], [408, 142], [390, 120]]) round(a, b, 25);
-    for (const [a, b] of second ? [[70, 60]] : [[70, 60], [330, 40]]) (round(a, b, 17, Math.PI, 0), round(a + 30, b, 13, Math.PI, 0), line(a - 17, b, a + 43, b));
-    for (const [a, b] of second ? [[60, 130]] : [[60, 130], [96, 112]]) (round(a - 9, b, 9, Math.PI, 0), round(a + 9, b, 9, Math.PI, 0));
-    if (second) (round(60, 222, 9), round(440, 224, 9));
-    else round(60, 222, 9);
+    landscape(c, picture);
     c.restore();
-  }
+  });
 }
 
 /** Texto corrido que só se adivinha: linhas de tamanhos variados. */
-function column(c: Draw, head: string, x: number, y: number, w: number, lines: number, seed: number) {
+function column(
+  c: Draw,
+  head: string,
+  x: number,
+  y: number,
+  w: number,
+  lines: number,
+  seed: number,
+) {
   text(c, head, x, y + 36, 42, SPOT);
   const rnd = dice(seed);
   for (let k = 0; k < lines; k++) {
@@ -185,7 +277,13 @@ export function puzzlePage(gl: THREE.WebGLRenderer): THREE.Texture {
 }
 
 /** Folha da grade, em casas: cabeçalho, número e rodapé. O miolo fica em branco, porque a grade é impressa pelo tabuleiro. */
-export function gridPage(gl: THREE.WebGLRenderer, w: number, h: number, number: number, bound: boolean): THREE.Texture {
+export function gridPage(
+  gl: THREE.WebGLRenderer,
+  w: number,
+  h: number,
+  number: number,
+  bound: boolean,
+): THREE.Texture {
   // Até 2048 de lado, que todo celular aceita.
   const scale = Math.min(1.1, 2048 / (h * 100));
   const [canvas, c] = sheet(w * 100 * scale, h * 100 * scale);
@@ -256,7 +354,9 @@ export function coverTexture({ back, ray, title: ink, issue }: Cover): THREE.Tex
     c.fill();
     text(c, ch, x + 44, y + 70, 74, light, '"Young Serif", serif', 'center');
   };
-  [...'PISTA'].forEach((ch, k) => tile(48 + k * 94, 420, ch, ['#cf4f26', '#147a80', '#b57a08', '#3a5bc7', '#8b3a6e'][k]));
+  [...'PISTA'].forEach((ch, k) =>
+    tile(48 + k * 94, 420, ch, ['#cf4f26', '#147a80', '#b57a08', '#3a5bc7', '#8b3a6e'][k]),
+  );
   [...'LETRA'].forEach((ch, k) => k !== 2 && tile(330, 232 + k * 94, ch, '#f6f2e6', '#1d3f9b'));
   c.fillStyle = '#f4efe2';
   c.beginPath();

@@ -1,0 +1,47 @@
+[package]
+name = "ladrilho-server"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+axum = { version = "0.8", features = ["ws"] }
+deadpool-postgres = "0.14"
+futures-util = { version = "0.3", default-features = false, features = ["sink"] }
+rand = "0.9"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tokio-postgres = "0.7"
+tower-http = { version = "0.6", features = ["fs", "set-header"] }
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["io-util", "test-util"] }
+
+# As contas do `repeat` e as ferramentas de `words` têm testes, e o `cargo test` só roda os de um exemplo se ele pedir. O
+# caminho vai escrito porque o Dockerfile compila as dependências sem esta pasta.
+[[example]]
+name = "repeat"
+path = "examples/repeat.rs"
+test = true
+
+[[example]]
+name = "words"
+path = "examples/words/main.rs"
+test = true
+
+# O motor sem otimização leva minutos nos testes.
+[profile.test]
+opt-level = 2
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+cognitive_complexity = "warn"

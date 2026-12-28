@@ -2,10 +2,29 @@ import type { SceneryId } from '@ladrilho/shared';
 import * as THREE from 'three';
 import { PAPER, type Cover } from './tile.ts';
 import { activeScenery, useStore } from '../game/store.ts';
-import { bakeBar, bakeBench, bakeDesk, bakeFormica, bakeKraft, bakeSand, bakeStage, bakeWood, lampMask, leafMask, palmMask, PATCH, type Wood } from './textures.ts';
+import {
+  bakeBar,
+  bakeBench,
+  bakeDesk,
+  bakeFormica,
+  bakeKraft,
+  bakeSand,
+  bakeStage,
+  bakeWood,
+  lampMask,
+  leafMask,
+  palmMask,
+  PATCH,
+  type Wood,
+} from './textures.ts';
 
 /** Caixa de luz do ambiente que o esmalte reflete: cor, força, posição e tamanho. */
-type Lamp = [color: string, power: number, pos: [number, number, number], size: [number, number, number]];
+type Lamp = [
+  color: string,
+  power: number,
+  pos: [number, number, number],
+  size: [number, number, number],
+];
 
 /**
  * O que muda de um cenário para outro: só o que está em volta das peças. Porcelana, tinta, dicas e
@@ -37,7 +56,15 @@ interface Look {
 
 export const LOOKS: Record<SceneryId, Look> = {
   madeira: {
-    ground: (gl) => bakeWood(gl, { size: 2048, planks: 5, dark: '#7a4a26', mid: '#a8713f', light: '#cf9a5f', seam: 1 }),
+    ground: (gl) =>
+      bakeWood(gl, {
+        size: 2048,
+        planks: 5,
+        dark: '#7a4a26',
+        mid: '#a8713f',
+        light: '#cf9a5f',
+        seam: 1,
+      }),
     repeat: 9,
     bump: 0.8,
     roughness: 0.62,
@@ -51,7 +78,9 @@ export const LOOKS: Record<SceneryId, Look> = {
     bounce: '#7a5233',
     walls: '#8f7a66',
     lamps: [
-      ...[-7.4, -4.2].flatMap((x) => [4.2, 7.6].map((y): Lamp => ['#fff3df', 13, [x, y, -10.5], [2.7, 2.9, 0.2]])),
+      ...[-7.4, -4.2].flatMap((x) =>
+        [4.2, 7.6].map((y): Lamp => ['#fff3df', 13, [x, y, -10.5], [2.7, 2.9, 0.2]]),
+      ),
       ['#ffd9a6', 7, [8.5, 7, 5], [1.8, 1.2, 1.8]],
       ['#e8eefc', 1.8, [0, 10.8, 3], [9, 0.1, 6]],
     ],
@@ -77,7 +106,15 @@ export const LOOKS: Record<SceneryId, Look> = {
     ],
   },
   boteco: {
-    ground: (gl) => bakeBar(gl, { size: 2048, planks: 4, dark: '#160c08', mid: '#35200f', light: '#5d3d24', seam: 1 }),
+    ground: (gl) =>
+      bakeBar(gl, {
+        size: 2048,
+        planks: 4,
+        dark: '#160c08',
+        mid: '#35200f',
+        light: '#5d3d24',
+        seam: 1,
+      }),
     repeat: 144 / PATCH,
     bump: 0.7,
     roughness: 0.5,
@@ -100,7 +137,8 @@ export const LOOKS: Record<SceneryId, Look> = {
   },
   revista: {
     // Mesa quieta, em cinza-esverdeado: quem fala é a revista aberta em cima dela.
-    ground: (gl) => bakeFormica(gl, { size: 2048, dark: '#48534f', mid: '#6d7a75', light: '#a3aea8' }),
+    ground: (gl) =>
+      bakeFormica(gl, { size: 2048, dark: '#48534f', mid: '#6d7a75', light: '#a3aea8' }),
     repeat: 144 / PATCH,
     bump: 0,
     roughness: 0.55,
@@ -116,12 +154,22 @@ export const LOOKS: Record<SceneryId, Look> = {
     bounce: '#7d8078',
     walls: '#93887a',
     lamps: [
-      ...[-7.4, -4.2].flatMap((x) => [4.2, 7.6].map((y): Lamp => ['#fff6e8', 12, [x, y, -10.5], [2.7, 2.9, 0.2]])),
+      ...[-7.4, -4.2].flatMap((x) =>
+        [4.2, 7.6].map((y): Lamp => ['#fff6e8', 12, [x, y, -10.5], [2.7, 2.9, 0.2]]),
+      ),
       ['#e8eefc', 1.8, [0, 10.8, 3], [9, 0.1, 6]],
     ],
   },
   biblioteca: {
-    ground: (gl) => bakeDesk(gl, { size: 2048, planks: 1, dark: '#1c0c07', mid: '#421d10', light: '#6b3a22', seam: 0 }),
+    ground: (gl) =>
+      bakeDesk(gl, {
+        size: 2048,
+        planks: 1,
+        dark: '#1c0c07',
+        mid: '#421d10',
+        light: '#6b3a22',
+        seam: 0,
+      }),
     repeat: 144 / PATCH,
     bump: 0.15,
     roughness: 0.4,
@@ -144,7 +192,8 @@ export const LOOKS: Record<SceneryId, Look> = {
     ],
   },
   atelie: {
-    ground: (gl) => bakeKraft(gl, { size: 2048, dark: '#5c4630', mid: '#86694a', light: '#a78a67' }),
+    ground: (gl) =>
+      bakeKraft(gl, { size: 2048, dark: '#5c4630', mid: '#86694a', light: '#a78a67' }),
     repeat: 144 / PATCH,
     bump: 0.25,
     roughness: 0.94,
@@ -166,7 +215,8 @@ export const LOOKS: Record<SceneryId, Look> = {
     ],
   },
   laboratorio: {
-    ground: (gl) => bakeBench(gl, { size: 2048, dark: '#123a3c', mid: '#1f5554', light: '#33736e' }),
+    ground: (gl) =>
+      bakeBench(gl, { size: 2048, dark: '#123a3c', mid: '#1f5554', light: '#33736e' }),
     repeat: 144 / PATCH,
     bump: 0,
     roughness: 0.75,
@@ -187,7 +237,15 @@ export const LOOKS: Record<SceneryId, Look> = {
     ],
   },
   palco: {
-    ground: (gl) => bakeStage(gl, { size: 2048, planks: 12, dark: '#1a1215', mid: '#33242a', light: '#553c40', seam: 1 }),
+    ground: (gl) =>
+      bakeStage(gl, {
+        size: 2048,
+        planks: 12,
+        dark: '#1a1215',
+        mid: '#33242a',
+        light: '#553c40',
+        seam: 1,
+      }),
     repeat: 144 / PATCH,
     bump: 0.5,
     roughness: 0.7,

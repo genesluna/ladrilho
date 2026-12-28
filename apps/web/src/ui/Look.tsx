@@ -17,13 +17,36 @@ export function saveLook({ color, avatar }: Look) {
   kept.set('ladrilho.bicho', String(avatar));
 }
 
-export function GlazePicker({ value, pick, taken }: { value: number; pick: (color: number) => void; taken?: ReadonlySet<number> }) {
+export function GlazePicker({
+  value,
+  pick,
+  taken,
+}: {
+  value: number;
+  pick: (color: number) => void;
+  taken?: ReadonlySet<number>;
+}) {
   return (
     <div className="glazes">
       {GLAZES.map((g, i) => (
-        <label key={g.name} style={glazeVar(i)} title={taken?.has(i) ? `${g.name}, em uso` : g.name}>
-          <input type="radio" name="glaze" checked={value === i} disabled={taken?.has(i)} onChange={() => { pick(i); sound.color(i); }} />
-          <span><span className="sr">{g.name}</span></span>
+        <label
+          key={g.name}
+          style={glazeVar(i)}
+          title={taken?.has(i) ? `${g.name}, em uso` : g.name}
+        >
+          <input
+            type="radio"
+            name="glaze"
+            checked={value === i}
+            disabled={taken?.has(i)}
+            onChange={() => {
+              pick(i);
+              sound.color(i);
+            }}
+          />
+          <span>
+            <span className="sr">{g.name}</span>
+          </span>
         </label>
       ))}
     </div>
@@ -31,11 +54,25 @@ export function GlazePicker({ value, pick, taken }: { value: number; pick: (colo
 }
 
 /** Cem bichos para escolher. Na mesa, os que já têm dono ficam apagados. */
-function LookDialog({ look, pick, taken, colors, close }: { look: Look; pick: (l: Look) => void; taken?: ReadonlySet<number>; colors?: ReadonlySet<number>; close: () => void }) {
+function LookDialog({
+  look,
+  pick,
+  taken,
+  colors,
+  close,
+}: {
+  look: Look;
+  pick: (l: Look) => void;
+  taken?: ReadonlySet<number>;
+  colors?: ReadonlySet<number>;
+  close: () => void;
+}) {
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     ref.current?.showModal();
-    ref.current?.querySelector<HTMLElement>('[aria-pressed="true"]')?.scrollIntoView({ block: 'center' });
+    ref.current
+      ?.querySelector<HTMLElement>('[aria-pressed="true"]')
+      ?.scrollIntoView({ block: 'center' });
   }, []);
   const choose = (avatar: number) => {
     sound.press();
@@ -45,25 +82,54 @@ function LookDialog({ look, pick, taken, colors, close }: { look: Look; pick: (l
     const free = ANIMALS.map((_, i) => i).filter((i) => i !== look.avatar && !taken?.has(i));
     const next = free[Math.floor(Math.random() * free.length)];
     choose(next);
-    ref.current?.querySelectorAll('.zoo button')[next]?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    ref.current
+      ?.querySelectorAll('.zoo button')
+      [next]?.scrollIntoView({ block: 'center', behavior: 'smooth' });
   };
   return (
-    <dialog ref={ref} className="dialog looks" style={glazeVar(look.color)} onClose={close} onClick={(e) => e.target === ref.current && ref.current.close()} aria-labelledby="looks-title">
+    <dialog
+      ref={ref}
+      className="dialog looks"
+      style={glazeVar(look.color)}
+      onClose={close}
+      onClick={(e) => e.target === ref.current && ref.current.close()}
+      aria-labelledby="looks-title"
+    >
       <header className="panel-head">
         <h2 id="looks-title">Quem você vai ser?</h2>
-        <button type="button" className="btn quiet" onClick={surprise}><Dice /> Sortear</button>
-        <button type="button" className="icon-btn" onClick={() => ref.current?.close()} aria-label="Fechar"><Close /></button>
+        <button type="button" className="btn quiet" onClick={surprise}>
+          <Dice /> Sortear
+        </button>
+        <button
+          type="button"
+          className="icon-btn"
+          onClick={() => ref.current?.close()}
+          aria-label="Fechar"
+        >
+          <Close />
+        </button>
       </header>
-      {colors && <GlazePicker value={look.color} taken={colors} pick={(color) => pick({ ...look, color })} />}
+      {colors && (
+        <GlazePicker value={look.color} taken={colors} pick={(color) => pick({ ...look, color })} />
+      )}
       <div className="zoo" role="group" aria-label="Bichos">
         {ANIMALS.map((name, i) => (
-          <button key={name} type="button" aria-pressed={look.avatar === i} disabled={taken?.has(i)} onClick={() => choose(i)} onDoubleClick={() => ref.current?.close()}>
+          <button
+            key={name}
+            type="button"
+            aria-pressed={look.avatar === i}
+            disabled={taken?.has(i)}
+            onClick={() => choose(i)}
+            onDoubleClick={() => ref.current?.close()}
+          >
             <img src={portrait(i)} alt="" loading="lazy" draggable={false} />
             {name}
           </button>
         ))}
       </div>
-      <button type="button" className="btn primary big" onClick={() => ref.current?.close()}>Ficar com {ANIMALS[look.avatar]}</button>
+      <button type="button" className="btn primary big" onClick={() => ref.current?.close()}>
+        Ficar com {ANIMALS[look.avatar]}
+      </button>
     </dialog>
   );
 }
@@ -72,7 +138,13 @@ export function LookButton({ look, pick }: { look: Look; pick: (l: Look) => void
   const [open, setOpen] = useState(false);
   return (
     <>
-      <button type="button" className="look-btn" style={glazeVar(look.color)} onClick={() => setOpen(true)} aria-label={`Seu bicho: ${ANIMALS[look.avatar]}. Trocar`}>
+      <button
+        type="button"
+        className="look-btn"
+        style={glazeVar(look.color)}
+        onClick={() => setOpen(true)}
+        aria-label={`Seu bicho: ${ANIMALS[look.avatar]}. Trocar`}
+      >
         <img key={look.avatar} src={portrait(look.avatar)} alt="" draggable={false} />
         <em>Trocar</em>
       </button>
@@ -94,8 +166,18 @@ export function LobbyLook() {
   };
   return (
     <>
-      <button type="button" className="chip" onClick={() => setOpen(true)}>Trocar bicho</button>
-      {open && <LookDialog look={{ color: me.color, avatar: me.avatar }} pick={pick} taken={new Set(others.map((p) => p.avatar))} colors={new Set(others.map((p) => p.color))} close={() => setOpen(false)} />}
+      <button type="button" className="chip" onClick={() => setOpen(true)}>
+        Trocar bicho
+      </button>
+      {open && (
+        <LookDialog
+          look={{ color: me.color, avatar: me.avatar }}
+          pick={pick}
+          taken={new Set(others.map((p) => p.avatar))}
+          colors={new Set(others.map((p) => p.color))}
+          close={() => setOpen(false)}
+        />
+      )}
     </>
   );
 }

@@ -18,7 +18,13 @@ export function Light() {
   const { target, mat, spot } = useMemo(() => {
     const target = new THREE.WebGLRenderTarget(320, 320, { depthBuffer: false });
     const mat = new THREE.ShaderMaterial({
-      uniforms: { leaves: { value: null }, time: { value: 0 }, indoors: { value: true }, lively: { value: false }, shade: { value: new THREE.Color() } },
+      uniforms: {
+        leaves: { value: null },
+        time: { value: 0 },
+        indoors: { value: true },
+        lively: { value: false },
+        shade: { value: new THREE.Color() },
+      },
       vertexShader: `varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }`,
       fragmentShader: /* glsl */ `
         varying vec2 vUv; uniform sampler2D leaves; uniform float time; uniform bool indoors, lively; uniform vec3 shade;
@@ -76,7 +82,7 @@ export function Light() {
 
   useLayoutEffect(() => {
     const leaves = look.leaves();
-    const size = !look.indoors ? 640 : lively ? 448 : 320;
+    const size = shadeSize(look.indoors, lively);
     target.setSize(size, size);
     mat.uniforms.leaves.value = leaves;
     mat.uniforms.indoors.value = look.indoors;
@@ -114,11 +120,29 @@ export function Light() {
 }
 
 /** Ambiente refletido pelo esmalte. */
-function room(gl: THREE.WebGLRenderer, { walls, lamps }: Pick<(typeof LOOKS)['madeira'], 'walls' | 'lamps'>): THREE.WebGLRenderTarget {
+/** Lado da textura das sombras: quanto mais nítidas as folhas, mais pontos. */
+function shadeSize(indoors: boolean, lively: boolean): number {
+  if (!indoors) return 640;
+  return lively ? 448 : 320;
+}
+
+function room(
+  gl: THREE.WebGLRenderer,
+  { walls, lamps }: Pick<(typeof LOOKS)['madeira'], 'walls' | 'lamps'>,
+): THREE.WebGLRenderTarget {
   const room = new THREE.Scene();
   const box = new THREE.BoxGeometry();
-  const add = (color: string, power: number, pos: [number, number, number], size: [number, number, number], side: THREE.Side = THREE.FrontSide) => {
-    const m = new THREE.Mesh(box, new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(power), side }));
+  const add = (
+    color: string,
+    power: number,
+    pos: [number, number, number],
+    size: [number, number, number],
+    side: THREE.Side = THREE.FrontSide,
+  ) => {
+    const m = new THREE.Mesh(
+      box,
+      new THREE.MeshBasicMaterial({ color: new THREE.Color(color).multiplyScalar(power), side }),
+    );
     m.position.set(...pos);
     m.scale.set(...size);
     room.add(m);

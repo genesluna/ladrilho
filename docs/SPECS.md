@@ -12,7 +12,7 @@ Mudou uma regra ou um número? Atualize este arquivo no mesmo PR.
 - Cabem 12 pessoas (`MAX_PLAYERS`). Dá para entrar com a partida em andamento: a pessoa recebe a grade como está.
 - Cada pessoa tem nome (até 16 caracteres), cor e bicho. Cor e bicho são únicos na mesa e só mudam fora da partida.
 - A primeira pessoa é a anfitriã. Se ela cai ou sai, o papel passa para a próxima que estiver conectada, e não
-  volta quando ela reconecta.
+  volta quando ela reconecta. Se não sobrou ninguém conectado, fica com quem chegar primeiro.
 - Só quem é anfitrião muda as opções, começa a partida e leva a mesa de volta à sala de espera.
 
 | Opção | Valores | Padrão |
@@ -38,7 +38,7 @@ stateDiagram-v2
 
 ### Queda e volta
 
-Quem perde a conexão mantém o lugar e os pontos por um tempo, que depende da fase (`GRACE`, em `rooms.service.ts`):
+Quem perde a conexão mantém o lugar e os pontos por um tempo, que depende da fase (`grace`, em `table.rs`):
 
 | Fase | Tempo para voltar |
 | --- | --- |
@@ -108,7 +108,7 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
   errados, letras reveladas e pedidos de ajuda. Um botão mostra todas as outras.
 - Só dá para votar em palavra já resolvida. O voto não vale pontos, ninguém na mesa o vê, e votar de novo troca o anterior.
 - Só as primeiras 48 pessoas diferentes de cada mesa têm o voto gravado (`LATE`), pelo mesmo motivo do rodízio.
-- `pnpm --filter @ladrilho/server votes` lista as dicas a rever. A que foi reescrita ou saiu do arquivo some da lista.
+- `pnpm votes`, com o `pnpm dev` rodando, lista as dicas a rever. A que foi reescrita ou saiu do arquivo some da lista.
 
 ## Ranking
 
@@ -126,12 +126,12 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
 
 ## Palavras
 
-Como escrever respostas e dicas está em [GUIA.md](../apps/server/words/GUIA.md). Aqui está como elas são sorteadas, em
-`WordsService.deal`.
+Como escrever respostas e dicas está em [GUIA.md](../words/GUIA.md). Aqui está como elas são sorteadas, em
+`Bank::draw`, no servidor.
 
 ### Origem
 
-Ao subir, o servidor alinha o banco com os arquivos `apps/server/words/*.txt`. O que saiu do arquivo é desativado, não
+Ao subir, o servidor alinha o banco com os arquivos `words/*.txt`. O que saiu do arquivo é desativado, não
 apagado, e linhas com `origin = 'manual'` nunca são sobrescritas.
 
 Um tema novo precisa do arquivo `<id>.txt` e de um item em `THEMES`, em `packages/shared`.
@@ -192,6 +192,43 @@ dias. Compare ao menos `2` (várias partidas numa noite) e `168` (uma por semana
 palavras voltam em até 5 rodadas, quantas dessas trazem uma dica já vista, e quanto do tema resta nas últimas rodadas.
 O sorteio é aleatório: diferença pequena entre duas execuções não quer dizer nada.
 
+### A melhor de cinco
+
+Para cada lugar da rodada, o servidor monta cinco grades (`GRIDS`) e fica com a de maior nota. A nota sobe com palavra longa, do tema,
+descansada e no nível pedido, e desce com as de duas e três letras e com as casas de dica. Só a escolhida vai para a mesa.
+
+Se alguém de outra mesa já clicou e espera na fila, o servidor para de comparar e fica com a melhor que já tem: a espera pesa
+mais que uma grade um pouco melhor. Em 60 rodadas de três grades, no médio e sem histórico:
+
+| Grades por lugar | Respostas de duas letras | Palavras do tema ou preferidas da Mistura |
+| --- | --- | --- |
+| 1 | 11,4 | 81,3 de 111 |
+| 3 | 8,7 | 83,8 de 109 |
+| 5 | 7,9 | 84,7 de 109 |
+
+A repetição também cai, porque a grade com palavra cansada tem nota menor. Em 20 rodadas de Código, Qualidade e Projetos, no médio,
+média de seis execuções:
+
+| | Várias numa noite, 1 grade | 5 grades | Uma por semana, 1 grade | 5 grades |
+| --- | --- | --- | --- | --- |
+| Palavras que voltam em até 5 rodadas | 37 | 10 | 40 | 23 |
+| Dessas, com dica já vista | 4 | 1 | 5 | 4 |
+| Palavras do tema, nas 5 últimas rodadas | 36% | 38% | 53% | 58% |
+
+Para refazer as contas com três, o número de grades é o último argumento: `bench 60 3` e `repeat dev+qa+gestao 2 20 168 3`.
+
+### A rodada adiantada
+
+A rodada é montada enquanto a mesa se prepara, na sala de espera e no resultado, para o clique em começar não esperar por ela:
+
+- Ela só começa a ser montada quando a mesa fica 1 segundo (`PAUSE`) sem mudar os temas, as páginas, o nível nem as pessoas.
+- Mudou alguma dessas coisas, ela é descartada, e outra é montada para a mesa como ficou.
+- Pronta há mais de 10 minutos (`FRESH`), ela não serve mais, porque o grupo pode ter jogado em outra mesa. O clique monta outra.
+- O clique no meio da montagem não recomeça nada: a rodada passa à frente das que ninguém pediu ainda.
+- Na VPS, com a rodada pronta, a partida abre em 1 a 2 ms depois do clique, e não em 0,5 a 0,8 s. Com dez mesas prontas, a
+  última abre em 9 ms, e não em 2,3 s.
+- Ninguém na mesa fica sabendo que ela existe. As palavras dela só contam como vistas quando a página abre.
+
 ## Cenários
 
 O cenário muda só o que está em volta das peças e nunca reage ao que se escreve na grade. A exceção é a Revista,
@@ -220,7 +257,7 @@ O `cover` diz do que é feito o tabuleiro:
 - `marquee`, um letreiro de lâmpadas;
 - `paper`, uma folha impressa. As páginas saem de `newsprint.ts`, e a letra é escrita à mão na casa, em `wellMaterial`:
   a lápis no palpite e a caneta, com a casa tingida, depois da conferência. O som também muda:
-  `public/sounds/pencil.wav`, recortado em `sound.ts`.
+  `public/sounds/pencil.flac`, recortado em `sound.ts`.
 
 A moldura é desenhada em `boardMaterial`, e o acabamento está em `FINISH`, em `Boards.tsx`.
 

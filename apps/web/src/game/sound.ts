@@ -51,7 +51,9 @@ function build() {
   // Reverberação curta de sala com móveis: dá corpo sem embolar.
   const tail = ctx.createBuffer(2, rate * 0.9, rate);
   for (let c = 0; c < 2; c++)
-    tail.getChannelData(c).forEach((_, i, d) => (d[i] = (Math.random() * 2 - 1) * Math.exp((-6.5 * i) / d.length)));
+    tail
+      .getChannelData(c)
+      .forEach((_, i, d) => (d[i] = (Math.random() * 2 - 1) * Math.exp((-6.5 * i) / d.length)));
   const verb = ctx.createConvolver();
   verb.buffer = tail;
   const warm = ctx.createBiquadFilter();
@@ -115,7 +117,7 @@ export const sound = {
     master.gain.setTargetAtTime(level(), ctx!.currentTime, 0.02);
     watchers.forEach((w) => w());
   },
-  watch(w: () => void) {
+  watch(this: void, w: () => void) {
     watchers.add(w);
     return () => void watchers.delete(w);
   },
@@ -149,7 +151,15 @@ function out(gain: number, wet = 1): GainNode {
   return g;
 }
 
-function tone(at: number, freq: number, dur: number, gain: number, to: AudioNode, type: OscillatorType = 'sine', bend = 1) {
+function tone(
+  at: number,
+  freq: number,
+  dur: number,
+  gain: number,
+  to: AudioNode,
+  type: OscillatorType = 'sine',
+  bend = 1,
+) {
   const o = ctx!.createOscillator();
   const g = ctx!.createGain();
   o.type = type;
@@ -163,7 +173,15 @@ function tone(at: number, freq: number, dur: number, gain: number, to: AudioNode
   o.stop(at + dur + 0.02);
 }
 
-function noise(at: number, freq: number, q: number, dur: number, gain: number, to: AudioNode, type: BiquadFilterType = 'bandpass') {
+function noise(
+  at: number,
+  freq: number,
+  q: number,
+  dur: number,
+  gain: number,
+  to: AudioNode,
+  type: BiquadFilterType = 'bandpass',
+) {
   const s = ctx!.createBufferSource();
   const f = ctx!.createBiquadFilter();
   const g = ctx!.createGain();
@@ -186,12 +204,35 @@ const onPaper = () => activeScenery(useStore.getState()) === 'revista';
  * começa e acaba em segundos, entre um traço e outro da gravação.
  */
 const STROKES = {
-  one: [[0.05, 0.13], [0.335, 0.42], [0.42, 0.505], [0.66, 0.765]],
-  two: [[0, 0.13], [0.05, 0.2], [0.2, 0.335], [0.335, 0.505], [0.66, 0.89]],
-  three: [[0, 0.2], [0.13, 0.335], [0.2, 0.42], [0.27, 0.505]],
+  one: [
+    [0.05, 0.13],
+    [0.335, 0.42],
+    [0.42, 0.505],
+    [0.66, 0.765],
+  ],
+  two: [
+    [0, 0.13],
+    [0.05, 0.2],
+    [0.2, 0.335],
+    [0.335, 0.505],
+    [0.66, 0.89],
+  ],
+  three: [
+    [0, 0.2],
+    [0.13, 0.335],
+    [0.2, 0.42],
+    [0.27, 0.505],
+  ],
   /** Os traços mais fortes e graves fazem a caneta que repassa a letra confirmada. */
-  pen: [[0.91, 1.04], [1.035, 1.17]],
-  erase: [[1.2, 1.33], [1.37, 1.56], [1.56, 1.73]],
+  pen: [
+    [0.91, 1.04],
+    [1.035, 1.17],
+  ],
+  erase: [
+    [1.2, 1.33],
+    [1.37, 1.56],
+    [1.56, 1.73],
+  ],
 } satisfies Record<string, [from: number, to: number][]>;
 type Stroke = keyof typeof STROKES;
 const takes = new Map<Stroke, AudioBuffer[]>();
@@ -204,7 +245,10 @@ function cut(tape: AudioBuffer, from: number, to: number): AudioBuffer {
   const loud = Math.sqrt(wave.reduce((a, y) => a + y * y, 0) / wave.length) || 1;
   const edge = 0.007 * rate;
   const take = ctx!.createBuffer(1, wave.length, rate);
-  take.copyToChannel(wave.map((y, i) => ((y * 0.1) / loud) * Math.min(1, i / edge, (wave.length - 1 - i) / edge)), 0);
+  take.copyToChannel(
+    wave.map((y, i) => ((y * 0.1) / loud) * Math.min(1, i / edge, (wave.length - 1 - i) / edge)),
+    0,
+  );
   return take;
 }
 
@@ -214,10 +258,14 @@ async function fetchTape() {
   if (asked || !onPaper()) return;
   asked = true;
   try {
-    const res = await fetch('/sounds/pencil.wav');
+    const res = await fetch('/sounds/pencil.flac');
     if (!res.ok) throw new Error(`${res.status}`);
     const tape = await ctx!.decodeAudioData(await res.arrayBuffer());
-    for (const [kind, spans] of Object.entries(STROKES)) takes.set(kind as Stroke, spans.map(([a, b]) => cut(tape, a, b)));
+    for (const [kind, spans] of Object.entries(STROKES))
+      takes.set(
+        kind as Stroke,
+        spans.map(([a, b]) => cut(tape, a, b)),
+      );
   } catch {
     // Sem rede agora: tenta de novo daqui a pouco, sem insistir a cada mudança da mesa.
     setTimeout(() => ((asked = false), void fetchTape()), 15_000);
@@ -228,7 +276,8 @@ function rub(delay: number, gain: number, kind: Stroke) {
   const list = takes.get(kind);
   if (!list) return;
   // Nunca o mesmo trecho duas vezes seguidas.
-  const k = ((last.get(kind) ?? 0) + 1 + Math.floor(Math.random() * (list.length - 1))) % list.length;
+  const k =
+    ((last.get(kind) ?? 0) + 1 + Math.floor(Math.random() * (list.length - 1))) % list.length;
   last.set(kind, k);
   const s = ctx!.createBufferSource();
   s.buffer = list[k];
@@ -240,7 +289,8 @@ function rub(delay: number, gain: number, kind: Stroke) {
 /** Tantos traços quantos a letra pede. */
 function written(cell: number): Stroke {
   const ch = useStore.getState().game?.cells[cell]?.ch || 'I';
-  return 'CIJOSU'.includes(ch) ? 'one' : 'ABEFHKMNRWZ'.includes(ch) ? 'three' : 'two';
+  if ('CIJOSU'.includes(ch)) return 'one';
+  return 'ABEFHKMNRWZ'.includes(ch) ? 'three' : 'two';
 }
 
 /** Azulejo assentando na madeira: estalo vítreo, corpo cerâmico e o baque do tabuleiro. */
@@ -287,50 +337,102 @@ function marimba(delay: number, freq: number, gain: number, dur = 0.7) {
 }
 
 const SCALE = [0, 2, 4, 7, 9];
-const note = (step: number, root = 261.63) => root * 2 ** ((SCALE[((step % 5) + 5) % 5] + 12 * Math.floor(step / 5)) / 12);
+const note = (step: number, root = 261.63) =>
+  root * 2 ** ((SCALE[((step % 5) + 5) % 5] + 12 * Math.floor(step / 5)) / 12);
 
 build();
+
+function placed(cell: number, mine: boolean) {
+  if (onPaper()) return rub(0, mine ? 0.2 : 0.07, written(cell));
+  pencil(0, mine ? 0.34 : 0.12);
+  tile(mine ? 0.12 : 0.13, mine ? 0.42 : 0.16);
+}
+
+function erased(mine: boolean) {
+  if (onPaper()) return rub(0, mine ? 0.16 : 0.06, 'erase');
+  const g = out(mine ? 0.3 : 0.12);
+  noise(ctx!.currentTime, 2400, 0.7, 0.06, 0.5, g, 'highpass');
+  tone(ctx!.currentTime, vary(880), 0.05, 0.25, g, 'sine', 1.6);
+}
+
+function landed(count: number, step: number) {
+  heard = true;
+  // Peças de verdade nunca batem no mesmo instante; mais de três viram chiado.
+  for (let k = 0; k < Math.min(3, count); k++)
+    tile(k * 0.013 + Math.random() * 0.012, 0.3 - k * 0.07);
+  marimba(0, note(Math.min(step, 14)), 0.13, 0.6);
+}
+
+function solved({ cells, color, mine, quick }: Extract<Fx, { t: 'solve' }>) {
+  const gain = mine ? 0.42 : 0.28;
+  // Na varredura, uma nota por palavra: as ondas inteiras se atropelariam.
+  if (quick) {
+    marimba(0, note(cells[0] % 11), gain * 0.8);
+    return tile(0.05, gain * 0.4);
+  }
+  // Uma nota por letra, junto com a onda; termina sempre em repouso.
+  cells.forEach((_, k) => {
+    marimba(0.12 + k * WAVE, note(k + (color % 3)), gain);
+    // A peça soa quando volta a pousar; a caneta, enquanto cobre o lápis.
+    if (onPaper()) rub(0.14 + k * WAVE, gain * 0.2, 'pen');
+    else tile(0.12 + k * WAVE + 0.42, gain * 0.3);
+  });
+  const end = 0.16 + cells.length * WAVE;
+  [5, 7, 10].forEach((n) => marimba(end, note(n), gain * 0.7, 1.3));
+}
+
+/** Xícara pousando no pires. */
+function arrived() {
+  const t = ctx!.currentTime + 0.32;
+  const g = out(0.3);
+  [1870, 2790, 4310].forEach((f, k) => tone(t, vary(f, 0.02), 0.5 - k * 0.12, 0.3 / (k + 1), g));
+  noise(t, 5200, 1, 0.02, 0.3, g);
+  tone(t + 0.07, 1930, 0.2, 0.1, g);
+}
+
+/** Arpejo curto e a folha virando: é festa, mas a rodada continua. */
+function pageTurned() {
+  [0, 4, 7, 9, 12].forEach((n, k) => marimba(0.1 + k * 0.085, note(n), 0.32, 1));
+  const t = ctx!.currentTime + 1.5;
+  noise(t, 1500, 0.8, 0.26, 0.5, out(0.34));
+  noise(t + 0.2, 3100, 0.7, 0.2, 0.5, out(0.24), 'highpass');
+  knock(2.55, 0.4, 130);
+}
+
+function flourish() {
+  for (let k = 0; k < 8; k++) marimba(0.3 + k * 0.11, note(k + 3), 0.32, 0.9);
+  [5, 7, 9, 12].forEach((n) => marimba(1.35, note(n), 0.24, 1.6));
+}
+
+/** Uma modinha de quarenta colcheias: melodia, baixo e palmas na madeira. */
+function ditty() {
+  const step = 0.2;
+  const tune = '5.75 8.7. 5.78 a... a.98 7.8. 7535 7... 8.9a c.a.'.replace(/ /g, '');
+  for (let k = 0; k < 40; k++) {
+    const t = 0.35 + k * step;
+    const n = parseInt(tune[k], 36);
+    if (n) marimba(t, note(n), 0.32, 0.7);
+    if (k % 4 === 0) marimba(t, note([0, 3, 1, 2, 0][Math.floor(k / 4) % 5], 130.81), 0.34, 0.8);
+    if (k % 4 === 2) knock(t, 0.16, 420);
+  }
+  [5, 7, 9, 12].forEach((n) => marimba(0.35 + 40 * step, note(n), 0.26, 2.2));
+}
 
 function perform(fx: Fx) {
   switch (fx.t) {
     case 'place':
-      if (onPaper()) return rub(0, fx.mine ? 0.2 : 0.07, written(fx.cell));
-      pencil(0, fx.mine ? 0.34 : 0.12);
-      return tile(fx.mine ? 0.12 : 0.13, fx.mine ? 0.42 : 0.16);
-    case 'erase': {
-      if (onPaper()) return rub(0, fx.mine ? 0.16 : 0.06, 'erase');
-      const g = out(fx.mine ? 0.3 : 0.12);
-      noise(ctx!.currentTime, 2400, 0.7, 0.06, 0.5, g, 'highpass');
-      return tone(ctx!.currentTime, vary(880), 0.05, 0.25, g, 'sine', 1.6);
-    }
+      return placed(fx.cell, fx.mine);
+    case 'erase':
+      return erased(fx.mine);
     case 'nudge':
       return tile(0, 0.16);
     case 'touch':
       marimba(0, note(fx.note), 0.34, 0.9);
       return tile(0, 0.42);
     case 'land':
-      heard = true;
-      // Peças de verdade nunca batem no mesmo instante; mais de três viram chiado.
-      for (let k = 0; k < Math.min(3, fx.count); k++) tile(k * 0.013 + Math.random() * 0.012, 0.3 - k * 0.07);
-      return marimba(0, note(Math.min(fx.note, 14)), 0.13, 0.6);
-    case 'solve': {
-      const gain = fx.mine ? 0.42 : 0.28;
-      // Na varredura, uma nota por palavra: as ondas inteiras se atropelariam.
-      if (fx.quick) {
-        marimba(0, note(fx.cells[0] % 11), gain * 0.8);
-        return tile(0.05, gain * 0.4);
-      }
-      // Uma nota por letra, junto com a onda; termina sempre em repouso.
-      fx.cells.forEach((_, k) => {
-        marimba(0.12 + k * WAVE, note(k + (fx.color % 3)), gain);
-        // A peça soa quando volta a pousar; a caneta, enquanto cobre o lápis.
-        if (onPaper()) rub(0.14 + k * WAVE, gain * 0.2, 'pen');
-        else tile(0.12 + k * WAVE + 0.42, gain * 0.3);
-      });
-      const end = 0.16 + fx.cells.length * WAVE;
-      [5, 7, 10].forEach((n) => marimba(end, note(n), gain * 0.7, 1.3));
-      return;
-    }
+      return landed(fx.count, fx.note);
+    case 'solve':
+      return solved(fx);
     case 'wrong':
       // Duas batidas secas e uma escorregada cômica: errar também faz parte da festa.
       knock(0, 0.5);
@@ -342,7 +444,8 @@ function perform(fx: Fx) {
       return marimba(0.13, note(7), 0.3, 0.8);
     case 'suspense':
       // Dedos tamborilando na mesa, cada vez mais rápido.
-      for (let k = 0, t = 0; k < 12; k++, t += 0.1 * 0.9 ** k) knock(t, 0.12 + k * 0.022, 150 + k * 5);
+      for (let k = 0, t = 0; k < 12; k++, t += 0.1 * 0.9 ** k)
+        knock(t, 0.12 + k * 0.022, 150 + k * 5);
       return;
     case 'hint': {
       [9, 7, 11].forEach((n, k) => marimba(k * 0.07, note(n), 0.22, 1));
@@ -351,47 +454,22 @@ function perform(fx: Fx) {
     case 'help':
       marimba(0, note(7), 0.36, 0.9);
       return marimba(0.16, note(9), 0.36, 1.1);
-    case 'arrive': {
-      // Xícara pousando no pires.
-      const t = ctx!.currentTime + 0.32;
-      const g = out(0.3);
-      [1870, 2790, 4310].forEach((f, k) => tone(t, vary(f, 0.02), 0.5 - k * 0.12, 0.3 / (k + 1), g));
-      noise(t, 5200, 1, 0.02, 0.3, g);
-      return tone(t + 0.07, 1930, 0.2, 0.1, g);
-    }
+    case 'arrive':
+      return arrived();
     case 'depart':
       return tone(ctx!.currentTime, 520, 0.3, 0.3, out(0.3), 'sine', 0.7);
     case 'message':
       noise(ctx!.currentTime, 1800, 2, 0.02, 0.4, out(0.3));
       return tone(ctx!.currentTime, 740, 0.12, 0.35, out(0.3), 'sine', 1.25);
-    case 'page': {
-      // Arpejo curto e a folha virando: é festa, mas a rodada continua.
-      [0, 4, 7, 9, 12].forEach((n, k) => marimba(0.1 + k * 0.085, note(n), 0.32, 1));
-      const t = ctx!.currentTime + 1.5;
-      noise(t, 1500, 0.8, 0.26, 0.5, out(0.34));
-      noise(t + 0.2, 3100, 0.7, 0.2, 0.5, out(0.24), 'highpass');
-      return knock(2.55, 0.4, 130);
-    }
-    case 'party': {
-      if (!fx.big) {
-        for (let k = 0; k < 8; k++) marimba(0.3 + k * 0.11, note(k + 3), 0.32, 0.9);
-        return [5, 7, 9, 12].forEach((n) => marimba(1.35, note(n), 0.24, 1.6));
-      }
-      // Uma modinha de quarenta colcheias: melodia, baixo e palmas na madeira.
-      const step = 0.2;
-      const tune = '5.75 8.7. 5.78 a... a.98 7.8. 7535 7... 8.9a c.a.'.replace(/ /g, '');
-      for (let k = 0; k < 40; k++) {
-        const t = 0.35 + k * step;
-        const n = parseInt(tune[k], 36);
-        if (n) marimba(t, note(n), 0.32, 0.7);
-        if (k % 4 === 0) marimba(t, note([0, 3, 1, 2, 0][Math.floor(k / 4) % 5], 130.81), 0.34, 0.8);
-        if (k % 4 === 2) knock(t, 0.16, 420);
-      }
-      return [5, 7, 9, 12].forEach((n) => marimba(0.35 + 40 * step, note(n), 0.26, 2.2));
-    }
+    case 'page':
+      return pageTurned();
+    case 'party':
+      return fx.big ? ditty() : flourish();
     case 'finish': {
       const start = 1.1;
-      [0, 2, 4, 5, 7, 9, 10, 12, 14, 15].forEach((n, k) => marimba(start + k * 0.09, note(n), 0.34, 1.2));
+      [0, 2, 4, 5, 7, 9, 10, 12, 14, 15].forEach((n, k) =>
+        marimba(start + k * 0.09, note(n), 0.34, 1.2),
+      );
       [0, 5, 7, 9].forEach((n) => marimba(start + 1.15, note(n), 0.32, 2.6));
       return;
     }
@@ -402,7 +480,8 @@ useStore.subscribe(() => void fetchTape());
 onFx((fx) => fx.t !== 'wake' && fx.t !== 'step' && cue(() => perform(fx)));
 
 // O dedo só conta como gesto ao levantar; o mouse, ao apertar. Vale o que vier primeiro.
-for (const e of ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click']) window.addEventListener(e, resume, { capture: true, passive: true });
+for (const e of ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click'])
+  window.addEventListener(e, resume, { capture: true, passive: true });
 // Onde o navegador já confia no site, o som vale desde a chegada das peças.
 resume();
 // O navegador pode suspender o áudio ao trocar de aba.

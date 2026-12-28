@@ -20,6 +20,12 @@ export function lanes(env = process.env) {
       label: `Testes e cobertura do patch (linhas novas ≥ ${threshold}%${coverageNote})`,
       blocking: true,
     },
+    // Vem do job `rust` do ci.yml. Não tem relatório: a falha está nos logs dele.
+    {
+      key: 'rust',
+      label: 'Servidor em Rust (formato, clippy, testes e, se mudou, a imagem)',
+      blocking: true,
+    },
     { key: 'sonar', label: 'Code smells e complexidade', blocking: true },
     { key: 'jscpd', label: 'Duplicação', blocking: true },
     { key: 'semgrep', label: 'Segurança (Semgrep)', blocking: true },
@@ -64,7 +70,7 @@ export function truncateForGitHub(body, max = 60000) {
   out += '</details>'.repeat(Math.max(0, opened - closed));
   return (
     out +
-    "\n\n> [!NOTE]\n> Comentário cortado pelo limite do GitHub. A lista completa está nos logs do job."
+    '\n\n> [!NOTE]\n> Comentário cortado pelo limite do GitHub. A lista completa está nos logs do job.'
   );
 }
 

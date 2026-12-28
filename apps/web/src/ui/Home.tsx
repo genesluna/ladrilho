@@ -1,4 +1,4 @@
-import { ANIMALS, GLAZES, MAX_PLAYERS, NAME_MAX, type Invitation } from '@ladrilho/shared';
+import { ANIMALS, GLAZES, NAME_MAX, type Invitation } from '@ladrilho/shared';
 import { useEffect, useState } from 'react';
 import { kept } from '../game/kept.ts';
 import { join, resume } from '../game/net.ts';
@@ -6,11 +6,17 @@ import { seatLeft, type Seat } from '../game/seat.ts';
 import { get, useStore } from '../game/store.ts';
 import { touch } from '../scene/view.ts';
 import { AudioControl } from './Controls.tsx';
+import { invitationLine } from './invitation.ts';
 import { GlazePicker, LookButton, saveLook, type Look } from './Look.tsx';
 import { glazeVar, portrait } from './Players.tsx';
 import { RankingButton } from './Ranking.tsx';
 
-const link = new URLSearchParams(location.search).get('mesa')?.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4) || null;
+const link =
+  new URLSearchParams(location.search)
+    .get('mesa')
+    ?.toUpperCase()
+    .replace(/[^A-Z]/g, '')
+    .slice(0, 4) || null;
 
 export const profile = {
   name: kept.get('ladrilho.nome') ?? '',
@@ -23,7 +29,9 @@ if (!ANIMALS[profile.avatar]) profile.avatar = 0;
 const resumed = !!link && !!profile.name && resume(profile, link);
 
 const askTable = (code: string): Promise<Invitation | null> =>
-  fetch(`/api/mesa/${code}`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((r: { table: Invitation | null }) => r.table);
+  fetch(`/api/mesa/${code}`)
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((r: { table: Invitation | null }) => r.table);
 
 let looked = resumed;
 /** Quem fechou o jogo sem sair da mesa volta direto para ela; passado o tempo do lugar, ela aparece como convite. */
@@ -46,9 +54,12 @@ function useInvitation(code: string | null) {
     if (!code) return;
     let live = true;
     const ask = () =>
-      askTable(code).then((t) => live && setTable(t), () => {});
+      askTable(code).then(
+        (t) => live && setTable(t),
+        () => {},
+      );
     void ask();
-    const t = setInterval(ask, 4000);
+    const t = setInterval(() => void ask(), 4000);
     return () => {
       live = false;
       clearInterval(t);
@@ -57,23 +68,118 @@ function useInvitation(code: string | null) {
   return table;
 }
 
-const names = (list: string[]) => (list.length > 3 ? `${list.slice(0, 2).join(', ')} e mais ${list.length - 2}` : list.join(', ').replace(/, ([^,]*)$/, ' e $1'));
-
 /** De quem é a mesa, quem já está nela e se dá para entrar. */
 function Invite({ code, table }: { code: string; table: Invitation | null | undefined }) {
-  if (table === null) return <h1>Esta mesa já fechou <small>Peça um convite novo ou abra a sua.</small></h1>;
+  if (table === null)
+    return (
+      <h1>
+        Esta mesa já fechou <small>Peça um convite novo ou abra a sua.</small>
+      </h1>
+    );
   const here = table?.players ?? [];
-  const state = !table ? 'Você foi convidado para jogar'
-    : table.full ? `Os ${MAX_PLAYERS} lugares estão ocupados`
-    : !here.length ? 'Ninguém na mesa agora'
-    : `${names(here.map((p) => p.name))} ${here.length > 1 ? 'estão' : 'está'} ${table.phase === 'playing' ? 'jogando; dá para entrar no meio' : 'à sua espera'}`;
   return (
     <h1>
       {table?.host ? `Mesa de ${table.host}` : `Mesa ${code}`}
-      <small>{state}</small>
-      {here.length > 0 && <span className="guests" aria-hidden="true">{here.map((p, i) => <img key={i} src={portrait(p.avatar)} alt="" style={glazeVar(p.color)} />)}</span>}
+      <small>{invitationLine(table)}</small>
+      {here.length > 0 && (
+        <span className="guests" aria-hidden="true">
+          {here.map((p, i) => (
+            <img key={i} src={portrait(p.avatar)} alt="" style={glazeVar(p.color)} />
+          ))}
+        </span>
+      )}
     </h1>
   );
+}
+
+type Missing = 'name' | 'code' | null;
+
+interface DoorsProps {
+  invited: boolean;
+  closed: boolean;
+  full: boolean;
+  busy: boolean;
+  code: string;
+  setCode: (code: string) => void;
+  missing: Missing;
+  /** Sem código, abre uma mesa. */
+  go: (code?: string) => void;
+}
+
+const enterLabel = (busy: boolean, full: boolean) => {
+  if (busy) return 'Entrando…';
+  return full ? 'Mesa cheia' : 'Entrar na mesa';
+};
+
+/** Os caminhos para uma mesa: a do convite, uma nova ou a de um código. */
+function Doors({ invited, closed, full, busy, code, setCode, missing, go }: DoorsProps) {
+  const ready = code.length === 4;
+  if (closed)
+    return (
+      <button className="btn primary big" disabled={busy}>
+        {busy ? 'Abrindo…' : 'Abrir uma mesa'}
+      </button>
+    );
+  if (invited)
+    return (
+      <>
+        <button className="btn primary big" disabled={busy || full}>
+          {enterLabel(busy, full)}
+        </button>
+        <button type="button" className="btn quiet" disabled={busy} onClick={() => go()}>
+          Abrir outra mesa
+        </button>
+      </>
+    );
+  return (
+    <>
+      <button
+        type="button"
+        className={`btn big ${ready ? 'quiet' : 'primary'}`}
+        disabled={busy}
+        onClick={() => go()}
+      >
+        {busy && !ready ? 'Abrindo…' : 'Abrir uma mesa'}
+      </button>
+      <div className="join">
+        <label className="field">
+          Recebeu um código?
+          <input
+            id="code"
+            className="code-input"
+            value={code}
+            placeholder="ABCD"
+            autoComplete="off"
+            autoCapitalize="characters"
+            spellCheck={false}
+            onChange={(e) => setCode(e.target.value)}
+            aria-invalid={missing === 'code'}
+            aria-describedby="code-err"
+          />
+        </label>
+        <button
+          type="button"
+          className={`btn ${ready ? 'primary' : 'quiet'}`}
+          disabled={busy}
+          onClick={() => go(code)}
+        >
+          {busy && ready ? 'Entrando…' : 'Entrar'}
+        </button>
+      </div>
+      {missing === 'code' && (
+        <small id="code-err" className="err">
+          O código tem quatro letras.
+        </small>
+      )}
+    </>
+  );
+}
+
+/** Com dois campos e nenhum botão de envio, o navegador ignora o Enter. */
+function submitOnEnter(e: React.KeyboardEvent<HTMLFormElement>) {
+  if (e.key !== 'Enter' || (e.target as HTMLElement).tagName !== 'INPUT') return;
+  e.preventDefault();
+  e.currentTarget.requestSubmit();
 }
 
 export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void }) {
@@ -86,12 +192,20 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
   useEffect(() => {
     comeBack((seat) => (setLeft(seat), setInvited(seat.code), setCode(seat.code))).catch(() => {});
   }, []);
-  const [missing, setMissing] = useState<'name' | 'code' | null>(null);
+  const [missing, setMissing] = useState<Missing>(null);
   const busy = conn === 'connecting';
   const table = useInvitation(invited);
   const closed = table === null;
-  const ready = code.length === 4;
 
+  const writeCode = (text: string) => {
+    setCode(
+      text
+        .toUpperCase()
+        .replace(/[^A-Z]/g, '')
+        .slice(0, 4),
+    );
+    setMissing(null);
+  };
   const go = (target?: string) => {
     if (!name.trim()) {
       setMissing('name');
@@ -110,49 +224,65 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
   return (
     <section className="panel side-panel home">
       <header className="panel-head">
-        {invited ? <Invite code={invited} table={table} /> : <h1 className="brand">Ladrilho <small>Palavras cruzadas a muitas mãos</small></h1>}
+        {invited ? (
+          <Invite code={invited} table={table} />
+        ) : (
+          <h1 className="brand">
+            Ladrilho <small>Palavras cruzadas a muitas mãos</small>
+          </h1>
+        )}
         <RankingButton />
         <AudioControl />
       </header>
       <form
-        onSubmit={(e) => { e.preventDefault(); go(closed || !code ? undefined : code); }}
-        // Com dois campos e nenhum botão de envio, o navegador ignora o Enter.
-        onKeyDown={(e) => { if (e.key === 'Enter' && (e.target as HTMLElement).tagName === 'INPUT') { e.preventDefault(); e.currentTarget.requestSubmit(); } }}
+        onSubmit={(e) => {
+          e.preventDefault();
+          go(closed || !code ? undefined : code);
+        }}
+        onKeyDown={submitOnEnter}
       >
         <div className="you">
-        <LookButton look={look} pick={setLook} />
-        <label className="field">
-          Seu nome
-          <input id="name" value={name} maxLength={NAME_MAX} autoComplete="nickname" onChange={(e) => { setName(e.target.value); setMissing(null); }} aria-invalid={missing === 'name'} aria-describedby="name-err" />
-          {missing === 'name' && <small id="name-err" className="err">Diga como quer ser chamado.</small>}
-        </label>
+          <LookButton look={look} pick={setLook} />
+          <label className="field">
+            Seu nome
+            <input
+              id="name"
+              value={name}
+              maxLength={NAME_MAX}
+              autoComplete="nickname"
+              onChange={(e) => {
+                setName(e.target.value);
+                setMissing(null);
+              }}
+              aria-invalid={missing === 'name'}
+              aria-describedby="name-err"
+            />
+            {missing === 'name' && (
+              <small id="name-err" className="err">
+                Diga como quer ser chamado.
+              </small>
+            )}
+          </label>
         </div>
         <fieldset className="field">
           <legend>Sua cor</legend>
           <GlazePicker value={look.color} pick={(color) => setLook({ ...look, color })} />
         </fieldset>
-        {closed ? (
-          <button className="btn primary big" disabled={busy}>{busy ? 'Abrindo…' : 'Abrir uma mesa'}</button>
-        ) : invited ? (
-          <>
-            <button className="btn primary big" disabled={busy || table?.full}>{busy ? 'Entrando…' : table?.full ? 'Mesa cheia' : 'Entrar na mesa'}</button>
-            <button type="button" className="btn quiet" disabled={busy} onClick={() => go()}>Abrir outra mesa</button>
-          </>
-        ) : (
-          <>
-            <button type="button" className={`btn big ${ready ? 'quiet' : 'primary'}`} disabled={busy} onClick={() => go()}>{busy && !ready ? 'Abrindo…' : 'Abrir uma mesa'}</button>
-            <div className="join">
-              <label className="field">
-                Recebeu um código?
-                <input id="code" className="code-input" value={code} placeholder="ABCD" autoComplete="off" autoCapitalize="characters" spellCheck={false}
-                  onChange={(e) => { setCode(e.target.value.toUpperCase().replace(/[^A-Z]/g, '').slice(0, 4)); setMissing(null); }} aria-invalid={missing === 'code'} aria-describedby="code-err" />
-              </label>
-              <button type="button" className={`btn ${ready ? 'primary' : 'quiet'}`} disabled={busy} onClick={() => go(code)}>{busy && ready ? 'Entrando…' : 'Entrar'}</button>
-            </div>
-            {missing === 'code' && <small id="code-err" className="err">O código tem quatro letras.</small>}
-          </>
+        <Doors
+          invited={!!invited}
+          closed={closed}
+          full={!!table?.full}
+          busy={busy}
+          code={code}
+          setCode={writeCode}
+          missing={missing}
+          go={go}
+        />
+        {error && !closed && (
+          <p className="err" role="alert">
+            {error}
+          </p>
         )}
-        {error && !closed && <p className="err" role="alert">{error}</p>}
       </form>
     </section>
   );

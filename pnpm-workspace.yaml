@@ -4,4 +4,3 @@ packages:
   - e2e
 onlyBuiltDependencies:
   - esbuild
-  - '@nestjs/core'

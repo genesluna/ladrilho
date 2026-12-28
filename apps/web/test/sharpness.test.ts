@@ -6,7 +6,7 @@ const FULL = 2;
 /** Desenha por `seconds` num aparelho que leva `pace(dpr)` segundos por quadro; devolve as resoluções por que passou. */
 function draw(s: Sharpness, seconds: number, pace: (dpr: number) => number, full = FULL): number[] {
   const seen: number[] = [];
-  for (let t = 0; t < seconds; ) {
+  for (let t = 0; t < seconds;) {
     const dpr = Math.min(full, s.limit ?? full);
     if (seen.at(-1) !== dpr) seen.push(dpr);
     const dt = pace(dpr);

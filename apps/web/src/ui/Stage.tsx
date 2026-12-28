@@ -16,5 +16,9 @@ export function Stage({ children }: { children?: ReactNode }) {
     window.addEventListener('resize', measure);
     return () => (ro.disconnect(), window.removeEventListener('resize', measure));
   }, []);
-  return <div className="stage" ref={ref}>{children}</div>;
+  return (
+    <div className="stage" ref={ref}>
+      {children}
+    </div>
+  );
 }

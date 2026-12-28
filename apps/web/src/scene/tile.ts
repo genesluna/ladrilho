@@ -29,6 +29,9 @@ export const INK = new THREE.Color('#17368f');
 export const GOLD = new THREE.Color('#8a6a24');
 export const glaze = (i: number) => new THREE.Color(GLAZES[i]?.hex ?? '#17368f');
 
+/** Onde entram as declarações: o primeiro trecho de todo shader do three. */
+const COMMON = '#include <common>';
+
 const GLYPH = /* glsl */ `
   uniform sampler2D uGlyphs;
   float glyph(float id, vec2 uv) {
@@ -63,18 +66,29 @@ export function tileMaterial(glyphs: THREE.Texture) {
     s.uniforms.uInk = { value: INK };
     s.uniforms.uGrad = { value: 1.55 };
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>
+      .replace(
+        COMMON,
+        `${COMMON}
         attribute vec4 aFace; attribute vec4 aGlaze; attribute vec4 aGlow; attribute vec4 aPen;
-        varying vec4 vFace, vGlaze, vGlow, vPen; varying vec2 vLocal; varying float vTop; varying float vSeed;`)
-      .replace('#include <begin_vertex>', `#include <begin_vertex>
+        varying vec4 vFace, vGlaze, vGlow, vPen; varying vec2 vLocal; varying float vTop; varying float vSeed;`,
+      )
+      .replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>
         vFace = aFace; vGlaze = aGlaze; vGlow = aGlow; vPen = aPen; vLocal = position.xz; vTop = normal.y;
-        vSeed = fract(sin(float(gl_InstanceID) * 12.9898) * 43758.5453);`);
+        vSeed = fract(sin(float(gl_InstanceID) * 12.9898) * 43758.5453);`,
+      );
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>
+      .replace(
+        COMMON,
+        `${COMMON}
         uniform vec3 uInk; uniform float uGrad;
         varying vec4 vFace, vGlaze, vGlow, vPen; varying vec2 vLocal; varying float vTop; varying float vSeed; ${GLYPH} ${VEINS}
-        float grain(vec2 p) { return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }`)
-      .replace('#include <color_fragment>', `
+        float grain(vec2 p) { return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }`,
+      )
+      .replace(
+        '#include <color_fragment>',
+        `
         float top = smoothstep(.55, .95, vTop);
         // Branco de porcelana, com variação de forno entre uma peça e outra.
         vec3 body = mix(vec3(.80, .83, .81), vec3(.88, .87, .82), vSeed);
@@ -103,15 +117,25 @@ export function tileMaterial(glyphs: THREE.Texture) {
         paint = mix(paint, vPen.rgb * .55, rough);
         ink *= 1. - rough * .22 * grain(vLocal * 120. + 7.);
         body = mix(body, paint, ink * top);
-        diffuseColor.rgb = body;`)
-      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
+        diffuseColor.rgb = body;`,
+      )
+      .replace(
+        '#include <roughnessmap_fragment>',
+        `#include <roughnessmap_fragment>
         roughnessFactor = mix(mix(roughnessFactor, .92, rough), .34, gilt);
         // Tinta fosca: o reflexo da janela fica no esmalte e não apaga a letra.
-        roughnessFactor = mix(roughnessFactor, .95, ink * top);`)
-      .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>\n metalnessFactor = mix(metalnessFactor, .5, gilt * (1. - ink * top));`)
+        roughnessFactor = mix(roughnessFactor, .95, ink * top);`,
+      )
+      .replace(
+        '#include <metalnessmap_fragment>',
+        `#include <metalnessmap_fragment>\n metalnessFactor = mix(metalnessFactor, .5, gilt * (1. - ink * top));`,
+      )
       // O sol brilha inteiro na quina; no topo, um pouco só, para não lavar a cor.
-      .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
-        reflectedLight.directSpecular *= mix(1., .28, top);`);
+      .replace(
+        '#include <lights_fragment_end>',
+        `#include <lights_fragment_end>
+        reflectedLight.directSpecular *= mix(1., .28, top);`,
+      );
   };
   return m;
 }
@@ -130,18 +154,29 @@ export function wellMaterial(rest: THREE.Color, lit: THREE.Color, glyphs: THREE.
     s.uniforms.uGrad = { value: 1.3 };
     s.uniforms.uPaper = deck.paper;
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>
+      .replace(
+        COMMON,
+        `${COMMON}
         attribute vec4 aFace; attribute vec4 aGlow; attribute vec4 aLetter; attribute vec4 aGlaze; attribute vec4 aPen;
-        varying vec4 vFace, vGlow, vLetter, vGlaze, vPen; varying vec2 vLocal; varying float vSeed;`)
-      .replace('#include <begin_vertex>', `#include <begin_vertex>
+        varying vec4 vFace, vGlow, vLetter, vGlaze, vPen; varying vec2 vLocal; varying float vSeed;`,
+      )
+      .replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>
         vFace = aFace; vGlow = aGlow; vLetter = aLetter; vGlaze = aGlaze; vPen = aPen; vLocal = position.xz;
-        vSeed = fract(sin(float(gl_InstanceID) * 12.9898) * 43758.5453);`);
+        vSeed = fract(sin(float(gl_InstanceID) * 12.9898) * 43758.5453);`,
+      );
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>
+      .replace(
+        COMMON,
+        `${COMMON}
         uniform vec3 uRest, uLit, uInk; uniform float uGrad, uPaper;
         varying vec4 vFace, vGlow, vLetter, vGlaze, vPen; varying vec2 vLocal; varying float vSeed; ${GLYPH}
-        float grain(vec2 p) { return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }`)
-      .replace('#include <color_fragment>', `
+        float grain(vec2 p) { return fract(sin(dot(floor(p), vec2(12.9898, 78.233))) * 43758.5453); }`,
+      )
+      .replace(
+        '#include <color_fragment>',
+        `
         diffuseColor.rgb = mix(mix(uRest, uLit, vFace.z), vGlow.rgb, vGlow.a);
         if (uPaper > .5) {
           // Confirmada: a casa toma, de leve, a cor de quem escreveu.
@@ -167,7 +202,8 @@ export function wellMaterial(rest: THREE.Color, lit: THREE.Color, glyphs: THREE.
           // A letra se escreve da esquerda para a direita e se apaga ao contrário.
           float drawn = 1. - smoothstep(vLetter.y * 1.2 - .12, vLetter.y * 1.2, uv.x);
           diffuseColor.rgb = mix(diffuseColor.rgb, pen, line * drawn);
-        }`);
+        }`,
+      );
   };
   return m;
 }
@@ -181,11 +217,22 @@ export function boardMaterial() {
     s.uniforms.uCover = deck.cover;
     s.uniforms.uTime = deck.time;
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>\nattribute vec2 aGrid; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
-      .replace('#include <begin_vertex>', `#include <begin_vertex>\nvGrid = aGrid; vAt = position.xz + aGrid * .5; vUp = normal.y; vHigh = position.y;`);
+      .replace(
+        COMMON,
+        `${COMMON}\nattribute vec2 aGrid; varying vec2 vGrid, vAt; varying float vUp, vHigh;`,
+      )
+      .replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>\nvGrid = aGrid; vAt = position.xz + aGrid * .5; vUp = normal.y; vHigh = position.y;`,
+      );
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>\nuniform float uPaper, uTime; uniform int uCover; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`)
-      .replace('#include <color_fragment>', `#include <color_fragment>
+      .replace(
+        COMMON,
+        `${COMMON}\nuniform float uPaper, uTime; uniform int uCover; uniform vec3 uSheet; varying vec2 vGrid, vAt; varying float vUp, vHigh;`,
+      )
+      .replace(
+        '#include <color_fragment>',
+        `#include <color_fragment>
         float gilt = 0., wet = 0.;
         vec3 lamp = vec3(0.);
         if (uCover == ${COVERS.indexOf('marquee')} && vUp > .6) {
@@ -294,13 +341,26 @@ export function boardMaterial() {
           // Fora da grade não há moldura: aparece a folha de baixo.
           if (any(lessThan(vAt, vec2(-.04))) || any(greaterThan(vAt, vGrid + .04))) discard;
           diffuseColor.rgb = mix(uSheet, vec3(.045, .04, .036), max(on.x, on.y) * .85);
-        }`)
-      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>\n roughnessFactor = mix(mix(roughnessFactor, .34, gilt), .6, wet);`)
-      .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>\n totalEmissiveRadiance += lamp;`)
-      .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>\n metalnessFactor = mix(metalnessFactor, .55, gilt);`)
+        }`,
+      )
+      .replace(
+        '#include <roughnessmap_fragment>',
+        `#include <roughnessmap_fragment>\n roughnessFactor = mix(mix(roughnessFactor, .34, gilt), .6, wet);`,
+      )
+      .replace(
+        '#include <emissivemap_fragment>',
+        `#include <emissivemap_fragment>\n totalEmissiveRadiance += lamp;`,
+      )
+      .replace(
+        '#include <metalnessmap_fragment>',
+        `#include <metalnessmap_fragment>\n metalnessFactor = mix(metalnessFactor, .55, gilt);`,
+      )
       // Papel não tem borda escavada: tudo recebe a luz como se fosse plano.
-      .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
-        if (uPaper > .5) normal = normalize((viewMatrix * vec4(0., 1., 0., 0.)).xyz);`);
+      .replace(
+        '#include <normal_fragment_begin>',
+        `#include <normal_fragment_begin>
+        if (uPaper > .5) normal = normalize((viewMatrix * vec4(0., 1., 0., 0.)).xyz);`,
+      );
   };
   return m;
 }
@@ -314,16 +374,27 @@ export function clueMaterial(tex: THREE.Texture, cols: number, rows: number) {
     s.uniforms.uPaper = deck.paper;
     s.uniforms.uInk = { value: INK };
     s.vertexShader = s.vertexShader
-      .replace('#include <common>', `#include <common>
+      .replace(
+        COMMON,
+        `${COMMON}
         attribute vec4 aClue; attribute vec4 aAcross; attribute vec4 aDown; attribute vec2 aDone;
-        varying vec4 vClue, vAcross, vDown; varying vec2 vDone; varying vec2 vLocal; varying float vTop;`)
-      .replace('#include <begin_vertex>', `#include <begin_vertex>
-        vClue = aClue; vAcross = aAcross; vDown = aDown; vDone = aDone; vLocal = position.xz; vTop = normal.y;`);
+        varying vec4 vClue, vAcross, vDown; varying vec2 vDone; varying vec2 vLocal; varying float vTop;`,
+      )
+      .replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>
+        vClue = aClue; vAcross = aAcross; vDown = aDown; vDone = aDone; vLocal = position.xz; vTop = normal.y;`,
+      );
     s.fragmentShader = s.fragmentShader
-      .replace('#include <common>', `#include <common>
+      .replace(
+        COMMON,
+        `${COMMON}
         uniform sampler2D uText; uniform vec2 uSize; uniform vec3 uInk; uniform float uPaper;
-        varying vec4 vClue, vAcross, vDown; varying vec2 vDone; varying vec2 vLocal; varying float vTop;`)
-      .replace('#include <color_fragment>', `
+        varying vec4 vClue, vAcross, vDown; varying vec2 vDone; varying vec2 vLocal; varying float vTop;`,
+      )
+      .replace(
+        '#include <color_fragment>',
+        `
         vec2 uv = vLocal / ${CLUE.toFixed(3)} + .5;
         float id = floor(vClue.x + .5);
         vec2 cell = vec2(mod(id, uSize.x), floor(id / uSize.x));
@@ -338,7 +409,8 @@ export function clueMaterial(tex: THREE.Texture, cols: number, rows: number) {
         body = mix(body, vec3(.56, .67, .64), uPaper);
         body = mix(body, hot.rgb, hot.a);
         vec3 ink = mix(uInk * .45, vec3(.97), smoothstep(.35, .7, hot.a));
-        diffuseColor.rgb = mix(body, ink, text * mix(1., .55, done * (1. - hot.a)));`);
+        diffuseColor.rgb = mix(body, ink, text * mix(1., .55, done * (1. - hot.a)));`,
+      );
   };
   return m;
 }
@@ -347,7 +419,14 @@ export const tileGeometry = new RoundedBoxGeometry(TILE, TILE_H, TILE, 4, 0.075)
 export const clueGeometry = new RoundedBoxGeometry(CLUE, CLUE_H, CLUE, 3, 0.035);
 export const wellGeometry = new THREE.PlaneGeometry(0.96, 0.96).rotateX(-Math.PI / 2);
 
-function roundRect<T extends THREE.Path>(p: T, x: number, y: number, w: number, h: number, r: number): T {
+function roundRect<T extends THREE.Path>(
+  p: T,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  r: number,
+): T {
   p.moveTo(x + r, y);
   p.lineTo(x + w - r, y);
   p.absarc(x + w - r, y + r, r, -Math.PI / 2, 0, false);
@@ -373,12 +452,24 @@ export function boardGeometry(w: number, h: number, cells: number[]): THREE.Buff
   }
   const bevel = 0.035;
   const g = new THREE.ExtrudeGeometry(shape, {
-    depth: BOARD_H - bevel, bevelEnabled: true, bevelSize: bevel, bevelThickness: bevel, bevelOffset: -bevel, bevelSegments: 3, curveSegments: 5,
+    depth: BOARD_H - bevel,
+    bevelEnabled: true,
+    bevelSize: bevel,
+    bevelThickness: bevel,
+    bevelOffset: -bevel,
+    bevelSegments: 3,
+    curveSegments: 5,
   });
   g.rotateX(-Math.PI / 2);
   // Tamanho da grade, para o material saber onde passam as linhas.
   const n = g.attributes.position.count;
-  g.setAttribute('aGrid', new THREE.BufferAttribute(new Float32Array(n * 2).map((_, i) => (i % 2 ? h : w)), 2));
+  g.setAttribute(
+    'aGrid',
+    new THREE.BufferAttribute(
+      new Float32Array(n * 2).map((_, i) => (i % 2 ? h : w)),
+      2,
+    ),
+  );
   return g;
 }
 
@@ -386,6 +477,13 @@ export function boardGeometry(w: number, h: number, cells: number[]): THREE.Buff
 export const ringGeometry = (() => {
   const outer = roundRect(new THREE.Shape(), -0.52, -0.52, 1.04, 1.04, 0.16);
   outer.holes.push(roundRect(new THREE.Path(), -0.435, -0.435, 0.87, 0.87, 0.1));
-  const g = new THREE.ExtrudeGeometry(outer, { depth: 0.035, bevelEnabled: true, bevelSize: 0.012, bevelThickness: 0.015, bevelSegments: 2, curveSegments: 5 });
+  const g = new THREE.ExtrudeGeometry(outer, {
+    depth: 0.035,
+    bevelEnabled: true,
+    bevelSize: 0.012,
+    bevelThickness: 0.015,
+    bevelSegments: 2,
+    curveSegments: 5,
+  });
   return g.rotateX(-Math.PI / 2);
 })();

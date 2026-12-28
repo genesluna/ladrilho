@@ -1,6 +1,6 @@
 name: Quality gate
 
-# Chamado pelo ci.yml nos PRs para a dev, depois que as suítes rodaram e mediram a cobertura. Um job só
+# Chamado pelo ci.yml nos PRs para a dev, depois que as suítes dos dois servidores rodaram e mediram a cobertura. Um job só
 # roda as outras lanes (o mesmo script do `pnpm qg`), junta tudo, comenta no PR e dá o veredito no
 # último passo. Os ajustes ficam em quality-gate.properties; a variável de repositório
 # QUALITY_GATE_ENFORCE, quando existe, vale mais que o `qualitygate.enforce`.
@@ -12,6 +12,9 @@ on:
         type: string
         required: true
       relatorio:
+        type: string
+        required: true
+      rust:
         type: string
         required: true
 
@@ -63,6 +66,7 @@ jobs:
         env:
           ENFORCE_VAR: ${{ vars.QUALITY_GATE_ENFORCE }}
           RESULT_COVERAGE: ${{ inputs.cobertura }}
+          RESULT_RUST: ${{ inputs.rust }}
           RESULT_SONAR: ${{ steps.lanes.outputs.result_smells || 'failure' }}
           RESULT_JSCPD: ${{ steps.lanes.outputs.result_duplication || 'failure' }}
           RESULT_SEMGREP: ${{ steps.lanes.outputs.result_security || 'failure' }}

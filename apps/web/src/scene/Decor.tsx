@@ -5,7 +5,19 @@ import * as THREE from 'three';
 import { Circuit, Flask, Lens, Microscope } from './lab.tsx';
 import { Books, Dust, Inkwell, Lamp, Spine, Watch } from './library.tsx';
 import { gridPage, puzzlePage } from './newsprint.ts';
-import { Beer, Bottle, Calabresa, Coffee, Coxinhas, Glasses, Magazine, Napkins, Pen, Pencil, Rubber } from './props.tsx';
+import {
+  Beer,
+  Bottle,
+  Calabresa,
+  Coffee,
+  Coxinhas,
+  Glasses,
+  Magazine,
+  Napkins,
+  Pen,
+  Pencil,
+  Rubber,
+} from './props.tsx';
 import { useLook, useScenery } from './scenery.ts';
 import { MARGIN } from './tile.ts';
 import { Clapper, Gel, Microphone, Popcorn, Turntable } from './stage.tsx';
@@ -48,7 +60,14 @@ const PROPS: Partial<Record<SceneryId, { left: Prop[]; right: Prop[] }>> = {
   revista: {
     left: [
       { what: <Magazine cover={BLUE} />, play: [-6.6, 5.4, -0.2] },
-      { what: <group position-y={0.19}><Magazine cover={PINK} breezy /></group>, play: [-6, 5, 0.16] },
+      {
+        what: (
+          <group position-y={0.19}>
+            <Magazine cover={PINK} breezy />
+          </group>
+        ),
+        play: [-6, 5, 0.16],
+      },
     ],
     right: [
       { what: <Glasses />, play: [3.4, -3.6, -0.35], wait: [-3.6, -2.1, 0.3] },
@@ -116,14 +135,46 @@ const FOOT = 0.75;
 /** Papel, logo abaixo do fundo das casas. */
 const SHEET_Y = 0.04;
 
-function Leaf({ make, of, x, z, w, h }: { make: () => THREE.Texture; of: Placed; x: number; z: number; w: number; h: number }) {
+/** Com `page`, a folha de uma página da partida; sem, a de passatempos. */
+function Leaf({
+  page,
+  of,
+  x,
+  z,
+  w,
+  h,
+}: {
+  page?: number;
+  of: Placed;
+  x: number;
+  z: number;
+  w: number;
+  h: number;
+}) {
+  const gl = useThree((s) => s.gl);
   const mesh = useRef<THREE.Mesh>(null);
-  const [tex, geo] = useMemo(() => [make(), new THREE.BoxGeometry(w, SHEET_Y, h).translate(0, SHEET_Y / 2, 0)], [w, h]);
+  const [tex, geo] = useMemo(
+    () => [
+      page === undefined ? puzzlePage(gl) : gridPage(gl, w, h, 43 + page, !page),
+      new THREE.BoxGeometry(w, SHEET_Y, h).translate(0, SHEET_Y / 2, 0),
+    ],
+    [gl, page, w, h],
+  );
   useLayoutEffect(() => () => (tex.dispose(), geo.dispose()), [tex, geo]);
-  useFrame(() => void (mesh.current && (mesh.current.position.x = of.group.position.x + x - of.x)));
+  useFrame(() => {
+    if (mesh.current) mesh.current.position.x = of.group.position.x + x - of.x;
+  });
   return (
     <mesh ref={mesh} geometry={geo} position={[x, 0, z]} castShadow receiveShadow>
-      {[0, 1, 2, 3, 4, 5].map((k) => <meshStandardMaterial key={k} attach={`material-${k}`} map={k === 2 ? tex : null} color={k === 2 ? '#ffffff' : '#b9ae92'} roughness={0.95} />)}
+      {[0, 1, 2, 3, 4, 5].map((k) => (
+        <meshStandardMaterial
+          key={k}
+          attach={`material-${k}`}
+          map={k === 2 ? tex : null}
+          color={k === 2 ? '#ffffff' : '#b9ae92'}
+          roughness={0.95}
+        />
+      ))}
     </mesh>
   );
 }
@@ -132,26 +183,39 @@ function Leaf({ make, of, x, z, w, h }: { make: () => THREE.Texture; of: Placed;
 function Bound({ of }: { of: Placed }) {
   const group = useRef<THREE.Group>(null);
   const left = -of.w / 2 - MARGIN;
-  useFrame(() => void (group.current && (group.current.position.x = of.group.position.x + left)));
-  return <group ref={group} position={[of.x + left, 0, of.z]}><Spine length={of.h + MARGIN * 2} /></group>;
+  useFrame(() => {
+    if (group.current) group.current.position.x = of.group.position.x + left;
+  });
+  return (
+    <group ref={group} position={[of.x + left, 0, of.z]}>
+      <Spine length={of.h + MARGIN * 2} />
+    </group>
+  );
 }
 
 /** Uma folha por página, com as duas grades quando ela é dividida, e a folha de passatempos que faz par com a primeira. */
 function Pages({ boards }: { boards: Placed[] }) {
-  const gl = useThree((s) => s.gl);
   const sheets = [...new Set(boards.map((b) => b.x))].map((x) => {
     const mine = boards.filter((b) => b.x === x);
     const top = Math.min(...mine.map((b) => b.z - b.h / 2)) - MARGIN - HEAD;
     const bottom = Math.max(...mine.map((b) => b.z + b.h / 2)) + MARGIN + FOOT;
-    return { of: mine[0], x, z: (top + bottom) / 2, w: Math.max(...mine.map((b) => b.w)) + (MARGIN + SIDE) * 2, h: bottom - top };
+    return {
+      of: mine[0],
+      x,
+      z: (top + bottom) / 2,
+      w: Math.max(...mine.map((b) => b.w)) + (MARGIN + SIDE) * 2,
+      h: bottom - top,
+    };
   });
   const [first] = sheets;
   // A proporção é a do desenho: 11,7 por 17.
   const width = (first.h * 11.7) / 17;
   return (
     <>
-      <Leaf make={() => puzzlePage(gl)} of={first.of} x={first.x - first.w / 2 - width / 2} z={first.z} w={width} h={first.h} />
-      {sheets.map((s, k) => <Leaf key={k} {...s} make={() => gridPage(gl, s.w, s.h, 43 + k, !k)} />)}
+      <Leaf of={first.of} x={first.x - first.w / 2 - width / 2} z={first.z} w={width} h={first.h} />
+      {sheets.map((s, k) => (
+        <Leaf key={k} {...s} page={k} />
+      ))}
     </>
   );
 }
@@ -169,11 +233,14 @@ export function Decor({ boards, playing }: { boards: Placed[]; playing: boolean 
   const goal = Math.max(...boards.map((b) => b.x + b.w / 2)) + MARGIN;
   const top = playing ? 0 : -first.h / 2 - MARGIN;
   const trip = useRef({ from: goal, to: goal, t: 1 });
-  if (trip.current.to !== goal) trip.current = { from: right.current?.position.x ?? goal, to: goal, t: 0 };
+  if (trip.current.to !== goal)
+    trip.current = { from: right.current?.position.x ?? goal, to: goal, t: 0 };
 
   useLayoutEffect(() => {
     gl.shadowMap.needsUpdate = true;
-    return () => void (gl.shadowMap.needsUpdate = true);
+    return () => {
+      gl.shadowMap.needsUpdate = true;
+    };
   }, [gl, props]);
   useFrame((_, dt) => {
     const t = trip.current;
@@ -189,7 +256,18 @@ export function Decor({ boards, playing }: { boards: Placed[]; playing: boolean 
   const place = (list: Prop[]) =>
     list.map(({ what, play, wait }, k) => {
       const spot = playing ? play : wait;
-      return spot && <group key={k} position={[spot[0], 0, spot[1]]} rotation-y={spot[2] ?? 0} scale={playing ? 1 : NEAR}>{what}</group>;
+      return (
+        spot && (
+          <group
+            key={k}
+            position={[spot[0], 0, spot[1]]}
+            rotation-y={spot[2] ?? 0}
+            scale={playing ? 1 : NEAR}
+          >
+            {what}
+          </group>
+        )
+      );
     });
   // As geometrias são de todos os tabuleiros: ninguém as descarta ao sair.
   return (
@@ -197,7 +275,9 @@ export function Decor({ boards, playing }: { boards: Placed[]; playing: boolean 
       {paper && <Pages boards={boards} />}
       {cover === 'book' && boards.map((b, k) => <Bound key={k} of={b} />)}
       <group position={[from, rest, top]}>{place(props.left)}</group>
-      <group ref={right} position={[trip.current.t < 1 ? trip.current.from : goal, rest, top]}>{place(props.right)}</group>
+      <group ref={right} position={[trip.current.t < 1 ? trip.current.from : goal, rest, top]}>
+        {place(props.right)}
+      </group>
     </group>
   );
 }

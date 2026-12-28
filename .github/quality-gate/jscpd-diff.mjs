@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Duplicação do PR: o jscpd varre as pastas inteiras (o gêmeo de um clone costuma estar em código que
 // não mudou), e daqui só saem os clones com um trecho em linhas que o PR acrescentou.
-// Uso: node jscpd-diff.mjs --report jscpd-report.json --base origin/dev --root apps/server/src
+// Uso: node jscpd-diff.mjs --report jscpd-report.json --base origin/dev --root apps/web/src
 //        [--markdown-report report-jscpd.md] [--repo dono/nome --sha <sha>]
 
 import { execFileSync } from 'node:child_process';

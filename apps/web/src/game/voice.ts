@@ -32,7 +32,12 @@ interface VoiceStore {
 }
 
 export const useVoice = create<VoiceStore>(() => ({
-  state: 'off', joining: false, listenOnly: false, notice: null, speaking: {}, troubled: {},
+  state: 'off',
+  joining: false,
+  listenOnly: false,
+  notice: null,
+  speaking: {},
+  troubled: {},
 }));
 
 /** Volume instantâneo de cada pessoa (0 a 1), lido pela cena a cada quadro. */
@@ -73,7 +78,13 @@ export function leaveVoice() {
   for (const id of [...peers.keys()]) hangup(id);
   levels.clear();
   if (useVoice.getState().state !== 'off') send({ t: 'voice', state: 'off' });
-  useVoice.setState({ state: 'off', joining: false, listenOnly: false, speaking: {}, troubled: {} });
+  useVoice.setState({
+    state: 'off',
+    joining: false,
+    listenOnly: false,
+    speaking: {},
+    troubled: {},
+  });
 }
 
 export function toggleMute() {
@@ -102,7 +113,11 @@ async function swapMic() {
     const track = next.getAudioTracks()[0];
     track.enabled = useVoice.getState().state === 'on';
     micMeter = meter(next);
-    for (const { pc } of peers.values()) void pc.getSenders().find((s) => s.track?.kind === 'audio')?.replaceTrack(track);
+    for (const { pc } of peers.values())
+      void pc
+        .getSenders()
+        .find((s) => s.track?.kind === 'audio')
+        ?.replaceTrack(track);
     old.getTracks().forEach((t) => t.stop());
   } catch (err) {
     useVoice.setState({ notice: `${micProblem(err)} Continua valendo o microfone anterior.` });
@@ -119,7 +134,9 @@ export const dismissNotice = () => useVoice.setState({ notice: null });
 function sync() {
   if (useVoice.getState().state === 'off') return;
   const { me, players } = room();
-  const want = new Set(players.filter((p) => p.id !== me && p.online && p.voice !== 'off').map((p) => p.id));
+  const want = new Set(
+    players.filter((p) => p.id !== me && p.online && p.voice !== 'off').map((p) => p.id),
+  );
   for (const id of [...peers.keys()]) if (!want.has(id)) hangup(id);
   for (const id of want) if (!peers.has(id) && me < id) void offer(id);
 }
@@ -144,7 +161,8 @@ function connect(id: string): Peer {
   pc.onconnectionstatechange = () => {
     const bad = pc.connectionState === 'failed' || pc.connectionState === 'disconnected';
     useVoice.setState((s) => ({ troubled: { ...s.troubled, [id]: bad } }));
-    if (pc.connectionState === 'failed' && room().me < id && peers.get(id) === peer) void offer(id, true);
+    if (pc.connectionState === 'failed' && room().me < id && peers.get(id) === peer)
+      void offer(id, true);
   };
   return peer;
 }
@@ -172,23 +190,27 @@ async function offer(id: string, restart = false) {
   signal(id, { kind: 'offer', sdp: desc.sdp! });
 }
 
+async function answer(from: string, sdp: string) {
+  // Uma oferta nova de quem recomeçou substitui a conexão antiga.
+  const old = peers.get(from);
+  const fresh =
+    !old ||
+    old.pc.signalingState === 'closed' ||
+    !sdp.includes(fingerprint(old.pc.remoteDescription?.sdp));
+  if (old && fresh) hangup(from);
+  const peer = fresh ? connect(from) : old;
+  await peer.pc.setRemoteDescription({ type: 'offer', sdp });
+  if (fresh && mic) peer.pc.addTrack(mic.getAudioTracks()[0], mic);
+  await flush(peer);
+  const desc = await peer.pc.createAnswer();
+  await peer.pc.setLocalDescription(desc);
+  signal(from, { kind: 'answer', sdp: desc.sdp! });
+}
+
 async function receive(from: string, data: unknown) {
   const msg = data as Signal;
   if (useVoice.getState().state === 'off' || !player(from)) return;
-  if (msg.kind === 'offer') {
-    // Uma oferta nova de quem recomeçou substitui a conexão antiga.
-    const old = peers.get(from);
-    const fresh = !old || old.pc.signalingState === 'closed' || !msg.sdp.includes(fingerprint(old.pc.remoteDescription?.sdp));
-    if (old && fresh) hangup(from);
-    const peer = fresh ? connect(from) : old!;
-    await peer.pc.setRemoteDescription({ type: 'offer', sdp: msg.sdp });
-    if (fresh && mic) peer.pc.addTrack(mic.getAudioTracks()[0], mic);
-    await flush(peer);
-    const desc = await peer.pc.createAnswer();
-    await peer.pc.setLocalDescription(desc);
-    signal(from, { kind: 'answer', sdp: desc.sdp! });
-    return;
-  }
+  if (msg.kind === 'offer') return answer(from, msg.sdp);
   const peer = peers.get(from);
   if (!peer) return;
   if (msg.kind === 'answer') {
@@ -238,7 +260,8 @@ function measure() {
   read(me, micMeter, state === 'on');
   for (const [id, p] of peers) read(id, p.meter, player(id)?.voice === 'on');
   const keys = Object.keys(next);
-  if (keys.length !== Object.keys(speaking).length || keys.some((k) => !speaking[k])) useVoice.setState({ speaking: next });
+  if (keys.length !== Object.keys(speaking).length || keys.some((k) => !speaking[k]))
+    useVoice.setState({ speaking: next });
 }
 
 bindVoice(
@@ -247,6 +270,7 @@ bindVoice(
     // Reconectou com o servidor: as conexões de voz recomeçam do zero.
     const { state } = useVoice.getState();
     for (const id of [...peers.keys()]) hangup(id);
-    if (state !== 'off') queueMicrotask(() => (room().me ? (send({ t: 'voice', state }), sync()) : leaveVoice()));
+    if (state !== 'off')
+      queueMicrotask(() => (room().me ? (send({ t: 'voice', state }), sync()) : leaveVoice()));
   },
 );

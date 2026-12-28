@@ -1,8 +1,18 @@
-import { clueBends, clueCell, wordCells, type Dir, type GridView, type WordView } from '@ladrilho/shared';
+import {
+  clueBends,
+  clueCell,
+  wordCells,
+  type Dir,
+  type GridView,
+  type WordView,
+} from '@ladrilho/shared';
 import type { BoardSpec, ClueSpec } from './BoardModel.ts';
 
 /** Junta em cada casa de dica as palavras que ela anuncia. */
-export function clueSpecs(words: Pick<WordView, 'id' | 'dir' | 'row' | 'col' | 'on' | 'clue'>[], grids: GridView[]): ClueSpec[] {
+export function clueSpecs(
+  words: Pick<WordView, 'id' | 'dir' | 'row' | 'col' | 'on' | 'clue'>[],
+  grids: GridView[],
+): ClueSpec[] {
   const clues = new Map<number, ClueSpec>();
   for (const word of words) {
     const cell = clueCell(word, grids);
@@ -40,9 +50,19 @@ export const HOME: BoardSpec = (() => {
     ['D', 1, 8, 'MOELA', 'Faz as vezes de dente na ave'],
     ['D', 4, 7, 'OI', 'Quebra o gelo'],
   ];
-  const words = list.map(([dir, row, col, answer, clue], id) => ({ id, dir, row, col, answer, clue, len: answer.length, on: 0 }));
+  const words = list.map(([dir, row, col, answer, clue], id) => ({
+    id,
+    dir,
+    row,
+    col,
+    answer,
+    clue,
+    len: answer.length,
+    on: 0,
+  }));
   const cells: BoardSpec['cells'] = {};
-  for (const w of words) wordCells(w, [grid]).forEach((i, k) => (cells[i] = { ch: w.answer[k], color: null }));
+  for (const w of words)
+    wordCells(w, [grid]).forEach((i, k) => (cells[i] = { ch: w.answer[k], color: null }));
   wordCells(words[2], [grid]).forEach((i, k) => (cells[i].color = k));
   return { key: 'home', w: grid.w, h: grid.h, at: 0, cells, clues: clueSpecs(words, [grid]) };
 })();
@@ -57,9 +77,15 @@ export class Secrets {
 
   /** `name`: tocou o nome do jogo em ordem. `all`: não falta nenhuma letra. */
   tap(cell: number): 'name' | 'all' | null {
-    this.spelled = cell === NAME[this.spelled] ? this.spelled + 1 : cell === NAME[0] ? 1 : 0;
+    this.spelled = this.spell(cell);
     if (this.left.delete(cell) && !this.left.size) return 'all';
     return this.spelled === NAME.length ? 'name' : null;
+  }
+
+  /** Quantas letras do nome estão em ordem depois deste toque. Errar no L já recomeça por ele. */
+  private spell(cell: number): number {
+    if (cell === NAME[this.spelled]) return this.spelled + 1;
+    return cell === NAME[0] ? 1 : 0;
   }
 
   /** As últimas que faltam, para chamarem a atenção; antes disso, nenhuma. */

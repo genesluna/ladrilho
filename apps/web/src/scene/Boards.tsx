@@ -4,7 +4,17 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { onFx } from '../game/fx.ts';
 import { openWord, select } from '../game/play.ts';
-import { activeGrid, activeWord, cellsOf, get, player, set, useStore, type Cell, type Game } from '../game/store.ts';
+import {
+  activeGrid,
+  activeWord,
+  cellsOf,
+  get,
+  player,
+  set,
+  useStore,
+  type Cell,
+  type Game,
+} from '../game/store.ts';
 import { emit } from '../game/fx.ts';
 import { BoardModel, type BoardSpec } from './BoardModel.ts';
 import { Decor } from './Decor.tsx';
@@ -12,11 +22,28 @@ import { useLook } from './scenery.ts';
 import { clueSpecs, HOME, NAME, Secrets } from './spec.ts';
 import { table, type Table } from './table.ts';
 import { bakeFormica, bakeLeather, bakeSteel, bakeWood, glyphAtlas } from './textures.ts';
-import { boardMaterial, deck, glaze, GOLD, MARGIN, ringGeometry, setCover, tileMaterial, wellMaterial, type Cover } from './tile.ts';
+import {
+  boardMaterial,
+  deck,
+  glaze,
+  GOLD,
+  MARGIN,
+  ringGeometry,
+  setCover,
+  tileMaterial,
+  wellMaterial,
+  type Cover,
+} from './tile.ts';
 import { calm, clampView, comfortZoom, keepInView, view } from './view.ts';
 
 function codeBoard(code: string): BoardSpec {
-  return { key: `code-${code}`, w: 4, h: 1, at: 0, cells: Object.fromEntries([...code].map((ch, i) => [i, { ch, color: null }])) };
+  return {
+    key: `code-${code}`,
+    w: 4,
+    h: 1,
+    at: 0,
+    cells: Object.fromEntries([...code].map((ch, i) => [i, { ch, color: null }])),
+  };
 }
 
 function gameBoards(g: Game): BoardSpec[] {
@@ -90,7 +117,11 @@ export function refocus() {
 export function perch(on: number): { x: number; z: number; width: number } | null {
   const b = table.current?.boards[on] ?? table.current?.boards[0];
   if (!b) return null;
-  return { x: b.x, z: b.z - b.model.spec.h / 2 - MARGIN - 0.85, width: b.model.spec.w + MARGIN * 2 };
+  return {
+    x: b.x,
+    z: b.z - b.model.spec.h / 2 - MARGIN - 0.85,
+    width: b.model.spec.w + MARGIN * 2,
+  };
 }
 
 /** Do que o tabuleiro é feito. */
@@ -119,6 +150,64 @@ function finishOf(c: Cell, mended: boolean, wrong: number[]) {
   };
 }
 
+/** O que está posto na mesa: a partida, a sala de espera ou a capa. */
+function keyOf(gameId: number, code: string) {
+  if (gameId) return `game-${gameId}`;
+  return code ? `code-${code}` : 'home';
+}
+
+/** A palavra acesa: a que está sendo revelada ou, com a partida correndo, a do cursor. */
+function litWord(s: ReturnType<typeof get>, game: Game) {
+  const now = s.reveal?.items[s.reveal.at];
+  if (now) return game.puzzle.words[now.word];
+  return s.reveal || s.phase !== 'playing' ? null : activeWord(s);
+}
+
+/** Uma mesa em cena. `born` negativo já estava lá; `gone` zero ainda não saiu. */
+interface Slot {
+  table: Table;
+  born: number;
+  gone: number;
+}
+const LEAVE = 0.7;
+const left = ({ gone }: Slot, now: number) => gone > 0 && now - gone >= LEAVE;
+
+/** De quanto fora da cena vem quem entrou em `born`; zero quando já chegou. */
+const incoming = (born: number, now: number) => 30 * (1 - Math.min(1, (now - born) / 0.95)) ** 3;
+
+/** Leva a mesa para dentro ou para fora da cena. Devolve se ela ainda está a caminho. */
+function travel({ table: t, born, gone }: Slot, now: number): boolean {
+  const ahead = born < 0 ? 0 : incoming(born, now);
+  const out = gone ? Math.min(1, (now - gone) / LEAVE) : 0;
+  if (calm.matches) t.group.visible = !gone;
+  else t.group.position.x = ahead - 60 * out * out * out;
+  return ahead > 0 || out > 0;
+}
+
+/** Anima as grades de uma mesa; a página nova vem de fora. Devolve se algo se mexeu. */
+function animate(t: Table, now: number, dt: number): boolean {
+  let moving = false;
+  for (const { model, x, born } of t.boards) {
+    if (born >= 0 && !calm.matches) {
+      const ahead = incoming(born, now);
+      model.group.position.x = x + ahead;
+      if (ahead > 0) moving = true;
+    }
+    model.update(dt);
+    moving ||= model.moving;
+  }
+  return moving;
+}
+
+/** Acompanha o espaço livre da tela. */
+function fitZoom() {
+  const z = comfortZoom();
+  // Uma dica mais comprida muda um pouco o espaço livre; isso não é motivo para mexer no zoom.
+  if (Math.abs(z / view.zoom - 1) <= 0.12) return;
+  view.zoom = z;
+  focus(activeGrid(get()), get().sel?.cell);
+}
+
 export function Boards() {
   const gl = useThree((s) => s.gl);
   const mats = useMemo(() => {
@@ -140,19 +229,24 @@ export function Boards() {
     const wood = bake(gl, look.board);
     wood.texture.repeat.setScalar(1 / 17);
     setCover(cover);
-    Object.assign(mats.board, { map: wood.texture, bumpMap: bumpy ? wood.texture : null, ...finish, needsUpdate: true });
+    Object.assign(mats.board, {
+      map: wood.texture,
+      bumpMap: bumpy ? wood.texture : null,
+      ...finish,
+      needsUpdate: true,
+    });
     mats.colors.forEach((c, i) => c.copy(look.well[i]));
     return () => wood.dispose();
   }, [gl, mats, look]);
 
   const code = useStore((s) => s.code);
   const gameId = useStore((s) => s.game?.id ?? 0);
-  const key = gameId ? `game-${gameId}` : code ? `code-${code}` : 'home';
-  const [slots, setSlots] = useState<{ table: Table; born: number; gone: number }[]>([]);
+  const key = keyOf(gameId, code);
+  const [slots, setSlots] = useState<Slot[]>([]);
   const clock = useRef(0);
 
   useEffect(() => {
-    const { game } = get();
+    const { game, code } = get();
     const first = clock.current === 0;
     const specs = game ? gameBoards(game) : [code ? codeBoard(code) : HOME];
     const places = game ? arrange(game.puzzle.grids) : [{ x: 0, z: 0 }];
@@ -167,7 +261,10 @@ export function Boards() {
     table.current = { key, group, boards };
     Object.assign(view, { cx: 0, cz: 0, zoom: 1, manual: false });
     focus(game ? activeGrid(get()) : 0);
-    setSlots((s) => [...s.map((x) => ({ ...x, gone: x.gone || clock.current || 1e-6 })), { table: table.current!, born: first ? -1 : clock.current, gone: 0 }]);
+    setSlots((s) => [
+      ...s.map((x) => ({ ...x, gone: x.gone || clock.current || 1e-6 })),
+      { table: table.current!, born: first ? -1 : clock.current, gone: 0 },
+    ]);
   }, [key, mats, gl]);
 
   // Página nova na mesma partida: entra ao lado das que já estão na mesa.
@@ -177,13 +274,15 @@ export function Boards() {
     const t = table.current;
     if (!game || !t || t.key !== `game-${game.id}` || t.boards.length >= count) return;
     const places = arrange(game.puzzle.grids);
-    gameBoards(game).slice(t.boards.length).forEach((spec) => {
-      const place = places[t.boards.length];
-      const model = new BoardModel(spec, gl, mats, 0.55);
-      model.group.position.set(place.x + (calm.matches ? 0 : 30), 0, place.z);
-      t.group.add(model.group);
-      t.boards.push({ model, ...place, born: clock.current });
-    });
+    gameBoards(game)
+      .slice(t.boards.length)
+      .forEach((spec) => {
+        const place = places[t.boards.length];
+        const model = new BoardModel(spec, gl, mats, 0.55);
+        model.group.position.set(place.x + (calm.matches ? 0 : 30), 0, place.z);
+        t.group.add(model.group);
+        t.boards.push({ model, ...place, born: clock.current });
+      });
     Object.assign(view, { zoom: 1, manual: false });
     focus(activeGrid(get()), sel?.cell);
     setSlots((s) => [...s]);
@@ -197,7 +296,7 @@ export function Boards() {
       const boards = table.current?.boards;
       if (!boards || !game || table.current!.key !== `game-${game.id}`) return;
       const now = s.reveal?.items[s.reveal.at];
-      const word = now ? game.puzzle.words[now.word] : s.reveal || s.phase !== 'playing' ? null : activeWord(s);
+      const word = litWord(s, game);
       const solved = new Set(game.puzzle.words.filter((w) => w.answer).map((w) => w.id));
       const mended = new Set(game.puzzle.words.filter((w) => w.opened).flatMap(cellsOf));
       const highlight = {
@@ -219,10 +318,18 @@ export function Boards() {
     };
     paint();
     const offStore = useStore.subscribe((s, o) => {
-      if (s.game !== o.game || s.sel !== o.sel || s.phase !== o.phase || s.players !== o.players || s.reveal !== o.reveal) paint();
+      if (
+        s.game !== o.game ||
+        s.sel !== o.sel ||
+        s.phase !== o.phase ||
+        s.players !== o.players ||
+        s.reveal !== o.reveal
+      )
+        paint();
     });
     const offFx = onFx((fx) => {
-      if (fx.t === 'wake') return table.current?.key === 'home' && table.current.boards[0].model.wave(touched);
+      if (fx.t === 'wake')
+        return table.current?.key === 'home' && table.current.boards[0].model.wave(touched);
       table.current?.boards.forEach(({ model }) => model.play(fx));
     });
     return () => (offStore(), offFx());
@@ -239,7 +346,8 @@ export function Boards() {
         const cells = now ? cellsOf(s.game.puzzle.words[now.word]) : [];
         const cell = now ? cells[Math.floor(cells.length / 2)] : s.sel?.cell;
         const word = now ? null : activeWord(s);
-        if (cell !== undefined) focus(gridOf(cell, s.game.puzzle.grids), cell, word ? cellsOf(word) : cells);
+        if (cell !== undefined)
+          focus(gridOf(cell, s.game.puzzle.grids), cell, word ? cellsOf(word) : cells);
       }),
     [],
   );
@@ -249,37 +357,17 @@ export function Boards() {
     const dt = Math.min(raw, 0.05);
     clock.current += dt;
     let moving = false;
-    let dead = false;
-    for (const { table: t, born, gone } of slots) {
-      const inn = born < 0 ? 1 : Math.min(1, (clock.current - born) / 0.95);
-      const out = gone ? Math.min(1, (clock.current - gone) / 0.7) : 0;
-      if (calm.matches) t.group.visible = !gone;
-      else t.group.position.x = 30 * (1 - inn) ** 3 - 60 * out * out * out;
-      if (inn < 1 || out > 0) moving = true;
-      if (out >= 1) dead = true;
-      for (const { model, x, born: came } of t.boards) {
-        if (came >= 0 && !calm.matches) {
-          const u = Math.min(1, (clock.current - came) / 0.95);
-          model.group.position.x = x + 30 * (1 - u) ** 3;
-          if (u < 1) moving = true;
-        }
-        model.update(dt);
-        moving ||= model.moving;
-      }
+    for (const slot of slots) {
+      if (travel(slot, clock.current)) moving = true;
+      if (animate(slot.table, clock.current, dt)) moving = true;
     }
     if (moving) gl.shadowMap.needsUpdate = true;
-    if (dead) {
-      slots.filter((x) => x.gone && clock.current - x.gone >= 0.7).forEach((x) => x.table.boards.forEach((b) => b.model.dispose()));
-      setSlots((s) => s.filter((x) => !(x.gone && clock.current - x.gone >= 0.7)));
+    const dead = slots.filter((x) => left(x, clock.current));
+    if (dead.length) {
+      for (const { table: t } of dead) t.boards.forEach((b) => b.model.dispose());
+      setSlots((s) => s.filter((x) => !left(x, clock.current)));
     }
-    if (gameId && !view.manual) {
-      const z = comfortZoom();
-      // Uma dica mais comprida muda um pouco o espaço livre; isso não é motivo para mexer no zoom.
-      if (Math.abs(z / view.zoom - 1) > 0.12) {
-        view.zoom = z;
-        focus(activeGrid(get()), get().sel?.cell);
-      }
-    }
+    if (gameId && !view.manual) fitZoom();
   });
 
   return (
@@ -287,7 +375,18 @@ export function Boards() {
       {slots.map(({ table: t }) => (
         <primitive key={t.key} object={t.group}>
           {/* A tela inicial fica limpa: os objetos são da mesa de quem joga. */}
-          {t.key !== 'home' && <Decor boards={t.boards.map(({ model, x, z }) => ({ x, z, w: model.spec.w, h: model.spec.h, group: model.group }))} playing={t.key.startsWith('game')} />}
+          {t.key !== 'home' && (
+            <Decor
+              boards={t.boards.map(({ model, x, z }) => ({
+                x,
+                z,
+                w: model.spec.w,
+                h: model.spec.h,
+                group: model.group,
+              }))}
+              playing={t.key.startsWith('game')}
+            />
+          )}
         </primitive>
       ))}
       <Rings />
@@ -317,7 +416,10 @@ export function tap(x: number, z: number) {
   const hit = pick(x, z);
   if (!game || phase !== 'playing') return;
   // Tocar na mesa, fora da grade, guarda o teclado da tela.
-  if (!hit) return void (keys && set({ keys: false }));
+  if (!hit) {
+    if (keys) set({ keys: false });
+    return;
+  }
   if (hit.clue !== null) return openWord(game.puzzle.words[hit.clue]);
   if (keys === false && !reveal) {
     set({ keys: true });
@@ -344,7 +446,8 @@ export function strum(x: number, z: number, color: number) {
   if (secrets?.of !== model) secrets = { of: model, count: new Secrets() };
   const found = secrets.count.tap(cell);
   // Quem clica na ordem de leitura passa pelo nome no meio do caminho: a contagem não para por isso.
-  if (!found || (found === 'name' && model.busy)) return secrets.count.last.forEach((i) => model.play({ t: 'nudge', cell: i }));
+  if (!found || (found === 'name' && model.busy))
+    return secrets.count.last.forEach((i) => model.play({ t: 'nudge', cell: i }));
   if (found === 'all') {
     model.party(cell);
     secrets = null;
@@ -354,8 +457,25 @@ export function strum(x: number, z: number, color: number) {
 
 /** Aros dos jogadores, com o nome de quem está ali. */
 function Rings() {
-  const ids = useStore((s) => (s.phase === 'playing' && s.game && !s.reveal ? s.players.filter((p) => p.online).map((p) => p.id).join() : ''));
+  const ids = useStore((s) =>
+    s.phase === 'playing' && s.game && !s.reveal
+      ? s.players
+          .filter((p) => p.online)
+          .map((p) => p.id)
+          .join()
+      : '',
+  );
   return ids ? ids.split(',').map((id) => <Ring key={id} id={id} />) : null;
+}
+
+/** Leva o aro até a casa. Perto, desliza; de uma grade para outra, reaparece lá. */
+function glide(mesh: THREE.Mesh, spot: { x: number; z: number }, y: number, dt: number) {
+  const { position: at } = mesh;
+  if (!mesh.visible || Math.hypot(spot.x - at.x, spot.z - at.z) > 9) at.set(spot.x, y, spot.z);
+  const k = calm.matches ? 1 : 1 - Math.exp(-dt * 22);
+  at.x += (spot.x - at.x) * k;
+  at.z += (spot.z - at.z) * k;
+  at.y = y;
 }
 
 function Ring({ id }: { id: string }) {
@@ -368,7 +488,12 @@ function Ring({ id }: { id: string }) {
   ];
   const mat = useMemo(() => {
     const c = glaze(color);
-    return new THREE.MeshStandardMaterial({ color: c, roughness: 0.25, emissive: c, emissiveIntensity: 0.35 });
+    return new THREE.MeshStandardMaterial({
+      color: c,
+      roughness: 0.25,
+      emissive: c,
+      emissiveIntensity: 0.35,
+    });
   }, [color]);
   useEffect(() => () => mat.dispose(), [mat]);
   useEffect(() => {
@@ -391,13 +516,7 @@ function Ring({ id }: { id: string }) {
     if (!mesh) return;
     const show = !!spot && Math.abs(table.current!.group.position.x) < 0.5;
     if (show) {
-      const y = deck.h + (mine ? 0.012 : 0.004);
-      // Perto, desliza; de uma grade para outra, reaparece lá.
-      if (!mesh.visible || Math.hypot(spot.x - mesh.position.x, spot.z - mesh.position.z) > 9) mesh.position.set(spot.x, y, spot.z);
-      const k = calm.matches ? 1 : 1 - Math.exp(-dt * 22);
-      mesh.position.x += (spot.x - mesh.position.x) * k;
-      mesh.position.z += (spot.z - mesh.position.z) * k;
-      mesh.position.y = y;
+      glide(mesh, spot, deck.h + (mine ? 0.012 : 0.004), dt);
       mesh.scale.setScalar(mine ? 1 + Math.sin(clock.elapsedTime * 3.2) * 0.008 : 0.97);
     }
     mesh.visible = show;

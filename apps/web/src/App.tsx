@@ -12,6 +12,19 @@ import { Stage } from './ui/Stage.tsx';
 const Scene = lazy(() => import('./scene/Scene.tsx'));
 const wideQuery = matchMedia('(min-width: 1080px) and (min-height: 560px)');
 
+interface SideProps {
+  seated: boolean;
+  finished: boolean;
+  look: Look;
+  setLook: (look: Look) => void;
+}
+
+/** Fora da partida, o painel ao lado do tabuleiro. */
+function Side({ seated, finished, look, setLook }: SideProps) {
+  if (!seated) return <Home look={look} setLook={setLook} />;
+  return finished ? <Finish /> : <Lobby />;
+}
+
 export function App() {
   const [look, setLook] = useState<Look>({ color: profile.color, avatar: profile.avatar });
   const [wide, setWide] = useState(wideQuery.matches);
@@ -30,12 +43,17 @@ export function App() {
       if (el?.tagName === 'BUTTON' && el.contains(e.target as Node)) setTimeout(() => el.blur());
     };
     window.addEventListener('click', release as EventListener);
-    return () => (wideQuery.removeEventListener('change', on), window.removeEventListener('click', release as EventListener));
+    return () => (
+      wideQuery.removeEventListener('change', on),
+      window.removeEventListener('click', release as EventListener)
+    );
   }, []);
 
   return (
     <>
-      <Suspense fallback={null}><Scene glaze={look.color} avatar={look.avatar} /></Suspense>
+      <Suspense fallback={null}>
+        <Scene glaze={look.color} avatar={look.avatar} />
+      </Suspense>
       <div id="labels" aria-hidden="true" />
       <div className="ui">
         {seated && phase === 'playing' && hasGame ? (
@@ -43,12 +61,21 @@ export function App() {
         ) : (
           <main className="split">
             <Stage />
-            {!seated ? <Home look={look} setLook={setLook} /> : phase === 'finished' && hasGame ? <Finish /> : <Lobby />}
+            <Side
+              seated={seated}
+              finished={phase === 'finished' && hasGame}
+              look={look}
+              setLook={setLook}
+            />
           </main>
         )}
         {seated && <LeaveDialog />}
         <div className="banners">
-          {lost && <div className="banner" role="alert">Conexão perdida. Voltando para a mesa…</div>}
+          {lost && (
+            <div className="banner" role="alert">
+              Conexão perdida. Voltando para a mesa…
+            </div>
+          )}
           <VoiceNotice />
         </div>
       </div>

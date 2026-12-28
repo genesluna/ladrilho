@@ -6,6 +6,12 @@ on:
     branches: [main, dev]
   workflow_dispatch:
 
+# Um commit novo no PR cancela a execução do anterior. Fora dos PRs cada execução é um grupo só dela: nada interrompe um
+# deploy, nem a conferência da dev e da main.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 permissions:
   contents: read
 
@@ -25,13 +31,10 @@ jobs:
           node-version: 26
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - run: pnpm format:check
+      - run: pnpm lint
       - run: pnpm check
       - run: pnpm test:qg
-      # Só as dicas que o PR acrescenta: as antigas parecidas entre si não reprovam ninguém.
-      - if: github.base_ref == 'dev'
-        env:
-          ALVO: ${{ github.event.pull_request.base.sha }}
-        run: pnpm --filter @ladrilho/server words:new "$ALVO"
       - if: github.base_ref != 'dev'
         run: pnpm test
       # Num PR para a dev, as suítes rodam uma vez só, já medindo a cobertura para o quality gate.
@@ -55,9 +58,87 @@ jobs:
             echo '__QG__'
           } >> "$GITHUB_OUTPUT"
 
+  # Roda sempre, e não só quando o servidor muda: os testes dele leem o contrato e as palavras, que ficam fora da pasta.
+  # Em arm64, como a VPS: a imagem testada é a mesma do deploy.
+  rust:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    services:
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_PASSWORD: local
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -h 127.0.0.1 -U postgres"
+          --health-interval 2s
+          --health-timeout 3s
+          --health-retries 20
+    env:
+      TEST_DATABASE_URL: postgres://postgres:local@127.0.0.1:5432/postgres
+    defaults:
+      run:
+        working-directory: apps/server
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # Com o histórico, dá para saber o que o PR mudou na imagem e nas dicas.
+          fetch-depth: 0
+      # A versão e os componentes vêm do rust-toolchain.toml.
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: apps/server
+      - run: cargo fmt --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
+      # Só as dicas que o PR acrescenta: as antigas parecidas entre si não reprovam ninguém.
+      - if: github.base_ref == 'dev'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: node ../../scripts/words-base.mjs && cargo run -q --locked --profile test --example words new
+      # Num PR para a dev, a imagem só é montada quando muda algo que entra nela: o que o Dockerfile copia, e como ela sobe.
+      # Se a lista ficar para trás, o PR da dev para a main ainda a monta sempre. Na dúvida, o git falha e ela é montada.
+      - id: imagem
+        name: A imagem mudou?
+        if: github.base_ref == 'dev'
+        working-directory: .
+        run: |
+          if git diff --quiet HEAD^1 HEAD -- \
+            Dockerfile .dockerignore compose.yaml .github/workflows/ci.yml \
+            package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.base.json \
+            apps/server/Cargo.toml apps/server/Cargo.lock apps/server/src \
+            words apps/web packages e2e/package.json \
+            ':(exclude)*.md'
+          then
+            echo 'igual=sim' >> "$GITHUB_OUTPUT"
+          fi
+      # As camadas ficam no cache do GitHub: sem mudança no Rust, nada dele é recompilado.
+      - if: steps.imagem.outputs.igual != 'sim'
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - if: steps.imagem.outputs.igual != 'sim'
+        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+        with:
+          context: .
+          load: true
+          tags: ladrilho:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - name: A imagem de produção sobe e entrega o jogo
+        if: steps.imagem.outputs.igual != 'sim'
+        working-directory: .
+        env:
+          POSTGRES_PASSWORD: local
+        run: |
+          docker compose up --detach --no-build --wait || { docker compose logs; exit 1; }
+          curl --fail --silent --show-error http://127.0.0.1:3001/ | grep '<div id="root">'
+          curl --fail --silent --show-error http://127.0.0.1:3001/api/ranking
+
   # Só nos PRs para a dev: o que chega à main já passou por aqui.
   gate:
-    needs: testes
+    needs: [testes, rust]
     if: ${{ !cancelled() && github.base_ref == 'dev' }}
     permissions:
       contents: read
@@ -66,11 +147,12 @@ jobs:
     with:
       cobertura: ${{ needs.testes.outputs.cobertura || 'failure' }}
       relatorio: ${{ needs.testes.outputs.relatorio }}
+      rust: ${{ needs.rust.result }}
 
   # Só a pedido, na main: do release.yml, quando sai uma versão, ou de alguém, em Actions.
   # A troca de versão encerra as partidas em andamento, que ficam só na memória.
   deploy:
-    needs: testes
+    needs: [testes, rust]
     if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04-arm
     concurrency:

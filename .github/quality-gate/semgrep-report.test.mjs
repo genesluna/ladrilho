@@ -78,13 +78,19 @@ describe('parseArgs', () => {
 
 describe('normalizeUri', () => {
   it('strips the /src container prefix', () => {
-    assert.equal(normalizeUri('/src/apps/server/src/a.ts', REPO_ROOT, '/src'), 'apps/server/src/a.ts');
+    assert.equal(
+      normalizeUri('/src/apps/server/src/a.ts', REPO_ROOT, '/src'),
+      'apps/server/src/a.ts',
+    );
   });
   it('leaves an already-relative path', () => {
     assert.equal(normalizeUri('apps/server/src/a.ts', REPO_ROOT, '/src'), 'apps/server/src/a.ts');
   });
   it('relativizes an absolute path outside the prefix', () => {
-    assert.equal(normalizeUri('/repo/apps/server/src/a.ts', REPO_ROOT, '/nope'), 'apps/server/src/a.ts');
+    assert.equal(
+      normalizeUri('/repo/apps/server/src/a.ts', REPO_ROOT, '/nope'),
+      'apps/server/src/a.ts',
+    );
   });
   it('strips a file:// scheme', () => {
     assert.equal(normalizeUri('file:///src/x.ts', REPO_ROOT, '/src'), 'x.ts');
@@ -118,10 +124,13 @@ describe('renderMarkdown', () => {
     assert.match(md, /a \\\| b/);
   });
   it('renders clickable permalinks with repo + sha', () => {
-    const md = renderMarkdown([{ file: 'apps/server/src/a.ts', line: 42, rule: 'r', message: 'm' }], {
-      repo: 'genesluna/ladrilho',
-      sha: 'cafe',
-    });
+    const md = renderMarkdown(
+      [{ file: 'apps/server/src/a.ts', line: 42, rule: 'r', message: 'm' }],
+      {
+        repo: 'genesluna/ladrilho',
+        sha: 'cafe',
+      },
+    );
     assert.match(
       md,
       /\[`apps\/server\/src\/a\.ts`:42\]\(https:\/\/github\.com\/genesluna\/ladrilho\/blob\/cafe\/apps\/server\/src\/a\.ts#L42\)/,

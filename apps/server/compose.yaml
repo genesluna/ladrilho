@@ -1,0 +1,72 @@
+# O desenvolvimento do servidor, sem instalar Rust na máquina. Os atalhos estão no package.json da raiz:
+#   pnpm dev                 o jogo, com um banco só dele
+#   pnpm cargo test          os testes; vale para qualquer comando do cargo
+name: ladrilho-rust
+
+services:
+  app:
+    build:
+      context: ../..
+      target: api
+      args:
+        LTO: 'off'
+    # Salvou um arquivo? O servidor é refeito e reiniciado, e as mesas abertas se perdem.
+    develop:
+      watch:
+        - action: rebuild
+          path: src
+        - action: rebuild
+          path: Cargo.toml
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://ladrilho:local@db:5432/ladrilho
+    ports:
+      - '127.0.0.1:${PORT:-3001}:3001'
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ladrilho
+      POSTGRES_DB: ladrilho
+      # Só é alcançável de dentro desta rede.
+      POSTGRES_PASSWORD: local
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'ladrilho', '-d', 'ladrilho']
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+  # Qualquer comando do cargo, com o código da máquina e um banco para os testes.
+  cargo:
+    build:
+      context: ../..
+      target: tools
+    profiles: [tools]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TEST_DATABASE_URL: postgres://ladrilho:local@db:5432/ladrilho
+    # Uma pasta para cada worktree: o volume é um só, todas aparecem em /repo, e o cargo só olha a data dos arquivos. Numa
+    # pasta comum, ele rodaria os testes compilados de outra. Na worktree, `.git` é um arquivo com o nome dela no fim.
+    entrypoint:
+      - sh
+      - -c
+      - |
+        [ -f /repo/.git ] && tree=$$(basename "$$(cat /repo/.git)")
+        CARGO_TARGET_DIR=/target/$${tree:-principal} exec cargo "$$@"
+      - cargo
+    working_dir: /repo/apps/server
+    volumes:
+      - ../..:/repo
+      - crates:/usr/local/cargo/registry
+      - target:/target
+
+volumes:
+  db:
+  crates:
+  target:
