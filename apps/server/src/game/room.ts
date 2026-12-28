@@ -194,7 +194,8 @@ export class Room {
       cursor: null,
     };
     this.players.set(id, player);
-    if (!this.host) this.host = id;
+    // A primeira pessoa, ou a primeira a chegar depois que não sobrou ninguém conectado.
+    if (!this.players.get(this.host)?.online) this.host = id;
     this.others(id, { t: 'player', player });
     this.event(player, 'sentou à mesa');
     return player;
