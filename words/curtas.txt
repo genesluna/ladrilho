@@ -73,7 +73,7 @@ Fio|Ariadne deu um a Teseu|1
 Git|Lembra quem quebrou o código|3
 GPS|Recalcula a rota sem reclamar|1
 Giz|Pó que sobra da aula|1
-GNU|Crocodilo espera por ele no rio Mara|3
+Gnu|Crocodilo espera por ele no rio Mara|3
 IDE|Editor com superpoderes (sigla)|3
 Ira|Sobe à cabeça e fecha o punho|1
 Íon|Átomo com carga|1
