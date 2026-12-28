@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.5.1](https://github.com/genesluna/ladrilho/compare/v0.5.0...v0.5.1) (2026-12-28)
+
+
+### Correções
+
+* avisa para recarregar a página quando o jogo é atualizado ([#134](https://github.com/genesluna/ladrilho/issues/134)) ([e311a3c](https://github.com/genesluna/ladrilho/commit/e311a3c24a15ac6b94d80440b40b0917f0f3f259))
+* baixa a nitidez da mesa também em aparelho muito lento ([#132](https://github.com/genesluna/ladrilho/issues/132)) ([776493b](https://github.com/genesluna/ladrilho/commit/776493b91b6d8ea0404294983caf6d806eb72990))
+* escreve Gnu, o animal, sem confundir com a sigla GNU ([#136](https://github.com/genesluna/ladrilho/issues/136)) ([9ea19fa](https://github.com/genesluna/ladrilho/commit/9ea19fa10e74eff0f4fb182b8de17d2689d1b4ed))
+* guarda o motivo do voto quando alguém toca de novo em dica ruim ([#126](https://github.com/genesluna/ladrilho/issues/126)) ([010f5e3](https://github.com/genesluna/ladrilho/commit/010f5e3733490ca56574c44ee8904eaad362dd74))
+* guarda o voto na dica mesmo quando a conexão cai ([#133](https://github.com/genesluna/ladrilho/issues/133)) ([e600ca0](https://github.com/genesluna/ladrilho/commit/e600ca0c730ad24201c7c33a5ab02cd4bf369a4c))
+* tira a etiqueta com o nome que piscava no canto quando alguém voltava à partida ([#124](https://github.com/genesluna/ladrilho/issues/124)) ([ae9cc17](https://github.com/genesluna/ladrilho/commit/ae9cc171cafafb5f7afd01994ee6d1d72afb2b60))
+* troca duas dicas que confundiam a mesa ([#129](https://github.com/genesluna/ladrilho/issues/129)) ([b9e8fa7](https://github.com/genesluna/ladrilho/commit/b9e8fa7ce8d96ff7461ed973798bd2c074cf179d))
+* varia o começo das grades, que era sempre igual ([#125](https://github.com/genesluna/ladrilho/issues/125)) ([c7514e0](https://github.com/genesluna/ladrilho/commit/c7514e0c875a19c2a7a4d48bb70fbe7b5a2d2c7f))
+
+
+### Desempenho
+
+* mostra a tela inicial sem esperar a mesa ([#131](https://github.com/genesluna/ladrilho/issues/131)) ([553ac30](https://github.com/genesluna/ladrilho/commit/553ac30b2cac0ba90e2df09e3903339f7a5c2248))
+
 ## [0.5.0](https://github.com/genesluna/ladrilho/compare/v0.4.0...v0.5.0) (2026-12-28)
 
 
