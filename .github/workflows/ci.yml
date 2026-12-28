@@ -57,9 +57,43 @@ jobs:
             echo '__QG__'
           } >> "$GITHUB_OUTPUT"
 
+  # Roda sempre, e não só quando o Rust muda: os testes dele leem o contrato, as migrações e as palavras do outro servidor.
+  rust:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    services:
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_PASSWORD: local
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -h 127.0.0.1 -U postgres"
+          --health-interval 2s
+          --health-timeout 3s
+          --health-retries 20
+    env:
+      TEST_DATABASE_URL: postgres://postgres:local@127.0.0.1:5432/postgres
+    defaults:
+      run:
+        working-directory: apps/server-rust
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # A versão e os componentes vêm do rust-toolchain.toml.
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: apps/server-rust
+      - run: cargo fmt --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
+
   # Só nos PRs para a dev: o que chega à main já passou por aqui.
   gate:
-    needs: testes
+    needs: [testes, rust]
     if: ${{ !cancelled() && github.base_ref == 'dev' }}
     permissions:
       contents: read
@@ -68,6 +102,7 @@ jobs:
     with:
       cobertura: ${{ needs.testes.outputs.cobertura || 'failure' }}
       relatorio: ${{ needs.testes.outputs.relatorio }}
+      rust: ${{ needs.rust.result }}
 
   # Só a pedido, na main: do release.yml, quando sai uma versão, ou de alguém, em Actions.
   # A troca de versão encerra as partidas em andamento, que ficam só na memória.

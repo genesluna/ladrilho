@@ -100,7 +100,7 @@ Para entrar, ele precisa de uma aprovação e destas verificações:
 | --- | --- |
 | `testes` | formatação, linter, tipos, testes e se as dicas novas repetem a ideia de outra |
 | `titulo` | se o título segue o formato |
-| `gate / quality-gate` | code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
+| `gate / quality-gate` | o servidor em Rust, code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
 
 No seu primeiro PR vindo de um fork, elas só rodam depois que alguém do projeto autoriza. Os detalhes do gate estão no
 [README dele](../.github/quality-gate/README.md).

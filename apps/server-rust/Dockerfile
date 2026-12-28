@@ -1,6 +1,7 @@
 # syntax=docker/dockerfile:1
 # Só o servidor em Rust, para rodar ao lado do atual: docker compose -f apps/server-rust/compose.yaml up --build
-FROM rust:1-alpine AS tools
+# A versão é a do rust-toolchain.toml.
+FROM rust:1.100.1-alpine AS tools
 RUN apk add --no-cache musl-dev && rustup component add clippy rustfmt
 
 FROM tools AS build

@@ -5,5 +5,5 @@
     "types": ["node"],
     "experimentalDecorators": true
   },
-  "include": ["src", "test"]
+  "include": ["src", "test", "../server-rust/parity"]
 }
