@@ -500,6 +500,8 @@ function Ring({ id }: { id: string }) {
     if (mine) return;
     const el = document.createElement('div');
     el.className = 'nametag';
+    // Sem lugar na grade ainda: visível, ela piscaria no canto da tela.
+    el.style.opacity = '0';
     el.style.setProperty('--glaze', `var(--glaze-${color})`);
     el.textContent = name;
     document.getElementById('labels')?.append(el);
