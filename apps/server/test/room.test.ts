@@ -454,6 +454,20 @@ describe('sala', () => {
     expect(room.host).toBe('bia');
   });
 
+  it('quem chega a uma mesa sem ninguém conectado vira anfitrião', () => {
+    room.remove('ana');
+    room.remove('bia');
+    room.add('caio', 'Caio');
+    expect(room.host).toBe('caio');
+
+    room.setOnline('caio', false);
+    room.add('duda', 'Duda');
+    expect(room.host).toBe('duda');
+    // Quem volta depois não toma a vez de quem chegou.
+    room.setOnline('caio', true);
+    expect(room.host).toBe('duda');
+  });
+
   it('resiste a mensagens malformadas', async () => {
     await room.start();
     for (const bad of [

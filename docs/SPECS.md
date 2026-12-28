@@ -12,7 +12,7 @@ Mudou uma regra ou um número? Atualize este arquivo no mesmo PR.
 - Cabem 12 pessoas (`MAX_PLAYERS`). Dá para entrar com a partida em andamento: a pessoa recebe a grade como está.
 - Cada pessoa tem nome (até 16 caracteres), cor e bicho. Cor e bicho são únicos na mesa e só mudam fora da partida.
 - A primeira pessoa é a anfitriã. Se ela cai ou sai, o papel passa para a próxima que estiver conectada, e não
-  volta quando ela reconecta.
+  volta quando ela reconecta. Se não sobrou ninguém conectado, fica com quem chegar primeiro.
 - Só quem é anfitrião muda as opções, começa a partida e leva a mesa de volta à sala de espera.
 
 | Opção | Valores | Padrão |
