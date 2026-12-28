@@ -120,8 +120,9 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
   voto sem motivo não apaga um motivo já dado, nem numa partida seguinte.
 - Quem vota sem conexão não perde o voto: ele vai quando ela volta, se a rodada ainda for a mesma.
 - Só as primeiras 48 pessoas diferentes de cada mesa têm o voto gravado (`LATE`), pelo mesmo motivo do rodízio.
-- `pnpm votes`, com o `pnpm dev` rodando, lista as dicas a rever e quantas pessoas viram cada uma. A que foi reescrita ou saiu do
-  arquivo some da lista. Cada navegador conta como uma pessoa, como no rodízio.
+- `pnpm votes`, com o `pnpm dev` rodando, lista as dicas a rever: em quantos navegadores cada uma apareceu e, em cada opinião, os
+  temas que as mesas pediram. A resposta pedida pela mesa só é contada, sem o tema. A dica que foi reescrita ou saiu do arquivo some
+  da lista.
 
 ## Ranking
 
