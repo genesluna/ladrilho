@@ -1,9 +1,11 @@
 //! Motor de cruzadas diretas no padrão brasileiro: um retângulo inteiro, em que toda casa é letra ou dica.
 //! Não conhece servidor, tela nem banco de dados.
-mod heap;
 mod lexicon;
 mod search;
+mod seen;
+mod top;
 
+use lexicon::lexicon;
 use search::Search;
 
 /// Uma palavra que pode entrar na grade. Só empresta as letras: o banco continua dono delas.
@@ -33,13 +35,15 @@ const TRIES: i32 = 14;
 
 /// Monta uma grade, ou nada se nenhuma tentativa fechou.
 pub fn generate(words: &[Candidate], w: usize, h: usize, rng: &mut Rng) -> Option<Vec<Placement>> {
+    let mut lex = lexicon(words, w.max(h));
     (0..TRIES).find_map(|k| {
+        lex.shuffle(rng);
         let size = (BEAM * 1.12_f64.powi(k)).round() as usize;
-        Search::new(words, w, h, size, rng).run()
+        Search::new(&lex, w, h, size, rng).run()
     })
 }
 
-/// Sorteio com semente (mulberry32), o mesmo dos testes do servidor em TypeScript: a mesma semente dá a mesma grade nos dois.
+/// Sorteio com semente (mulberry32): a mesma semente dá sempre a mesma grade.
 pub struct Rng(u32);
 
 impl Rng {

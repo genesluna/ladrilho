@@ -79,7 +79,7 @@ pnpm --filter @ladrilho/nest-server levels dev qa  # o que cada dificuldade põe
 pnpm --filter @ladrilho/nest-server repeat dev+qa+gestao 2 20 168  # quanto as palavras se repetem em 20 rodadas, uma por semana
 pnpm votes                                      # as dicas que travaram uma mesa ou receberam voto ruim, com o `pnpm dev` rodando
 pnpm --filter @ladrilho/engine demo 11 15 dev   # desenha uma grade no terminal
-pnpm --filter @ladrilho/engine bench dev 11 15  # taxa de sucesso e tempo do gerador
+pnpm cargo run --release --example bench        # tempo do gerador e o que ele põe na grade, em 60 rodadas
 pnpm build                                      # só o cliente; o servidor é compilado no Dockerfile
 pnpm qg                                         # quality gate do que está commitado, contra a origin/dev
 ```
@@ -95,8 +95,7 @@ Estas mudanças pedem a comparação de um comando antes e depois; o porquê est
 - níveis das palavras ou tabela `FIT`: `levels`;
 - rodízio (`TIRED`, `REST_DAYS`, `HALF`), `TINY_COST`, `SHORT_COST` ou muitas respostas curtas novas: `repeat`.
 
-Esses três medem a cópia do sorteio e do gerador em TypeScript. Mude os dois lados juntos: um teste do Rust confere os números,
-mas não a lógica.
+O gerador que vale é o do Rust, e o `bench` mede ele. O `levels` e o `repeat` ainda medem a cópia antiga, em TypeScript.
 
 ## Convenções
 

@@ -1,14 +1,15 @@
-use std::collections::{HashMap, HashSet};
-
-use super::heap::{Rank, ranked};
-use super::lexicon::{Lexicon, ROOT, lexicon};
-use super::{Candidate, Placement, Rng};
+use super::lexicon::{Lexicon, ROOT};
+use super::seen::Seen;
+use super::top::{ranked, top};
+use super::{Placement, Rng};
 
 /// A sequência vertical desta coluna precisa passar de uma letra.
 const MUST: u8 = 1;
 /// A casa de dica logo acima ainda não serve a ninguém.
 const NEED: u8 = 2;
 const HASH: u8 = 26;
+/// Na assinatura, o lugar da sequência horizontal, depois do das colunas.
+const ACROSS: usize = 255;
 pub(super) const CLUE_COST: f64 = 2.4;
 /// Nenhuma palavra fecha aqui, e a sequência pode parar assim mesmo.
 const NONE: i32 = -1;
@@ -25,7 +26,7 @@ struct Beam {
     h: Vec<u32>,
     base: Vec<f64>,
     slack: Vec<f64>,
-    hash: Vec<u32>,
+    hash: Vec<u64>,
     last: Vec<u32>,
 }
 impl Beam {
@@ -43,11 +44,14 @@ impl Beam {
     }
 }
 
+/// Um pedaço da assinatura (splitmix64). São 64 bits porque, com 32, duas grades diferentes às vezes passavam por iguais.
 #[inline]
-fn mix(col: usize, v: u32, f: u8) -> u32 {
-    let mut x = (v * 8 + f as u32 + 1).wrapping_mul(0x9e3779b1) ^ (col as u32 + 11).wrapping_mul(0x85ebca6b);
-    x = (x ^ (x >> 15)).wrapping_mul(0xc2b2ae35);
-    x ^ (x >> 13)
+fn mix(col: usize, v: u32, f: u8) -> u64 {
+    let part = u64::from(v) << 16 | u64::from(f) << 8 | col as u64;
+    let mut x = part.wrapping_add(0x9e37_79b9_7f4a_7c15);
+    x = (x ^ (x >> 30)).wrapping_mul(0xbf58_476d_1ce4_e5b9);
+    x = (x ^ (x >> 27)).wrapping_mul(0x94d0_49bb_1331_11eb);
+    x ^ (x >> 31)
 }
 
 #[derive(Clone, Copy)]
@@ -57,7 +61,6 @@ struct Child {
     parent: u32,
     v: u32,
     h: u32,
-    hash: u32,
     across: i32,
     down: i32,
     ch: u8,
@@ -75,8 +78,7 @@ struct Child {
 /// Na borda não há casa antes da palavra, e a dica dobra a esquina. Por isso, como nas revistas, a primeira linha alterna
 /// dica e letra (cada letra desce) e a primeira coluna também (cada letra segue para a direita). O canto é sempre dica.
 pub struct Search<'a> {
-    lex: Lexicon,
-    list: &'a [Candidate<'a>],
+    lex: &'a Lexicon,
     w: usize,
     h: usize,
     size: usize,
@@ -84,7 +86,9 @@ pub struct Search<'a> {
     now: Beam,
     next: Beam,
     pool: Vec<Child>,
-    order: Vec<Rank>,
+    /// As mesmas de `pool`, com a nota.
+    order: Vec<u64>,
+    seen: Seen,
     parents: Vec<Vec<u32>>,
     letters: Vec<Vec<u8>>,
     // Palavras de cada grade, em lista encadeada partilhada entre irmãs.
@@ -110,14 +114,12 @@ pub struct Search<'a> {
 }
 
 impl<'a> Search<'a> {
-    pub fn new(list: &'a [Candidate<'a>], w: usize, h: usize, size: usize, rng: &'a mut Rng) -> Self {
-        let lex = lexicon(list, w.max(h), rng);
+    pub fn new(lex: &'a Lexicon, w: usize, h: usize, size: usize, rng: &'a mut Rng) -> Self {
         let mut now = Beam::new(size, w);
         now.n = 1;
         let next = Beam::new(size, w);
         Search {
             lex,
-            list,
             w,
             h,
             size,
@@ -126,6 +128,7 @@ impl<'a> Search<'a> {
             next,
             pool: vec![],
             order: vec![],
+            seen: Seen::new(size),
             parents: vec![],
             letters: vec![],
             chain: vec![NONE],
@@ -166,7 +169,7 @@ impl<'a> Search<'a> {
 
     /// Tudo o que cabe na casa da vez, para uma das grades do feixe.
     fn expand(&mut self, s: usize) {
-        let (c, now, lex) = (self.c, &self.now, &self.lex);
+        let (c, now, lex) = (self.c, &self.now, self.lex);
         let at = s * self.w;
         self.s = s;
         self.at = at;
@@ -176,13 +179,13 @@ impl<'a> Search<'a> {
         self.p1 = if c > 0 { now.f[at + c - 1] } else { 0 };
         self.p2 = if c > 1 { now.f[at + c - 2] } else { 0 };
         self.slack = now.slack[s]
-            - if self.v > 0 { lex.room[self.v * lex.cols + self.below + 1] as f64 } else { 0.0 }
-            - if self.hn > 0 { lex.room[self.hn * lex.cols + self.right + 1] as f64 } else { 0.0 };
+            - if self.v > 0 { lex.room(self.v, self.below + 1) } else { 0.0 }
+            - if self.hn > 0 { lex.room(self.hn, self.right + 1) } else { 0.0 };
         self.clue();
         if self.only_clue() {
             return;
         }
-        let mut options = self.lex.mask[self.v.max(ROOT)] & self.lex.mask[self.hn.max(ROOT)];
+        let mut options = self.lex.nodes[self.v.max(ROOT)].mask & self.lex.nodes[self.hn.max(ROOT)].mask;
         while options != 0 {
             let ch = options.trailing_zeros();
             options &= options - 1;
@@ -216,8 +219,8 @@ impl<'a> Search<'a> {
         }
         let owed = if self.right > 0 { 0 } else { NEED };
         let (p1, p2, hn) = (self.p1, self.p2, self.hn);
-        if self.lex.depth[hn] >= 2 {
-            let across = self.lex.end[hn];
+        if self.lex.nodes[hn].depth >= 2 {
+            let across = self.lex.nodes[hn].end;
             if across >= 0 {
                 self.push(HASH, 0, 0, owed, p1, p2, across, down, CLUE_COST);
             }
@@ -231,9 +234,9 @@ impl<'a> Search<'a> {
     /// A palavra vertical que uma dica fecharia sobre o nó `v`, com as marcas `f`; ou NONE, ou STUCK.
     #[inline]
     fn closing(&self, v: usize, f: u8) -> i32 {
-        let d = self.lex.depth[v];
+        let d = self.lex.nodes[v].depth;
         if d >= 2 {
-            return if self.lex.end[v] < 0 { STUCK } else { self.lex.end[v] };
+            return if self.lex.nodes[v].end < 0 { STUCK } else { self.lex.nodes[v].end };
         }
         if f & (if d == 1 { MUST } else { NEED }) != 0 { STUCK } else { NONE }
     }
@@ -260,8 +263,8 @@ impl<'a> Search<'a> {
         if e == 0 {
             return None;
         }
-        if self.lex.depth[v] < 2 {
-            if self.below == 0 || self.lex.least[v] as usize > self.below {
+        if self.lex.nodes[v].depth < 2 {
+            if self.below == 0 || self.lex.nodes[v].least as usize > self.below {
                 return None;
             }
             fe |= MUST;
@@ -276,23 +279,23 @@ impl<'a> Search<'a> {
     }
 
     fn letter(&mut self, ch: usize) {
-        let lex = &self.lex;
-        let nv = lex.child[self.v.max(ROOT) * 26 + ch] as usize;
-        let nh = lex.child[self.hn.max(ROOT) * 26 + ch] as usize;
-        let long = lex.depth[nv] >= 2;
+        let lex = self.lex;
+        let nv = lex.child(self.v.max(ROOT), ch);
+        let nh = lex.child(self.hn.max(ROOT), ch);
+        let long = lex.nodes[nv].depth >= 2;
         let f0 = if !long && self.f & NEED != 0 && self.c > 0 { MUST } else { 0 };
-        if (long || f0 != 0) && lex.least[nv] as usize > self.below {
+        if (long || f0 != 0) && lex.nodes[nv].least as usize > self.below {
             return;
         }
-        if (lex.depth[nh] >= 2 || self.c == 0) && lex.least[nh] as usize > self.right {
+        if (lex.nodes[nh].depth >= 2 || self.c == 0) && lex.nodes[nh].least as usize > self.right {
             return;
         }
-        let down = if self.below == 0 && long { lex.end[nv] } else { NONE };
+        let down = if self.below == 0 && long { lex.nodes[nv].end } else { NONE };
         let (p1, p2, ch) = (self.p1, self.p2, ch as u8);
         if self.right > 0 {
             self.push(ch, nv, nh, f0, p1, p2, NONE, down, 0.0);
-        } else if lex.depth[nh] >= 2 {
-            let across = lex.end[nh];
+        } else if lex.nodes[nh].depth >= 2 {
+            let across = lex.nodes[nh].end;
             self.push(ch, nv, 0, f0, p1, p2, across, down, 0.0);
         } else if let Some((f0, f1)) = self.single(self.c, f0, p1, nv) {
             self.push(ch, nv, 0, f0, f1, p2, NONE, down, 0.0);
@@ -312,22 +315,20 @@ impl<'a> Search<'a> {
         if self.right > 0 && !self.goes_on(nv, nh) {
             return;
         }
-        let lex = &self.lex;
+        let lex = self.lex;
         let value = |w: i32| if w >= 0 { lex.words[w as usize].value } else { 0.0 };
         let base = self.now.base[self.s] + value(across) + value(down) - cost;
         let slack = self.slack
-            + if nv > 0 && self.below > 0 { lex.room[nv * lex.cols + self.below] as f64 } else { 0.0 }
-            + if nh > 0 && self.right > 0 { lex.room[nh * lex.cols + self.right] as f64 } else { 0.0 };
-        let hash = self.rehash(nv as u32, nh as u32, f0, f1, f2);
+            + if nv > 0 && self.below > 0 { lex.room(nv, self.below) } else { 0.0 }
+            + if nh > 0 && self.right > 0 { lex.room(nh, self.right) } else { 0.0 };
         let rank = base + slack * 0.75 + self.rng.float() * 0.6;
-        self.order.push(Rank { rank, id: self.pool.len() as u32 });
+        self.order.push(ranked(rank, self.pool.len()));
         self.pool.push(Child {
             base,
             slack,
             parent: self.s as u32,
             v: nv as u32,
             h: nh as u32,
-            hash,
             across,
             down,
             ch,
@@ -353,7 +354,7 @@ impl<'a> Search<'a> {
     fn goes_on(&self, nv: usize, nh: usize) -> bool {
         let next = self.at + self.c + 1;
         let v = self.now.v[next] as usize;
-        if (self.r > 0 || nh == 0) && self.lex.mask[v.max(ROOT)] & self.lex.mask[nh.max(ROOT)] != 0 {
+        if (self.r > 0 || nh == 0) && self.lex.nodes[v.max(ROOT)].mask & self.lex.nodes[nh.max(ROOT)].mask != 0 {
             return true;
         }
         self.closing(v, self.now.f[next]) != STUCK && self.can_end(nv, nh)
@@ -361,50 +362,54 @@ impl<'a> Search<'a> {
 
     /// A horizontal pode parar nesta casa? Letra sozinha só se tiver, ou ainda puder ter, a sua palavra na vertical.
     fn can_end(&self, nv: usize, nh: usize) -> bool {
-        if self.lex.depth[nh] >= 2 {
-            return self.lex.end[nh] >= 0;
+        if self.lex.nodes[nh].depth >= 2 {
+            return self.lex.nodes[nh].end >= 0;
         }
-        nh == 0 || (self.c > 0 && (self.lex.depth[nv] >= 2 || self.below > 0))
+        nh == 0 || (self.c > 0 && (self.lex.nodes[nv].depth >= 2 || self.below > 0))
     }
 
-    /// A assinatura da fronteira, refeita só no que esta casa mudou.
-    #[inline]
-    fn rehash(&self, nv: u32, nh: u32, f0: u8, f1: u8, f2: u8) -> u32 {
-        let (now, c, at) = (&self.now, self.c, self.at);
-        let mut hash = now.hash[self.s] ^ mix(c, self.v as u32, self.f) ^ mix(c, nv, f0);
-        hash ^= mix(97, now.h[self.s], 0) ^ mix(97, nh, 0);
+    /// A assinatura da fronteira de uma candidata, refeita só no que esta casa mudou.
+    fn sign(&self, x: &Child) -> u64 {
+        let (now, c, s) = (&self.now, self.c, x.parent as usize);
+        let at = s * self.w;
+        let moved = |col: usize, v: u32, f: u8| mix(col, now.v[at + col], now.f[at + col]) ^ mix(col, v, f);
+        let mut hash = now.hash[s] ^ mix(ACROSS, now.h[s], 0) ^ mix(ACROSS, x.h, 0) ^ moved(c, x.v, x.f0);
         if c > 0 {
-            let v = now.v[at + c - 1];
-            hash ^= mix(c - 1, v, self.p1) ^ mix(c - 1, v, f1);
+            hash ^= moved(c - 1, now.v[at + c - 1], x.f1);
         }
         if c > 1 {
-            let v = now.v[at + c - 2];
-            hash ^= mix(c - 2, v, self.p2) ^ mix(c - 2, v, f2);
+            hash ^= moved(c - 2, now.v[at + c - 2], x.f2);
         }
         hash
     }
 
     /// As melhores seguem, sem fronteiras repetidas e sem uma só família tomar o feixe.
     fn keep(&mut self) {
-        let mut seen: HashSet<u32> = HashSet::with_capacity(self.size);
+        self.seen.clear();
         let mut kids = vec![0u8; self.now.n];
         let (mut from, mut put) = (vec![0u32; self.size], vec![0u8; self.size]);
         let mut n = 0;
         // A lista sai de `self` enquanto é consumida, para `copy` poder mexer no resto.
         let mut order = std::mem::take(&mut self.order);
-        for id in ranked(&mut order) {
-            if n == self.size {
-                break;
-            }
-            let x = self.pool[id as usize];
-            if kids[x.parent as usize] >= KIDS || !seen.insert(x.hash) {
+        for id in top(&mut order, self.size * 2) {
+            let x = self.pool[id];
+            if kids[x.parent as usize] >= KIDS {
                 continue;
             }
+            // A assinatura custa caro, e a maioria das candidatas nem chega até aqui.
+            let hash = self.sign(&x);
+            if !self.seen.insert(hash) {
+                continue;
+            }
+            self.next.hash[n] = hash;
             kids[x.parent as usize] += 1;
             self.copy(&x, n);
             from[n] = x.parent;
             put[n] = x.ch;
             n += 1;
+            if n == self.size {
+                break;
+            }
         }
         self.order = order;
         self.next.n = n;
@@ -433,7 +438,6 @@ impl<'a> Search<'a> {
         next.h[n] = x.h;
         next.base[n] = x.base;
         next.slack[n] = x.slack;
-        next.hash[n] = x.hash;
         next.last[n] = last;
     }
 
@@ -463,8 +467,11 @@ impl<'a> Search<'a> {
 
     /// Lê as palavras de uma grade pronta, na ordem da leitura.
     fn read(&self, text: &[u8]) -> Vec<Placement> {
-        let by: HashMap<&[u8], usize> =
-            self.lex.words.iter().map(|x| (self.list[x.id as usize].grid, x.id as usize)).collect();
+        let lex = self.lex;
+        let word = |part: &[u8]| {
+            let node = part.iter().fold(ROOT, |n, ch| lex.child(n, usize::from(ch - b'A')));
+            lex.words[lex.nodes[node].end as usize].id as usize
+        };
         let mut out = Vec::new();
         for down in [false, true] {
             let (lines, len) = if down { (self.w, self.h) } else { (self.h, self.w) };
@@ -475,7 +482,7 @@ impl<'a> Search<'a> {
                 for part in line.split(|&ch| ch == b'#') {
                     if part.len() >= 2 {
                         let (row, col) = if down { (b, a) } else { (a, b) };
-                        out.push(Placement { word: by[part], down, row, col, len: part.len() });
+                        out.push(Placement { word: word(part), down, row, col, len: part.len() });
                     }
                     b += part.len() + 1;
                 }

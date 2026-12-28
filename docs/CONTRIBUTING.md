@@ -72,9 +72,9 @@ mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/nes
 | Palavras e dicas | `pnpm --filter @ladrilho/nest-server words <tema>` não aponta problemas, nem `words:new` |
 | Níveis ou tabela `FIT` | `pnpm --filter @ladrilho/nest-server levels dev qa` |
 | Rodízio, custo das curtas ou muitas curtas novas | `pnpm --filter @ladrilho/nest-server repeat dev+qa+gestao 2 20 2` e `… 168` (horas entre rodadas) |
-| Gerador | `pnpm --filter @ladrilho/engine bench dev 11 15` |
+| Gerador | `pnpm cargo run --release --example bench` |
 
-As três últimas medem a cópia do sorteio e do gerador em TypeScript: mude os dois lados juntos.
+O `bench` mede o gerador do jogo. O `levels` e o `repeat` ainda medem a cópia antiga dele, em TypeScript.
 
 ## Commits
 

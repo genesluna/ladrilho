@@ -215,23 +215,32 @@ fn avisa_quando_nao_ha_palavras_que_caibam() {
     assert!(generate(&[], 11, 7, &mut Rng::new(1)).is_none());
 }
 
-/// O `bench`, o `levels` e o `repeat` medem o gerador em TypeScript.
 #[test]
-fn os_custos_da_busca_sao_os_que_as_ferramentas_medem() {
-    let theirs = concat!(
-        include_str!("../../../../packages/engine/src/lexicon.ts"),
-        include_str!("../../../../packages/engine/src/search.ts")
-    );
-    for (name, ours) in [
-        ("THEME_BONUS", lexicon::THEME_BONUS),
-        ("THEME_WEIGHT", lexicon::THEME_WEIGHT),
-        ("TINY_COST", lexicon::TINY_COST),
-        ("SHORT_COST", lexicon::SHORT_COST),
-        ("FADE", lexicon::FADE),
-        ("CLUE_COST", search::CLUE_COST),
-    ] {
-        assert!(theirs.contains(&format!("\nconst {name} = {ours};")), "{name} mudou só de um lado");
+fn a_arvore_diz_de_cada_comeco_o_mesmo_que_a_lista() {
+    const SPAN: usize = 11;
+    let mut deal = deal_of("qa");
+    deal.truncate(300);
+    // Repetida, e longa demais: as duas ficam de fora.
+    deal.extend([deal[0], Candidate { grid: b"PARALELEPIPEDO", fit: 0.0, main: true }]);
+    let tree = lexicon(&deal, SPAN);
+    let unique: HashSet<&[u8]> = deal.iter().map(|word| word.grid).filter(|grid| grid.len() <= SPAN).collect();
+    assert_eq!(tree.words.len(), unique.len());
+
+    let mut todo = vec![(lexicon::ROOT, Vec::new())];
+    while let Some((n, start)) = todo.pop() {
+        let node = tree.nodes[n];
+        let ends: Vec<_> = tree.words.iter().filter(|word| deal[word.id as usize].grid.starts_with(&start)).collect();
+        let left = |word: &lexicon::Word| deal[word.id as usize].grid.len() - start.len();
+        assert_eq!(usize::from(node.depth), start.len());
+        assert_eq!(ends.iter().map(|word| left(word)).min(), Some(usize::from(node.least)));
+        let here = usize::try_from(node.end).ok().map(|word| deal[tree.words[word].id as usize].grid);
+        assert_eq!(here, unique.get(&start[..]).copied());
+        for space in 0..=SPAN {
+            let fit: f64 = ends.iter().filter(|word| left(word) <= space).map(|word| word.weight).sum();
+            assert!((tree.room(n, space) - fit.ln_1p()).abs() < 1e-3, "{} com {space} casas", text(&start));
+        }
+        for ch in (0..26).filter(|ch| node.mask & (1 << ch) != 0) {
+            todo.push((tree.child(n, ch), [&start[..], &[b'A' + ch as u8]].concat()));
+        }
     }
-    let options = include_str!("../../../../packages/engine/src/index.ts");
-    assert!(options.contains(&format!("beam = {BEAM}, tries = {TRIES}")));
 }
