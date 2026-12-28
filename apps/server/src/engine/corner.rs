@@ -11,7 +11,7 @@ const ROOM_FOR_TWO: usize = 11;
 /// Até onde a preferência pelo nível pedido pesa. Sem teto, o nível difícil só poria difíceis na borda, onde quase não há
 /// cruzamento para ajudar.
 const FIT_TOP: f64 = 3.0;
-/// Em quantos pontos de preferência a palavra sai quase três vezes mais. Com este valor, a borda fica com a mesma proporção de
+/// Em quantos pontos de preferência a palavra sai quase três vezes mais. Com este valor, a borda fica com proporção parecida de
 /// níveis do resto da grade.
 const FIT_PULL: f64 = 1.5;
 

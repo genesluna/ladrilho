@@ -64,7 +64,7 @@ servidor reinicia.
   3. uma palavra deitada, de 3 ou 4 letras, que nasce no próprio canto;
   4. uma palavra em pé, de 3 ou 4 letras, que nasce no próprio canto.
 - Toda palavra cruza com ao menos uma outra. As que seguem pela borda, nos três últimos, cruzam pela última letra, onde nasce
-  outra palavra. Elas saem do nível pedido na mesma proporção do resto da grade.
+  outra palavra. Os níveis delas saem em proporção parecida com a do resto da grade.
 - Quando a casa antes da primeira letra não existe ou já é letra, a dica fica do outro lado, com uma seta que volta: embaixo da
   deitada, à direita da que está em pé.
 - As letras reveladas de cada página se somam às que sobraram. São da mesa, não de cada pessoa.
