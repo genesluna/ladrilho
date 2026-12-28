@@ -7,6 +7,26 @@ fn ask(themes: Vec<ThemeId>, level: u8, seen: Vec<Seen>) -> Ask {
     Ask { themes, pages: vec![PageKind::Inteira, PageKind::Dividida], level, seen }
 }
 
+/// A dica fica antes da primeira letra ou, na borda, dobra a esquina. A de quem segue pela borda a partir do canto fica do outro
+/// lado da palavra.
+fn clue_cell(row: usize, col: usize, down: bool, w: usize) -> usize {
+    let start = row * w + col;
+    match (row, col) {
+        (_, 0) if down => start + 1,
+        (0, 0) => w,
+        (0, _) => start - 1,
+        (_, 0) => start - w,
+        _ => start - if down { w } else { 1 },
+    }
+}
+
+/// Depois das palavras do canto, se houver, a borda alterna dica e letra?
+fn alternates(line: &[char]) -> bool {
+    let from = usize::from(line[1] != '#' && line[2] != '#');
+    let edge = line.iter().skip(from).skip_while(|&&x| x != '#');
+    edge.enumerate().all(|(k, &x)| (x == '#') == (k % 2 == 0))
+}
+
 #[test]
 fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
     for (seed, themes) in [vec!["dev", "qa", "gestao"], vec![MIX], vec!["cozinha"]].into_iter().enumerate() {
@@ -18,15 +38,7 @@ fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
             for w in round.words.iter().filter(|w| w.view.on == on) {
                 let (v, down) = (&w.view, w.view.dir == Dir::D);
                 let start = v.row * g.w + v.col;
-                // A dica fica antes da primeira letra ou, na borda, dobra a esquina. A de quem segue pela borda
-                // a partir do canto fica do outro lado da palavra.
-                let clue = match (start, down) {
-                    (0, false) => g.w,
-                    (_, true) if v.col == 0 => start + 1,
-                    (_, true) if v.row > 0 => start - g.w,
-                    (_, false) if v.col == 0 => start - g.w,
-                    _ => start - 1,
-                };
+                let clue = clue_cell(v.row, v.col, down, g.w);
                 assert!(!cells[clue].is_ascii_uppercase());
                 cells[clue] = '#';
                 for (k, ch) in w.grid.chars().enumerate() {
@@ -36,14 +48,8 @@ fn a_rodada_enche_o_retangulo_e_nao_repete_palavra() {
                 }
             }
             assert!(!cells.contains(&' '), "casa vazia");
-            let alternates = |line: Vec<char>| {
-                // As palavras do canto vêm antes da alternância.
-                let from = usize::from(line[1] != '#' && line[2] != '#');
-                let edge = line.into_iter().skip(from).skip_while(|&x| x != '#');
-                edge.enumerate().all(|(k, x)| (x == '#') == (k % 2 == 0))
-            };
-            assert!(alternates(cells[..g.w].to_vec()), "a primeira linha alterna");
-            assert!(alternates(cells.iter().step_by(g.w).copied().collect()), "a primeira coluna alterna");
+            assert!(alternates(&cells[..g.w]), "a primeira linha alterna");
+            assert!(alternates(&cells.iter().step_by(g.w).copied().collect::<Vec<_>>()), "a primeira coluna alterna");
         }
     }
 }

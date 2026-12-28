@@ -50,7 +50,13 @@ impl<'a> Opening<'a> {
             Corner::Down => Opening { down: word(ONE, &[]), ..Opening::default() },
             Corner::Both => {
                 let across = word(TWO, &[]);
-                Opening { across, down: word(TWO, across), from: 1 }
+                let down = word(TWO, across);
+                // Uma sem a outra não fecha: a dica do canto e a da casa 2 × 2 contam com as duas.
+                if across.is_empty() || down.is_empty() {
+                    Opening::default()
+                } else {
+                    Opening { across, down, from: 1 }
+                }
             }
         }
     }
