@@ -1,10 +1,12 @@
 // node ask.mjs <tema> <páginas> <nível> — pede uma partida ao servidor e diz se montou.
+import { PROTOCOL } from '../packages/shared/src/index.ts';
+
 const [theme = 'mistura', pages = 'inteira,dividida', level = '2', port = '3001'] =
   process.argv.slice(2);
 const ws = new WebSocket(`ws://localhost:${port}/ws`);
 const say = (m) => ws.send(JSON.stringify(m));
 let t0;
-ws.onopen = () => say({ t: 'join', name: 'Teste', color: 0, avatar: 0 });
+ws.onopen = () => say({ t: 'join', v: PROTOCOL, name: 'Teste', color: 0, avatar: 0 });
 ws.onmessage = (e) => {
   const m = JSON.parse(e.data);
   if (m.t === 'welcome') {

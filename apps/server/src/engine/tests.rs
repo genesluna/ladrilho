@@ -40,8 +40,20 @@ fn cells(p: &Placement) -> impl Iterator<Item = (usize, usize)> {
     (0..p.len).map(move |k| (row + dr * k, col + dc * k))
 }
 
-/// Onde fica a dica: antes da primeira letra ou, na borda, dobrando a esquina. Nada, se ela cairia fora da grade.
-fn clue_spot(p: &Placement) -> Option<(usize, usize)> {
+/// A dica fica depois da primeira letra, com a seta que volta? É o caso de quem nasce no canto ou na última letra de uma palavra
+/// que segue pela borda.
+fn goes_back(g: &Layout, p: &Placement) -> bool {
+    let on_edge = |o: &Placement| if o.down { o.col == 0 } else { o.row == 0 };
+    let crosses_last = |o: &Placement| o.down != p.down && on_edge(o) && cells(o).last() == Some((p.row, p.col));
+    (p.row, p.col) == (0, 0) || (p.down && p.col == 0) || g.words.iter().any(|(_, o)| crosses_last(o))
+}
+
+/// Onde fica a dica: antes da primeira letra ou, na borda, dobrando a esquina. A da seta que volta fica
+/// do outro lado da palavra: embaixo da deitada e à direita da que está em pé. Nada, se ela cairia fora da grade.
+fn clue_spot(g: &Layout, p: &Placement) -> Option<(usize, usize)> {
+    if goes_back(g, p) {
+        return Some(if p.down { (p.row, p.col + 1) } else { (p.row + 1, p.col) });
+    }
     let left = if p.down { p.row == 0 } else { p.col > 0 };
     if left { Some((p.row, p.col.checked_sub(1)?)) } else { Some((p.row.checked_sub(1)?, p.col)) }
 }
@@ -50,7 +62,7 @@ fn clue_spot(p: &Placement) -> Option<(usize, usize)> {
 fn sketch(g: &Layout) -> Vec<String> {
     let mut rows = vec![vec![' '; g.w]; g.h];
     for (word, p) in &g.words {
-        let (row, col) = clue_spot(p).unwrap();
+        let (row, col) = clue_spot(g, p).unwrap();
         rows[row][col] = '#';
         for ((r, c), &letter) in cells(p).zip(word.grid) {
             rows[r][c] = letter.into();
@@ -72,8 +84,10 @@ fn audit(g: &Layout) {
             assert_eq!(*letters.entry(at).or_insert(letter), letter, "{name} conflita");
             owners.entry(at).or_default().push(id);
         }
-        let clue = clue_spot(p).unwrap_or_else(|| panic!("{name} sem casa de dica"));
-        exits.entry(clue).or_default().push(if clue.0 == p.row { "direita" } else { "baixo" });
+        let clue = clue_spot(g, p).unwrap_or_else(|| panic!("{name} sem casa de dica"));
+        // A seta que volta usa a saída que o contorno deixa livre: a da deitada, a da direita; a da em pé, a de baixo.
+        let right = if goes_back(g, p) { !p.down } else { clue.0 == p.row };
+        exits.entry(clue).or_default().push(if right { "direita" } else { "baixo" });
     }
     for (at, list) in &exits {
         assert!(!letters.contains_key(at), "dica sobre letra em {at:?}");
@@ -85,17 +99,41 @@ fn audit(g: &Layout) {
     assert_eq!(unique.len(), g.words.len(), "palavra repetida");
 
     lines_are_known(g);
-    assert_eq!(reached(g, &owners), g.words.len(), "grade em pedaços");
+    all_cross(g, &owners);
 }
 
-/// As bordas alternam dica e letra, e toda sequência de letras é uma palavra da lista, no lugar em que a lista diz.
+/// Toda palavra cruza com alguma outra, e juntas elas formam um corpo só.
+fn all_cross(g: &Layout, owners: &HashMap<(usize, usize), Vec<usize>>) {
+    assert_eq!(reached(g, owners), g.words.len(), "grade em pedaços");
+    for (id, (word, p)) in g.words.iter().enumerate() {
+        assert!(cells(p).any(|at| owners[&at].iter().any(|&o| o != id)), "{} não cruza com nenhuma", text(word.grid));
+    }
+}
+
+/// O que ficou no canto, lido da grade pronta.
+fn corner(g: &Layout) -> Corner {
+    let has = |down, row, col| g.words.iter().any(|(_, p)| (p.down, p.row, p.col) == (down, row, col));
+    match (has(false, 0, 0), has(true, 0, 0), has(false, 0, 1), has(true, 1, 0)) {
+        (true, false, false, false) => Corner::Across,
+        (false, true, false, false) => Corner::Down,
+        (false, false, true, true) => Corner::Both,
+        (false, false, false, false) => Corner::Clue,
+        _ => panic!("canto que não existe"),
+    }
+}
+
+/// Depois das palavras do canto, se houver, as bordas alternam dica e letra. E toda sequência de letras é uma palavra da lista,
+/// no lugar em que a lista diz.
 fn lines_are_known(g: &Layout) {
     let known: HashSet<_> = g.words.iter().map(|(word, p)| (p.down, p.row, p.col, text(word.grid))).collect();
     let rows = sketch(g);
     let cols: Vec<String> = (0..g.w).map(|c| rows.iter().map(|row| char::from(row.as_bytes()[c])).collect()).collect();
     // Na borda a dica dobra a esquina: duas letras seguidas deixariam uma sem dica, e duas dicas fogem do desenho de revista.
     for (name, line) in [("linha", &rows[0]), ("coluna", &cols[0])] {
-        let alternates = line.bytes().enumerate().all(|(k, x)| (x == b'#') == (k % 2 == 0));
+        let from = usize::from(corner(g) == Corner::Both);
+        let start = from + line[from..].find('#').unwrap();
+        assert!([0, 1, 3, 4].contains(&(start - from)), "palavra do canto com tamanho estranho: {line}");
+        let alternates = line.bytes().skip(start).enumerate().all(|(k, x)| (x == b'#') == (k % 2 == 0));
         assert!(alternates, "primeira {name} sem alternar dica e letra: {line}");
     }
     for (down, lines) in [(false, &rows), (true, &cols)] {
@@ -186,6 +224,57 @@ fn aceita_outros_formatos() {
 }
 
 #[test]
+fn a_grade_comeca_de_varios_jeitos_e_nenhum_domina() {
+    let deal = deal_of("mistura");
+    // As duas palavras na borda só cabem na folha inteira.
+    for (h, kinds) in [(7, 3), (15, 4)] {
+        let mut count = [0; 4];
+        for seed in 0..80 {
+            count[corner(&make(&deal, 11, h, seed)) as usize] += 1;
+        }
+        assert!(count[..kinds].iter().all(|&n| n >= 10), "{count:?}");
+        assert_eq!(count[kinds..].iter().sum::<usize>(), 0, "{count:?}");
+    }
+}
+
+#[test]
+fn a_borda_prefere_o_nivel_pedido() {
+    let mut deal = deal_of("mistura");
+    // Metade do banco é do nível pedido, e a outra metade, de um que só completa.
+    for (k, word) in deal.iter_mut().enumerate() {
+        word.fit = if k % 2 == 0 { 3.0 } else { 0.0 };
+    }
+    let (mut wanted, mut all) = (0, 0);
+    for seed in 0..60 {
+        for (word, p) in make(&deal, 11, 7, seed).words {
+            if if p.down { p.col == 0 } else { p.row == 0 } {
+                all += 1;
+                wanted += usize::from(word.fit > 0.0);
+            }
+        }
+    }
+    assert!(all >= 20 && wanted * 4 >= all * 3, "{wanted} de {all}");
+}
+
+/// Em cem letras, quantas fazem parte de duas palavras.
+fn crossed(g: &Layout) -> f64 {
+    let mut passes: HashMap<(usize, usize), usize> = HashMap::new();
+    for at in g.words.iter().flat_map(|(_, p)| cells(p)) {
+        *passes.entry(at).or_default() += 1;
+    }
+    100.0 * passes.values().filter(|&&n| n == 2).count() as f64 / passes.len() as f64
+}
+
+#[test]
+fn quase_toda_letra_cruza_em_qualquer_comeco() {
+    let deal = deal_of("mistura");
+    for (h, least) in [(7, 77.0), (15, 82.0)] {
+        let share = (0..40).map(|seed| crossed(&make(&deal, 11, h, seed))).sum::<f64>() / 40.0;
+        assert!(share >= least, "11 × {h}: {share:.1}%");
+    }
+}
+
+#[test]
 fn e_deterministico_para_a_mesma_semente() {
     let deal = deal_of("qa");
     assert_eq!(sketch(&make(&deal, 11, 7, 42)), sketch(&make(&deal, 11, 7, 42)));
@@ -220,14 +309,18 @@ fn avisa_quando_nao_ha_palavras_que_caibam() {
 fn fica_com_a_melhor_das_grades_que_montou() {
     let deal = deal_of("qa");
     // A mesma semente repete as primeiras grades: com mais uma na disputa, a nota só pode subir.
-    let scores = [1, 2, 3, 4, 5].map(|most| {
-        let grid = generate(&deal, 11, 7, &mut Rng::new(7), &|ready| ready < most).unwrap();
-        let words = grid.words.into_iter().map(|p| (deal[p.word], p)).collect();
-        audit(&Layout { w: 11, h: 7, words });
-        grid.score
+    let gains = [7, 8, 9, 10].map(|seed| {
+        let scores = [1, 2, 3, 4, 5].map(|most| {
+            let grid = generate(&deal, 11, 7, &mut Rng::new(seed), &|ready| ready < most).unwrap();
+            let words = grid.words.into_iter().map(|p| (deal[p.word], p)).collect();
+            audit(&Layout { w: 11, h: 7, words });
+            grid.score
+        });
+        assert!(scores.is_sorted(), "{scores:?}");
+        scores[4] - scores[0]
     });
-    assert!(scores.is_sorted(), "{scores:?}");
-    assert!(scores[4] > scores[0], "{scores:?}");
+    // Numa semente só, a primeira grade pode já ser a melhor.
+    assert!(gains.iter().filter(|&&gain| gain > 0.0).count() >= 2, "{gains:?}");
 }
 
 #[test]

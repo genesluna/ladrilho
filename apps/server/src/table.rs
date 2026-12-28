@@ -38,6 +38,7 @@ fn grace(phase: Phase) -> u64 {
 /// Por que alguém não entrou.
 #[derive(Clone, Copy, Debug)]
 pub enum Refusal {
+    Outdated,
     NotFound,
     Full,
 }
@@ -45,6 +46,7 @@ pub enum Refusal {
 impl From<Refusal> for ServerMsg {
     fn from(why: Refusal) -> Self {
         let (code, text) = match why {
+            Refusal::Outdated => ("outdated", "O Ladrilho foi atualizado. Recarregue a página para continuar jogando."),
             Refusal::NotFound => ("not-found", "Não encontramos essa mesa. Confira o código."),
             Refusal::Full => ("full", "Essa mesa já está completa."),
         };

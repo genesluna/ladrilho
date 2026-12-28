@@ -6,7 +6,7 @@ import { seatLeft, type Seat } from '../game/seat.ts';
 import { get, useStore } from '../game/store.ts';
 import { touch } from '../scene/view.ts';
 import { AudioControl } from './Controls.tsx';
-import { invitationLine } from './invitation.ts';
+import { askTable, invitationLine } from './invitation.ts';
 import { GlazePicker, LookButton, saveLook, type Look } from './Look.tsx';
 import { glazeVar, portrait } from './Players.tsx';
 import { RankingButton } from './Ranking.tsx';
@@ -27,11 +27,6 @@ if (!GLAZES[profile.color]) profile.color = 0;
 if (!ANIMALS[profile.avatar]) profile.avatar = 0;
 // Recarregar a página devolve a pessoa ao lugar dela.
 const resumed = !!link && !!profile.name && resume(profile, link);
-
-const askTable = (code: string): Promise<Invitation | null> =>
-  fetch(`/api/mesa/${code}`)
-    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-    .then((r: { table: Invitation | null }) => r.table);
 
 let looked = resumed;
 /** Quem fechou o jogo sem sair da mesa volta direto para ela; passado o tempo do lugar, ela aparece como convite. */
@@ -185,6 +180,7 @@ function submitOnEnter(e: React.KeyboardEvent<HTMLFormElement>) {
 export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void }) {
   const conn = useStore((s) => s.conn);
   const error = useStore((s) => s.error);
+  const outdated = useStore((s) => s.outdated);
   const [name, setName] = useState(profile.name);
   const [invited, setInvited] = useState(link);
   const [code, setCode] = useState(link ?? '');
@@ -268,16 +264,22 @@ export function Home({ look, setLook }: { look: Look; setLook: (l: Look) => void
           <legend>Sua cor</legend>
           <GlazePicker value={look.color} pick={(color) => setLook({ ...look, color })} />
         </fieldset>
-        <Doors
-          invited={!!invited}
-          closed={closed}
-          full={!!table?.full}
-          busy={busy}
-          code={code}
-          setCode={writeCode}
-          missing={missing}
-          go={go}
-        />
+        {outdated ? (
+          <button type="button" className="btn primary big" onClick={() => location.reload()}>
+            Atualizar agora
+          </button>
+        ) : (
+          <Doors
+            invited={!!invited}
+            closed={closed}
+            full={!!table?.full}
+            busy={busy}
+            code={code}
+            setCode={writeCode}
+            missing={missing}
+            go={go}
+          />
+        )}
         {error && !closed && (
           <p className="err" role="alert">
             {error}

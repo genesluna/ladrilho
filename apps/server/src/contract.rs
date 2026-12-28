@@ -1,9 +1,12 @@
-//! O contrato com o cliente, espelho de `packages/shared/src/index.ts`. Mudou lá, muda aqui: `cargo test` compara as listas.
+//! O contrato com o cliente, espelho de `packages/shared/src/index.ts`. Mudou lá, muda aqui: `cargo test` compara as listas e as
+//! mensagens.
 use serde::de::DeserializeOwned;
 use serde::{Deserialize, Deserializer, Serialize};
 use serde_json::Value;
 use unicode_normalization::UnicodeNormalization;
 
+/// Versão da conversa com o cliente. Quando subir está em `packages/shared`.
+pub const PROTOCOL: usize = 2;
 pub const MAX_PLAYERS: usize = 12;
 pub const NAME_MAX: usize = 16;
 pub const CHAT_MAX: usize = 240;
@@ -408,6 +411,7 @@ pub struct RankRow {
 
 /// O que o cliente pede. Todo campo é suspeito: o que vier com o tipo errado chega como `None`, e quem trata decide.
 #[derive(Clone, Debug, Deserialize)]
+#[cfg_attr(test, derive(Serialize))]
 #[serde(tag = "t", rename_all = "lowercase")]
 pub enum ClientMsg {
     Join(Join),
@@ -469,7 +473,11 @@ pub enum ClientMsg {
 }
 
 #[derive(Clone, Debug, Default, Deserialize)]
+#[cfg_attr(test, derive(Serialize))]
 pub struct Join {
+    /// `PROTOCOL` da aba. Ausente nas da 0.5.0 ou de antes.
+    #[serde(default, deserialize_with = "index")]
+    pub v: Option<usize>,
     /// Presente, mas com outro tipo, é um código que não existe; ausente, é pedido de mesa nova.
     #[serde(default, deserialize_with = "code")]
     pub code: Option<String>,
@@ -487,6 +495,7 @@ pub struct Join {
 }
 
 #[derive(Clone, Debug, Default, Deserialize)]
+#[cfg_attr(test, derive(Serialize))]
 #[serde(rename_all = "camelCase")]
 pub struct Asked {
     #[serde(default, deserialize_with = "lenient")]
@@ -522,6 +531,9 @@ fn code<'de, D: Deserializer<'de>>(from: D) -> Result<Option<String>, D::Error> 
 }
 
 #[cfg(test)]
+mod samples;
+
+#[cfg(test)]
 mod tests {
     use super::*;
 
@@ -540,9 +552,13 @@ mod tests {
         assert_eq!(list("SCENERIES", " id:"), SCENERIES);
         assert_eq!(list("GLAZES", "name:").len(), GLAZES);
         assert_eq!(list("ANIMALS", "\n  ").len(), ANIMALS);
-        for (name, value) in
-            [("MAX_PLAYERS", MAX_PLAYERS), ("NAME_MAX", NAME_MAX), ("CHAT_MAX", CHAT_MAX), ("PAGES_MAX", PAGES_MAX)]
-        {
+        for (name, value) in [
+            ("PROTOCOL", PROTOCOL),
+            ("MAX_PLAYERS", MAX_PLAYERS),
+            ("NAME_MAX", NAME_MAX),
+            ("CHAT_MAX", CHAT_MAX),
+            ("PAGES_MAX", PAGES_MAX),
+        ] {
             assert!(SHARED.contains(&format!("export const {name} = {value};")), "{name}");
         }
         for (kind, hints) in [(PageKind::Inteira, 3), (PageKind::Dividida, 2)] {

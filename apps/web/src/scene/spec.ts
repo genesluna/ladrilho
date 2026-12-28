@@ -1,24 +1,16 @@
-import {
-  clueBends,
-  clueCell,
-  wordCells,
-  type Dir,
-  type GridView,
-  type WordView,
-} from '@ladrilho/shared';
+import { clueSpot, wordCells, type Dir, type GridView, type WordView } from '@ladrilho/shared';
 import type { BoardSpec, ClueSpec } from './BoardModel.ts';
 
 /** Junta em cada casa de dica as palavras que ela anuncia. */
 export function clueSpecs(
-  words: Pick<WordView, 'id' | 'dir' | 'row' | 'col' | 'on' | 'clue'>[],
+  words: Pick<WordView, 'id' | 'dir' | 'row' | 'col' | 'len' | 'on' | 'clue'>[],
   grids: GridView[],
 ): ClueSpec[] {
   const clues = new Map<number, ClueSpec>();
   for (const word of words) {
-    const cell = clueCell(word, grids);
+    const { cell, turn, exit } = clueSpot(word, words, grids);
     const spec = clues.get(cell) ?? { cell };
-    const bent = clueBends(word);
-    spec[(word.dir === 'A') !== bent ? 'right' : 'down'] = { id: word.id, text: word.clue, bent };
+    spec[exit] = { id: word.id, text: word.clue, turn };
     clues.set(cell, spec);
   }
   return [...clues.values()];

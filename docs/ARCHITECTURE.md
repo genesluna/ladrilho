@@ -28,7 +28,8 @@ flowchart LR
 ```
 
 O contrato entre os dois lados, com as mensagens, as constantes e a geometria da grade, fica em `packages/shared`. O cliente
-o usa direto, e o servidor tem um espelho dele em `contract.rs`; um teste acusa se as listas se separarem.
+o usa direto, e o servidor tem um espelho dele em `contract.rs`; um teste acusa se as listas ou o formato das mensagens se
+separarem.
 
 Em produção é um processo só: o servidor também entrega o cliente compilado.
 
@@ -60,6 +61,12 @@ O banco de palavras fica em `words/`, na raiz, um arquivo por tema. O servidor o
 | `db.rs` | as migrações e as consultas | todo o resto |
 
 Os endereços HTTP estão em `web.rs`: `/health`, `/api/ranking` e `/api/mesa/{code}`, que diz de quem é o convite.
+
+Cada aba diz a versão da conversa que conhece (`PROTOCOL`, em `packages/shared` e em `contract.rs`) ao entrar numa mesa e ao
+consultar um convite. Se não é a do servidor, ela não entra e mostra o aviso para recarregar a página. Suba o número quando uma aba
+que ficou aberta fosse entender errado o que o servidor novo envia: um campo que mudou de sentido ou uma grade que ela não sabe
+desenhar. Um campo a mais, que ela só ignora, não pede isso. Até a 0.5.0 a aba não dizia a versão. Para que ela mostre o aviso, a
+consulta do convite lhe responde que a mesa está aberta.
 
 O gerador faz uma busca em feixe, casa a casa. Como ela ocupa um núcleo por mais de 100 ms, roda numa thread
 só dela (`words/generator.rs`), uma rodada por vez, e o outro núcleo da VPS fica para quem está jogando. Se nenhuma
@@ -136,6 +143,8 @@ As mensagens são JSON com o tipo em `t`. A lista completa são as uniões `Clie
 ### Acrescentar uma mensagem
 
 1. Declare-a em `ClientMsg` ou `ServerMsg`, em `packages/shared`, e no espelho delas, em `apps/server/src/contract.rs`.
+   Junte um exemplo com todos os campos em `packages/shared/test/messages.ts`: o `pnpm check` o confere contra os tipos do cliente,
+   e o `pnpm cargo test`, contra o servidor. Um campo novo também entra lá.
 2. Se vem do cliente, trate-a em `Room::handle`. O tipo só garante a forma: valide os limites, a fase e quem pode pedir.
 3. Se vai para o cliente, trate-a em `apply`, no `store.ts`. Ela entrega o resultado da conferência antes da hora? Entra
    em `SPOILERS`.

@@ -1,4 +1,4 @@
-import { GLAZES } from '@ladrilho/shared';
+import { GLAZES, type ClueTurn } from '@ladrilho/shared';
 import * as THREE from 'three';
 import type { Fx } from '../game/fx.ts';
 import { emit, PARTY, WAVE } from '../game/fx.ts';
@@ -27,8 +27,8 @@ export interface BoardCell {
 }
 export interface ClueSpec {
   cell: number;
-  right?: { id: number; text: string; bent: boolean };
-  down?: { id: number; text: string; bent: boolean };
+  right?: { id: number; text: string; turn: ClueTurn };
+  down?: { id: number; text: string; turn: ClueTurn };
 }
 export interface BoardSpec {
   key: string;

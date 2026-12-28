@@ -5,6 +5,12 @@ export type VoiceState = 'off' | 'on' | 'muted';
 export type PageKind = 'inteira' | 'dividida';
 export type Phase = 'lobby' | 'playing' | 'finished';
 
+/**
+ * Versão da conversa entre o cliente e o servidor. Suba quando uma aba que já estava aberta fosse entender errado o que o
+ * servidor novo envia: ele a recusa, e a pessoa é avisada para recarregar a página. Até a 0.5.0, a aba não a informa.
+ */
+export const PROTOCOL = 2;
+
 export const MAX_PLAYERS = 12;
 export const NAME_MAX = 16;
 export const CHAT_MAX = 240;
@@ -405,6 +411,8 @@ export type ClientMsg =
   /** `person` é o código aleatório do navegador: diz quais palavras ele já viu, e nunca chega aos outros. */
   | {
       t: 'join';
+      /** `PROTOCOL` da aba. */
+      v: number;
       code?: string;
       name: string;
       color: number;
@@ -442,7 +450,7 @@ export type ClientMsg =
 
 export type ServerMsg =
   | { t: 'welcome'; you: string; token: string; room: RoomView; ice: RTCIceServer[] }
-  | { t: 'error'; code: 'not-found' | 'full' | 'deal'; text: string }
+  | { t: 'error'; code: 'not-found' | 'full' | 'deal' | 'outdated'; text: string }
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }
@@ -486,16 +494,54 @@ export interface RankRow {
 type Spot = Pick<WordView, 'row' | 'col' | 'dir' | 'on'>;
 type Grids = readonly Pick<GridView, 'w' | 'h' | 'at'>[];
 
-/** Casa que guarda a dica: logo antes da primeira letra ou, na borda, dobrando a esquina. */
-export function clueCell(w: Spot, grids: Grids): number {
-  const g = grids[w.on];
-  const start = g.at + w.row * g.w + w.col;
-  return clueBends(w) === (w.dir === 'A') ? start - g.w : start - 1;
+/** Caminho da seta entre a dica e a primeira letra: reta, dobrando a esquina na borda ou voltando. */
+export type ClueTurn = 'straight' | 'bent' | 'back';
+export interface ClueSpot {
+  cell: number;
+  turn: ClueTurn;
+  /** Cada casa de dica anuncia até duas palavras: uma por esta saída, outra pela de baixo. */
+  exit: 'right' | 'down';
 }
 
-/** Na primeira coluna a horizontal é anunciada de cima; na primeira linha a vertical é anunciada da esquerda. */
-export function clueBends(w: Spot): boolean {
-  return w.dir === 'A' ? w.col === 0 : w.row === 0;
+/**
+ * Onde fica a dica de uma palavra: na casa antes da primeira letra ou, na borda, dobrando a esquina, de cima para a horizontal e
+ * da esquerda para a vertical. Quando essa casa não existe ou já é letra, a dica fica do outro lado, com a seta que volta:
+ * embaixo da horizontal e à direita da vertical. `words` são as palavras da rodada.
+ */
+export function clueSpot(
+  w: Spot,
+  words: readonly (Spot & Pick<WordView, 'len'>)[],
+  grids: Grids,
+): ClueSpot {
+  const g = grids[w.on];
+  const start = g.at + w.row * g.w + w.col;
+  const across = w.dir === 'A';
+  if (goesBack(w, words))
+    return {
+      cell: across ? start + g.w : start + 1,
+      turn: 'back',
+      exit: across ? 'right' : 'down',
+    };
+  const bent = (across ? w.col : w.row) === 0;
+  const above = bent === across;
+  return {
+    cell: above ? start - g.w : start - 1,
+    turn: bent ? 'bent' : 'straight',
+    exit: above ? 'down' : 'right',
+  };
+}
+
+/** A palavra nasce no canto, desce pela primeira coluna ou sai da última letra de outra que segue pela borda. */
+function goesBack(w: Spot, words: readonly (Spot & Pick<WordView, 'len'>)[]): boolean {
+  if (w.col === 0 && (w.dir === 'D' || w.row === 0)) return true;
+  if (w.dir === 'D' && w.row > 0) return false;
+  if (w.dir === 'A' && w.col > 0) return false;
+  return words.some((o) => {
+    if (o.on !== w.on || o.dir === w.dir) return false;
+    return o.dir === 'A'
+      ? o.row === 0 && o.col + o.len - 1 === w.col
+      : o.col === 0 && o.row + o.len - 1 === w.row;
+  });
 }
 
 /** Tira acentos e cedilha: na grade, "AÇAÍ" vira "ACAI". */

@@ -73,6 +73,8 @@ export interface Trouble {
 interface State {
   conn: 'idle' | 'connecting' | 'open' | 'lost';
   error: string | null;
+  /** O servidor já é de uma versão que esta aba não entende. Só recarregar a página resolve. */
+  outdated: boolean;
   me: string;
   code: string;
   host: string;
@@ -111,6 +113,7 @@ interface State {
 export const useStore = create<State>(() => ({
   conn: 'idle',
   error: null,
+  outdated: false,
   me: '',
   code: '',
   host: '',
@@ -223,9 +226,10 @@ function enter(room: RoomView, you: string, ice: RTCIceServer[]) {
   const before = get();
   const game = room.game && loadGame(room.game);
   if (game && room.phase === 'finished') game.took = room.game!.elapsed;
-  // Uma página pode ter virado enquanto a conexão caiu: basta que as de antes sejam as mesmas.
+  // Uma página pode ter virado enquanto a conexão caiu: basta que as de antes sejam as mesmas. O jogador pode ser outro:
+  // quem demora a voltar perde o lugar, e não os votos que deu nas dicas.
   const round =
-    before.me === you &&
+    before.code === room.code &&
     !!before.game &&
     before.game.puzzle.words.every((w, k) => w.clue === game?.puzzle.words[k]?.clue);
   const cursor = before.me === you && game ? keptCursor(before, game) : null;
@@ -509,7 +513,11 @@ function take(msg: ServerMsg) {
     case 'welcome':
       return enter(msg.room, msg.you, msg.ice);
     case 'error':
-      return set({ error: msg.text, dealing: false });
+      return set({
+        error: msg.text,
+        dealing: false,
+        outdated: s.outdated || msg.code === 'outdated',
+      });
     case 'player':
       return takePlayer(msg);
     case 'left':

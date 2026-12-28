@@ -1,6 +1,6 @@
-import type { Invitation } from '@ladrilho/shared';
-import { expect, it } from 'vitest';
-import { invitationLine } from '../src/ui/invitation.ts';
+import { PROTOCOL, type Invitation } from '@ladrilho/shared';
+import { expect, it, vi } from 'vitest';
+import { askTable, invitationLine } from '../src/ui/invitation.ts';
 
 const table = (names: string[], more: Partial<Invitation> = {}): Invitation => ({
   host: 'Ana',
@@ -21,4 +21,14 @@ it.each<[string, Invitation | undefined]>([
   ['Os 12 lugares estão ocupados', table(['Ana', 'Bia'], { phase: 'playing', full: true })],
 ])('o convite diz: %s', (line, invited) => {
   expect(invitationLine(invited)).toBe(line);
+});
+
+it('consulta a mesa dizendo a versão da aba, e não confunde falha com mesa fechada', async () => {
+  const answer = vi.fn<(url: string) => Promise<Response>>();
+  vi.stubGlobal('fetch', answer);
+  answer.mockResolvedValueOnce(Response.json({ table: null }));
+  expect(await askTable('BSGS')).toBeNull();
+  expect(answer).toHaveBeenCalledWith(`/api/mesa/BSGS?v=${PROTOCOL}`);
+  answer.mockResolvedValueOnce(new Response('', { status: 502 }));
+  await expect(askTable('BSGS')).rejects.toBe(502);
 });

@@ -540,7 +540,7 @@ Arroz|Capim que cresce alagado|1
 Centeio|Capim do pão preto e do apanhador|2
 Cevada|Capim que termina em cerveja|1
 Cana|Capim doce de Pernambuco|1
-Capim|Almoço do gado|1
+Capim|Pode ser gordura, limão ou elefante|2
 Grama|Plante, mas não pise|1
 Musgo|Forro de pedra úmida|1
 Samambaia|Planta sem flor pendurada na varanda|1

@@ -90,7 +90,7 @@ A tabela `migrations` guarda o número das migrações já aplicadas. Apagar uma
 | `seen_clues.person` | código aleatório que cada navegador cria e guarda. Não diz quem é a pessoa nem se liga ao ranking: não o envie a outros nem o registre em log |
 | `seen_clues.seen_at` | última vez que essa pessoa viu esta dica. A palavra conta como vista com qualquer uma |
 | `clue_votes.person` | o mesmo código de `seen_clues`, com os mesmos cuidados |
-| `clue_votes.rating` | um de `RATINGS`, em `packages/shared`. `ruim` é o voto sem motivo |
+| `clue_votes.rating` | um de `RATINGS`, em `packages/shared`. `ruim` é o voto sem motivo, e não substitui um voto que tem |
 | `clue_votes.themes` | os temas que a mesa pediu, unidos por `+`, e não o da palavra |
 | `opened_clues.times` | quantas mesas pediram a resposta, sem dizer quem. É um contador, e não uma linha por vez, para a tabela não crescer sem fim |
 | `matches.theme` e `matches.pages` | listas unidas por `+`: `dev+qa`, `inteira+dividida` |

@@ -1,5 +1,6 @@
 use std::cell::Cell;
 use std::collections::{BTreeMap, HashMap, HashSet};
+use std::slice::from_ref;
 
 use super::files::{Entry, read_words};
 use super::*;
@@ -387,8 +388,14 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
     for (who, word, themes, rating) in [
         ("Ana", bad, &["arte", "brasil"][..], "ruim"),
         ("Ana", bad, &["arte", "brasil"], "confusa"),
+        // O voto sem motivo não apaga o motivo que ela já deu.
+        ("Ana", bad, &["arte"], "ruim"),
+        ("Bia", bad, &["arte"], "errada"),
         ("Bia", bad, &["arte"], "boa"),
+        ("Ana", good, &["arte"], "confusa"),
         ("Ana", good, &["arte"], "boa"),
+        ("Bia", good, &["arte"], "boa"),
+        ("Bia", good, &["arte"], "ruim"),
         ("Ana", &rewritten, &["arte"], "errada"),
     ] {
         db.rate(who, word, themes, rating).await.unwrap();
@@ -399,7 +406,7 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
     assert_eq!(opened, [(stuck.grid.as_str(), stuck.clue.as_str(), 2)]);
 
     let votes = desk.test.sql("select grid, clue, person, themes, rating from clue_votes", &[]).await;
-    assert_eq!(votes.len(), 4);
+    assert_eq!(votes.len(), 5);
     let votes: HashSet<[&str; 5]> = votes.iter().map(|r| std::array::from_fn(|k| r.get(k))).collect();
     assert_eq!(
         votes,
@@ -407,20 +414,81 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
             [&bad.grid, &bad.clue, "Ana", "arte+brasil", "confusa"],
             [&bad.grid, &bad.clue, "Bia", "arte", "boa"],
             [&good.grid, &good.clue, "Ana", "arte", "boa"],
+            [&good.grid, &good.clue, "Bia", "arte", "ruim"],
             [&gone.grid, "Já reescrita", "Ana", "arte", "errada"],
         ])
     );
 
     // Para rever: as que travaram a mesa ou receberam voto ruim, e só enquanto estão no arquivo.
-    let review = |word: &Used, opened, votes: &[(&str, u32)]| Review {
+    let review = |word: &Used, opened, votes: &[(&str, &str)]| Review {
         themes: vec!["arte".into()],
         answer: desk.files["arte"].iter().find(|e| e.grid == word.grid).unwrap().answer.clone(),
         clue: word.clue.clone(),
         opened,
-        votes: votes.iter().map(|&(id, n)| (id.into(), n)).collect(),
+        seen: 0,
+        votes: votes.iter().map(|&(id, asked)| (id.into(), [(asked.into(), 1)].into())).collect(),
     };
-    let expected = [review(stuck, 2, &[]), review(bad, 0, &[("confusa", 1), ("boa", 1)])];
-    assert_eq!(db.to_review().await.unwrap(), expected);
+    let list = db.to_review().await.unwrap();
+    assert_eq!(list.len(), 3);
+    assert_eq!(list[0], review(stuck, 2, &[]));
+    assert!(list.contains(&review(bad, 0, &[("confusa", "arte+brasil"), ("boa", "arte")])));
+    assert!(list.contains(&review(good, 0, &[("ruim", "arte"), ("boa", "arte")])));
+}
+
+#[tokio::test]
+async fn quem_muda_de_ideia_depressa_fica_com_o_ultimo_voto() {
+    let desk = Desk::new().await;
+    let list = shown(desk.files["arte"].iter().take(200));
+    let words = Words::new(desk.test.db.clone(), vec![]);
+    let vote = |who: &str, word: &Used, rating: &str| words.rate(who.into(), word.clone(), vec!["arte"], rating.into());
+    for word in &list {
+        vote("Ana", word, "errada");
+        vote("Ana", word, "boa");
+    }
+    vote("Bia", &list[0], "tema");
+    // As gravações correm por fora, e o voto de Bia é o último da fila.
+    let count = "select count(*)::int from clue_votes where person = $1 and rating = $2";
+    let count = async |who: &str, rating: &str| desk.test.sql(count, &[&who, &rating]).await[0].get::<_, i32>(0);
+    for _ in 0..200 {
+        if count("Bia", "tema").await == 1 {
+            break;
+        }
+        tokio::time::sleep(Duration::from_millis(50)).await;
+    }
+    assert_eq!(count("Ana", "errada").await, 0);
+    assert_eq!(count("Ana", "boa").await, 200);
+}
+
+#[tokio::test]
+async fn a_dica_a_rever_diz_em_quantos_navegadores_apareceu() {
+    let desk = Desk::new().await;
+    let list = shown(desk.files["arte"].iter().filter(|e| e.grid.len() >= 8).take(1));
+    let db = &desk.test.db;
+    db.opened(&list[0]).await.unwrap();
+    // Quem viu duas vezes conta uma, e quem viu outra dica da mesma palavra não conta.
+    let people = ["Ana", "Bia", "Caio"].map(String::from);
+    db.touch(&list, &people).await.unwrap();
+    db.touch(&list, from_ref(&people[0])).await.unwrap();
+    db.touch(&[used(&list[0].grid, "Outra dica")], &["Davi".into()]).await.unwrap();
+    let seen: Vec<i32> = db.to_review().await.unwrap().iter().map(|r| r.seen).collect();
+    assert_eq!(seen, [3]);
+}
+
+#[tokio::test]
+async fn a_dica_a_rever_soma_os_votos_por_pedido_de_temas() {
+    let desk = Desk::new().await;
+    let word = &shown(desk.files["arte"].iter().take(1))[0];
+    for (who, themes, rating) in [
+        ("Ana", &["dev", "arte"][..], "tema"),
+        ("Bia", &["dev", "arte"], "tema"),
+        ("Caio", &[MIX], "tema"),
+        ("Davi", &["arte"], "confusa"),
+    ] {
+        desk.test.db.rate(who, word, themes, rating).await.unwrap();
+    }
+    let list = desk.test.db.to_review().await.unwrap();
+    let tema = [("dev+arte".into(), 2), (MIX.into(), 1)].into();
+    assert_eq!(list[0].votes, [("tema".into(), tema), ("confusa".into(), [("arte".into(), 1)].into())].into());
 }
 
 /// Pontos, palavras e erros de uma pessoa em cada tema.

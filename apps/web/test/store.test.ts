@@ -67,7 +67,7 @@ describe('entrar na mesa', () => {
     welcome();
     expect(troubled(get())).toEqual([TREM]);
     expect(get().ratings).toEqual({ [TEMPO]: 'boa' });
-    welcome(room(), 'caio');
+    welcome({ ...room(), code: 'LAGO' }, 'caio');
     expect(troubled(get())).toEqual([]);
     expect(get().ratings).toEqual({});
   });

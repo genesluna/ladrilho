@@ -1,10 +1,12 @@
 //! Motor de cruzadas diretas no padrão brasileiro: um retângulo inteiro, em que toda casa é letra ou dica.
 //! Não conhece servidor, tela nem banco de dados.
+mod corner;
 mod lexicon;
 mod search;
 mod seen;
 mod top;
 
+use corner::{Corner, Opening};
 use lexicon::lexicon;
 use search::Search;
 
@@ -49,12 +51,15 @@ pub fn generate(
     another: &dyn Fn(usize) -> bool,
 ) -> Option<Grid> {
     let mut lex = lexicon(words, w.max(h));
+    // Um começo só para todas as tentativas: se cada uma tivesse o seu, o que costuma dar nota maior sairia mais.
+    let corner = Corner::draw(w, h, rng);
     let mut best: Option<Grid> = None;
     let (mut ready, mut failed) = (0, 0);
     while failed < TRIES && (ready == 0 || another(ready)) {
         lex.shuffle(rng);
         let size = (BEAM * 1.12_f64.powi(failed)).round() as usize;
-        let Some(grid) = Search::new(&lex, w, h, size, rng).run() else {
+        let opening = Opening::draw(corner, &lex, words, rng);
+        let Some(grid) = Search::new(&lex, w, h, size, opening, rng).run() else {
             failed += 1;
             continue;
         };

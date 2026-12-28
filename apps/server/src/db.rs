@@ -93,13 +93,16 @@ const MIGRATIONS: &[&str] = &[
 /// Uma dica que travou uma mesa ou recebeu voto ruim.
 #[derive(Debug, PartialEq)]
 pub struct Review {
+    /// Os temas dos arquivos em que ela está.
     pub themes: Vec<String>,
     pub answer: String,
     pub clue: String,
     /// Quantas mesas pediram a resposta.
     pub opened: i32,
-    /// Quantos votos em cada opinião.
-    pub votes: BTreeMap<String, u32>,
+    /// Em quantos navegadores ela apareceu: dois votos ruins pesam mais em três que em trinta.
+    pub seen: i32,
+    /// Em cada opinião, quantos votos vieram de mesas com cada pedido de temas, como `dev+qa`.
+    pub votes: BTreeMap<String, BTreeMap<String, u32>>,
 }
 
 #[derive(Clone)]
@@ -213,10 +216,11 @@ impl Db {
         Ok(())
     }
 
-    /// Um voto por pessoa e dica: votar de novo troca o anterior.
+    /// Um voto por pessoa e dica: votar de novo troca o anterior. Só o voto sem motivo não apaga um motivo já dado.
     pub async fn rate(&self, person: &str, word: &Used, themes: &[ThemeId], rating: &str) -> Result<(), Error> {
         let sql = "insert into clue_votes (person, grid, clue, themes, rating) values ($1, $2, $3, $4, $5)
-             on conflict (person, grid, clue) do update set rating = excluded.rating, themes = excluded.themes, voted_at = excluded.voted_at";
+             on conflict (person, grid, clue) do update set rating = excluded.rating, themes = excluded.themes, voted_at = excluded.voted_at
+             where excluded.rating <> 'ruim' or clue_votes.rating in ('boa', 'ruim')";
         self.pool.get().await?.execute(sql, &[&person, &word.grid, &word.clue, &themes.join("+"), &rating]).await?;
         Ok(())
     }
@@ -232,20 +236,24 @@ impl Db {
     /// As dicas a rever, das piores para as melhores. A que saiu do arquivo ou foi reescrita não entra.
     pub async fn to_review(&self) -> Result<Vec<Review>, Error> {
         let sql =
-            "with votes as (select grid, clue, rating, count(*)::int as n from clue_votes group by grid, clue, rating),
-                  tally as (select grid, clue, jsonb_object_agg(rating, n) as votes,
-                                   coalesce(sum(n) filter (where rating <> 'boa'), 0)::int as bad from votes group by grid, clue)
+            "with asked as (select grid, clue, rating, themes, count(*)::int as n from clue_votes group by grid, clue, rating, themes),
+                  votes as (select grid, clue, rating, jsonb_object_agg(themes, n) as themes, sum(n) as n from asked
+                            group by grid, clue, rating),
+                  tally as (select grid, clue, jsonb_object_agg(rating, themes) as votes,
+                                   coalesce(sum(n) filter (where rating <> 'boa'), 0)::int as bad from votes group by grid, clue),
+                  views as (select grid, clue, count(*)::int as n from seen_clues group by grid, clue)
              select array_agg(w.theme order by w.theme), min(w.answer), w.clue, coalesce(s.times, 0) as opened,
-                    coalesce(t.votes, '{}')::text
+                    coalesce(t.votes, '{}')::text, coalesce(v.n, 0) as seen
              from words w left join tally t on t.grid = w.grid and t.clue = w.clue
                           left join opened_clues s on s.grid = w.grid and s.clue = w.clue
+                          left join views v on v.grid = w.grid and v.clue = w.clue
              where w.active and (t.bad > 0 or s.times > 0)
-             group by w.grid, w.clue, t.votes, t.bad, s.times
+             group by w.grid, w.clue, t.votes, t.bad, s.times, v.n
              order by coalesce(s.times, 0) + coalesce(t.bad, 0) desc, opened desc, w.clue";
         let rows = self.pool.get().await?.query(sql, &[]).await?;
         let review = |r: &tokio_postgres::Row| {
             let votes = serde_json::from_str(r.get(4))?;
-            Ok(Review { themes: r.get(0), answer: r.get(1), clue: r.get(2), opened: r.get(3), votes })
+            Ok(Review { themes: r.get(0), answer: r.get(1), clue: r.get(2), opened: r.get(3), seen: r.get(5), votes })
         };
         rows.iter().map(review).collect()
     }

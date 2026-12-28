@@ -9,6 +9,8 @@ use std::pin::Pin;
 use std::sync::{Arc, PoisonError, RwLock};
 use std::time::Duration;
 
+use tokio::sync::mpsc;
+
 pub use bank::{Ask, Bank, Clue, Seen};
 use generator::Generator;
 pub use generator::{GRIDS, Hurry};
@@ -25,6 +27,15 @@ pub struct Words {
     /// Quem está sorteando segura a sua cópia do ponteiro: trocar o banco não espera por ninguém.
     bank: RwLock<Arc<Bank>>,
     generator: Generator,
+    votes: mpsc::UnboundedSender<Vote>,
+}
+
+/// A opinião de alguém sobre uma dica.
+struct Vote {
+    person: String,
+    word: Used,
+    themes: Vec<ThemeId>,
+    rating: String,
 }
 
 impl Words {
@@ -40,7 +51,9 @@ impl Words {
     }
 
     pub fn new(db: Db, clues: Vec<Clue>) -> Arc<Self> {
-        Arc::new(Words { db, bank: RwLock::new(Arc::new(Bank::new(clues))), generator: Generator::start() })
+        let (votes, inbox) = mpsc::unbounded_channel();
+        tokio::spawn(save_votes(db.clone(), inbox));
+        Arc::new(Words { db, bank: RwLock::new(Arc::new(Bank::new(clues))), generator: Generator::start(), votes })
     }
 
     async fn keep_fresh(words: Arc<Self>) {
@@ -105,8 +118,7 @@ impl Library for Words {
     }
 
     fn rate(&self, person: String, word: Used, themes: Vec<ThemeId>, rating: String) {
-        let db = self.db.clone();
-        tokio::spawn(async move { quietly(db.rate(&person, &word, &themes, &rating).await) });
+        let _ = self.votes.send(Vote { person, word, themes, rating });
     }
 
     fn opened(&self, word: Used) {
@@ -117,6 +129,13 @@ impl Library for Words {
     fn record(&self, record: MatchRecord) {
         let db = self.db.clone();
         tokio::spawn(async move { quietly(db.record(&record).await) });
+    }
+}
+
+/// Um voto por vez, na ordem em que chegaram: gravados ao mesmo tempo, o de quem mudou de ideia podia perder para o anterior.
+async fn save_votes(db: Db, mut inbox: mpsc::UnboundedReceiver<Vote>) {
+    while let Some(Vote { person, word, themes, rating }) = inbox.recv().await {
+        quietly(db.rate(&person, &word, &themes, &rating).await);
     }
 }
 
