@@ -192,6 +192,22 @@ dias. Compare ao menos `2` (várias partidas numa noite) e `168` (uma por semana
 palavras voltam em até 5 rodadas, quantas dessas trazem uma dica já vista, e quanto do tema resta nas últimas rodadas.
 O sorteio é aleatório: diferença pequena entre duas execuções não quer dizer nada.
 
+### A melhor de cinco
+
+Para cada lugar da rodada, o servidor monta cinco grades (`GRIDS`) e fica com a de maior nota. A nota sobe com palavra longa, do tema,
+descansada e no nível pedido, e desce com as de duas e três letras e com as casas de dica. Só a escolhida vai para a mesa.
+
+Se outra mesa espera na fila, o servidor para de comparar e fica com a melhor que já tem: a espera pesa mais que uma grade um pouco
+melhor. Em 60 rodadas de três grades, no médio e sem histórico:
+
+| Grades por lugar | Respostas de duas letras | Palavras do tema |
+| --- | --- | --- |
+| 1 | 11,4 | 59,3 de 111 |
+| 3 | 8,7 | 60,9 de 109 |
+| 5 | 7,9 | 61,8 de 109 |
+
+O `bench` refaz a conta: `pnpm cargo run --release --example bench 60 3` compara três.
+
 ## Cenários
 
 O cenário muda só o que está em volta das peças e nunca reage ao que se escreve na grade. A exceção é a Revista,

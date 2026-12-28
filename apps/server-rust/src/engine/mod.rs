@@ -33,14 +33,37 @@ const BEAM: f64 = 700.0;
 /// Uma tentativa fecha em cerca de dois terços das vezes; cada nova tentativa é um pouco mais larga.
 const TRIES: i32 = 14;
 
-/// Monta uma grade, ou nada se nenhuma tentativa fechou.
-pub fn generate(words: &[Candidate], w: usize, h: usize, rng: &mut Rng) -> Option<Vec<Placement>> {
+/// Uma grade pronta. A nota serve para comparar grades das mesmas candidatas e do mesmo tamanho.
+pub struct Grid {
+    pub words: Vec<Placement>,
+    pub score: f64,
+}
+
+/// Monta grades enquanto `another`, que recebe quantas já fecharam, pedir mais uma, e fica com a de maior nota. Nada, se nenhuma
+/// tentativa fechou.
+pub fn generate(
+    words: &[Candidate],
+    w: usize,
+    h: usize,
+    rng: &mut Rng,
+    another: &dyn Fn(usize) -> bool,
+) -> Option<Grid> {
     let mut lex = lexicon(words, w.max(h));
-    (0..TRIES).find_map(|k| {
+    let mut best: Option<Grid> = None;
+    let (mut ready, mut failed) = (0, 0);
+    while failed < TRIES && (ready == 0 || another(ready)) {
         lex.shuffle(rng);
-        let size = (BEAM * 1.12_f64.powi(k)).round() as usize;
-        Search::new(&lex, w, h, size, rng).run()
-    })
+        let size = (BEAM * 1.12_f64.powi(failed)).round() as usize;
+        let Some(grid) = Search::new(&lex, w, h, size, rng).run() else {
+            failed += 1;
+            continue;
+        };
+        ready += 1;
+        if best.as_ref().is_none_or(|best| grid.score > best.score) {
+            best = Some(grid);
+        }
+    }
+    best
 }
 
 /// Sorteio com semente (mulberry32): a mesma semente dá sempre a mesma grade.

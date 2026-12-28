@@ -10,6 +10,7 @@ use std::sync::{Arc, PoisonError, RwLock};
 use std::time::Duration;
 
 pub use bank::{Ask, Bank, Clue, Seen};
+pub use generator::GRIDS;
 use generator::Generator;
 
 use crate::contract::{PageKind, RankRow, ThemeId};

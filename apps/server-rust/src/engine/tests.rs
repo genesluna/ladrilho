@@ -25,8 +25,9 @@ fn deal_of(theme: &str) -> Vec<Candidate<'static>> {
 }
 
 fn make<'a>(list: &[Candidate<'a>], w: usize, h: usize, seed: u32) -> Layout<'a> {
-    let placed = generate(list, w, h, &mut Rng::new(seed)).expect("nenhuma grade possível com essas palavras");
-    Layout { w, h, words: placed.into_iter().map(|p| (list[p.word], p)).collect() }
+    let grid =
+        generate(list, w, h, &mut Rng::new(seed), &|_| false).expect("nenhuma grade possível com essas palavras");
+    Layout { w, h, words: grid.words.into_iter().map(|p| (list[p.word], p)).collect() }
 }
 
 fn text(grid: &[u8]) -> &str {
@@ -212,7 +213,21 @@ fn palavra_em_baixa_cede_o_lugar_as_outras() {
 
 #[test]
 fn avisa_quando_nao_ha_palavras_que_caibam() {
-    assert!(generate(&[], 11, 7, &mut Rng::new(1)).is_none());
+    assert!(generate(&[], 11, 7, &mut Rng::new(1), &|_| true).is_none());
+}
+
+#[test]
+fn fica_com_a_melhor_das_grades_que_montou() {
+    let deal = deal_of("qa");
+    // A mesma semente repete as primeiras grades: com mais uma na disputa, a nota só pode subir.
+    let scores = [1, 2, 3, 4, 5].map(|most| {
+        let grid = generate(&deal, 11, 7, &mut Rng::new(7), &|ready| ready < most).unwrap();
+        let words = grid.words.into_iter().map(|p| (deal[p.word], p)).collect();
+        audit(&Layout { w: 11, h: 7, words });
+        grid.score
+    });
+    assert!(scores.is_sorted(), "{scores:?}");
+    assert!(scores[4] > scores[0], "{scores:?}");
 }
 
 #[test]

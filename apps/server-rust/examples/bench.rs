@@ -1,6 +1,6 @@
 //! Quanto o gerador demora e o que põe na grade, com as palavras de verdade, uma folha cheia e uma dividida, no nível médio.
 //!
-//!   cargo run --release --example bench 60
+//!   cargo run --release --example bench 60 5    # rodadas, e quantas grades comparar em cada lugar
 use std::env;
 use std::hash::{DefaultHasher, Hash, Hasher};
 use std::time::Instant;
@@ -8,7 +8,7 @@ use std::time::Instant;
 use ladrilho_server::contract::{PageKind, theme};
 use ladrilho_server::engine::Rng;
 use ladrilho_server::words::files::read_words;
-use ladrilho_server::words::{Ask, Bank, Clue};
+use ladrilho_server::words::{Ask, Bank, Clue, GRIDS};
 
 const TABLES: [&[&str]; 4] =
     [&["dev", "qa", "gestao"], &["cinema", "musica", "brasil"], &["cozinha", "historia"], &["mistura"]];
@@ -30,7 +30,9 @@ fn bank() -> Bank {
 }
 
 fn main() {
-    let rounds: usize = env::args().nth(1).map_or(60, |n| n.parse().expect("quantas rodadas?"));
+    let number =
+        |at, usual| env::args().nth(at).map_or(usual, |n| n.parse::<usize>().expect("os argumentos são números"));
+    let (rounds, grids) = (number(1, 60), number(2, GRIDS));
     let bank = bank();
     let mut times = Vec::with_capacity(rounds);
     let (mut words, mut themed, mut two, mut three) = (0, 0, 0, 0);
@@ -41,7 +43,7 @@ fn main() {
         let themes = names.iter().filter_map(|name| theme(name)).collect();
         let ask = Ask { themes, pages: vec![PageKind::Inteira, PageKind::Dividida], level: 2, seen: vec![] };
         let start = Instant::now();
-        let round = bank.round(&ask, &mut Rng::new(seed as u32)).expect("nenhuma grade fechou");
+        let round = bank.round(&ask, &mut Rng::new(seed as u32), &|ready| ready < grids).expect("nenhuma grade fechou");
         times.push(start.elapsed().as_secs_f64() * 1000.0);
         for word in &round.words {
             (&word.grid, word.view.on, word.view.row, word.view.col).hash(&mut print);
