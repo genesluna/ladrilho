@@ -36,7 +36,7 @@ variáveis estão no [`.env.example`](../../.env.example), e a leitura delas, em
 | `room.rs` | As regras de uma mesa, sem rede, banco nem relógio |
 | `contract.rs` | As mensagens e as constantes, espelho de `packages/shared` |
 | `words/` | A carga dos arquivos, o sorteio (`bank.rs`), a fila das grades (`generator.rs`) e o histórico |
-| `engine/` | O gerador: `lexicon.rs` dá nota às palavras e as põe em árvore, `search.rs` busca a grade |
+| `engine/` | O gerador: `lexicon.rs` dá nota às palavras e as põe em árvore, `corner.rs` escolhe como a grade começa, `search.rs` busca a grade |
 | `db.rs` | As migrações e todas as consultas |
 | `review.rs` | O comando `ladrilho-server votes` |
 | `health.rs` | O comando `ladrilho-server health`, que o Docker usa para saber se o servidor atende |

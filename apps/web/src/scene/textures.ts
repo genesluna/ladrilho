@@ -1,3 +1,4 @@
+import type { ClueTurn } from '@ladrilho/shared';
 import * as THREE from 'three';
 import { dice } from './dice.ts';
 
@@ -533,10 +534,14 @@ export function glyphAtlas(gl: THREE.WebGLRenderer): THREE.Texture {
   return tex;
 }
 
-/** Cada casa de dica tem duas saídas: a da direita e a de baixo. `bent`: a seta dobra a esquina. */
+/** Cada casa de dica tem duas saídas: a da direita e a de baixo. `turn`: o caminho da seta. */
 export interface ClueText {
-  right?: { text: string; bent: boolean };
-  down?: { text: string; bent: boolean };
+  right?: Exit;
+  down?: Exit;
+}
+interface Exit {
+  text: string;
+  turn: ClueTurn;
 }
 
 const COLS = 8;
@@ -561,17 +566,13 @@ export function clueAtlas(
     c.save();
     c.translate((i % COLS) * cell, Math.floor(i / COLS) * cell);
     c.scale(cell / 256, cell / 256);
+    if (right) paintRight(c, right, down ? 120 : 244);
+    if (down) paintDown(c, down, right ? 134 : 10);
     if (right && down) {
-      write(c, right.text, 12, 10, 218, 110);
-      write(c, down.text, 14, 134, 228, 94);
       c.globalAlpha = 0.4;
       c.fillRect(20, 126, 216, 3);
       c.globalAlpha = 1;
-    } else if (right) write(c, right.text, 12, 12, 218, 232);
-    else if (down) write(c, down.text, 14, 10, 228, 218);
-    // Setas coladas na borda para onde a resposta segue.
-    if (right) arrow(c, 248, down ? 66 : 128, right.bent, false);
-    if (down) arrow(c, 128, 248, down.bent, true);
+    }
     c.restore();
   });
   const tex = new THREE.CanvasTexture(canvas);
@@ -581,13 +582,48 @@ export function clueAtlas(
   return { tex, cols: COLS, rows };
 }
 
-function arrow(c: CanvasRenderingContext2D, x: number, y: number, bent: boolean, down: boolean) {
+// Setas coladas na borda para onde a resposta segue. A que volta para o canto sai pelo lado oposto, e o texto abre lugar.
+
+/** A saída da direita, no alto da casa, até a altura `bottom`. */
+function paintRight(c: CanvasRenderingContext2D, { text, turn }: Exit, bottom: number) {
+  if (turn === 'back') {
+    write(c, text, 14, 38, 228, bottom - 36);
+    arrow(c, 128, 8, turn, false);
+    return;
+  }
+  write(c, text, 12, 10, 218, bottom - 10);
+  arrow(c, 248, bottom / 2 + 6, turn, false);
+}
+
+/** A saída de baixo, a partir da altura `top`. */
+function paintDown(c: CanvasRenderingContext2D, { text, turn }: Exit, top: number) {
+  if (turn === 'back') {
+    write(c, text, 40, top, 202, 246 - top);
+    arrow(c, 8, 128 + top / 2 - 5, turn, true);
+    return;
+  }
+  write(c, text, 14, top, 228, 228 - top);
+  arrow(c, 128, 248, turn, true);
+}
+
+function arrow(c: CanvasRenderingContext2D, x: number, y: number, turn: ClueTurn, down: boolean) {
   c.save();
   c.translate(x, y);
   // Desenha sempre a saída da direita; a de baixo é o espelho na diagonal.
   if (down) c.transform(0, 1, 1, 0, 0, 0);
   c.beginPath();
-  if (bent) {
+  if (turn === 'back') {
+    // Sobe até a borda e vira para o lado em que a palavra corre.
+    c.lineWidth = 6;
+    c.moveTo(-14, 26);
+    c.lineTo(-14, 10);
+    c.lineTo(4, 10);
+    c.stroke();
+    c.beginPath();
+    c.moveTo(18, 10);
+    c.lineTo(2, -2);
+    c.lineTo(2, 22);
+  } else if (turn === 'bent') {
     c.lineWidth = 6;
     c.moveTo(-22, -16);
     c.lineTo(-8, -16);

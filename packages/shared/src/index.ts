@@ -486,16 +486,54 @@ export interface RankRow {
 type Spot = Pick<WordView, 'row' | 'col' | 'dir' | 'on'>;
 type Grids = readonly Pick<GridView, 'w' | 'h' | 'at'>[];
 
-/** Casa que guarda a dica: logo antes da primeira letra ou, na borda, dobrando a esquina. */
-export function clueCell(w: Spot, grids: Grids): number {
-  const g = grids[w.on];
-  const start = g.at + w.row * g.w + w.col;
-  return clueBends(w) === (w.dir === 'A') ? start - g.w : start - 1;
+/** Caminho da seta entre a dica e a primeira letra: reta, dobrando a esquina na borda ou voltando. */
+export type ClueTurn = 'straight' | 'bent' | 'back';
+export interface ClueSpot {
+  cell: number;
+  turn: ClueTurn;
+  /** Cada casa de dica anuncia até duas palavras: uma por esta saída, outra pela de baixo. */
+  exit: 'right' | 'down';
 }
 
-/** Na primeira coluna a horizontal é anunciada de cima; na primeira linha a vertical é anunciada da esquerda. */
-export function clueBends(w: Spot): boolean {
-  return w.dir === 'A' ? w.col === 0 : w.row === 0;
+/**
+ * Onde fica a dica de uma palavra: na casa antes da primeira letra ou, na borda, dobrando a esquina, de cima para a horizontal e
+ * da esquerda para a vertical. Quando essa casa não existe ou já é letra, a dica fica do outro lado, com a seta que volta:
+ * embaixo da horizontal e à direita da vertical. `words` são as palavras da rodada.
+ */
+export function clueSpot(
+  w: Spot,
+  words: readonly (Spot & Pick<WordView, 'len'>)[],
+  grids: Grids,
+): ClueSpot {
+  const g = grids[w.on];
+  const start = g.at + w.row * g.w + w.col;
+  const across = w.dir === 'A';
+  if (goesBack(w, words))
+    return {
+      cell: across ? start + g.w : start + 1,
+      turn: 'back',
+      exit: across ? 'right' : 'down',
+    };
+  const bent = (across ? w.col : w.row) === 0;
+  const above = bent === across;
+  return {
+    cell: above ? start - g.w : start - 1,
+    turn: bent ? 'bent' : 'straight',
+    exit: above ? 'down' : 'right',
+  };
+}
+
+/** A palavra nasce no canto, desce pela primeira coluna ou sai da última letra de outra que segue pela borda. */
+function goesBack(w: Spot, words: readonly (Spot & Pick<WordView, 'len'>)[]): boolean {
+  if (w.col === 0 && (w.dir === 'D' || w.row === 0)) return true;
+  if (w.dir === 'D' && w.row > 0) return false;
+  if (w.dir === 'A' && w.col > 0) return false;
+  return words.some((o) => {
+    if (o.on !== w.on || o.dir === w.dir) return false;
+    return o.dir === 'A'
+      ? o.row === 0 && o.col + o.len - 1 === w.col
+      : o.col === 0 && o.row + o.len - 1 === w.row;
+  });
 }
 
 /** Tira acentos e cedilha: na grade, "AÇAÍ" vira "ACAI". */

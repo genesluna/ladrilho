@@ -1,3 +1,4 @@
+use super::corner::Opening;
 use super::lexicon::{Lexicon, ROOT};
 use super::seen::Seen;
 use super::top::{ranked, top};
@@ -11,6 +12,9 @@ const HASH: u8 = 26;
 /// Na assinatura, o lugar da sequência horizontal, depois do das colunas.
 const ACROSS: usize = 255;
 pub(super) const CLUE_COST: f64 = 2.4;
+/// Quanto custa uma letra que só faz parte de uma palavra: quem erra ou trava nela não tem o cruzamento para ajudar. Mais que
+/// isto, e as respostas de duas letras voltam a crescer.
+pub(super) const LONE_COST: f64 = 8.0;
 /// Nenhuma palavra fecha aqui, e a sequência pode parar assim mesmo.
 const NONE: i32 = -1;
 /// A sequência não pode parar aqui.
@@ -76,12 +80,14 @@ struct Child {
 ///  - toda casa de dica serve a uma ou duas palavras, uma por saída (direita e baixo).
 ///
 /// Na borda não há casa antes da palavra, e a dica dobra a esquina. Por isso, como nas revistas, a primeira linha alterna
-/// dica e letra (cada letra desce) e a primeira coluna também (cada letra segue para a direita). O canto é sempre dica.
+/// dica e letra (cada letra desce) e a primeira coluna também (cada letra segue para a direita). Conforme a `Opening`,
+/// a borda começa por uma palavra já escolhida, e a alternância vem depois dela.
 pub struct Search<'a> {
     lex: &'a Lexicon,
     w: usize,
     h: usize,
     size: usize,
+    opening: Opening<'a>,
     rng: &'a mut Rng,
     now: Beam,
     next: Beam,
@@ -100,6 +106,10 @@ pub struct Search<'a> {
     c: usize,
     below: usize,
     right: usize,
+    /// A letra de uma palavra do canto que cai nesta casa.
+    given: Option<usize>,
+    /// Esta casa encosta em uma palavra do canto, e por isso é dica.
+    wall: bool,
 
     // A grade da vez e o que a fronteira dela diz sobre a casa: os nós abertos na vertical e na horizontal,
     // as marcas desta coluna e das duas anteriores, e a folga sem contar esses nós.
@@ -114,7 +124,7 @@ pub struct Search<'a> {
 }
 
 impl<'a> Search<'a> {
-    pub fn new(lex: &'a Lexicon, w: usize, h: usize, size: usize, rng: &'a mut Rng) -> Self {
+    pub fn new(lex: &'a Lexicon, w: usize, h: usize, size: usize, opening: Opening<'a>, rng: &'a mut Rng) -> Self {
         let mut now = Beam::new(size, w);
         now.n = 1;
         let next = Beam::new(size, w);
@@ -123,6 +133,7 @@ impl<'a> Search<'a> {
             w,
             h,
             size,
+            opening,
             rng,
             now,
             next,
@@ -137,6 +148,8 @@ impl<'a> Search<'a> {
             c: 0,
             below: 0,
             right: 0,
+            given: None,
+            wall: false,
             s: 0,
             at: 0,
             v: 0,
@@ -154,6 +167,8 @@ impl<'a> Search<'a> {
             self.c = cell % self.w;
             self.below = self.h - 1 - self.r;
             self.right = self.w - 1 - self.c;
+            self.given = self.opening.letter(self.r, self.c);
+            self.wall = self.opening.wall(self.r, self.c);
             self.pool.clear();
             self.order.clear();
             for s in 0..self.now.n {
@@ -181,6 +196,10 @@ impl<'a> Search<'a> {
         self.slack = now.slack[s]
             - if self.v > 0 { lex.room(self.v, self.below + 1) } else { 0.0 }
             - if self.hn > 0 { lex.room(self.hn, self.right + 1) } else { 0.0 };
+        if let Some(ch) = self.given {
+            self.open(ch);
+            return;
+        }
         self.clue();
         if self.only_clue() {
             return;
@@ -193,8 +212,25 @@ impl<'a> Search<'a> {
         }
     }
 
-    /// Casas em que a letra não cabe: o canto, o que quebraria a alternância das bordas e a última linha sob uma dica sem uso.
+    /// Uma letra de palavra do canto. Na outra direção vem a dica, menos na última letra: ali nasce a palavra que cruza com ela.
+    fn open(&mut self, ch: usize) {
+        // A casa do canto pode ser de uma ou de outra: se a seguinte, na linha, também tem letra, é da deitada.
+        let across = self.r == 0 && self.opening.letter(0, self.c.max(1)).is_some();
+        let node = self.lex.child(if across { self.hn } else { self.v }.max(ROOT), ch);
+        let crossing = if self.opening.is_last(self.r, self.c) { self.lex.child(ROOT, ch) } else { 0 };
+        let (nv, nh) = if across { (crossing, node) } else { (node, crossing) };
+        let f0 = if across && crossing > 0 { MUST } else { 0 };
+        self.add(ch as u8, nv, nh, f0, self.p1, self.p2, NONE, NONE, 0.0);
+    }
+
+    /// Casas em que a letra não cabe: o canto, o contorno das palavras dele, o que quebraria a alternância das bordas e a última
+    /// linha sob uma dica sem uso.
     fn only_clue(&self) -> bool {
+        let one = |node: usize| self.lex.nodes[node].depth == 1;
+        let cut = |down, node| one(node) && self.opening.cuts(self.r, self.c, down);
+        if self.wall || cut(true, self.v) || cut(false, self.hn) {
+            return true;
+        }
         if self.r == 0 {
             return self.c == 0 || self.hn > 0;
         }
@@ -204,9 +240,8 @@ impl<'a> Search<'a> {
     /// Casas em que a dica não cabe. Na borda, ao lado de outra dica, ela quebra a alternância; na última coluna, só serve à
     /// palavra que desce, e ela pede duas casas.
     fn only_letter(&self) -> bool {
-        (self.c == 0 && self.r > 0 && self.v == 0)
-            || (self.r == 0 && self.c > 0 && self.hn == 0)
-            || (self.right == 0 && self.below < 2)
+        let edge = (self.c == 0 && self.r > 0 && self.v == 0) || (self.r == 0 && self.c > 0 && self.hn == 0);
+        (edge && !self.wall) || (self.right == 0 && self.below < 2)
     }
 
     fn clue(&mut self) {
@@ -219,15 +254,17 @@ impl<'a> Search<'a> {
         }
         let owed = if self.right > 0 { 0 } else { NEED };
         let (p1, p2, hn) = (self.p1, self.p2, self.hn);
+        let cost = CLUE_COST + if self.lex.nodes[self.v].depth == 1 { LONE_COST } else { 0.0 };
         if self.lex.nodes[hn].depth >= 2 {
             let across = self.lex.nodes[hn].end;
             if across >= 0 {
-                self.push(HASH, 0, 0, owed, p1, p2, across, down, CLUE_COST);
+                self.push(HASH, 0, 0, owed, p1, p2, across, down, cost);
             }
             return;
         }
         if let Some((f1, f2)) = self.cut_left() {
-            self.push(HASH, 0, 0, owed, f1, f2, NONE, down, CLUE_COST);
+            let cost = cost + if hn > 0 { LONE_COST } else { 0.0 };
+            self.push(HASH, 0, 0, owed, f1, f2, NONE, down, cost);
         }
     }
 
@@ -247,14 +284,18 @@ impl<'a> Search<'a> {
         if self.hn > 0 {
             return self.single(c - 1, self.p1, self.p2, self.now.v[self.at + c - 1] as usize);
         }
-        if c == 0 {
+        if c == 0 || self.opening.settled_left(self.r, c) {
             return Some((self.p1, self.p2));
         }
         self.can_serve_below(c).then_some((self.p1 | NEED, self.p2))
     }
 
-    /// Há altura para a palavra que desceria da dica à esquerda da coluna `c`? Na primeira coluna, ela dobra a esquina.
+    /// Há altura para a palavra que desceria da dica à esquerda da coluna `c`? Na primeira coluna, ela dobra a esquina. Ao lado da
+    /// palavra em pé do canto, a casa de baixo também é dica.
     fn can_serve_below(&self, c: usize) -> bool {
+        if c == 2 && self.opening.wall(self.r + 1, 1) {
+            return false;
+        }
         self.below >= if c > 1 { 2 } else { 1 }
     }
 
@@ -291,14 +332,15 @@ impl<'a> Search<'a> {
             return;
         }
         let down = if self.below == 0 && long { lex.nodes[nv].end } else { NONE };
+        let cost = if self.below == 0 && !long { LONE_COST } else { 0.0 };
         let (p1, p2, ch) = (self.p1, self.p2, ch as u8);
         if self.right > 0 {
-            self.push(ch, nv, nh, f0, p1, p2, NONE, down, 0.0);
+            self.push(ch, nv, nh, f0, p1, p2, NONE, down, cost);
         } else if lex.nodes[nh].depth >= 2 {
             let across = lex.nodes[nh].end;
-            self.push(ch, nv, 0, f0, p1, p2, across, down, 0.0);
+            self.push(ch, nv, 0, f0, p1, p2, across, down, cost);
         } else if let Some((f0, f1)) = self.single(self.c, f0, p1, nv) {
-            self.push(ch, nv, 0, f0, f1, p2, NONE, down, 0.0);
+            self.push(ch, nv, 0, f0, f1, p2, NONE, down, cost + LONE_COST);
         }
     }
 
@@ -315,6 +357,13 @@ impl<'a> Search<'a> {
         if self.right > 0 && !self.goes_on(nv, nh) {
             return;
         }
+        self.add(ch, nv, nh, f0, f1, f2, across, down, cost);
+    }
+
+    /// Guarda a grade sem conferir nada.
+    #[allow(clippy::too_many_arguments)]
+    #[inline]
+    fn add(&mut self, ch: u8, nv: usize, nh: usize, f0: u8, f1: u8, f2: u8, across: i32, down: i32, cost: f64) {
         let lex = self.lex;
         let value = |w: i32| if w >= 0 { lex.words[w as usize].value } else { 0.0 };
         let base = self.now.base[self.s] + value(across) + value(down) - cost;
@@ -474,6 +523,9 @@ impl<'a> Search<'a> {
         };
         let clues = text.iter().filter(|&&ch| ch == b'#').count();
         let mut score = -CLUE_COST * clues as f64;
+        // Quantas palavras passam por cada letra: uma ou duas.
+        let letters = text.len() - clues;
+        let mut passes = 0;
         let mut out = Vec::new();
         for down in [false, true] {
             let (lines, len) = if down { (self.w, self.h) } else { (self.h, self.w) };
@@ -486,12 +538,14 @@ impl<'a> Search<'a> {
                         let (row, col) = if down { (b, a) } else { (a, b) };
                         let word = word(part);
                         score += word.fixed;
+                        passes += part.len();
                         out.push(Placement { word: word.id as usize, down, row, col, len: part.len() });
                     }
                     b += part.len() + 1;
                 }
             }
         }
+        score -= LONE_COST * (2 * letters - passes) as f64;
         out.sort_by_key(|p| (p.row, p.col, p.down));
         Grid { words: out, score }
     }
