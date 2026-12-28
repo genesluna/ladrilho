@@ -14,7 +14,7 @@ flowchart LR
         ui <--> game
         scene <--> game
     end
-    subgraph server["Servidor em Rust · apps/server-rust"]
+    subgraph server["Servidor em Rust · apps/server"]
         socket["socket<br>uma por conexão"] --> tables["Tables<br>acha a mesa"]
         tables --> table["Table<br>uma tarefa por mesa"]
         table --> room["Room<br>regras da mesa"]
@@ -135,9 +135,9 @@ As mensagens são JSON com o tipo em `t`. A lista completa são as uniões `Clie
 
 ### Acrescentar uma mensagem
 
-1. Declare-a em `ClientMsg` ou `ServerMsg`, em `packages/shared`, e no espelho delas, em `apps/server-rust/src/contract.rs`.
+1. Declare-a em `ClientMsg` ou `ServerMsg`, em `packages/shared`, e no espelho delas, em `apps/server/src/contract.rs`.
 2. Se vem do cliente, trate-a em `Room::handle`. O tipo só garante a forma: valide os limites, a fase e quem pode pedir.
 3. Se vai para o cliente, trate-a em `apply`, no `store.ts`. Ela entrega o resultado da conferência antes da hora? Entra
    em `SPOILERS`.
 4. Se é estado da mesa, ponha-o também em `RoomView` ou `GameView`, ou quem reconecta fica sem ele.
-5. Teste a regra em `apps/server-rust/src/room/tests` e o efeito na tela em `apps/web/test`.
+5. Teste a regra em `apps/server/src/room/tests` e o efeito na tela em `apps/web/test`.

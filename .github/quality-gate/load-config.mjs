@@ -14,10 +14,10 @@ export const DEFAULTS = {
   'coverage.exclusions': '',
   'smells.globs': '*.ts,*.tsx',
   'smells.cognitiveComplexity': '15',
-  'duplication.paths': 'packages/shared/src,apps/server-rust/src,apps/web/src',
+  'duplication.paths': 'packages/shared/src,apps/server/src,apps/web/src',
   'sast.configs': 'p/typescript,p/javascript,p/security-audit',
   'sast.paths':
-    'packages/shared/src,apps/server-rust,apps/web/src,scripts,deploy,Dockerfile,.github/workflows',
+    'packages/shared/src,apps/server,apps/web/src,scripts,deploy,Dockerfile,.github/workflows',
   enforce: 'false',
 };
 

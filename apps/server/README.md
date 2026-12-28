@@ -120,7 +120,7 @@ mudança que é só de velocidade, ela precisa ficar igual.
 Para medir a espera com várias mesas começando juntas, suba o servidor e rode:
 
 ```sh
-node apps/server-rust/load.ts http://localhost:3001 10
+node apps/server/load.ts http://localhost:3001 10
 ```
 
 O terceiro número, se houver, é quanto as mesas ficam na sala de espera antes do clique, em milissegundos: com 300, o padrão, nenhuma

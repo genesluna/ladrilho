@@ -2,7 +2,7 @@
  * Quanto se espera quando várias mesas começam juntas, e se quem já está jogando sente. O último número é quanto elas ficam na
  * sala de espera antes do clique, em milissegundos: a rodada é montada nesse tempo.
  *
- *   node apps/server-rust/load.ts http://localhost:3001 10 5000
+ *   node apps/server/load.ts http://localhost:3001 10 5000
  */
 import type { ServerMsg } from '../../packages/shared/src/index.ts';
 

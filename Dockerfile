@@ -3,7 +3,7 @@
 # As etapas de construção rodam na arquitetura de quem constrói: o Rust compila para a outra sem emulação, e o cliente
 # é só JavaScript.
 
-# A versão é a do apps/server-rust/rust-toolchain.toml. É também a etapa dos testes (apps/server-rust/compose.yaml).
+# A versão é a do apps/server/rust-toolchain.toml. É também a etapa dos testes (apps/server/compose.yaml).
 FROM --platform=$BUILDPLATFORM rust:1.100.1-alpine AS tools
 RUN apk add --no-cache musl-dev && rustup component add clippy rustfmt
 
@@ -23,9 +23,9 @@ RUN set -e; \
       printf '[target.%s]\nlinker = "rust-lld"\n' "$target" >> "$CARGO_HOME/config.toml"; \
     fi
 # As dependências primeiro, com um programa vazio: mudar o nosso código não as recompila.
-COPY apps/server-rust/Cargo.toml apps/server-rust/Cargo.lock ./
+COPY apps/server/Cargo.toml apps/server/Cargo.lock ./
 RUN mkdir src && touch src/lib.rs && echo 'fn main() {}' > src/main.rs && cargo build --release --locked
-COPY apps/server-rust/src src
+COPY apps/server/src src
 # O cargo só olha a data dos arquivos, e os nossos podem ser mais antigos que o programa vazio.
 # A pasta de compilação não fica: só pesaria no cache.
 RUN touch src/lib.rs src/main.rs && cargo build --release --locked && mv target/*/release/ladrilho-server / && rm -r target

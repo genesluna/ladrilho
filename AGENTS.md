@@ -14,7 +14,7 @@ se a mudança o desmentir:
 | --- | --- |
 | Regra da mesa, pontos, dificuldade, sorteio das palavras ou cenário | [docs/SPECS.md](docs/SPECS.md) |
 | Mensagem do protocolo, estado do cliente ou divisão entre as partes | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
-| Servidor | [apps/server-rust/README.md](apps/server-rust/README.md) |
+| Servidor | [apps/server/README.md](apps/server/README.md) |
 | Tabela, consulta ou migração | [docs/DATABASE.md](docs/DATABASE.md) |
 | Nomes, datas e tempo, testes | [docs/CONVENTIONS.md](docs/CONVENTIONS.md) |
 | Palavras e dicas | [words/GUIA.md](words/GUIA.md) |
@@ -41,22 +41,22 @@ parecer exigir quebrar uma delas, pare e pergunte.
 7. **As páginas abrem uma por vez.** A próxima só sai do servidor quando todas as palavras da atual foram
    confirmadas (`Room::turn_page`). Até lá o cliente sabe apenas que ela existe (`PuzzleView.pages`).
 8. **Migrações só se acrescentam.** Nunca edite, remova ou reordene um item de `MIGRATIONS` em
-   `apps/server-rust/src/db.rs`: a posição na lista é o identificador gravado no banco.
+   `apps/server/src/db.rs`: a posição na lista é o identificador gravado no banco.
 
 ## Onde fica cada coisa
 
 | Caminho | Papel |
 | --- | --- |
 | `packages/shared/src/index.ts` | Contrato entre cliente e servidor: mensagens, constantes, geometria da grade |
-| `apps/server-rust/src/room.rs` | Todas as regras de uma mesa |
-| `apps/server-rust/src/table.rs` e `tables.rs` | Quem está em qual mesa, reconexão, servidores de voz |
-| `apps/server-rust/src/socket.rs` | WebSocket em `/ws`: limite de mensagens e leitura do protocolo |
-| `apps/server-rust/src/contract.rs` | O espelho, em Rust, de `packages/shared` |
-| `apps/server-rust/src/engine/` | Gerador das grades: `lexicon.rs` dá nota às palavras, `search.rs` busca a grade. Não conhece servidor, tela nem banco |
-| `apps/server-rust/src/words/` e `db.rs` | Leitura dos arquivos, sorteio, histórico, ranking e tabelas |
+| `apps/server/src/room.rs` | Todas as regras de uma mesa |
+| `apps/server/src/table.rs` e `tables.rs` | Quem está em qual mesa, reconexão, servidores de voz |
+| `apps/server/src/socket.rs` | WebSocket em `/ws`: limite de mensagens e leitura do protocolo |
+| `apps/server/src/contract.rs` | O espelho, em Rust, de `packages/shared` |
+| `apps/server/src/engine/` | Gerador das grades: `lexicon.rs` dá nota às palavras, `search.rs` busca a grade. Não conhece servidor, tela nem banco |
+| `apps/server/src/words/` e `db.rs` | Leitura dos arquivos, sorteio, histórico, ranking e tabelas |
 | `words/*.txt` | Banco de palavras |
-| `apps/server-rust/examples/` | As medidas do sorteio e do gerador: `bench.rs`, `levels.rs` e `repeat.rs` |
-| `apps/server-rust/examples/words/` | Ferramentas de quem escreve dicas |
+| `apps/server/examples/` | As medidas do sorteio e do gerador: `bench.rs`, `levels.rs` e `repeat.rs` |
+| `apps/server/examples/words/` | Ferramentas de quem escreve dicas |
 | `apps/web/src/game/` | Estado, rede, teclado, som e voz |
 | `apps/web/src/scene/` | Cena 3D |
 | `apps/web/src/ui/` | Telas e painéis em React |
@@ -99,7 +99,7 @@ Estas mudanças pedem a comparação de um comando antes e depois; o porquê est
 - **`Room` é pura:** não importa tokio, axum nem banco. Relógio e sorteio entram por argumento, o que ela quer do mundo sai
   como `Effect`, e é assim que os testes a controlam.
 - **Cada mesa é uma tarefa com uma fila.** Só ela mexe no próprio estado: nada de tranca em volta de uma mesa, nem de conta
-  demorada dentro dela. O porquê está no [README](apps/server-rust/README.md#como-uma-mesa-funciona).
+  demorada dentro dela. O porquê está no [README](apps/server/README.md#como-uma-mesa-funciona).
 - **Mensagem do protocolo muda em dois lugares:** `packages/shared` e `contract.rs`. Um teste do Rust compara as listas.
 - **O servidor é a autoridade.** Tudo o que chega do cliente é suspeito: valide em `Room::handle`.
 - **Em TypeScript, imports relativos levam a extensão `.ts`** (ou `.tsx`).

@@ -20,11 +20,11 @@ pnpm dev
 ```
 
 Abra <http://localhost:5173>. O servidor fica na porta 3001, e o Vite repassa `/ws` e `/api` para ele. Na primeira vez, ele
-demora uns dois minutos para compilar. Depois, ao salvar um arquivo em `apps/server-rust/src`, é refeito sozinho em cerca de
+demora uns dois minutos para compilar. Depois, ao salvar um arquivo em `apps/server/src`, é refeito sozinho em cerca de
 meio minuto, e as mesas abertas se perdem.
 
 O banco é só do desenvolvimento e continua entre uma vez e outra. Para recomeçar do zero:
-`docker compose -f apps/server-rust/compose.yaml down -v`.
+`docker compose -f apps/server/compose.yaml down -v`.
 
 O servidor e as ferramentas das palavras são em Rust e rodam no Docker: não é preciso instalar o Rust.
 
@@ -158,7 +158,7 @@ docker compose start app
 | Pasta | O que é |
 | --- | --- |
 | `apps/web` | Cliente: Vite, React e three.js |
-| `apps/server-rust` | Servidor em Rust: WebSocket, regras da mesa, gerador das grades, Postgres; em produção também entrega o cliente ([README](apps/server-rust/README.md)) |
+| `apps/server` | Servidor em Rust: WebSocket, regras da mesa, gerador das grades, Postgres; em produção também entrega o cliente ([README](apps/server/README.md)) |
 | `words` | Banco de palavras, um arquivo por tema ([guia](words/GUIA.md)) |
 | `packages/shared` | Protocolo e constantes comuns ao cliente e ao servidor |
 | `e2e` | Roteiros de Playwright |
