@@ -8,6 +8,13 @@ const ROOM: usize = 7;
 /// Menor lado para duas palavras na borda. Na folha dividida, elas deixariam letras demais sem cruzamento.
 const ROOM_FOR_TWO: usize = 11;
 
+/// Até onde a preferência pelo nível pedido pesa. Sem teto, o nível difícil só poria difíceis na borda, onde quase não há
+/// cruzamento para ajudar.
+const FIT_TOP: f64 = 3.0;
+/// Em quantos pontos de preferência a palavra sai quase três vezes mais. Com este valor, a borda fica com a mesma proporção de
+/// níveis do resto da grade.
+const FIT_PULL: f64 = 1.5;
+
 /// Como a grade começa. Sem variar, eram sempre uma palavra em pé na primeira linha e uma deitada na primeira coluna.
 #[derive(Clone, Copy, PartialEq)]
 pub enum Corner {
@@ -42,7 +49,7 @@ pub struct Opening<'a> {
 }
 
 impl<'a> Opening<'a> {
-    /// Sorteia as palavras do canto pelo peso: as do tema saem mais, e as cansadas, menos.
+    /// Sorteia as palavras do canto: as do tema e as do nível pedido saem mais, e as cansadas, menos.
     pub fn draw(corner: Corner, lex: &Lexicon, list: &[Candidate<'a>], rng: &mut Rng) -> Self {
         let mut word = |not| pick(not, lex, list, rng);
         match corner {
@@ -100,7 +107,13 @@ fn pick<'a>(not: &[u8], lex: &Lexicon, list: &[Candidate<'a>], rng: &mut Rng) ->
     // Primeiro o tamanho: no banco há bem mais palavras de quatro letras que de três.
     let size = SIZES[rng.dice(SIZES.len())];
     let starts = |grid: &[u8]| lex.nodes[ROOT].mask & (1 << (grid[size - 1] - b'A')) != 0;
-    let words = || lex.words.iter().map(|word| (list[word.id as usize].grid, word.weight));
+    let words = || {
+        lex.words.iter().map(|word| {
+            let Candidate { grid, fit, .. } = list[word.id as usize];
+            // O peso já desconta a nota negativa, que é a do cansaço.
+            (grid, word.weight * (fit.clamp(0.0, FIT_TOP) / FIT_PULL).exp())
+        })
+    };
     let fits = || words().filter(|(grid, _)| grid.len() == size && *grid != not && starts(grid));
     let mut left = rng.float() * fits().map(|(_, weight)| weight).sum::<f64>();
     let chosen = fits().find(|(_, weight)| {

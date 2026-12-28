@@ -237,6 +237,25 @@ fn a_grade_comeca_de_varios_jeitos_e_nenhum_domina() {
     }
 }
 
+#[test]
+fn a_borda_prefere_o_nivel_pedido() {
+    let mut deal = deal_of("mistura");
+    // Metade do banco é do nível pedido, e a outra metade, de um que só completa.
+    for (k, word) in deal.iter_mut().enumerate() {
+        word.fit = if k % 2 == 0 { 3.0 } else { 0.0 };
+    }
+    let (mut wanted, mut all) = (0, 0);
+    for seed in 0..60 {
+        for (word, p) in make(&deal, 11, 7, seed).words {
+            if if p.down { p.col == 0 } else { p.row == 0 } {
+                all += 1;
+                wanted += usize::from(word.fit > 0.0);
+            }
+        }
+    }
+    assert!(all >= 20 && wanted * 4 >= all * 3, "{wanted} de {all}");
+}
+
 /// Em cem letras, quantas fazem parte de duas palavras.
 fn crossed(g: &Layout) -> f64 {
     let mut passes: HashMap<(usize, usize), usize> = HashMap::new();
