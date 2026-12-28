@@ -85,6 +85,8 @@ function Backdrop() {
 function Quality({ onLimit }: { onLimit: (limit: number | null) => void }) {
   const sharpness = useRef(new Sharpness());
   useFrame((s, dt) => {
+    // Escondida, a aba desenha devagar por economia, e não por cansaço.
+    if (document.hidden) return;
     const { limit } = sharpness.current;
     sharpness.current.tick(dt, s.viewport.dpr);
     if (sharpness.current.limit !== limit) onLimit(sharpness.current.limit);
