@@ -225,8 +225,8 @@ A rodada é montada enquanto a mesa se prepara, na sala de espera e no resultado
 - Mudou alguma dessas coisas, ela é descartada, e outra é montada para a mesa como ficou.
 - Pronta há mais de 10 minutos (`FRESH`), ela não serve mais, porque o grupo pode ter jogado em outra mesa. O clique monta outra.
 - O clique no meio da montagem não recomeça nada: a rodada passa à frente das que ninguém pediu ainda.
-- Num PC, com o servidor em dois núcleos, o clique caiu de 0,3 s para 1 ms quando a rodada já estava pronta. Com dez mesas
-  prontas, a última começou em 3 ms, e não em 1,1 s.
+- Na VPS, com a rodada pronta, a partida abre em 1 a 2 ms depois do clique, e não em 0,5 a 0,8 s. Com dez mesas prontas, a
+  última abre em 9 ms, e não em 2,3 s.
 - Ninguém na mesa fica sabendo que ela existe. As palavras dela só contam como vistas quando a página abre.
 
 ## Cenários
