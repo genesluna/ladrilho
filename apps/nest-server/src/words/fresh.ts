@@ -45,8 +45,7 @@ export function echoes(before: Source[], now: Source[]): Finding[] {
 }
 
 /** O banco como estava quando a branch saiu de `ref`. */
-function wordsAt(ref: string): Source[] {
-  const cwd = fileURLToPath(new URL('.', import.meta.url));
+export function wordsAt(ref: string, cwd = fileURLToPath(new URL('.', import.meta.url))): Source[] {
   const git = (...args: string[]) =>
     execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 1 << 26 });
   const base = git('merge-base', ref, 'HEAD').trim();
