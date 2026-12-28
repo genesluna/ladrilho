@@ -439,7 +439,6 @@ describe('the exclusions configured in quality-gate.properties', () => {
       'apps/web/src/ui/Play.test.tsx',
       'apps/nest-server/src/main.ts',
       'apps/web/src/main.tsx',
-      'apps/nest-server/src/words/check.ts',
       'packages/engine/src/bench.ts',
       'apps/web/src/scene/Boards.tsx',
     ]) {

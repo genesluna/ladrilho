@@ -48,7 +48,7 @@ A nota é do par resposta e dica, para quem resolve revista e não é especialis
 A partida leve não usa palavra de nível 3. Por isso todo tema precisa de boa parte das curtas nos níveis 1 e 2.
 
 ## Conferir
-`pnpm --filter @ladrilho/nest-server words <tema>` mostra o arquivo e a linha de cada caso. Com um tema, ele ainda compara com o
+`pnpm words check <tema>` mostra o arquivo e a linha de cada caso. Com um tema, ele ainda compara com o
 banco inteiro; sem tema, confere tudo.
 
 - **Problema (`!`), que reprova:** repetição, tamanho, dica que entrega a resposta e a mesma dica para duas respostas do

@@ -69,7 +69,7 @@ mínimo: a dica precisa estar no nível das [melhores que já temos](../apps/nes
 
 | Mexeu em | Compare antes e depois |
 | --- | --- |
-| Palavras e dicas | `pnpm --filter @ladrilho/nest-server words <tema>` não aponta problemas, nem `words:new` |
+| Palavras e dicas | `pnpm words check <tema>` não aponta problemas, nem `pnpm words:new` |
 | Níveis ou tabela `FIT` | `pnpm cargo run --release --example levels dev qa` |
 | Rodízio, custo das curtas ou muitas curtas novas | `pnpm cargo run --release --example repeat dev+qa+gestao 2 20 2` e `… 168` (horas entre rodadas) |
 | Gerador | `pnpm cargo run --release --example bench` |
@@ -108,9 +108,9 @@ Para entrar, ele precisa de uma aprovação e destas verificações:
 
 | Verificação | O que confere |
 | --- | --- |
-| `testes` | no TypeScript: formatação, linter, tipos, testes e se as dicas novas repetem a ideia de outra |
+| `testes` | no TypeScript: formatação, linter, tipos e testes |
 | `titulo` | se o título segue o formato |
-| `gate / quality-gate` | o servidor em Rust (formatação, clippy, testes e, se o PR muda algo que entra na imagem, se ela sobe), code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
+| `gate / quality-gate` | o servidor (formatação, clippy, testes e, se o PR muda algo que entra na imagem, se ela sobe), as dicas (as regras e se as novas repetem a ideia de outra), code smells, duplicação e segurança bloqueiam; a cobertura só avisa |
 
 No seu primeiro PR vindo de um fork, elas só rodam depois que alguém do projeto autoriza. Os detalhes do gate estão no
 [README dele](../.github/quality-gate/README.md).

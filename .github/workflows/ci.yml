@@ -35,11 +35,6 @@ jobs:
       - run: pnpm lint
       - run: pnpm check
       - run: pnpm test:qg
-      # Só as dicas que o PR acrescenta: as antigas parecidas entre si não reprovam ninguém.
-      - if: github.base_ref == 'dev'
-        env:
-          ALVO: ${{ github.event.pull_request.base.sha }}
-        run: pnpm --filter @ladrilho/nest-server words:new "$ALVO"
       - if: github.base_ref != 'dev'
         run: pnpm test
       # Num PR para a dev, as suítes rodam uma vez só, já medindo a cobertura para o quality gate.
@@ -89,8 +84,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          # O commit do PR e o da dev de que ele parte, para saber o que mudou.
-          fetch-depth: 2
+          # Com o histórico, dá para saber o que o PR mudou na imagem e nas dicas.
+          fetch-depth: 0
       # A versão e os componentes vêm do rust-toolchain.toml.
       - run: rustup toolchain install
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
@@ -99,6 +94,11 @@ jobs:
       - run: cargo fmt --check
       - run: cargo clippy --locked --all-targets -- -D warnings
       - run: cargo test --locked
+      # Só as dicas que o PR acrescenta: as antigas parecidas entre si não reprovam ninguém.
+      - if: github.base_ref == 'dev'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: node ../../scripts/words-base.mjs && cargo run -q --locked --profile test --example words new
       # Num PR para a dev, a imagem só é montada quando muda algo que entra nela: o que o Dockerfile copia, e como ela sobe.
       # Se a lista ficar para trás, o PR da dev para a main ainda a monta sempre. Na dúvida, o git falha e ela é montada.
       - id: imagem

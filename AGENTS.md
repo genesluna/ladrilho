@@ -56,7 +56,7 @@ parecer exigir quebrar uma delas, pare e pergunte.
 | `apps/server-rust/src/words/` e `db.rs` | Leitura dos arquivos, sorteio, histórico, ranking e tabelas |
 | `apps/nest-server/words/*.txt` | Banco de palavras |
 | `apps/server-rust/examples/` | As medidas do sorteio e do gerador: `bench.rs`, `levels.rs` e `repeat.rs` |
-| `apps/nest-server/src/words/` | Ferramentas de quem escreve dicas |
+| `apps/server-rust/examples/words/` | Ferramentas de quem escreve dicas |
 | `packages/engine/` | Gerador antigo, em TypeScript, usado só pelo servidor antigo |
 | `apps/nest-server/` (o resto) | O servidor antigo, em NestJS, **depreciado**. Nada novo entra ali: veja o [README](apps/nest-server/README.md) |
 | `apps/web/src/game/` | Estado, rede, teclado, som e voz |
@@ -71,12 +71,12 @@ pnpm format                                     # formata tudo com o Prettier; o
 pnpm lint                                       # erros que os tipos não pegam e os code smells do quality gate
 pnpm check                                      # tipos em todos os pacotes
 pnpm test                                       # cliente, palavras e ferramentas
-pnpm cargo test                                 # o servidor; `pnpm cargo test room` roda só os de `room`
+pnpm cargo test                                 # o servidor e as dicas; `pnpm cargo test room` roda só os de `room`
 pnpm cargo fmt                                  # formata o Rust
 pnpm cargo clippy --all-targets                 # o linter do Rust
-pnpm --filter @ladrilho/nest-server words dev qa   # confere as dicas desses temas
-pnpm --filter @ladrilho/nest-server words:new      # as dicas novas repetem a ideia de outra?
-pnpm --filter @ladrilho/nest-server batch dev .data/lotes/dev-1  # passa um lote de candidatas pelos filtros do guia
+pnpm words check dev qa                         # confere as dicas desses temas
+pnpm words:new                                  # as dicas novas repetem a ideia de outra?
+pnpm words batch dev .data/lotes/dev-1          # passa um lote de candidatas pelos filtros do guia
 pnpm cargo run --release --example levels dev qa  # o que cada dificuldade põe na grade
 pnpm cargo run --release --example repeat dev+qa+gestao 2 20 168  # quanto as palavras se repetem em 20 rodadas, uma por semana
 pnpm votes                                      # as dicas que travaram uma mesa ou receberam voto ruim, com o `pnpm dev` rodando

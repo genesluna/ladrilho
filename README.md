@@ -26,8 +26,7 @@ meio minuto, e as mesas abertas se perdem.
 O banco é só do desenvolvimento e continua entre uma vez e outra. Para recomeçar do zero:
 `docker compose -f apps/server-rust/compose.yaml down -v`.
 
-Só vai mexer em palavras e dicas? O Docker não é preciso: as ferramentas delas rodam no Node. Só as medidas do
-sorteio e do gerador, `bench`, `levels` e `repeat`, rodam nele.
+O servidor e as ferramentas das palavras são em Rust e rodam no Docker: não é preciso instalar o Rust.
 
 Para jogar com mais gente na mesma máquina, abra o convite em outras abas: cada aba é um jogador.
 Não use "duplicar aba", que copia a sessão e toma o lugar da original.
@@ -39,8 +38,8 @@ pnpm format                               # formata o código com o Prettier
 pnpm lint                                 # erros que os tipos não pegam
 pnpm check                                # tipos
 pnpm test                                 # cliente, palavras e ferramentas
-pnpm cargo test                           # o servidor: regras da mesa, sorteio, gerador e banco
-pnpm --filter @ladrilho/nest-server words # confere as dicas; aceita nomes de temas
+pnpm cargo test                           # o servidor e as dicas: regras da mesa, sorteio, gerador e banco
+pnpm words check                          # confere as dicas; aceita nomes de temas
 ```
 
 Em `e2e/` há roteiros de Playwright que abrem o jogo no Chrome instalado e fotografam as telas.
