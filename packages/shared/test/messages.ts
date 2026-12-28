@@ -79,7 +79,7 @@ export const SERVER = [
 
 // prettier-ignore
 export const CLIENT = [
-  { "t": "join", "code": "BSGS", "name": "Ana", "color": 3, "avatar": 41, "token": "segredo", "person": "navegador" },
+  { "t": "join", "v": 2, "code": "BSGS", "name": "Ana", "color": 3, "avatar": 41, "token": "segredo", "person": "navegador" },
   { "t": "leave" },
   { "t": "look", "color": 3, "avatar": 41 },
   { "t": "options", "themes": ["dev", "qa"], "pages": ["inteira", "dividida"], "level": 2, "scenery": "auto",

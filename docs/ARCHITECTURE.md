@@ -62,6 +62,12 @@ O banco de palavras fica em `words/`, na raiz, um arquivo por tema. O servidor o
 
 Os endereços HTTP estão em `web.rs`: `/health`, `/api/ranking` e `/api/mesa/{code}`, que diz de quem é o convite.
 
+Cada aba diz a versão da conversa que conhece (`PROTOCOL`, em `packages/shared` e em `contract.rs`) ao entrar numa mesa e ao
+consultar um convite. Se não é a do servidor, ela não entra e mostra o aviso para recarregar a página. Suba o número quando uma aba
+que ficou aberta fosse entender errado o que o servidor novo envia: um campo que mudou de sentido ou uma grade que ela não sabe
+desenhar. Um campo a mais, que ela só ignora, não pede isso. Até a 0.5.0 a aba não dizia a versão. Para que ela mostre o aviso, a
+consulta do convite lhe responde que a mesa está aberta.
+
 O gerador faz uma busca em feixe, casa a casa. Como ela ocupa um núcleo por mais de 100 ms, roda numa thread
 só dela (`words/generator.rs`), uma rodada por vez, e o outro núcleo da VPS fica para quem está jogando. Se nenhuma
 tentativa fecha, quem é anfitrião recebe um erro e pode tentar de novo.

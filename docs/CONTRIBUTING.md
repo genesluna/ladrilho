@@ -128,7 +128,8 @@ A mudança chega ao jogo na próxima versão, não na hora do merge: o caminho e
 - **Celular na mesma rede:** `http://IP-DA-MÁQUINA:5173` funciona para jogar, mas sem microfone, que exige HTTPS fora do
   `localhost`.
 - **Lugares preenchidos por script:** o Node já traz `WebSocket`. Conecte em `ws://localhost:3001/ws` e envie
-  `{"t":"join","name":"Bia","color":1,"avatar":2,"code":"ABCD"}`; o jogador fica na mesa enquanto a conexão durar.
+  `{"t":"join","v":2,"name":"Bia","color":1,"avatar":2,"code":"ABCD"}`, com o `PROTOCOL` atual em `v`; o jogador fica na mesa
+  enquanto a conexão durar.
 - **Estado no console:** em desenvolvimento, `window.ladrilho.useStore.getState()`.
 
 ### Roteiros

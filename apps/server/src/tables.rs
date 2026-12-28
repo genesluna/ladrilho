@@ -6,7 +6,7 @@ use rand::seq::IndexedRandom;
 use tokio::sync::mpsc::UnboundedSender;
 use tokio::sync::oneshot;
 
-use crate::contract::{ClientMsg, IceServer, Invitation, Join, PlayerId};
+use crate::contract::{ClientMsg, IceServer, Invitation, Join, PROTOCOL, PlayerId};
 use crate::socket::{Conn, encode};
 use crate::table::{Event, Refusal, Table};
 use crate::words::Library;
@@ -64,6 +64,11 @@ impl Tables {
     pub async fn join(self: &Arc<Self>, conn: &Conn, join: Join) -> Option<Seat> {
         // Com a conexão se fechando, a pessoa ganharia o lugar e a página contaria como vista sem que nada chegasse a ela.
         if !conn.is_open() {
+            return None;
+        }
+        // Uma aba de outra versão desenharia a grade errada. Esta recusa até a 0.5.0 sabe mostrar.
+        if join.v != Some(PROTOCOL) {
+            conn.send(encode(&Refusal::Outdated.into()));
             return None;
         }
         let table = self.find(&join);

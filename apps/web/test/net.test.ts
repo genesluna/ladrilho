@@ -1,4 +1,4 @@
-import type { ClientMsg, RoomView, ServerMsg } from '@ladrilho/shared';
+import { PROTOCOL, type ClientMsg, type RoomView, type ServerMsg } from '@ladrilho/shared';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { get } from '../src/game/store.ts';
 import { ANA, GATO, reset, room, TEMPO, WORDS } from './round.ts';
@@ -63,6 +63,24 @@ function blink(view: RoomView, meanwhile = () => {}, you = ANA.id) {
   vi.advanceTimersByTime(1000);
   now().accept(view, you);
 }
+
+describe('aba de outra versão', () => {
+  it('diz a versão ao entrar', () => {
+    now().onopen();
+    expect(now().sent).toContainEqual(expect.objectContaining({ t: 'join', v: PROTOCOL }));
+  });
+
+  it('recusada ao voltar, mostra o aviso e para de tentar', () => {
+    now().drop();
+    vi.advanceTimersByTime(1000);
+    const text = 'Recarregue a página.';
+    now().onmessage({ data: JSON.stringify({ t: 'error', code: 'outdated', text }) });
+    const tries = Socket.all.length;
+    vi.advanceTimersByTime(120_000);
+    expect(Socket.all.length).toBe(tries);
+    expect(get()).toMatchObject({ conn: 'idle', game: null, error: text, outdated: true });
+  });
+});
 
 describe('voto na dica com a conexão caindo', () => {
   it('dado sem conexão, vai quando ela volta', () => {

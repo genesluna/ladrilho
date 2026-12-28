@@ -73,6 +73,8 @@ export interface Trouble {
 interface State {
   conn: 'idle' | 'connecting' | 'open' | 'lost';
   error: string | null;
+  /** O servidor já é de uma versão que esta aba não entende. Só recarregar a página resolve. */
+  outdated: boolean;
   me: string;
   code: string;
   host: string;
@@ -111,6 +113,7 @@ interface State {
 export const useStore = create<State>(() => ({
   conn: 'idle',
   error: null,
+  outdated: false,
   me: '',
   code: '',
   host: '',
@@ -510,7 +513,11 @@ function take(msg: ServerMsg) {
     case 'welcome':
       return enter(msg.room, msg.you, msg.ice);
     case 'error':
-      return set({ error: msg.text, dealing: false });
+      return set({
+        error: msg.text,
+        dealing: false,
+        outdated: s.outdated || msg.code === 'outdated',
+      });
     case 'player':
       return takePlayer(msg);
     case 'left':

@@ -1,5 +1,6 @@
 // Uso: node crowd.mjs <pasta> — mesa cheia (12 pessoas) no computador e no celular, e o ranking.
 import { chromium } from '@playwright/test';
+import { PROTOCOL } from '../packages/shared/src/index.ts';
 const out = process.argv[2];
 const b = await chromium.launch({
   channel: 'chrome',
@@ -42,7 +43,7 @@ for (const [i, n] of [
 ].entries()) {
   const w = new WebSocket('ws://localhost:3001/ws');
   await new Promise((r) => (w.onopen = r));
-  w.send(JSON.stringify({ t: 'join', name: n, color: i, code }));
+  w.send(JSON.stringify({ t: 'join', v: PROTOCOL, name: n, color: i, code }));
 }
 const p = await open(
   { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
@@ -54,7 +55,7 @@ await a.waitForFunction(() => window.ladrilho.useStore.getState().players.length
 const late = new WebSocket('ws://localhost:3001/ws');
 await new Promise((r) => (late.onopen = r));
 const refused = new Promise((r) => (late.onmessage = (m) => r(JSON.parse(m.data).code)));
-late.send(JSON.stringify({ t: 'join', name: 'Lia', color: 0, code }));
+late.send(JSON.stringify({ t: 'join', v: PROTOCOL, name: 'Lia', color: 0, code }));
 console.log('a pessoa 13:', await Promise.race([refused, a.waitForTimeout(3000)]));
 await a.waitForTimeout(2500);
 console.log(
