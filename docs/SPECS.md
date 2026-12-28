@@ -210,8 +210,9 @@ descansada e no nível pedido, e desce com as de duas e três letras, com as cas
 para a mesa.
 As cinco começam do mesmo jeito: se cada uma tivesse o seu, o que costuma dar nota maior sairia mais que os outros.
 
-Cada letra sem cruzamento custa `LONE_COST`, no gerador. Com ele, na Mistura, cruzam de 86% a 88% das letras da folha inteira e
-de 82% a 83% das da dividida. Um custo maior traz mais cruzamento, mas também mais respostas curtas e mais repetição.
+Cada letra sem cruzamento custa `LONE_COST`, no gerador. Com ele em 8, na Mistura e no médio, cruzam em média 86% das letras da
+folha inteira e 82% das da dividida, ou 81% quando ela começa com uma palavra na borda. Com 4, seriam 85%, 80% e 79%, com uma
+resposta de duas letras a menos por rodada.
 
 Se alguém de outra mesa já clicou e espera na fila, o servidor para de comparar e fica com a melhor que já tem: a espera pesa
 mais que uma grade um pouco melhor. Em 60 rodadas de três grades, no médio e sem histórico:
