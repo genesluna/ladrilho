@@ -200,13 +200,22 @@ descansada e no nível pedido, e desce com as de duas e três letras e com as ca
 Se outra mesa espera na fila, o servidor para de comparar e fica com a melhor que já tem: a espera pesa mais que uma grade um pouco
 melhor. Em 60 rodadas de três grades, no médio e sem histórico:
 
-| Grades por lugar | Respostas de duas letras | Palavras do tema |
+| Grades por lugar | Respostas de duas letras | Palavras do tema ou preferidas da Mistura |
 | --- | --- | --- |
-| 1 | 11,4 | 59,3 de 111 |
-| 3 | 8,7 | 60,9 de 109 |
-| 5 | 7,9 | 61,8 de 109 |
+| 1 | 11,4 | 81,3 de 111 |
+| 3 | 8,7 | 83,8 de 109 |
+| 5 | 7,9 | 84,7 de 109 |
 
-O `bench` refaz a conta: `pnpm cargo run --release --example bench 60 3` compara três.
+A repetição também cai, porque a grade com palavra cansada tem nota menor. Em 20 rodadas de Código, Qualidade e Projetos, no médio,
+média de seis execuções:
+
+| | Várias numa noite, 1 grade | 5 grades | Uma por semana, 1 grade | 5 grades |
+| --- | --- | --- | --- | --- |
+| Palavras que voltam em até 5 rodadas | 37 | 10 | 40 | 23 |
+| Dessas, com dica já vista | 4 | 1 | 5 | 4 |
+| Palavras do tema, nas 5 últimas rodadas | 36% | 38% | 53% | 58% |
+
+Para refazer as contas com três, o número de grades é o último argumento: `bench 60 3` e `repeat dev+qa+gestao 2 20 168 3`.
 
 ## Cenários
 

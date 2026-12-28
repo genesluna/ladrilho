@@ -51,21 +51,3 @@ fn linha_estragada_no_postgres_fica_de_fora_e_as_outras_continuam() {
     assert_eq!(bank.clues.iter().map(|c| c.grid.as_str()).collect::<Vec<_>>(), ["LUA"]);
     assert_eq!(bank.draw(&ask(vec!["dev"], 2, vec![]), &mut Rng::new(1)).len(), 1);
 }
-
-/// `levels` e `repeat` ainda medem o sorteio em TypeScript: com outros números, diriam uma coisa e o jogo faria outra.
-#[test]
-fn os_pesos_do_sorteio_sao_os_que_as_ferramentas_medem() {
-    let theirs = include_str!("../../../../nest-server/src/words/words.service.ts");
-    for (name, ours) in
-        [("TIRED", TIRED), ("REST_DAYS", REST_DAYS), ("HALF", HALF), ("ON_THEME", ON_THEME), ("SEEN", SEEN)]
-    {
-        assert!(theirs.contains(&format!("\nconst {name} = {ours};")), "{name} mudou só de um lado");
-    }
-    for (row, party) in FIT.iter().zip(1..) {
-        let cell =
-            |(fit, word): (&Option<f64>, u8)| format!("{word}: {}", fit.map_or("null".into(), |f| f.to_string()));
-        let row: Vec<String> = row.iter().zip(1..).map(cell).collect();
-        let line = format!("  {party}: {{ {} }},", row.join(", "));
-        assert!(theirs.contains(&line), "FIT mudou só de um lado: {line}");
-    }
-}

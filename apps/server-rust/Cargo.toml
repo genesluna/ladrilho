@@ -19,6 +19,13 @@ unicode-normalization = "0.1"
 [dev-dependencies]
 tokio = { version = "1", features = ["io-util", "test-util"] }
 
+# As contas do `repeat` têm testes, e o `cargo test` só roda os de um exemplo se ele pedir. O caminho vai escrito porque o
+# Dockerfile compila as dependências sem esta pasta.
+[[example]]
+name = "repeat"
+path = "examples/repeat.rs"
+test = true
+
 # O motor sem otimização leva minutos nos testes.
 [profile.test]
 opt-level = 2

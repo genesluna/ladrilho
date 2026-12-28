@@ -12,9 +12,7 @@
     "coverage": "vitest run --coverage --coverage.reporter=lcov --coverage.include=src/** --testTimeout=30000",
     "words": "tsx src/words/check.ts",
     "words:new": "tsx src/words/fresh.ts",
-    "batch": "tsx src/words/batch.ts",
-    "levels": "tsx src/words/levels.ts",
-    "repeat": "tsx src/words/repeat.ts"
+    "batch": "tsx src/words/batch.ts"
   },
   "dependencies": {
     "@nestjs/common": "^12.7.6",

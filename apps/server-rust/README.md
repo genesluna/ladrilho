@@ -94,11 +94,21 @@ migrações de verdade. Os de mesa usam o relógio parado do tokio: cinco minuto
 Alguns leem o lado de fora da pasta, e quebram quando os dois se separam:
 
 - `contract.rs` contra as listas de `packages/shared`;
-- `db.rs` contra as migrações do servidor antigo, que os bancos já têm aplicadas;
-- `words/bank/tests.rs` contra os números do sorteio em TypeScript.
+- `db.rs` contra as migrações do servidor antigo, que os bancos já têm aplicadas.
 
-**Mexeu no gerador?** Rode `pnpm cargo run --release --example bench` antes e depois. A última linha, a impressão, só muda se alguma grade
-mudar: numa mudança que é só de velocidade, ela precisa ficar igual. O gerador em TypeScript ficou para trás de propósito.
+## Medir o gerador
+
+Três comandos jogam rodadas com o sorteio e o gerador do jogo, só na memória. Quando rodá-los e o que olhar está em
+[SPECS.md](../../docs/SPECS.md#palavras):
+
+```sh
+pnpm cargo run --release --example bench                           # o tempo, e o que vai para a grade
+pnpm cargo run --release --example levels dev qa                   # o que cada dificuldade põe na grade
+pnpm cargo run --release --example repeat dev+qa+gestao 2 20 168   # temas, nível, rodadas e horas entre elas
+```
+
+O tempo que eles mostram é o da sua máquina, e não o da VPS. A última linha do `bench`, a impressão, só muda se alguma grade mudar: numa
+mudança que é só de velocidade, ela precisa ficar igual.
 
 ## Desempenho
 
