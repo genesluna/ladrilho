@@ -28,7 +28,8 @@ flowchart LR
 ```
 
 O contrato entre os dois lados, com as mensagens, as constantes e a geometria da grade, fica em `packages/shared`. O cliente
-o usa direto, e o servidor tem um espelho dele em `contract.rs`; um teste acusa se as listas se separarem.
+o usa direto, e o servidor tem um espelho dele em `contract.rs`; um teste acusa se as listas ou o formato das mensagens se
+separarem.
 
 Em produção é um processo só: o servidor também entrega o cliente compilado.
 
@@ -136,6 +137,8 @@ As mensagens são JSON com o tipo em `t`. A lista completa são as uniões `Clie
 ### Acrescentar uma mensagem
 
 1. Declare-a em `ClientMsg` ou `ServerMsg`, em `packages/shared`, e no espelho delas, em `apps/server/src/contract.rs`.
+   Junte um exemplo com todos os campos em `packages/shared/test/messages.ts`: o `pnpm check` o confere contra os tipos do cliente,
+   e o `pnpm cargo test`, contra o servidor. Um campo novo também entra lá.
 2. Se vem do cliente, trate-a em `Room::handle`. O tipo só garante a forma: valide os limites, a fase e quem pode pedir.
 3. Se vai para o cliente, trate-a em `apply`, no `store.ts`. Ela entrega o resultado da conferência antes da hora? Entra
    em `SPOILERS`.
