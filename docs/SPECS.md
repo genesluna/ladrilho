@@ -38,7 +38,7 @@ stateDiagram-v2
 
 ### Queda e volta
 
-Quem perde a conexão mantém o lugar e os pontos por um tempo, que depende da fase (`GRACE`, em `rooms.service.ts`):
+Quem perde a conexão mantém o lugar e os pontos por um tempo, que depende da fase (`grace`, em `table.rs`):
 
 | Fase | Tempo para voltar |
 | --- | --- |
@@ -108,7 +108,7 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
   errados, letras reveladas e pedidos de ajuda. Um botão mostra todas as outras.
 - Só dá para votar em palavra já resolvida. O voto não vale pontos, ninguém na mesa o vê, e votar de novo troca o anterior.
 - Só as primeiras 48 pessoas diferentes de cada mesa têm o voto gravado (`LATE`), pelo mesmo motivo do rodízio.
-- `pnpm --filter @ladrilho/server votes` lista as dicas a rever. A que foi reescrita ou saiu do arquivo some da lista.
+- `pnpm votes`, com o `pnpm dev` rodando, lista as dicas a rever. A que foi reescrita ou saiu do arquivo some da lista.
 
 ## Ranking
 
@@ -126,12 +126,12 @@ jurava que era aquilo. A mesa inteira assiste ao resultado, uma palavra por vez;
 
 ## Palavras
 
-Como escrever respostas e dicas está em [GUIA.md](../apps/server/words/GUIA.md). Aqui está como elas são sorteadas, em
-`WordsService.deal`.
+Como escrever respostas e dicas está em [GUIA.md](../apps/nest-server/words/GUIA.md). Aqui está como elas são sorteadas, em
+`Bank::draw`, no servidor.
 
 ### Origem
 
-Ao subir, o servidor alinha o banco com os arquivos `apps/server/words/*.txt`. O que saiu do arquivo é desativado, não
+Ao subir, o servidor alinha o banco com os arquivos `apps/nest-server/words/*.txt`. O que saiu do arquivo é desativado, não
 apagado, e linhas com `origin = 'manual'` nunca são sobrescritas.
 
 Um tema novo precisa do arquivo `<id>.txt` e de um item em `THEMES`, em `packages/shared`.

@@ -33,7 +33,7 @@ importers:
         specifier: 3.10.3
         version: 3.10.3
 
-  apps/server:
+  apps/nest-server:
     dependencies:
       '@nestjs/common':
         specifier: ^12.7.6

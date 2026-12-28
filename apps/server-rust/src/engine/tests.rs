@@ -1,0 +1,237 @@
+use std::collections::{HashMap, HashSet};
+use std::sync::LazyLock;
+
+use super::*;
+use crate::words::files::{Entry, read_words};
+
+/// O banco de verdade, lido uma vez para todos os testes.
+static BANK: LazyLock<Vec<(String, Vec<Entry>)>> = LazyLock::new(|| read_words().unwrap());
+
+struct Layout<'a> {
+    w: usize,
+    h: usize,
+    words: Vec<(Candidate<'a>, Placement)>,
+}
+
+/// As candidatas de um tema, ou de todos na mistura, as do tema primeiro. As curtas só completam a grade.
+fn deal_of(theme: &str) -> Vec<Candidate<'static>> {
+    let main = |t: &str| if theme == "mistura" { t != "curtas" } else { t == theme };
+    let mut list: Vec<Candidate> = BANK
+        .iter()
+        .flat_map(|(t, list)| list.iter().map(move |e| Candidate { grid: e.grid.as_bytes(), fit: 0.0, main: main(t) }))
+        .collect();
+    list.sort_by_key(|c| !c.main);
+    list
+}
+
+fn make<'a>(list: &[Candidate<'a>], w: usize, h: usize, seed: u32) -> Layout<'a> {
+    let placed = generate(list, w, h, &mut Rng::new(seed)).expect("nenhuma grade possível com essas palavras");
+    Layout { w, h, words: placed.into_iter().map(|p| (list[p.word], p)).collect() }
+}
+
+fn text(grid: &[u8]) -> &str {
+    str::from_utf8(grid).unwrap()
+}
+
+fn cells(p: &Placement) -> impl Iterator<Item = (usize, usize)> {
+    let (dr, dc) = if p.down { (1, 0) } else { (0, 1) };
+    let (row, col) = (p.row, p.col);
+    (0..p.len).map(move |k| (row + dr * k, col + dc * k))
+}
+
+/// Onde fica a dica: antes da primeira letra ou, na borda, dobrando a esquina. Nada, se ela cairia fora da grade.
+fn clue_spot(p: &Placement) -> Option<(usize, usize)> {
+    let left = if p.down { p.row == 0 } else { p.col > 0 };
+    if left { Some((p.row, p.col.checked_sub(1)?)) } else { Some((p.row.checked_sub(1)?, p.col)) }
+}
+
+/// A grade em texto: letras e `#` para dica. Um espaço seria uma casa vazia, que não deve existir.
+fn sketch(g: &Layout) -> Vec<String> {
+    let mut rows = vec![vec![' '; g.w]; g.h];
+    for (word, p) in &g.words {
+        let (row, col) = clue_spot(p).unwrap();
+        rows[row][col] = '#';
+        for ((r, c), &letter) in cells(p).zip(word.grid) {
+            rows[r][c] = letter.into();
+        }
+    }
+    rows.into_iter().map(String::from_iter).collect()
+}
+
+/// Confere a grade só pelo desenho e pela lista, sem confiar no motor.
+fn audit(g: &Layout) {
+    let mut letters: HashMap<(usize, usize), u8> = HashMap::new();
+    let mut owners: HashMap<(usize, usize), Vec<usize>> = HashMap::new();
+    let mut exits: HashMap<(usize, usize), Vec<&str>> = HashMap::new();
+    for (id, (word, p)) in g.words.iter().enumerate() {
+        let name = text(word.grid);
+        assert_eq!(p.len, word.grid.len(), "{name} com o tamanho errado");
+        for (at, &letter) in cells(p).zip(word.grid) {
+            assert!(at.0 < g.h && at.1 < g.w, "{name} sai da grade");
+            assert_eq!(*letters.entry(at).or_insert(letter), letter, "{name} conflita");
+            owners.entry(at).or_default().push(id);
+        }
+        let clue = clue_spot(p).unwrap_or_else(|| panic!("{name} sem casa de dica"));
+        exits.entry(clue).or_default().push(if clue.0 == p.row { "direita" } else { "baixo" });
+    }
+    for (at, list) in &exits {
+        assert!(!letters.contains_key(at), "dica sobre letra em {at:?}");
+        let unique: HashSet<_> = list.iter().collect();
+        assert_eq!(unique.len(), list.len(), "duas dicas na mesma saída em {at:?}");
+    }
+    assert_eq!(letters.len() + exits.len(), g.w * g.h, "há casa que não é letra nem dica");
+    let unique: HashSet<_> = g.words.iter().map(|(word, _)| word.grid).collect();
+    assert_eq!(unique.len(), g.words.len(), "palavra repetida");
+
+    lines_are_known(g);
+    assert_eq!(reached(g, &owners), g.words.len(), "grade em pedaços");
+}
+
+/// As bordas alternam dica e letra, e toda sequência de letras é uma palavra da lista, no lugar em que a lista diz.
+fn lines_are_known(g: &Layout) {
+    let known: HashSet<_> = g.words.iter().map(|(word, p)| (p.down, p.row, p.col, text(word.grid))).collect();
+    let rows = sketch(g);
+    let cols: Vec<String> = (0..g.w).map(|c| rows.iter().map(|row| char::from(row.as_bytes()[c])).collect()).collect();
+    // Na borda a dica dobra a esquina: duas letras seguidas deixariam uma sem dica, e duas dicas fogem do desenho de revista.
+    for (name, line) in [("linha", &rows[0]), ("coluna", &cols[0])] {
+        let alternates = line.bytes().enumerate().all(|(k, x)| (x == b'#') == (k % 2 == 0));
+        assert!(alternates, "primeira {name} sem alternar dica e letra: {line}");
+    }
+    for (down, lines) in [(false, &rows), (true, &cols)] {
+        for (a, line) in lines.iter().enumerate() {
+            let mut b = 0;
+            for run in line.split(|c: char| !c.is_ascii_uppercase()) {
+                let (row, col) = if down { (b, a) } else { (a, b) };
+                assert!(run.len() < 2 || known.contains(&(down, row, col, run)), "sequência sem dica: {run}");
+                b += run.len() + 1;
+            }
+        }
+    }
+}
+
+/// A quantas palavras se chega pelos cruzamentos, partindo da primeira.
+fn reached(g: &Layout, owners: &HashMap<(usize, usize), Vec<usize>>) -> usize {
+    let mut seen = HashSet::from([0]);
+    let mut todo = vec![0];
+    while let Some(id) = todo.pop() {
+        for &other in cells(&g.words[id].1).flat_map(|at| &owners[&at]) {
+            if seen.insert(other) {
+                todo.push(other);
+            }
+        }
+    }
+    seen.len()
+}
+
+/// Retângulo cheio, válido e conectado, com o tema presente.
+fn fills(theme: &str, w: usize, h: usize) {
+    let deal = deal_of(theme);
+    for seed in 1..=2 {
+        let g = make(&deal, w, h, seed);
+        audit(&g);
+        let own = g.words.iter().filter(|(word, _)| word.main).count();
+        assert!(theme == "mistura" || own as f64 / g.words.len() as f64 > 0.25, "poucas palavras do tema");
+    }
+}
+
+/// Um teste por tema e formato, para a falha dizer qual e todos rodarem em paralelo.
+macro_rules! each_theme {
+    ($($theme:ident)*) => {
+        mod retangulo_cheio_valido_e_conectado {
+            $(mod $theme {
+                #[test]
+                fn em_pe_11x15() {
+                    super::super::fills(stringify!($theme), 11, 15);
+                }
+                #[test]
+                fn deitada_11x7() {
+                    super::super::fills(stringify!($theme), 11, 7);
+                }
+            })*
+        }
+
+        /// Um arquivo novo de palavras precisa entrar na lista abaixo.
+        #[test]
+        fn todo_tema_do_banco_tem_a_sua_grade_conferida() {
+            let files = BANK.iter().map(|(theme, _)| theme.as_str()).filter(|t| *t != "curtas");
+            let themes: Vec<&str> = std::iter::once("mistura").chain(files).collect();
+            assert_eq!(themes, [$(stringify!($theme)),*]);
+        }
+    };
+}
+
+each_theme! {
+    mistura arte brasil ciencia cinema cozinha design dev esportes filosofia geografia gestao historia historiabr
+    literatura musica natureza palavras qa
+}
+
+#[test]
+fn alterna_a_primeira_linha_mesmo_quando_todas_as_respostas_comecam_pela_mesma_letra() {
+    // Com uma inicial só, a busca não tem duas letras para pôr no lugar da dica: saía #P##P na primeira linha.
+    let main = ["PPPPP", "PABC", "PPP", "PA", "PPB", "PC", "PB", "PPC"].map(|grid| Candidate {
+        grid: grid.as_bytes(),
+        fit: 0.0,
+        main: true,
+    });
+    audit(&make(&main, 5, 3, 1));
+}
+
+#[test]
+fn aceita_outros_formatos() {
+    let deal = deal_of("mistura");
+    for (w, h) in [(7, 7), (8, 6), (13, 9), (9, 13)] {
+        audit(&make(&deal, w, h, 3));
+    }
+}
+
+#[test]
+fn e_deterministico_para_a_mesma_semente() {
+    let deal = deal_of("qa");
+    assert_eq!(sketch(&make(&deal, 11, 7, 42)), sketch(&make(&deal, 11, 7, 42)));
+}
+
+#[test]
+fn usa_as_palavras_de_duas_letras_so_onde_a_grade_nao_fecha_sem_elas() {
+    // Já foram até 17 numa grade em pé: voltavam em toda partida, cada vez com outra dica.
+    let deal = deal_of("mistura");
+    let tiny = [1, 2, 3, 4]
+        .map(|seed| make(&deal, 11, 15, seed).words.iter().filter(|(word, _)| word.grid.len() == 2).count());
+    assert!(tiny.iter().sum::<usize>() as f64 / tiny.len() as f64 <= 6.0, "{tiny:?}");
+}
+
+#[test]
+fn palavra_em_baixa_cede_o_lugar_as_outras() {
+    let mut deal = deal_of("mistura");
+    let out: HashSet<&[u8]> = make(&deal, 11, 15, 5).words.iter().map(|(word, _)| word.grid).collect();
+    for word in deal.iter_mut().filter(|word| out.contains(word.grid)) {
+        word.fit = -40.0;
+    }
+    let again = make(&deal, 11, 15, 5);
+    assert!(again.words.iter().filter(|(word, _)| out.contains(word.grid)).count() <= 3);
+}
+
+#[test]
+fn avisa_quando_nao_ha_palavras_que_caibam() {
+    assert!(generate(&[], 11, 7, &mut Rng::new(1)).is_none());
+}
+
+/// O `bench`, o `levels` e o `repeat` medem o gerador em TypeScript.
+#[test]
+fn os_custos_da_busca_sao_os_que_as_ferramentas_medem() {
+    let theirs = concat!(
+        include_str!("../../../../packages/engine/src/lexicon.ts"),
+        include_str!("../../../../packages/engine/src/search.ts")
+    );
+    for (name, ours) in [
+        ("THEME_BONUS", lexicon::THEME_BONUS),
+        ("THEME_WEIGHT", lexicon::THEME_WEIGHT),
+        ("TINY_COST", lexicon::TINY_COST),
+        ("SHORT_COST", lexicon::SHORT_COST),
+        ("FADE", lexicon::FADE),
+        ("CLUE_COST", search::CLUE_COST),
+    ] {
+        assert!(theirs.contains(&format!("\nconst {name} = {ours};")), "{name} mudou só de um lado");
+    }
+    let options = include_str!("../../../../packages/engine/src/index.ts");
+    assert!(options.contains(&format!("beam = {BEAM}, tries = {TRIES}")));
+}

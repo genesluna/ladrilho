@@ -15,7 +15,7 @@ import {
 } from './build-comment.mjs';
 
 const SCRIPT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'build-comment.mjs');
-const LANE_KEYS = ['COVERAGE', 'SONAR', 'JSCPD', 'SEMGREP'];
+const LANE_KEYS = ['COVERAGE', 'RUST', 'SONAR', 'JSCPD', 'SEMGREP'];
 
 describe('parseArgs --enforce (never fail open)', () => {
   it('enforces on true case-insensitively, tolerating whitespace', () => {
@@ -83,19 +83,37 @@ describe('collectLaneResults', () => {
   });
 
   it('flags blockingFailure when a blocking lane fails', () => {
-    setResults({ COVERAGE: 'success', SONAR: 'failure', JSCPD: 'success', SEMGREP: 'success' });
+    setResults({
+      COVERAGE: 'success',
+      RUST: 'success',
+      SONAR: 'failure',
+      JSCPD: 'success',
+      SEMGREP: 'success',
+    });
     const { rows, blockingFailure } = collectLaneResults();
     assert.equal(blockingFailure, true);
-    assert.equal(rows.length, 4);
+    assert.equal(rows.length, 5);
   });
 
   it('no blockingFailure when every lane passes', () => {
-    setResults({ COVERAGE: 'success', SONAR: 'success', JSCPD: 'success', SEMGREP: 'success' });
+    setResults({
+      COVERAGE: 'success',
+      RUST: 'success',
+      SONAR: 'success',
+      JSCPD: 'success',
+      SEMGREP: 'success',
+    });
     assert.equal(collectLaneResults().blockingFailure, false);
   });
 
   it('treats a coverage warning as non-blocking but flags it', () => {
-    setResults({ COVERAGE: 'warning', SONAR: 'success', JSCPD: 'success', SEMGREP: 'success' });
+    setResults({
+      COVERAGE: 'warning',
+      RUST: 'success',
+      SONAR: 'success',
+      JSCPD: 'success',
+      SEMGREP: 'success',
+    });
     const { blockingFailure, warning, rows } = collectLaneResults();
     assert.equal(blockingFailure, false);
     assert.equal(warning, true);
@@ -103,13 +121,25 @@ describe('collectLaneResults', () => {
   });
 
   it('still blocks when the coverage lane failed (a test suite failed)', () => {
-    setResults({ COVERAGE: 'failure', SONAR: 'success', JSCPD: 'success', SEMGREP: 'success' });
+    setResults({
+      COVERAGE: 'failure',
+      RUST: 'success',
+      SONAR: 'success',
+      JSCPD: 'success',
+      SEMGREP: 'success',
+    });
     assert.equal(collectLaneResults().blockingFailure, true);
   });
 
   it('blocks when a lane was skipped, cancelled or never reported, since it measured nothing', () => {
     for (const result of ['skipped', 'cancelled', undefined]) {
-      setResults({ COVERAGE: 'success', SONAR: 'success', JSCPD: 'success', SEMGREP: 'success' });
+      setResults({
+        COVERAGE: 'success',
+        RUST: 'success',
+        SONAR: 'success',
+        JSCPD: 'success',
+        SEMGREP: 'success',
+      });
       if (result) process.env.RESULT_SEMGREP = result;
       else delete process.env.RESULT_SEMGREP;
       assert.equal(collectLaneResults().blockingFailure, true, String(result));
@@ -117,7 +147,13 @@ describe('collectLaneResults', () => {
   });
 
   it('only accepts a warning from the coverage lane', () => {
-    setResults({ COVERAGE: 'success', SONAR: 'warning', JSCPD: 'success', SEMGREP: 'success' });
+    setResults({
+      COVERAGE: 'success',
+      RUST: 'success',
+      SONAR: 'warning',
+      JSCPD: 'success',
+      SEMGREP: 'success',
+    });
     assert.equal(collectLaneResults().blockingFailure, true);
   });
 });
@@ -144,7 +180,13 @@ describe('main exit code: the gate pass/fail contract (integration)', () => {
   it('exits 1 in ENFORCE mode when a blocking lane failed', () => {
     assert.equal(
       runMain(
-        { COVERAGE: 'failure', SONAR: 'success', JSCPD: 'success', SEMGREP: 'success' },
+        {
+          COVERAGE: 'failure',
+          RUST: 'success',
+          SONAR: 'success',
+          JSCPD: 'success',
+          SEMGREP: 'success',
+        },
         true,
       ),
       1,
@@ -153,7 +195,13 @@ describe('main exit code: the gate pass/fail contract (integration)', () => {
   it('exits 0 in WARN mode even when a blocking lane failed', () => {
     assert.equal(
       runMain(
-        { COVERAGE: 'failure', SONAR: 'success', JSCPD: 'success', SEMGREP: 'success' },
+        {
+          COVERAGE: 'failure',
+          RUST: 'success',
+          SONAR: 'success',
+          JSCPD: 'success',
+          SEMGREP: 'success',
+        },
         false,
       ),
       0,
@@ -162,16 +210,23 @@ describe('main exit code: the gate pass/fail contract (integration)', () => {
   it('exits 0 in ENFORCE mode when patch coverage only warns', () => {
     assert.equal(
       runMain(
-        { COVERAGE: 'warning', SONAR: 'success', JSCPD: 'success', SEMGREP: 'success' },
+        {
+          COVERAGE: 'warning',
+          RUST: 'success',
+          SONAR: 'success',
+          JSCPD: 'success',
+          SEMGREP: 'success',
+        },
         true,
       ),
       0,
     );
   });
-  it('exits 1 in ENFORCE mode when a smells, duplication or security lane failed', () => {
-    for (const lane of ['SONAR', 'JSCPD', 'SEMGREP']) {
+  it('exits 1 in ENFORCE mode when a Rust, smells, duplication or security lane failed', () => {
+    for (const lane of ['RUST', 'SONAR', 'JSCPD', 'SEMGREP']) {
       const results = {
         COVERAGE: 'warning',
+        RUST: 'success',
         SONAR: 'success',
         JSCPD: 'success',
         SEMGREP: 'success',
@@ -183,7 +238,13 @@ describe('main exit code: the gate pass/fail contract (integration)', () => {
   it('exits 0 in ENFORCE mode when every lane passes', () => {
     assert.equal(
       runMain(
-        { COVERAGE: 'success', SONAR: 'success', JSCPD: 'success', SEMGREP: 'success' },
+        {
+          COVERAGE: 'success',
+          RUST: 'success',
+          SONAR: 'success',
+          JSCPD: 'success',
+          SEMGREP: 'success',
+        },
         true,
       ),
       0,

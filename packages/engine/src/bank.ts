@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import type { Deal, Entry } from './index.ts';
 
-const dir = new URL('../../../apps/server/words/', import.meta.url);
+const dir = new URL('../../../apps/nest-server/words/', import.meta.url);
 
 function read(file: string): Entry[] {
   const theme = file.replace('.txt', '');

@@ -33,7 +33,7 @@ jobs:
       - if: github.base_ref == 'dev'
         env:
           ALVO: ${{ github.event.pull_request.base.sha }}
-        run: pnpm --filter @ladrilho/server words:new "$ALVO"
+        run: pnpm --filter @ladrilho/nest-server words:new "$ALVO"
       - if: github.base_ref != 'dev'
         run: pnpm test
       # Num PR para a dev, as suítes rodam uma vez só, já medindo a cobertura para o quality gate.
@@ -57,9 +57,52 @@ jobs:
             echo '__QG__'
           } >> "$GITHUB_OUTPUT"
 
+  # Roda sempre, e não só quando o servidor muda: os testes dele leem o contrato e as palavras, que ficam fora da pasta.
+  # Em arm64, como a VPS: a imagem testada é a mesma do deploy.
+  rust:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    services:
+      db:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_PASSWORD: local
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -h 127.0.0.1 -U postgres"
+          --health-interval 2s
+          --health-timeout 3s
+          --health-retries 20
+    env:
+      TEST_DATABASE_URL: postgres://postgres:local@127.0.0.1:5432/postgres
+    defaults:
+      run:
+        working-directory: apps/server-rust
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # A versão e os componentes vêm do rust-toolchain.toml.
+      - run: rustup toolchain install
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: apps/server-rust
+      - run: cargo fmt --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
+      - name: A imagem de produção sobe e entrega o jogo
+        working-directory: .
+        env:
+          POSTGRES_PASSWORD: local
+        run: |
+          docker compose up --detach --build --wait || { docker compose logs; exit 1; }
+          curl --fail --silent --show-error http://127.0.0.1:3001/ | grep '<div id="root">'
+          curl --fail --silent --show-error http://127.0.0.1:3001/api/ranking
+
   # Só nos PRs para a dev: o que chega à main já passou por aqui.
   gate:
-    needs: testes
+    needs: [testes, rust]
     if: ${{ !cancelled() && github.base_ref == 'dev' }}
     permissions:
       contents: read
@@ -68,11 +111,12 @@ jobs:
     with:
       cobertura: ${{ needs.testes.outputs.cobertura || 'failure' }}
       relatorio: ${{ needs.testes.outputs.relatorio }}
+      rust: ${{ needs.rust.result }}
 
   # Só a pedido, na main: do release.yml, quando sai uma versão, ou de alguém, em Actions.
   # A troca de versão encerra as partidas em andamento, que ficam só na memória.
   deploy:
-    needs: testes
+    needs: [testes, rust]
     if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04-arm
     concurrency:

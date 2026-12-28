@@ -5,7 +5,7 @@ description: Escreve palavras e dicas novas para um tema do Ladrilho e as passa 
 
 # Lote de palavras
 
-Leia antes [GUIA.md](../../../apps/server/words/GUIA.md): lá estão o padrão da resposta, da dica e do nível, e as cinco
+Leia antes [GUIA.md](../../../apps/nest-server/words/GUIA.md): lá estão o padrão da resposta, da dica e do nível, e as cinco
 perguntas. Aqui está só a ordem do trabalho.
 
 **Os filtros são o mínimo, e não a meta.** O acervo cresce sem perder o nível que já tem. Lote pequeno e bom vale mais que lote
@@ -16,7 +16,7 @@ primeiros testes ficou menos da metade: escreva duas vezes e meia o que foi pedi
 
 ## 1. Escolher o que falta
 
-Rode `pnpm --filter @ladrilho/server words <tema>`. Sem outro pedido, prefira nesta ordem:
+Rode `pnpm --filter @ladrilho/nest-server words <tema>`. Sem outro pedido, prefira nesta ordem:
 
 1. respostas de 3 a 6 letras de nível 1 e 2 que o tema ainda não tem (o comando só conta; confira no arquivo do tema);
 2. outra dica, com outro sentido, para respostas de até 5 letras que o tema já tem.
@@ -24,7 +24,7 @@ Rode `pnpm --filter @ladrilho/server words <tema>`. Sem outro pedido, prefira ne
 Antes de escrever a dica de uma resposta, procure-a no banco inteiro e parta de um ângulo que nenhum tema usou:
 
 ```sh
-grep -inE "^v.{1,2}nus\|" apps/server/words/*.txt
+grep -inE "^v.{1,2}nus\|" apps/nest-server/words/*.txt
 ```
 
 Maiúscula e acento variam de um arquivo para outro, e `.{1,2}` no lugar da letra acentuada acha as duas formas.
@@ -38,7 +38,7 @@ Grave `Resposta|Dica|nível`, uma por linha, em `.data/lotes/<tema>-<n>/candidat
 O comando é o mesmo todas as vezes. Ele olha o que há na pasta, escreve o arquivo seguinte e diz o que falta:
 
 ```sh
-pnpm --filter @ladrilho/server batch <tema> .data/lotes/<tema>-<n>
+pnpm --filter @ladrilho/nest-server batch <tema> .data/lotes/<tema>-<n>
 ```
 
 | Vez | Ele escreve | Falta |
@@ -76,7 +76,7 @@ Copie as respostas para a pasta do lote sem mudar nada. Se ele abriu outro arqui
 ### Leitor crítico
 
 > Você é o leitor crítico de um lote de dicas para cruzadas diretas brasileiras, que você não escreveu. Leia "Dica", "Nível" e
-> "As cinco perguntas" em `apps/server/words/GUIA.md`, e depois `<pasta do lote>/leitura.txt`. Não abra outros arquivos da pasta
+> "As cinco perguntas" em `apps/nest-server/words/GUIA.md`, e depois `<pasta do lote>/leitura.txt`. Não abra outros arquivos da pasta
 > do lote e não use scripts: leia uma a uma.
 >
 > Cada item é `número|resposta|dica|nível`, seguido das dicas que a resposta já tem no banco. Responda às cinco perguntas, na
@@ -88,7 +88,7 @@ Copie as respostas para a pasta do lote sem mudar nada. Se ele abriu outro arqui
 ### Releitura
 
 Esta é sua, e não de um subagente. Leia `finalistas.txt` ao lado de umas quarenta dicas que o tema já tem e da
-[régua do guia](../../../apps/server/words/GUIA.md#a-régua-da-releitura). Corte o que ficaria abaixo delas na mesma grade, o fato em
+[régua do guia](../../../apps/nest-server/words/GUIA.md#a-régua-da-releitura). Corte o que ficaria abaixo delas na mesma grade, o fato em
 que você não poria a mão no fogo, a que repete a cena de outra do lote e a segunda dica mais fraca que a primeira. Grave
 `número|motivo`, um por linha, em `cortes.txt`. Se nada cair, grave o arquivo vazio e diga isso no PR.
 
@@ -106,10 +106,10 @@ disserem `nenhum`, vai para `curtas.txt`. Confira a escolha deles: comida de ver
 ## 4. Incluir
 
 ```sh
-cat .data/lotes/<tema>-<n>/aprovadas.txt >> apps/server/words/<tema>.txt
-pnpm --filter @ladrilho/server words <tema>
-pnpm --filter @ladrilho/server words:new
-pnpm --filter @ladrilho/server test bank
+cat .data/lotes/<tema>-<n>/aprovadas.txt >> apps/nest-server/words/<tema>.txt
+pnpm --filter @ladrilho/nest-server words <tema>
+pnpm --filter @ladrilho/nest-server words:new
+pnpm --filter @ladrilho/nest-server test bank
 ```
 
 Muitas curtas? Compare também o `repeat` de antes e depois, como manda o [AGENTS.md](../../../AGENTS.md#comandos).

@@ -1,0 +1,6 @@
+# Versão fixa: o clippy novo traz regras novas, e o mesmo commit precisa ter o mesmo veredito em qualquer lugar. O
+# Dockerfile usa a mesma.
+[toolchain]
+channel = "1.100.1"
+profile = "minimal"
+components = ["clippy", "rustfmt"]

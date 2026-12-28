@@ -9,9 +9,12 @@
     "node": ">=26.13"
   },
   "scripts": {
-    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
-    "build": "pnpm --filter @ladrilho/web build && pnpm --filter @ladrilho/server build",
-    "start": "node apps/server/dist/main.js",
+    "dev": "pnpm run \"/^dev:/\"",
+    "dev:server": "docker compose -f apps/server-rust/compose.yaml up --build --watch --no-attach db",
+    "dev:web": "pnpm --filter @ladrilho/web dev",
+    "build": "pnpm --filter @ladrilho/web build",
+    "cargo": "docker compose -f apps/server-rust/compose.yaml run --rm cargo",
+    "votes": "docker compose -f apps/server-rust/compose.yaml exec app ladrilho-server votes",
     "check": "pnpm -r check",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

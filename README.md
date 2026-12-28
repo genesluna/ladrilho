@@ -9,7 +9,8 @@ mundo escreve a lápis na mesma grade, e ninguém sabe se acertou até a mesa pe
 
 ## Desenvolvimento
 
-Precisa de Node 26.13 ou mais novo. O pnpm vem pelo corepack, que o Node não traz mais.
+Precisa de Node 26.13 ou mais novo e do Docker, em que rodam o servidor e o banco: não é preciso instalar Rust nem
+Postgres. O pnpm vem pelo corepack, que o Node não traz mais.
 
 ```sh
 npm install -g corepack
@@ -18,9 +19,14 @@ pnpm install
 pnpm dev
 ```
 
-Abra <http://localhost:5173>. O servidor fica na porta 3001, e o Vite repassa `/ws` e `/api` para ele.
-Não é preciso instalar banco: sem `DATABASE_URL`, o servidor usa um Postgres embutido em
-`apps/server/.data` (apague a pasta para recomeçar do zero).
+Abra <http://localhost:5173>. O servidor fica na porta 3001, e o Vite repassa `/ws` e `/api` para ele. Na primeira vez, ele
+demora uns dois minutos para compilar. Depois, ao salvar um arquivo em `apps/server-rust/src`, é refeito sozinho em cerca de
+meio minuto, e as mesas abertas se perdem.
+
+O banco é só do desenvolvimento e continua entre uma vez e outra. Para recomeçar do zero:
+`docker compose -f apps/server-rust/compose.yaml down -v`.
+
+Só vai mexer em palavras e dicas? O Docker não é preciso: as ferramentas delas rodam no Node.
 
 Para jogar com mais gente na mesma máquina, abra o convite em outras abas: cada aba é um jogador.
 Não use "duplicar aba", que copia a sessão e toma o lugar da original.
@@ -31,8 +37,9 @@ Não use "duplicar aba", que copia a sessão e toma o lugar da original.
 pnpm format                               # formata o código com o Prettier
 pnpm lint                                 # erros que os tipos não pegam
 pnpm check                                # tipos
-pnpm test                                 # motor, regras da mesa, palavras, cliente
-pnpm --filter @ladrilho/server words      # confere as dicas; aceita nomes de temas
+pnpm test                                 # cliente, palavras e ferramentas
+pnpm cargo test                           # o servidor: regras da mesa, sorteio, gerador e banco
+pnpm --filter @ladrilho/nest-server words # confere as dicas; aceita nomes de temas
 ```
 
 Em `e2e/` há roteiros de Playwright que abrem o jogo no Chrome instalado e fotografam as telas.
@@ -84,6 +91,8 @@ outra senha.
 
 ### Publicar a imagem para arm64
 
+O Rust compila para a outra arquitetura sem emulação:
+
 ```sh
 docker buildx build --platform linux/arm64 -t registro.exemplo.com/ladrilho:1.0 --push .
 ```
@@ -110,9 +119,9 @@ e o título do PR vira o do commit. O caminho até o ar tem dois passos:
 Mudança que não gera versão, como `docs` ou `chore`, espera a próxima. Para publicar sem versão nova, rode o workflow
 *CI* pela aba *Actions*, no branch `main`.
 
-O deploy passa pelos testes e vai para <https://ladrilho.genesluna.dev>, pelo [workflow](.github/workflows/ci.yml) e pelo
-[job do Nomad](deploy/nomad.hcl). A versão nova só assume quando responde em `/health`; se não responder, a atual
-continua. A troca encerra as partidas em andamento.
+O deploy passa pelos testes dos dois lados, constrói a imagem do servidor em Rust com o cliente dentro e vai para
+<https://ladrilho.genesluna.dev>, pelo [workflow](.github/workflows/ci.yml) e pelo [job do Nomad](deploy/nomad.hcl). A versão
+nova só assume quando responde em `/health`; se não responder, a atual continua. A troca encerra as partidas em andamento.
 
 Durante a troca, as duas versões usam o mesmo banco por alguns segundos, e a antiga continua com ele se a nova
 falhar. Por isso, uma migração só acrescenta: apagar ou renomear fica para um deploy seguinte.
@@ -124,8 +133,8 @@ O Release Please depende de *Settings → Actions → General → Allow GitHub A
 As dicas que travaram uma mesa ou receberam voto ruim, das piores para as melhores:
 
 ```sh
-pnpm --filter @ladrilho/server votes                     # banco de desenvolvimento, com o `pnpm dev` parado
-docker compose exec app node apps/server/dist/words/votes.js   # no servidor
+pnpm votes                                   # banco de desenvolvimento, com o `pnpm dev` rodando
+docker compose exec app ladrilho-server votes   # no servidor
 ```
 
 ### Backup do Postgres
@@ -149,12 +158,13 @@ docker compose start app
 | Pasta | O que é |
 | --- | --- |
 | `apps/web` | Cliente: Vite, React e three.js |
-| `apps/server` | Servidor NestJS: WebSocket, regras da sala, Postgres; em produção também entrega o cliente |
-| `apps/server/words` | Banco de palavras, um arquivo por tema ([guia](apps/server/words/GUIA.md)) |
-| `packages/engine` | Gerador das grades, sem dependências |
+| `apps/server-rust` | Servidor em Rust: WebSocket, regras da mesa, gerador das grades, Postgres; em produção também entrega o cliente ([README](apps/server-rust/README.md)) |
+| `apps/nest-server` | Servidor antigo, em NestJS, **depreciado** ([o que ainda se usa](apps/nest-server/README.md)) |
+| `apps/nest-server/words` | Banco de palavras, um arquivo por tema ([guia](apps/nest-server/words/GUIA.md)) |
+| `packages/engine` | Gerador das grades em TypeScript, usado pelas ferramentas de palavras |
 | `packages/shared` | Protocolo e constantes comuns ao cliente e ao servidor |
 | `e2e` | Roteiros de Playwright |
-| `deploy` | Configuração do Caddy |
+| `deploy` | Configuração do Caddy e job do Nomad |
 | `docs` | Documentação para quem contribui |
 
 ## Contribuir

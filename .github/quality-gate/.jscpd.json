@@ -10,7 +10,10 @@
     "**/coverage/**",
     "**/*.d.ts",
     "**/*.test.ts",
-    "**/*.test.tsx"
+    "**/*.test.tsx",
+    "**/tests.rs",
+    "**/tests/**",
+    "**/testing.rs"
   ],
-  "format": ["typescript", "tsx"]
+  "format": ["typescript", "tsx", "rust"]
 }

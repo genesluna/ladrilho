@@ -1,0 +1,2 @@
+# O mesmo limite do quality gate (quality-gate.properties).
+cognitive-complexity-threshold = 15
