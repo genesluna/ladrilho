@@ -20,13 +20,17 @@ impl Config {
         let near = concat!(env!("CARGO_MANIFEST_DIR"), "/../web/dist");
         let web = env::var_os("WEB_DIST").map_or_else(|| near.into(), PathBuf::from);
         Ok(Config {
-            port: env::var("PORT").map_or(Ok(3001), |port| port.parse())?,
+            port: port()?,
             database_url: env::var("DATABASE_URL")
                 .map_err(|_| "defina DATABASE_URL: este servidor não tem banco embutido")?,
             web: web.is_dir().then_some(web),
             ice: ice_servers(|name| env::var(name).ok()),
         })
     }
+}
+
+pub fn port() -> Result<u16, Error> {
+    Ok(env::var("PORT").map_or(Ok(3001), |port| port.parse())?)
 }
 
 /// STUN público por padrão. Um TURN próprio cobre redes que bloqueiam conexão direta.

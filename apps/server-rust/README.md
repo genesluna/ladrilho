@@ -39,6 +39,7 @@ variáveis estão no [`.env.example`](../../.env.example), e a leitura delas, em
 | `engine/` | O gerador: `lexicon.rs` dá nota às palavras, `search.rs` busca a grade |
 | `db.rs` | As migrações e todas as consultas |
 | `review.rs` | O comando `ladrilho-server votes` |
+| `health.rs` | O comando `ladrilho-server health`, que o Docker usa para saber se o servidor atende |
 
 Quem chega passa por `web`, `socket` e `tables` e daí fala direto com a sua `table`, que usa `room` para as regras e `words` para as
 rodadas. A `room` só conhece o contrato e o sorteio do acaso, e o `engine` não conhece ninguém.

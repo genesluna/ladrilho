@@ -258,7 +258,7 @@ async function fetchTape() {
   if (asked || !onPaper()) return;
   asked = true;
   try {
-    const res = await fetch('/sounds/pencil.wav');
+    const res = await fetch('/sounds/pencil.flac');
     if (!res.ok) throw new Error(`${res.status}`);
     const tape = await ctx!.decodeAudioData(await res.arrayBuffer());
     for (const [kind, spans] of Object.entries(STROKES))
