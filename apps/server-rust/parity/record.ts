@@ -214,9 +214,10 @@ async function play(seed: number): Promise<string> {
     [
       1,
       () => {
-        if (room.players.size < 2) return;
         const id = someone();
         step({ do: 'remove', id }, () => room.remove(id));
+        // A mesa vazia espera alguém: quem chega assume.
+        if (!room.players.size) sit();
       },
     ],
   ];

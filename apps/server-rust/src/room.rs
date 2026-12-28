@@ -386,7 +386,8 @@ impl Room {
             cursor: None,
         };
         self.players.push(player.clone());
-        if self.host.is_empty() {
+        // A primeira pessoa, ou a primeira a chegar depois que não sobrou ninguém conectado.
+        if !self.player(&self.host).is_some_and(|p| p.online) {
             self.host = id.to_owned();
         }
         self.others(id, ServerMsg::Player { player: player.clone() });

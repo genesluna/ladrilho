@@ -446,6 +446,22 @@ fn passa_a_vez_de_anfitriao_quando_ele_cai() {
 }
 
 #[test]
+fn quem_chega_a_uma_mesa_sem_ninguem_conectado_vira_anfitriao() {
+    let mut table = table();
+    table.room.remove(table.now, "ana");
+    table.room.remove(table.now, "bia");
+    table.add("caio", "Caio", None, None);
+    assert_eq!(table.room.host, "caio");
+
+    table.set_online("caio", false);
+    table.add("duda", "Duda", None, None);
+    assert_eq!(table.room.host, "duda");
+    // Quem volta depois não toma a vez de quem chegou.
+    table.set_online("caio", true);
+    assert_eq!(table.room.host, "duda");
+}
+
+#[test]
 fn resiste_a_mensagens_malformadas() {
     let mut table = playing();
     for bad in [
