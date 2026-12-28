@@ -5,6 +5,12 @@ export type VoiceState = 'off' | 'on' | 'muted';
 export type PageKind = 'inteira' | 'dividida';
 export type Phase = 'lobby' | 'playing' | 'finished';
 
+/**
+ * Versão da conversa entre o cliente e o servidor. Suba quando uma aba que já estava aberta fosse entender errado o que o
+ * servidor novo envia: ele a recusa, e a pessoa é avisada para recarregar a página. Até a 0.5.0, a aba não a informa.
+ */
+export const PROTOCOL = 2;
+
 export const MAX_PLAYERS = 12;
 export const NAME_MAX = 16;
 export const CHAT_MAX = 240;
@@ -405,6 +411,8 @@ export type ClientMsg =
   /** `person` é o código aleatório do navegador: diz quais palavras ele já viu, e nunca chega aos outros. */
   | {
       t: 'join';
+      /** `PROTOCOL` da aba. */
+      v: number;
       code?: string;
       name: string;
       color: number;
@@ -442,7 +450,7 @@ export type ClientMsg =
 
 export type ServerMsg =
   | { t: 'welcome'; you: string; token: string; room: RoomView; ice: RTCIceServer[] }
-  | { t: 'error'; code: 'not-found' | 'full' | 'deal'; text: string }
+  | { t: 'error'; code: 'not-found' | 'full' | 'deal' | 'outdated'; text: string }
   | { t: 'player'; player: Player }
   | { t: 'left'; id: string }
   | { t: 'host'; id: string }

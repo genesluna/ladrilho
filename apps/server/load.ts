@@ -4,7 +4,7 @@
  *
  *   node apps/server/load.ts http://localhost:3001 10 5000
  */
-import type { ServerMsg } from '../../packages/shared/src/index.ts';
+import { PROTOCOL, type ServerMsg } from '../../packages/shared/src/index.ts';
 
 const [base, count = '10', lobby = '300'] = process.argv.slice(2);
 
@@ -18,7 +18,7 @@ async function sit(onMessage: (msg: ServerMsg) => void): Promise<(msg: object) =
       if (msg.t === 'welcome') done();
       onMessage(msg);
     };
-    say({ t: 'join', name: 'Carga' });
+    say({ t: 'join', v: PROTOCOL, name: 'Carga' });
   });
   return say;
 }

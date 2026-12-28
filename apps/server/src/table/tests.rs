@@ -4,7 +4,7 @@ use axum::extract::ws::Message;
 use serde_json::{Value, json};
 
 use super::*;
-use crate::contract::{MIX, PageKind, ThemeId};
+use crate::contract::{MIX, PROTOCOL, PageKind, ThemeId};
 use crate::db::Db;
 use crate::engine::Rng;
 use crate::room::MatchRecord;
@@ -19,7 +19,8 @@ fn tables() -> Arc<Tables> {
 }
 
 fn join(code: Option<&str>, token: Option<&str>) -> Join {
-    Join { code: code.map(Into::into), token: token.map(Into::into), name: Some("Ana".into()), ..Join::default() }
+    let (code, token) = (code.map(Into::into), token.map(Into::into));
+    Join { v: Some(PROTOCOL), code, token, name: Some("Ana".into()), ..Join::default() }
 }
 
 /// As mensagens que chegaram até agora; um fechamento vira `{"close": código}`.
@@ -68,6 +69,23 @@ async fn quem_nao_volta_perde_o_lugar_e_a_mesa_vazia_some() {
     assert!(tables.invitation(&code).await.is_none());
     assert!(tables.join(&conn, join(Some(&code), Some(&token))).await.is_none());
     assert_eq!(read(&mut inbox).last().unwrap()["code"], "not-found");
+}
+
+#[tokio::test]
+async fn a_aba_de_outra_versao_e_avisada_e_nao_entra() {
+    let tables = tables();
+    let (host, mut inbox) = Conn::new();
+    tables.join(&host, join(None, None)).await.unwrap();
+    let (code, token) = welcome(&read(&mut inbox));
+    let (tab, mut inbox) = Conn::new();
+    for v in [None, Some(PROTOCOL - 1), Some(PROTOCOL + 1)] {
+        // Abrindo mesa, entrando por convite e voltando ao lugar.
+        for (code, token) in [(None, None), (Some(&*code), None), (Some(&*code), Some(&*token))] {
+            assert!(tables.join(&tab, Join { v, ..join(code, token) }).await.is_none());
+            assert_eq!(read(&mut inbox)[0]["code"], "outdated");
+        }
+    }
+    assert_eq!(tables.invitation(&code).await.unwrap().players.len(), 1);
 }
 
 #[tokio::test(start_paused = true)]
@@ -254,7 +272,7 @@ impl Guest {
 
 /// O código da pessoa passa pela leitura do protocolo, porque o cliente pode mandar qualquer coisa nele.
 fn hello(name: &str, person: impl Into<Value>, code: Option<&str>, token: Option<&str>) -> Join {
-    let msg = json!({ "name": name, "color": 0, "avatar": 0, "person": person.into() });
+    let msg = json!({ "v": PROTOCOL, "name": name, "color": 0, "avatar": 0, "person": person.into() });
     Join { code: code.map(Into::into), token: token.map(Into::into), ..serde_json::from_value(msg).unwrap() }
 }
 

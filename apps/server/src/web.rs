@@ -13,7 +13,7 @@ use serde_json::json;
 use tower_http::services::ServeDir;
 use tower_http::set_header::SetResponseHeaderLayer;
 
-use crate::contract::{MIX, theme};
+use crate::contract::{Invitation, MIX, PROTOCOL, Phase, theme};
 use crate::socket::{MAX_PAYLOAD, serve};
 use crate::tables::Tables;
 use crate::words::Words;
@@ -57,8 +57,20 @@ async fn ranking(State(App { words, .. }): State<App>, Query(query): Query<HashM
     }
 }
 
-async fn invitation(State(App { tables, .. }): State<App>, Segment(code): Segment<String>) -> impl IntoResponse {
-    (NO_STORE, Json(json!({ "table": tables.invitation(&code).await })))
+async fn invitation(
+    State(App { tables, .. }): State<App>,
+    Segment(code): Segment<String>,
+    Query(query): Query<HashMap<String, String>>,
+) -> impl IntoResponse {
+    // Para a aba de outra versão, toda mesa parece aberta e vazia: com a mesa fechada, a 0.5.0 esconde o aviso de que precisa
+    // recarregar a página.
+    let outdated = query.get("v").is_none_or(|v| *v != PROTOCOL.to_string());
+    let table = if outdated {
+        Some(Invitation { host: String::new(), phase: Phase::Lobby, full: false, players: vec![] })
+    } else {
+        tables.invitation(&code).await
+    };
+    (NO_STORE, Json(json!({ "table": table })))
 }
 
 async fn upgrade(State(App { tables, .. }): State<App>, ws: WebSocketUpgrade) -> Response {
@@ -77,10 +89,29 @@ mod tests {
     use super::*;
     use crate::db::Db;
 
+    fn app() -> App {
+        let words = Words::new(Db::lazy("postgres://ninguem@127.0.0.1:1/nada").unwrap(), vec![]);
+        App { tables: Tables::new(words.clone(), vec![]), words }
+    }
+
+    #[tokio::test]
+    async fn so_a_aba_desta_versao_fica_sabendo_que_a_mesa_fechou() {
+        let ask = async |v: Option<usize>| {
+            let query = v.map(|v| ("v".to_owned(), v.to_string())).into_iter().collect();
+            let answer = invitation(State(app()), Segment("BSGS".into()), Query(query)).await.into_response();
+            let body = axum::body::to_bytes(answer.into_body(), 1024).await.unwrap();
+            serde_json::from_slice::<serde_json::Value>(&body).unwrap()["table"].clone()
+        };
+        assert!(ask(Some(PROTOCOL)).await.is_null());
+        // A 0.5.0 não diz a versão, e só mostra o aviso para recarregar se a mesa parecer aberta.
+        for old in [None, Some(PROTOCOL - 1)] {
+            assert_eq!(ask(old).await, json!({ "host": "", "phase": "lobby", "full": false, "players": [] }));
+        }
+    }
+
     #[tokio::test]
     async fn quadro_grande_demais_e_recusado_pelo_cabecalho() {
-        let words = Words::new(Db::lazy("postgres://ninguem@127.0.0.1:1/nada").unwrap(), vec![]);
-        let app = App { tables: Tables::new(words.clone(), vec![]), words };
+        let app = app();
         let listener = TcpListener::bind("127.0.0.1:0").await.unwrap();
         let at = listener.local_addr().unwrap();
         tokio::spawn(async move { axum::serve(listener, router(app, None)).await });
