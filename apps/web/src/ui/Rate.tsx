@@ -91,12 +91,14 @@ const why = (w: WordView, t?: Trouble) =>
 function Row({ w }: { w: WordView }) {
   const trouble = useStore((s) => s.trouble[w.id]);
   const rated = useStore((s) => !!s.ratings[w.id]);
+  const lost = useStore((s) => s.conn === 'lost');
+  const thanks = lost ? 'vai quando a conexão voltar' : 'anotado, obrigado';
   return (
     <li>
       <div>
         <b>{w.answer}</b>
         <span>{w.clue}</span>
-        <small aria-live="polite">{rated ? 'anotado, obrigado' : why(w, trouble)}</small>
+        <small aria-live="polite">{rated ? thanks : why(w, trouble)}</small>
       </div>
       <Rate word={w.id} />
     </li>

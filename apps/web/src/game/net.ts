@@ -23,6 +23,15 @@ export function send(msg: ClientMsg) {
   if (socket?.readyState === WebSocket.OPEN) socket.send(JSON.stringify(msg));
 }
 
+/**
+ * Repete os votos nas dicas desta rodada. O que foi dado sem conexão não saiu, e o de logo antes da queda pode ter se
+ * perdido no caminho. O servidor guarda um por pessoa e dica: receber de novo não muda nada.
+ */
+function repeatRatings() {
+  for (const [word, rating] of Object.entries(get().ratings))
+    send({ t: 'rate', word: Number(word), rating });
+}
+
 export function join(who: typeof identity, code?: string, left?: Seat) {
   identity = who;
   retry = 0;
@@ -87,6 +96,7 @@ function open(code?: string, token?: string) {
       history.replaceState(history.state, '', `?mesa=${msg.room.code}`);
     }
     apply(msg);
+    if (msg.t === 'welcome') repeatRatings();
     if (msg.t === 'error' && msg.code !== 'deal') {
       dropSeat();
       socket = null;
