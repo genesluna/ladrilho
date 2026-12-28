@@ -36,7 +36,7 @@ variáveis estão no [`.env.example`](../../.env.example), e a leitura delas, em
 | `room.rs` | As regras de uma mesa, sem rede, banco nem relógio |
 | `contract.rs` | As mensagens e as constantes, espelho de `packages/shared` |
 | `words/` | A carga dos arquivos, o sorteio (`bank.rs`), a fila das grades (`generator.rs`) e o histórico |
-| `engine/` | O gerador: `lexicon.rs` dá nota às palavras, `search.rs` busca a grade |
+| `engine/` | O gerador: `lexicon.rs` dá nota às palavras e as põe em árvore, `search.rs` busca a grade |
 | `db.rs` | As migrações e todas as consultas |
 | `review.rs` | O comando `ladrilho-server votes` |
 | `health.rs` | O comando `ladrilho-server health`, que o Docker usa para saber se o servidor atende |
@@ -94,10 +94,10 @@ Alguns leem o lado de fora da pasta, e quebram quando os dois se separam:
 
 - `contract.rs` contra as listas de `packages/shared`;
 - `db.rs` contra as migrações do servidor antigo, que os bancos já têm aplicadas;
-- `words/bank/tests.rs` e `engine/tests.rs` contra os números do sorteio e do gerador em TypeScript.
+- `words/bank/tests.rs` contra os números do sorteio em TypeScript.
 
-**O sorteio e o gerador ainda existem nos dois lados**, porque o `levels`, o `repeat` e o `bench` medem os de TypeScript. Mudou um? Mude o
-outro: os testes comparam os números (`FIT`, `TIRED`, `TINY_COST`...), mas não a lógica.
+**Mexeu no gerador?** Rode `pnpm cargo run --release --example bench` antes e depois. A última linha, a impressão, só muda se alguma grade
+mudar: numa mudança que é só de velocidade, ela precisa ficar igual. O gerador em TypeScript ficou para trás de propósito.
 
 ## Desempenho
 
@@ -115,5 +115,8 @@ Na VPS, ARM de 2 núcleos, com 512 MB para o servidor, em 27/12/2026:
 | Dez juntas, a última começa | 3,3 a 3,9 s |
 | Pior atraso de quem conversa enquanto isso | 4 a 10 ms |
 | Pico de memória | 32 MB |
+
+A tabela é de antes de o gerador ficar mais rápido. Na mesma VPS e no mesmo dia, isolado e com um núcleo, montar uma rodada caiu de
+0,40 s para 0,17 s em média.
 
 O alocador `mimalloc` montaria as grades mais depressa, ao custo do triplo de memória e de uma dependência em C. Ficou de fora.
