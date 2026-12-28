@@ -1,5 +1,6 @@
 use std::cell::Cell;
 use std::collections::{BTreeMap, HashMap, HashSet};
+use std::slice::from_ref;
 
 use super::files::{Entry, read_words};
 use super::*;
@@ -424,6 +425,7 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
         answer: desk.files["arte"].iter().find(|e| e.grid == word.grid).unwrap().answer.clone(),
         clue: word.clue.clone(),
         opened,
+        seen: 0,
         votes: votes.iter().map(|&(id, n)| (id.into(), n)).collect(),
     };
     let list = db.to_review().await.unwrap();
@@ -431,6 +433,21 @@ async fn grava_as_dicas_que_travaram_a_mesa_e_um_voto_por_pessoa() {
     assert_eq!(list[0], review(stuck, 2, &[]));
     assert!(list.contains(&review(bad, 0, &[("confusa", 1), ("boa", 1)])));
     assert!(list.contains(&review(good, 0, &[("ruim", 1), ("boa", 1)])));
+}
+
+#[tokio::test]
+async fn a_dica_a_rever_diz_quantas_pessoas_a_viram() {
+    let desk = Desk::new().await;
+    let list = shown(desk.files["arte"].iter().filter(|e| e.grid.len() >= 8).take(1));
+    let db = &desk.test.db;
+    db.opened(&list[0]).await.unwrap();
+    // Quem viu duas vezes conta uma, e quem viu outra dica da mesma palavra não conta.
+    let people = ["Ana", "Bia", "Caio"].map(String::from);
+    db.touch(&list, &people).await.unwrap();
+    db.touch(&list, from_ref(&people[0])).await.unwrap();
+    db.touch(&[used(&list[0].grid, "Outra dica")], &["Davi".into()]).await.unwrap();
+    let seen: Vec<i32> = db.to_review().await.unwrap().iter().map(|r| r.seen).collect();
+    assert_eq!(seen, [3]);
 }
 
 /// Pontos, palavras e erros de uma pessoa em cada tema.

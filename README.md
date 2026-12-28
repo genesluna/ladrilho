@@ -130,7 +130,7 @@ O Release Please depende de *Settings → Actions → General → Allow GitHub A
 
 ### O que acharam das dicas
 
-As dicas que travaram uma mesa ou receberam voto ruim, das piores para as melhores:
+As dicas que travaram uma mesa ou receberam voto ruim, das piores para as melhores, e quantas pessoas viram cada uma:
 
 ```sh
 pnpm votes                                   # banco de desenvolvimento, com o `pnpm dev` rodando
