@@ -57,13 +57,16 @@ servidor reinicia.
 | Dividida | 2 | 11 × 7 | 4 (2 por grade) |
 
 - Todas as grades são montadas no começo, mas as páginas abrem uma por vez, quando a atual está toda confirmada.
-- Cada grade começa de um de quatro jeitos, sorteados por igual:
+- Cada grade começa de um destes jeitos, sorteados por igual. O segundo só existe na folha inteira: na dividida, ele deixaria
+  letras demais sem cruzamento.
   1. dica no canto, uma palavra em pé ao lado e uma deitada embaixo;
   2. o inverso: dica no canto, uma palavra deitada pela primeira linha e uma em pé pela primeira coluna, de 3 ou 4 letras;
-  3. uma palavra deitada, de 3 a 5 letras, que nasce no próprio canto;
-  4. uma palavra em pé, de 3 a 5 letras, que nasce no próprio canto.
-- As palavras que seguem pela borda, nos três últimos, não cruzam com nenhuma outra. Quando não há casa antes da primeira
-  letra, a dica fica do outro lado, com uma seta que volta: embaixo da deitada, à direita da que está em pé.
+  3. uma palavra deitada, de 3 ou 4 letras, que nasce no próprio canto;
+  4. uma palavra em pé, de 3 ou 4 letras, que nasce no próprio canto.
+- Toda palavra cruza com ao menos uma outra. As que seguem pela borda, nos três últimos, cruzam pela última letra, onde nasce
+  outra palavra. Elas saem do nível pedido na mesma proporção do resto da grade.
+- Quando a casa antes da primeira letra não existe ou já é letra, a dica fica do outro lado, com uma seta que volta: embaixo da
+  deitada, à direita da que está em pé.
 - As letras reveladas de cada página se somam às que sobraram. São da mesa, não de cada pessoa.
 - A letra revelada trava a casa e não rende pontos.
 - Todo mundo escreve na mesma grade, com o lápis da sua cor, e pode apagar ou trocar a letra dos outros até a casa
@@ -190,7 +193,8 @@ Mexeu nela ou nos níveis? Compare o `levels` de antes e depois: peso demais exp
 - O que saiu antes de existir esse código foi gravado para o servidor inteiro e ainda cansa para todos, até completar 60
   dias. Veja [DATABASE.md](DATABASE.md).
 
-Mexeu no rodízio ou no custo das palavras de duas e de três letras (`TINY_COST` e `SHORT_COST`, no gerador)? Compare o
+Mexeu no rodízio ou no custo das palavras de duas e de três letras ou da letra sem cruzamento (`TINY_COST`,
+`SHORT_COST` e `LONE_COST`, no gerador)? Compare o
 `repeat` de antes e depois. Acrescentou muitas curtas? Compare também: resposta nova ainda não saiu, o rodízio a
 prefere, e a grade passa a usar mais palavras pequenas.
 
@@ -202,26 +206,30 @@ O sorteio é aleatório: diferença pequena entre duas execuções não quer diz
 ### A melhor de cinco
 
 Para cada lugar da rodada, o servidor monta cinco grades (`GRIDS`) e fica com a de maior nota. A nota sobe com palavra longa, do tema,
-descansada e no nível pedido, e desce com as de duas e três letras e com as casas de dica. Só a escolhida vai para a mesa.
+descansada e no nível pedido, e desce com as de duas e três letras, com as casas de dica e com as letras que não cruzam. Só a escolhida vai
+para a mesa.
 As cinco começam do mesmo jeito: se cada uma tivesse o seu, o que costuma dar nota maior sairia mais que os outros.
+
+Cada letra sem cruzamento custa `LONE_COST`, no gerador. Com ele, na Mistura, cruzam de 86% a 88% das letras da folha inteira e
+de 82% a 83% das da dividida. Um custo maior traz mais cruzamento, mas também mais respostas curtas e mais repetição.
 
 Se alguém de outra mesa já clicou e espera na fila, o servidor para de comparar e fica com a melhor que já tem: a espera pesa
 mais que uma grade um pouco melhor. Em 60 rodadas de três grades, no médio e sem histórico:
 
 | Grades por lugar | Respostas de duas letras | Palavras do tema ou preferidas da Mistura |
 | --- | --- | --- |
-| 1 | 9,9 | 80,8 de 109 |
-| 3 | 8,0 | 84,0 de 109 |
-| 5 | 6,5 | 84,8 de 108 |
+| 1 | 11,8 | 79,8 de 114 |
+| 3 | 9,9 | 83,2 de 114 |
+| 5 | 8,7 | 83,2 de 113 |
 
 A repetição também cai, porque a grade com palavra cansada tem nota menor. Em 20 rodadas de Código, Qualidade e Projetos, no médio,
 média de seis execuções:
 
 | | Várias numa noite, 1 grade | 5 grades | Uma por semana, 1 grade | 5 grades |
 | --- | --- | --- | --- | --- |
-| Palavras que voltam em até 5 rodadas | 22 | 6 | 27 | 16 |
-| Dessas, com dica já vista | 3 | 1 | 3 | 3 |
-| Palavras do tema, nas 5 últimas rodadas | 38% | 38% | 55% | 58% |
+| Palavras que voltam em até 5 rodadas | 38 | 14 | 49 | 20 |
+| Dessas, com dica já vista | 4 | 2 | 5 | 3 |
+| Palavras do tema, nas 5 últimas rodadas | 36% | 36% | 50% | 55% |
 
 Para refazer as contas com três, o número de grades é o último argumento: `bench 60 3` e `repeat dev+qa+gestao 2 20 168 3`.
 

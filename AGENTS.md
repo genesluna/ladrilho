@@ -93,7 +93,7 @@ Estas mudanças pedem a comparação de um comando antes e depois; o porquê est
 
 - gerador: `bench`;
 - níveis das palavras ou tabela `FIT`: `levels`;
-- rodízio (`TIRED`, `REST_DAYS`, `HALF`), `TINY_COST`, `SHORT_COST` ou muitas respostas curtas novas: `repeat`.
+- rodízio (`TIRED`, `REST_DAYS`, `HALF`), `TINY_COST`, `SHORT_COST`, `LONE_COST` ou muitas respostas curtas novas: `repeat`.
 
 ## Convenções
 
