@@ -1,6 +1,8 @@
 # O servidor em Rust com um banco só dele, na porta que o `pnpm dev` do cliente espera:
 #   docker compose -f apps/server-rust/compose.yaml up --build
 #   pnpm --filter @ladrilho/web dev
+# Os testes, sem instalar Rust na máquina:
+#   docker compose -f apps/server-rust/compose.yaml run --rm cargo test
 name: ladrilho-rust
 
 services:
@@ -31,5 +33,27 @@ services:
       timeout: 3s
       retries: 20
 
+  # Qualquer comando do cargo, com o código da máquina e um banco para os testes.
+  cargo:
+    build:
+      context: ../..
+      dockerfile: apps/server-rust/Dockerfile
+      target: tools
+    profiles: [tools]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TEST_DATABASE_URL: postgres://ladrilho:local@db:5432/ladrilho
+      CARGO_TARGET_DIR: /target
+    entrypoint: cargo
+    working_dir: /repo/apps/server-rust
+    volumes:
+      - ../..:/repo
+      - crates:/usr/local/cargo/registry
+      - target:/target
+
 volumes:
   db:
+  crates:
+  target:

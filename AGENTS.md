@@ -53,6 +53,7 @@ parecer exigir quebrar uma delas, pare e pergunte.
 | `apps/server/src/game/game.gateway.ts` | WebSocket em `/ws`: limite de mensagens e leitura do protocolo |
 | `apps/server/src/words/` | Leitura dos arquivos, sorteio, histórico e ranking |
 | `apps/server/words/*.txt` | Banco de palavras |
+| `apps/server-rust/` | O mesmo servidor em Rust, ainda fora da produção. Regra ou mensagem que mudar em `apps/server` muda aqui também: veja o [GUIA.md](apps/server-rust/GUIA.md) |
 | `apps/web/src/game/` | Estado, rede, teclado, som e voz |
 | `apps/web/src/scene/` | Cena 3D |
 | `apps/web/src/ui/` | Telas e painéis em React |
