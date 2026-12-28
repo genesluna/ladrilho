@@ -10,8 +10,8 @@ use std::sync::{Arc, PoisonError, RwLock};
 use std::time::Duration;
 
 pub use bank::{Ask, Bank, Clue, Seen};
-pub use generator::GRIDS;
 use generator::Generator;
+pub use generator::{GRIDS, Hurry};
 
 use crate::contract::{PageKind, RankRow, ThemeId};
 use crate::db::{Db, Error};
@@ -57,13 +57,8 @@ impl Words {
         self.db.ranking(theme).await
     }
 
-    async fn draw(
-        self: Arc<Self>,
-        themes: Vec<ThemeId>,
-        pages: Vec<PageKind>,
-        level: u8,
-        people: Vec<String>,
-    ) -> Option<Round> {
+    async fn draw(self: Arc<Self>, order: Order, hurry: Hurry) -> Option<Round> {
+        let Order { themes, pages, level, people } = order;
         let seen = match self.db.seen(&people).await {
             Ok(seen) => seen,
             Err(err) => {
@@ -72,14 +67,23 @@ impl Words {
             }
         };
         let bank = self.bank.read().unwrap_or_else(PoisonError::into_inner).clone();
-        self.generator.round(bank, Ask { themes, pages, level, seen }).await
+        self.generator.round(bank, Ask { themes, pages, level, seen }, hurry).await
     }
+}
+
+/// Tudo o que decide uma rodada. Mudou alguma coisa, a que já estava montada não serve mais.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Order {
+    pub themes: Vec<ThemeId>,
+    pub pages: Vec<PageKind>,
+    pub level: u8,
+    pub people: Vec<String>,
 }
 
 /// O que as mesas pedem às palavras. É um trait porque, nos testes das mesas, entra outro no lugar.
 pub trait Library: Send + Sync {
-    /// Sorteia e monta uma rodada para estas pessoas, na fila do gerador.
-    fn round(self: Arc<Self>, themes: Vec<ThemeId>, pages: Vec<PageKind>, level: u8, people: Vec<String>) -> Drawing;
+    /// Sorteia e monta uma rodada, na fila do gerador.
+    fn round(self: Arc<Self>, order: Order, hurry: Hurry) -> Drawing;
     /// Marca o que estas pessoas viram.
     fn touch(&self, used: Vec<Used>, people: Vec<String>);
     fn rate(&self, person: String, word: Used, themes: Vec<ThemeId>, rating: String);
@@ -91,8 +95,8 @@ pub type Drawing = Pin<Box<dyn Future<Output = Option<Round>> + Send>>;
 
 /// Histórico é secundário: ninguém espera por ele, e uma falha aqui não pode derrubar a partida.
 impl Library for Words {
-    fn round(self: Arc<Self>, themes: Vec<ThemeId>, pages: Vec<PageKind>, level: u8, people: Vec<String>) -> Drawing {
-        Box::pin(self.draw(themes, pages, level, people))
+    fn round(self: Arc<Self>, order: Order, hurry: Hurry) -> Drawing {
+        Box::pin(self.draw(order, hurry))
     }
 
     fn touch(&self, used: Vec<Used>, people: Vec<String>) {

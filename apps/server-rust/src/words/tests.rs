@@ -219,7 +219,8 @@ async fn continua_montando_grades_depois_de_muitas_partidas() {
     desk.touch(&shown(desk.files.values().flatten()), US).await;
     let words = Words::new(desk.test.db.clone(), desk.test.db.clues().await.unwrap());
     for themes in [vec![MIX], vec!["dev"], vec!["arte", "natureza"]] {
-        let round = words.clone().round(themes.clone(), vec![PageKind::Inteira], 2, names(US)).await;
+        let order = Order { themes: themes.clone(), pages: vec![PageKind::Inteira], level: 2, people: names(US) };
+        let round = words.clone().round(order, Hurry::default()).await;
         assert!(round.expect("nenhuma grade fechou").words.len() > 40, "{themes:?}");
     }
 }
