@@ -41,6 +41,9 @@ variáveis estão no [`.env.example`](../../.env.example), e a leitura delas, em
 | `review.rs` | O comando `ladrilho-server votes` |
 | `health.rs` | O comando `ladrilho-server health`, que o Docker usa para saber se o servidor atende |
 
+Em `examples/` ficam as ferramentas de quem desenvolve, que não entram no servidor: as [medidas](#medir-o-gerador) e, em `words/`, as de
+quem escreve dicas (`pnpm words`).
+
 Quem chega passa por `web`, `socket` e `tables` e daí fala direto com a sua `table`, que usa `room` para as regras e `words` para as
 rodadas. A `room` só conhece o contrato e o sorteio do acaso, e o `engine` não conhece ninguém.
 
@@ -96,7 +99,8 @@ migrações de verdade. Os de mesa usam o relógio parado do tokio: cinco minuto
 Alguns leem o lado de fora da pasta, e quebram quando os dois se separam:
 
 - `contract.rs` contra as listas de `packages/shared`;
-- `db.rs` contra as migrações do servidor antigo, que os bancos já têm aplicadas.
+- `db.rs` contra as migrações do servidor antigo, que os bancos já têm aplicadas;
+- os testes de `examples/words` contra as dicas do jogo.
 
 ## Medir o gerador
 

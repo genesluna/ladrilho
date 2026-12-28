@@ -12,6 +12,9 @@ pub struct Entry {
     pub level: u8,
 }
 
+/// As entradas de um arquivo, cada uma com o número da linha, para quem confere achá-la.
+pub type Lines = Vec<(usize, Entry)>;
+
 /// Uma `Resposta|Dica|nível`, ou nada se a linha não tem essa forma. Sem nível, é médio.
 fn parse(line: &str) -> Option<Entry> {
     let parts: Vec<&str> = line.split('|').map(str::trim).collect();
@@ -36,26 +39,32 @@ fn rows(text: &str) -> impl Iterator<Item = (usize, &str)> {
     (1..).zip(text.lines()).filter(|(_, row)| !row.trim().is_empty() && !row.starts_with('#'))
 }
 
-fn entries(name: &str, text: &str) -> io::Result<Vec<Entry>> {
+pub fn entries(name: &str, text: &str) -> io::Result<Lines> {
     let odd = |line, row| io::Error::other(format!("{name}:{line}: linha fora do formato: \"{row}\""));
-    rows(text).map(|(line, row)| parse(row).ok_or_else(|| odd(line, row))).collect()
+    rows(text).map(|(line, row)| Ok((line, parse(row).ok_or_else(|| odd(line, row))?))).collect()
 }
 
-fn read(path: &Path) -> io::Result<Vec<Entry>> {
+fn read(path: &Path) -> io::Result<Lines> {
     entries(&path.display().to_string(), &fs::read_to_string(path)?)
 }
 
-fn dir() -> PathBuf {
+pub fn dir() -> PathBuf {
     let near = concat!(env!("CARGO_MANIFEST_DIR"), "/../nest-server/words");
     env::var_os("WORDS_DIR").map_or_else(|| near.into(), PathBuf::from)
 }
 
-/// Lê `words/<tema>.txt` de todos os temas.
-pub fn read_words() -> io::Result<Vec<(String, Vec<Entry>)>> {
-    let files = fs::read_dir(dir())?.map(|f| Ok(f?.path())).collect::<io::Result<Vec<PathBuf>>>()?;
+/// Lê `<tema>.txt` de todos os temas de uma pasta.
+pub fn read_dir(dir: &Path) -> io::Result<Vec<(String, Lines)>> {
+    let files = fs::read_dir(dir)?.map(|f| Ok(f?.path())).collect::<io::Result<Vec<PathBuf>>>()?;
     let mut files: Vec<PathBuf> = files.into_iter().filter(|p| p.extension().is_some_and(|x| x == "txt")).collect();
     files.sort();
     files.iter().map(|p| Ok((p.file_stem().unwrap_or_default().to_string_lossy().into(), read(p)?))).collect()
+}
+
+/// As palavras do jogo.
+pub fn read_words() -> io::Result<Vec<(String, Vec<Entry>)>> {
+    let bare = |list: Lines| list.into_iter().map(|(_, entry)| entry).collect();
+    Ok(read_dir(&dir())?.into_iter().map(|(theme, list)| (theme, bare(list))).collect())
 }
 
 #[cfg(test)]
@@ -82,17 +91,15 @@ mod tests {
         }
     }
 
-    /// Aqui a linha não fica na entrada: ela só serve ao erro, que precisa apontar o lugar certo.
     #[test]
     fn aponta_a_linha_certa_do_arquivo() {
-        let text = fs::read_to_string(dir().join("dev.txt")).unwrap();
-        let (_, dev) = read_words().unwrap().into_iter().find(|(theme, _)| theme == "dev").unwrap();
+        let path = dir().join("dev.txt");
+        let text = fs::read_to_string(&path).unwrap();
         let lines: Vec<&str> = text.split('\n').map(|row| row.trim_end_matches('\r')).collect();
-        let at: Vec<usize> = rows(&text).map(|(line, _)| line).collect();
-        assert_eq!(at.len(), dev.len());
-        let (first, last) = (&dev[0], &dev[dev.len() - 1]);
-        assert_eq!(lines[at[0] - 1], format!("{}|{}|{}", first.answer, first.clue, first.level));
-        assert!(lines[at[at.len() - 1] - 1].contains(&last.clue));
+        let dev = read(&path).unwrap();
+        let ((at, first), (end, last)) = (&dev[0], &dev[dev.len() - 1]);
+        assert_eq!(lines[at - 1], format!("{}|{}|{}", first.answer, first.clue, first.level));
+        assert!(lines[end - 1].contains(&last.clue));
 
         let odd = entries("dev.txt", "# Tema\r\n\r\nSol|Astro|1\r\nLua\r\n").unwrap_err();
         assert_eq!(odd.to_string(), "dev.txt:4: linha fora do formato: \"Lua\"");

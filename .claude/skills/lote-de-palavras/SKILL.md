@@ -16,7 +16,7 @@ primeiros testes ficou menos da metade: escreva duas vezes e meia o que foi pedi
 
 ## 1. Escolher o que falta
 
-Rode `pnpm --filter @ladrilho/nest-server words <tema>`. Sem outro pedido, prefira nesta ordem:
+Rode `pnpm words check <tema>`. Sem outro pedido, prefira nesta ordem:
 
 1. respostas de 3 a 6 letras de nível 1 e 2 que o tema ainda não tem (o comando só conta; confira no arquivo do tema);
 2. outra dica, com outro sentido, para respostas de até 5 letras que o tema já tem.
@@ -38,7 +38,7 @@ Grave `Resposta|Dica|nível`, uma por linha, em `.data/lotes/<tema>-<n>/candidat
 O comando é o mesmo todas as vezes. Ele olha o que há na pasta, escreve o arquivo seguinte e diz o que falta:
 
 ```sh
-pnpm --filter @ladrilho/nest-server batch <tema> .data/lotes/<tema>-<n>
+pnpm words batch <tema> .data/lotes/<tema>-<n>
 ```
 
 | Vez | Ele escreve | Falta |
@@ -107,9 +107,9 @@ disserem `nenhum`, vai para `curtas.txt`. Confira a escolha deles: comida de ver
 
 ```sh
 cat .data/lotes/<tema>-<n>/aprovadas.txt >> apps/nest-server/words/<tema>.txt
-pnpm --filter @ladrilho/nest-server words <tema>
-pnpm --filter @ladrilho/nest-server words:new
-pnpm --filter @ladrilho/nest-server test bank
+pnpm words check <tema>
+pnpm words:new
+pnpm cargo test --example words
 ```
 
 Muitas curtas? Compare também o `repeat` de antes e depois, como manda o [AGENTS.md](../../../AGENTS.md#comandos).
