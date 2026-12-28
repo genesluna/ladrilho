@@ -27,7 +27,8 @@ COPY apps/server-rust/Cargo.toml apps/server-rust/Cargo.lock ./
 RUN mkdir src && touch src/lib.rs && echo 'fn main() {}' > src/main.rs && cargo build --release --locked
 COPY apps/server-rust/src src
 # O cargo só olha a data dos arquivos, e os nossos podem ser mais antigos que o programa vazio.
-RUN touch src/lib.rs src/main.rs && cargo build --release --locked && cp target/*/release/ladrilho-server /
+# A pasta de compilação não fica: só pesaria no cache.
+RUN touch src/lib.rs src/main.rs && cargo build --release --locked && mv target/*/release/ladrilho-server / && rm -r target
 
 FROM --platform=$BUILDPLATFORM node:26-alpine AS web
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0 CI=true
