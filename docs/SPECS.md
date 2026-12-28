@@ -197,8 +197,8 @@ O sorteio é aleatório: diferença pequena entre duas execuções não quer diz
 Para cada lugar da rodada, o servidor monta cinco grades (`GRIDS`) e fica com a de maior nota. A nota sobe com palavra longa, do tema,
 descansada e no nível pedido, e desce com as de duas e três letras e com as casas de dica. Só a escolhida vai para a mesa.
 
-Se outra mesa espera na fila, o servidor para de comparar e fica com a melhor que já tem: a espera pesa mais que uma grade um pouco
-melhor. Em 60 rodadas de três grades, no médio e sem histórico:
+Se alguém de outra mesa já clicou e espera na fila, o servidor para de comparar e fica com a melhor que já tem: a espera pesa
+mais que uma grade um pouco melhor. Em 60 rodadas de três grades, no médio e sem histórico:
 
 | Grades por lugar | Respostas de duas letras | Palavras do tema ou preferidas da Mistura |
 | --- | --- | --- |
@@ -216,6 +216,18 @@ média de seis execuções:
 | Palavras do tema, nas 5 últimas rodadas | 36% | 38% | 53% | 58% |
 
 Para refazer as contas com três, o número de grades é o último argumento: `bench 60 3` e `repeat dev+qa+gestao 2 20 168 3`.
+
+### A rodada adiantada
+
+A rodada é montada enquanto a mesa se prepara, na sala de espera e no resultado, para o clique em começar não esperar por ela:
+
+- Ela só começa a ser montada quando a mesa fica 1 segundo (`PAUSE`) sem mudar os temas, as páginas, o nível nem as pessoas.
+- Mudou alguma dessas coisas, ela é descartada, e outra é montada para a mesa como ficou.
+- Pronta há mais de 10 minutos (`FRESH`), ela não serve mais, porque o grupo pode ter jogado em outra mesa. O clique monta outra.
+- O clique no meio da montagem não recomeça nada: a rodada passa à frente das que ninguém pediu ainda.
+- Num PC, com o servidor em dois núcleos, o clique caiu de 0,3 s para 1 ms quando a rodada já estava pronta. Com dez mesas
+  prontas, a última começou em 3 ms, e não em 1,1 s.
+- Ninguém na mesa fica sabendo que ela existe. As palavras dela só contam como vistas quando a página abre.
 
 ## Cenários
 

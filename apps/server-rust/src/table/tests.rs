@@ -152,10 +152,10 @@ impl Notes {
 }
 
 impl Library for Notes {
-    fn round(self: Arc<Self>, _: Vec<ThemeId>, _: Vec<PageKind>, _: u8, people: Vec<String>) -> Drawing {
+    fn round(self: Arc<Self>, order: Order, _: Hurry) -> Drawing {
         let mut dealt = self.dealt.lock().unwrap();
         let round = ROUNDS[dealt.len() % ROUNDS.len()].clone();
-        dealt.push(people);
+        dealt.push(order.people);
         Box::pin(async { Some(round) })
     }
 
@@ -172,14 +172,44 @@ impl Library for Notes {
     fn record(&self, _: MatchRecord) {}
 }
 
-/// Um gerador que nunca termina: guarda por onde responderia, e assim se vê quem ainda espera.
+struct Asking {
+    order: Order,
+    hurry: Hurry,
+    reply: Option<oneshot::Sender<Option<Round>>>,
+}
+
+/// Um gerador que só responde quando o teste manda: guarda cada pedido, e assim se vê quem ainda espera, e com que pressa.
 #[derive(Default)]
-struct Stuck(Mutex<Vec<oneshot::Sender<Option<Round>>>>);
+struct Stuck(Mutex<Vec<Asking>>);
+
+impl Stuck {
+    /// De cada pedido: a mesa ainda o espera?
+    fn waiting(&self) -> Vec<bool> {
+        let open = |a: &Asking| a.reply.as_ref().is_some_and(|reply| !reply.is_closed());
+        self.0.lock().unwrap().iter().map(open).collect()
+    }
+
+    /// De cada pedido: alguém já clicou?
+    fn hurried(&self) -> Vec<bool> {
+        self.0.lock().unwrap().iter().map(|a| a.hurry.load(Relaxed)).collect()
+    }
+
+    fn last(&self) -> Order {
+        self.0.lock().unwrap().last().unwrap().order.clone()
+    }
+
+    /// Termina o último pedido.
+    async fn answer(&self, round: Option<Round>) {
+        let reply = self.0.lock().unwrap().last_mut().unwrap().reply.take().unwrap();
+        assert!(reply.send(round).is_ok());
+        quiet().await;
+    }
+}
 
 impl Library for Stuck {
-    fn round(self: Arc<Self>, _: Vec<ThemeId>, _: Vec<PageKind>, _: u8, _: Vec<String>) -> Drawing {
+    fn round(self: Arc<Self>, order: Order, hurry: Hurry) -> Drawing {
         let (reply, round) = oneshot::channel();
-        self.0.lock().unwrap().push(reply);
+        self.0.lock().unwrap().push(Asking { order, hurry, reply: Some(reply) });
         Box::pin(async { round.await.ok()? })
     }
 
@@ -195,6 +225,11 @@ impl Library for Stuck {
 fn noted() -> (Arc<Notes>, Arc<Tables>) {
     let notes = Arc::new(Notes::default());
     (notes.clone(), Tables::new(notes, vec![]))
+}
+
+fn stuck() -> (Arc<Stuck>, Arc<Tables>) {
+    let stuck = Arc::new(Stuck::default());
+    (stuck.clone(), Tables::new(stuck, vec![]))
 }
 
 /// Alguém sentado, com tudo o que já recebeu. Soltar a `inbox` é fechar a conexão.
@@ -443,20 +478,152 @@ async fn o_voto_na_dica_leva_o_codigo_de_quem_votou_e_troca_lo_em_laco_nao_enche
 
 #[tokio::test(start_paused = true)]
 async fn a_mesa_que_esvazia_desiste_da_rodada_e_quem_chega_depois_pode_comecar() {
-    let stuck = Arc::new(Stuck::default());
-    let tables = Tables::new(stuck.clone(), vec![]);
-    let waiting = || stuck.0.lock().unwrap().iter().map(|reply| !reply.is_closed()).collect::<Vec<_>>();
+    let (stuck, tables) = stuck();
     let ana = sit(&tables, "Ana", ANA, None, None).await;
     let bia = sit(&tables, "Bia", BIA, Some(&ana.code), None).await;
     ana.play(ClientMsg::Start);
     bia.seat.leave();
     quiet().await;
-    assert_eq!(waiting(), [true], "ainda há quem espere");
+    assert_eq!(stuck.waiting(), [true], "ainda há quem espere");
     ana.seat.leave();
     quiet().await;
-    assert_eq!(waiting(), [false]);
+    assert_eq!(stuck.waiting(), [false]);
     let caio = sit(&tables, "Caio", CAIO, Some(&ana.code), None).await;
     caio.play(ClientMsg::Start);
     quiet().await;
-    assert_eq!(waiting(), [false, true]);
+    assert_eq!(stuck.waiting(), [false, true]);
+}
+
+// ---------- a rodada montada antes do clique ----------
+
+/// O tempo que a mesa espera sem mudanças, e um pouco mais.
+async fn pause() {
+    tokio::time::sleep(Duration::from_millis(PAUSE + 1)).await;
+}
+
+fn choose(host: &Guest, themes: &[ThemeId], level: i64) {
+    let asked = json!({ "themes": themes, "pages": ["inteira"], "level": level });
+    host.play(ClientMsg::Options(serde_json::from_value(asked).unwrap()));
+}
+
+fn games(guest: &mut Guest) -> usize {
+    guest.got().iter().filter(|m| m["t"] == "game").count()
+}
+
+#[tokio::test(start_paused = true)]
+async fn a_rodada_montada_na_configuracao_entra_no_clique_sem_outro_pedido() {
+    let (stuck, tables) = stuck();
+    let mut ana = sit(&tables, "Ana", ANA, None, None).await;
+    quiet().await;
+    assert_eq!(stuck.hurried(), [false; 0], "a mesa acabou de abrir e ainda pode mudar");
+    pause().await;
+    assert_eq!(stuck.hurried(), [false]);
+    stuck.answer(Some(ROUNDS[0].clone())).await;
+    // Ficar pronta não começa a partida nem conta nada a quem está na mesa.
+    assert!(!ana.got().iter().any(|m| m["t"] == "game" || m["t"] == "dealing"));
+    ana.play(ClientMsg::Start);
+    quiet().await;
+    assert_eq!(games(&mut ana), 1);
+    assert_eq!(stuck.waiting().len(), 1);
+    // Durante a partida não se monta a seguinte: as opções e as pessoas ainda vão mudar.
+    tokio::time::sleep(Duration::from_hours(1)).await;
+    assert_eq!(stuck.waiting().len(), 1);
+    ana.play(ClientMsg::Lobby);
+    pause().await;
+    assert_eq!(stuck.hurried(), [false, false], "de volta à sala, a próxima começa a ser montada");
+}
+
+#[tokio::test(start_paused = true)]
+async fn o_clique_no_meio_da_montagem_apressa_a_mesma_rodada() {
+    let (stuck, tables) = stuck();
+    let mut ana = sit(&tables, "Ana", ANA, None, None).await;
+    pause().await;
+    ana.play(ClientMsg::Start);
+    quiet().await;
+    assert_eq!((stuck.waiting(), stuck.hurried()), (vec![true], vec![true]));
+    stuck.answer(Some(ROUNDS[0].clone())).await;
+    assert_eq!(games(&mut ana), 1);
+}
+
+#[tokio::test(start_paused = true)]
+async fn o_clique_antes_da_pausa_pede_a_rodada_na_hora() {
+    let (stuck, tables) = stuck();
+    let ana = sit(&tables, "Ana", ANA, None, None).await;
+    ana.play(ClientMsg::Start);
+    pause().await;
+    assert_eq!((stuck.waiting(), stuck.hurried()), (vec![true], vec![true]));
+}
+
+#[tokio::test(start_paused = true)]
+async fn mudar_os_temas_ou_o_nivel_descarta_a_rodada_pronta_e_so_a_ultima_escolha_e_montada() {
+    let (stuck, tables) = stuck();
+    let mut ana = sit(&tables, "Ana", ANA, None, None).await;
+    pause().await;
+    stuck.answer(Some(ROUNDS[0].clone())).await;
+    for (themes, level) in [(&["dev"][..], 2), (&["dev", "qa"], 2), (&["dev", "qa"], 3)] {
+        choose(&ana, themes, level);
+        tokio::time::sleep(Duration::from_millis(PAUSE / 2)).await;
+    }
+    pause().await;
+    assert_eq!(stuck.waiting().len(), 2);
+    let Order { themes, pages, level, people } = stuck.last();
+    assert_eq!((themes, pages, level), (vec!["dev", "qa"], vec![PageKind::Inteira], 3));
+    assert_eq!(people, [ANA]);
+    ana.play(ClientMsg::Start);
+    quiet().await;
+    assert_eq!(games(&mut ana), 0, "a que estava pronta era de outros temas");
+    stuck.answer(Some(ROUNDS[1].clone())).await;
+    assert_eq!(games(&mut ana), 1);
+}
+
+#[tokio::test(start_paused = true)]
+async fn quem_chega_ou_sai_muda_a_rodada_adiantada_e_mexer_no_resto_nao() {
+    let (stuck, tables) = stuck();
+    let ana = sit(&tables, "Ana", ANA, None, None).await;
+    pause().await;
+    ana.play(ClientMsg::Chat { text: Some("oi".into()) });
+    let bia = sit(&tables, "Ana em outra aba", ANA, Some(&ana.code), None).await;
+    bia.seat.leave();
+    pause().await;
+    assert_eq!(stuck.waiting(), [true], "as pessoas e as opções são as mesmas");
+    let bia = sit(&tables, "Bia", BIA, Some(&ana.code), None).await;
+    quiet().await;
+    assert_eq!(stuck.waiting(), [false]);
+    pause().await;
+    assert_eq!(stuck.last().people, [ANA, BIA]);
+    bia.seat.leave();
+    pause().await;
+    assert_eq!(stuck.last().people, [ANA]);
+    assert_eq!(stuck.waiting(), [false, false, true]);
+    ana.seat.leave();
+    quiet().await;
+    assert_eq!(stuck.waiting(), [false; 3]);
+}
+
+#[tokio::test(start_paused = true)]
+async fn a_montagem_adiantada_que_falha_fica_em_silencio_e_o_clique_tenta_de_novo() {
+    let (stuck, tables) = stuck();
+    let mut ana = sit(&tables, "Ana", ANA, None, None).await;
+    pause().await;
+    stuck.answer(None).await;
+    tokio::time::sleep(Duration::from_mins(1)).await;
+    assert_eq!(stuck.waiting().len(), 1, "não insiste sozinha");
+    assert!(!ana.got().iter().any(|m| m["t"] == "error"));
+    ana.play(ClientMsg::Start);
+    quiet().await;
+    assert_eq!((stuck.waiting(), stuck.hurried()), (vec![false, true], vec![false, true]));
+}
+
+#[tokio::test(start_paused = true)]
+async fn a_rodada_pronta_ha_muito_tempo_nao_serve_porque_o_grupo_pode_ter_jogado_em_outra_mesa() {
+    for (wait, asked) in [(FRESH - 10, 1), (FRESH + 10, 2)] {
+        let (stuck, tables) = stuck();
+        let ana = sit(&tables, "Ana", ANA, None, None).await;
+        pause().await;
+        stuck.answer(Some(ROUNDS[0].clone())).await;
+        tokio::time::sleep(Duration::from_millis(wait)).await;
+        ana.play(ClientMsg::Start);
+        quiet().await;
+        assert_eq!(stuck.waiting().len(), asked);
+    }
 }

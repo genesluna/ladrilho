@@ -1,11 +1,12 @@
 /**
- * Quanto se espera quando várias mesas começam juntas, e se quem já está jogando sente.
+ * Quanto se espera quando várias mesas começam juntas, e se quem já está jogando sente. O último número é quanto elas ficam na
+ * sala de espera antes do clique, em milissegundos: a rodada é montada nesse tempo.
  *
- *   pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/load.ts http://localhost:3102 10
+ *   pnpm --filter @ladrilho/nest-server exec tsx ../server-rust/parity/load.ts http://localhost:3102 10 5000
  */
 import type { ServerMsg } from '../../../packages/shared/src/index.ts';
 
-const [base, count = '10'] = process.argv.slice(2);
+const [base, count = '10', lobby = '300'] = process.argv.slice(2);
 
 async function sit(onMessage: (msg: ServerMsg) => void): Promise<(msg: object) => void> {
   const socket = new WebSocket(`${base.replace('http', 'ws')}/ws`);
@@ -26,7 +27,8 @@ async function sit(onMessage: (msg: ServerMsg) => void): Promise<(msg: object) =
 const lags: number[] = [];
 let sent = 0;
 const chat = await sit((msg) => {
-  if (msg.t === 'chat' && msg.msg.kind === 'chat') lags.push(performance.now() - sent);
+  // A resposta a uma conversa de antes da contagem chega com `sent` zerado, e não mede nada.
+  if (sent && msg.t === 'chat' && msg.msg.kind === 'chat') lags.push(performance.now() - sent);
 });
 const beat = setInterval(() => {
   if (sent && lags.length < asked) return;
@@ -49,7 +51,7 @@ const tables = await Promise.all(
     }),
   ),
 );
-await new Promise((resolve) => setTimeout(resolve, 300));
+await new Promise((resolve) => setTimeout(resolve, Number(lobby)));
 lags.length = asked = sent = 0;
 begin = performance.now();
 for (const say of tables) say({ t: 'start' });

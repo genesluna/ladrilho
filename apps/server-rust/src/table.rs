@@ -3,6 +3,7 @@
 use std::collections::{HashMap, HashSet};
 use std::future::pending;
 use std::sync::Arc;
+use std::sync::atomic::Ordering::Relaxed;
 use std::time::Duration;
 
 use rand::Rng as _;
@@ -14,9 +15,13 @@ use crate::contract::{ClientMsg, Invitation, Join, MAX_PLAYERS, Phase, PlayerId,
 use crate::room::{Effect, Room, Round, Used};
 use crate::socket::{Conn, encode};
 use crate::tables::Tables;
-use crate::words::Drawing;
+use crate::words::{Drawing, Hurry, Order};
 
 const EMPTY_TABLE_TTL: u64 = 10 * 60_000;
+/// Quanto a mesa precisa ficar sem mudar nada para a próxima rodada começar a ser montada.
+const PAUSE: u64 = 1_000;
+/// Por quanto tempo a rodada pronta vale. Depois disso, a mesa pode ter visto as palavras dela em outra.
+const FRESH: u64 = 10 * 60_000;
 /// Quantas pessoas por mesa têm gravado o histórico de quem entra no meio, ou o voto nas dicas: o código vem do cliente, e
 /// trocá-lo em laço encheria o banco.
 const LATE: usize = 4 * MAX_PLAYERS;
@@ -103,7 +108,19 @@ pub struct Table {
     tables: Arc<Tables>,
     /// A rodada que está sendo montada. Soltá-la desiste dela, e o gerador passa à próxima da fila.
     drawing: Option<Drawing>,
+    /// O clique de quem começa a partida apressa a rodada que já está sendo montada.
+    hurry: Hurry,
+    next: Option<Next>,
     clock: Instant,
+}
+
+/// A próxima rodada, montada enquanto a mesa ainda se prepara, para o clique não esperar.
+struct Next {
+    order: Order,
+    /// Quando começar a montá-la. Nada, se já começou.
+    at: Option<u64>,
+    /// A rodada, e até quando ela vale.
+    ready: Option<(u64, Round)>,
 }
 
 /// A mesa sai da lista quando a tarefa termina, mesmo que seja por um erro: `drop` roda nos dois casos.
@@ -127,6 +144,8 @@ impl Table {
             empty_until: Some(EMPTY_TABLE_TTL),
             tables,
             drawing: None,
+            hurry: Hurry::default(),
+            next: None,
             clock: Instant::now(),
         };
         tokio::spawn(table.run(inbox));
@@ -139,9 +158,10 @@ impl Table {
             let wake = self.wake().map(|ms| self.clock + Duration::from_millis(ms));
             tokio::select! {
                 Some(event) = inbox.recv() => self.on(event),
-                round = drawn(&mut self.drawing) => self.dealt(round),
+                round = drawn(&mut self.drawing) => self.drew(round),
                 () = sleep_until(wake.unwrap_or(self.clock)), if wake.is_some() => self.tick(),
             }
+            self.foresee();
         }
     }
 
@@ -151,7 +171,8 @@ impl Table {
 
     fn wake(&self) -> Option<u64> {
         let away = self.seats.values().filter_map(|s| s.until);
-        away.chain(self.room.deadline()).chain(self.empty_until).min()
+        let ahead = self.next.as_ref().and_then(|next| next.at);
+        away.chain(self.room.deadline()).chain(self.empty_until).chain(ahead).min()
     }
 
     fn tick(&mut self) {
@@ -161,6 +182,11 @@ impl Table {
         let gone = self.seats.iter().filter(|(_, s)| s.until.is_some_and(|until| until <= now));
         for player in gone.map(|(id, _)| id.clone()).collect::<Vec<_>>() {
             self.vacate(&player);
+        }
+        if let Some(next) = self.next.as_mut().filter(|next| next.at.is_some_and(|at| at <= now)) {
+            next.at = None;
+            let order = next.order.clone();
+            self.draw(order, false);
         }
     }
 
@@ -180,6 +206,48 @@ impl Table {
             }
             // Veio de uma conexão que já perdeu o lugar para outra.
             Event::Play { .. } | Event::Leave { .. } | Event::Drop { .. } => {}
+        }
+    }
+
+    /// Pede uma rodada às palavras. A mesa não para por causa dela: `run` a acompanha enquanto atende os pedidos.
+    fn draw(&mut self, order: Order, hurry: bool) {
+        self.hurry = Arc::new(hurry.into());
+        self.drawing = Some(self.tables.words.clone().round(order, self.hurry.clone()));
+    }
+
+    /// Uma rodada ficou pronta. Se ainda não a pediram, ela espera pelo clique.
+    fn drew(&mut self, round: Option<Round>) {
+        self.drawing = None;
+        let until = self.now() + FRESH;
+        if self.room.dealing() {
+            self.dealt(round);
+        } else if let Some(next) = &mut self.next {
+            next.ready = round.map(|round| (until, round));
+        }
+    }
+
+    /// Acompanha o que a mesa pediria se começasse agora. O que mudou descarta a rodada adiantada, e a seguinte só começa a ser
+    /// montada depois de uma pausa: quem escolhe os temas muda várias coisas seguidas.
+    fn foresee(&mut self) {
+        if self.room.dealing() {
+            return;
+        }
+        let people = || Some(self.people(|_| true)).filter(|people| !people.is_empty());
+        let plan = self.room.plan().and_then(|plan| Some((plan, people()?)));
+        let order = plan.map(|((themes, pages, level), people)| Order { themes, pages, level, people });
+        if self.next.as_ref().map(|next| &next.order) != order.as_ref() {
+            self.drawing = None;
+            let at = Some(self.now() + PAUSE);
+            self.next = order.map(|order| Next { order, at, ready: None });
+        }
+    }
+
+    /// Começa com a rodada adiantada, se ela é exatamente a que a mesa pede agora e ainda vale.
+    fn deal(&mut self, order: Order) {
+        match self.next.take().filter(|next| next.order == order) {
+            Some(Next { ready: Some((until, round)), .. }) if self.now() < until => self.dealt(Some(round)),
+            Some(_) if self.drawing.is_some() => self.hurry.store(true, Relaxed),
+            _ => self.draw(order, true),
         }
     }
 
@@ -269,7 +337,7 @@ impl Table {
         if self.seats.is_empty() {
             self.empty_until = Some(self.now() + EMPTY_TABLE_TTL);
             // Ninguém mais espera a rodada: montá-la só atrasaria as outras mesas.
-            if self.drawing.is_some() {
+            if self.room.dealing() {
                 self.dealt(None);
             }
         }
@@ -294,8 +362,8 @@ impl Table {
                 }
             }
             Effect::Deal { themes, pages, level } => {
-                // A mesa não para por causa dela: `run` a acompanha enquanto atende os pedidos.
-                self.drawing = Some(words.clone().round(themes, pages, level, self.people(|_| true)));
+                let people = self.people(|_| true);
+                self.deal(Order { themes, pages, level, people });
             }
             Effect::Shown(used) => self.shown(used),
             Effect::Finished(record) => words.record(record),

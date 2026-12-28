@@ -590,6 +590,17 @@ impl Room {
 
     // ---------- partida ----------
 
+    /// Já pediram a rodada, e ela ainda não chegou?
+    pub fn dealing(&self) -> bool {
+        self.dealing
+    }
+
+    /// Os temas, as páginas e o nível da próxima rodada. Durante a partida não há próxima: as opções ainda podem mudar.
+    pub fn plan(&self) -> Option<(Vec<ThemeId>, Vec<PageKind>, u8)> {
+        let Options { themes, pages, level, .. } = &self.options;
+        (self.phase != Phase::Playing).then(|| (themes.clone(), pages.clone(), *level))
+    }
+
     /// Pede uma rodada. A mesa continua viva enquanto ela é montada, e a resposta chega por `dealt`.
     pub fn start(&mut self) {
         if self.dealing {
