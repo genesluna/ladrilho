@@ -2,10 +2,47 @@ https://github.com/user-attachments/assets/7c3baa43-c2c7-4cf7-9b20-89af93e5f3f9
 
 # Ladrilho
 
-Cruzadas diretas, no padrão das revistas brasileiras, para resolver em grupo: até 12 pessoas na mesma
-mesa, com voz e chat. Quem abre a mesa escolhe a dificuldade, os temas e as páginas da rodada e manda o convite. As páginas
-abrem uma por vez: a próxima só chega quando a atual está completa. Todo
-mundo escreve a lápis na mesma grade, e ninguém sabe se acertou até a mesa pedir a conferência.
+As clássicas palavras cruzadas das revistas brasileiras, agora para resolver **a muitas mãos**.
+Até 12 pessoas jogam juntas na mesma grade, com voz e chat direto no navegador.
+
+É como abrir a revista no meio da mesa e dar a cada amigo um lápis de uma cor diferente.
+Sabe aquela palavra que você deixou em branco? Alguém ali jura que sabe.
+
+**[Jogar agora](https://ladrilho.genesluna.dev)** · Sem cadastro. Escolha seu bicho, abra uma mesa e mande o convite.
+
+## Quantas dessas você acerta?
+
+| Dica | Letras |
+| --- | ---: |
+| Vento frito na feira | 6 |
+| Nota que tira o carro da vaga | 2 |
+| Fígado com educação francesa | 4 |
+| Suaviza a luz, o café e o Instagram | 6 |
+| Coleção em que o primeiro é o zero | 5 |
+
+<details>
+<summary>Ver as respostas</summary>
+
+Pastel, ré, patê, filtro e array.
+
+</details>
+
+São 18 temas, de Filosofia a Cozinha, de Cinema a Código. Na dúvida, escolha **Mistura**, que tem um pouco de tudo.
+O Ladrilho lembra o que cada pessoa já viu e dá preferência a palavras e dicas novas para a mesa.
+
+## Como se joga
+
+1. **Monte a rodada.** Quem abre a mesa escolhe os temas, a dificuldade e de uma a quatro páginas. Também pode
+   escolher o cenário, da praia à biblioteca, passando pelo boteco.
+2. **Dê seu palpite.** A dica fica dentro da casa e a seta mostra onde escrever. Todo mundo escreve ao mesmo tempo
+   e pode até apagar o palpite dos outros. Discutir faz parte.
+3. **Peça a conferência.** Ninguém sabe se acertou até a maioria topar conferir ou a página encher. Aí a mesa
+   acompanha o resultado, palavra por palavra. A certa fica na cor de quem acertou. Na errada, o chat entrega
+   quem jurava que era aquilo.
+4. **Vire a página.** A próxima só abre quando todas as palavras da atual estão resolvidas. Travou? Dá para revelar
+   uma letra ou votar para ver a resposta.
+
+O jogo é cooperativo, mas os pontos são individuais. E tem um ranking para quem gosta de lembrar os amigos disso.
 
 ## Desenvolvimento
 
